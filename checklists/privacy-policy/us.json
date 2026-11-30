@@ -55,7 +55,7 @@
       "description": "Review a U.S. privacy policy against identity and contact disclosures, data uses, consumer rights, opt-outs, consent, and maintenance; pair it with the applicable state law, including California CCPA/CPRA requirements.",
       "eyebrow": "Reviewer Checklist",
       "coverage": "Jurisdiction-neutral (US)",
-      "lastReviewed": "2026-06-17",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -872,7 +872,7 @@
         "sectionId": "data-type-and-status-modules-conditional",
         "itemNumber": "7.8",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#disclose-data-broker-opt-out",
-        "requirementGuidance": "When the business is a data broker — it knowingly sells or licenses to third parties the brokered personal information of consumers with whom it has no direct relationship — the policy should disclose its opt-out practices: the method to request an opt-out, which activities or sales it covers, and whether a third party may exercise it, consistent with the broker's registration filing.",
+        "requirementGuidance": "When the business is a data broker — it knowingly sells or licenses to third parties the brokered personal information of consumers with whom it has no direct relationship — the policy should disclose its opt-out practices: the method to request an opt-out, which activities or sales it covers, and whether a third party may exercise it, consistent with the broker's registration filing. From January 1, 2027, Vermont's Act 138 defines a direct relationship narrowly, as a consumer's intentional interaction with the business about its products or services, and the registration must instead give the URL of a page on the broker's website that allows consumers to request deletion if the broker permits it, and explains the specified opt-out practices.",
         "variants": [],
         "sources": [
           {
@@ -896,6 +896,28 @@
             "proposition": "A data broker's annual registration must disclose whether it permits consumer opt-outs, the method for requesting one, the activities it covers, and whether a third-party agent may exercise it.",
             "verbatimQuote": "if the data broker permits a consumer to opt out of the data broker’s collection of brokered personal information, opt out of its databases, or opt out of certain sales of data: (i) the method for requesting an opt-out; (ii) if the opt-out applies to only certain activities or sales, which ones; and (iii) whether the data broker permits a consumer to authorize a third party to perform the opt-out on the consumer’s behalf;",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-vt-db-optout"
+          },
+          {
+            "sourceId": "vt-db-definition-2027",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "9 V.S.A. § 2430(6) (effective Jan. 1, 2027)",
+            "citation": "9 V.S.A. § 2430(6)(B) (as amended by 2025 Acts and Resolves No. 138 (Adj. Sess.), § 1, eff. Jan. 1, 2027).",
+            "url": "https://legislature.vermont.gov/statutes/section/09/062/02430",
+            "proposition": "From January 1, 2027, a direct relationship means a consumer's intentional interaction with a business to access, buy, use, request, or obtain information about its products or services; engagement only to exercise a consumer right or verify identity does not count, and collecting data directly from a consumer is not enough by itself.",
+            "verbatimQuote": "(B) As used in this subdivision (6), “direct relationship” means that a consumer has intentionally interacted with a business for the purpose of accessing, purchasing, using, requesting, or obtaining information about the business’s products or services. A consumer does not have a direct relationship with a business if the purpose of the consumer’s engagement is to exercise a consumer right or for the business to verify the consumer’s identity. A business does not have a direct relationship with a consumer simply because the business collects brokered personal information directly from the consumer; the consumer must intend to interact with the business.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-vt-db-definition-2027"
+          },
+          {
+            "sourceId": "vt-db-optout-2027",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "9 V.S.A. § 2446(a)(4)(I) (effective Jan. 1, 2027)",
+            "citation": "9 V.S.A. § 2446(a)(4)(I) (as amended by 2025 Acts and Resolves No. 138 (Adj. Sess.), § 1, eff. Jan. 1, 2027).",
+            "url": "https://legislature.vermont.gov/statutes/section/09/062/02446",
+            "proposition": "From January 1, 2027, a data broker's registration must give the URL of a page on its website that lets consumers request deletion (if permitted) and explains whether and how they may opt out, which activities an opt-out covers, whether an authorized agent may opt out for them, and what they cannot opt out of.",
+            "verbatimQuote": "(I) the URL of a page on the data broker’s website that: (i) if the data broker permits deletion, allows a consumer to request that a data broker delete the brokered personal information of the consumer; and (ii) informs consumers about the rights of consumers to opt out of the collection of the consumer’s brokered personal information, including: (I) whether the data broker permits a consumer to opt out of its databases, or opt out of certain sales of data; (II) the procedure for requesting an opt-out; (III) if the opt-out applies to only certain activities or sales, which activities or sales it applies to; (IV) whether the data broker permits a consumer to authorize an authorized agent to perform the opt out on the consumer’s behalf; and (V) the data collection, databases, or sales activities from which a consumer may not opt out; and",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-vt-db-optout-2027"
           }
         ]
       },
@@ -912,7 +934,7 @@
         "sectionId": "data-type-and-status-modules-conditional",
         "itemNumber": "7.9",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#register-as-data-broker",
-        "requirementGuidance": "A data broker must register annually with the governing state — in Vermont, with the Secretary of State by January 31, paying the fee and providing the prescribed disclosures. This is a conduct duty that lives outside the policy's four corners; California, Texas, and Oregon impose parallel broker registration, detailed in the per-state notes.",
+        "requirementGuidance": "A data broker must register annually with the governing state. In Vermont, through 2026 it registers with the Secretary of State by January 31, paying a $100 fee and providing the prescribed disclosures. From January 1, 2027, under Act 138, it registers within 30 days after meeting the data-broker definition and then annually by July 1, paying a $900 fee, maintaining a $20,000 bond, and providing expanded disclosures. This is a conduct duty that lives outside the policy's four corners; California, Texas, and Oregon impose parallel broker registration, detailed in the per-state notes.",
         "variants": [],
         "sources": [
           {
@@ -925,6 +947,17 @@
             "proposition": "A data broker must register with the Secretary of State annually by January 31, pay a $100 fee, and disclose its addresses, opt-out practices, and other prescribed information.",
             "verbatimQuote": "Annually, on or before January 31 following a year in which a person meets the definition of data broker as provided in section 2430 of this title, a data broker shall: (1) register with the Secretary of State; (2) pay a registration fee of $100.00; and (3) provide the following information: (A) the name and primary physical, e-mail, and Internet addresses of the data broker;",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-vt-db-registration-2"
+          },
+          {
+            "sourceId": "vt-db-registration-2027",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "9 V.S.A. § 2446(a) (effective Jan. 1, 2027)",
+            "citation": "9 V.S.A. § 2446(a)(1)–(3) (as amended by 2025 Acts and Resolves No. 138 (Adj. Sess.), § 1, eff. Jan. 1, 2027).",
+            "url": "https://legislature.vermont.gov/statutes/section/09/062/02446",
+            "proposition": "From January 1, 2027, a data broker must register within 30 days after meeting the definition and annually by July 1, pay a $900 fee, maintain a $20,000 bond, and provide expanded registration information.",
+            "verbatimQuote": "(a) Registration. A person, not more than 30 days after meeting the definition of a data broker and then once annually thereafter on or before July 1 of each year, shall: (1) register with the Secretary of State as a data broker; (2) pay a registration fee of $900.00; (3) maintain a bond in the amount of $20,000.00 that shall run to the State for any liability arising under this subchapter, provided that the action on the bond is brought within two years after accrual of the cause of action;",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-vt-db-registration-2027"
           }
         ]
       }

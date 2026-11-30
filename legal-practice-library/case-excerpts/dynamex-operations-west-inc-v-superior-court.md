@@ -5,7 +5,7 @@ description: 'Dynamex Operations West, Inc. v. Superior Court. — quoted in 1 d
 citation: 'Dynamex Operations West, Inc. v. Superior Court.'
 resource: >-
   https://www.courtlistener.com/opinion/4493839/dynamex-operations-w-inc-v-superior-court-of-l-a-cnty
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

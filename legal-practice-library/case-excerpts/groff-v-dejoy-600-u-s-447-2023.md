@@ -4,7 +4,7 @@ title: 'Groff v. DeJoy, 600 U.S. 447 (2023)'
 description: 'Groff v. DeJoy, 600 U.S. 447 (2023). — quoted in 2 document(s).'
 citation: 'Groff v. DeJoy, 600 U.S. 447 (2023).'
 resource: 'https://www.supremecourt.gov/opinions/22pdf/22-174_k536.pdf'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

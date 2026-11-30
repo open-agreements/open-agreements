@@ -9,7 +9,7 @@ citation: >-
   Florida law).
 resource: >-
   https://www.courtlistener.com/opinion/717644/j-michael-teets-plaintiffcross-appellant-v-chromalloy-gas-turbine/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/florida'

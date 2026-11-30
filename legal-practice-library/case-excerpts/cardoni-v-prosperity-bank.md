@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Cardoni v. Prosperity Bank, 805 F.3d 573 (5th Cir. 2015).'
 resource: 'https://www.courtlistener.com/opinion/3150844/chris-cardoni-v-prosperity-bank/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

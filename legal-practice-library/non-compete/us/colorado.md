@@ -7,7 +7,7 @@ description: >-
   secrets, and closing that allowance entirely for covenants restricting the
   practice of medicine, advanced practice registered nursing, or dentistry.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/colorado'
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Colorado
@@ -90,12 +90,14 @@ The cap applies to a minority owner who received the ownership share as equity c
 
 **Short answer.** A Colorado employer may recover training costs through a repayment provision only when the training is distinct from normal on-the-job training and meets the attorney general's transferability rules, and only up to reasonable costs that decrease over the two years after the training [^crs-traps].
 
+The attorney general's rule, 4 CCR 904-4, took effect on April 30, 2026. It treats training as transferable only when the employee takes it voluntarily and it directly results in a listed educational degree or certification, a license, or a training or credential recognized by an industry or trade association, a union, or another organization representing employers or workers in the occupation [^ag-rule-904-4-transferability].
+
 If the employer overreaches, the attorney general can recover three times the amount of any recovery or attempted recovery on an unlawful training-repayment provision [^crs-traps-treble].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> A training-repayment provision reaches only the reasonable cost of training that is distinct from normal on-the-job training and that satisfies the attorney general's transferability rules, with the recoverable amount decreasing over the two years after the training; ordinary onboarding, routine skills training, and a flat amount untethered from documented cost fall outside the carve-out [^crs-traps]. The exposure for overreaching runs to the attorney general, who may recover three times the amount of any recovery or attempted recovery made in violation of the carve-out [^crs-traps-treble].
+> A training-repayment provision reaches only the reasonable cost of training that is distinct from normal on-the-job training and that satisfies the attorney general's transferability rule, with the recoverable amount decreasing over the two years after the training; ordinary onboarding, routine skills training, and a flat amount untethered from documented cost fall outside the carve-out [^crs-traps]. A repayment clause that reaches mandatory training, or training that does not directly result in a degree, certification, license, or recognized training or credential that 4 CCR 904-4 lists, falls outside the carve-out [^ag-rule-904-4-transferability]. The exposure for overreaching runs to the attorney general, who may recover three times the amount of any recovery or attempted recovery made in violation of the carve-out [^crs-traps-treble].
 
 ## Are confidentiality and nondisclosure covenants still allowed in Colorado? {#confidentiality-covenants}
 
@@ -166,12 +168,13 @@ The best Colorado authority points toward caution. In *Phoenix Capital, Inc. v. 
 
 ## What are the key recent developments in Colorado non-compete law? {#recent-developments}
 
-**Short answer.** Colorado has tightened its non-compete law in four steps since 2022, moving from a title-based exception regime to objective wage thresholds, then to training-repayment and health-care restrictions [^dev-misdemeanor][^dev-hb22-1317][^dev-hb24-1324][^dev-sb25-083].
+**Short answer.** Since 2022, Colorado has made a violation of § 8-2-113(1.5) a class 2 misdemeanor and added a $5,000-per-worker penalty, treble recovery by the attorney general for unlawful training-repayment attempts, a health-care carve-out from the compensation exceptions, and an attorney general rule defining transferable training [^dev-misdemeanor][^dev-hb22-1317][^dev-hb24-1324][^dev-sb25-083][^dev-ag-rule-904-4].
 
 - **March 1, 2022:** A class 2 misdemeanor took effect for using force, threats, or intimidation to keep a person from a lawful occupation [^dev-misdemeanor].
 - **August 10, 2022:** House Bill 22-1317 replaced the old executive-and-management exception with the highly compensated worker thresholds, added the separate-notice rule, and created the $5,000-per-worker penalty [^dev-hb22-1317].
 - **August 7, 2024:** House Bill 24-1324 tightened training-repayment provisions and authorized the attorney general to recover treble damages for unlawful recovery attempts [^dev-hb24-1324].
 - **August 6, 2025:** Senate Bill 25-083 voided non-competes for health-care providers and capped minority-owner sale-of-business covenants by formula [^dev-sb25-083].
+- **April 30, 2026:** The attorney general's rule 4 CCR 904-4 took effect, defining which training is transferable for the training-repayment exception in § 8-2-113(3)(a) [^dev-ag-rule-904-4].
 
 > [!NOTE]
 > **Practice note.**
@@ -194,7 +197,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Colorado. This article synthesizes Colorado primary law and is not legal advice from a Colorado-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Colorado*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/colorado.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Colorado. This article synthesizes Colorado primary law and is not legal advice from a Colorado-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Colorado*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/colorado.
 
 [^crs-void-rule]: **C.R.S. § 8-2-113** — "Except as provided in subsections (2)(b), (2)(d), and (3) of this section, a covenant not to compete that restricts the right of an individual to receive compensation for performance of labor is void." *C.R.S. § 8-2-113(2)(a).* <https://olls.info/crs/crs2025-title-08.pdf>
 
@@ -239,6 +242,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^sb25083-minority-owner-formula]: **S.B. 25-083 (Limitations on Restrictive Employment Agreements)** — "THE DURATION IN YEARS OF A COVENANT NOT TO COMPETE DESCRIBED IN THIS SUBSECTION (3)(c) MUST NOT EXCEED A NUMBER CALCULATED BY THE TOTAL CONSIDERATION RECEIVED BY THE INDIVIDUAL FROM THE SALE DIVIDED BY THE AVERAGE ANNUALIZED CASH COMPENSATION RECEIVED BY THE INDIVIDUAL FROM THE BUSINESS, INCLUDING INCOME RECEIVED ON ACCOUNT OF THEIR OWNERSHIP INTEREST DURING THE PRECEDING TWO YEARS OR DURING THE PERIOD OF TIME THAT THE INDIVIDUAL WAS AFFILIATED WITH THE BUSINESS, WHICHEVER PERIOD OF TIME IS SHORTER." *S.B. 25-083, 75th Gen. Assemb., Reg. Sess. (Colo. 2025) (amending C.R.S. § 8-2-113(3)(c)).* <https://leg.colorado.gov/bills/sb25-083>
 
 [^crs-traps]: **C.R.S. § 8-2-113** — "A provision providing for an employer's recovery of the expense of educating and training a worker where the training is distinct from normal, on-the-job training and satisfies any other requirements established by the attorney general, by rule, regarding the transferability of the training or credentialing that is available to the employee as a result of the training. The employer's recovery is limited to the reasonable costs of the training and decreases over the course of the two years subsequent to the training" *C.R.S. § 8-2-113(3)(a).* <https://olls.info/crs/crs2025-title-08.pdf>
+
+[^ag-rule-904-4-transferability]: **4 CCR 904-4, Transferability of Training and Credentials Subject to Training Repayment Agreement Provisions** — "A training or credential is transferable for the purposes of C.R.S. Section 8-2-113(3)(a) when it is engaged in voluntarily by the employee and directly results in either (a) (b) (c) an educational degree or certification from i. a private college or university authorized to operate in Colorado under C.R.S. Section 23-2-103.3; ii. a private occupational school with a certificate of approval under C.R.S. Section 23-64-115(1); iii. a community or technical college identified in C.R.S. Section 23-60-205; or iv. a public institute of higher education as defined in C.R.S. Section 23-4.5102(7); or a license i. as defined in C.R.S. Section 12-20-102(9); ii. a commercial driver’s license as defined in C.R.S. Section 42-2-402(1); iii. any license defined in Colorado law; iv. a comparable license or credential defined in the law of any other state, territory, district, or federally recognized Indian Tribe; or v. a certificate or license granted by a federal government agency; or a training or credential that is recognized by an industry or trade association, a union, or other organization representing employers or workers within the profession or occupation to which the training or credential is related. 1 CODE OF COLORADO REGULATIONS Attorney General-Consumer Protection Section 4 CCR 904-4 Editor’s Notes History New rule eff. 04/30/2026." *4 CCR 904-4 (new rule eff. Apr. 30, 2026).* <https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12507&fileName=4%20CCR%20904-4>
 
 [^crs-traps-treble]: **C.R.S. § 8-2-113** — "The attorney general may recover three times the amount of any recovery or attempted recovery by an employer in violation of subsection (3)(a) of this section." *C.R.S. § 8-2-113(8)(b).* <https://olls.info/crs/crs2025-title-08.pdf>
 
@@ -287,6 +292,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dev-hb24-1324]: **C.R.S. § 8-2-113** — "The attorney general may recover three times the amount of any recovery or attempted recovery by an employer in violation of subsection (3)(a) of this section." *C.R.S. § 8-2-113(8)(b).* <https://olls.info/crs/crs2025-title-08.pdf>
 
 [^dev-sb25-083]: **S.B. 25-083 (Limitations on Restrictive Employment Agreements)** — "EXCEPT FOR A COVENANT NOT TO COMPETE THAT RESTRICTS THE PRACTICE OF MEDICINE, THE PRACTICE OF ADVANCED PRACTICE REGISTERED NURSING, OR THE PRACTICE OF DENTISTRY IN THIS STATE, this subsection (2) does not apply to a covenant not to compete" *S.B. 25-083, 75th Gen. Assemb., Reg. Sess. (Colo. 2025) (amending C.R.S. § 8-2-113(2)(b)).* <https://leg.colorado.gov/bills/sb25-083>
+
+[^dev-ag-rule-904-4]: **4 CCR 904-4, Transferability of Training and Credentials Subject to Training Repayment Agreement Provisions** — "A training or credential is transferable for the purposes of C.R.S. Section 8-2-113(3)(a) when it is engaged in voluntarily by the employee and directly results in either (a) (b) (c) an educational degree or certification from i. a private college or university authorized to operate in Colorado under C.R.S. Section 23-2-103.3; ii. a private occupational school with a certificate of approval under C.R.S. Section 23-64-115(1); iii. a community or technical college identified in C.R.S. Section 23-60-205; or iv. a public institute of higher education as defined in C.R.S. Section 23-4.5102(7); or a license i. as defined in C.R.S. Section 12-20-102(9); ii. a commercial driver’s license as defined in C.R.S. Section 42-2-402(1); iii. any license defined in Colorado law; iv. a comparable license or credential defined in the law of any other state, territory, district, or federally recognized Indian Tribe; or v. a certificate or license granted by a federal government agency; or a training or credential that is recognized by an industry or trade association, a union, or other organization representing employers or workers within the profession or occupation to which the training or credential is related. 1 CODE OF COLORADO REGULATIONS Attorney General-Consumer Protection Section 4 CCR 904-4 Editor’s Notes History New rule eff. 04/30/2026." *4 CCR 904-4 (new rule eff. Apr. 30, 2026).* <https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12507&fileName=4%20CCR%20904-4>
 
 [^ebg-recent-thresholds]: **Raising the Cost of Noncompetes: 2026 State Noncompete Salary Threshold Changes** — "Effective January 1, 2026, the threshold amount for highly compensated workers is $130,014." *Epstein Becker Green, Raising the Cost of Noncompetes: 2026 State Noncompete Salary Threshold Changes (Dec. 10, 2025).* <https://www.tradesecretsandemployeemobility.com/raising-the-cost-of-noncompetes-2026-state-noncompete-salary-threshold-changes>
 

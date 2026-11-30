@@ -7,7 +7,7 @@ description: >-
 citation: 'Rullex Co., LLC v. Tel-Stream, Inc., 232 A.3d 620 (Pa. 2020).'
 resource: >-
   https://www.courtlistener.com/opinion/4761300/rullex-co-llc-aplt-v-tel-stream-inc/
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'

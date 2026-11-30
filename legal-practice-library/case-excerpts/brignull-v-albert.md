@@ -4,7 +4,7 @@ title: Brignull v. Albert
 description: 'Brignull v. Albert, 666 A.2d 82 (Me. 1995). — quoted in 3 document(s).'
 citation: 'Brignull v. Albert, 666 A.2d 82 (Me. 1995).'
 resource: 'https://www.courtlistener.com/opinion/2381411/brignull-v-albert/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maine'

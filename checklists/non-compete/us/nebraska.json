@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Nebraska",
       "coverage": "Nebraska (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -340,7 +340,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.5",
         "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#define-covered-customers",
-        "requirementGuidance": "This is the load-bearing definition on the page. Bound the class to clients and accounts the worker actually did business with and personally contacted, over a stated look-back window — and keep prospective customers out, because a federal court applying Nebraska law rejected a non-solicit that reached the company's actual or prospective relationships as greatly exceeding the permissible scope.",
+        "requirementGuidance": "This is the load-bearing definition on the page. A defensible class is limited to clients and accounts the worker actually did business with and personally contacted, over a stated look-back window, and leaves prospective customers out. A federal court applying Nebraska law, in a preliminary decision whose temporary restraining order was later vacated following settlement, found that a non-solicit reaching the company's actual or prospective relationships likely greatly exceeded the permissible scope.",
         "variants": [],
         "sources": [
           {
@@ -361,12 +361,24 @@
             "authorityType": "case-law",
             "tier": "primary-source-backed",
             "title": "Sisk v. Scripps Media, Inc.",
-            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024).",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).",
             "url": "https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086",
-            "proposition": "Sisk rejected a non-solicit reaching the company's actual or prospective customer relationships as exceeding the permissible Nebraska customer scope — why prospective customers stay out of the definition.",
-            "verbatimQuote": "This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law.",
+            "proposition": "In a preliminary decision whose temporary restraining order was later vacated following settlement, Sisk found that a non-solicit reaching the company's actual or prospective customer relationships likely exceeded the permissible Nebraska customer scope — why prospective customers stay out of the definition.",
+            "verbatimQuote": "Instead, it not only restricts Sisk from soliciting customers with whom he had personal contact but with whom Scripps “had an actual or prospective relationship”. This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law.",
             "date": "2024-03-18",
             "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-prospective-def"
+          },
+          {
+            "sourceId": "ne-sisk-dismissal-def",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Sisk v. Scripps Media, Inc. (order of dismissal)",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of dismissal).",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf",
+            "proposition": "The July 29, 2024 order of dismissal in Sisk records the parties' settlement and the order vacating the March 18, 2024 restraining order, and dismisses the action with prejudice.",
+            "verbatimQuote": "Upon consideration of Plaintiff’s Motion for Voluntary Dismissal with Prejudice (Filing No. 33), the settlement agreement with Defendant (Filing No. 32-1), and the Order vacating the temporary restraining order entered on March 18, 2024, it is ordered that the action be dismissed with prejudice and each party to pay their own attorneys’ fees and costs.",
+            "date": "2024-07-29",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-dismissal-def"
           }
         ]
       },
@@ -419,20 +431,57 @@
         "sectionId": "definitions",
         "itemNumber": "2.8",
         "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#define-competitive-business",
-        "requirementGuidance": "Describe the competing activity concretely. Broad definitions of competitive work — substantially similar products or services, anything the employer might someday offer — helped sink a modern media covenant as unreasonable and unenforceable under Nebraska law, and breadth added here cannot be trimmed by a court later.",
+        "requirementGuidance": "Describe the competing activity concretely. Broad definitions of competitive work, such as any business offering substantially similar products or services, led a federal court, in a preliminary decision whose temporary restraining order was later vacated following settlement, to find a modern media covenant likely unreasonable and unenforceable under Nebraska law. Breadth added here cannot be trimmed by a court later.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "ne-sisk-competitive-definition-def",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Sisk v. Scripps Media, Inc.",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).",
+            "url": "https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086",
+            "proposition": "In a preliminary decision whose temporary restraining order was later vacated following settlement, Sisk described a media non-compete that barred work for any entity offering substantially similar products or services, reaching substitutable businesses such as streaming television and social media.",
+            "verbatimQuote": "It prohibits Sisk from accepting employment with any entity that “offers or produces products or services that are substantially similar to those being produced or provided by” Scripps, including “radio, newspaper, directory, or pure play digital businesses.” The covenant’s exclusion from businesses that are substitutable for Scripps’s products and services would include streaming television, Facebook, social media, and whatever alternate means available to access news and/or entertainment.",
+            "date": "2024-03-18",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-competitive-definition-def"
+          },
           {
             "sourceId": "ne-sisk-modern-def",
             "authorityType": "case-law",
             "tier": "primary-source-backed",
             "title": "Sisk v. Scripps Media, Inc.",
-            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024).",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).",
             "url": "https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086",
-            "proposition": "Sisk found both covenants in a modern media agreement unreasonable and unenforceable under Nebraska law — the warning for sweeping competitive-business definitions.",
+            "proposition": "In a preliminary decision whose temporary restraining order was later vacated following settlement, Sisk found both covenants in a modern media agreement likely unreasonable and unenforceable under Nebraska law — an illustration of the risk in sweeping competitive-business definitions.",
             "verbatimQuote": "Because both covenants at issue are unreasonable and unenforceable under Nebraska law, Sisk has demonstrated a fair chance of prevailing on the merits of his underlying action.",
             "date": "2024-03-18",
             "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-modern-def"
+          },
+          {
+            "sourceId": "ne-sisk-dismissal-def",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Sisk v. Scripps Media, Inc. (order of dismissal)",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of dismissal).",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf",
+            "proposition": "The July 29, 2024 order of dismissal in Sisk records the parties' settlement and the order vacating the March 18, 2024 restraining order, and dismisses the action with prejudice.",
+            "verbatimQuote": "Upon consideration of Plaintiff’s Motion for Voluntary Dismissal with Prejudice (Filing No. 33), the settlement agreement with Defendant (Filing No. 32-1), and the Order vacating the temporary restraining order entered on March 18, 2024, it is ordered that the action be dismissed with prejudice and each party to pay their own attorneys’ fees and costs.",
+            "date": "2024-07-29",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-dismissal-def"
+          },
+          {
+            "sourceId": "ne-waadah-no-reform-def",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Unlimited Opportunity, Inc. v. Waadah",
+            "citation": "Unlimited Opportunity, Inc. v. Waadah, 290 Neb. 629, 630, 861 N.W.2d 437 (2015).",
+            "url": "https://www.courtlistener.com/opinion/2792825/unlimited-opportunity-v-waadah/",
+            "deepLink": "https://www.courtlistener.com/opinion/2792825/unlimited-opportunity-v-waadah/#:~:text=It%20is%20not%20the%20function,order%20to%20make%20it%20enforceable.",
+            "proposition": "Waadah states Nebraska's refusal to reform a covenant not to compete — why narrowing must happen at drafting.",
+            "verbatimQuote": "It is not the function of the courts to reform a covenant not to compete in order to make it enforceable.",
+            "date": "2015-04-10",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-waadah-no-reform-def"
           }
         ]
       },
@@ -850,20 +899,44 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "7.5",
         "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#narrow-non-compete-by-specified-competitors-when-provided",
-        "requirementGuidance": "When the employer can name its real competitors, bind those names instead of leaning on an open-ended definition. Broad competitive-work language helped sink a modern Nebraska covenant, and narrowing done at the drafting table is the only narrowing this covenant will ever get — it is not the function of the courts here to reform a covenant to make it enforceable.",
+        "requirementGuidance": "When the employer can name its real competitors, a list of those names can replace an open-ended definition. Broad competitive-work language, reaching any entity offering substantially similar products or services, led a federal court, in a preliminary decision whose temporary restraining order was later vacated following settlement, to find a modern Nebraska covenant likely unenforceable. Narrowing done at the drafting table is the only narrowing this covenant will ever get: it is not the function of the courts here to reform a covenant to make it enforceable.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "ne-sisk-competitive-definition-cov",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Sisk v. Scripps Media, Inc.",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).",
+            "url": "https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086",
+            "proposition": "In a preliminary decision whose temporary restraining order was later vacated following settlement, Sisk described a media non-compete that barred work for any entity offering substantially similar products or services, reaching substitutable businesses such as streaming television and social media.",
+            "verbatimQuote": "It prohibits Sisk from accepting employment with any entity that “offers or produces products or services that are substantially similar to those being produced or provided by” Scripps, including “radio, newspaper, directory, or pure play digital businesses.” The covenant’s exclusion from businesses that are substitutable for Scripps’s products and services would include streaming television, Facebook, social media, and whatever alternate means available to access news and/or entertainment.",
+            "date": "2024-03-18",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-competitive-definition-cov"
+          },
           {
             "sourceId": "ne-sisk-modern-cov",
             "authorityType": "case-law",
             "tier": "primary-source-backed",
             "title": "Sisk v. Scripps Media, Inc.",
-            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024).",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).",
             "url": "https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086",
-            "proposition": "Sisk found both covenants in a modern media agreement unreasonable and unenforceable under Nebraska law — the warning against open-ended competitive definitions.",
+            "proposition": "In a preliminary decision whose temporary restraining order was later vacated following settlement, Sisk found both covenants in a modern media agreement likely unreasonable and unenforceable under Nebraska law — an illustration of the risk in open-ended competitive definitions.",
             "verbatimQuote": "Because both covenants at issue are unreasonable and unenforceable under Nebraska law, Sisk has demonstrated a fair chance of prevailing on the merits of his underlying action.",
             "date": "2024-03-18",
             "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-modern-cov"
+          },
+          {
+            "sourceId": "ne-sisk-dismissal-cov",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Sisk v. Scripps Media, Inc. (order of dismissal)",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of dismissal).",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf",
+            "proposition": "The July 29, 2024 order of dismissal in Sisk records the parties' settlement and the order vacating the March 18, 2024 restraining order, and dismisses the action with prejudice.",
+            "verbatimQuote": "Upon consideration of Plaintiff’s Motion for Voluntary Dismissal with Prejudice (Filing No. 33), the settlement agreement with Defendant (Filing No. 32-1), and the Order vacating the temporary restraining order entered on March 18, 2024, it is ordered that the action be dismissed with prejudice and each party to pay their own attorneys’ fees and costs.",
+            "date": "2024-07-29",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-dismissal-cov"
           },
           {
             "sourceId": "ne-waadah-no-reform-cov",
@@ -1234,7 +1307,7 @@
         "sectionId": "nebraska-statutory-gates",
         "itemNumber": "19.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#satisfy-the-three-part-reasonableness-test",
-        "requirementGuidance": "Run every restraint through Nebraska's three requirements: not injurious to the public, no greater than reasonably necessary to protect a legitimate employer interest, and not unduly harsh and oppressive on the employee. The legitimate interest is protection against unfair competition — goodwill, confidential information, trade secrets — never the suppression of ordinary competition from a worker who simply got better at the job, and the statutory background declares restraints of trade unlawful as the baseline every covenant must overcome. Score each covenant on each requirement, in writing, before relying on any of them.",
+        "requirementGuidance": "Run every restraint through Nebraska's three requirements: not injurious to the public, no greater than reasonably necessary to protect a legitimate employer interest, and not unduly harsh and oppressive on the employee. The legitimate interest is protection against unfair competition — goodwill, confidential information, trade secrets — never the suppression of ordinary competition from a worker who simply got better at the job, and the statutory background declares restraints of trade unlawful as the baseline every covenant must overcome. Score each covenant on each requirement, in writing, before relying on any of them. One sector rule sits outside the test: beginning July 1, 2027, a health care staffing agency, including a shift-marketplace platform, may not include in a contract with a worker or a health care entity a noncompete clause restricting in any manner a worker's employment opportunities, and a clause that violates the ban is void.",
         "variants": [],
         "sources": [
           {
@@ -1260,6 +1333,54 @@
             "proposition": "Section 59-1603 supplies Nebraska's civil statutory baseline against contracts in restraint of trade — the background every covenant must overcome.",
             "verbatimQuote": "Any contract, combination, in the form of trust or otherwise, or conspiracy in restraint of trade or commerce shall be unlawful.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-restraint-civil-gate"
+          },
+          {
+            "sourceId": "ne-lb921-staffing-ban-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "LB921 (2026), Health Care Staffing Agency Registration Act",
+            "citation": "LB921, 109th Leg., 2d Sess. § 11(1) (Neb. 2026).",
+            "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB921.pdf",
+            "proposition": "LB921 § 11(1)(a) bars a health care staffing agency from including in any contract with a worker or a health care entity a noncompete clause restricting the worker's employment opportunities; § 11(1)(b) also limits fees owed when the health care entity later hires the worker permanently.",
+            "verbatimQuote": "A health care staffing agency shall not: (a) Include in any contract with a worker or a health care entity a noncompete clause restricting in any manner the employment opportunities of a worker; or (b) In any contract with a worker or a health care entity, require payment of liquidated damages, employment fees, or other compensation if the worker is subsequently hired as a permanent employee of the health care entity, except that this subdivision (b) shall not apply to (i) payments made solely by a health care entity pursuant to a contract with a health care staffing agency which provides that the payment amount will be reduced pro rata for each hour of service the worker performs for the entity while on the payroll of such agency and that such amount will be reduced to zero upon completion of no more than seven hundred twenty hours of service for the entity or (ii) payments made by a foreign worker whom the staffing agency assisted in obtaining authorization to work in the United States and the worker was assigned to a single health care entity for an initial term of not less than twenty-four months.",
+            "date": "2026-04-14",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-lb921-staffing-ban-gate"
+          },
+          {
+            "sourceId": "ne-lb921-platform-definition-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "LB921 (2026), Health Care Staffing Agency Registration Act",
+            "citation": "LB921, 109th Leg., 2d Sess. § 8(7)–(8) (Neb. 2026).",
+            "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB921.pdf",
+            "proposition": "LB921 § 8(7)–(8) includes a health care technology platform in the definition of health care staffing agency and defines a health care technology platform as a business that operates an internet or software-application marketplace through which workers choose when to bid on or select open shifts posted by health care entities and through which those entities set rates with the platform.",
+            "verbatimQuote": "Health care staffing agency includes a health care technology platform; (8) Health care technology platform means an individual, a trust, a partnership, a corporation, a limited liability partnership, a limited liability company, or any other business entity that developed and operates, offers, or maintains a system or technology that provides a marketplace, by means of the Internet or a software application, which allows (a) a worker, in the sole discretion of such worker, to choose when and how often to utilize the platform to bid on or select an open shift posted by a health care entity and (b) a health care entity to set rates with the platform that can only be changed by a contractual amendment between the parties",
+            "date": "2026-04-14",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-lb921-platform-definition-gate"
+          },
+          {
+            "sourceId": "ne-lb921-clause-void-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "LB921 (2026), Health Care Staffing Agency Registration Act",
+            "citation": "LB921, 109th Leg., 2d Sess. § 11(2) (Neb. 2026).",
+            "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB921.pdf",
+            "proposition": "LB921 § 11(2) makes void any contract clause that violates the staffing-agency non-compete ban.",
+            "verbatimQuote": "Any clause of a contract that violates this section is void.",
+            "date": "2026-04-14",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-lb921-clause-void-gate"
+          },
+          {
+            "sourceId": "ne-lb921-operative-date-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "LB921 (2026), Health Care Staffing Agency Registration Act",
+            "citation": "LB921, 109th Leg., 2d Sess. § 25 (Neb. 2026).",
+            "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB921.pdf",
+            "proposition": "LB921 § 25 makes the Health Care Staffing Agency Registration Act, sections 7 to 15, operative on July 1, 2027.",
+            "verbatimQuote": "Sections 7, 8, 9, 10, 11, 12, 13, 14, and 15 of this act become operative on July 1, 2027.",
+            "date": "2026-04-14",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-lb921-operative-date-gate"
           }
         ]
       },
@@ -1272,7 +1393,7 @@
         "sectionId": "nebraska-statutory-gates",
         "itemNumber": "19.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#limit-customer-restrictions-to-personally-served-customers",
-        "requirementGuidance": "The central Nebraska gate: a goodwill covenant may be valid only if it restricts the worker from working for or soliciting the clients and accounts the worker actually did business with and personally contacted. Reaching accounts the worker never handled or even knew, or prospective customers the company merely hoped to win, took covenants down in the controlling case and in a 2024 federal application alike. The personally-served limit is a floor, not a safe harbor — the covenant still has to clear all three reasonableness requirements — and because no court here trims an overbroad class, one customer category too many risks voiding the covenant in full.",
+        "requirementGuidance": "The central Nebraska gate: a goodwill covenant may be valid only if it restricts the worker from working for or soliciting the clients and accounts the worker actually did business with and personally contacted. Reaching accounts the worker never handled or even knew took a covenant down in the controlling case, and a 2024 federal court found a covenant reaching customers with whom the company had an actual or prospective relationship likely unenforceable, in a preliminary decision whose temporary restraining order was later vacated following settlement. The personally-served limit is a floor, not a safe harbor — the covenant still has to clear all three reasonableness requirements — and because no court here trims an overbroad class, one customer category too many risks voiding the covenant in full.",
         "variants": [],
         "sources": [
           {
@@ -1293,12 +1414,24 @@
             "authorityType": "case-law",
             "tier": "primary-source-backed",
             "title": "Sisk v. Scripps Media, Inc.",
-            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024).",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).",
             "url": "https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086",
-            "proposition": "Sisk rejected a non-solicit reaching the company's actual or prospective customers as greatly exceeding the permissible Nebraska customer scope.",
-            "verbatimQuote": "This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law.",
+            "proposition": "In a preliminary decision whose temporary restraining order was later vacated following settlement, Sisk found that a non-solicit reaching the company's actual or prospective customers likely greatly exceeded the permissible Nebraska customer scope.",
+            "verbatimQuote": "Instead, it not only restricts Sisk from soliciting customers with whom he had personal contact but with whom Scripps “had an actual or prospective relationship”. This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law.",
             "date": "2024-03-18",
             "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-prospective-gate"
+          },
+          {
+            "sourceId": "ne-sisk-dismissal-gate",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Sisk v. Scripps Media, Inc. (order of dismissal)",
+            "citation": "Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of dismissal).",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf",
+            "proposition": "The July 29, 2024 order of dismissal in Sisk records the parties' settlement and the order vacating the March 18, 2024 restraining order, and dismisses the action with prejudice.",
+            "verbatimQuote": "Upon consideration of Plaintiff’s Motion for Voluntary Dismissal with Prejudice (Filing No. 33), the settlement agreement with Defendant (Filing No. 32-1), and the Order vacating the temporary restraining order entered on March 18, 2024, it is ordered that the action be dismissed with prejudice and each party to pay their own attorneys’ fees and costs.",
+            "date": "2024-07-29",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/nebraska#src-ne-sisk-dismissal-gate"
           }
         ]
       },

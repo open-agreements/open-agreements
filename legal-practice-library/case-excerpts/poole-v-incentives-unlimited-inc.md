@@ -7,7 +7,7 @@ description: >-
 citation: 'Poole v. Incentives Unlimited, Inc., 345 S.C. 378, 548 S.E.2d 207 (2001).'
 resource: >-
   https://www.courtlistener.com/opinion/1328953/poole-v-incentives-unlimited-inc/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'

@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Colorado",
       "coverage": "Colorado (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -1375,7 +1375,7 @@
         "sectionId": "colorado-statutory-gates",
         "itemNumber": "19.6",
         "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#limit-training-repayment-to-distinct-training-actual-costs",
-        "requirementGuidance": "Audit any repayment provision against all three statutory limits: the training must be distinct from normal on-the-job training, the recoverable amount is capped at reasonable actual costs and must decline over the two years after the training, and the provision must satisfy the attorney general's transferability rules. Flat repayment amounts and ordinary-onboarding clawbacks fail the carve-out — and an unlawful recovery attempt exposes the employer to treble recovery by the attorney general.",
+        "requirementGuidance": "A repayment provision must meet all three statutory limits: the training must be distinct from normal on-the-job training, the recoverable amount is capped at reasonable actual costs and must decline over the two years after the training, and the provision must satisfy the attorney general's transferability rule. Under 4 CCR 904-4 (effective April 30, 2026), that means the employee took the training voluntarily and it directly results in a listed degree or certification, a license, or a training or credential recognized by an industry or trade association, a union, or a similar organization. Flat repayment amounts and ordinary-onboarding clawbacks fail the carve-out — and an unlawful recovery attempt exposes the employer to treble recovery by the attorney general.",
         "variants": [],
         "sources": [
           {
@@ -1389,6 +1389,18 @@
             "verbatimQuote": "A provision providing for an employer's recovery of the expense of educating and training a worker where the training is distinct from normal, on-the-job training and satisfies any other requirements established by the attorney general, by rule, regarding the transferability of the training or credentialing that is available to the employee as a result of the training. The employer's recovery is limited to the reasonable costs of the training and decreases over the course of the two years subsequent to the training",
             "date": "2025-09-16",
             "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#src-crs-trap-limits"
+          },
+          {
+            "sourceId": "ag-rule-904-4-transferability",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "4 CCR 904-4, Transferability of Training and Credentials Subject to Training Repayment Agreement Provisions",
+            "citation": "4 CCR 904-4 (new rule eff. Apr. 30, 2026).",
+            "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12507&fileName=4%20CCR%20904-4",
+            "proposition": "The attorney general's rule 4 CCR 904-4, effective April 30, 2026, treats training as transferable under C.R.S. § 8-2-113(3)(a) only when the employee takes it voluntarily and it directly results in a listed degree or certification, a license, or a training or credential recognized by an industry or trade association, a union, or a similar organization.",
+            "verbatimQuote": "A training or credential is transferable for the purposes of C.R.S. Section 8-2-113(3)(a) when it is engaged in voluntarily by the employee and directly results in either (a) (b) (c) an educational degree or certification from i. a private college or university authorized to operate in Colorado under C.R.S. Section 23-2-103.3; ii. a private occupational school with a certificate of approval under C.R.S. Section 23-64-115(1); iii. a community or technical college identified in C.R.S. Section 23-60-205; or iv. a public institute of higher education as defined in C.R.S. Section 23-4.5102(7); or a license i. as defined in C.R.S. Section 12-20-102(9); ii. a commercial driver’s license as defined in C.R.S. Section 42-2-402(1); iii. any license defined in Colorado law; iv. a comparable license or credential defined in the law of any other state, territory, district, or federally recognized Indian Tribe; or v. a certificate or license granted by a federal government agency; or a training or credential that is recognized by an industry or trade association, a union, or other organization representing employers or workers within the profession or occupation to which the training or credential is related. 1 CODE OF COLORADO REGULATIONS Attorney General-Consumer Protection Section 4 CCR 904-4 Editor’s Notes History New rule eff. 04/30/2026.",
+            "date": "2026-04-30",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#src-ag-rule-904-4-transferability"
           },
           {
             "sourceId": "crs-trap-treble",

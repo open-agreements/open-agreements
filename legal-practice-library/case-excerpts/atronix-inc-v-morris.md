@@ -4,7 +4,7 @@ title: 'Atronix, Inc. v. Morris'
 description: 'Atronix, Inc. v. Morris, 197 A.3d 79 (N.H. 2018). — quoted in 2 document(s).'
 citation: 'Atronix, Inc. v. Morris, 197 A.3d 79 (N.H. 2018).'
 resource: 'https://www.courtlistener.com/opinion/4546183/atronix-inc-v-kenneth-morris-a/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'

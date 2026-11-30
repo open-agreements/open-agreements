@@ -5,7 +5,7 @@ description: 'Runzheimer Int''l, Ltd. v. Friedlen, 2015 WI 45. — quoted in 2 d
 citation: 'Runzheimer Int''l, Ltd. v. Friedlen, 2015 WI 45.'
 resource: >-
   https://www.courtlistener.com/opinion/2797640/runzheimer-international-ltd-v-david-friedlen/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

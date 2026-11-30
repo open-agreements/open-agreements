@@ -4,7 +4,7 @@ title: 'In re AutoNation, Inc.'
 description: 'In re AutoNation, Inc., 228 S.W.3d 663 (Tex. 2007). — quoted in 2 document(s).'
 citation: 'In re AutoNation, Inc., 228 S.W.3d 663 (Tex. 2007).'
 resource: 'https://www.courtlistener.com/opinion/894883/in-re-autonation-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/texas'

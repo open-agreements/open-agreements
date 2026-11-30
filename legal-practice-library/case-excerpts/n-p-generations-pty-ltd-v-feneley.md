@@ -8,7 +8,7 @@ citation: >-
   N P Generations Pty Ltd v Feneley [2001] SASC 185 (Debelle J, Williams and
   Wicks JJ agreeing).
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/sa/SASC/2001/185.html'
-timestamp: '2026-06-10'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au/south-australia'

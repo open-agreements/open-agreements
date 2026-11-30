@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Mungas v. Great Falls Clinic, LLP, 2009 MT 426, 354 Mont. 50, 221 P.3d 1230.'
 resource: 'https://www.courtlistener.com/opinion/888694/mungas-v-great-falls-clinic-llp/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/montana'

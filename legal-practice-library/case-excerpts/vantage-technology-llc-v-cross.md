@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Vantage Technology, LLC v. Cross, 17 S.W.3d 637, 647 (Tenn. Ct. App. 1999).'
 resource: 'https://www.courtlistener.com/opinion/1561156/vantage-technology-llc-v-cross/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/tennessee'

@@ -6,7 +6,7 @@ description: >-
   in 1 document(s).
 citation: 'Smith v Nomad Modular Building Pty Ltd [2007] WASCA 169 (Pullin JA).'
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/wa/WASCA/2007/169.html'
-timestamp: '2026-06-10'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

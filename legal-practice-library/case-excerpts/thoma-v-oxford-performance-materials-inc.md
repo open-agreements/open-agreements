@@ -7,7 +7,7 @@ description: >-
 citation: 'Thoma v. Oxford Performance Materials, Inc., 153 Conn. App. 50 (2014).'
 resource: >-
   https://www.courtlistener.com/opinion/2733143/thoma-v-oxford-performance-materials-inc/
-timestamp: '2026-10-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'

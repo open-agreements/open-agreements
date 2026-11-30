@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Helms Boys, Inc. v. Brady, 171 W. Va. 66, 297 S.E.2d 840 (1982).'
 resource: 'https://www.courtlistener.com/opinion/1356394/helms-boys-inc-v-brady/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/west-virginia'

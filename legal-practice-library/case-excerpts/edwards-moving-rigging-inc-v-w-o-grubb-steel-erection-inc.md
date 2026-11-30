@@ -8,7 +8,7 @@ citation: >-
   Edwards Moving & Rigging, Inc. v. W.O. Grubb Steel Erection, Inc., No.
   3:12CV146-HEH (E.D. Va. Apr. 23, 2012).
 resource: 'https://www.casemine.com/judgement/us/5914ae80add7b04934747bf6'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kentucky'

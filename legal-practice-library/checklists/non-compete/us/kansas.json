@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Kansas",
       "coverage": "Kansas (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -340,9 +340,21 @@
         "sectionId": "definitions",
         "itemNumber": "2.6",
         "anchor": "https://openagreements.org/checklists/non-compete/us/kansas#define-covered-employees",
-        "requirementGuidance": "Keep the no-poach class to colleagues the departing employee actually worked with or supervised during a stated look-back window. The Kansas safe harbors documented in the practice note run to customer solicitation and owner covenants, so a coworker no-recruit clause should be built to stand on ordinary reasonableness: modest scope, defined class, fixed term.",
+        "requirementGuidance": "Keep the no-poach class to colleagues the departing employee actually worked with or supervised during a stated look-back window. Kansas conclusively presumes an employee no-recruit covenant enforceable if it lasts no more than two years after employment or seeks to protect confidential information or customer or supplier relationships, so either a two-year cap or a covenant that seeks to protect one of those interests places the clause inside that safe harbor.",
         "variants": [],
-        "sources": []
+        "sources": [
+          {
+            "sourceId": "ksa-employee-no-recruit-defs",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "K.S.A. 50-163",
+            "citation": "K.S.A. 50-163(c)(4).",
+            "url": "https://ksrevisor.gov/statutes/chapters/ch50/050_001_0063.html",
+            "proposition": "K.S.A. 50-163(c)(4) supports the conclusive presumption for an employee covenant not to solicit or recruit the entity's employees or owners that protects confidential information or customer or supplier relationships, or that lasts no more than two years after employment.",
+            "verbatimQuote": "A covenant in writing in which an employee of a business entity agrees to not solicit, recruit, induce, persuade, encourage, direct or otherwise interfere with, directly or indirectly, one or more employees or owners of a business entity for the purpose of interfering with the employment or ownership relationship of such employees or owners shall be conclusively presumed to be enforceable and not a restraint of trade if the covenant is between an employer and one or more employees and the covenant: (A) Seeks, on the part of the employer, to protect confidential or trade secret business information or customer or supplier relationships, goodwill or loyalty; or (B) does not continue for more than two years following the employee's employment.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/kansas#src-ksa-employee-no-recruit-defs"
+          }
+        ]
       },
       {
         "requirementId": "define-protected-interests",
@@ -651,9 +663,20 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "7.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/kansas#permit-employee-nonsolicit",
-        "requirementGuidance": "Optional, and judged in Kansas by the general standard: a restraint is reasonable if it is reasonable in view of all the facts and circumstances and does not contravene the public welfare. Keep the clause inside the Covered Employees class and the Restricted Period so it reads as a modest restraint rather than a workforce-wide hiring ban.",
+        "requirementGuidance": "Optional. In Kansas a written employee covenant not to solicit or recruit coworkers or owners is conclusively presumed enforceable if it seeks to protect confidential or trade-secret information or customer or supplier relationships, goodwill or loyalty, or lasts no more than two years after employment. Outside that safe harbor, it is judged by the general standard: a restraint is reasonable if it is reasonable in view of all the facts and circumstances and does not contravene the public welfare. Keep the clause inside the Covered Employees class and the Restricted Period so it reads as a modest restraint rather than a workforce-wide hiring ban.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "ksa-employee-no-recruit-covenants",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "K.S.A. 50-163",
+            "citation": "K.S.A. 50-163(c)(4).",
+            "url": "https://ksrevisor.gov/statutes/chapters/ch50/050_001_0063.html",
+            "proposition": "K.S.A. 50-163(c)(4) supports the conclusive presumption for an employee covenant not to solicit or recruit the entity's employees or owners that protects confidential information or customer or supplier relationships, or that lasts no more than two years after employment.",
+            "verbatimQuote": "A covenant in writing in which an employee of a business entity agrees to not solicit, recruit, induce, persuade, encourage, direct or otherwise interfere with, directly or indirectly, one or more employees or owners of a business entity for the purpose of interfering with the employment or ownership relationship of such employees or owners shall be conclusively presumed to be enforceable and not a restraint of trade if the covenant is between an employer and one or more employees and the covenant: (A) Seeks, on the part of the employer, to protect confidential or trade secret business information or customer or supplier relationships, goodwill or loyalty; or (B) does not continue for more than two years following the employee's employment.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/kansas#src-ksa-employee-no-recruit-covenants"
+          },
           {
             "sourceId": "ksa-restraint-baseline",
             "authorityType": "primary-law",

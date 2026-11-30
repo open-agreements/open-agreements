@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Hawkins Chem., Inc. v. McNea, 321 N.W.2d 918, 920 (N.D. 1982).'
 resource: 'https://www.courtlistener.com/opinion/1586088/hawkins-chemical-inc-v-mcnea/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

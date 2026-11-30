@@ -3,12 +3,17 @@ type: Case Excerpt
 title: 'Sisk v. Scripps Media, Inc.'
 description: >-
   Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18,
-  2024). — quoted in 2 document(s).
+  2024) (memorandum and order on motion for temporary restraining order,
+  granting preliminary injunctive relief), restraining order vacated on
+  settlement, action dismissed with prejudice (D. Neb. July 29, 2024). — quoted
+  in 2 document(s).
 citation: >-
   Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18,
-  2024).
+  2024) (memorandum and order on motion for temporary restraining order,
+  granting preliminary injunctive relief), restraining order vacated on
+  settlement, action dismissed with prejudice (D. Neb. July 29, 2024).
 resource: 'https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086'
-timestamp: '2026-10-15'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/nebraska'
@@ -21,7 +26,7 @@ tags:
 
 # Sisk v. Scripps Media, Inc.
 
-*Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024).*
+*Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).*
 
 Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
@@ -36,11 +41,20 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
 
-### sisk-v-scripps-media-inc-this-provision-greatly-exceeds-the-f4d81553 {#sisk-v-scripps-media-inc-this-provision-greatly-exceeds-the-f4d81553}
+### sisk-v-scripps-media-inc-instead-it-not-only-restricts-sisk-430cdc5c {#sisk-v-scripps-media-inc-instead-it-not-only-restricts-sisk-430cdc5c}
 
-> This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law.
+> Instead, it not only restricts Sisk from soliciting customers with whom he had personal contact but with whom Scripps “had an actual or prospective relationship”. This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law.
 
 - supports: `customer-specific-rule`, `definitions`, `nebraska-statutory-gates`
 - source_cards: `ne-sisk-prospective-def`, `ne-sisk-prospective-gate`, `q3-sisk-prospective-clients`
 - cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
+
+### sisk-v-scripps-media-inc-it-prohibits-sisk-from-accepting-16522eb5 {#sisk-v-scripps-media-inc-it-prohibits-sisk-from-accepting-16522eb5}
+
+> It prohibits Sisk from accepting employment with any entity that “offers or produces products or services that are substantially similar to those being produced or provided by” Scripps, including “radio, newspaper, directory, or pure play digital businesses.” The covenant’s exclusion from businesses that are substitutable for Scripps’s products and services would include streaming television, Facebook, social media, and whatever alternate means available to access news and/or entertainment.
+
+- supports: `definitions`, `restrictive-covenants-each-independently-includable`
+- source_cards: `ne-sisk-competitive-definition-cov`, `ne-sisk-competitive-definition-def`
+- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>

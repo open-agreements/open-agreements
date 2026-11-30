@@ -1,5 +1,8 @@
 # Au Update Log
 
+## 2026-11-28
+* **Update**: content(non-compete/au): federal ban is a $190,100 exposure draft in NT, Tas, Vic, WA, SA and the national guide (382f790)
+
 ## 2026-11-10
 * **Update**: AU non-compete: fair work instruments ban and public-sector exceptions (7f8ffab)
 * **Update**: AU non-compete: cite paras 2.67-2.68 for public-sector rule; disambiguate above-threshold sentence (8d009b6)

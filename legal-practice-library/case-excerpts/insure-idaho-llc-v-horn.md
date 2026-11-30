@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Insure Idaho, LLC v. Horn, No. 49936 (Idaho July 11, 2025).'
 resource: 'https://www.courtlistener.com/opinion/10634458/insure-idaho-v-horn/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

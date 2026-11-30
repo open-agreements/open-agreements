@@ -2,10 +2,10 @@
 jurisdiction: "U.S. Virgin Islands"
 slug: virgin-islands
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/virgin-islands
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virgin-islands · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virgin-islands · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in the U.S. Virgin Islands[^about]
 
@@ -30,7 +30,7 @@ The U.S. Virgin Islands may enforce a reasonable non-compete but has no statute 
 | --- | --- |
 | **Are non-competes enforceable?** | Allowed if reasonable |
 | **Bottom line** | The U.S. Virgin Islands enforces a non-compete only if it is reasonable in duration, area, and scope under a single trial-court decision, and aggressive restraints are hard to enforce in a small-island, non-at-will economy. |
-| **Main law or case** | Common law governs employee non-competes; Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019). 1 V.I.C. § 4. |
+| **Main law or case** | Common law governs employee non-competes; Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019). Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014). |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Silent — no statute or case addresses tolling |
@@ -42,7 +42,7 @@ The U.S. Virgin Islands may enforce a reasonable non-compete but has no statute 
 
 The Virgin Islands is an unincorporated U.S. territory. An employment-covenant dispute is decided in the first instance by the Superior Court of the Virgin Islands applying territorial law, with appeals to the Supreme Court of the Virgin Islands (established 2007) and a parallel federal track in the District Court of the Virgin Islands under the Third Circuit. There is no code section that governs employee non-competes; enforceability is a matter of territorial common law, which the courts build through the methodology described below.
 
-Because the law lives in case decisions rather than a statute, most of the operating rules here are anchored to one opinion — *Arvidson v. Buchar* — and to the reception statute that tells Virgin Islands courts where to find their common law [^vic-1-4]. A covenant that would survive comfortably in a blue-pencil state still carries genuine first-impression risk in the territory.
+Because the law lives in case decisions rather than a statute, most of the operating rules here are anchored to one opinion — *Arvidson v. Buchar* — and to the method the Supreme Court of the Virgin Islands uses to choose common-law rules. That method replaced the old Restatement reception statute, 1 V.I.C. § 4, which the court treats as implicitly repealed in 2004, so the Restatements are now only persuasive authority [^connor-section4-implicit-repeal]. A covenant that would survive comfortably in a blue-pencil state still carries genuine first-impression risk in the territory.
 
 ## What test does the Superior Court apply to a Virgin Islands non-compete? {#governing-test}
 
@@ -57,6 +57,8 @@ The ultimate determination of reasonableness is a question of law, but it is a f
 ## If there is no statute, where does the non-compete rule come from? {#common-law-source}
 
 **Short answer.** From the territory's common law, which the courts now build deliberately rather than by copying the Restatements. Historically, 1 V.I.C. § 4 directed Virgin Islands courts to apply the Restatements as their rules of decision [^banks-section4]. In *Banks v. International Rental & Leasing Corp.*, the Supreme Court of the Virgin Islands held that the Legislature did not intend that statute to force mechanical application of the latest Restatement [^banks-method], and in *Connor* it set out the three-factor analysis Virgin Islands courts use to choose a rule [^connor-factors].
+
+The court now describes § 4 as effectively repealed, and in *Connor* it summarily reversed a trial court that had relied on it to apply the Restatements, so a brief should not cite § 4 as current law [^connor-summary-reversal-section4].
 
 This matters for non-competes because *Arvidson* did not simply lift Restatement (Second) of Contracts § 188 off the shelf. It ran the *Banks* analysis and chose an indigenous reasonableness rule, which is why the Virgin Islands standard is a common-law balance rather than a verbatim Restatement test.
 
@@ -127,7 +129,7 @@ This is a secondary tool rather than the main event, and an untested one: the st
 
 **Short answer.** An employee non-solicit that restrains competitive activity should be drafted to satisfy *Arvidson*'s reasonableness principles, because a restraint dressed up as a non-solicit is still a partial restraint of trade [^q10-arvidson]. Confidentiality and trade-secret clauses are supported separately by contract law and the Uniform Trade Secrets Act rather than by the non-compete test — though an overbroad confidentiality clause that operates as a de facto non-compete may draw similar scrutiny. Entity-governance covenants have a clear statutory foothold: the LLC statute expressly contemplates a court-ordered *covenant not to compete* as a term of a member buyout [^vic-13-1702].
 
-Broader sale-of-business covenants should still be analyzed under the same reasonableness principles. Mainland practice often treats a seller or departing owner who is paid for goodwill more favorably than an ordinary employee, because the legitimate interest is stronger and the hardship is offset by the purchase price — but in the Virgin Islands that more-favorable treatment is an inference from common-law context, not a territorial appellate holding. A sale-of-business covenant is still measured for reasonable duration, area, and scope, and a *worldwide* restraint on a Virgin Islands business will draw the same skepticism a worldwide employee covenant would.
+*Arvidson* states its rule for any contract in partial restraint of trade, so we infer that a sale-of-business covenant is analyzed under the same reasonableness principles [^q10-arvidson]; in our review we found no Virgin Islands court applying it to a seller. Mainland practice often treats a seller or departing owner who is paid for goodwill more favorably than an ordinary employee, because the legitimate interest is stronger and the hardship is offset by the purchase price — but in the Virgin Islands that more-favorable treatment is an inference from common-law context, not a territorial appellate holding. A sale-of-business covenant is still measured for reasonable duration, area, and scope, and a *worldwide* restraint on a Virgin Islands business will draw the same skepticism a worldwide employee covenant would.
 
 ## Does the federal FTC non-compete ban apply, and which court decides a dispute? {#ftc-and-courts}
 
@@ -154,11 +156,11 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not U.S. Virgin Islands. This article synthesizes U.S. Virgin Islands primary law and is not legal advice from a U.S. Virgin Islands-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in the U.S. Virgin Islands*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/virgin-islands.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not U.S. Virgin Islands. This article synthesizes U.S. Virgin Islands primary law and is not legal advice from a U.S. Virgin Islands-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in the U.S. Virgin Islands*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/virgin-islands.
 
 [^arvidson-enforceable]: **Arvidson v. Buchar** — "Accordingly, the Arvidsons have met their summary judgment burden, and the Court finds the covenant to not compete invalid and unenforceable as a matter of law" *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).* <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
 
-[^vic-1-4]: **1 V.I.C. § 4 — Application of common law; restatements** — "shall be the rules of decision in the courts of the Virgin Islands in cases to which they apply, in the absence of local laws to the contrary." *1 V.I.C. § 4.* <https://advance.lexis.com/container?config=014DJAA3OWU1MmYyMC1kNzRhLTQ4NDAtYTMxZS01YzJhMzBkZDA0NDMKAFBvZENhdGFsb2dSOvVciRp0EcGxvMymeAXd>
+[^connor-section4-implicit-repeal]: **Government of the Virgin Islands v. Connor** — "While such blind reliance on the Restatements may have been justified prior to section 4’s implicit repeal in 2004, it is clear that, since the creation of this Court, the Restatements no longer hold an automatic preferred status in Virgin Islands law, but as in all other jurisdictions, merely represent persuasive authority, just like law review commentaries and decisions rendered by courts outside of the Virgin Islands." *Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014).* <https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_12810860/File/Opinions/Published/2014/File16.pdf>
 
 [^arvidson-rule]: **Arvidson v. Buchar** — "In accordance, this Court similarly adopts the same rule of reasonableness" *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).* <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
 
@@ -171,6 +173,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^banks-method]: **Banks v. International Rental & Leasing Corp.** — "We conclude that the Legislature did not intend for section 4 of title 1 to compel this Court to mechanically apply the most recent Restatement." *Banks v. Int'l Rental & Leasing Corp., 55 V.I. 967 (V.I. 2011).* <https://www.courtlistener.com/opinion/8676262/banks-v-international-rental-leasing-corp/#:~:text=We%20conclude%20that%20the%20Legislature,apply%20the%20most%20recent%20Restatement.>
 
 [^connor-factors]: **Government of the Virgin Islands v. Connor** — "Rather, this Court has instructed that, instead of mechanistically following the Restatements, courts should consider ‘three non-dispositive factors’ to determine Virgin Islands common law: ‘(1) whether any Virgin Islands courts have previously adopted a particular rule; (2) the position taken by a majority of courts from other jurisdictions; and (3) most importantly, which approach represents the soundest rule for the Virgin Islands.’" *Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014).* <https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_12810860/File/Opinions/Published/2014/File16.pdf>
+
+[^connor-summary-reversal-section4]: **Government of the Virgin Islands v. Connor** — "Since the Superior Court erroneously invoked section 4 of title 1 of the Virgin Islands Code—an effectively repealed statute—in automatically and mechanistically applying the Restatements of the Law to the underlying claims, we summarily reverse and remand the case to the Superior Court for further proceedings." *Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014).* <https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_12810860/File/Opinions/Published/2014/File16.pdf>
 
 [^arvidson-scope]: **Arvidson v. Buchar** — "The Covenant to not compete does not pass the three pronged business interest test and, by failing to provide time, place, and manner restrictions, is overly broad and invalid" *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).* <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
 
@@ -204,7 +208,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^vic-11-1503]: **11 V.I.C. § 1503 — Violations enumerated** — "By contract, combination, or conspiracy with one or more other persons unreasonably restrain trade or commerce" *11 V.I.C. § 1503.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9KS1-6G1M-90M3-00008-00>
 
-[^q10-arvidson]: **Arvidson v. Buchar** — "a contract which is only in partial restraint of trade may be valid and enforceable when it" *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).* <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
+[^q10-arvidson]: **Arvidson v. Buchar** — "In accordance, this Court similarly adopts the same rule of reasonableness, which establishes ‘not that a limited restraint is good, but that it may be good ’68 While ‘there is no inflexible formula for deciding the ubiquitous question of reasonableness there are certain elements which should always be considered in ascertaining the reasonableness ' of covenants to not compete ’59 Accordingly, in the Virgin Islands, a contract which is only in partial restraint of trade may be valid and enforceable when it (1) is ancillary to the main purpose of a valid contract or transaction, (2) is supported by valid consideration, (3) passes a three pronged test assessing whether the covenant safeguards a protectable" *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).* <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
 
 [^vic-13-1702]: **13 V.I.C. § 1702 — Court action to determine fair value of distributional interest** — "a covenant not to compete or other restriction on a dissociated member" *13 V.I.C. § 1702.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9M71-6G1M-90VX-00008-00>
 

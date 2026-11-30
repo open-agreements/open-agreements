@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Scott v. Madison Woolen Co., 3 F.2d 331 (D. Me. 1925).'
 resource: 'https://www.courtlistener.com/opinion/6757491/scott-v-madison-woolen-co/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/maine'

@@ -7,7 +7,7 @@ description: >-
 citation: 'England Logistics, Inc. v. Kelle''s Transp. Serv., LLC, 2024 UT App 137.'
 resource: >-
   https://www.courtlistener.com/opinion/10141125/england-logistics-v-kelles-transport-service/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/utah'

@@ -7,7 +7,7 @@ description: >-
 citation: 'Light v. Centel Cellular Co. of Tex., 883 S.W.2d 642 (Tex. 1994).'
 resource: >-
   https://www.courtlistener.com/opinion/1525150/light-v-centel-cellular-co-of-texas/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/texas'

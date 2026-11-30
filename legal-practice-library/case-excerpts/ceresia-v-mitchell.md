@@ -4,7 +4,7 @@ title: Ceresia v. Mitchell
 description: 'Ceresia v. Mitchell, 242 S.W.2d 359 (Ky. 1951). — quoted in 2 document(s).'
 citation: 'Ceresia v. Mitchell, 242 S.W.2d 359 (Ky. 1951).'
 resource: 'https://www.courtlistener.com/opinion/2406606/ceresia-v-mitchell/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

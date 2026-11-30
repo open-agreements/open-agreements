@@ -7,7 +7,7 @@ description: >-
 citation: 'H&R Block Eastern Enters., Inc. v. Swenson, 2008 WI App 3.'
 resource: >-
   https://www.courtlistener.com/opinion/1912635/hr-block-eastern-enterprises-inc-v-swenson/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

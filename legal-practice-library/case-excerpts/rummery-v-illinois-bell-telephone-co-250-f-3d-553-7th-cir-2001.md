@@ -7,7 +7,7 @@ description: >-
 citation: 'Rummery v. Illinois Bell Telephone Co., 250 F.3d 553 (7th Cir. 2001).'
 resource: >-
   https://www.courtlistener.com/opinion/773294/michael-rummery-v-illinois-bell-telephone-company
-timestamp: '2026-04-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

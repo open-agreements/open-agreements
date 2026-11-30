@@ -7,7 +7,7 @@ description: >-
 citation: 'Reading Aviation Service, Inc. v. Bertolet, 311 A.2d 628 (Pa. 1973).'
 resource: >-
   https://www.courtlistener.com/opinion/6390927/reading-aviation-service-inc-v-bertolet/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'

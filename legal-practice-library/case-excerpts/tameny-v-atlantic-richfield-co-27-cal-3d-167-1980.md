@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Tameny v. Atlantic Richfield Co., 27 Cal. 3d 167 (1980).'
 resource: 'https://scocal.stanford.edu/opinion/tameny-v-atlantic-richfield-co-28166'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

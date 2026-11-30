@@ -8,7 +8,7 @@ citation: >-
   Open Magnetic Imaging, Inc. v. Nieves-Garcia, 826 So. 2d 415 (Fla. 3d DCA
   2002).
 resource: 'https://www.courtlistener.com/opinion/1630166/omi-inc-v-nieves-garcia/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/florida'

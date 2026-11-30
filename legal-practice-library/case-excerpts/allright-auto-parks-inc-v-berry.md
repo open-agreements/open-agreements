@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Allright Auto Parks, Inc. v. Berry, 409 S.W.2d 361 (Tenn. 1966).'
 resource: 'https://www.courtlistener.com/opinion/1784276/allright-auto-parks-inc-v-berry/'
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/tennessee'

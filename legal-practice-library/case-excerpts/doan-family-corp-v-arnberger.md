@@ -6,7 +6,7 @@ description: >-
   2 document(s).
 citation: 'Doan Family Corp. v. Arnberger, 522 P.3d 364 (Kan. Ct. App. 2022).'
 resource: 'https://www.courtlistener.com/opinion/9367497/doan-family-corp-v-arnberger/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kansas'

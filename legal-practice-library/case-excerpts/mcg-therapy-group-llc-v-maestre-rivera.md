@@ -3,26 +3,41 @@ type: Case Excerpt
 title: 'MCG Therapy Group, LLC v. Maestre Rivera'
 description: >-
   MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 DPR ___ (2026). —
-  quoted in 1 document(s).
+  quoted in 3 document(s).
 citation: 'MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 DPR ___ (2026).'
 resource: 'https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf'
-timestamp: '2026-07-03'
+timestamp: '2026-11-29'
 document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/invention-assignment/us/puerto-rico
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-compete/us/puerto-rico'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/puerto-rico'
 tags:
   - case-law
   - invention-assignment
+  - non-compete
+  - stay-or-pay
 ---
 
 # MCG Therapy Group, LLC v. Maestre Rivera
 
 *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 DPR ___ (2026).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
+
+### mcg-therapy-group-llc-v-maestre-rivera-asimismo-determinamos-que-en-el-mbito-330a71be {#mcg-therapy-group-llc-v-maestre-rivera-asimismo-determinamos-que-en-el-mbito-330a71be}
+
+> Asimismo, determinamos que, en el ámbito laboral, este tipo de restricción no debe exceder un término mayor de doce (12) meses.
+
+- supports: `enforcement`, `recent-developments`
+- source_cards: `mcg-twelve-month-employment`, `pr-sop-mcg-twelve-months-enforce`
+- cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md), [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
+- link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
 
 ### mcg-therapy-group-llc-v-maestre-rivera-ciertamente-la-se-ora-maestre-rivera-fue-8c22b9b6 {#mcg-therapy-group-llc-v-maestre-rivera-ciertamente-la-se-ora-maestre-rivera-fue-8c22b9b6}
 
@@ -60,6 +75,15 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - cited_by: [Employee Invention Assignment in Puerto Rico](../invention-assignment/us/puerto-rico.md)
 - link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
 
+### mcg-therapy-group-llc-v-maestre-rivera-en-martin-s-bbq-v-garc-a-de-d7ecb5ce {#mcg-therapy-group-llc-v-maestre-rivera-en-martin-s-bbq-v-garc-a-de-d7ecb5ce}
+
+> En Martin's BBQ v. García De Gracia, 178 DPR 978, 995 (2010) señalamos que las cláusulas de no competencia en los contratos de empleo “aplica la regla de razonabilidad de forma más estricta al entender que el patrono tiene un mayor poder de negociación y en protección al derecho a trabajar del individuo”.
+
+- supports: `enforcement`, `scope-territory-clients`
+- source_cards: `mcg-martins-bbq-employment-stricter`, `pr-sop-mcg-stricter-enforce`
+- cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md), [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
+- link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
 ### mcg-therapy-group-llc-v-maestre-rivera-no-obstante-pese-a-dicha-notificaci-n-35500e9a {#mcg-therapy-group-llc-v-maestre-rivera-no-obstante-pese-a-dicha-notificaci-n-35500e9a}
 
 > No obstante, pese a dicha notificación, la señora Maestre Rivera no manifestó objeción alguna, no reclamó derecho a rescindir el contrato, ni advirtió al nuevo cesionario que entendía que el antiguo contrato se había extinguido. En cambio, guardó silencio y continuó prestando sus servicios conforme a los términos en el contrato, facturando y recibiendo pagos por parte de la cesionaria por un periodo superior a seis (6) meses.
@@ -73,7 +97,25 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > Por considerar que la cesión de contratos es compatible con nuestro ordenamiento, resolvemos que los acuerdos de no competencia son válidos, siempre que las restricciones temporales, geográficas y materiales resulten razonables, protejan los intereses legítimos del contratante y no impongan cargas desproporcionadas al profesional ni afecten el interés público.
 
-- supports: `holdover-clause-limit`
-- source_cards: `mcg-therapy-reaffirms-arthur-young`
-- cited_by: [Employee Invention Assignment in Puerto Rico](../invention-assignment/us/puerto-rico.md)
+- supports: `holdover-clause-limit`, `recent-developments`
+- source_cards: `mcg-contractor-holding`, `mcg-therapy-reaffirms-arthur-young`
+- cited_by: [Employee Invention Assignment in Puerto Rico](../invention-assignment/us/puerto-rico.md), [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
+- link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
+### mcg-therapy-group-llc-v-maestre-rivera-posteriormente-en-martin-s-bbq-v-garc-a-951e7b2d {#mcg-therapy-group-llc-v-maestre-rivera-posteriormente-en-martin-s-bbq-v-garc-a-951e7b2d}
+
+> Posteriormente, en Martin's BBQ v. García de Gracia, supra, pág. 994, examinamos la validez de una cláusula de no competencia en el contexto de la venta de negocios mediante un contrato de franquicia.
+
+- supports: `scope-territory-clients`
+- source_cards: `mcg-martins-bbq-franchise-sale`
+- cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
+- link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
+### mcg-therapy-group-llc-v-maestre-rivera-sin-embargo-la-validez-de-la-49cf0a0e {#mcg-therapy-group-llc-v-maestre-rivera-sin-embargo-la-validez-de-la-49cf0a0e}
+
+> Sin embargo, la validez de la cláusula debe analizarse conforme a la relación jurídica particular, distinta del contexto patrono-empleado, ajustado a los hechos particulares de la relación contractual.
+
+- supports: `recent-developments`
+- source_cards: `mcg-contractor-relationship`
+- cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
 - link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>

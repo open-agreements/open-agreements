@@ -5,18 +5,21 @@ title: >-
   App. 1999)
 description: >-
   Magic Valley Truck Brokers, Inc. v. Meyer, 133 Idaho 110, 982 P.2d 945 (Ct.
-  App. 1999). — quoted in 1 document(s).
+  App. 1999). — quoted in 2 document(s).
 citation: >-
   Magic Valley Truck Brokers, Inc. v. Meyer, 133 Idaho 110, 982 P.2d 945 (Ct.
   App. 1999).
 resource: >-
   https://www.courtlistener.com/opinion/1253064/magic-valley-truck-brokers-inc-v-meyer/
-timestamp: '2026-11-24'
+timestamp: '2026-11-29'
 document_references:
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/idaho'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/idaho'
 tags:
   - case-law
+  - expense-reimbursement
   - stay-or-pay
 ---
 
@@ -24,7 +27,7 @@ tags:
 
 *Magic Valley Truck Brokers, Inc. v. Meyer, 133 Idaho 110, 982 P.2d 945 (Ct. App. 1999).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -50,9 +53,9 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > Generally speaking, parties to a contract may agree upon liquidated damages in anticipation of a breach, in any case where the circumstances are such that accurate determination of the damages would be difficult or impossible, and provided that the liquidated damages fixed by the contract bear a reasonable relation to actual damages. But, where the forfeiture or damage fixed by the contract is arbitrary and bears no reasonable relation to the anticipated damage, and is exorbitant and unconscionable, it is regarded as a ‘penalty’, and the contractual provision therefor is void and unenforceable.
 
-- supports: `clawback-earned-comp`, `repayment-enforceability`, `safest-structure`, `training-repayment`
-- source_cards: `id-sop-mv-test-claw`, `id-sop-mv-test-enf`, `id-sop-mv-test-safest`, `id-sop-mv-test-train`
-- cited_by: [Stay-or-Pay and Employee Repayment in Idaho](../stay-or-pay/us/idaho.md)
+- supports: `clawback-earned-comp`, `repayment-enforceability`, `safest-structure`, `training-repayment`, `waiver`
+- source_cards: `id-er-mvtest-waiver`, `id-sop-mv-test-claw`, `id-sop-mv-test-enf`, `id-sop-mv-test-safest`, `id-sop-mv-test-train`
+- cited_by: [Employee Expense Reimbursement in Idaho](../expense-reimbursement/us/idaho.md), [Stay-or-Pay and Employee Repayment in Idaho](../stay-or-pay/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1253064/magic-valley-truck-brokers-inc-v-meyer/#:~:text=Generally%20speaking%2C%20parties%20to%20a,therefor%20is%20void%20and%20unenforceable.>
 
 ### magic-valley-truck-brokers-inc-v-meyer-133-idaho-110-982-p-2d-945-ct-app-1999-it-is-also-noteworthy-that-magic-61a9461b {#magic-valley-truck-brokers-inc-v-meyer-133-idaho-110-982-p-2d-945-ct-app-1999-it-is-also-noteworthy-that-magic-61a9461b}

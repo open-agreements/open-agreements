@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Cherena v. Coors Brewing Co., 20 F. Supp. 2d 282 (D.P.R. 1998).'
 resource: 'https://www.courtlistener.com/opinion/2423610/cherena-v-coors-brewing-co/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

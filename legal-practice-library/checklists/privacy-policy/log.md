@@ -1,5 +1,10 @@
 # Privacy Policy Update Log
 
+## 2026-11-28
+* **Update**: content(privacy): peer-review round 1 fixes (97f21a1)
+* **Update**: content(checklist/privacy-policy): Vermont Act 138 registration, opt-out page and direct relationship (ca67a48)
+* **Update**: content(privacy): peer-review round 2 fixes (de3ec7a)
+
 ## 2026-10-01
 * **Update**: Correct SAFE dilution review and scope COPPA item (1d20ef1)
 * **Update**: Make three checklists easier to find and apply (72ce862)

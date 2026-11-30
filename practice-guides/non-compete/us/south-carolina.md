@@ -6,7 +6,7 @@ description: >-
   under common law, strictly construes them against the employer, and will not
   blue-pencil an overbroad covenant.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/south-carolina'
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - South Carolina
@@ -127,16 +127,16 @@ A contractual tolling clause — language in the agreement that pauses the clock
 
 ## Are physician and healthcare non-competes enforceable in South Carolina? {#physician-healthcare}
 
-**Short answer.** For now, yes, under the same common-law test — South Carolina has no enacted physician-specific ban, though a bill to void physician non-competes passed the House in 2026 and is pending in the Senate [^h4767-physician-bill][^q9-team-ia-five-factor-test].
+**Short answer.** South Carolina enforces a physician non-compete that passes the same five-factor common-law reasonableness test as any other covenant, because it has no enacted physician-specific ban [^q9-team-ia-five-factor-test]. In 2026, a bill to void physician non-competes passed the House but was not enacted [^h4767-physician-bill][^h4767-bill-history].
 
-A physician non-compete is currently analyzed under the ordinary five-factor reasonableness test, with the public-interest factor — patient access to care — as a likely pressure point [^q9-team-ia-five-factor-test]. That could change. H.4767, the Physician Noncompete Contract Prohibition Act, would add a new chapter declaring that contracts with physicians containing noncompete clauses are against South Carolina public policy [^h4767-physician-bill]. As of this review the bill had passed the House and received a favorable Senate committee report, but it had not been enacted.
+A physician non-compete is currently analyzed under the ordinary five-factor reasonableness test, with the public-interest factor — patient access to care — as a likely pressure point [^q9-team-ia-five-factor-test]. The legislature has considered changing that. H.4767, the Physician Noncompete Contract Prohibition Act, would have added a new chapter declaring that contracts with physicians containing noncompete clauses are against South Carolina public policy [^h4767-physician-bill]. The bill passed the House on March 26, 2026 and received a favorable Senate committee report on May 5, 2026; the official history records no later action and no Senate vote [^h4767-bill-history]. The bill was not enacted.
 
-The bill is physician-specific — not a general healthcare-worker ban — and it is not an absolute prohibition. It would still let an employer recoup documented relocation, signing, retention, and training costs from a physician who leaves within a set period, and it preserves the employer's ability to protect trade secrets and confidential information; its limits would apply only to contracts or renewals entered on or after its effective date [^h4767-physician-bill].
+The bill was physician-specific — not a general healthcare-worker ban — and its limits would have applied only to contracts or renewals entered on or after its effective date [^h4767-physician-bill][^h4767-prospective-only].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> South Carolina has no enacted physician statute, so a covenant restraining the practice of medicine is reviewed under the ordinary five-factor test, with patient access to care the likely pressure point on the sound-public-policy factor [^q9-team-ia-five-factor-test]. For a physician hire, a narrow radius and a short term preserve patient access and continuity of care, and the deal prices against H.4767: the pending Physician Noncompete Contract Prohibition Act would declare physician noncompete clauses against the public policy of the State, and as of this review it had passed the House and drawn a favorable Senate committee report without being enacted [^h4767-physician-bill]. A covenant drafted as if the bill had already become law overreaches the current rule, and the bill's status can move before signing.
+> An overbroad duration or territory provision risks making a physician covenant unenforceable under the time-and-place reasonableness factor [^q9-team-ia-five-factor-test].
 
 ## Did the FTC's federal non-compete rule change South Carolina non-compete law? {#federal-ftc-overlay}
 
@@ -162,7 +162,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not South Carolina. This article synthesizes South Carolina primary law and is not legal advice from a South Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in South Carolina*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/south-carolina.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not South Carolina. This article synthesizes South Carolina primary law and is not legal advice from a South Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in South Carolina*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/south-carolina.
 
 [^team-ia-five-factor-test]: **Team IA, Inc. v. Lucas** — "A covenant not to compete will be upheld only if it is: (1) necessary for the protection of the legitimate interest of the employer; (2) reasonably limited in its operation with respect to time and place; (3) not unduly harsh and oppressive in curtailing the legitimate efforts of the employee to earn a livelihood; (4) reasonable from the standpoint of sound public policy; and (5) supported by valuable consideration." *Team IA, Inc. v. Lucas, 395 S.C. 237, 717 S.E.2d 103 (Ct. App. 2011).* <https://www.courtlistener.com/opinion/2507693/team-ia-inc-v-lucas/#:~:text=A%20covenant%20not%20to%20compete,(5)%20supported%20by%20valuable%20consideration.>
 
@@ -214,9 +214,13 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q8-team-ia-five-factor-test]: **Team IA, Inc. v. Lucas** — "A covenant not to compete will be upheld only if it is: (1) necessary for the protection of the legitimate interest of the employer; (2) reasonably limited in its operation with respect to time and place; (3) not unduly harsh and oppressive in curtailing the legitimate efforts of the employee to earn a livelihood; (4) reasonable from the standpoint of sound public policy; and (5) supported by valuable consideration." *Team IA, Inc. v. Lucas, 395 S.C. 237, 717 S.E.2d 103 (Ct. App. 2011).* <https://www.courtlistener.com/opinion/2507693/team-ia-inc-v-lucas/#:~:text=A%20covenant%20not%20to%20compete,(5)%20supported%20by%20valuable%20consideration.>
 
-[^h4767-physician-bill]: **H.4767, Physician Noncompete Contract Prohibition Act** — "Contracts with physicians containing noncompete clauses are considered interference with the establishment or maintenance of a patient's choice of physician and are against the public policy of the State of South Carolina." *H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (passed House Mar. 26, 2026; favorable Senate committee report May 5, 2026; not enacted).* <https://www.scstatehouse.gov/sess126_2025-2026/prever/4767_20260505.htm>
-
 [^q9-team-ia-five-factor-test]: **Team IA, Inc. v. Lucas** — "A covenant not to compete will be upheld only if it is: (1) necessary for the protection of the legitimate interest of the employer; (2) reasonably limited in its operation with respect to time and place; (3) not unduly harsh and oppressive in curtailing the legitimate efforts of the employee to earn a livelihood; (4) reasonable from the standpoint of sound public policy; and (5) supported by valuable consideration." *Team IA, Inc. v. Lucas, 395 S.C. 237, 717 S.E.2d 103 (Ct. App. 2011).* <https://www.courtlistener.com/opinion/2507693/team-ia-inc-v-lucas/#:~:text=A%20covenant%20not%20to%20compete,(5)%20supported%20by%20valuable%20consideration.>
+
+[^h4767-physician-bill]: **H.4767, Physician Noncompete Contract Prohibition Act** — "Contracts with physicians containing noncompete clauses are considered interference with the establishment or maintenance of a patient's choice of physician and are against the public policy of the State of South Carolina." *H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (passed House Mar. 26, 2026; favorable Senate committee report May 5, 2026; no further action before the session ended; not enacted).* <https://www.scstatehouse.gov/sess126_2025-2026/prever/4767_20260505.htm>
+
+[^h4767-bill-history]: **H.4767 bill history, S.C. General Assembly** — "03/25/26 House Read second time (House Journal-page 56) 03/25/26 House Roll call Yeas-65 Nays-50 (House Journal-page 62) 03/26/26 House Read third time and sent to Senate (House Journal-page 64) 03/26/26 House Roll call Yeas-58 Nays-53 (House Journal-page 64) 03/26/26 Senate Introduced and read first time (Senate Journal-page 13) 03/26/26 Senate Referred to Committee on Labor, Commerce and Industry (Senate Journal-page 13) 05/05/26 Senate Committee report: Favorable Labor, Commerce and Industry" *H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (bill history).* <https://www.scstatehouse.gov/billsearch.php?billnumbers=4767&session=126&summary=B>
+
+[^h4767-prospective-only]: **H.4767, Physician Noncompete Contract Prohibition Act** — "The requirements of this chapter apply to contracts or renewals of contracts entered into on or after the effective date of this chapter." *H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (not enacted).* <https://www.scstatehouse.gov/sess126_2025-2026/prever/4767_20260505.htm>
 
 [^ryan-ftc-set-aside]: **Ryan LLC v. Federal Trade Commission** — "The Non-Compete Rule, 16 C.F.R. § 910.1–.6, is hereby SET ASIDE and shall not be enforced or otherwise take effect on September 4, 2024, or thereafter." *Ryan LLC v. Fed. Trade Comm'n, 746 F. Supp. 3d 369 (N.D. Tex. 2024).* <https://www.courtlistener.com/opinion/10205745/ryan-llc-v-federal-trade-commission/#:~:text=The%20Non%2DCompete%20Rule%2C%2016%20C.F.R.,September%204%2C%202024%2C%20or%20thereafter.>
 

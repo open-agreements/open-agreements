@@ -4,7 +4,7 @@ title: 'Simko, Inc. v. Graymar Co.'
 description: 'Simko, Inc. v. Graymar Co., 55 Md. App. 561 (1983). — quoted in 2 document(s).'
 citation: 'Simko, Inc. v. Graymar Co., 55 Md. App. 561 (1983).'
 resource: 'https://www.courtlistener.com/opinion/1983736/simko-inc-v-graymar-co/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

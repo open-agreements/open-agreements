@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Ingram v. Cantwell-Cleary Co., 259 Md. App. 102 (2023).'
 resource: 'https://www.courtlistener.com/opinion/9454756/ingram-v-cantwell-cleary-co/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

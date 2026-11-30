@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Summits 7, Inc. v. Kelly, 2005 VT 97, 178 Vt. 396, 886 A.2d 365.'
 resource: 'https://www.courtlistener.com/opinion/8209851/summits-7-inc-v-kelly/'
-timestamp: '2026-10-09'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/vermont'

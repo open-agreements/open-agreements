@@ -1,4 +1,8 @@
 # Us Update Log
 
+## 2026-11-28
+* **Update**: content: migrate the offer-letter classification guide to Q&A-only; semantic ids for two new cards (8805b07)
+* **Update**: content(offer-letter classification): California DLSE requires the 2810.5 notice on its own form (bdfdd12)
+
 ## 2026-10-01
 * **Update**: Offer letters: classification drafting guide, reviewer checklist, salary-basis and reclassification clauses (supersedes #3072) (#3087) (bf1b8bf)

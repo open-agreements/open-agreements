@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "South Carolina",
       "coverage": "South Carolina (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -951,7 +951,7 @@
         "sectionId": "physician-specific-notices-and-carve-outs",
         "itemNumber": "9.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/south-carolina#address-physician-specific-rights",
-        "requirementGuidance": "South Carolina has no enacted physician carve-out today: a physician covenant is reviewed under the ordinary five-factor test, with patient access to care a likely pressure point on the public-policy factor. Watch the legislature, though — H.4767 would declare physician noncompete clauses against the public policy of the State, and as of this review it had passed the House and drawn a favorable Senate committee report without being enacted. The dedicated clause should state the agreement's actual treatment of physicians under current law, and any physician deal signed now should be priced with the pending bill in mind rather than drafted as if it had already passed.",
+        "requirementGuidance": "South Carolina has no enacted physician carve-out today: a physician covenant is reviewed under the ordinary five-factor test, with patient access to care a likely pressure point on the public-policy factor. H.4767 would have declared physician noncompete clauses against the public policy of the State; it passed the House in 2026, but its official history records no Senate vote and it was not enacted. The dedicated clause should state the agreement's actual treatment of physicians under current law, not under a bill that never became law.",
         "variants": [],
         "sources": [
           {
@@ -959,12 +959,24 @@
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
             "title": "H.4767, Physician Noncompete Contract Prohibition Act",
-            "citation": "H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (passed House Mar. 26, 2026; favorable Senate committee report May 5, 2026; not enacted).",
+            "citation": "H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (passed House Mar. 26, 2026; favorable Senate committee report May 5, 2026; no further action before the session ended; not enacted).",
             "url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4767_20260505.htm",
-            "proposition": "H.4767, a bill pending in the South Carolina Senate, would declare physician noncompete clauses against the public policy of the State; it has not been enacted.",
+            "proposition": "H.4767, a 2026 bill that passed the House but was not enacted, would have declared physician noncompete clauses against the public policy of the State; it was not enacted.",
             "verbatimQuote": "Contracts with physicians containing noncompete clauses are considered interference with the establishment or maintenance of a patient's choice of physician and are against the public policy of the State of South Carolina.",
             "date": "2026-05-05",
             "anchor": "https://openagreements.org/checklists/non-compete/us/south-carolina#src-sc-h4767-bill"
+          },
+          {
+            "sourceId": "sc-h4767-bill-history",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "H.4767 bill history, S.C. General Assembly",
+            "citation": "H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (bill history).",
+            "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4767&session=126&summary=B",
+            "proposition": "The official history of H.4767 records House passage on March 26, 2026 and a favorable Senate committee report on May 5, 2026, and no later action.",
+            "verbatimQuote": "03/25/26 House Read second time (House Journal-page 56) 03/25/26 House Roll call Yeas-65 Nays-50 (House Journal-page 62) 03/26/26 House Read third time and sent to Senate (House Journal-page 64) 03/26/26 House Roll call Yeas-58 Nays-53 (House Journal-page 64) 03/26/26 Senate Introduced and read first time (Senate Journal-page 13) 03/26/26 Senate Referred to Committee on Labor, Commerce and Industry (Senate Journal-page 13) 05/05/26 Senate Committee report: Favorable Labor, Commerce and Industry",
+            "date": "2026-05-05",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/south-carolina#src-sc-h4767-bill-history"
           },
           {
             "sourceId": "sc-team-ia-phys",

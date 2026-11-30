@@ -8,7 +8,7 @@ citation: >-
   Chapman & Drake v. Harrington, 545 A.2d 645 (Me. 1988) (quoting Lord v. Lord,
   454 A.2d 830, 834 (Me. 1983)).
 resource: 'https://www.courtlistener.com/opinion/1525107/chapman-drake-v-harrington/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/maine'

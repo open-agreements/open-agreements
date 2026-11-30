@@ -7,7 +7,7 @@ description: >-
 citation: 'Southtech Orthopedics, Inc. v. Dingus, 428 F. Supp. 2d 410 (E.D.N.C. 2006).'
 resource: >-
   https://www.courtlistener.com/opinion/2524901/southtech-orthopedics-inc-v-dingus/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

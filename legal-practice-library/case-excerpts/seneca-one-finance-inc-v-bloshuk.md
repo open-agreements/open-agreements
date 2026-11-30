@@ -7,7 +7,7 @@ description: >-
 citation: 'Seneca One Fin., Inc. v. Bloshuk, 214 F. Supp. 3d 457 (D. Md. 2016).'
 resource: >-
   https://www.courtlistener.com/opinion/7322313/seneca-one-finance-inc-v-bloshuk/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

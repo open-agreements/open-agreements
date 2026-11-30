@@ -9,7 +9,7 @@ citation: >-
   moot).
 resource: >-
   https://www.courtlistener.com/opinion/4773823/donald-calhoun-v-jack-doheny-companies-inc/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/texas'

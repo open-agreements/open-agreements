@@ -7,7 +7,7 @@ description: >-
 citation: 'Merrimack Valley Wood Products, Inc. v. Near, 152 N.H. 192 (2005).'
 resource: >-
   https://www.courtlistener.com/opinion/8093022/merrimack-valley-wood-products-inc-v-near/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'

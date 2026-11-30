@@ -4,7 +4,7 @@ title: 23 LTD v. Herman
 description: '23 LTD v. Herman, 2019 COA 113. — quoted in 3 document(s).'
 citation: '23 LTD v. Herman, 2019 COA 113.'
 resource: 'https://www.courtlistener.com/opinion/4644233/23-ltd-v-herman/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

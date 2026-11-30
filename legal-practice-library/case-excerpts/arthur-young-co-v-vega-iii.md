@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).'
 resource: 'https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf'
-timestamp: '2026-06-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/puerto-rico'

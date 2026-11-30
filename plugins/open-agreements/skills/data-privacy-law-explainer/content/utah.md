@@ -2,10 +2,10 @@
 jurisdiction: "Utah"
 slug: utah
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-04"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-01"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/utah
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/utah · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/utah · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Utah Consumer Privacy Law (UCPA)[^about]
 
@@ -29,22 +29,23 @@ The Utah Consumer Privacy Act gives Utah consumers rights over their personal da
 | Question | Utah |
 | --- | --- |
 | **Law coverage** | Comprehensive law |
-| **Summary** | The UCPA covers only larger businesses ($25M+ revenue plus a volume threshold). Covered controllers must post a privacy notice, give notice and an opt-out before processing sensitive data, sign processor contracts, and honor opt-outs — enforced by the Attorney General after a 30-day cure, with no consumer lawsuits. |
+| **Summary** | The UCPA covers only larger businesses ($25M+ revenue plus a volume threshold), and from January 1, 2027 also motor vehicle manufacturers whose vehicles are sold or leased in Utah and that collect, transmit, or store personal data through a vehicle data collection system. Covered controllers must post a privacy notice, give notice and an opt-out before processing sensitive data, sign processor contracts, and honor opt-outs — enforced by the Attorney General after a 30-day cure, with no consumer lawsuits. |
 | **Main law** | Utah Code § 13-61-102(1). |
 | **Privacy policy required?** | Yes — a reasonably accessible and clear notice with statutorily fixed contents |
-| **Who does it cover?** | Controllers or processors doing business in Utah (or targeting Utahns) with $25,000,000+ annual revenue that also process the data of 100,000+ consumers a year, or 25,000+ while deriving 50%+ of revenue from selling data |
+| **Who does it cover?** | Controllers or processors doing business in Utah (or targeting Utahns) with $25,000,000+ annual revenue that also process the data of 100,000+ consumers a year, or 25,000+ while deriving over 50% of gross revenue from selling data; from January 1, 2027, also any motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, whatever its size |
 | **Can consumers sue?** | No |
 | **Privacy policy rule** | Policy contents fixed by law |
 | **Consent for sensitive data?** | Opt-out right or limits instead |
 | **Browser opt-out signals?** | Not required |
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's |
 | **Who enforces it?** | Utah Attorney General (after Division of Consumer Protection investigation) |
+| **Upcoming changes** | Motor vehicle manufacturer coverage (Laws 2026, ch. 193) [Utah Code § 13-61-102(1) (as amended by Laws 2026, ch. 193, eff. Jan. 1, 2027).], effective 2027-01-01 — From January 1, 2027, the UCPA also covers a motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, with no revenue or volume threshold. |
 
 ## Does the Utah Consumer Privacy Act apply to your business? {#does-ucpa-apply}
 
-**Short answer.** Only if you are a larger business — Utah has the highest applicability bar of the state privacy laws. The UCPA reaches a controller or processor that does business in Utah or targets Utah residents, has annual revenue of $25,000,000 or more, and also meets a volume threshold: processing the data of 100,000 or more consumers a year, or 25,000 or more while deriving over 50% of revenue from selling personal data [^stat-102-apply].
+**Short answer.** The UCPA covers controllers and processors doing business in Utah or targeting Utah residents that have at least $25 million in annual revenue and meet a statutory consumer-volume threshold [^stat-102-apply]. The volume threshold is met by processing the data of 100,000 or more consumers a year, or of 25,000 or more while deriving over 50% of gross revenue from selling personal data [^stat-102-apply]. Starting January 1, 2027, the act also reaches any motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, regardless of revenue or volume [^stat-102-apply-2027-vehicles].
 
-The combination is what makes Utah narrow: it requires a $25M revenue floor on top of a consumer-volume threshold, so a high-volume business under $25M is not covered (the inverse of Colorado, which has no revenue floor and even reaches nonprofits). As elsewhere, a consumer is a Utah resident acting in an individual or household context — not an employee or business contact — and the usual GLBA, HIPAA, and FCRA entity- and data-level exemptions apply.
+The combination is what makes Utah narrow: Utah generally requires both $25 million in annual revenue and a consumer-volume threshold, so a high-volume business under $25 million is not covered [^stat-102-apply]. From January 1, 2027, qualifying motor vehicle manufacturers are covered regardless of revenue or consumer volume [^stat-102-apply-2027-vehicles]. As elsewhere, a consumer is a Utah resident acting in an individual or household context — not an employee or business contact — and the usual GLBA, HIPAA, and FCRA entity- and data-level exemptions apply.
 
 ## What must your Utah privacy policy contain? {#privacy-policy-contents}
 
@@ -70,9 +71,11 @@ This notice-and-opt-out model is the opposite of California, Colorado, and Texas
 
 Unlike Colorado, Utah's cure period has not been repealed — it remains a built-in off-ramp. Penalties run up to $7,500 per violation. The compliance posture is still to build the notice, opt-out, and contracting controls up front, but a covered business that receives a notice has a genuine window to fix the issue before penalties attach.
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-04. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Utah. This article synthesizes Utah primary law and is not legal advice from a Utah-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Utah Consumer Privacy Law (UCPA)*, OpenAgreements (last updated June 4, 2026), https://openagreements.org/practice-guides/privacy/us/utah.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Utah. This article synthesizes Utah primary law and is not legal advice from a Utah-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Utah Consumer Privacy Law (UCPA)*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/utah.
 
-[^stat-102-apply]: **Utah Code § 13-61-102** — "This chapter applies to any controller or processor who: (a) (i) conducts business in the state; or (ii) produces a product or service that is targeted to consumers who are residents of the state; (b) has annual revenue of $25,000,000 or more; and (c) satisfies one or more of the following thresholds:" *Utah Code § 13-61-102(1).* <https://le.utah.gov/xcode/Title13/Chapter61/13-61-S102.html>
+[^stat-102-apply]: **Utah Code § 13-61-102** — "This chapter applies to any controller or processor who: (a) (i) conducts business in the state; or (ii) produces a product or service that is targeted to consumers who are residents of the state; (b) has annual revenue of $25,000,000 or more; and (c) satisfies one or more of the following thresholds: (i) during a calendar year, controls or processes personal data of 100,000 or more consumers; or (ii) derives over 50% of the entity's gross revenue from the sale of personal data and controls or processes personal data of 25,000 or more consumers." *Utah Code § 13-61-102(1).* <https://le.utah.gov/xcode/Title13/Chapter61/13-61-S102.html>
+
+[^stat-102-apply-2027-vehicles]: **Utah Code § 13-61-102 (effective January 1, 2027)** — "This chapter applies to: (a) any controller or processor who: (i) (A) conducts business in the state; or (B) produces a product or service that is targeted to consumers who are residents of the state; (ii) has annual revenue of $25,000,000 or more; and (iii) satisfies one or more of the following thresholds: (A) during a calendar year, controls or processes personal data of 100,000 or more consumers; or (B) derives over 50% of the entity's gross revenue from the sale of personal data and controls or processes personal data of 25,000 or more consumers; or (b) a motor vehicle manufacturer who: (i) manufactures motor vehicles that are sold or leased in the state; and (ii) collects, transmits, or stores personal data through a vehicle data collection system." *Utah Code § 13-61-102(1) (as amended by Laws 2026, ch. 193, eff. Jan. 1, 2027).* <https://le.utah.gov/xcode/Title13/Chapter61/C13-61-S102_2026050620270101.pdf>
 
 [^stat-302-notice]: **Utah Code § 13-61-302** — "A controller shall provide consumers with a reasonably accessible and clear privacy notice that includes: (i) the categories of personal data processed by the controller; (ii) the purposes for which the categories of personal data are processed;" *Utah Code § 13-61-302(1)(a).* <https://le.utah.gov/xcode/Title13/Chapter61/13-61-S302.html>
 

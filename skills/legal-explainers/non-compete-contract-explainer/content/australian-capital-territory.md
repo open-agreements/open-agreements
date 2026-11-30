@@ -2,10 +2,10 @@
 jurisdiction: "Australian Capital Territory, Australia"
 slug: australian-capital-territory
 countryCode: AU
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-10-15"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2027-04-13"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in the Australian Capital Territory[^about]
 
@@ -144,7 +144,7 @@ For contractors, the key question is the same one that governs employees: is the
 
 ## Is a federal ban on non-competes coming to Australia? {#federal-reform}
 
-**Short answer.** A federal ban on employee non-competes has been proposed but is not yet law, so as of October 2026 a non-compete in the Australian Capital Territory is still enforceable only if the employer proves it reasonable under the common law of restraint of trade [^lindner-onus-reform][^steadfast-reasonableness-reform][^au-release-draft-ban-threshold]. On 7 September 2026 the Australian Government released draft legislation to ban non-compete clauses for workers earning under $190,100 a year, the Fair Work Act high-income threshold [^au-release-draft-ban-threshold]. Consultation on the draft closed on 2 October 2026 [^au-release-submissions-close-date]. Until a ban is enacted and commences, the existing common-law framework continues to govern [^lindner-onus-reform][^steadfast-reasonableness-reform].
+**Short answer.** A federal ban on employee non-competes has been proposed but is not yet law, so as of November 2026 a non-compete in the Australian Capital Territory is still enforceable only if the employer proves it reasonable under the common law of restraint of trade [^lindner-onus-reform][^steadfast-reasonableness-reform][^au-release-draft-ban-threshold]. On 7 September 2026 the Australian Government released draft legislation to ban non-compete clauses for workers earning under $190,100 a year, the Fair Work Act high-income threshold [^au-release-draft-ban-threshold]. Consultation on the draft closed on 2 October 2026 [^au-release-submissions-close-date]. Until a ban is enacted and commences, the existing common-law framework continues to govern [^lindner-onus-reform][^steadfast-reasonableness-reform].
 
 The draft is the Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026. Its explanatory materials describe a ban on non-compete clauses for employees whose annualised full-time equivalent earnings are at or below the high-income threshold, which is indexed annually and is $190,100 for the financial year ending 30 June 2027 [^au-draft-ban-scope-outline][^au-draft-threshold-indexed-190100][^au-draft-above-threshold-exception]. For an employee who is not full-time, that figure is what the employee would earn working full-time for 12 months at the same rate [^au-draft-afte-part-time-measure]. The bans would apply to national system employees and employers, which covers most Australian employers and employees but not some state and local government employment or private unincorporated businesses in Western Australia [^au-draft-national-system-coverage]. Commonwealth, State and Territory bodies would not breach the ban when using a non-compete to prevent prejudice to Australia's defence, national security or government integrity, and Ministerial and defence-agency declarations could also exempt particular bodies or employees [^au-draft-public-sector-exceptions][^au-draft-public-sector-no-contravention][^au-draft-ministerial-declaration-exemption][^au-draft-defence-agency-declarations]. Within that coverage, the draft would also ban co-worker non-solicitation clauses for every employee, irrespective of income [^au-draft-ban-scope-outline]. The non-compete ban would cover casual employees and pieceworkers whatever they earn [^au-draft-casuals-always-covered]. Restraints in a sale-of-business agreement fall outside the draft's definition of a non-compete term [^au-draft-sale-of-business-outside]. A separate schedule would prohibit no-poach and wage-fixing agreements between businesses [^au-draft-no-poach-wage-fixing].
 
@@ -159,7 +159,7 @@ Because this is a future legislative matter, employers should treat the timeline
 >
 > Treating the proposed federal ban as already in force when reviewing an Australian Capital Territory non-compete can misclassify a restraint that remains enforceable under current law [^steadfast-upheld-reform].
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-15. License: CC BY 4.0. Steven Obiajulu, J.D. is not admitted to practise law in Australian Capital Territory, Australia. This article summarizes publicly available Australian Capital Territory, Australia legal sources for general information only — it is not legal advice and does not create a lawyer–client relationship. It may not reflect the most recent legal developments and is provided without warranty as to accuracy or completeness; verify against the primary sources cited and consult a locally qualified lawyer before relying on it. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Enforceability in the Australian Capital Territory*, OpenAgreements (last updated October 15, 2026), https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is not admitted to practise law in Australian Capital Territory, Australia. This article summarizes publicly available Australian Capital Territory, Australia legal sources for general information only — it is not legal advice and does not create a lawyer–client relationship. It may not reflect the most recent legal developments and is provided without warranty as to accuracy or completeness; verify against the primary sources cited and consult a locally qualified lawyer before relying on it. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Enforceability in the Australian Capital Territory*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory.
 
 [^lindner-onus]: **Lindner v Murdock's Garage** — "The onus was on the plaintiff firm to prove circumstances showing that the restriction on the defendant's freedom to work was reasonable." *Lindner v Murdock's Garage [1950] HCA 48; (1950) 83 CLR 628 (per McTiernan J).* <https://www.hcourt.gov.au/sites/default/files/eresources/1950/HCA/48.pdf>
 

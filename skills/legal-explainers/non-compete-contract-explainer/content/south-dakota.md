@@ -2,10 +2,10 @@
 jurisdiction: "South Dakota"
 slug: south-dakota
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-07-01"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-28"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/south-dakota
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in South Dakota[^about]
 
@@ -31,7 +31,7 @@ A question-by-question summary of South Dakota non-compete law under SDCL chapte
 | **Are non-competes enforceable?** | Allowed if reasonable |
 | **Bottom line** | South Dakota voids restraints on a lawful profession, trade, or business unless they fit a narrowly construed statutory exception, and SDCL 53-9-11 permits an employee non-compete only within its two-year, geographic, existing-customer, and like-business limits. |
 | **Main law or case** | S.D. Codified Laws § 53-9-8. S.D. Codified Laws § 53-9-11. |
-| **Main exceptions** | Sale-of-goodwill (§ 53-9-9); partnership dissolution (§ 53-9-10); captive insurance agent contractors (§ 53-9-12); healthcare practitioner restrictions voidable for contracts on/after July 1, 2023; owner covenants on transfer of an ownership interest in a business entity, up to three years (HB 1180, effective July 1, 2026) |
+| **Main exceptions** | Sale-of-goodwill (§ 53-9-9); partnership dissolution (§ 53-9-10); captive insurance agent contractors (§ 53-9-12); healthcare practitioner restrictions voidable for contracts on/after July 1, 2023; developmental-disability community services provider restrictions voidable for contracts on/after July 1, 2026 (SB 153); owner covenants on transfer of an ownership interest in a business entity, up to three years (HB 1180, SDCL 53-9-10.1, effective July 1, 2026) |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | No |
 | **Restriction extended during a breach?** | Not addressed by statute |
@@ -89,16 +89,16 @@ In *Densmore*, a company tried to keep a departing worker in place by relying on
 
 ## What special non-compete rules apply to South Dakota healthcare practitioners? {#healthcare-practitioners}
 
-**Short answer.** For contracts entered into on or after July 1, 2023, covered practitioner restrictions are voidable if they restrict the practitioner from practicing or otherwise providing professional services after the relationship ends [^sdcl-53-9-11-2-practitioner-voidable].
+**Short answer.** For contracts entered into on or after July 1, 2023, covered practitioner restrictions are voidable if they restrict the practitioner from practicing or otherwise providing professional services after the relationship ends [^sdcl-53-9-11-2-practitioner-voidable]. For contracts entered into on or after July 1, 2026, the same section also makes voidable a provision restricting a community services provider, as defined in SDCL 27B-1-17, from employment in, or otherwise providing services to, individuals with developmental disabilities after the relationship ends [^sdcl-53-9-11-2-community-provider-voidable].
 
 The healthcare rule is broader than a physician-only rule. SDCL 53-9-11.1 defines practitioner for section 53-9-11.2 and includes physicians, physician assistants, emergency medical personnel, respiratory care practitioners, nurses, dentists, pharmacists, psychologists, social workers, counselors, therapists, podiatrists, optometrists, chiropractors, and several other licensed roles [^sdcl-53-9-11-1-practitioner-list].
 
-The statute preserves two important categories. It does not apply to a contractual provision effective on the sale of a practice or an interest in a practice, and it does not bar a practitioner patient or client non-solicit if the solicitation restriction complies with the geographic and temporal limits referenced in SDCL 53-9-11 [^sdcl-53-9-11-2-practitioner-exceptions].
+The statute preserves two important categories. It does not apply to a contractual provision effective on the sale of a practice or an interest in a practice, and it does not bar a practitioner's or community services provider's patient or client non-solicit if the solicitation restriction complies with the geographic and temporal limits referenced in SDCL 53-9-11 [^sdcl-53-9-11-2-practitioner-exceptions].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> For a contract entered into on or after July 1, 2023, section 53-9-11.2 makes a provision restricting a covered practitioner from practicing or providing professional services after the relationship ends voidable — not void — at the practitioner's election, and the statutory class reaches far beyond physicians. Because the provision stands unless the practitioner avoids it, and because the section treats a practice restriction and a compliant current-patient or current-client solicitation restriction differently, a practice restriction bundled with an otherwise-compliant patient non-solicit leaves the compliant piece exposed to the voidable one [^sdcl-53-9-11-2-practitioner-voidable][^sdcl-53-9-11-2-practitioner-exceptions].
+> For a contract entered into on or after July 1, 2023, section 53-9-11.2 makes a provision restricting a covered practitioner from practicing or providing professional services after the relationship ends voidable — not void — at the practitioner's election, and the statutory class reaches far beyond physicians. A disability-services employer's agreement signed on or after July 1, 2026 that restricts a covered community services provider from serving individuals with developmental disabilities is exposed in the same way, so a practice restriction bundled with a client non-solicit there leaves the restriction open to avoidance [^sdcl-53-9-11-2-community-provider-voidable]. Because the provision stands unless the practitioner avoids it, and because the section treats a practice restriction and a compliant current-patient or current-client solicitation restriction differently, a practice restriction bundled with an otherwise-compliant patient non-solicit leaves the compliant piece exposed to the voidable one [^sdcl-53-9-11-2-practitioner-voidable][^sdcl-53-9-11-2-practitioner-exceptions].
 
 ## Are sale-of-business non-competes enforceable in South Dakota? {#sale-of-business}
 
@@ -110,7 +110,7 @@ The key drafting move is to tie the restriction to purchased goodwill. A buyer m
 
 South Dakota also recognizes a parallel exception for partnerships. On or in anticipation of dissolution, partners may agree not to carry on a similar business, though the permitted geography is tighter than the goodwill-sale rule, reaching only the same municipality where the partnership did business [^sdcl-53-9-10-partnership-dissolution].
 
-South Dakota recognizes a third sale-of-business lane for ownership-interest transfers. Under House Bill 1180, which took effect July 1, 2026, the parties to a business entity's governing document, or to a contract for the purchase, sale, or transfer of an ownership interest in the entity, may agree that a departing owner not engage in the same or similar business within the entity's specified geographic area for up to three years from the date of transfer [^hb-1180-owner-entity-transfer]. That fills the space between the goodwill-sale exception in SDCL 53-9-9 and the partnership-dissolution exception in SDCL 53-9-10 by expressly reaching transfers of ownership interests in entities such as LLCs and corporations, and permits a longer three-year restriction than the two-year ceiling on employee covenants.
+South Dakota recognizes a third sale-of-business lane for ownership-interest transfers. Under House Bill 1180 (SDCL 53-9-10.1), which took effect July 1, 2026, the parties to a business entity's governing document, or to a contract for the purchase, sale, or transfer of an ownership interest in the entity, may agree that a departing owner not engage in the same or similar business within the entity's specified geographic area for up to three years from the date of transfer [^hb-1180-owner-entity-transfer]. That fills the space between the goodwill-sale exception in SDCL 53-9-9 and the partnership-dissolution exception in SDCL 53-9-10 by expressly reaching transfers of ownership interests in entities such as LLCs and corporations, and permits a longer three-year restriction than the two-year ceiling on employee covenants.
 
 > [!CAUTION]
 > **Drafting note.**
@@ -196,7 +196,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-01. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not South Dakota. This article synthesizes South Dakota primary law and is not legal advice from a South Dakota-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in South Dakota*, OpenAgreements (last updated July 1, 2026), https://openagreements.org/practice-guides/non-compete/us/south-dakota.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not South Dakota. This article synthesizes South Dakota primary law and is not legal advice from a South Dakota-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in South Dakota*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/south-dakota.
 
 [^sdcl-53-9-8-void-baseline]: **S.D. Codified Laws § 53-9-8** — "Any contract restraining exercise of a lawful profession, trade, or business is void to that extent, except as provided by §§ 53-9-9 to 53-9-12, inclusive." *S.D. Codified Laws § 53-9-8.* <https://sdlegislature.gov/Statutes/53-9-8>
 
@@ -218,6 +218,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^sdcl-53-9-11-2-practitioner-voidable]: **S.D. Codified Laws § 53-9-11.2** — "Notwithstanding § 53-9-11, a provision of a contract, entered into on or after July 1, 2023, is voidable if it restricts a practitioner, as defined in § 53-9-11.1, from practicing or otherwise providing professional services in accordance with the applicable scope of practice, after the conclusion of the practitioner's employment or after the dissolution of a partnership or other form of professional relationship." *S.D. Codified Laws § 53-9-11.2.* <https://sdlegislature.gov/Statutes/53-9-11.2>
 
+[^sdcl-53-9-11-2-community-provider-voidable]: **S.D. Codified Laws § 53-9-11.2** — "Notwithstanding § 53-9-11, a provision of a contract, entered into on or after July 1, 2026, is voidable if it restricts a community services provider, as defined in § 27B-1-17, from employment in or otherwise providing services to individuals with developmental disabilities, after the conclusion of the provider's employment or after the dissolution of a partnership or other form of contractual relationship." *S.D. Codified Laws § 53-9-11.2 (as amended by SL 2026, ch 196).* <https://sdlegislature.gov/Statutes/53-9-11.2>
+
 [^sdcl-53-9-11-1-practitioner-list]: **S.D. Codified Laws § 53-9-11.1** — "For purposes of § 53-9-11.2, a practitioner means: (1) A physician licensed in accordance with chapter 36-4; (2) A physician assistant licensed in accordance with chapter 36-4A; (3) A paramedic or emergency medical technician licensed in accordance with chapter 36-4B; (4) A respiratory care practitioner licensed in accordance with chapter 36-4C; (5) A chiropractor licensed in accordance with chapter 36-5;" *S.D. Codified Laws § 53-9-11.1.* <https://sdlegislature.gov/Statutes/53-9-11.1>
 
 [^sdcl-53-9-11-2-practitioner-exceptions]: **S.D. Codified Laws § 53-9-11.2** — "This section does not apply to any contractual provision that: (1) Is effective upon the sale of a practice or interest in a practice; or (2) Restricts a practitioner or community services provider from soliciting current patients or clients of the former employer, partnership, or other professional relationship, provided the solicitation complies with the geographic and temporal limitations as referenced in § 53-9-11." *S.D. Codified Laws § 53-9-11.2(1)-(2).* <https://sdlegislature.gov/Statutes/53-9-11.2>
@@ -230,7 +232,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^sdcl-53-9-10-partnership-dissolution]: **S.D. Codified Laws § 53-9-10** — "Partners may, upon or in anticipation of a dissolution of the partnership, agree that none of them will carry on a similar business within the same municipality where the partnership business has been transacted or within a specified part thereof." *S.D. Codified Laws § 53-9-10.* <https://sdlegislature.gov/Statutes/53-9-10>
 
-[^hb-1180-owner-entity-transfer]: **S.D. House Bill 1180 (2026)** — "In any governing document of a business entity, or as part of a contract for the purchase, sale, or transfer of an ownership interest in the entity, the parties may agree that an owner, after the transfer of the interest in the entity, may not engage, directly or indirectly, in the same or similar type of business conducted by the entity during the owner's period of ownership, within the specified geographic area in which the entity conducts business, for a period not exceeding three years from the date of transfer." *2026 S.D. House Bill 1180, § 1 (to be codified at SDCL ch. 53-9) (eff. July 1, 2026).* <https://sdlegislature.gov/Session/Bill/27031>
+[^hb-1180-owner-entity-transfer]: **S.D. Codified Laws § 53-9-10.1** — "In any governing document of a business entity, or as part of a contract for the purchase, sale, or transfer of an ownership interest in the entity, the parties may agree that an owner, after the transfer of the interest in the entity, may not engage, directly or indirectly, in the same or similar type of business conducted by the entity during the owner's period of ownership, within the specified geographic area in which the entity conducts business, for a period not exceeding three years from the date of transfer." *S.D. Codified Laws § 53-9-10.1 (enacted by SL 2026, ch 195) (eff. July 1, 2026).* <https://sdlegislature.gov/Statutes/53-9-10.1>
 
 [^franklin-partial-enforcement]: **Franklin v. Forever Venture, Inc.** — "Yet, despite the covenant being overbroad in its restraint, we need not invalidate the entire provision." *Franklin v. Forever Venture, Inc., 2005 S.D. 53, ¶ 15, 696 N.W.2d 545.* <https://www.courtlistener.com/opinion/901375/franklin-v-forever-venture-inc/#:~:text=Yet%2C%20despite%20the%20covenant%20being,not%20invalidate%20the%20entire%20provision.>
 

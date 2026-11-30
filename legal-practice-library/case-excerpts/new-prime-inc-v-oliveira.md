@@ -4,7 +4,7 @@ title: New Prime Inc. v. Oliveira
 description: 'New Prime Inc. v. Oliveira, 586 U.S. 105 (2019). — quoted in 1 document(s).'
 citation: 'New Prime Inc. v. Oliveira, 586 U.S. 105 (2019).'
 resource: 'https://www.courtlistener.com/opinion/4581525/new-prime-inc-v-oliveira/'
-timestamp: '2026-09-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

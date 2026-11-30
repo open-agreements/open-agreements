@@ -25,6 +25,15 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 ## Quoted passages
 
+### gann-v-morris-courts-have-shown-greater-reluctance-to-74bbacd1 {#gann-v-morris-courts-have-shown-greater-reluctance-to-74bbacd1}
+
+> Courts have shown greater reluctance to interfere where the contract involves the sale of a business.
+
+- supports: `sale-of-business`
+- source_cards: `gann-sale-greater-reluctance`
+- cited_by: [Non-Competes in Arizona](../non-compete/us/arizona.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1362794/gann-v-morris/#:~:text=Courts%20have%20shown%20greater%20reluctance,the%20sale%20of%20a%20business.>
+
 ### gann-v-morris-the-sale-of-such-a-business-ee2b5b2c {#gann-v-morris-the-sale-of-such-a-business-ee2b5b2c}
 
 > The sale of such a business necessarily includes the sale of good will and the purchaser has the right to assure himself as best he can of the transfer of the good will.

@@ -1,7 +1,7 @@
 {
   "topic": "non-compete",
-  "content_packaged_at": "2026-11-24",
-  "sourceCommit": "d7f0f05bd40a445e86783c2a41d99a189d612199",
+  "content_packaged_at": "2026-11-30",
+  "sourceCommit": "f0937371b6c58e85282ec07dc9023c4b44d891c3",
   "canonicalBase": "https://openagreements.org/practice-guides/non-compete",
   "license": "CC BY 4.0",
   "jurisdictions": [
@@ -14,7 +14,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -26,8 +26,8 @@
       "law_checked_through": "2026-06-01",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-28",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "American Samoa",
@@ -38,7 +38,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -50,7 +50,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -62,8 +62,8 @@
       "law_checked_through": "2026-06-02",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "Australia",
@@ -71,10 +71,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au",
       "file": "content/au.md",
-      "law_checked_through": "2026-06-16",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-12-13",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -83,10 +83,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory",
       "file": "content/australian-capital-territory.md",
-      "law_checked_through": "2026-10-15",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2027-04-13",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -98,7 +98,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -119,10 +119,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/colorado",
       "file": "content/colorado.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -131,10 +131,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/connecticut",
       "file": "content/connecticut.md",
-      "law_checked_through": "2026-10-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2027-03-31",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -146,8 +146,8 @@
       "law_checked_through": "2026-06-02",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "District of Columbia",
@@ -158,7 +158,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -167,10 +167,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/florida",
       "file": "content/florida.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -179,10 +179,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/georgia",
       "file": "content/georgia.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -194,7 +194,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -203,10 +203,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/hawaii",
       "file": "content/hawaii.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -218,8 +218,8 @@
       "law_checked_through": "2026-06-02",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "Illinois",
@@ -227,10 +227,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/illinois",
       "file": "content/illinois.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -242,7 +242,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -266,8 +266,8 @@
       "law_checked_through": "2026-06-02",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "Kansas",
@@ -275,10 +275,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/kansas",
       "file": "content/kansas.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -287,10 +287,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/kentucky",
       "file": "content/kentucky.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -299,10 +299,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/louisiana",
       "file": "content/louisiana.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -311,10 +311,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/maine",
       "file": "content/maine.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -323,10 +323,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/maryland",
       "file": "content/maryland.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -338,7 +338,7 @@
       "law_checked_through": "2026-07-11",
       "human_reviewed_at": null,
       "next_review_due": "2027-01-07",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -359,11 +359,11 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/minnesota",
       "file": "content/minnesota.md",
-      "law_checked_through": "2026-05-27",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-23",
-      "content_packaged_at": "2026-11-24",
-      "stale": true
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
+      "stale": false
     },
     {
       "jurisdiction": "Mississippi",
@@ -374,7 +374,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -386,7 +386,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -395,10 +395,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/montana",
       "file": "content/montana.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -407,10 +407,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/nebraska",
       "file": "content/nebraska.md",
-      "law_checked_through": "2026-10-15",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2027-04-13",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -422,8 +422,8 @@
       "law_checked_through": "2026-06-02",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "New Hampshire",
@@ -431,10 +431,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/new-hampshire",
       "file": "content/new-hampshire.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -458,7 +458,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -467,10 +467,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/new-south-wales",
       "file": "content/new-south-wales.md",
-      "law_checked_through": "2026-10-15",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2027-04-13",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -482,7 +482,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -491,10 +491,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/north-carolina",
       "file": "content/north-carolina.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -506,8 +506,8 @@
       "law_checked_through": "2026-06-02",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "Northern Territory, Australia",
@@ -515,10 +515,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/northern-territory",
       "file": "content/northern-territory.md",
-      "law_checked_through": "2026-06-10",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-12-07",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -530,7 +530,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -551,10 +551,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/oregon",
       "file": "content/oregon.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -563,10 +563,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/pennsylvania",
       "file": "content/pennsylvania.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -578,7 +578,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -587,10 +587,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/puerto-rico",
       "file": "content/puerto-rico.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -599,10 +599,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/queensland",
       "file": "content/queensland.md",
-      "law_checked_through": "2026-10-15",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2027-04-13",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -614,8 +614,8 @@
       "law_checked_through": "2026-06-02",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
-      "stale": false
+      "content_packaged_at": "2026-11-30",
+      "stale": true
     },
     {
       "jurisdiction": "Singapore",
@@ -626,7 +626,7 @@
       "law_checked_through": "2026-06-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -635,10 +635,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/south-australia",
       "file": "content/south-australia.md",
-      "law_checked_through": "2026-06-10",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-12-07",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -647,10 +647,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/south-carolina",
       "file": "content/south-carolina.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -659,10 +659,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/south-dakota",
       "file": "content/south-dakota.md",
-      "law_checked_through": "2026-07-01",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-12-28",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -671,10 +671,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/tasmania",
       "file": "content/tasmania.md",
-      "law_checked_through": "2026-06-10",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-12-07",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -683,10 +683,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/tennessee",
       "file": "content/tennessee.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -695,10 +695,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/texas",
       "file": "content/texas.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -707,10 +707,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/utah",
       "file": "content/utah.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -722,7 +722,7 @@
       "law_checked_through": "2026-10-09",
       "human_reviewed_at": null,
       "next_review_due": "2027-04-07",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -731,10 +731,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/victoria",
       "file": "content/victoria.md",
-      "law_checked_through": "2026-06-10",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-12-07",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -743,10 +743,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/virgin-islands",
       "file": "content/virgin-islands.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -758,7 +758,7 @@
       "law_checked_through": "2026-07-03",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-30",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -770,7 +770,7 @@
       "law_checked_through": "2026-09-30",
       "human_reviewed_at": null,
       "next_review_due": "2027-03-29",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -779,10 +779,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/west-virginia",
       "file": "content/west-virginia.md",
-      "law_checked_through": "2026-06-02",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-29",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -791,10 +791,10 @@
       "countryCode": "AU",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/au/western-australia",
       "file": "content/western-australia.md",
-      "law_checked_through": "2026-06-10",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-12-07",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -803,10 +803,10 @@
       "countryCode": "US",
       "canonicalUrl": "https://openagreements.org/practice-guides/non-compete/us/wisconsin",
       "file": "content/wisconsin.md",
-      "law_checked_through": "2026-06-03",
+      "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
-      "next_review_due": "2026-11-30",
-      "content_packaged_at": "2026-11-24",
+      "next_review_due": "2027-05-27",
+      "content_packaged_at": "2026-11-30",
       "stale": false
     },
     {
@@ -818,7 +818,7 @@
       "law_checked_through": "2026-04-14",
       "human_reviewed_at": null,
       "next_review_due": "2026-10-11",
-      "content_packaged_at": "2026-11-24",
+      "content_packaged_at": "2026-11-30",
       "stale": true
     }
   ]

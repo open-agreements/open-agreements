@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Apprio, Inc. v. Zaccari, 104 F.4th 897 (D.C. Cir. 2024).'
 resource: 'https://www.courtlistener.com/opinion/9682413/apprio-inc-v-neil-zaccari/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

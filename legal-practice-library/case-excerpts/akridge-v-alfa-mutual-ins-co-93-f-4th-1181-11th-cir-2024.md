@@ -7,7 +7,7 @@ description: >-
 citation: 'Akridge v. Alfa Mutual Ins. Co., 93 F.4th 1181 (11th Cir. 2024).'
 resource: >-
   https://law.justia.com/cases/federal/appellate-courts/ca11/22-12045/22-12045-2024-02-16.html
-timestamp: '2026-04-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

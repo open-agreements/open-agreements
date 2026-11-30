@@ -5,7 +5,7 @@ description: >-
   Data residency issues for AI-assisted legal review, including EU, UK, Canada,
   and Australia transfer rules, vendor regions, and metadata logs.
 resource: 'https://openagreements.org/practice-guides/ai-vendors/data-residency-options'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 tags:
   - ai-vendors
   - data-residency-options
@@ -49,7 +49,7 @@ For practical purposes, `region` now means at least four different things: where
 | --- | --- | --- |
 | AWS Bedrock | `In-Region` means "Your requests never leave the AWS Region you specify"[^amazon-bedrock-regional-availability]. Geographic routing keeps prompts and outputs inside a defined geography such as the EU, Japan, or Australia. [^amazon-bedrock-regional-availability][^amazon-bedrock-geographic-cross-region-inference] | `Geo` is not single-region. Prompts and outputs may move within the geography. `Global` removes the boundary entirely. [^amazon-bedrock-regional-availability] |
 | Google Vertex AI | Google says data at rest "remains at rest in that location"[^google-cloud-data-residency], and ML processing occurs in the specific region or multi-region where the request is made for listed endpoints and models, including Canada, the UK, and Australia in the current tables. [^google-cloud-data-residency] | Google is equally clear that unlisted regional endpoints have no ML-processing location guarantee. [^google-cloud-data-residency] |
-| OpenAI API | OpenAI now offers regional storage for the API in Europe, Australia, Canada, Japan, India, Singapore, South Korea, the UK, the UAE, and the US. [^openai-data-controls-in-the-openai-platform] | Regional processing is only available in Europe and the US. OpenAI also says data residency does not apply to system data, and non-US regions require abuse-monitoring approval plus a ZDR amendment. [^openai-data-controls-in-the-openai-platform] |
+| OpenAI API | OpenAI now offers regional storage for the API in Europe, Australia, Canada, Japan, India, Singapore, South Korea, the UK, the UAE, and the US. [^openai-data-controls-in-the-openai-platform] | Regional storage is not regional processing. OpenAI's data-residency guide says storage support in a region does not imply processing support there, and that in Australia, India, and Japan regional processing is supported for gpt-6-luna. OpenAI also says data residency does not apply to system data. [^openai-data-residency-storage-not-processing][^openai-data-residency-regional-processing][^openai-data-residency-system-data] |
 | Anthropic direct API | Anthropic's first-party API lets a caller choose `global` or `us` inference, and exposes that as a per-request control. [^anthropic-data-residency] | The workspace geo is still US only. So direct Anthropic does not presently offer EU, UK, Canadian, or Australian at-rest geography on its own platform. [^anthropic-data-residency] |
 
 Two consequences follow from that table.
@@ -74,7 +74,7 @@ The final unsettled point is definitional. Providers increasingly separate `cust
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-04-20. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Data residency options for AI-assisted legal review*, OpenAgreements (last updated April 20, 2026), https://openagreements.org/practice-guides/ai-vendors/data-residency-options.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Data residency options for AI-assisted legal review*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/ai-vendors/data-residency-options.
 
 [^regulation-eu-2016-679-art-44]: **Regulation (EU) 2016/679, art. 44** — "shall take place only if" *Regulation (EU) 2016/679, art. 44.* <https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=OJ%3AJOL_2016_119_R_0001>
 
@@ -111,6 +111,12 @@ The final unsettled point is definitional. Providers increasingly separate `cust
 [^anthropic-data-residency]: **Anthropic, Data residency** — "Data residency controls let you manage where your data is processed and stored." *Anthropic, Data residency.* <https://platform.claude.com/docs/en/build-with-claude/data-residency>
 
 [^amazon-bedrock-geographic-cross-region-inference]: **Amazon Bedrock, Geographic cross-Region inference** — "Geographic cross-Region inference keeps data processing within specified geographic boundaries (US, EU, APAC, etc.) while providing higher throughput than single-region inference." *Amazon Bedrock, Geographic cross-Region inference.* <https://docs.aws.amazon.com/bedrock/latest/userguide/geographic-cross-region-inference.html>
+
+[^openai-data-residency-storage-not-processing]: **OpenAI API docs, Data residency** — "Support for regional storage does not imply support for regional processing." *OpenAI API docs, Data residency (retrieved Nov. 28, 2026).* <https://developers.openai.com/api/docs/guides/data-residency>
+
+[^openai-data-residency-regional-processing]: **OpenAI API docs, Data residency** — "In Australia, India, and Japan, gpt-6-luna supports regional processing." *OpenAI API docs, Data residency (retrieved Nov. 28, 2026).* <https://developers.openai.com/api/docs/guides/data-residency>
+
+[^openai-data-residency-system-data]: **OpenAI API docs, Data residency** — "Data residency does not apply to system data, which may be stored and processed outside the selected region." *OpenAI API docs, Data residency (retrieved Nov. 28, 2026).* <https://developers.openai.com/api/docs/guides/data-residency>
 
 [^openai-data-controls-in-the-openai-platform-2]: **OpenAI, Data controls in the OpenAI platform** — "As of March 1, 2023, data sent to the OpenAI API is not used to train or improve OpenAI models (unless you explicitly opt in to share data with us)." *OpenAI, Data controls in the OpenAI platform.* <https://developers.openai.com/api/docs/guides/your-data>
 

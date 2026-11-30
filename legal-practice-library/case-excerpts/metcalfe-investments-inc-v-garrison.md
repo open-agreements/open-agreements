@@ -7,7 +7,7 @@ description: >-
 citation: 'Metcalfe Invs., Inc. v. Garrison, 919 P.2d 1356, 1361 (Alaska 1996).'
 resource: >-
   https://www.courtlistener.com/opinion/1274957/metcalfe-investments-inc-v-garrison/
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/alaska'

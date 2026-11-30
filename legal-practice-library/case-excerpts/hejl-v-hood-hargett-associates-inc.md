@@ -7,7 +7,7 @@ description: >-
 citation: 'Hejl v. Hood, Hargett & Assocs., 196 N.C. App. 299 (2009).'
 resource: >-
   https://www.courtlistener.com/opinion/1283156/hejl-v-hood-hargett-associates-inc/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

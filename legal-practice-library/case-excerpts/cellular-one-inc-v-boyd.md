@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Cellular One, Inc. v. Boyd, 653 So. 2d 30 (La. Ct. App. 1995).'
 resource: 'https://www.courtlistener.com/opinion/1154814/cellular-one-inc-v-boyd/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'

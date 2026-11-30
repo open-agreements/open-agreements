@@ -7,7 +7,7 @@ description: >-
 citation: 'Fifield v. Premier Dealer Services, Inc., 2013 IL App (1st) 120327.'
 resource: >-
   https://www.courtlistener.com/opinion/3148347/fifield-v-premier-dealer-services-inc/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/illinois'

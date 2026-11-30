@@ -4,7 +4,7 @@ title: Beilfuss v. Huffy Corp.
 description: 'Beilfuss v. Huffy Corp., 2004 WI App 118. — quoted in 2 document(s).'
 citation: 'Beilfuss v. Huffy Corp., 2004 WI App 118.'
 resource: 'https://www.courtlistener.com/opinion/2084488/beilfuss-v-huffy-corp/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

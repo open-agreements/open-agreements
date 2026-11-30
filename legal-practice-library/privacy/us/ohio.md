@@ -8,7 +8,7 @@ description: >-
   cybersecurity safe harbor. Federal law adds the FTC Act ban on deceptive
   practices and sector rules under GLBA, HIPAA, and COPPA.
 resource: 'https://openagreements.org/practice-guides/privacy/us/ohio'
-timestamp: '2026-09-27'
+timestamp: '2026-11-28'
 tags:
   - privacy
   - Ohio
@@ -123,7 +123,7 @@ The Act also covers only a consumer transaction: a sale or other transfer of goo
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-09-27. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Ohio. This article synthesizes Ohio primary law and is not legal advice from an Ohio-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Ohio Consumer Privacy Law*, OpenAgreements (last updated September 27, 2026), https://openagreements.org/practice-guides/privacy/us/ohio.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Ohio. This article synthesizes Ohio primary law and is not legal advice from an Ohio-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Ohio Consumer Privacy Law*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/ohio.
 
 [^q1-breach-duty]: **Ohio Rev. Code § 1349.19** — "Any person that owns or licenses computerized data that includes personal information shall disclose any breach of the security of the system, following its discovery or notification of the breach of the security of the system, to any resident of this state whose personal information was, or reasonably is believed to have been, accessed and acquired by an unauthorized person if the access and acquisition by the unauthorized person causes or reasonably is believed will cause a material risk of identity theft or other fraud to the resident." *Ohio Rev. Code § 1349.19(B)(1).* <https://codes.ohio.gov/ohio-revised-code/section-1349.19>
 
@@ -139,7 +139,7 @@ The Act also covers only a consumer transaction: a sale or other transfer of goo
 
 [^q1-glba-notice]: **GLBA privacy notice** — "Except as otherwise provided in this subchapter, a financial institution may not, directly or through any affiliate, disclose to a nonaffiliated third party any nonpublic personal information, unless such financial institution provides or has provided to the consumer a notice that complies with section 6803 of this title." *15 U.S.C. § 6802(a).* <https://www.law.cornell.edu/uscode/text/15/6802#:~:text=Except%20as%20otherwise%20provided%20in,section%206803%20of%20this%20title.>
 
-[^q1-hipaa-notice]: **HIPAA Notice of Privacy Practices** — "Except as provided by paragraph (a)(3) or (4) of this section, an individual has a right to adequate notice of the uses and disclosures of protected health information that may be made by the covered entity, and of the individual's rights and the covered entity's legal duties with respect to protected health information." *45 C.F.R. § 164.520(a)(1).* <https://www.law.cornell.edu/cfr/text/45/164.520#:~:text=Except%20as%20provided%20by%20paragraph,respect%20to%20protected%20health%20information.>
+[^q1-hipaa-notice]: **HIPAA Notice of Privacy Practices** — "an individual has a right to adequate notice of the uses and disclosures of protected health information that may be made by the covered entity, and of the individual's rights and the covered entity's legal duties with respect to protected health information. (2) Notice requirements for covered entities creating or maintaining records subject to 42 U.S.C. 290dd-2. As provided in 42 CFR 2.22, an individual who is the subject of records protected under 42 CFR part 2 has a right to adequate notice of the uses and disclosures of such records, and of the individual's rights and the covered entity's legal duties with respect to such records." *45 C.F.R. § 164.520(a)(1)–(2).* <https://www.law.cornell.edu/cfr/text/45/164.520#:~:text=an%20individual%20has%20a%20right,with%20respect%20to%20such%20records.>
 
 [^q1-coppa-notice]: **COPPA** — "(A) require the operator of any website or online service directed to children that collects personal information from children or the operator of a website or online service that has actual knowledge that it is collecting personal information from a child— (i) to provide notice on the website of what information is collected from children by the operator, how the operator uses such information, and the operator’s disclosure practices for such information;" *15 U.S.C. § 6502(b)(1)(A)(i).* <https://www.law.cornell.edu/uscode/text/15/6502#:~:text=(A)%20require%20the%20operator%20of,disclosure%20practices%20for%20such%20information%3B>
 

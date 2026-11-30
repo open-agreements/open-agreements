@@ -7,7 +7,7 @@ description: >-
   non-disparagement under the five-factor common-law reasonableness test, where
   an overbroad covenant fails whole and no court will narrow or reform it.
 resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - checklist
@@ -101,7 +101,7 @@ Review every item below the way a South Carolina court would: a non-compete is a
 
 ## Physician-specific notices and carve-outs {#physician-specific-notices-and-carve-outs}
 
-- [ ] **Physician rights and notices** (Recommended) — South Carolina has no enacted physician carve-out today: a physician covenant is reviewed under the ordinary five-factor test, with patient access to care a likely pressure point on the public-policy factor. Watch the legislature, though — H.4767 would declare physician noncompete clauses against the public policy of the State, and as of this review it had passed the House and drawn a favorable Senate committee report without being enacted. The dedicated clause should state the agreement's actual treatment of physicians under current law, and any physician deal signed now should be priced with the pending bill in mind rather than drafted as if it had already passed. [^sc-h4767-bill][^sc-team-ia-phys] [#address-physician-specific-rights]
+- [ ] **Physician rights and notices** (Recommended) — South Carolina has no enacted physician carve-out today: a physician covenant is reviewed under the ordinary five-factor test, with patient access to care a likely pressure point on the public-policy factor. H.4767 would have declared physician noncompete clauses against the public policy of the State; it passed the House in 2026, but its official history records no Senate vote and it was not enacted. The dedicated clause should state the agreement's actual treatment of physicians under current law, not under a bill that never became law. [^sc-h4767-bill][^sc-h4767-bill-history][^sc-team-ia-phys] [#address-physician-specific-rights]
 
 ## No conflicting obligations {#no-conflicting-obligations}
 
@@ -157,7 +157,7 @@ The five items below exist only on this South Carolina page: they implement the 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Carolina (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — South Carolina*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/south-carolina.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Carolina (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — South Carolina*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/south-carolina.
 
 [^sc-kerrigan-customers-cover]: **Standard Register Co. v. Kerrigan** — "A restrictive covenant, therefore, is reasonable if it is designed to protect the employer against loss of his customers." *Standard Register Co. v. Kerrigan, 238 S.C. 54, 119 S.E.2d 533 (1961).* <https://www.courtlistener.com/opinion/1356432/standard-register-co-v-kerrigan/#:~:text=A%20restrictive%20covenant%2C%20therefore%2C%20is,against%20loss%20of%20his%20customers.>
 
@@ -213,7 +213,9 @@ The five items below exist only on this South Carolina page: they implement the 
 
 [^mclaren-macomb-nondisparagement]: **NLRB news release on McLaren Macomb, 372 NLRB No. 58 (2023)** — "simply offering employees a severance agreement that requires them to broadly give up their rights under Section 7 of the Act violates Section 8(a)(1) of the Act." *McLaren Macomb, 372 NLRB No. 58 (2023); NLRB Office of Public Affairs (Feb. 21, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
-[^sc-h4767-bill]: **H.4767, Physician Noncompete Contract Prohibition Act** — "Contracts with physicians containing noncompete clauses are considered interference with the establishment or maintenance of a patient's choice of physician and are against the public policy of the State of South Carolina." *H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (passed House Mar. 26, 2026; favorable Senate committee report May 5, 2026; not enacted).* <https://www.scstatehouse.gov/sess126_2025-2026/prever/4767_20260505.htm>
+[^sc-h4767-bill]: **H.4767, Physician Noncompete Contract Prohibition Act** — "Contracts with physicians containing noncompete clauses are considered interference with the establishment or maintenance of a patient's choice of physician and are against the public policy of the State of South Carolina." *H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (passed House Mar. 26, 2026; favorable Senate committee report May 5, 2026; no further action before the session ended; not enacted).* <https://www.scstatehouse.gov/sess126_2025-2026/prever/4767_20260505.htm>
+
+[^sc-h4767-bill-history]: **H.4767 bill history, S.C. General Assembly** — "03/25/26 House Read second time (House Journal-page 56) 03/25/26 House Roll call Yeas-65 Nays-50 (House Journal-page 62) 03/26/26 House Read third time and sent to Senate (House Journal-page 64) 03/26/26 House Roll call Yeas-58 Nays-53 (House Journal-page 64) 03/26/26 Senate Introduced and read first time (Senate Journal-page 13) 03/26/26 Senate Referred to Committee on Labor, Commerce and Industry (Senate Journal-page 13) 05/05/26 Senate Committee report: Favorable Labor, Commerce and Industry" *H.4767, 126th Gen. Assemb., Reg. Sess. (S.C. 2026) (bill history).* <https://www.scstatehouse.gov/billsearch.php?billnumbers=4767&session=126&summary=B>
 
 [^sc-team-ia-phys]: **Team IA, Inc. v. Lucas** — "A covenant not to compete will be upheld only if it is: (1) necessary for the protection of the legitimate interest of the employer; (2) reasonably limited in its operation with respect to time and place; (3) not unduly harsh and oppressive in curtailing the legitimate efforts of the employee to earn a livelihood; (4) reasonable from the standpoint of sound public policy; and (5) supported by valuable consideration." *Team IA, Inc. v. Lucas, 395 S.C. 237, 717 S.E.2d 103 (Ct. App. 2011).* <https://www.courtlistener.com/opinion/2507693/team-ia-inc-v-lucas/#:~:text=A%20covenant%20not%20to%20compete,(5)%20supported%20by%20valuable%20consideration.>
 

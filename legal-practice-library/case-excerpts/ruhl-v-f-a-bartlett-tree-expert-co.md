@@ -7,7 +7,7 @@ description: >-
 citation: 'Ruhl v. F. A. Bartlett Tree Expert Co., 245 Md. 118 (1967).'
 resource: >-
   https://www.courtlistener.com/opinion/2292892/ruhl-v-f-a-bartlett-tree-expert-co/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

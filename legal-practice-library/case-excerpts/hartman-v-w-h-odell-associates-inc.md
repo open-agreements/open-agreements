@@ -7,7 +7,7 @@ description: >-
 citation: 'Hartman v. W.H. Odell & Assocs., 117 N.C. App. 307 (1994).'
 resource: >-
   https://www.courtlistener.com/opinion/1305744/hartman-v-wh-odell-and-associates-inc/
-timestamp: '2026-11-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

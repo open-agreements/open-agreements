@@ -8,7 +8,7 @@ citation: >-
   Wallis Nominees (Computing) Pty Ltd v Pickett [2013] VSCA 24 (Warren CJ and
   Davies AJA).
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSCA/2013/24.html'
-timestamp: '2026-06-10'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au/victoria'

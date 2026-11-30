@@ -4,7 +4,7 @@ title: Roessler v. Burwell
 description: 'Roessler v. Burwell, 119 Conn. 289 (1934). — quoted in 2 document(s).'
 citation: 'Roessler v. Burwell, 119 Conn. 289 (1934).'
 resource: 'https://www.courtlistener.com/opinion/3323907/roessler-v-burwell/'
-timestamp: '2026-10-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'

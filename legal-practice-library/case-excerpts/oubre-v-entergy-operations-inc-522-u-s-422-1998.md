@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Oubre v. Entergy Operations, Inc., 522 U.S. 422 (1998).'
 resource: 'https://www.law.cornell.edu/supremecourt/text/522/422'
-timestamp: '2026-04-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

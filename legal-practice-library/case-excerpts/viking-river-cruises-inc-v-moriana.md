@@ -7,7 +7,7 @@ description: >-
 citation: 'Viking River Cruises, Inc. v. Moriana, 596 U.S. 639 (2022).'
 resource: >-
   https://www.courtlistener.com/opinion/6477853/viking-river-cruises-inc-v-moriana/
-timestamp: '2026-09-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

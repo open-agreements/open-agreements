@@ -19,10 +19,6 @@ tags:
 
 A practice note on Arizona wage and hour law covering the state minimum wage and its annual cost-of-living adjustment, the absence of a state overtime or break mandate for private employers, final pay deadlines, multiplier penalties for late payment, payday and pay statement rules, the economic realities classification test, the partial tip credit, and the administrative and civil routes for enforcement.
 
-Arizona wage and hour law sits in two places at once. The state has its own minimum wage, its own paydays and final-pay deadlines, and its own damages rules for unpaid wages. Its own hours-of-work provisions are written for employment by or on behalf of the state or a political subdivision. The overtime section below sets out the federal rule that covers work outside that.
-
-This note walks through the topics employers and employees ask about most. Every legal point below is tied to a specific statute, rule, or agency notice. Where the research for this note did not verify a source on a point, the note says so plainly instead of filling the gap.
-
 ## What is the minimum wage? {#minimum-wage}
 
 **Short answer.** Arizona's minimum wage is $15.15 an hour, a rate that took effect on January 1, 2026 [^ica-2026-rate]. That number comes from the Industrial Commission of Arizona, which announces the adjusted rate; the statute itself supplies the adjustment mechanism rather than the current figure [^ars-23-363-b-indexation].

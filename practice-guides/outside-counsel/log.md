@@ -1,5 +1,17 @@
 # Outside Counsel Update Log
 
+## 2026-11-28
+* **Update**: content(fee-dispute): peer-review round 2 (NY fee quote carries the schedule; California variation sentence rests on the fee cards) (07823d9)
+* **Update**: content(switching-counsel): Texas termination rule is now 1.16(d); re-card Virginia's file-return rule (2cb1142)
+* **Update**: content(switching-counsel): drop withdrawn Virginia LEO 1690 as current support (33f4d77)
+* **Update**: content: complete-sentence quotes for the CT notice, DE § 705, CT definition and LEO 1707 cards (497c480)
+* **Update**: content: migrate the offer-letter classification guide to Q&A-only; semantic ids for two new cards (8805b07)
+* **Update**: content: peer-review round 1 (CT definition and posting cards; LEO 1707 per-se and disclosure cards; full LACBA schedule plus San Diego) (8a012ca)
+* **Update**: content(counsel-file-withholding): New Jersey abolished the retaining lien in 2013; fix three New York cards (9c63d4a)
+* **Update**: content: Connecticut PA 26-73 monitoring notice, mis-sectioned CT/DE cards, fee-dispute source repairs (b2ed973)
+* **Update**: content: peer-review round 1 fixes (VA Rule 1.16(e) copies paragraph; SBA operating-company ownership) (ed31db9)
+* **Update**: content(fee-dispute): cite the State Bar page's current URL; NY fee card quotes the source's ligatures verbatim (fba2242)
+
 ## 2026-10-06
 * **Update**: content(switching-counsel): cut Thomson Reuters, Reuters, Bloomberg Law and Crosby citations (#3116) (1883be9)
 * **Update**: content(fee-dispute): cite Delaney v. Dickey from the New Jersey courts (#3116) (e8a4fa8)

@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Tatge v. Chambers & Owen, Inc., 219 Wis. 2d 99, 579 N.W.2d 217 (1998).'
 resource: 'https://www.courtlistener.com/opinion/2053665/tatge-v-chambers-owen-inc/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

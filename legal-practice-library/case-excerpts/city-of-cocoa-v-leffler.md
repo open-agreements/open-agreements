@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'City of Cocoa v. Leffler, 762 So. 2d 1052 (Fla. 5th DCA 2000).'
 resource: 'https://www.courtlistener.com/opinion/1712812/city-of-cocoa-v-leffler/'
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/florida'

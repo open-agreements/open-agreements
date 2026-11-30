@@ -7,7 +7,7 @@ description: >-
 citation: 'Bush v. National School Studios, Inc., 139 Wis. 2d 635 (1987).'
 resource: >-
   https://www.courtlistener.com/opinion/1236111/bush-v-national-school-studios-inc/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

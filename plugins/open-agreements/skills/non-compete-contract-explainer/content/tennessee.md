@@ -2,10 +2,10 @@
 jurisdiction: "Tennessee"
 slug: tennessee
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/tennessee
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/tennessee · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/tennessee · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Tennessee[^about]
 
@@ -29,9 +29,9 @@ Tennessee enforces non-competes that are reasonable and protect a legitimate bus
 | Question | Tennessee |
 | --- | --- |
 | **Are non-competes enforceable?** | Allowed if reasonable |
-| **Bottom line** | Tennessee enforces a non-compete that is reasonable and protects a legitimate business interest; a 2026 statute effective July 1, 2026 will void covenants against employees earning under $70,000 and add rebuttable time-reasonableness presumptions. |
+| **Bottom line** | Tennessee enforces a non-compete that is reasonable and protects a legitimate business interest; a 2026 statute in effect since July 1, 2026 voids covenants against employees whose annualized compensation is under $70,000 and adds rebuttable time-reasonableness presumptions. |
 | **Main law or case** | Common law governs, supplemented by a new statute; Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984). Tenn. Code Ann. § 50-1-210(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026). Tenn. Code Ann. § 50-1-211(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026). |
-| **Main exceptions** | Coming July 1, 2026 — $70,000 pay-threshold ban; health-care-provider safe harbor (§ 63-1-148; emergency-medicine physicians excluded, covenants void under Udom); sale-of-business longer presumption; non-solicits/NDAs preserved |
+| **Main exceptions** | Since July 1, 2026 — $70,000 pay-threshold ban; health-care-provider safe harbor (§ 63-1-148; emergency-medicine physicians excluded, covenants void under Udom); sale-of-business longer presumption; non-solicits/NDAs preserved |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Yes |
 | **Restriction extended during a breach?** | Open question — 2026 statute silent |
@@ -39,11 +39,11 @@ Tennessee enforces non-competes that are reasonable and protect a legitimate bus
 
 ## Are employee non-compete agreements enforceable in Tennessee? {#employee-non-compete-enforceability}
 
-**Short answer.** Sometimes. Tennessee enforces a non-compete that is reasonable and protects a legitimate business interest, but it treats the covenant as a disfavored restraint of trade. A new statute effective July 1, 2026 adds rebuttable time-reasonableness presumptions and makes a non-compete void against any employee earning less than $70,000 a year [^hasty-disfavored][^s50-1-211-threshold][^s50-1-210-presumptions].
+**Short answer.** Tennessee enforces a reasonable non-compete protecting a legitimate business interest, except against an employee whose annualized compensation is less than $70,000 [^hasty-disfavored][^hasty-special-facts-overview][^s50-1-211-threshold]. Courts treat the covenant as a disfavored restraint of trade that must protect a legitimate business interest, and a statute in effect since July 1, 2026 adds rebuttable time-reasonableness presumptions [^hasty-not-favored-overview][^hasty-special-facts-overview][^s50-1-210-time-presumptions-overview][^s50-1-210-presumptions].
 
 Tennessee has no general statute banning all ordinary employee non-competes; enforceability is governed by common law, supplemented by the 2026 statute's time presumptions and its bar on covenants for employees earning under $70,000. Under that common law, covenants not to compete are *not favored* because they restrain trade, but they are not void on their face and will be enforced when reasonable under the circumstances [^hasty-disfavored]. Tennessee's general restraint-of-trade statute separately declares competition-lessening combinations void as a matter of public policy, which is the policy backdrop courts invoke when they call non-competes disfavored [^s47-25-101-restraint].
 
-The 2026 legislation does not displace that reasonableness analysis. It layers two statutory rules on top of it: time presumptions a court must apply, and an outright bar on non-competes for lower-paid employees. Both take effect July 1, 2026 and apply to proceedings occurring and to agreements entered into, renewed, or amended on or after that date [^s50-1-210-presumptions].
+The 2026 legislation does not displace that reasonableness analysis. It layers two statutory rules on top of it: time presumptions a court must apply, and an outright bar on non-competes for lower-paid employees. Both took effect July 1, 2026 and apply to proceedings occurring and to agreements entered into, renewed, or amended on or after that date [^s50-1-210-presumptions].
 
 "They are not, however, invalid per se and may be enforced, provided, they are reasonable under the particular circumstances."[^hasty-disfavored]
 
@@ -183,7 +183,7 @@ Those requirements limit the common tactic of using an out-of-state choice-of-la
 > [!NOTE]
 > **Practice note.**
 >
-> Treat July 1, 2026 as a hard line. Agreements entered into, renewed, or amended on or after that date are subject to the new $70,000 bar and the time presumptions, so review form non-competes and any covenant up for renewal before that date, and confirm each covered employee clears the compensation threshold [^dev-effective][^dev-threshold].
+> A form non-compete signed, renewed, or amended on or after July 1, 2026 without checking the employee's annualized compensation against the $70,000 threshold, or with a term past the time presumptions, is exposed to the statute's bar or to a presumption of unreasonableness [^dev-effective][^dev-threshold][^dev-time-presumptions].
 
 ## What does federal law require a non-compete or confidentiality agreement in Tennessee to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 
@@ -199,11 +199,17 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Tennessee. This article synthesizes Tennessee primary law and is not legal advice from a Tennessee-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Tennessee*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/tennessee.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Tennessee. This article synthesizes Tennessee primary law and is not legal advice from a Tennessee-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Tennessee*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/tennessee.
 
 [^hasty-disfavored]: **Hasty v. Rent-A-Driver, Inc.** — "They are not, however, invalid per se and may be enforced, provided, they are reasonable under the particular circumstances." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=They%20are%20not%2C%20however%2C%20invalid,reasonable%20under%20the%20particular%20circumstances.>
 
+[^hasty-special-facts-overview]: **Hasty v. Rent-A-Driver, Inc.** — "In order for an employer to be entitled to protection, there must be special facts present over and above ordinary competition." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=In%20order%20for%20an%20employer,over%20and%20above%20ordinary%20competition.>
+
 [^s50-1-211-threshold]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "Notwithstanding a law to the contrary, an employer shall not require, request, or enforce a noncompete agreement against an employee whose annualized compensation is less than seventy thousand dollars ($70,000)." *Tenn. Code Ann. § 50-1-211(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
+
+[^hasty-not-favored-overview]: **Hasty v. Rent-A-Driver, Inc.** — "Such covenants are not favored in Tennessee because they are in restraint of trade. Further, we note that the modern trend is to construe covenants favorably to the employee." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=Such%20covenants%20are%20not%20favored,covenants%20favorably%20to%20the%20employee.>
+
+[^s50-1-210-time-presumptions-overview]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "In determining the reasonableness in time of a restrictive covenant sought to be enforced after the termination of an employment or business relationship, a court shall apply the rebuttable presumptions established in this section. A court shall presume that a time restraint greater than the applicable restraint described in subdivision (b)(1), (b)(2), or (b)(3) is unreasonable." *Tenn. Code Ann. § 50-1-210(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
 
 [^s50-1-210-presumptions]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "This act takes effect July 1, 2026, the public welfare requiring it, and applies to proceedings occurring and agreements entering into, renewed, or amended, on or after that date." *2026 Tenn. Pub. Acts, ch. 934, § 3.* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
 
@@ -280,6 +286,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dev-effective]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "This act takes effect July 1, 2026, the public welfare requiring it, and applies to proceedings occurring and agreements entering into, renewed, or amended, on or after that date." *2026 Tenn. Pub. Acts, ch. 934, § 3.* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
 
 [^dev-threshold]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "Notwithstanding a law to the contrary, an employer shall not require, request, or enforce a noncompete agreement against an employee whose annualized compensation is less than seventy thousand dollars ($70,000)." *Tenn. Code Ann. § 50-1-211(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
+
+[^dev-time-presumptions]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "In determining the reasonableness in time of a restrictive covenant sought to be enforced after the termination of an employment or business relationship, a court shall apply the rebuttable presumptions established in this section. A court shall presume that a time restraint greater than the applicable restraint described in subdivision (b)(1), (b)(2), or (b)(3) is unreasonable." *Tenn. Code Ann. § 50-1-210(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

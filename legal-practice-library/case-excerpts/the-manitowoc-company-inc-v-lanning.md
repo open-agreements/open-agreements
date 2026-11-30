@@ -5,7 +5,7 @@ description: 'The Manitowoc Co., Inc. v. Lanning, 2018 WI 6. — quoted in 3 doc
 citation: 'The Manitowoc Co., Inc. v. Lanning, 2018 WI 6.'
 resource: >-
   https://www.courtlistener.com/opinion/4460470/the-manitowoc-company-inc-v-john-m-lanning/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

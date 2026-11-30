@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Scott System, Inc. v. Scott, 996 P.2d 775 (Colo. App. 2000).'
 resource: 'https://www.courtlistener.com/opinion/1316345/scott-system-inc-v-scott/'
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Brown v. TGS Mgmt. Co., 57 Cal. App. 5th 303 (2020).'
 resource: 'https://www.courtlistener.com/opinion/4805583/brown-v-tgs-management-co-llc/'
-timestamp: '2026-09-09'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

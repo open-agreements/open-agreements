@@ -2,7 +2,7 @@
 jurisdiction: "Mississippi"
 slug: mississippi
 countryCode: US
-content_packaged_at: "2026-11-24"
+content_packaged_at: "2026-11-30"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/mississippi · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/mississippi · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Mississippi[^about]
 
@@ -137,9 +137,9 @@ Any such extension still has to satisfy ordinary reasonableness. A clause tied t
 
 ## Are sale-of-business and ownership covenants treated differently in Mississippi? {#sale-of-business}
 
-**Short answer.** Yes. Covenants tied to the sale of a business or an ownership interest are treated more favorably than ordinary employment restraints, and Mississippi courts have enforced broad ones — including multi-year, multi-state covenants — when reasonable on the facts, to protect the goodwill the buyer paid for [^cooper-general-application][^cascio-extension-clause-x].
+**Short answer.** Mississippi scrutinizes the reasonableness of covenants accompanying a sale of business goodwill less closely than employment covenants [^cooper-lesser-scrutiny-sale]. Mississippi courts have enforced broad sale and ownership covenants — including multi-year, multi-state covenants — when reasonable on the facts, to protect the goodwill the buyer paid for [^cooper-general-application][^cascio-extension-clause-x].
 
-In *Cooper v. Gidden*, the seller of a sand-and-gravel business breached a covenant not to compete that he had voluntarily made on the sale; the court treated the restraint as protecting the goodwill conveyed to the buyer and explained that such covenants are given general application unless the contract makes them personal to the original buyer [^cooper-general-application]. The modern high-water mark is *Cascio v. Cascio Investments*, where a five-year covenant covering Mississippi and four other states — arising from a shareholder settlement — was enforced; the trial court found a willful and malicious breach and awarded damages, injunctive relief, and attorney's fees, and the Supreme Court affirmed the circuit court on every issue but a party-joinder point [^cascio-affirmed].
+In *Cooper v. Gidden*, the seller of a sand-and-gravel business breached a covenant not to compete that he had voluntarily made on the sale; the court held that it scrutinizes the facts supporting reasonableness to a lesser degree where the sale of a business's goodwill is involved [^cooper-lesser-scrutiny-sale], treated the restraint as protecting the goodwill conveyed to the buyer, and explained that such covenants are given general application unless the contract makes them personal to the original buyer [^cooper-general-application]. The modern high-water mark is *Cascio v. Cascio Investments*, where a five-year covenant covering Mississippi and four other states — arising from a shareholder settlement — was enforced; the trial court found a willful and malicious breach and awarded damages, injunctive relief, and attorney's fees, and the Supreme Court affirmed the circuit court on every issue but a party-joinder point [^cascio-affirmed].
 
 The same favorable treatment reaches modern ownership and buyout disputes. In the 2025 decision *Wiggins v. Southern Securities Group*, an LLC member argued that once his interest was bought out he was no longer bound by the operating agreement's non-compete; the Supreme Court disagreed, holding that the trial court did not err in finding the covenant binding and enjoining him from competing [^wiggins-bound-after-buyout]. Because the seller or departing owner has been paid, the public-policy concern about restraining a livelihood is weaker, and longer terms and wider territories survive that would fail in the pure employment context.
 
@@ -239,6 +239,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^cascio-extension-clause]: **Cascio v. Cascio Investments, LLC** — "Further, in the event of any breach of this agreement, the time period of non-competition shall be extended by the time the undersigned was in breach, even if the time period of non-competition would have otherwise expired according to the terms of this Non-Competition Agreement." *Cascio v. Cascio Investments, LLC, 327 So. 3d 59 (Miss. 2021).* <https://www.courtlistener.com/opinion/10627857/philip-t-cascio-jr-v-cascio-investments-llc-jackie-cascio-pearson-and/#:~:text=Further%2C%20in%20the%20event%20of,terms%20of%20this%20Non%2DCompetition%20Agreement.>
 
 [^q7-texas-road-boring]: **Texas Road Boring Co. of Louisiana-Mississippi v. Parker** — "Non-competition agreements are not favored in law and in considering them, courts recognize there are three major aspects to be looked to: the rights of the employer, the rights of the employee, and the rights of the public." *Texas Road Boring Co. of La.-Miss. v. Parker, 194 So. 2d 885 (Miss. 1967).* <https://www.courtlistener.com/opinion/1880375/texas-road-boring-co-of-louisiana-miss-v-parker/#:~:text=Non%2Dcompetition%20agreements%20are%20not%20favored,the%20rights%20of%20the%20public.>
+
+[^cooper-lesser-scrutiny-sale]: **Cooper v. Gidden** — "As such, we must scrutinize to a lesser degree the pertinent facts supporting a finding of reasonableness where the sale of a business's goodwill is involved." *Cooper v. Gidden, 515 So. 2d 900, 905 (Miss. 1987).* <https://www.courtlistener.com/opinion/1898073/cooper-v-gidden/#:~:text=As%20such%2C%20we%20must%20scrutinize,a%20business's%20goodwill%20is%20involved.>
 
 [^cooper-general-application]: **Cooper v. Gidden** — "A covenant not to compete will be given general application unless, by its own terms, it specifically expresses an intent that it be a personal covenant flowing only to the original obligee." *Cooper v. Gidden, 515 So. 2d 900 (Miss. 1987).* <https://www.courtlistener.com/opinion/1898073/cooper-v-gidden/#:~:text=A%20covenant%20not%20to%20compete%20will,only%20to%20the%20original%20obligee.>
 

@@ -6,7 +6,7 @@ description: >-
   Minnesota common law, statutory exceptions, nonsolicitation treatment, and
   choice-of-law limits.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/minnesota'
-timestamp: '2026-05-27'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Minnesota
@@ -78,11 +78,11 @@ This is broader than just deleting a non-compete paragraph. Commentary warns tha
 
 ## Did Minnesota add a separate rule for service-provider no-hire restrictions? {#service-contract-restrictions}
 
-**Short answer.** Yes. Effective July 1, 2024, Minnesota added a separate statute voiding certain service-contract provisions that block a customer from soliciting or hiring a service provider's worker.
+**Short answer.** Minnesota bars a service provider from restricting a customer from soliciting or hiring the provider's worker, for service contracts entered into on or after July 1, 2024, subject to a limited software-consulting exemption [^minn-181-9881-customer-no-hire-ban][^minn-2024-c110-9881-effective-date]. The exemption covers workers providing professional software-development consulting who seek work through the provider intending to be considered for a later permanent position with the customer [^minn-181-9881-software-consulting-exemption].
 
-Minn. Stat. § 181.9881 is separate from the 2023 employee non-compete statute, but it matters for staffing, consulting, and vendor agreements. It says a service provider may not restrict a customer from soliciting or hiring the service provider's employee, and an existing violating provision is void and unenforceable[^minn-181-9881-service-contract-void].
+Minn. Stat. § 181.9881 is separate from the 2023 employee non-compete statute, but it matters for staffing, consulting, and vendor agreements. It says a service provider may not restrict a customer from soliciting or hiring the service provider's employee, and a violating provision is void and unenforceable[^minn-181-9881-service-contract-void]. Although the codified text refers to existing contracts, the session law that enacted the section applies it only to contracts and agreements entered into on or after July 1, 2024 [^minn-2024-c110-9881-effective-date]. A no-hire clause in a service contract signed before that date is not voided by this statute.
 
-The statute includes independent contractors in its employee definition and requires notice to affected employees when an existing contract violates the rule [^minn-181-9881-employee-notice]. It also has a software-consulting exemption for workers seeking later permanent employment with the customer [^minn-181-9881-software-consulting-exemption].
+The statute includes independent contractors in its employee definition and requires notice to affected employees when an existing contract violates the rule [^minn-181-9881-employee-notice]. It also exempts workers providing professional software-development consulting who seek work through the service provider intending to be considered for a later permanent position with the customer [^minn-181-9881-software-consulting-exemption].
 
 ## What recent developments changed Minnesota non-compete law? {#recent-developments}
 
@@ -92,7 +92,7 @@ The statute includes independent contractors in its employee definition and requ
 
 **July 1, 2023:** The ban took effect for new agreements. Commentary treats pre-July 1, 2023 agreements as still governed by the preexisting common-law framework [^cooley-minn-181-988-not-retroactive-development][^littler-minn-181-988-existing-agreements].
 
-**July 1, 2024:** The separate service-contract statute, Minn. Stat. § 181.9881, took effect for customer no-hire restrictions in service-provider contracts [^minn-181-9881-service-contract-void-development].
+**July 1, 2024:** The separate service-contract statute, Minn. Stat. § 181.9881, took effect for customer no-hire restrictions in service-provider contracts entered into on or after that date [^minn-181-9881-service-contract-void-development][^minn-2024-c110-9881-effective-date-development].
 
 **2025 legislative context:** A 2025 bill proposed additional exceptions to section 181.988 for certain high-compensation employees [^minn-hf1768-proposed-exceptions]; it has not been enacted as of this article's publication.
 
@@ -112,7 +112,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-05-27. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Minnesota. This article synthesizes Minnesota primary law and is not legal advice from a Minnesota-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employment Non-Competes in Minnesota*, OpenAgreements (last updated May 27, 2026), https://openagreements.org/practice-guides/non-compete/us/minnesota.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Minnesota. This article synthesizes Minnesota primary law and is not legal advice from a Minnesota-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employment Non-Competes in Minnesota*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/minnesota.
 
 [^minn-181-988-voids-employment-noncompetes]: **Minn. Stat. § 181.988, subd. 2(a)** — "Any covenant not to compete contained in a contract or agreement is void and unenforceable." *Minn. Stat. § 181.988, subd. 2(a) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.988>
 
@@ -132,7 +132,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^minn-181-988-sale-business-exception]: **Minn. Stat. § 181.988, subd. 2(b)(1)** — "the covenant not to compete is agreed upon during the sale of a business. The person selling the business and the partners, members, or shareholders, and the buyer of the business may agree on a temporary and geographically restricted covenant not to compete that will prohibit the seller of the business from carrying on a similar business within a reasonable geographic area and for a reasonable length of time" *Minn. Stat. § 181.988, subd. 2(b)(1) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.988>
 
-[^minn-181-988-dissolution-exception]: **Minn. Stat. § 181.988, subd. 2(b)(2)** — "the covenant not to compete is agreed upon in anticipation of the dissolution of a business." *Minn. Stat. § 181.988, subd. 2(b)(2) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.988>
+[^minn-181-988-dissolution-exception]: **Minn. Stat. § 181.988, subd. 2(b)(2)** — "The partners, members, or shareholders, upon or in anticipation of a dissolution of a partnership, limited liability company, or corporation may agree that all or any number of the parties will not carry on a similar business within a reasonable geographic area where the business has been transacted." *Minn. Stat. § 181.988, subd. 2(b)(2) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.988>
 
 [^taft-minn-181-988-exception-reasonableness]: **Taft commentary** — "the law does not provide guidance as to what constitutes a ‘reasonable’ geographic territory or length of time for a non-competition provision to be permissible." *Taft, Minnesota Becomes Yet Another State To Ban Non-Compete Agreements (2023).* <https://www.taftlaw.com/news-events/law-bulletins/minnesota-becomes-yet-another-state-to-ban-non-compete-agreements/>
 
@@ -152,11 +152,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^littler-minn-181-988-foreign-law-templates]: **Littler Mendelson commentary** — "Many employers in Minnesota that do not currently use non-compete agreements would still need to amend template agreements to comply with this part of the proposed law." *Littler Mendelson, Minnesota Is Poised to Enact a Law Banning Virtually All Non-Compete Agreements (2023).* <https://www.littler.com/news-analysis/asap/minnesota-poised-enact-law-banning-virtually-all-non-compete-agreements>
 
+[^minn-181-9881-customer-no-hire-ban]: **Minn. Stat. § 181.9881, subd. 2(a)** — "No service provider may restrict, restrain, or prohibit in any way a customer from directly or indirectly soliciting or hiring an employee of a service provider." *Minn. Stat. § 181.9881, subd. 2(a) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.9881>
+
+[^minn-2024-c110-9881-effective-date]: **2024 Minn. Laws ch. 110, art. 2, § 12** — "This section is effective July 1, 2024, and applies to contracts and agreements entered into on or after that date." *2024 Minn. Laws ch. 110, art. 2, § 12 (effective date).* <https://www.revisor.mn.gov/laws/2024/0/Session+Law/Chapter/110/>
+
+[^minn-181-9881-software-consulting-exemption]: **Minn. Stat. § 181.9881, subd. 3** — "This section does not apply to workers providing professional business consulting for computer software development and related services who are seeking employment through a service provider with the knowledge and intention of being considered for a permanent position of employment with the customer as their employer at a later date." *Minn. Stat. § 181.9881, subd. 3 (2025).* <https://www.revisor.mn.gov/statutes/cite/181.9881>
+
 [^minn-181-9881-service-contract-void]: **Minn. Stat. § 181.9881, subd. 2(a)–(b)** — "Any provision of an existing contract that violates paragraph (a) is void and unenforceable." *Minn. Stat. § 181.9881, subd. 2(a)–(b) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.9881>
 
 [^minn-181-9881-employee-notice]: **Minn. Stat. § 181.9881, subd. 2(c)** — "the service provider must provide notice to their employees of this section and the restrictive covenant in the existing contract that violates this section." *Minn. Stat. § 181.9881, subd. 2(c) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.9881>
-
-[^minn-181-9881-software-consulting-exemption]: **Minn. Stat. § 181.9881, subd. 3** — "This section does not apply to workers providing professional business consulting for computer software development and related services" *Minn. Stat. § 181.9881, subd. 3 (2025).* <https://www.revisor.mn.gov/statutes/cite/181.9881>
 
 [^minn-181-988-void-recent]: **Minn. Stat. § 181.988, subd. 2(a)** — "Any covenant not to compete contained in a contract or agreement is void and unenforceable." *Minn. Stat. § 181.988, subd. 2(a) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.988>
 
@@ -167,6 +171,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^littler-minn-181-988-existing-agreements]: **Littler Mendelson commentary** — "non-compete agreements entered into prior to the effective date of the new law would continue to be evaluated by Minnesota courts based on the established body of case law" *Littler Mendelson, Minnesota Is Poised to Enact a Law Banning Virtually All Non-Compete Agreements (2023).* <https://www.littler.com/news-analysis/asap/minnesota-poised-enact-law-banning-virtually-all-non-compete-agreements>
 
 [^minn-181-9881-service-contract-void-development]: **Minn. Stat. § 181.9881, subd. 2(a)** — "No service provider may restrict, restrain, or prohibit in any way a customer from directly or indirectly soliciting or hiring an employee of a service provider." *Minn. Stat. § 181.9881, subd. 2(a) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.9881>
+
+[^minn-2024-c110-9881-effective-date-development]: **2024 Minn. Laws ch. 110, art. 2, § 12** — "This section is effective July 1, 2024, and applies to contracts and agreements entered into on or after that date." *2024 Minn. Laws ch. 110, art. 2, § 12 (effective date).* <https://www.revisor.mn.gov/laws/2024/0/Session+Law/Chapter/110/>
 
 [^minn-hf1768-proposed-exceptions]: **H.F. 1768, 94th Leg., Reg. Sess. (Minn. 2025)** — "providing additional circumstances under which a covenant not to compete is valid and enforceable" *H.F. 1768, 94th Leg., Reg. Sess. (Minn. 2025).* <https://www.revisor.mn.gov/bills/94/2025/0/HF/1768/versions/latest/pdf/?list=open>
 

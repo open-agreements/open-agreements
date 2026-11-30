@@ -4,7 +4,7 @@ title: 'Bernard v. S.B., Inc.'
 description: 'Bernard v. S.B., Inc., 270 Or. App. 710 (2015). — quoted in 2 document(s).'
 citation: 'Bernard v. S.B., Inc., 270 Or. App. 710 (2015).'
 resource: 'https://www.courtlistener.com/opinion/8166117/bernard-v-sb-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/oregon'

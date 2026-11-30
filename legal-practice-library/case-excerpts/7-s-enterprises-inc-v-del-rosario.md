@@ -3,11 +3,11 @@ type: Case Excerpt
 title: '7''s Enterprises, Inc. v. Del Rosario'
 description: >-
   7's Enterprises, Inc. v. Del Rosario, 111 Haw. 484, 143 P.3d 23 (2006). —
-  quoted in 3 document(s).
+  quoted in 4 document(s).
 citation: '7''s Enterprises, Inc. v. Del Rosario, 111 Haw. 484, 143 P.3d 23 (2006).'
 resource: >-
   https://www.courtlistener.com/opinion/2626419/7s-enterprises-inc-v-del-rosario/
-timestamp: '2026-07-03'
+timestamp: '2026-11-29'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/hawaii'
@@ -15,17 +15,20 @@ document_references:
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/hawaii'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/hawaii'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/hawaii'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - stay-or-pay
 ---
 
 # 7's Enterprises, Inc. v. Del Rosario
 
 *7's Enterprises, Inc. v. Del Rosario, 111 Haw. 484, 143 P.3d 23 (2006).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -51,9 +54,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > Hence, as a matter of law, we hold that training that provides skills beyond those of a general nature is a legitimate interest which may be considered in weighing the reasonableness of a non-competition covenant, when combined with other factors weighing in favor of a protectable business interest such as trade secrets, confidential information, or special customer relationships.
 
-- supports: `definitions`, `employee-non-compete-enforceability`, `holdover-clause-limit`, `protectable-interests`
-- source_cards: `employee-del-rosario-special-training`, `hi-del-rosario-protectable`, `interests-del-rosario-special-training`, `sevens-enterprises-legitimate-interests`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Hawaii](../checklists/non-compete/us/hawaii.md), [Employee Invention Assignment in Hawaii](../invention-assignment/us/hawaii.md), [Non-Competes in Hawaii](../non-compete/us/hawaii.md)
+- supports: `definitions`, `employee-non-compete-enforceability`, `holdover-clause-limit`, `protectable-interests`, `training-repayment`
+- source_cards: `employee-del-rosario-special-training`, `hi-del-rosario-protectable`, `hi-sop-del-rosario-training`, `interests-del-rosario-special-training`, `sevens-enterprises-legitimate-interests`
+- cited_by: [Non-Compete Agreement Reviewer Checklist — Hawaii](../checklists/non-compete/us/hawaii.md), [Employee Invention Assignment in Hawaii](../invention-assignment/us/hawaii.md), [Non-Competes in Hawaii](../non-compete/us/hawaii.md), [Stay-or-Pay and Employee Repayment in Hawaii](../stay-or-pay/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2626419/7s-enterprises-inc-v-del-rosario/#:~:text=Hence%2C%20as%20a%20matter%20of,information%2C%20or%20special%20customer%20relationships.>
 
 ### 7-s-enterprises-inc-v-del-rosario-the-case-is-remanded-to-the-0f0045fe {#7-s-enterprises-inc-v-del-rosario-the-case-is-remanded-to-the-0f0045fe}

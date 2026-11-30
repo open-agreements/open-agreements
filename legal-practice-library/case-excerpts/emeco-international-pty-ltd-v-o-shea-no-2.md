@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Emeco International Pty Ltd v O''Shea [No 2] [2012] WASC 348 (Edelman J).'
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/wa/WASC/2012/348.html'
-timestamp: '2026-06-16'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au'

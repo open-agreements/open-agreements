@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Florida",
       "coverage": "Florida (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -162,9 +162,21 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/florida#identify-effective-date",
-        "requirementGuidance": "Date the instrument. Florida's modern framework governs covenants entered into on or after July 1, 1996, and agreements signed from July 1, 2025 can also qualify for the CHOICE Act's covered-employee track — both thresholds run from the execution date this term records.",
+        "requirementGuidance": "Date the instrument. Florida's modern framework governs covenants entered into or having an effective date on or after July 1, 1996. Separately, agreements signed on or after the CHOICE Act's effective date can also qualify for its covered-employee track. The Act's own text names July 1, 2025, but it became law without the Governor's signature on July 3, 2025, and the Florida Statutes note gives its constitutional effective date as August 15, 2025; an agreement signed before August 15, 2025 is safest re-executed after that date if the covered-employee track matters.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "fl-542-331-transition",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Fla. Stat. § 542.331",
+            "citation": "Fla. Stat. § 542.331 (2025).",
+            "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter542/All",
+            "proposition": "Section 542.331 applies the current framework to restrictive covenants entered into or having an effective date on or after July 1, 1996, and leaves earlier covenants under former § 542.33.",
+            "verbatimQuote": "Section 542.33 is hereby repealed with respect to restrictive covenants entered into or having an effective date on or after July 1, 1996. Section 542.33 shall continue to govern enforcement of restrictive covenants entered into before July 1, 1996.",
+            "date": "2025-08-15",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/florida#src-fl-542-331-transition"
+          },
           {
             "sourceId": "fl-choice-effective",
             "authorityType": "primary-law",
@@ -172,10 +184,22 @@
             "title": "Ch. 2025-213, Laws of Fla. (Florida CHOICE Act)",
             "citation": "Ch. 2025-213, Laws of Fla., § 22.",
             "url": "https://laws.flrules.org/2025/213",
-            "proposition": "The CHOICE Act took effect July 1, 2025, so the execution date determines whether the covered-employee track is available.",
+            "proposition": "Section 22 of ch. 2025-213 named July 1, 2025 as the CHOICE Act's effective date; the act became law without the Governor's signature on July 3, 2025.",
             "verbatimQuote": "This act shall take effect July 1, 2025.",
             "date": "2025-07-03",
             "anchor": "https://openagreements.org/checklists/non-compete/us/florida#src-fl-choice-effective"
+          },
+          {
+            "sourceId": "fl-choice-constitutional-date",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Fla. Stat. ch. 542 (2025), note to §§ 542.41–542.45",
+            "citation": "Fla. Stat. § 542.45 (2025) (note).",
+            "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter542/All",
+            "proposition": "The Florida Statutes note gives the CHOICE Act's constitutional effective date as August 15, 2025, so the execution date measured against that date determines whether the covered-employee track is available.",
+            "verbatimQuote": "Created by s. 2, ch. 2025-213, effective July 1, 2025, per s. 22, ch. 2025-213. Chapter 2025-213 became law without the Governor’s signature on July 3, 2025, per s. 8(a), Art. III of the State Constitution. In Re Advisory Opinion to the Governor Request of June 29, 1979, 374 So. 2d 959 (Fla. 1979), specifies the constitutional effective date in s. 9, Art. III of the State Constitution in this situation. The constitutional effective date is August 15, 2025, for ch. 2025-213.",
+            "date": "2025-08-15",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/florida#src-fl-choice-constitutional-date"
           }
         ]
       },

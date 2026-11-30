@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Puritan-Bennett Corp. v. Richter, 8 Kan. App. 2d 311, 657 P.2d 589 (1983).'
 resource: 'https://www.courtlistener.com/opinion/1159191/puritan-bennett-corp-v-richter/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kansas'

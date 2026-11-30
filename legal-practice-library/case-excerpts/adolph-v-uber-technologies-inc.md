@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Adolph v. Uber Technologies, Inc., 14 Cal. 5th 1104 (2023).'
 resource: 'https://www.courtlistener.com/opinion/9413810/adolph-v-uber-technologies-inc/'
-timestamp: '2026-09-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

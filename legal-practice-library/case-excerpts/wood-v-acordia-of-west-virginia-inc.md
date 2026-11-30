@@ -7,7 +7,7 @@ description: >-
 citation: 'Wood v. Acordia of W. Va., Inc., 217 W. Va. 406, 618 S.E.2d 415 (2005).'
 resource: >-
   https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/west-virginia'

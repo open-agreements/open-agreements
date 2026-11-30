@@ -7,7 +7,7 @@ description: >-
 citation: 'Sanborn Mfg. Co. v. Currie, 500 N.W.2d 161 (Minn. Ct. App. 1993).'
 resource: >-
   https://www.courtlistener.com/opinion/1625841/sanborn-manufacturing-co-v-currie/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/minnesota'

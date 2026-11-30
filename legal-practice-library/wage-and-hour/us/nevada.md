@@ -9,7 +9,7 @@ description: >-
   credits, and the ways wage-and-hour rights are enforced in court and by the
   Labor Commissioner.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/nevada'
-timestamp: '2026-09-27'
+timestamp: '2026-11-28'
 tags:
   - wage-and-hour
   - Nevada
@@ -19,15 +19,13 @@ tags:
 
 A plain-language guide for Nevada employers and employees to the state's constitutional minimum wage, daily and weekly overtime, meal and rest periods, final-pay deadlines and waiting-time penalties, semimonthly paydays and deduction statements, the independent-contractor presumption, the ban on tip credits, and the ways wage-and-hour rights are enforced in court and by the Labor Commissioner.
 
-This note is for Nevada employers and employees. It covers the main wage-and-hour rules in the Nevada Constitution, the Nevada Revised Statutes (NRS), the Nevada Administrative Code (NAC), and guidance from the Nevada Labor Commissioner. Each answer links to the provision it relies on. Where the Nevada text refers to the federal minimum wage, the note explains how the two relate. The federal Fair Labor Standards Act (FLSA) has its own separate requirements, and this note does not describe them.
-
 ## What is the minimum wage? {#minimum-wage}
 
 **Short answer.** Under the Nevada Constitution, Nevada employers must pay each covered employee at least $12 for every hour worked, or the federal minimum wage if that is ever higher than $12 [^nv-const-15-16-1] [^nv-const-15-16-2].
 The Legislature may set a minimum wage by law that is higher than the constitutional rate [^nv-const-15-16-3]. According to the Nevada Labor Commissioner's 2026 bulletin, the 2022 ballot measure ended Nevada's old two-tier minimum wage as of July 1, 2024 [^nv-lc-2026-mw-bulletin], so the lower rate that once applied when an employer offered health benefits is gone.
 The constitutional definition of employee leaves out employees under 18, employees of a nonprofit hired for after-school or summer work, and trainees for up to 90 days [^nv-const-15-16-8a].
 An individual employee cannot agree to give up the constitutional minimum wage [^nv-const-15-16-5-waiver]. A bona fide collective bargaining agreement can waive it, but only if the agreement says so explicitly, in clear and unambiguous terms. Unilateral implementation of employment terms by either party to a collective bargaining relationship is not a waiver [^nv-const-15-16-5-cba].
-Employers also may not make employees work without pay during a trial or break-in period. The same applies to time spent putting on or taking off a uniform or protective equipment that employees are not allowed to bring from home or wear from home [^nrs-608-016].
+Employers also may not make employees work without pay during a trial or break-in period [^nrs-608-016]. Through October 31, 2029, the same statute also bars unpaid time spent putting on or taking off a uniform or protective equipment that employees are not allowed to bring from home or wear from home [^nrs-608-016], and it leaves out of hours worked the time that sections 2 and 4 of the federal Portal-to-Portal Act and listed federal regulations exclude [^nrs-608-016-portal]. Both rules come from a 2025 special-session amendment that expires on October 31, 2029 [^nv-sb8-2025-sunset].
 
 ## When is overtime owed? {#overtime}
 
@@ -107,7 +105,7 @@ Nevada statute separately makes it unlawful for an employer to take any part of 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-09-27. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Nevada. This article synthesizes Nevada primary law and is not legal advice from a Nevada-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Nevada*, OpenAgreements (last updated September 27, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/nevada.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Nevada. This article synthesizes Nevada primary law and is not legal advice from a Nevada-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Nevada*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/nevada.
 
 [^nv-const-15-16-1]: **Nev. Const. art. 15, § 16** — "Except as otherwise provided in this section, beginning July 1, 2024, each employer shall pay a wage to each employee of not less than twelve dollars ($12) per hour worked." *Nev. Const. art. 15, § 16(1)* <https://www.leg.state.nv.us/Const/NvConst.html>
 
@@ -123,7 +121,11 @@ Nevada statute separately makes it unlawful for an employer to take any part of 
 
 [^nv-const-15-16-5-cba]: **Nev. Const. art. 15, § 16** — "All of the provisions of this section, or any part hereof, may be waived in a bona fide collective bargaining agreement, but only if the waiver is explicitly set forth in such agreement in clear and unambiguous terms. Unilateral implementation of terms and conditions of employment by either party to a collective bargaining relationship shall not constitute, or be permitted, as a waiver of all or any part of the provisions of this section." *Nev. Const. art. 15, § 16(5)* <https://www.leg.state.nv.us/Const/NvConst.html>
 
-[^nrs-608-016]: **NRS 608.016** — "An employer shall not require an employee to work without wages during a trial or break-in period or when an employee is donning or doffing a uniform or personal protective equipment where employees are not permitted to bring or wear uniforms or personal protective equipment from home." *NRS 608.016* <https://www.leg.state.nv.us/nrs/NRS-608.html>
+[^nrs-608-016]: **NRS 608.016 (effective through October 31, 2029)** — "An employer shall not require an employee to work without wages during a trial or break-in period or when an employee is donning or doffing a uniform or personal protective equipment where employees are not permitted to bring or wear uniforms or personal protective equipment from home." *NRS 608.016* <https://www.leg.state.nv.us/nrs/NRS-608.html>
+
+[^nrs-608-016-portal]: **NRS 608.016 (effective through October 31, 2029)** — "excluding from hours of work such time excluded by sections 2 and 4 of the Portal-to-Portal Act of 1947, as amended, 29 U.S.C. §§ 252 and 254, and the following specific federal regulations adopted under the Fair Labor Standards Act of 1938, 29 U.S.C. §§ 201 et seq., 29 C.F.R. §§ 785.14 to 785.17, inclusive, 785.26, 785.27 to 785.32, inclusive, and 785.33 to 785.41, inclusive, an employer shall pay to the employee wages for each hour the employee works." *NRS 608.016* <https://www.leg.state.nv.us/nrs/NRS-608.html>
+
+[^nv-sb8-2025-sunset]: **2025 Nev. Stat., 36th Special Session, ch. 8 (SB 8), sec. 5** — "Section 1 of this act expires by limitation on October 31, 2029." *2025 Nev. Stat., 36th Spec. Sess., ch. 8, § 5(2)* <https://www.leg.state.nv.us/Statutes/36thSS2025/Stats2025SS3601.html>
 
 [^nrs-608-018-1]: **NRS 608.018** — "An employer shall pay 1 1/2 times an employee’s regular wage rate whenever an employee who receives compensation for employment at a rate less than 1 1/2 times the minimum rate set forth in NRS 608.250 works: (a) More than 40 hours in any scheduled week of work; or (b) More than 8 hours in any workday unless by mutual agreement the employee works a scheduled 10 hours per day for 4 calendar days within any scheduled week of work." *NRS 608.018(1)* <https://www.leg.state.nv.us/nrs/NRS-608.html>
 

@@ -6,7 +6,7 @@ description: >-
   quoted in 1 document(s).
 citation: 'Schatz v. Allen Matkins Leck Gamble & Mallory LLP, 45 Cal. 4th 557 (2009).'
 resource: 'https://scocal.stanford.edu/opinion/schatz-v-allen-matkins-etc-33089'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

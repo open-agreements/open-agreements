@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Weaver v. Ritchie, 197 W. Va. 690, 478 S.E.2d 363 (1996).'
 resource: 'https://www.courtlistener.com/opinion/1328666/weaver-v-ritchie/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/west-virginia'

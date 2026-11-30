@@ -7,7 +7,7 @@ description: >-
   non-disparagement under the Socko four-part test, the new-consideration rule
   for mid-employment covenants, and Act 74's health care restrictions.
 resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - checklist
@@ -155,7 +155,7 @@ The four items below exist only on this Pennsylvania page: the four-part enforce
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Pennsylvania (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Pennsylvania*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/pennsylvania.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Pennsylvania (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Pennsylvania*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/pennsylvania.
 
 [^pa-act74-applicability-cover]: **Fair Contracting for Health Care Practitioners Act § 4(a)** — "(a) Applicability.--Except as provided under subsection (b), a noncompete covenant entered into after the effective date of this subsection is deemed contrary to the public policy and is void and unenforceable by an employer." *Fair Contracting for Health Care Practitioners Act, Act of July 17, 2024, P.L. 846, No. 74, § 4(a) (Pa.).* <https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2024/0/0074..HTM>
 
@@ -183,7 +183,7 @@ The four items below exist only on this Pennsylvania page: the four-part enforce
 
 [^pa-socko-mid-employment]: **Socko v. Mid-Atlantic Systems of CPA, Inc.** — "In the context of requiring an employee to agree to a restrictive covenant mid-employment, however, such a restraint on trade will be enforceable only if new and valuable consideration, beyond mere continued employment, is provided and is sufficient to support the restrictive clause." *Socko v. Mid-Atlantic Systems of CPA, Inc., 126 A.3d 1266 (Pa. 2015).* <https://www.courtlistener.com/opinion/3155889/socko-d-v-mid-atantic-systems-of-cpa-inc-aplt/#:~:text=In%20the%20context%20of%20requiring,to%20support%20the%20restrictive%20clause.>
 
-[^pa-maintenance-continued]: **Maintenance Specialties, Inc. v. Gottus** — "An employee's continued employment is not sufficient consideration for a covenant not to compete which the employee signed after the inception of his employment, where the employer makes no promise of continued employment for a definite term." *Maintenance Specialties, Inc. v. Gottus, 314 A.2d 279 (Pa. 1974).* <https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/#:~:text=An%20employee's%20continued%20employment%20is,employment%20for%20a%20definite%20term.>
+[^pa-maintenance-continued]: **Maintenance Specialties, Inc. v. Gottus** — "In other words, a restrictive covenant is enforceable if supported by new consideration, either in the form of an initial employment contract or a change in the conditions of employment." *Maintenance Specialties, Inc. v. Gottus, 314 A.2d 279 (Pa. 1974).* <https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/#:~:text=In%20other%20words%2C%20a%20restrictive,in%20the%20conditions%20of%20employment.>
 
 [^pa-socko-uwoa]: **Socko v. Mid-Atlantic Systems of CPA, Inc.** — "we conclude that a construction of the UWOA which would vitiate the need for new and valuable consideration when entering into an agreement containing a restrictive covenant after the initiation of employment would be unreasonable." *Socko v. Mid-Atlantic Systems of CPA, Inc., 126 A.3d 1266 (Pa. 2015).* <https://www.courtlistener.com/opinion/3155889/socko-d-v-mid-atantic-systems-of-cpa-inc-aplt/#:~:text=we%20conclude%20that%20a%20construction,of%20employment%20would%20be%20unreasonable.>
 

@@ -2,10 +2,10 @@
 jurisdiction: "Oregon"
 slug: oregon
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/oregon
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/oregon · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/oregon · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Oregon[^about]
 
@@ -179,6 +179,8 @@ The court also narrowed the meaning of the customer carve-out, rejecting a broad
 
 "Those definitions support defendant's contention that the phrase ‘customers of the employer’ refers to those people with an active or ongoing relationship with the employer and does not include former or merely incidental patrons."[^q9-henry-customers]
 
+One group of workers falls outside the carve-out. ORS 410.632 makes a covenant not to solicit employees, or not to solicit or transact business with customers, voidable by a home care worker or personal support worker and unenforceable in Oregon courts. Those terms are defined in ORS 410.600 and generally cover caregivers whose pay comes in whole or in part through the Department of Human Services or another public agency, plus home care workers who serve private payers through the program described in ORS 410.605 [^ors-410-600-home-care-worker][^ors-410-600-personal-support-worker]. ORS 410.631 does the same for non-competes with those workers, notwithstanding ORS 653.295 [^ors-410-632-caregiver-nonsolicit][^ors-410-631-caregiver-noncompete].
+
 > [!CAUTION]
 > **Drafting note.**
 >
@@ -310,7 +312,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Oregon. This article synthesizes Oregon primary law and is not legal advice from an Oregon-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Oregon*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/oregon.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Oregon. This article synthesizes Oregon primary law and is not legal advice from an Oregon-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Oregon*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/oregon.
 
 [^q1-ors-653-295-void-unless]: **ORS 653.295** — "A noncompetition agreement entered into between an employer and employee is void and unenforceable unless: (a)(A) The employer informs the employee in a written employment offer received by the employee at least two weeks before the first day of the employee’s employment that a noncompetition agreement is required as a condition of employment; or (B) The noncompetition agreement is entered into upon a subsequent bona fide advancement of the employee by the employer; (b) The employee is a person described in ORS 653.020 (3); (c) The employer has a protectable interest as described in subsection (2) of this section; (d) Within 30 days after the date of the termination of the employee’s employment, the employer provides a signed, written copy of the terms of the noncompetition agreement to the employee; and (e) The total amount of the employee’s annual gross salary and commissions, calculated on an annual basis, at the time of the employee’s termination exceeds $100,533, adjusted annually for inflation pursuant to the Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor immediately preceding the calendar year of the employee’s termination. This paragraph does not apply to an employee described in subsection (2)(c) of this section." *ORS 653.295(1).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
 
@@ -357,6 +359,14 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q9-henry-partial]: **Oregon Psychiatric Partners, LLP v. Henry** — "For the reasons that follow, we agree with plaintiff's alternative argument that the agreement is at least in part enforceable under ORS 653.295(4)(b), and we leave to further proceedings in the trial court the resolution of any factual issues that may remain." *Oregon Psychiatric Partners, LLP v. Henry, 293 Or. App. 471, 429 P.3d 399 (2018).* <https://www.courtlistener.com/opinion/6657507/or-psychiatric-partners-llp-v-henry/#:~:text=For%20the%20reasons%20that%20follow%2C,factual%20issues%20that%20may%20remain.>
 
 [^q9-henry-customers]: **Oregon Psychiatric Partners, LLP v. Henry** — "Those definitions support defendant's contention that the phrase ‘customers of the employer’ refers to those people with an active or ongoing relationship with the employer and does not include former or merely incidental patrons." *Oregon Psychiatric Partners, LLP v. Henry, 293 Or. App. 471, 429 P.3d 399 (2018).* <https://www.courtlistener.com/opinion/6657507/or-psychiatric-partners-llp-v-henry/#:~:text=Those%20definitions%20support%20defendant's%20contention,former%20or%20merely%20incidental%20patrons.>
+
+[^ors-410-600-home-care-worker]: **ORS 410.600** — "(9) ‘Home care worker’ means a person: (a)(A) Who is hired or selected by an elderly person or a person with a physical disability or by a parent or guardian of an elderly person or a person with a physical disability; (B) Who receives moneys from the Department of Human Services for the purpose of providing care to the elderly person or the person with a physical disability; (C) Whose compensation is funded in whole or in part by the department, an area agency or other public agency; and (D) Who provides either hourly or live-in home care services; or (b) Who provides home care services to private payers through the program described in ORS 410.605." *ORS 410.600(9).* <https://www.oregonlegislature.gov/bills_laws/ors/ors410.html>
+
+[^ors-410-600-personal-support-worker]: **ORS 410.600** — "(12) ‘Personal support worker’ means a person: (a) Who is hired or selected by a person with a developmental disability or mental illness or a parent or guardian of a person with a developmental disability or mental illness; (b) Who receives moneys from the department for the purpose of providing care to the person with a developmental disability or mental illness; (c) Whose compensation is provided in whole or in part through the department, a support services brokerage or other public agency; and (d) Who provides home care services in the home or community." *ORS 410.600(12).* <https://www.oregonlegislature.gov/bills_laws/ors/ors410.html>
+
+[^ors-410-632-caregiver-nonsolicit]: **ORS 410.632** — "A covenant between an employee and an employer not to solicit employees of the employer or solicit or transact business with customers of the employer made in the context of an employment relationship or contract with a home care worker or personal support worker, as defined in ORS 410.600, is voidable by the home care worker or personal support worker and may not be enforced by a court of this state." *ORS 410.632.* <https://www.oregonlegislature.gov/bills_laws/ors/ors410.html>
+
+[^ors-410-631-caregiver-noncompete]: **ORS 410.631** — "Notwithstanding ORS 653.295, a noncompetition agreement as defined in ORS 653.295 made in the context of an employment relationship or contract with a home care worker or personal support worker, as defined in ORS 410.600, is voidable by the home care worker or personal support worker and may not be enforced by a court of this state." *ORS 410.631.* <https://www.oregonlegislature.gov/bills_laws/ors/ors410.html>
 
 [^q9b-ors-653-295-employment-only]: **ORS 653.295** — "Subsections (1) and (3) of this section apply only to noncompetition agreements made in the context of an employment relationship or contract and not otherwise." *ORS 653.295(4).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
 

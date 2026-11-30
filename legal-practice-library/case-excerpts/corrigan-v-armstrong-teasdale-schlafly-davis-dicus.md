@@ -11,7 +11,7 @@ citation: >-
   U.S. 178 (1933)).
 resource: >-
   https://www.courtlistener.com/opinion/2430352/corrigan-v-armstrong-teasdale-schlafly-davis-dicus/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

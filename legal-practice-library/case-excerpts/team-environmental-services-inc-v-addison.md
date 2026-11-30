@@ -7,7 +7,7 @@ description: >-
 citation: 'Team Envtl. Servs., Inc. v. Addison, 2 F.3d 124 (5th Cir. 1993).'
 resource: >-
   https://www.courtlistener.com/opinion/5925/team-environmental-services-inc-v-addison/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'

@@ -6,7 +6,7 @@ description: >-
   rules, including human review, vendor liability, and remote roles.
 resource: >-
   https://openagreements.org/practice-guides/ai-hiring/can-ai-make-hiring-decisions
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 tags:
   - ai-hiring
   - can-ai-make-hiring-decisions
@@ -44,7 +44,7 @@ Ogletree's writing on the original SB24-205 is useful for a different reason. It
 
 **Short answer.** Human review helps only if it is real enough to change the outcome and explain the hiring decision. A rubber-stamp approval step will not by itself avoid federal, state, local, or vendor-policy risk.
 
-For Claude specifically, the statutory and contractual stories point the same way. Anthropic's Usage Policy classifies employment decisions, resume screening, and hiring tools as high-risk uses and says "a qualified professional in that field must review the content or decision prior to dissemination or finalization"[^anthropic-usage-policy]. [^anthropic-usage-policy] Anthropic's own candidate guidance describes Claude as useful for job descriptions, interview questions, candidate communications, metrics, transcription, and sourcing, but says plainly: "We don't use your data to train Claude or let Claude make hiring decisions."[^anthropic-guidance-on-candidates-ai-usage-how-an] [^anthropic-guidance-on-candidates-ai-usage-how-an]
+For Claude specifically, the statutory and contractual stories point the same way. Anthropic's Usage Policy treats screening, ranking, advancing, or rejecting candidates, and hiring, as high-risk employment uses, and it requires that "A qualified person must meaningfully review a High-risk AI Recommendation, with the authority to change or modify it, before it is delivered as advice to an individual who might rely on it or before it is used to implement a decision."[^anthropic-usage-policy-current-qualified-person] [^anthropic-usage-policy-current-qualified-person][^anthropic-usage-policy-current-employment-uses] The earlier version of the policy said "a qualified professional in that field must review the content or decision prior to dissemination or finalization"[^anthropic-usage-policy]. [^anthropic-usage-policy] Anthropic's own candidate guidance describes Claude as useful for job descriptions, interview questions, candidate communications, metrics, transcription, and sourcing, but says plainly: "We don't use your data to train Claude or let Claude make hiring decisions."[^anthropic-guidance-on-candidates-ai-usage-how-an] [^anthropic-guidance-on-candidates-ai-usage-how-an]
 
 The non-obvious consequence is that the legal boundary is not `AI` versus `no AI`. It is `selection system` versus `support tool`. A model used to draft job descriptions, propose interview questions, transcribe calls, or summarize recruiting metrics fits much more naturally inside the assistive pattern Anthropic itself describes. A model used to gate who advances, who gets rejected, or who receives an offer turns into a selection practice, and often into a regulated selection tool. [^anthropic-guidance-on-candidates-ai-usage-how-an][^new-york-city-local-law-144-int-no-1894-a-2]
 
@@ -82,7 +82,7 @@ DCWP says some fully remote jobs tied to a NYC office are covered. Illinois keys
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-04-20. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Can AI make hiring decisions?*, OpenAgreements (last updated April 20, 2026), https://openagreements.org/practice-guides/ai-hiring/can-ai-make-hiring-decisions.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Can AI make hiring decisions?*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/ai-hiring/can-ai-make-hiring-decisions.
 
 [^42-u-s-c-2000e-2-k]: **42 U.S.C. § 2000e-2(k)** — "job related for the position in question and consistent with business necessity" *42 U.S.C. § 2000e-2(k).* <https://uscode.house.gov/view.xhtml?edition=prelim&num=0&req=granuleid%3AUSC-prelim-title42-section2000e-2>
 
@@ -138,9 +138,13 @@ DCWP says some fully remote jobs tied to a NYC office are covered. Illinois keys
 
 [^morgan-lewis-artificial-intelligence-in-employme]: **Morgan Lewis commentary** — "the adoption of AI technology in the workplace also brings several new legal complexities and risks." *Morgan Lewis, Artificial Intelligence in Employment: Key Takeaways.* <https://www.morganlewis.com/pubs/2025/03/artificial-intelligence-in-employment-key-takeaways>
 
-[^ogletree-deakins-colorado-s-artificial-intellige]: **Ogletree Deakins commentary** — "Colorado becomes the first U.S. state to enact comprehensive legislation regulating the use and development of AI systems." *Ogletree Deakins, Colorado’s Artificial Intelligence Act: What Employers Need to Know.* <https://ogletree.com/insights-resources/blog-posts/colorados-artificial-intelligence-act-what-employers-need-to-know/>
+[^ogletree-deakins-colorado-s-artificial-intellige]: **Ogletree Deakins commentary (on the original SB24-205, since repealed and reenacted)** — "Colorado becomes the first U.S. state to enact comprehensive legislation regulating the use and development of AI systems." *Ogletree Deakins, Colorado’s Artificial Intelligence Act: What Employers Need to Know.* <https://ogletree.com/insights-resources/blog-posts/colorados-artificial-intelligence-act-what-employers-need-to-know/>
 
-[^anthropic-usage-policy]: **Anthropic, Usage Policy** — "a qualified professional in that field must review the content or decision prior to dissemination or finalization" *Anthropic, Usage Policy.* <https://www.anthropic.com/legal/archive/22742366-2ef0-4c7a-a833-6523f10d3944>
+[^anthropic-usage-policy-current-qualified-person]: **Anthropic, Usage Policy (effective November 12, 2026)** — "A qualified person must meaningfully review a High-risk AI Recommendation, with the authority to change or modify it, before it is delivered as advice to an individual who might rely on it or before it is used to implement a decision." *Anthropic, Usage Policy, High-risk Use Case Requirements.* <https://www.anthropic.com/legal/aup>
+
+[^anthropic-usage-policy-current-employment-uses]: **Anthropic, Usage Policy (effective November 12, 2026)** — "Employment — screening, ranking, advancing, or rejecting candidates; hiring; promoting or demoting; setting or changing shifts, hours, or pay; evaluating a worker’s performance or behavior, including through disciplining, suspending, or terminating a worker." *Anthropic, Usage Policy, High-risk Use Case Requirements.* <https://www.anthropic.com/legal/aup>
+
+[^anthropic-usage-policy]: **Anthropic, Usage Policy (prior version, archived)** — "Human-in-the-loop: When using our products or services to provide advice, recommendations, or in subjective decision-making directly affecting individuals or consumers, a qualified professional in that field must review the content or decision prior to dissemination or finalization." *Anthropic, Usage Policy (archived prior version), High-Risk Use Case Requirements.* <https://www.anthropic.com/legal/archive/22742366-2ef0-4c7a-a833-6523f10d3944>
 
 [^anthropic-guidance-on-candidates-ai-usage-how-an]: **Anthropic, Guidance on Candidates' AI Usage / How Anthropic uses Claude for hiring** — "We don't use your data to train Claude or let Claude make hiring decisions." *Anthropic, Guidance on Candidates' AI Usage / How Anthropic uses Claude for hiring.* <https://www.anthropic.com/candidate-ai-guidance>
 

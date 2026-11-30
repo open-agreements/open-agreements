@@ -7,7 +7,7 @@ description: >-
 citation: 'Whitewater W. Indus., Ltd. v. Alleshouse, 981 F.3d 1045 (Fed. Cir. 2020).'
 resource: >-
   https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Law Topic
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us'

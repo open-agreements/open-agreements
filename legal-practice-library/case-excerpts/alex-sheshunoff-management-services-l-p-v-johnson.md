@@ -7,7 +7,7 @@ description: >-
 citation: 'Alex Sheshunoff Mgmt. Servs., L.P. v. Johnson, 209 S.W.3d 644 (Tex. 2006).'
 resource: >-
   https://www.courtlistener.com/opinion/894789/alex-sheshunoff-management-services-lp-v-johnson/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/texas'

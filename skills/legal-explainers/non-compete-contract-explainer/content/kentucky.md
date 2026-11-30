@@ -2,10 +2,10 @@
 jurisdiction: "Kentucky"
 slug: kentucky
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/kentucky
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kentucky · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kentucky · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Kentucky[^about]
 
@@ -159,16 +159,16 @@ That outcome does not make every Kentucky covenant enforceable. It simply remove
 
 ## What recent Kentucky non-compete reform efforts should employers watch? {#pending-reform}
 
-**Short answer.** None is currently law. Kentucky's most recent reform efforts, House Bill 690 and Senate Bill 234 in the 2025 session, would have restricted non-competes for lower-wage and other workers, but both died without enactment [^hb690-wage-threshold].
+**Short answer.** Kentucky's 2026 House Bill 813, its most recent reform proposal, would have barred non-competes with covered employees but did not become law: its last action was a March 9, 2026 committee referral [^hb813-wage-threshold][^hb813-bill-record]. House Bill 690 and Senate Bill 234 likewise ended at committee referrals in February 2025 [^hb690-bill-record][^sb234-bill-record].
 
-House Bill 690 would have barred non-competes against a *covered employee* — defined as a worker earning less than two thousand dollars per week — and let affected workers sue [^hb690-wage-threshold]. A broader companion proposal, Senate Bill 234, also failed that session. Neither bill passed before the 2025 session adjourned, and the 2026 session likewise ended without enacting a general non-compete restriction.
+House Bill 690 would have barred non-competes against a *covered employee* — defined as a worker earning less than two thousand dollars per week — and let affected workers sue [^hb690-wage-threshold]. A broader companion proposal, Senate Bill 234, also failed that session. Neither bill passed before the 2025 session adjourned. House Bill 813 re-filed the same covered-employee ban in 2026 [^hb813-wage-threshold]; the bill record shows it was referred to the House Economic Development & Workforce Investment Committee on March 9, 2026, with no later action [^hb813-bill-record], so the 2026 session also ended without enacting a general non-compete restriction.
 
 The enacted baseline therefore remains common-law reasonableness and consideration, plus the narrow health care staffing ban. These bills matter as a signal of likely future direction, not as current law.
 
 > [!NOTE]
 > **Practice note.**
 >
-> Treat House Bill 690 and Senate Bill 234 as monitoring items, not present Kentucky law. Recheck the Kentucky General Assembly bill status each session before changing forms or telling workers that Kentucky has enacted a wage-threshold or general non-compete ban [^hb690-wage-threshold].
+> A form, policy or employee notice that describes House Bill 813, House Bill 690 or Senate Bill 234 as Kentucky law presents a restriction that does not exist, because none was enacted, and a worker told otherwise is misinformed about whether the covenant can be enforced [^hb813-bill-record][^hb690-bill-record][^sb234-bill-record].
 
 ## What does federal law require a non-compete or confidentiality agreement in Kentucky to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 
@@ -184,7 +184,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Kentucky. This article synthesizes Kentucky primary law and is not legal advice from a Kentucky-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Kentucky*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/kentucky.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Kentucky. This article synthesizes Kentucky primary law and is not legal advice from a Kentucky-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Kentucky*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/kentucky.
 
 [^kegel-reasonableness-test]: **Kegel v. Tillotson** — "agreements on restraint of trade are reasonable if, ‘on consideration of the subject, nature of the business, situation of the parties and circumstances of the particular case, the restriction is such only as to afford fair protection to the interests of the covenan-tee and is not so large as to interfere with the public interests or impose undue hardship on the party restricted." *Kegel v. Tillotson, 297 S.W.3d 908 (Ky. App. 2009).* <https://www.courtlistener.com/opinion/2169063/kegel-v-tillotson/#:~:text=agreements%20on%20restraint%20of%20trade,hardship%20on%20the%20party%20restricted.>
 
@@ -227,6 +227,14 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^ryan-ftc-rule-set-aside]: **Ryan LLC v. Federal Trade Commission** — "The Non-Compete Rule, 16 C.F.R. § 910.1–.6, is hereby SET ASIDE and shall not be enforced or otherwise take effect on September 4, 2024, or thereafter." *Ryan LLC v. Fed. Trade Comm'n, 746 F. Supp. 3d 369 (N.D. Tex. 2024).* <https://www.courtlistener.com/opinion/10205745/ryan-llc-v-federal-trade-commission/#:~:text=The%20Non%2DCompete%20Rule%2C%2016%20C.F.R.,September%204%2C%202024%2C%20or%20thereafter.>
 
 [^ryan-ftc-unlawful]: **Ryan LLC v. Federal Trade Commission** — "In sum, the Court concludes that the FTC lacks statutory authority to promulgate the Non- Compete Rule, and that the Rule is arbitrary and capricious." *Ryan LLC v. Fed. Trade Comm'n, 746 F. Supp. 3d 369 (N.D. Tex. 2024).* <https://www.courtlistener.com/opinion/10205745/ryan-llc-v-federal-trade-commission/#:~:text=In%20sum%2C%20the%20Court%20concludes%20that,Rule%20is%20arbitrary%20and%20capricious.>
+
+[^hb813-wage-threshold]: **An Act relating to contracts (H.B. 813)** — "No employer shall enter into, enforce, or threaten to enforce a covenant not to compete with any covered employee." *H.B. 813, 2026 Reg. Sess. (Ky. 2026).* <https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb813/orig_bill.pdf>
+
+[^hb813-bill-record]: **26RS HB 813 bill record (Kentucky General Assembly)** — "prohibit an employer from requiring a covered employee to enter into a covenant not to compete; set forth civil remedy, damages that can be recovered, and limitations to bring claim; require that provisions to be posted by the employer; prohibit an employer from retaliating against an employee for bringing a civil action; establish application of provisions; amend KRS 336.990 to provide civil penalties. | | Index Headings of Original Version | Civil Actions - Covenant not to compete, civil action, establishment Contracts - Covenant not to compete, restrictions Labor And Industry - Covenant not to compete, restrictions Personnel And Employment - Covenant not to compete, restrictions Workforce - Covenant not to compete, restrictions | | 03/02/26 | - introduced in House - to Committee on Committees (H) | |---|---| | 03/09/26 | - to Economic Development & Workforce Investment (H) | Last updated: 11/16/2026 9:31 AM (EST)" *H.B. 813, 2026 Reg. Sess. (Ky. 2026), bill record.* <https://apps.legislature.ky.gov/record/26rs/hb813.html>
+
+[^hb690-bill-record]: **25RS HB 690 bill record (Kentucky General Assembly)** — "provide that an employer shall not require a covered employee to enter into a covenant not to compete; set forth civil remedy, damages that can be recovered, and limitations to bring claim; provide that the provisions must be posted by the employer; indicate that an employer shall not retaliate against an employee for bringing a civil action; establish application of provisions; amend KRS 336.990 to provide civil penalties. | | Index Headings of Original Version | Labor and Industry - Covenant not to compete, restrictions Personnel and Employment - Covenant not to compete, restrictions Civil Actions - Covenant not to compete, civil action, establishment Contracts - Covenant not to compete, restrictions Workforce - Covenant not to compete, restrictions | | 02/19/25 | - introduced in House - to Committee on Committees (H) | |---|---| | 02/26/25 | - to Economic Development & Workforce Investment (H) | Last updated: 7/24/2025 3:26 PM (EDT)" *H.B. 690, 2025 Reg. Sess. (Ky. 2025), bill record.* <https://apps.legislature.ky.gov/record/25rs/hb690.html>
+
+[^sb234-bill-record]: **25RS SB 234 bill record (Kentucky General Assembly)** — "| Last Action | 02/20/25: to Judiciary (S) | |---|---| | Title | AN ACT relating to non-compete clauses. | | Bill Documents | Introduced | | Bill Request Number | 1633 | | Sponsor | D. Yates | | Summary of Original Version | Create a new section of KRS Chapter 337 to define terms; make non-compete clauses unenforceable, and provide notice requirements. | | Index Headings of Original Version | Workforce - Non-compete clause, unenforceablility Personnel and Employment - Non-compete clause, unenforceablility | | 02/18/25 | - introduced in Senate - to Committee on Committees (S) | |---|---| | 02/20/25 | - to Judiciary (S) | Last updated: 7/24/2025 3:26 PM (EDT)" *S.B. 234, 2025 Reg. Sess. (Ky. 2025), bill record.* <https://apps.legislature.ky.gov/record/25rs/sb234.html>
 
 [^hb690-wage-threshold]: **An Act relating to contracts (H.B. 690)** — "No employer shall enter into, enforce, or threaten to enforce a covenant not to compete with any covered employee." *H.B. 690, 2025 Reg. Sess. (Ky. 2025).* <https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb690/orig_bill.pdf>
 

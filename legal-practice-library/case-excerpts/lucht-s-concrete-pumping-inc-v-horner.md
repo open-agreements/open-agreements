@@ -7,7 +7,7 @@ description: >-
 citation: 'Lucht''s Concrete Pumping, Inc. v. Horner, 255 P.3d 1058 (Colo. 2011).'
 resource: >-
   https://www.courtlistener.com/opinion/2454091/luchts-concrete-pumping-inc-v-horner/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/colorado'

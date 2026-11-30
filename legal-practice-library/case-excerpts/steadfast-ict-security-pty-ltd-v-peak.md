@@ -9,7 +9,7 @@ citation: >-
   Steadfast ICT Security Pty Ltd v Peak [2021] ACTSC 199 (Mossop J), citing
   Emeco International Pty Ltd v O'Shea [No 2] [2012] WASC 348; 225 IR 423.
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/act/ACTSC/2021/199.html'
-timestamp: '2026-10-15'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au'

@@ -7,7 +7,7 @@ description: >-
 citation: 'Vermont Electric Supply Co. v. Andrus, 132 Vt. 195, 315 A.2d 456 (1974).'
 resource: >-
   https://www.courtlistener.com/opinion/1972913/vermont-electric-supply-company-inc-v-andrus/
-timestamp: '2026-10-09'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/vermont'

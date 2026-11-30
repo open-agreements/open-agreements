@@ -7,7 +7,7 @@ description: >-
 citation: 'Env''t Servs., Inc. v. Carter, 9 So. 3d 1258 (Fla. 5th DCA 2009).'
 resource: >-
   https://www.courtlistener.com/opinion/1645720/environmental-services-inc-v-carter/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/florida'

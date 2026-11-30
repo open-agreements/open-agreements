@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Pennsylvania",
       "coverage": "Pennsylvania (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -549,9 +549,9 @@
             "title": "Maintenance Specialties, Inc. v. Gottus",
             "citation": "Maintenance Specialties, Inc. v. Gottus, 314 A.2d 279 (Pa. 1974).",
             "url": "https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/",
-            "deepLink": "https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/#:~:text=An%20employee's%20continued%20employment%20is,employment%20for%20a%20definite%20term.",
-            "proposition": "Maintenance Specialties supports that continued employment is not sufficient consideration for a covenant signed after employment began.",
-            "verbatimQuote": "An employee's continued employment is not sufficient consideration for a covenant not to compete which the employee signed after the inception of his employment, where the employer makes no promise of continued employment for a definite term.",
+            "deepLink": "https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/#:~:text=In%20other%20words%2C%20a%20restrictive,in%20the%20conditions%20of%20employment.",
+            "proposition": "Maintenance Specialties supports that continued employment is not sufficient consideration for a covenant signed after employment began: a covenant added to an existing employment relationship needs new consideration in the form of a change in the conditions of employment.",
+            "verbatimQuote": "In other words, a restrictive covenant is enforceable if supported by new consideration, either in the form of an initial employment contract or a change in the conditions of employment.",
             "date": "1974-01-25",
             "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#src-pa-maintenance-continued"
           },

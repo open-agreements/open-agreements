@@ -8,7 +8,7 @@ citation: >-
   American Samoa Gov't v. Samoa Aviation, Inc., 13 A.S.R.2d 65 (Trial Div. 1989)
   (on motions for new trial and modification).
 resource: 'https://asbar.org/case-law/american-samoa-govt-v-samoa-aviation-inc-d96/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

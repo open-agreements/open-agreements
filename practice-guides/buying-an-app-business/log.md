@@ -1,5 +1,8 @@
 # Buying An App Business Update Log
 
+## 2026-11-28
+* **Update**: content(buying-an-app-business): only the registered name holder can approve a domain transfer (bcdc7ae)
+
 ## 2026-11-06
 * **Update**: content: record Steven Obiajulu's review of the 12 AI-draft pages (5190c83)
 

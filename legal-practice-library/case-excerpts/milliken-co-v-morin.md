@@ -6,7 +6,7 @@ description: >-
   3 document(s).
 citation: 'Milliken & Co. v. Morin, 399 S.C. 23, 731 S.E.2d 288 (S.C. 2012).'
 resource: 'https://www.courtlistener.com/opinion/8327160/milliken-co-v-morin/'
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'

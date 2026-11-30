@@ -7,7 +7,7 @@ description: >-
 citation: 'Insulation Corp. of America v. Brobston, 667 A.2d 729 (Pa. Super. 1995).'
 resource: >-
   https://www.courtlistener.com/opinion/2383660/insulation-corp-of-america-v-brobston/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'

@@ -3,24 +3,27 @@ type: Case Excerpt
 title: Arvidson v. Buchar
 description: >-
   Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019). —
-  quoted in 1 document(s).
+  quoted in 2 document(s).
 citation: 'Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).'
 resource: >-
   https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97
-timestamp: '2026-06-03'
+timestamp: '2026-11-29'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/virgin-islands'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/virgin-islands'
 tags:
   - case-law
   - non-compete
+  - stay-or-pay
 ---
 
 # Arvidson v. Buchar
 
 *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -30,15 +33,6 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `consideration`
 - source_cards: `arvidson-wda`, `q5-arvidson-wda`
-- cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md)
-- link_to_source: <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
-
-### arvidson-v-buchar-a-contract-which-is-only-in-243f1fcc {#arvidson-v-buchar-a-contract-which-is-only-in-243f1fcc}
-
-> a contract which is only in partial restraint of trade may be valid and enforceable when it
-
-- supports: `other-covenants`
-- source_cards: `q10-arvidson`
 - cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md)
 - link_to_source: <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
 
@@ -66,6 +60,15 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `governing-test`
 - source_cards: `arvidson-rule`
+- cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md)
+- link_to_source: <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
+
+### arvidson-v-buchar-in-accordance-this-court-similarly-a40b40e8 {#arvidson-v-buchar-in-accordance-this-court-similarly-a40b40e8}
+
+> In accordance, this Court similarly adopts the same rule of reasonableness, which establishes "not that a limited restraint is good, but that it may be good "68 While "there is no inflexible formula for deciding the ubiquitous question of reasonableness there are certain elements which should always be considered in ascertaining the reasonableness ' of covenants to not compete "59 Accordingly, in the Virgin Islands, a contract which is only in partial restraint of trade may be valid and enforceable when it (1) is ancillary to the main purpose of a valid contract or transaction, (2) is supported by valid consideration, (3) passes a three pronged test assessing whether the covenant safeguards a protectable
+
+- supports: `other-covenants`
+- source_cards: `q10-arvidson`
 - cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md)
 - link_to_source: <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
 
@@ -109,7 +112,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > This test of reasonableness must be applied to the following five factors 1 Is the duration of the restriction reasonable? 2 Is the area of restriction reasonable? 3 Is the interest of the employer reasonably protected? 4 Is undue hardship imposed on the employee? 5 Is the public interest reasonably protected?
 
-- supports: `governing-test`
-- source_cards: `arvidson-factors`
-- cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md)
+- supports: `governing-test`, `safest-structure`, `training-repayment`
+- source_cards: `arvidson-factors`, `vi-sop-arvidson-safest`, `vi-sop-arvidson-training`
+- cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md), [Stay-or-Pay and Employee Repayment in the U.S. Virgin Islands](../stay-or-pay/us/virgin-islands.md)
 - link_to_source: <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>

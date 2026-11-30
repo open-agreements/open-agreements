@@ -7,7 +7,7 @@ description: >-
 citation: 'Popa v. Harriet Carter Gifts, Inc., 52 F.4th 121 (3d Cir. 2022).'
 resource: >-
   https://www.courtlistener.com/opinion/8403630/ashley-popa-v-harriet-carter-gifts-inc/
-timestamp: '2026-06-07'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/privacy/us/pennsylvania'

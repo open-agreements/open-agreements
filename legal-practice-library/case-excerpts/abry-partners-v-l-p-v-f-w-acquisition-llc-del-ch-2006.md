@@ -7,7 +7,7 @@ description: >-
 citation: 'ABRY Partners V, L.P. v. F & W Acquisition LLC, 891 A.2d 1032 (Del. Ch. 2006).'
 resource: >-
   https://www.courtlistener.com/opinion/2167386/abry-partners-v-lp-v-f-w-acquisition-llc/
-timestamp: '2026-10-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Law Topic
     resource: 'https://openagreements.org/practice-guides/asset-purchase-after-closing/us'

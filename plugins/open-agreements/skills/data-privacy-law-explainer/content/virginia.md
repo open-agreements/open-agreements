@@ -2,10 +2,10 @@
 jurisdiction: "Virginia"
 slug: virginia
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-04"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-01"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/virginia
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/virginia · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/virginia · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Virginia Consumer Privacy Law (VCDPA)[^about]
 
@@ -29,7 +29,7 @@ The Virginia Consumer Data Protection Act gives Virginia consumers rights over t
 | Question | Virginia |
 | --- | --- |
 | **Law coverage** | Comprehensive law |
-| **Summary** | If you meet the 100,000-consumer (or 25,000 plus majority-data-sale) threshold in Virginia, the VCDPA requires a privacy notice, opt-in consent to process sensitive data, and processor contracts — enforced by the Attorney General with a permanent 30-day cure period and no consumer lawsuits. |
+| **Summary** | For businesses that meet the 100,000-consumer (or 25,000 plus majority-data-sale) threshold in Virginia, the VCDPA requires a privacy notice, opt-in consent to process sensitive data, and processor contracts, and it bars selling precise geolocation data outright — enforced by the Attorney General with a permanent 30-day cure period and no consumer lawsuits. |
 | **Main law** | Va. Code § 59.1-576(A). |
 | **Privacy policy required?** | Yes — a reasonably accessible, clear, and meaningful notice with statutorily fixed contents |
 | **Who does it cover?** | Persons doing business in Virginia (or targeting residents) that control or process the data of 100,000+ consumers a year, or 25,000+ while deriving over 50% of gross revenue from selling data — no revenue floor; nonprofits exempt |
@@ -60,7 +60,7 @@ Section 59.1-579 then specifies the required terms: processing instructions, the
 
 ## Do you need consent to process sensitive data? {#sensitive-data}
 
-**Short answer.** Yes. A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead follow the federal Children's Online Privacy Protection Act [^stat-578-consent]. Sensitive data includes data revealing race or ethnicity, religious beliefs, a health diagnosis, sexual orientation, or citizenship or immigration status; genetic or biometric data; data from a known child; and precise geolocation.
+**Short answer.** Yes. A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead follow the federal Children's Online Privacy Protection Act [^stat-578-consent]. Sensitive data includes data revealing race or ethnicity, religious beliefs, a health diagnosis, sexual orientation, or citizenship or immigration status; genetic or biometric data; data from a known child; and precise geolocation. Consent does not unlock one use: a 2026 amendment added a flat ban, so a controller may not sell or offer for sale a consumer's precise geolocation data even with that consumer's opt-in consent [^stat-578-consent].
 
 This is the opt-in model shared by California, Colorado, and Texas — the opposite of Utah's notice-and-opt-out approach. Virginia does not, however, require honoring a universal opt-out preference signal the way California, Colorado, and Connecticut do, so a Virginia-only program can rely on its own opt-out mechanisms — though a multi-state template generally has to support universal signals to stay compliant elsewhere.
 
@@ -70,7 +70,7 @@ This is the opt-in model shared by California, Colorado, and Texas — the oppos
 
 Unlike Colorado and Connecticut, Virginia's 30-day cure period has not sunset — it remains a permanent, built-in off-ramp. A controller that cures within the window and certifies it in writing avoids the action; an uncured violation exposes it to civil penalties of up to $7,500 per violation. The practical posture is still to build the notice, consent, and contracting controls up front, but a covered business that receives a notice has a genuine window to fix the issue.
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-04. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Virginia. This article synthesizes Virginia primary law and is not legal advice from a Virginia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Virginia Consumer Privacy Law (VCDPA)*, OpenAgreements (last updated June 4, 2026), https://openagreements.org/practice-guides/privacy/us/virginia.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Virginia. This article synthesizes Virginia primary law and is not legal advice from a Virginia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Virginia Consumer Privacy Law (VCDPA)*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/virginia.
 
 [^stat-576-apply]: **Va. Code § 59.1-576** — "This chapter applies to persons that conduct business in the Commonwealth or produce products or services that are targeted to residents of the Commonwealth and that (i) during a calendar year, control or process personal data of at least 100,000 consumers or (ii) control or process personal data of at least 25,000 consumers and derive over 50 percent of gross revenue from the sale of personal data." *Va. Code § 59.1-576(A).* <https://law.lis.virginia.gov/vacode/59.1-576/>
 
@@ -80,7 +80,7 @@ Unlike Colorado and Connecticut, Virginia's 30-day cure period has not sunset �
 
 [^stat-579-terms]: **Va. Code § 59.1-579** — "The contract shall be binding and clearly set forth instructions for processing data, the nature and purpose of processing, the type of data subject to processing, the duration of processing, and the rights and obligations of both parties. The contract shall also include requirements that the processor shall: 1. Ensure that each person processing personal data is subject to a duty of confidentiality with respect to the data; 2. At the controller's direction, delete or return all personal data to the controller as requested at the end of the provision of services, unless retention of the personal data is required by law; 3. Upon the reasonable request of the controller, make available to the controller all information in its possession necessary to demonstrate the processor's compliance with the obligations in this chapter; 4. Allow, and cooperate with, reasonable assessments by the controller or the controller's designated assessor; alternatively, the processor may arrange for a qualified and independent assessor to conduct an assessment of the processor's policies and technical and organizational measures in support of the obligations under this chapter using an appropriate and accepted control standard or framework and assessment procedure for such assessments. The processor shall provide a report of such assessment to the controller upon request; and 5. Engage any subcontractor pursuant to a written contract in accordance with subsection C that requires the subcontractor to meet the obligations of the processor with respect to the personal data." *Va. Code § 59.1-579(B).* <https://law.lis.virginia.gov/vacode/59.1-579/>
 
-[^stat-578-consent]: **Va. Code § 59.1-578** — "process sensitive data concerning a consumer without obtaining the consumer's consent, or, in the case of the processing of sensitive data concerning a known child, without processing such data in accordance with the federal Children's Online Privacy Protection Act" *Va. Code § 59.1-578(A)(5).* <https://law.lis.virginia.gov/vacode/59.1-578/>
+[^stat-578-consent]: **Va. Code § 59.1-578** — "5. Not process sensitive data concerning a consumer without obtaining the consumer's consent, or, in the case of the processing of sensitive data concerning a known child, without processing such data in accordance with the federal Children's Online Privacy Protection Act (15 U.S.C. § 6501 et seq.); and 6. Not sell or offer for sale precise geolocation data concerning a consumer." *Va. Code § 59.1-578(A)(5)–(6) (subdivision 6 added by 2026 Va. Acts c. 820).* <https://law.lis.virginia.gov/vacode/59.1-578/>
 
 [^stat-584-enforce]: **Va. Code § 59.1-584** — "The Attorney General shall have exclusive authority to enforce the provisions of this chapter." *Va. Code § 59.1-584(A).* <https://law.lis.virginia.gov/vacode/59.1-584/>
 

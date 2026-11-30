@@ -9,7 +9,7 @@ citation: >-
   P.3d 1215 (2006).
 resource: >-
   https://www.courtlistener.com/opinion/7213041/caring-hearts-personal-home-services-inc-v-hobley/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kansas'

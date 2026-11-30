@@ -6,7 +6,7 @@ description: >-
   quoted in 9 document(s).
 citation: 'Lindner v Murdock''s Garage [1950] HCA 48; (1950) 83 CLR 628 (per Kitto J).'
 resource: 'https://www.hcourt.gov.au/sites/default/files/eresources/1950/HCA/48.pdf'
-timestamp: '2026-10-15'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au'

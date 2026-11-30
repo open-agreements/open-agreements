@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Allen v. Rose Park Pharmacy, 237 P.2d 823 (Utah 1951).'
 resource: 'https://www.courtlistener.com/opinion/1199226/allen-v-rose-park-pharmacy/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/utah'

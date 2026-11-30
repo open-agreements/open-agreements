@@ -8,7 +8,7 @@ citation: >-
   Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103 (Alaska 2010) (quoting
   Restatement (Second) of Contracts § 188(1)).
 resource: 'https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/'
-timestamp: '2026-11-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/alaska'
@@ -95,3 +95,12 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `ak-wenzell-balance-gate`, `wenzell-sale-business-test`
 - cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=Under%20the%20second%20prong%2C%20the,likely%20injury%20to%20the%20public.>
+
+### dominic-wenzell-dmd-pc-v-ingrim-unlike-covenants-not-to-compete-6407d797 {#dominic-wenzell-dmd-pc-v-ingrim-unlike-covenants-not-to-compete-6407d797}
+
+> Unlike covenants not to compete ancillary to employment contracts, which "are serutinized with particular care because they are often the product of unequal bargaining power," 20 this level of serutiny is not applied to covenants ancillary to the sale of a business because the contracting parties are more likely to be of equal bargaining power.
+
+- supports: `sale-healthcare-covenants`
+- source_cards: `wenzell-sale-less-scrutiny`
+- cited_by: [Non-Competes in Alaska](../non-compete/us/alaska.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=Unlike%20covenants%20not%20to%20compete,be%20of%20equal%20bargaining%20power.>

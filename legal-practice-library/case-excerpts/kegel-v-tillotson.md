@@ -4,7 +4,7 @@ title: Kegel v. Tillotson
 description: 'Kegel v. Tillotson, 297 S.W.3d 908 (Ky. App. 2009). — quoted in 2 document(s).'
 citation: 'Kegel v. Tillotson, 297 S.W.3d 908 (Ky. App. 2009).'
 resource: 'https://www.courtlistener.com/opinion/2169063/kegel-v-tillotson/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kentucky'

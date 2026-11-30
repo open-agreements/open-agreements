@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Bend-Tech Group (A Firm) v Beek [2015] WASC 491 (Pritchard J).'
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/wa/WASC/2015/491.html'
-timestamp: '2026-06-16'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au'

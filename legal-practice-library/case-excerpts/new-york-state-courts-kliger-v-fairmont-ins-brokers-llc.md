@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'New York State Courts, Kliger v. Fairmont Ins. Brokers LLC.'
 resource: 'https://www.nycourts.gov/reporter//pdfs/2026/2026_30863.pdf'
-timestamp: '2026-04-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

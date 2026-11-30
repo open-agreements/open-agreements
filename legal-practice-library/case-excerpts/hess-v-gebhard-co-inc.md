@@ -6,7 +6,7 @@ description: >-
   5 document(s).
 citation: 'Hess v. Gebhard & Co., Inc., 570 Pa. 148, 808 A.2d 912 (Pa. 2002).'
 resource: 'https://www.courtlistener.com/opinion/1931597/hess-v-gebhard-co-inc/'
-timestamp: '2026-11-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

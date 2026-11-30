@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Wisconsin",
       "coverage": "Wisconsin (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -1343,7 +1343,7 @@
         "sectionId": "wisconsin-statutory-gates",
         "itemNumber": "19.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/wisconsin#paper-sale-of-business-covenants-outside-the-employment-relationship",
-        "requirementGuidance": "When the covenant rides a genuine business sale or equity transaction, paper it in the transaction documents — given by the seller, supported by deal consideration, separable from any employment terms. Covenants outside the employment relationship are judged under the common-law rule of reason, which permits partial enforcement of an overlong restraint, while an employee covenant is locked into the statute's all-or-nothing rule; the substance of the relationship, not the caption on the document, selects the framework.",
+        "requirementGuidance": "When the covenant rides a genuine business sale, separate transaction documents identify the seller as the party giving it, the deal consideration supporting it, and its independence from any employment terms. Covenants incidental to the sale of a business are judged under the common-law rule of reason, which permits partial enforcement of an overlong restraint. A covenant given by an employee through an equity or benefit plan should still be drafted to meet § 103.465: Selmer judged an employee's stock-purchase covenant under the rule of reason, but later published authority found no support for that limit in supreme court precedent and applied the statute to a covenant in a supplemental retirement plan.",
         "variants": [],
         "sources": [
           {
@@ -1371,6 +1371,54 @@
             "verbatimQuote": "Having determined Wis. Stat. § 103.465 does not apply, we must determine whether the covenant not to compete satisfies the common law's rule of reason.",
             "date": "2010-07-13",
             "anchor": "https://openagreements.org/checklists/non-compete/us/wisconsin#src-wi-selmer-gate"
+          },
+          {
+            "sourceId": "steffes-describes-selmer-stock-purchase-gate",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Steffes v. Fond du Lac Regional Clinic, S.C.",
+            "citation": "Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).",
+            "url": "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745",
+            "proposition": "Steffes describes Selmer as involving an employee stock-purchase agreement that carried non-solicitation and confidentiality covenants.",
+            "verbatimQuote": "In Selmer, employees were afforded an opportunity to purchase stock in Selmer’s parent company at a reduced price, but the purchase agreement included provisions in which a participating employee agreed that both during and for one year after employment with the company, the employee would neither solicit business from persons with whom the company does business nor disclose confidential information to anyone.",
+            "date": "2026-05-27",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/wisconsin#src-steffes-describes-selmer-stock-purchase-gate"
+          },
+          {
+            "sourceId": "steffes-selmer-limit-lacks-supreme-court-support-gate",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Steffes v. Fond du Lac Regional Clinic, S.C.",
+            "citation": "Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).",
+            "url": "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745",
+            "proposition": "Steffes found no support in Wisconsin Supreme Court precedent for Selmer's limit of § 103.465 to covenants that are a condition of employment or rest on unfair bargaining power.",
+            "verbatimQuote": "Absent from all of these supreme court decisions is any indication that § 103.465 applies only to restrictive covenants that are a condition of the employee’s employment or where the employer had an unfair bargaining advantage over the employee.",
+            "date": "2026-05-27",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/wisconsin#src-steffes-selmer-limit-lacks-supreme-court-support-gate"
+          },
+          {
+            "sourceId": "steffes-supplemental-retirement-plan-covenant-gate",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Steffes v. Fond du Lac Regional Clinic, S.C.",
+            "citation": "Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).",
+            "url": "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745",
+            "proposition": "Steffes reviewed the enforceability of a restrictive covenant in a supplemental retirement plan that the employee entered into with his employer clinic.",
+            "verbatimQuote": "He asserts the court erred in concluding that the restrictive covenant of the supplemental Retirement Plan he entered into with the Clinic is enforceable and that Cole, as the Plan’s administrator, properly refused his claim for benefits under the Plan.",
+            "date": "2026-05-27",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/wisconsin#src-steffes-supplemental-retirement-plan-covenant-gate"
+          },
+          {
+            "sourceId": "wi-steffes-gate",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Steffes v. Fond du Lac Regional Clinic, S.C.",
+            "citation": "Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).",
+            "url": "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745",
+            "proposition": "Steffes held that Wis. Stat. § 103.465 governs a forfeiture-for-competition covenant in an employee's supplemental retirement plan that falls within the statute's language, and declined to follow Selmer's limit of the statute to covenants that are a condition of employment or rest on unfair bargaining power.",
+            "verbatimQuote": "Because the restrictive covenant in this case falls squarely within the language of WIS. STAT. § 103.465, that statute applies, with Holsen nailing the coffin shut on that question.",
+            "date": "2026-05-27",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/wisconsin#src-wi-steffes-gate"
           }
         ]
       },

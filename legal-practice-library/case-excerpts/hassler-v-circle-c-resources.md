@@ -7,7 +7,7 @@ description: >-
 citation: 'Hassler v. Circle C Resources, 2022 WY 28, 505 P.3d 169 (Wyo. 2022).'
 resource: >-
   https://www.courtlistener.com/opinion/9998701/charlene-hassler-v-circle-c-resources/
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

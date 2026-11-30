@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Bennett v. Storz Broadcasting Co., 270 Minn. 525, 134 N.W.2d 892 (1965).'
 resource: 'https://www.courtlistener.com/opinion/1689754/bennett-v-storz-broadcasting-co/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/minnesota'

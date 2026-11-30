@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Weber v. Tillman, 259 Kan. 457, 464, 913 P.2d 84 (1996).'
 resource: 'https://www.courtlistener.com/opinion/7969238/weber-v-tillman/'
-timestamp: '2026-06-30'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kansas'

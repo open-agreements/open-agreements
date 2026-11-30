@@ -7,7 +7,7 @@ description: >-
 citation: 'Neville v. Eighth Judicial Dist. Court, 133 Nev. 777, 406 P.3d 499 (2017)'
 resource: >-
   https://www.courtlistener.com/opinion/4550286/neville-jr-vs-dist-ct-terrible-herbst-inc/
-timestamp: '2026-11-20'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/nevada'

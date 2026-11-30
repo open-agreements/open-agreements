@@ -32,6 +32,15 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - cited_by: [Non-Compete Agreement Reviewer Checklist — Idaho](../checklists/non-compete/us/idaho.md), [Non-Competes in Idaho](../non-compete/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2507705/bybee-v-isaac/#:~:text=However%2C%20when%20viewing%20the%20non%2Dcompete,as%20a%20matter%20of%20law.>
 
+### bybee-v-isaac-though-this-court-has-said-non-compete-9176146a {#bybee-v-isaac-though-this-court-has-said-non-compete-9176146a}
+
+> Though this Court has said non-compete covenants are disfavored in the employment context, we have not said they are disfavored when ancillary to the sale of a business.
+
+- supports: `sale-of-business`
+- source_cards: `bybee-not-disfavored-sale`
+- cited_by: [Non-Competes in Idaho](../non-compete/us/idaho.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2507705/bybee-v-isaac/#:~:text=Though%20this%20Court%20has%20said,the%20sale%20of%20a%20business.>
+
 ### bybee-v-isaac-when-the-covenant-not-to-compete-3bc88639 {#bybee-v-isaac-when-the-covenant-not-to-compete-3bc88639}
 
 > When the covenant not to compete is ancillary to the sale of a business, any decision on the reasonableness of the covenants must recognize “that the vendee is usually purchasing the good will of the business and thus is entitled to reasonable protection from competition by the seller.”

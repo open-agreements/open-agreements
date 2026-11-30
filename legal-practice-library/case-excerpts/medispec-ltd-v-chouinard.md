@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Medispec, Ltd. v. Chouinard, 133 F. Supp. 3d 771 (D. Md. 2015).'
 resource: 'https://www.courtlistener.com/opinion/7315898/medispec-ltd-v-chouinard/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

@@ -3,26 +3,29 @@ type: Case Excerpt
 title: 'Empiregas, Inc. of Kosciusko v. Bain'
 description: >-
   Empiregas, Inc. of Kosciusko v. Bain, 599 So. 2d 971 (Miss. 1992). — quoted in
-  2 document(s).
+  3 document(s).
 citation: 'Empiregas, Inc. of Kosciusko v. Bain, 599 So. 2d 971 (Miss. 1992).'
 resource: >-
   https://www.courtlistener.com/opinion/1870077/empiregas-inc-of-kosciusko-v-bain/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/mississippi'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/mississippi'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/mississippi'
 tags:
   - case-law
   - non-compete
+  - stay-or-pay
 ---
 
 # Empiregas, Inc. of Kosciusko v. Bain
 
 *Empiregas, Inc. of Kosciusko v. Bain, 599 So. 2d 971 (Miss. 1992).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,7 +42,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Moreover, as we have indicated, when an employer terminates an employee in bad faith, the terms of a non-competition agreement will not be enforced.
 
-- supports: `bad-faith-termination`, `definitions`, `mississippi-statutory-gates`
-- source_cards: `empiregas-bad-faith`, `ms-empiregas-gate`, `ms-empiregas-termination`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Mississippi](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md)
+- supports: `bad-faith-termination`, `definitions`, `mississippi-statutory-gates`, `safest-structure`, `training-repayment`
+- source_cards: `empiregas-bad-faith`, `ms-empiregas-gate`, `ms-empiregas-termination`, `ms-sop-noncompete-bad-faith-safest`, `ms-sop-noncompete-bad-faith-training`
+- cited_by: [Non-Compete Agreement Reviewer Checklist — Mississippi](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md), [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1870077/empiregas-inc-of-kosciusko-v-bain/#:~:text=Moreover%2C%20as%20we%20have%20indicated%2C,agreement%20will%20not%20be%20enforced.>

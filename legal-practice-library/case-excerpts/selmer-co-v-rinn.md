@@ -4,7 +4,7 @@ title: Selmer Co. v. Rinn
 description: 'Selmer Co. v. Rinn, 2010 WI App 106. — quoted in 2 document(s).'
 citation: 'Selmer Co. v. Rinn, 2010 WI App 106.'
 resource: 'https://www.courtlistener.com/opinion/8238275/selmer-co-v-rinn/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

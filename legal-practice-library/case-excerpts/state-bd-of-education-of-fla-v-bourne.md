@@ -9,7 +9,7 @@ citation: >-
   1942).
 resource: >-
   https://www.courtlistener.com/opinion/3395988/state-board-of-education-of-fla-v-bourne/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/florida'

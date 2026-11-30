@@ -4,7 +4,7 @@ title: 'QSP, Inc. v. Hair'
 description: 'QSP, Inc. v. Hair, 152 N.C. App. 174 (2002). — quoted in 2 document(s).'
 citation: 'QSP, Inc. v. Hair, 152 N.C. App. 174 (2002).'
 resource: 'https://www.courtlistener.com/opinion/1422226/qsp-inc-v-hair/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

@@ -10,7 +10,7 @@ citation: >-
   Blake, Employee Agreements Not to Compete, 73 Harv. L. Rev. 625 (1960)).
 resource: >-
   https://www.courtlistener.com/opinion/2193337/1st-american-systems-inc-v-rezatto/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-dakota'

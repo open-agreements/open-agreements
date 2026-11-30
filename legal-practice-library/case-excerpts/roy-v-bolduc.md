@@ -4,7 +4,7 @@ title: Roy v. Bolduc
 description: 'Roy v. Bolduc, 140 Me. 103, 34 A.2d 479 (1943). — quoted in 1 document(s).'
 citation: 'Roy v. Bolduc, 140 Me. 103, 34 A.2d 479 (1943).'
 resource: 'https://www.courtlistener.com/opinion/5122528/roy-v-bolduc/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/maine'

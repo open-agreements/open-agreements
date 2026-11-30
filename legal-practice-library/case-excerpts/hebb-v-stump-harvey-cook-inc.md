@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Hebb v. Stump, Harvey & Cook, Inc., 25 Md. App. 478 (1975).'
 resource: 'https://www.courtlistener.com/opinion/2195970/hebb-v-stump-harvey-cook-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

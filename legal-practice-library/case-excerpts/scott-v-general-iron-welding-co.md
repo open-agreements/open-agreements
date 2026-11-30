@@ -6,7 +6,7 @@ description: >-
   quoted in 3 document(s).
 citation: 'Scott v. General Iron & Welding Co., 171 Conn. 132, 368 A.2d 111 (1976).'
 resource: 'https://www.courtlistener.com/opinion/2268855/scott-v-general-iron-welding-co/'
-timestamp: '2026-10-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'

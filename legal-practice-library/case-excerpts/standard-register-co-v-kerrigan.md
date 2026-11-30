@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Standard Register Co. v. Kerrigan, 238 S.C. 54, 119 S.E.2d 533 (1961).'
 resource: 'https://www.courtlistener.com/opinion/1356432/standard-register-co-v-kerrigan/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'

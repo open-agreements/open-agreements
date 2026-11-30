@@ -7,7 +7,7 @@ description: >-
 citation: 'North American Senior Benefits, LLC v. Wimmer, 319 Ga. 641 (2024).'
 resource: >-
   https://www.courtlistener.com/opinion/10680273/north-american-senior-benefits-llc-v-wimmer/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/georgia'

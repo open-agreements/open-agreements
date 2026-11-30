@@ -7,7 +7,7 @@ description: >-
   non-disparagement under La. R.S. 23:921's void-unless-excepted rule,
   parish-naming requirement, two-year cap, and occupation carve-outs.
 resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - checklist
@@ -25,7 +25,7 @@ Review every item below the way a Louisiana court would: the statute opens by de
 
 - [ ] **Effective date** (Recommended) — In Louisiana the effective date can decide enforceability on its own: a covenant signed before employment begins has been saved only where the agreement fixed an effective date equal to the worker's first day on the job. Verify the date is stated and lands inside the employment relationship. [^la-annison-cover] [#identify-effective-date]
 
-- [ ] **Employee title** (Recommended) — Record the role with more care than usual, because occupation selects the governing rule here: physicians get burn-off caps measured from signing, automobile salesmen — and, for agreements effective on or after August 1, 2026, interns and apprentices — cannot be restrained at all, and real estate licensees need a rescission right. The stated title is the first signal that one of those special lanes applies. [#identify-employee-title]
+- [ ] **Employee title** (Recommended) — The employee-title field identifies whether an occupation-specific rule applies: several items below turn on the worker's occupation, and the stated title is the first signal that one of them does. [#identify-employee-title]
 
 - [ ] **Governing law state named** (Recommended) — Check that the governing state is stated — and treat a clause selecting another state's law for a Louisiana employee as a red flag rather than a fix. The statute voids choice-of-law and choice-of-forum clauses in employment contracts unless the employee ratifies them after the dispute has already arisen. [^la-a2-cover] [#identify-governing-law]
 
@@ -37,7 +37,7 @@ Review every item below the way a Louisiana court would: the statute opens by de
 
 - [ ] **Restricted period capped at two years** (Prohibited) — Find every duration in the agreement and test it against the statutory ceiling: an employee non-compete or customer non-solicit may run at most two years from termination of employment. A single defined Restricted Period keeps that audit possible across the covenant suite — and a term past two years is not negotiated down by a court; it simply fails. [^la-c-defs] [#cap-restricted-period-at-two-years-from-termination]
 
-- [ ] **Territory named by parish or municipality** (Required) — The territory must list parishes or municipalities — or parts of them — by name, limited to places where the employer actually carries on a like business. A mileage radius does not satisfy the statute: a restriction defined by a seventy-five-mile radius was struck as overly broad, and a catch-all reaching anywhere the employer operates fails for the same reason. Because courts here sever rather than rewrite, an overbroad territory is struck, never trimmed to fit. [^la-c-defs][^la-amcom-defs] [#name-parishes-or-municipalities-in-restricted-territory]
+- [ ] **Territory named by parish or municipality** (Required) — The territory must list parishes or municipalities — or parts of them — by name, limited to places where the employer actually carries on a like business. A mileage radius does not satisfy the statute, and a catch-all reaching anywhere the employer operates fails for the same reason. Under a severability clause, a court may strike an offending territory term, as a seventy-five-mile radius was struck while the named parishes survived. [^la-c-defs][^la-aon-amcom-defs] [#name-parishes-or-municipalities-in-restricted-territory]
 
 - [ ] **Covered customers** (Recommended) — Bound the customer class to relationships the worker actually served during a stated look-back window, and remember that restraining customer solicitation sits inside the same statutory lane as the non-compete — named parishes, a like business, two years. An entire-book-of-business definition only widens a clause the law already reads narrowly. [^la-c-defs] [#define-covered-customers]
 
@@ -163,7 +163,7 @@ The eight items below exist only on this Louisiana page: they implement the stat
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Louisiana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Louisiana*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/louisiana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Louisiana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Louisiana*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/louisiana.
 
 [^la-c-cover]: **La. R.S. 23:921** — "Any person, including a corporation and the individual shareholders of such corporation, who is employed as an agent, servant, or employee may agree with his employer to refrain from carrying on or engaging in a business similar to that of the employer and/or from soliciting customers of the employer within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment." *La. R.S. 23:921(C).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
@@ -177,7 +177,7 @@ The eight items below exist only on this Louisiana page: they implement the stat
 
 [^la-c-defs]: **La. R.S. 23:921** — "Any person, including a corporation and the individual shareholders of such corporation, who is employed as an agent, servant, or employee may agree with his employer to refrain from carrying on or engaging in a business similar to that of the employer and/or from soliciting customers of the employer within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment." *La. R.S. 23:921(C).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
-[^la-amcom-defs]: **AMCOM of Louisiana, Inc. v. Battson** — "We agree with the trial court's factual finding that the geographical area encompassed within a 75-mile radius of Shreveport or Bossier City makes this employment agreement overly broad." *AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996).* <https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=We%20agree%20with%20the%20trial,this%20employment%20agreement%20overly%20broad.>
+[^la-aon-amcom-defs]: **Aon Risk Services of Louisiana, Inc. v. Ryan** — "The non-compete agreement in AMCOM also had a severability clause. The trial court severed and removed the language referring to the seventy-five mile radius, but maintained the agreement insofar as it specified specific parishes and municipalities. In reversing the appellate court, the Supreme court reinstated this judgment of the trial court." *Aon Risk Servs. of La., Inc. v. Ryan, 807 So. 2d 1058 (La. Ct. App. 2002).* <https://www.courtlistener.com/opinion/1903378/aon-risk-services-of-louisiana-inc-v-ryan/#:~:text=The%20non%2Dcompete%20agreement%20in%20AMCOM,judgment%20of%20the%20trial%20court.>
 
 [^la-farris-reasonable-defs]: **Brown & Root Industrial Services, LLC v. Farris** — "Nevertheless, a review of the limited cases analyzing employee non-solicitation provisions reflects that courts have required that these non-solicitation provisions be reasonable in scope and duration, which we also find to be a necessary requirement and therefore applicable to our analysis of Promise Number 9." *Brown & Root Indus. Servs., LLC v. Farris, 392 So. 3d 424 (La. Ct. App. 2024).* <https://caselaw.findlaw.com/court/la-court-of-appeal/116318576.html>
 

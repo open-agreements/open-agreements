@@ -8,7 +8,7 @@ description: >-
   document(s).
 citation: 'Staar Surgical Co. v. Waggoner, 588 A.2d 1130 (Del. 1991).'
 resource: 'https://www.courtlistener.com/opinion/2177391/staar-surgical-co-v-waggoner/'
-timestamp: '2026-11-14'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

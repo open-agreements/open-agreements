@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Brown & Brown, Inc. v. Johnson, 25 N.Y.3d 364 (2015).'
 resource: 'https://www.courtlistener.com/opinion/2807346/brown-brown-v-theresa-a-johnson/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

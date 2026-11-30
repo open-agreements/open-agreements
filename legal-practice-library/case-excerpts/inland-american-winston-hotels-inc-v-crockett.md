@@ -7,7 +7,7 @@ description: >-
 citation: 'Inland Am. Winston Hotels, Inc. v. Crockett, 212 N.C. App. 349 (2011).'
 resource: >-
   https://www.courtlistener.com/opinion/2504879/inland-american-winston-hotels-inc-v-crockett/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

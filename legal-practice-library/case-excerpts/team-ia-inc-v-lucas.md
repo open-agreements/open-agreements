@@ -6,7 +6,7 @@ description: >-
   in 2 document(s).
 citation: 'Team IA, Inc. v. Lucas, 395 S.C. 237, 717 S.E.2d 103 (Ct. App. 2011).'
 resource: 'https://www.courtlistener.com/opinion/2507693/team-ia-inc-v-lucas/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'

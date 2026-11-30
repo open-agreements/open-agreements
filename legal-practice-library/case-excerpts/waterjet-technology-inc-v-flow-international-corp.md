@@ -7,7 +7,7 @@ description: >-
 citation: 'Waterjet Tech., Inc. v. Flow Int''l Corp., 140 Wn.2d 313 (2000).'
 resource: >-
   https://www.courtlistener.com/opinion/4907586/waterjet-technology-inc-v-flow-international-corp/
-timestamp: '2026-06-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-
