@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Louisiana",
       "coverage": "Louisiana (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -196,7 +196,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#identify-employee-title",
-        "requirementGuidance": "Record the role with more care than usual, because occupation selects the governing rule here: physicians get burn-off caps measured from signing, automobile salesmen — and, for agreements effective on or after August 1, 2026, interns and apprentices — cannot be restrained at all, and real estate licensees need a rescission right. The stated title is the first signal that one of those special lanes applies.",
+        "requirementGuidance": "The employee-title field identifies whether an occupation-specific rule applies: several items below turn on the worker's occupation, and the stated title is the first signal that one of them does.",
         "variants": [],
         "sources": []
       },
@@ -309,7 +309,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#name-parishes-or-municipalities-in-restricted-territory",
-        "requirementGuidance": "The territory must list parishes or municipalities — or parts of them — by name, limited to places where the employer actually carries on a like business. A mileage radius does not satisfy the statute: a restriction defined by a seventy-five-mile radius was struck as overly broad, and a catch-all reaching anywhere the employer operates fails for the same reason. Because courts here sever rather than rewrite, an overbroad territory is struck, never trimmed to fit.",
+        "requirementGuidance": "The territory must list parishes or municipalities — or parts of them — by name, limited to places where the employer actually carries on a like business. A mileage radius does not satisfy the statute, and a catch-all reaching anywhere the employer operates fails for the same reason. Under a severability clause, a court may strike an offending territory term, as a seventy-five-mile radius was struck while the named parishes survived.",
         "variants": [],
         "sources": [
           {
@@ -324,17 +324,17 @@
             "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#src-la-c-defs"
           },
           {
-            "sourceId": "la-amcom-defs",
+            "sourceId": "la-aon-amcom-defs",
             "authorityType": "case-law",
             "tier": "primary-source-backed",
-            "title": "AMCOM of Louisiana, Inc. v. Battson",
-            "citation": "AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996).",
-            "url": "https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/",
-            "deepLink": "https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=We%20agree%20with%20the%20trial,this%20employment%20agreement%20overly%20broad.",
-            "proposition": "AMCOM supports that a Louisiana territory defined by a mileage radius rather than named parishes is overly broad.",
-            "verbatimQuote": "We agree with the trial court's factual finding that the geographical area encompassed within a 75-mile radius of Shreveport or Bossier City makes this employment agreement overly broad.",
-            "date": "1996-01-17",
-            "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#src-la-amcom-defs"
+            "title": "Aon Risk Services of Louisiana, Inc. v. Ryan",
+            "citation": "Aon Risk Servs. of La., Inc. v. Ryan, 807 So. 2d 1058 (La. Ct. App. 2002).",
+            "url": "https://www.courtlistener.com/opinion/1903378/aon-risk-services-of-louisiana-inc-v-ryan/",
+            "deepLink": "https://www.courtlistener.com/opinion/1903378/aon-risk-services-of-louisiana-inc-v-ryan/#:~:text=The%20non%2Dcompete%20agreement%20in%20AMCOM,judgment%20of%20the%20trial%20court.",
+            "proposition": "Aon explains that in AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996), rev'd, 670 So. 2d 1223 (La. 1996), the Louisiana Supreme Court reinstated a trial judgment that struck a 75-mile-radius clause under the severability clause and enforced the non-compete only in the parishes and municipalities it named.",
+            "verbatimQuote": "The non-compete agreement in AMCOM also had a severability clause. The trial court severed and removed the language referring to the seventy-five mile radius, but maintained the agreement insofar as it specified specific parishes and municipalities. In reversing the appellate court, the Supreme court reinstated this judgment of the trial court.",
+            "date": "2002-01-23",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#src-la-aon-amcom-defs"
           }
         ]
       },

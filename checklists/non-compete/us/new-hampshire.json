@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "New Hampshire",
       "coverage": "New Hampshire (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -951,7 +951,7 @@
         "sectionId": "clinician-specific-notices-and-carve-outs",
         "itemNumber": "9.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/new-hampshire#exclude-geographic-practice-restrictions-for-covered-clinicians",
-        "requirementGuidance": "The agreement must not restrict where a covered New Hampshire clinician may practice after the relationship ends. Separate statutes void geographic post-termination practice restrictions for physicians, nurses, advanced practice registered nurses (effective August 23, 2025), and podiatrists, while expressly preserving the contract's remaining provisions — licensure is the test, not the job title on the signature page. If the real concern is information protection rather than practice location, carry it in confidentiality and trade-secret provisions, which these statutes leave intact.",
+        "requirementGuidance": "The agreement must not restrict where a covered New Hampshire clinician may practice after the relationship ends. Separate statutes void geographic post-termination practice restrictions for physicians, nurses, advanced practice registered nurses (effective August 23, 2025), podiatrists, and physician associates (contracts made or renewed on or after July 7, 2026), while expressly preserving the contract's remaining provisions — licensure is the test, not the job title on the signature page. If the real concern is information protection rather than practice location, carry it in confidentiality and trade-secret provisions, which these statutes leave intact.",
         "variants": [],
         "sources": [
           {
@@ -981,10 +981,10 @@
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
             "title": "RSA 326-B:45-b",
-            "citation": "RSA 326-B:45-b.",
+            "citation": "RSA 326-B:45-b (2025, 119:1, eff. Aug. 23, 2025).",
             "url": "https://gc.nh.gov/rsa/html/XXX/326-B/326-B-45-b.htm",
-            "proposition": "RSA 326-B:45-b voids geographic post-termination practice restrictions for New Hampshire advanced practice registered nurses.",
-            "verbatimQuote": "Any contract or agreement which creates or establishes the terms of a partnership, employment, or any other form of professional relationship with an advanced practice registered nurse licensed by the board to practice in this state, which includes any restriction to the right of such advanced practice registered nurse to also practice in any geographic area for any period of time after the termination of such partnership, employment, or professional relationship shall be void and unenforceable with respect to said restriction; provided however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement.",
+            "proposition": "RSA 326-B:45-b, effective August 23, 2025, voids geographic post-termination practice restrictions for New Hampshire advanced practice registered nurses in new contracts and renewals entered into on or after that date.",
+            "verbatimQuote": "Any contract or agreement which creates or establishes the terms of a partnership, employment, or any other form of professional relationship with an advanced practice registered nurse licensed by the board to practice in this state, which includes any restriction to the right of such advanced practice registered nurse to also practice in any geographic area for any period of time after the termination of such partnership, employment, or professional relationship shall be void and unenforceable with respect to said restriction; provided however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement. The requirements of this section shall apply to new contracts or renewals of contracts entered into on or after the effective date of this section. Source. 2025, 119:1, eff. Aug. 23, 2025.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/new-hampshire#src-nh-326-b-45-b-aprns"
           },
           {
@@ -997,6 +997,29 @@
             "proposition": "RSA 315:18 voids geographic post-termination practice restrictions for New Hampshire podiatrists while preserving the contract's remaining provisions.",
             "verbatimQuote": "Any contract or agreement which creates or established the terms of a partnership, employment, or any other form of professional relationship with a podiatrist licensed by the board to practice in this state, which includes any restriction to the right of such podiatrist to also practice podiatry in any geographic area for any period of time after the termination of such partnership, employment, or professional relationship shall be void and unenforceable with respect to said restriction; provided however, that nothing herein shall render void or unenforceable the remaining provision of any such contract or agreement.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/new-hampshire#src-nh-315-18-podiatrists"
+          },
+          {
+            "sourceId": "nh-328-d-20-physician-associates",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "RSA 328-D:20",
+            "citation": "RSA 328-D:20 (2026, 55:1, eff. July 7, 2026).",
+            "url": "https://gc.nh.gov/rsa/html/XXX/328-D/328-D-20.htm",
+            "proposition": "RSA 328-D:20 voids covered geographic post-termination practice restrictions for New Hampshire physician associates, preserves the contract's remaining provisions, and applies only to new contracts and renewals entered into on or after its effective date.",
+            "verbatimQuote": "Any contract or agreement that creates or establishes terms of a partnership, employment, or other form of professional relationship with a physician associate licensed by the board of medicine to practice medicine in this state, including any restriction on the right of a physician associate to practice in any geographic area for any period of time after the termination of such partnership, employment, or professional relationship, shall be void and unenforceable with respect to said restriction; provided, however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement. The requirements of this section shall apply only to new contracts or renewals of contracts entered into on or after the effective date of this section.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/new-hampshire#src-nh-328-d-20-physician-associates"
+          },
+          {
+            "sourceId": "nh-2026-ch-55-effective-date",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "N.H. Laws 2026, ch. 55 (SB 402-FN)",
+            "citation": "N.H. Laws 2026, ch. 55, § 2.",
+            "url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=1339&sy=2026&txtFormat=html",
+            "proposition": "Chapter 55, which enacted RSA 328-D:20, was approved May 8, 2026 and took effect July 7, 2026.",
+            "verbatimQuote": "provided, however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement. The requirements of this section shall apply only to new contracts or renewals of contracts entered into on or after the effective date of this section. 55:2 Effective Date. This act shall take effect 60 days after its passage. Approved: May 08, 2026 Effective Date: July 07, 2026",
+            "date": "2026-05-08",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/new-hampshire#src-nh-2026-ch-55-effective-date"
           }
         ]
       },

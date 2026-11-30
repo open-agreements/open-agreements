@@ -4,7 +4,7 @@ title: 'Belt Power, LLC v. Reed'
 description: 'Belt Power, LLC v. Reed, 354 Ga. App. 289 (2020). — quoted in 3 document(s).'
 citation: 'Belt Power, LLC v. Reed, 354 Ga. App. 289 (2020).'
 resource: 'https://www.courtlistener.com/opinion/4735721/belt-power-llc-v-steve-reed/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

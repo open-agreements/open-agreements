@@ -2,10 +2,10 @@
 jurisdiction: "Louisiana"
 slug: louisiana
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-11"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-08"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/louisiana
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/louisiana · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/louisiana · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Louisiana Consumer Privacy Law (LDPA)[^about]
 
@@ -117,7 +117,7 @@ The architecture is worth stating plainly because the pieces cut in different di
 
 The durable takeaway for risk modeling: Louisiana has no omnibus-privacy class-action exposure on the horizon, but breach-notification timeliness and privacy-statement accuracy both carry genuine private-suit risk under statutes already in force.
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Louisiana. This article synthesizes Louisiana primary law and is not legal advice from a Louisiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Louisiana Consumer Privacy Law (LDPA)*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/practice-guides/privacy/us/louisiana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Louisiana. This article synthesizes Louisiana primary law and is not legal advice from a Louisiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Louisiana Consumer Privacy Law (LDPA)*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/louisiana.
 
 [^ldpa-thresholds]: **La. R.S. 51:1780.2(A)** — "The provisions of this Chapter shall apply only to a person or entity that does business in the state and that satisfies one or more of the following thresholds: (1) Has annual gross revenues in excess of twenty-five million dollars. (2) Annually buys, receives for the business's commercial purposes, sells, or shares for commercial purposes the personal information of seventy-five thousand or more consumers, households, or devices. (3) Derives fifty percent or more of its annual revenues from selling consumers' personal information." *La. R.S. 51:1780.2(A) (Act No. 502 of 2026, eff. Jan. 1, 2027).* <https://legis.la.gov/legis/ViewDocument.aspx?d=1475339>
 
@@ -143,7 +143,7 @@ The durable takeaway for risk modeling: Louisiana has no omnibus-privacy class-a
 
 [^ldpa-biometric-sale-notice]: **La. R.S. 51:1780.4(B)(3)** — "If a controller engages in the sale of personal data that is biometric data, the controller shall post the following notice in the same manner as the privacy notice described in Subsection B of this Section: ‘NOTICE: We may sell your biometric personal data.’" *La. R.S. 51:1780.4(B)(3) (Act No. 502 of 2026, eff. Jan. 1, 2027).* <https://legis.la.gov/legis/ViewDocument.aspx?d=1475339>
 
-[^ldpa-sensitive-consent]: **La. R.S. 51:1780.4(A)(2)(d)** — "Process the sensitive data of a consumer without obtaining the consumer's consent, or, in the case of processing the sensitive data of a known child, without processing that data in accordance with the rules, regulations, and the exceptions of the Children's Online Privacy Protection Act of 1998, 15 U.S.C. 6501 et seq." *La. R.S. 51:1780.4(A)(2)(d) (Act No. 502 of 2026, eff. Jan. 1, 2027).* <https://legis.la.gov/legis/ViewDocument.aspx?d=1475339>
+[^ldpa-sensitive-consent]: **La. R.S. 51:1780.4(A)(2)(d)** — "(2) A controller shall not: (a) Except as otherwise provided by this Chapter, process personal data for a purpose that is neither reasonably necessary to nor compatible with the disclosed purpose for which the personal data is processed, as disclosed to the consumer, unless the controller obtains the consumer's consent. (b) Process personal data in violation of state and federal laws that prohibit unlawful discrimination against consumers. (c) Discriminate against a consumer for exercising any of the consumer rights contained in this Chapter, including by denying goods or services, charging different prices or rates for goods or services, or providing a different level of quality of goods or services to the consumer. (d) Process the sensitive data of a consumer without obtaining the consumer's consent, or, in the case of processing the sensitive data of a known child, without processing that data in accordance with the rules, regulations, and the exceptions of the Children's Online Privacy Protection Act of 1998, 15 U.S.C. 6501 et seq." *La. R.S. 51:1780.4(A)(2)(d) (Act No. 502 of 2026, eff. Jan. 1, 2027).* <https://legis.la.gov/legis/ViewDocument.aspx?d=1475339>
 
 [^ldpa-sensitive-def]: **La. R.S. 51:1780.1(29)** — "‘Sensitive data’ means a category of personal data. The term includes any of the following: (a) Personal data revealing racial or ethnic origin, religious beliefs, mental or physical health diagnosis, sexuality, or citizenship or immigration status. (b) Genetic or biometric data that is processed for the purpose of uniquely identifying an individual. (c) Personal data collected from a known child. (d) Precise geolocation data." *La. R.S. 51:1780.1(29) (Act No. 502 of 2026, eff. Jan. 1, 2027).* <https://legis.la.gov/legis/ViewDocument.aspx?d=1475339>
 

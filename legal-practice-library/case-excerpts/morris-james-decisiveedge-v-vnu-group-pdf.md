@@ -5,7 +5,7 @@ description: 'Morris James, DecisiveEdge v. VNU Group PDF. — quoted in 1 docum
 citation: 'Morris James, DecisiveEdge v. VNU Group PDF.'
 resource: >-
   https://www.morrisjames.com/assets/htmldocuments/Decisivedge%20v%20VNU%20Group.pdf
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

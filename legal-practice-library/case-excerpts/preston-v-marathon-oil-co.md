@@ -6,7 +6,7 @@ description: >-
   1 document(s).
 citation: 'Preston v. Marathon Oil Co., 2012 WY 66, 277 P.3d 81 (Wyo. 2012).'
 resource: 'https://www.courtlistener.com/opinion/2330166/preston-v-marathon-oil-co/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/wyoming'

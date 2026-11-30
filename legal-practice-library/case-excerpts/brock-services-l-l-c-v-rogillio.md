@@ -7,7 +7,7 @@ description: >-
 citation: 'Brock Servs., L.L.C. v. Rogillio, 936 F.3d 290 (5th Cir. 2019).'
 resource: >-
   https://www.courtlistener.com/opinion/4656603/brock-services-llc-v-richard-rogillio/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'

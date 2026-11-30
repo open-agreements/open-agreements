@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Van Dyck Printing Co. v. DiNicola, 43 Conn. Supp. 191 (1993).'
 resource: 'https://www.courtlistener.com/opinion/3334840/van-dyck-printing-co-v-dinicola/'
-timestamp: '2026-10-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'

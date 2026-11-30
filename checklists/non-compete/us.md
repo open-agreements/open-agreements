@@ -6,7 +6,7 @@ description: >-
   agreements — confidentiality, non-solicits, non-competes, and
   non-disparagement.
 resource: 'https://openagreements.org/checklists/non-compete/us'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - checklist
@@ -151,11 +151,11 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 - [ ] **Entire agreement, amendments, e-signatures** (Recommended) — Standard boilerplate, but check it is actually there: an entire-agreement clause, written-amendment and no-waiver mechanics, and confirmation that electronic signatures and counterparts are valid. These provisions shut down later claims of oral side deals or waiver by inaction. [#address-entire-agreement-amendment-waiver-and-e-signatures]
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Jurisdiction-neutral (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Jurisdiction-neutral (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us.
 
 [^mnaa-nonexempt-worker]: **Mass. Gen. Laws ch. 149, § 24L** — "A noncompetition agreement shall not be enforceable against the following types of workers: (i) an employee who is classified as nonexempt under the Fair Labor Standards Act, 29 U.S.C. 201-219; (ii) undergraduate or graduate students that partake in an internship or otherwise enter a short-term employment relationship with an employer, whether paid or unpaid, while enrolled in a full-time or part-time undergraduate or graduate educational institution; (iii) employees that have been terminated without cause or laid off; or (iv) employees age 18 or younger." *Mass. Gen. Laws ch. 149, § 24L(c).* <https://malegislature.gov/Laws/GeneralLaws/Chapter149/Section24L>
 
-[^il-noncompete-floor]: **820 ILCS 90/10(a)** — "No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year." *820 ILCS 90/10(a).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm>
+[^il-noncompete-floor]: **820 ILCS 90/10(a)** — "No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year. This amount shall increase to $80,000 per year beginning on January 1, 2027, $85,000 per year beginning on January 1, 2032, and $90,000 per year beginning on January 1, 2037." *820 ILCS 90/10(a).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm>
 
 [^restatement-187-fundamental-policy-limit]: **Cardoni v. Prosperity Bank** — "Even when a reasonable basis exists for selecting a state as the source of law governing a transaction, the parties’ selection does not control if another state: (1) has a more significant relationship with the parties and the transaction at issue than the chosen state does under Restatement § 188; (2) has a materially greater interest than the chosen state does in the enforceability of a given provision; and (3) has a fundamental policy that would be contravened by the application of the chosen state’s law." *Cardoni v. Prosperity Bank, 805 F.3d 573 (5th Cir. 2015).* <https://www.courtlistener.com/opinion/3150844/chris-cardoni-v-prosperity-bank/#:~:text=Even%20when%20a%20reasonable%20basis,of%20the%20chosen%20state%E2%80%99s%20law.>
 

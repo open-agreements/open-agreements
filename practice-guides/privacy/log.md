@@ -1,5 +1,8 @@
 # Privacy Update Log
 
+## 2026-11-28
+* **Update**: content: carry forward unlanded quote and Montana timing fixes from dormant PRs (3effa8a)
+
 ## 2026-10-19
 * **Update**: fix(privacy/pillar): drop the uncited coverage-test generalization from the who-must-post answer (12aeb51)
 * **Update**: fix(privacy/pillar): make the who-must-post opener name the businesses it covers (1967299)

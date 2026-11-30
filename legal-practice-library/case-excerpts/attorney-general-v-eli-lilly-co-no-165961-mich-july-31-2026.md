@@ -7,7 +7,7 @@ description: >-
 citation: 'Attorney General v. Eli Lilly & Co., No. 165961 (Mich. July 31, 2026).'
 resource: >-
   https://www.courts.michigan.gov/4a24e4/siteassets/case-documents/uploads/opinions/final/sct/165961_165_01.pdf
-timestamp: '2026-10-19'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/privacy/us/michigan'

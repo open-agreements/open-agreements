@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Balasco v. Gulf Auto Holding, Inc., 707 So. 2d 858 (Fla. 2d DCA 1998).'
 resource: 'https://www.courtlistener.com/opinion/1671732/balasco-v-gulf-auto-holding-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/florida'

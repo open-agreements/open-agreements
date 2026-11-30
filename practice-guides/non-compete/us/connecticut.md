@@ -6,7 +6,7 @@ description: >-
   reasonable under common law and not displaced by an occupation-specific
   statutory limit.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/connecticut'
-timestamp: '2026-10-02'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Connecticut
@@ -139,11 +139,13 @@ HB 5492 would have made a covenant void and unenforceable against employees earn
 
 ## Are sale-of-business non-competes judged differently in Connecticut? {#sale-of-business}
 
-**Short answer.** Yes. Connecticut has no general non-compete statute, and a covenant a seller gives as part of selling a business and its goodwill is enforced under common-law reasonableness — the buyer is entitled to protect the goodwill it paid for.
+**Short answer.** Yes. Connecticut has no general non-compete statute, and a covenant a seller gives as part of selling a business and its goodwill is enforced under common-law reasonableness — the buyer is entitled to protect the goodwill it paid for. A physician seller's covenant is still held to the occupation-specific statutory caps [^sala-practice-sale-physician-cap].
 
-In *Mattis v. Lally*, the Connecticut Supreme Court enforced a seller's covenant, explaining that the restraint must afford no more than fair protection to the buyer's purchased interest — to do otherwise would hand the seller back much of the goodwill the buyer paid for [^mattis-fair-protection].
+In *Mattis v. Lally*, the Connecticut Supreme Court enforced a seller's covenant, explaining that the restraint must afford no more than fair protection to the buyer's purchased interest — to do otherwise would hand the seller back much of the goodwill the buyer paid for [^mattis-fair-protection][^mattis-business-sold][^mattis-paid-for-goodwill].
 
 "afford no more than a fair and just protection to the interests of the party in whose favor it is to operate, without unduly interfering with the public interest."[^mattis-fair-protection]
+
+The physician statute still applies when the covenant comes with a sale. In *Sala v. Premier Imaging Holdings, LLC*, radiologists signed a two-year, twenty-five-mile covenant in an LLC agreement that was a condition of selling their practice [^sala-llc-agreement-sale-condition][^sala-two-year-covenant][^sala-territory-radius]. The Appellate Court affirmed vacatur of an arbitration award enforcing it, because the restraint exceeded § 20-14p's one-year and fifteen-mile limits and enforcing it would violate public policy [^sala-practice-sale-physician-cap][^sala-judgment-affirmed][^physician-cap-practice-sale].
 
 > [!NOTE]
 > **Practice note.**
@@ -166,7 +168,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Connecticut (CT) — Agreement Enforceability*, OpenAgreements (last updated October 2, 2026), https://openagreements.org/practice-guides/non-compete/us/connecticut.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Connecticut (CT) — Agreement Enforceability*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/connecticut.
 
 [^scott-employee-noncompete-reasonableness]: **Scott v. General Iron & Welding Co.** — "In order to be valid and binding, a covenant which restricts the activities of an employee following the termination of his employment must be partial and restricted in its operation ‘in respect either to time or place, . . . and must be reasonable — that is, it should afford only a fair protection to the interest of the party in whose favor it is made and must not be so large in its operation as to interfere with the interests of the public." *Scott v. Gen. Iron & Welding Co., 171 Conn. 132 (1976).* <https://www.courtlistener.com/opinion/2268855/scott-v-general-iron-welding-co/#:~:text=In%20order%20to%20be%20valid,the%20interests%20of%20the%20public.>
 
@@ -238,7 +240,23 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^hb-5492-wage-threshold-bill]: **An Act Concerning Limitations on the Use on Noncompete Agreements (H.B. 5492)** — "A covenant not to compete shall be void and unenforceable against a worker if (1) such worker is (A) an employee whose hourly wage is less than two times the minimum fair wage, or (B) an independent contractor whose hourly wage is less than five times the minimum fair wage" *H.B. 5492, 2026 Gen. Assemb., Feb. Sess. (Conn. 2026) (File No. 393).* <https://www.cga.ct.gov/2026/fc/pdf/2026HB-05492-R000393-FC.pdf>
 
+[^sala-practice-sale-physician-cap]: **Sala v. Premier Imaging Holdings, LLC** — "The award, thus, sanctions a restraint on the plaintiff’s ability to practice his profession that far exceeds both the temporal and geographic limits that our legislature has determined to be reasonable as a matter of public policy." *Sala v. Premier Imaging Holdings, LLC, 240 Conn. App. 793 (2026).* <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20award%2C%20thus%2C%20sanctions%20a,a%20matter%20of%20public%20policy.>
+
 [^mattis-fair-protection]: **Mattis v. Lally** — "afford no more than a fair and just protection to the interests of the party in whose favor it is to operate, without unduly interfering with the public interest." *Mattis v. Lally, 138 Conn. 51, 82 A.2d 155 (1951).* <https://www.courtlistener.com/opinion/2205253/mattis-v-lally/#:~:text=afford%20no%20more%20than%20a,interfering%20with%20the%20public%20interest.>
+
+[^mattis-business-sold]: **Mattis v. Lally** — "The court correctly concluded that the limitations as to area and time were fairly and justly calculated to protect the business sold and that they were not unreasonable." *Mattis v. Lally, 138 Conn. 51, 82 A.2d 155 (1951).* <https://www.courtlistener.com/opinion/2205253/mattis-v-lally/#:~:text=The%20court%20correctly%20concluded%20that,that%20they%20were%20not%20unreasonable.>
+
+[^mattis-paid-for-goodwill]: **Mattis v. Lally** — "Having paid for ‘good will,’ the plaintiff was entitled to have reasonable limitations placed upon the activities of the defendant to protect his purchase." *Mattis v. Lally, 138 Conn. 51, 82 A.2d 155 (1951).* <https://www.courtlistener.com/opinion/2205253/mattis-v-lally/#:~:text=Having%20paid%20for%20%E2%80%9Cgood%20will%2C%E2%80%9D,defendant%20to%20protect%20his%20purchase.>
+
+[^sala-llc-agreement-sale-condition]: **Sala v. Premier Imaging Holdings, LLC** — "Execution of the LLC Agreement was a material condition and inducement to Premier’s willingness to close the Transaction." *Sala v. Premier Imaging Holdings, LLC, 240 Conn. App. 793 (2026).* <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=Execution%20of%20the%20LLC%20Agreement,willingness%20to%20close%20the%20Transaction.>
+
+[^sala-two-year-covenant]: **Sala v. Premier Imaging Holdings, LLC** — "The LLC Agreement includes a restrictive covenants provision, § 14.21, pursuant to which [the plaintiff] and his colleagues promised not to compete with [RAH Equity] within a defined territory for a period of no less than two years." *Sala v. Premier Imaging Holdings, LLC, 240 Conn. App. 793 (2026).* <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20LLC%20Agreement%20includes%20a,no%20less%20than%20two%20years.>
+
+[^sala-territory-radius]: **Sala v. Premier Imaging Holdings, LLC** — "The ‘Territory’ is defined as Saint Francis Hospital, Johnson Memorial Hospital, Mount Sinai Rehabilitation Hospital, Avon Imaging Center, Bloomfield Imaging Center, Enfield Imaging Center, Glastonbury Imaging Center, Rocky Hill Imaging Center, and any other facilities at which RAH or its affiliates had rendered services during a member’s last year of employment or at which they had signed or been awarded a contract, plus a twenty-five mile radius from all such facilities." *Sala v. Premier Imaging Holdings, LLC, 240 Conn. App. 793 (2026).* <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20%E2%80%9CTerritory%E2%80%9D%20is%20defined%20as,radius%20from%20all%20such%20facilities.>
+
+[^sala-judgment-affirmed]: **Sala v. Premier Imaging Holdings, LLC** — "The judgment is affirmed." *Sala v. Premier Imaging Holdings, LLC, 240 Conn. App. 793 (2026).* <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20judgment%20is%20affirmed.>
+
+[^physician-cap-practice-sale]: **Conn. Gen. Stat. § 20-14p** — "A covenant not to compete that is entered into, amended, extended or renewed on or after July 1, 2016, shall not: (A) Restrict the physician's competitive activities (i) for a period of more than one year, and (ii) in a geographic region of more than fifteen miles from the primary site where such physician practices; or (B) be enforceable against a physician if (i) such employment contract or agreement was not made in anticipation of, or as part of, a partnership or ownership agreement and such contract or agreement expires and is not renewed, unless, prior to such expiration, the employer makes a bona fide offer to renew the contract on the same or similar terms and conditions, or (ii) the employment or contractual relationship is terminated by the employer, unless such employment or contractual relationship is terminated for cause." *Conn. Gen. Stat. § 20-14p(b)(2).* <https://www.cga.ct.gov/current/pub/chap_370.htm#sec_20-14p>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

@@ -1,5 +1,13 @@
 # Venture Financing Update Log
 
+## 2026-11-28
+* **Update**: content(nvca): peer-review round 1 — full § 3.3.9 acquihire scope, separate survival from termination, split MRL openers (323d516)
+* **Update**: content(nvca): peer-review round 3 and qa-only migration — drop the off-question licence footers (and their ratchet entries), split the SPA specialist opener, narrow the § 3.3.10 list to quoted items (35c98da)
+* **Update**: test+content(nvca): allow the November 2026 IA, MRL and IRA URLs in the companion test; neutral register for two checklist sentences (peer-review round 4 minors) (7d0d591)
+* **Update**: content(nvca): peer-review round 2 — quote notes 44 and 58 for the claims that cite them, optional knowledge qualifier, neutral checklist register (93416f8)
+* **Update**: content(nvca-coi): peer-review round 5 — state the § 3.3.9 acquihire test's in-connection-with and related-series elements (9c176f0)
+* **Update**: content(nvca): re-baseline the certificate of incorporation guide and checklist to NVCA's November 2026 charter (a0c8db1)
+
 ## 2026-09-30
 * **Update**: Checklist evidence floor: every item backed by evidence from first publication (#3058) (83d9b4f)
 

@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'AssuredPartners, Inc. v. Schmitt, 2015 IL App (1st) 141863.'
 resource: 'https://www.courtlistener.com/opinion/3173530/assuredpartners-inc-v-schmitt/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/illinois'

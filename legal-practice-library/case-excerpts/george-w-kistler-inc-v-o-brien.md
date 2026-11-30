@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'George W. Kistler, Inc. v. O''Brien, 347 A.2d 311 (Pa. 1975).'
 resource: 'https://www.courtlistener.com/opinion/1482686/george-w-kistler-inc-v-obrien/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'

@@ -154,7 +154,7 @@ Section 29-110 is not a non-compete statute, but it matters in Idaho restrictive
 
 **Short answer.** Idaho courts assess the reasonableness of a non-compete ancillary to the sale of a business in light of the buyer's purchase of the business's goodwill, which entitles the buyer to reasonable protection from the seller's competition [^bybee-sale-goodwill].
 
-*Bybee v. Isaac* involved a crop-dusting business sale. The Idaho Supreme Court emphasized that employment non-competes are disfavored, but sale-of-business covenants are not construed as strictly because they protect purchased goodwill [^bybee-sale-goodwill].
+*Bybee v. Isaac* involved a crop-dusting business sale. The Idaho Supreme Court emphasized that employment non-competes are disfavored, but sale-of-business covenants are not construed as strictly because they protect purchased goodwill [^bybee-not-disfavored-sale][^bybee-sale-goodwill].
 
 Sale covenants still must be reasonable in time, scope, and territory. In *Bybee*, the five-year, fifty-mile covenant was not facially overbroad as a matter of law in the sale context [^bybee-not-overbroad].
 
@@ -245,6 +245,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^off-spec-strong-policy]: **Off-Spec Solutions, LLC v. Transportation Investors, LLC** — "Therefore, we hold that Idaho Code section 29-110(1) constitutes a strong public policy that is sufficient to invalidate the forum selection clauses in the purchase agreement and the LLC agreement." *Off-Spec Sols., LLC v. Transp. Invs., LLC, No. 47940 (Idaho May 19, 2021).* <https://www.courtlistener.com/opinion/10732800/off-spec-solutions-llc-v-transportation-investors-llc/#:~:text=Therefore%2C%20we%20hold%20that%20Idaho,agreement%20and%20the%20LLC%20agreement.>
 
 [^bybee-sale-goodwill]: **Bybee v. Isaac** — "When the covenant not to compete is ancillary to the sale of a business, any decision on the reasonableness of the covenants must recognize ‘that the vendee is usually purchasing the good will of the business and thus is entitled to reasonable protection from competition by the seller.’" *Bybee v. Isaac, 145 Idaho 251, 178 P.3d 616 (2008).* <https://www.courtlistener.com/opinion/2507705/bybee-v-isaac/#:~:text=When%20the%20covenant%20not%20to,from%20competition%20by%20the%20seller.%E2%80%9D>
+
+[^bybee-not-disfavored-sale]: **Bybee v. Isaac** — "Though this Court has said non-compete covenants are disfavored in the employment context, we have not said they are disfavored when ancillary to the sale of a business." *Bybee v. Isaac, 145 Idaho 251, 178 P.3d 616 (2008).* <https://www.courtlistener.com/opinion/2507705/bybee-v-isaac/#:~:text=Though%20this%20Court%20has%20said,the%20sale%20of%20a%20business.>
 
 [^bybee-not-overbroad]: **Bybee v. Isaac** — "However, when viewing the non-compete covenant in this case in the context of the sale of a business, it is not so over-broad and vague as to be unenforceable as a matter of law." *Bybee v. Isaac, 145 Idaho 251, 178 P.3d 616 (2008).* <https://www.courtlistener.com/opinion/2507705/bybee-v-isaac/#:~:text=However%2C%20when%20viewing%20the%20non%2Dcompete,as%20a%20matter%20of%20law.>
 

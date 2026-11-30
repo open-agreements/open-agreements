@@ -6,7 +6,7 @@ description: >-
   1 document(s).
 citation: 'Maples v. SolarWinds, Inc., 50 F. Supp. 3d 1221 (N.D. Cal. 2014).'
 resource: 'https://www.courtlistener.com/opinion/7309087/maples-v-solarwinds-inc/'
-timestamp: '2026-09-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

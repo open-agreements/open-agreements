@@ -6,7 +6,7 @@ description: >-
   quoted in 3 document(s).
 citation: 'Access Organics, Inc. v. Hernandez, 2008 MT 4, 341 Mont. 73, 175 P.3d 899.'
 resource: 'https://www.courtlistener.com/opinion/888657/access-organics-inc-v-hernandez/'
-timestamp: '2026-11-14'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/montana'

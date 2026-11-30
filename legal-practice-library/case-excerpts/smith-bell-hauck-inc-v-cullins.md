@@ -6,7 +6,7 @@ description: >-
   quoted in 1 document(s).
 citation: 'Smith, Bell & Hauck, Inc. v. Cullins, 123 Vt. 96, 183 A.2d 528 (1962).'
 resource: 'https://www.courtlistener.com/opinion/2336709/smith-bell-hauck-inc-v-cullins/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/vermont'

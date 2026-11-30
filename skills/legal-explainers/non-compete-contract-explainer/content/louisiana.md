@@ -2,10 +2,10 @@
 jurisdiction: "Louisiana"
 slug: louisiana
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/louisiana
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Louisiana[^about]
 
@@ -53,20 +53,20 @@ The practical consequence is that an out-of-state template will almost never sur
 
 ## What geographic and durational limits must a Louisiana non-compete meet? {#duration-limits}
 
-**Short answer.** Named parishes and no more than two years. An employee non-compete must identify the specific parishes or municipalities where it applies and may not run longer than two years from the end of employment [^rs-23921-c]. A mileage radius does not satisfy the parish-naming requirement [^amcom-radius].
+**Short answer.** A Louisiana employee non-compete must identify the specific parishes or municipalities where it applies and may not run longer than two years from the end of employment [^rs-23921-c]. A mileage radius does not satisfy the parish-naming requirement [^rs-23921-c][^aon-amcom-radius].
 
 The employee exception in subsection C is the most litigated part of the statute. It permits a covenant only within named geography where the employer actually does business, and only for a capped period.
 
 "Any person, including a corporation and the individual shareholders of such corporation, who is employed as an agent, servant, or employee may agree with his employer to refrain from carrying on or engaging in a business similar to that of the employer and/or from soliciting customers of the employer within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment."[^rs-23921-c]
 
-The geographic rule is the single most common drafting trap. Louisiana requires the agreement to list parishes or municipalities by name; a radius around an office does not count. In *AMCOM of Louisiana, Inc. v. Battson*, the court rejected a restriction defined by a seventy-five-mile radius as overly broad [^amcom-radius].
+The geographic rule is the single most common drafting trap. Louisiana requires the agreement to list parishes or municipalities by name; a radius around an office does not count. In *AMCOM of Louisiana, Inc. v. Battson*, the trial court struck a seventy-five-mile-radius clause under the agreement's severability clause and enforced the covenant only in the parishes and municipalities it named. The Louisiana Supreme Court reversed the court of appeal and reinstated the trial court's judgment [^amcom-trial-court-severance][^aon-amcom-radius]. The radius language fell either way; the severability clause is what saved the named parishes.
 
-"We agree with the trial court's factual finding that the geographical area encompassed within a 75-mile radius of Shreveport or Bossier City makes this employment agreement overly broad."[^amcom-radius]
+"The trial court severed and removed the language referring to the seventy-five mile radius, but maintained the agreement insofar as it specified specific parishes and municipalities. In reversing the appellate court, the Supreme court reinstated this judgment of the trial court."[^aon-amcom-radius]
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> Do not define the restricted territory by a mileage radius or a generic catch-all such as *any parish where the employer does business*. Louisiana requires named parishes or municipalities, and a radius was struck down as overly broad in *AMCOM* [^amcom-radius][^rs-23921-c].
+> A restricted territory defined by a mileage radius or a generic catch-all such as *any parish where the employer does business* does not name parishes or municipalities, so it puts the covenant's territory at risk of unenforceability; a severability clause may preserve separately named parishes, as it did when the radius clause was struck in *AMCOM* [^amcom-trial-court-severance][^aon-amcom-radius][^rs-23921-c].
 
 ## Does a tolling or extension-during-breach clause extend a Louisiana non-compete? {#extended-for-breach}
 
@@ -160,9 +160,9 @@ The ratification exception is rarely available in practice, because an employee 
 
 ## Do special rules apply to Louisiana physician non-competes? {#physician-noncompetes}
 
-**Short answer.** Yes, since 2025. A physician non-compete now runs from the date the contract is signed, not from termination, and it is capped at three years for primary care physicians and five years for other physicians [^rs-23921-m][^rs-23921-n].
+**Short answer.** Louisiana caps a covered physician's non-compete at three years for primary care physicians and five years for other physicians, measured from the initial contract's effective date, with a separate limit if the physician leaves early [^rs-23921-m][^rs-23921-n]. If the physician ends the contract before that initial term runs out, a restraint of up to two years from termination is allowed, limited to the parish of the physician's principal practice and no more than two contiguous parishes, named in the contract, in which the employer carries on a like business [^rs-23921-m][^rs-23921-n][^rs-23921-m2][^rs-23921-n2]. The caps do not reach physicians employed by or under contract with a qualifying rural hospital or a federally qualified healthcare center in a rural parish [^rs-23921-o-exempt].
 
-Act 273 of 2024 added physician-specific limits to La. R.S. 23:921, effective January 1, 2025. These rules differ structurally from the ordinary employee covenant: the clock starts at contract execution, a so-called burn-off period, rather than at the end of employment. For a primary care physician, the cap is three years.
+Act 273 of 2024 added physician-specific limits to La. R.S. 23:921, effective January 1, 2025. These rules differ structurally from the ordinary employee covenant: the clock starts at the initial contract's effective date, a so-called burn-off period, rather than at the end of employment. For a primary care physician, the cap is three years.
 
 "Any provision in a contract or agreement which restrains a primary care physician from practicing medicine shall not exceed three years from the effective date of the initial contract or agreement."[^rs-23921-m]
 
@@ -170,7 +170,7 @@ For any other physician, the cap is five years from the same starting point.
 
 "For any physician other than a primary care physician as defined in Subsection M of this Section, any provision in a contract or agreement which restrains the physician from practicing medicine shall not exceed five years from the effective date of the initial contract or agreement."[^rs-23921-n]
 
-The statute also narrows the geography for physician covenants and exempts certain rural and federally qualified health-center arrangements. Because the burn-off period runs from signing rather than separation, a physician who stays past the burn-off window may no longer be subject to any enforceable restraint, which is the opposite of the ordinary post-termination model.
+The statute also narrows the geography for physician covenants and exempts certain rural and federally qualified health-center arrangements. If the physician terminates the contract before the initial term ends, the employer may restrain the physician for no more than two years from termination, and only in the parish of the physician's principal practice and up to two contiguous parishes, named in the contract, in which the employer carries on a like business [^rs-23921-m2][^rs-23921-n2]. Because the burn-off period runs from the initial contract's effective date rather than from separation, a physician who stays past the burn-off window may no longer be subject to any enforceable restraint, which is the opposite of the ordinary post-termination model.
 
 > [!NOTE]
 > **Practice note.**
@@ -239,7 +239,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Louisiana. This article synthesizes Louisiana primary law and is not legal advice from a Louisiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Louisiana*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/louisiana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Louisiana. This article synthesizes Louisiana primary law and is not legal advice from a Louisiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Louisiana*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/louisiana.
 
 [^rs-23921-a1]: **La. R.S. 23:921** — "Every contract or agreement, or provision thereof, by which anyone is restrained from exercising a lawful profession, trade, or business of any kind, except as provided in this Section, shall be null and void." *La. R.S. 23:921(A)(1).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
@@ -247,7 +247,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^rs-23921-c]: **La. R.S. 23:921** — "Any person, including a corporation and the individual shareholders of such corporation, who is employed as an agent, servant, or employee may agree with his employer to refrain from carrying on or engaging in a business similar to that of the employer and/or from soliciting customers of the employer within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment." *La. R.S. 23:921(C).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
-[^amcom-radius]: **AMCOM of Louisiana, Inc. v. Battson** — "We agree with the trial court's factual finding that the geographical area encompassed within a 75-mile radius of Shreveport or Bossier City makes this employment agreement overly broad." *AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996).* <https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=We%20agree%20with%20the%20trial,this%20employment%20agreement%20overly%20broad.>
+[^aon-amcom-radius]: **Aon Risk Services of Louisiana, Inc. v. Ryan** — "The non-compete agreement in AMCOM also had a severability clause. The trial court severed and removed the language referring to the seventy-five mile radius, but maintained the agreement insofar as it specified specific parishes and municipalities. In reversing the appellate court, the Supreme court reinstated this judgment of the trial court." *Aon Risk Servs. of La., Inc. v. Ryan, 807 So. 2d 1058 (La. Ct. App. 2002).* <https://www.courtlistener.com/opinion/1903378/aon-risk-services-of-louisiana-inc-v-ryan/#:~:text=The%20non%2Dcompete%20agreement%20in%20AMCOM,judgment%20of%20the%20trial%20court.>
+
+[^amcom-trial-court-severance]: **AMCOM of Louisiana, Inc. v. Battson** — "The trial court found the agreement geographically overbroad in violation of LRS 23:921 but reformed the contract by deleting or severing the language that the trial court found overbroad to reform the contract to comply with the statutory limitations." *AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996), rev'd, 670 So. 2d 1223 (La. 1996).* <https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=The%20trial%20court%20found%20the,comply%20with%20the%20statutory%20limitations.>
 
 [^q3-rs-23921-c]: **La. R.S. 23:921** — "within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment." *La. R.S. 23:921(C).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
@@ -276,6 +278,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^rs-23921-m]: **La. R.S. 23:921** — "Any provision in a contract or agreement which restrains a primary care physician from practicing medicine shall not exceed three years from the effective date of the initial contract or agreement." *La. R.S. 23:921(M)(1).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
 [^rs-23921-n]: **La. R.S. 23:921** — "For any physician other than a primary care physician as defined in Subsection M of this Section, any provision in a contract or agreement which restrains the physician from practicing medicine shall not exceed five years from the effective date of the initial contract or agreement." *La. R.S. 23:921(N)(1).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
+
+[^rs-23921-m2]: **La. R.S. 23:921** — "If the contract or agreement provided for in Paragraph (1) of this Subsection is terminated by the primary care physician prior to the initial three-year term, the primary care physician may be prohibited from carrying on or engaging in a business similar to that of the employer in the parish in which the primary care physician's principal practice is located and no more than two contiguous parishes in which the employer carries on a like business. The parishes shall be specified in the contract or agreement. The prohibition authorized in this Paragraph shall not exceed a period of more than two years from termination of employment." *La. R.S. 23:921(M)(2).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
+
+[^rs-23921-n2]: **La. R.S. 23:921** — "If the contract or agreement provided for in Paragraph (1) of this Subsection is terminated by the physician prior to the initial five-year term, the physician may be prohibited from carrying on or engaging in a business similar to that of the employer in the parish in which the physician's principal practice is located and no more than two contiguous parishes in which the employer carries on a like business. The parishes shall be specified in the contract or agreement. The prohibition authorized in this Paragraph shall not exceed a period of more than two years from termination of employment." *La. R.S. 23:921(N)(2).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
+
+[^rs-23921-o-exempt]: **La. R.S. 23:921** — "The provisions of Subsections M and N of this Section shall not apply to the following physicians: (a) Any physician who is employed by or under contract with a rural hospital as provided for in the Rural Hospital Preservation Act, R.S. 40:1189.1 et seq. (b) Any physician who is employed by or under contract with a federally qualified healthcare center as defined in R.S. 40:1183.3 and which operates in a rural parish as designated by the federal Office of Management and Budget at the time that the physician is hired." *La. R.S. 23:921(O)(1).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
 [^rs-23921-i]: **La. R.S. 23:921** — "There shall be no contract or agreement or provision entered into by an automobile salesman and his employer restraining him from selling automobiles." *La. R.S. 23:921(I)(1).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 

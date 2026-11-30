@@ -8,7 +8,7 @@ citation: >-
   Acordia of Ohio, L.L.C. v. Fishel, 133 Ohio St. 3d 356, 2012-Ohio-4648, 978
   N.E.2d 823.
 resource: 'https://www.courtlistener.com/opinion/2690659/acordia-of-ohio-llc-v-fishel/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

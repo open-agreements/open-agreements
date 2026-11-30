@@ -4,7 +4,7 @@ title: 'PACIV, Inc. v. Pérez Rivera'
 description: 'PACIV, Inc. v. Pérez Rivera, 159 D.P.R. 523 (2003). — quoted in 1 document(s).'
 citation: 'PACIV, Inc. v. Pérez Rivera, 159 D.P.R. 523 (2003).'
 resource: 'https://www.lexjuris.com/LEXJURIS/tspr2003/lexj2003084.htm'
-timestamp: '2026-06-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/puerto-rico'

@@ -6,7 +6,7 @@ description: >-
   in 2 document(s).
 citation: 'Palelei v. Star-Kist Samoa, Inc., 5 A.S.R.2d 162 (Trial Div. 1987).'
 resource: 'https://asbar.org/case-law/5asr2d162/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

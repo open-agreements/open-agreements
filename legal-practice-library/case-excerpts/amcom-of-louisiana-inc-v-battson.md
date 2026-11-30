@@ -2,15 +2,15 @@
 type: Case Excerpt
 title: 'AMCOM of Louisiana, Inc. v. Battson'
 description: >-
-  AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996). — quoted
-  in 2 document(s).
-citation: 'AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996).'
+  AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996), rev'd, 670
+  So. 2d 1223 (La. 1996). — quoted in 1 document(s).
+citation: >-
+  AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996), rev'd, 670
+  So. 2d 1223 (La. 1996).
 resource: >-
   https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
-  - type: Reviewer Checklist
-    resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/louisiana'
 tags:
@@ -20,17 +20,17 @@ tags:
 
 # AMCOM of Louisiana, Inc. v. Battson
 
-*AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996).*
+*AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996), rev'd, 670 So. 2d 1223 (La. 1996).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
-### amcom-of-louisiana-inc-v-battson-we-agree-with-the-trial-court-s-098ffeab {#amcom-of-louisiana-inc-v-battson-we-agree-with-the-trial-court-s-098ffeab}
+### amcom-of-louisiana-inc-v-battson-the-trial-court-found-the-agreement-77f796a0 {#amcom-of-louisiana-inc-v-battson-the-trial-court-found-the-agreement-77f796a0}
 
-> We agree with the trial court's factual finding that the geographical area encompassed within a 75-mile radius of Shreveport or Bossier City makes this employment agreement overly broad.
+> The trial court found the agreement geographically overbroad in violation of LRS 23:921 but reformed the contract by deleting or severing the language that the trial court found overbroad to reform the contract to comply with the statutory limitations.
 
-- supports: `definitions`, `duration-limits`
-- source_cards: `amcom-radius`, `la-amcom-defs`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Louisiana](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
-- link_to_source: <https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=We%20agree%20with%20the%20trial,this%20employment%20agreement%20overly%20broad.>
+- supports: `duration-limits`
+- source_cards: `amcom-trial-court-severance`
+- cited_by: [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=The%20trial%20court%20found%20the,comply%20with%20the%20statutory%20limitations.>

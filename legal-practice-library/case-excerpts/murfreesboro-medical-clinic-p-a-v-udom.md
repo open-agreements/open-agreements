@@ -7,7 +7,7 @@ description: >-
 citation: 'Murfreesboro Medical Clinic, P.A. v. Udom, 166 S.W.3d 674, 684 (Tenn. 2005).'
 resource: >-
   https://www.courtlistener.com/opinion/1058272/murfreesboro-medical-clinic-pa-v-udom/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/tennessee'

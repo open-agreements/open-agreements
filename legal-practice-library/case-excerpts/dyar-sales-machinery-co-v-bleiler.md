@@ -7,7 +7,7 @@ description: >-
 citation: 'Dyar Sales & Mach. Co. v. Bleiler, 106 Vt. 425, 175 A. 27 (1934).'
 resource: >-
   https://www.courtlistener.com/opinion/4214807/dyar-sales-machinery-co-v-bleiler/
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/vermont'

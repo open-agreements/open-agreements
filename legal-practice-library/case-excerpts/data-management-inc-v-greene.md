@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Data Mgmt., Inc. v. Greene, 757 P.2d 62, 64 (Alaska 1988).'
 resource: 'https://www.courtlistener.com/opinion/1350283/data-management-inc-v-greene/'
-timestamp: '2026-11-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/alaska'

@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Pierce v. Ortho Pharmaceutical Corp., 84 N.J. 58 (1980).'
 resource: 'https://law.justia.com/cases/new-jersey/supreme-court/1980/84-n-j-58-0.html'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

@@ -7,7 +7,7 @@ description: >-
 citation: 'Whittaker Gen. Med. Corp. v. Daniel, 324 N.C. 523 (1989).'
 resource: >-
   https://www.courtlistener.com/opinion/1205500/whittaker-general-medical-corp-v-daniel/
-timestamp: '2026-11-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

@@ -4,7 +4,7 @@ title: Gosselin v. Archibald
 description: 'Gosselin v. Archibald, 121 N.H. 1016 (1981). — quoted in 2 document(s).'
 citation: 'Gosselin v. Archibald, 121 N.H. 1016 (1981).'
 resource: 'https://www.courtlistener.com/opinion/2059042/gosselin-v-archibald/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'

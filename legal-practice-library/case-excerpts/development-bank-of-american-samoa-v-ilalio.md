@@ -3,27 +3,30 @@ type: Case Excerpt
 title: Development Bank of American Samoa v. Ilalio
 description: >-
   Development Bank of American Samoa v. Ilalio, 5 A.S.R.2d 1 (Trial Div. 1987).
-  — quoted in 2 document(s).
+  — quoted in 3 document(s).
 citation: 'Development Bank of American Samoa v. Ilalio, 5 A.S.R.2d 1 (Trial Div. 1987).'
 resource: 'https://asbar.org/case-law/development-bank-v-ilalio/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-29'
 document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/invention-assignment/us/american-samoa
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/american-samoa'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/american-samoa'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - stay-or-pay
 ---
 
 # Development Bank of American Samoa v. Ilalio
 
 *Development Bank of American Samoa v. Ilalio, 5 A.S.R.2d 1 (Trial Div. 1987).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -40,7 +43,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > The common law of contracts applies in American Samoa unless it conflicts with a territorial statute or is unsuitable to local conditions.
 
-- supports: `default-ownership`, `governing-test`
-- source_cards: `ilalio-common-law`, `ilalio-common-law-contracts`
-- cited_by: [Employee Invention Assignment in American Samoa](../invention-assignment/us/american-samoa.md), [Non-Competes in American Samoa](../non-compete/us/american-samoa.md)
+- supports: `default-ownership`, `governing-test`, `repayment-enforceability`
+- source_cards: `as-sop-ilalio-enf`, `ilalio-common-law`, `ilalio-common-law-contracts`
+- cited_by: [Employee Invention Assignment in American Samoa](../invention-assignment/us/american-samoa.md), [Non-Competes in American Samoa](../non-compete/us/american-samoa.md), [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/development-bank-v-ilalio/>

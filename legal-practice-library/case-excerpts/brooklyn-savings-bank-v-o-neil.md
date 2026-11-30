@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Brooklyn Savings Bank v. O''Neil, 324 U.S. 697, 707 (1945).'
 resource: 'https://www.courtlistener.com/opinion/104121/brooklyn-savings-bank-v-oneil/'
-timestamp: '2026-09-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

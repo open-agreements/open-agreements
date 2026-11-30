@@ -6,7 +6,7 @@ description: >-
   409A timing, stay-or-pay limits, mobility law, M&A, and equity.
 resource: >-
   https://openagreements.org/practice-guides/ai-layoffs/retention-bonus-competitor-ai-pressure
-timestamp: '2026-10-15'
+timestamp: '2026-11-28'
 tags:
   - ai-layoffs
   - retention-bonus-competitor-ai-pressure
@@ -83,7 +83,7 @@ The final consequence is that legal design does not defeat market pricing. Ravio
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-15. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Retention bonuses under competitor AI pressure*, OpenAgreements (last updated October 15, 2026), https://openagreements.org/practice-guides/ai-layoffs/retention-bonus-competitor-ai-pressure.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Retention bonuses under competitor AI pressure*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/ai-layoffs/retention-bonus-competitor-ai-pressure.
 
 [^26-u-s-c-sec-409a-a-1-b-i-ii]: **26 U.S.C. Sec. 409A(a)(1)(B)(i)(II)** — "For purposes of clause (i), the interest determined under this clause for any taxable year is the amount of interest at the underpayment rate plus 1 percentage point on the underpayments that would have occurred had the deferred compensation been includible in gross income for the taxable year in which first deferred or, if later, the first taxable year in which such deferred compensation is not subject to a substantial risk of forfeiture." *26 U.S.C. Sec. 409A(a)(1)(B)(i)(II).* <https://www.law.cornell.edu/uscode/text/26/409A#:~:text=For%20purposes%20of%20clause%20(i)%2C,a%20substantial%20risk%20of%20forfeiture.>
 
@@ -171,7 +171,7 @@ The final consequence is that legal design does not defeat market pricing. Ravio
 
 [^ravio-the-ai-compensation-and-talent-trends-shap]: **Ravio, The AI compensation and talent trends shaping the job market in 2026** — "the proportion of new hires in AI/ML roles grew by 88% this year (compared to the previous 12 months)." *Ravio, The AI compensation and talent trends shaping the job market in 2026.* <https://ravio.com/blog/ai-compensation-and-talent-trends>
 
-[^farient-the-dawn-of-ai-s-impact-on-comp-committe]: **Farient, The Dawn of AI's Impact on Comp Committees** — "While no regulations currently mandate linking compensation to AI oversight, the technology’s strategic weight is undeniable." *Farient, The Dawn of AI's Impact on Comp Committees.* <https://farient.com/2026/01/13/the-dawn-of-ai-impact-on-comp-committees/>
+[^farient-the-dawn-of-ai-s-impact-on-comp-committe]: **Farient, The Dawn of AI's Impact on Comp Committees** — "Companies across industries are racing to harness AI, and compensation committees—once focused narrowly on pay and performance—now face an even broader governance role related to talent management and AI. The question is no longer if AI will influence incentive design, but how and how soon." *Farient, The Dawn of AI's Impact on Comp Committees (Jan. 13, 2026).* <https://farient.com/2026/01/13/the-dawn-of-ai-impact-on-comp-committees/>
 
 [^the-tax-adviser-key-cross-border-compensation-is]: **The Tax Adviser, Key cross-border compensation issues** — "non-U.S. companies often do not realize that punitive U.S. tax consequences exist for awards that fail to satisfy, or fit into an exemption to, Sec. 409A rules." *The Tax Adviser, Key cross-border compensation issues.* <https://www.thetaxadviser.com/issues/2019/jun/key-cross-border-compensation-issues/>
 

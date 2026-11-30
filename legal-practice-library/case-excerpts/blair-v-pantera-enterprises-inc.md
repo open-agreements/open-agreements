@@ -8,7 +8,7 @@ citation: >-
   Blair v. Pantera Enterprises, Inc., 349 Ga. App. 846 (2019) (physical
   precedent only).
 resource: 'https://www.courtlistener.com/opinion/4601931/blair-v-pantera-enterprises-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/georgia'

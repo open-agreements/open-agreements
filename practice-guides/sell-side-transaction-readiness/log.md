@@ -1,5 +1,8 @@
 # Sell Side Transaction Readiness Update Log
 
+## 2026-11-28
+* **Update**: content(sell-side readiness): Copyright Office online records now cover 1898-1945 and 1978 on (b882f97)
+
 ## 2026-11-14
 * **Update**: Sell-side guide: copyright fix covers employees outside scope of employment (066356f)
 * **Update**: Sell-side readiness guide: data room index, fix-before-market list and seller public-record checks at the top (0f0da44)

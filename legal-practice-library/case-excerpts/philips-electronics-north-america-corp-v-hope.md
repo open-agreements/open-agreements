@@ -7,7 +7,7 @@ description: >-
 citation: 'Philips Elecs. N. Am. Corp. v. Hope, 631 F. Supp. 2d 705 (M.D.N.C. 2009).'
 resource: >-
   https://www.courtlistener.com/opinion/2579285/philips-electronics-north-america-corp-v-hope/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

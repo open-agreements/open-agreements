@@ -4,7 +4,7 @@ title: 'Dur-A-Flex, Inc. v. Dy'
 description: 'Dur-A-Flex, Inc. v. Dy, 349 Conn. 513 (2024). — quoted in 2 document(s).'
 citation: 'Dur-A-Flex, Inc. v. Dy, 349 Conn. 513 (2024).'
 resource: 'https://www.courtlistener.com/opinion/10131708/dur-a-flex-inc-v-dy/'
-timestamp: '2026-10-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'

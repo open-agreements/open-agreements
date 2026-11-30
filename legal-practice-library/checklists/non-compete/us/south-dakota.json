@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "South Dakota",
       "coverage": "South Dakota (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -170,7 +170,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#identify-effective-date",
-        "requirementGuidance": "The date does double duty here: the two-year ceiling runs from the date of termination of the agreement, so the agreement's own life span sets the covenant clock, and the healthcare practitioner regime keys to whether the contract was entered into on or after July 1, 2023. Verify the date is stated and unambiguous.",
+        "requirementGuidance": "The date does double duty here: the two-year ceiling runs from the date of termination of the agreement, so the agreement's own life span sets the covenant clock, and the healthcare practitioner regime keys to whether the contract was entered into on or after July 1, 2023, while the community services provider regime keys to July 1, 2026. Verify the date is stated and unambiguous.",
         "variants": [],
         "sources": [
           {
@@ -194,6 +194,17 @@
             "proposition": "S.D. Codified Laws § 53-9-11.2 supports that the practitioner voidable rule applies to contracts entered into on or after July 1, 2023.",
             "verbatimQuote": "Notwithstanding § 53-9-11, a provision of a contract, entered into on or after July 1, 2023, is voidable if it restricts a practitioner, as defined in § 53-9-11.1, from practicing or otherwise providing professional services in accordance with the applicable scope of practice, after the conclusion of the practitioner's employment or after the dissolution of a partnership or other form of professional relationship.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-1122-cover"
+          },
+          {
+            "sourceId": "sd-1122-provider-cover",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "S.D. Codified Laws § 53-9-11.2",
+            "citation": "S.D. Codified Laws § 53-9-11.2 (as amended by SL 2026, ch 196).",
+            "url": "https://sdlegislature.gov/Statutes/53-9-11.2",
+            "proposition": "S.D. Codified Laws § 53-9-11.2, as amended in 2026, supports that the community services provider voidable rule applies to contracts entered into on or after July 1, 2026.",
+            "verbatimQuote": "Notwithstanding § 53-9-11, a provision of a contract, entered into on or after July 1, 2026, is voidable if it restricts a community services provider, as defined in § 27B-1-17, from employment in or otherwise providing services to individuals with developmental disabilities, after the conclusion of the provider's employment or after the dissolution of a partnership or other form of contractual relationship.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-1122-provider-cover"
           }
         ]
       },
@@ -981,7 +992,7 @@
         "sectionId": "physician-specific-notices-and-carve-outs",
         "itemNumber": "9.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#address-physician-specific-rights",
-        "requirementGuidance": "The dedicated clause should state the South Dakota rule accurately — and the rule reaches far beyond physicians. For contracts entered into on or after July 1, 2023, a provision restricting any listed practitioner from practicing after the relationship ends is voidable, with the practitioner definition covering physicians, physician assistants, emergency medical personnel, and many other licensed clinical roles. Use the statutory word voidable rather than void, and keep a practice restriction separate from a current-patient non-solicit that complies with the geographic and temporal limits, because the statute treats those differently; the full mechanics live in the South Dakota statutory gates at the end of this checklist.",
+        "requirementGuidance": "The dedicated clause should state the South Dakota rule accurately — and the rule reaches far beyond physicians. For contracts entered into on or after July 1, 2023, a provision restricting any listed practitioner from practicing after the relationship ends is voidable, with the practitioner definition covering physicians, physician assistants, emergency medical personnel, and many other licensed clinical roles. Use the statutory word voidable rather than void, and keep a practice restriction separate from a current-patient non-solicit that complies with the geographic and temporal limits, because the statute treats those differently; the full mechanics live in the South Dakota statutory gates at the end of this checklist. For contracts entered into on or after July 1, 2026, the same voidable rule reaches a community services provider (SDCL 27B-1-17) restricted from employment in or providing services to individuals with developmental disabilities, so a disability-services employer's agreement needs the same treatment.",
         "variants": [],
         "sources": [
           {
@@ -1016,6 +1027,17 @@
             "proposition": "S.D. Codified Laws § 53-9-11.2 supports the sale-of-practice and compliant current-patient solicitation exceptions to the practitioner rule.",
             "verbatimQuote": "This section does not apply to any contractual provision that: (1) Is effective upon the sale of a practice or interest in a practice; or (2) Restricts a practitioner or community services provider from soliciting current patients or clients of the former employer, partnership, or other professional relationship, provided the solicitation complies with the geographic and temporal limitations as referenced in § 53-9-11.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-1122-exc-phys"
+          },
+          {
+            "sourceId": "sd-1122-provider-phys",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "S.D. Codified Laws § 53-9-11.2",
+            "citation": "S.D. Codified Laws § 53-9-11.2 (as amended by SL 2026, ch 196).",
+            "url": "https://sdlegislature.gov/Statutes/53-9-11.2",
+            "proposition": "S.D. Codified Laws § 53-9-11.2, as amended in 2026, supports the voidable rule for a contract entered into on or after July 1, 2026 that restricts a community services provider from employment in, or otherwise providing services to, individuals with developmental disabilities.",
+            "verbatimQuote": "Notwithstanding § 53-9-11, a provision of a contract, entered into on or after July 1, 2026, is voidable if it restricts a community services provider, as defined in § 27B-1-17, from employment in or otherwise providing services to individuals with developmental disabilities, after the conclusion of the provider's employment or after the dissolution of a partnership or other form of contractual relationship.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-1122-provider-phys"
           }
         ]
       },
@@ -1364,7 +1386,7 @@
         "sectionId": "south-dakota-statutory-gates",
         "itemNumber": "19.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#avoid-voidable-practice-restrictions-for-healthcare-practitioners",
-        "requirementGuidance": "For contracts entered into on or after July 1, 2023, a provision restricting a covered practitioner from practicing or providing professional services after the relationship ends is voidable at the practitioner's election — it stands unless avoided, which is why the statutory word is voidable rather than void, and why relying on it is a planning error even though including it is not unlawful. Check the worker's license against the broad practitioner list, then check for the two surviving shapes: a provision effective on the sale of a practice, and a current-patient non-solicit that complies with the geographic and temporal limits.",
+        "requirementGuidance": "For contracts entered into on or after July 1, 2023, a provision restricting a covered practitioner from practicing or providing professional services after the relationship ends is voidable at the practitioner's election — it stands unless avoided, which is why the statutory word is voidable rather than void, and why relying on it is a planning error even though including it is not unlawful. Check the worker's license against the broad practitioner list, then check for the two surviving shapes: a provision effective on the sale of a practice, and a current-patient non-solicit that complies with the geographic and temporal limits. For contracts entered into on or after July 1, 2026, the same voidable rule reaches a community services provider (SDCL 27B-1-17) restricted from employment in or providing services to individuals with developmental disabilities, so a disability-services employer's agreement needs the same treatment.",
         "variants": [],
         "sources": [
           {
@@ -1399,6 +1421,17 @@
             "proposition": "S.D. Codified Laws § 53-9-11.2 supports the sale-of-practice and compliant current-patient solicitation exceptions for practitioner contracts.",
             "verbatimQuote": "This section does not apply to any contractual provision that: (1) Is effective upon the sale of a practice or interest in a practice; or (2) Restricts a practitioner or community services provider from soliciting current patients or clients of the former employer, partnership, or other professional relationship, provided the solicitation complies with the geographic and temporal limitations as referenced in § 53-9-11.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-1122-exc-gate"
+          },
+          {
+            "sourceId": "sd-1122-provider-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "S.D. Codified Laws § 53-9-11.2",
+            "citation": "S.D. Codified Laws § 53-9-11.2 (as amended by SL 2026, ch 196).",
+            "url": "https://sdlegislature.gov/Statutes/53-9-11.2",
+            "proposition": "S.D. Codified Laws § 53-9-11.2, as amended in 2026, supports the voidable rule for a contract entered into on or after July 1, 2026 that restricts a community services provider from employment in, or otherwise providing services to, individuals with developmental disabilities.",
+            "verbatimQuote": "Notwithstanding § 53-9-11, a provision of a contract, entered into on or after July 1, 2026, is voidable if it restricts a community services provider, as defined in § 27B-1-17, from employment in or otherwise providing services to individuals with developmental disabilities, after the conclusion of the provider's employment or after the dissolution of a partnership or other form of contractual relationship.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-1122-provider-gate"
           }
         ]
       },

@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Nike, Inc. v. McCarthy, 379 F.3d 576 (9th Cir. 2004).'
 resource: 'https://www.courtlistener.com/opinion/787342/nike-inc-v-eugene-mccarthy/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/oregon'

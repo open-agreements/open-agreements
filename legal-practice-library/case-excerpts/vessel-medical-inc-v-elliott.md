@@ -8,7 +8,7 @@ citation: >-
   Vessel Med., Inc. v. Elliott, No. 6:15-cv-00330-MGL, 2015 U.S. Dist. LEXIS
   122436 (D.S.C. Sept. 15, 2015).
 resource: 'https://www.courtlistener.com/docket/5358739/vessel-medical-inc-v-elliott/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

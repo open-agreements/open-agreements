@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Fowler v. Printers II, Inc., 89 Md. App. 448 (1991).'
 resource: 'https://www.courtlistener.com/opinion/1930228/fowler-v-printers-ii-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

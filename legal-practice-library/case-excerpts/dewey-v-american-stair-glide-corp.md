@@ -7,7 +7,7 @@ description: >-
 citation: 'Dewey v. American Stair Glide Corp., 557 S.W.2d 643 (Mo. Ct. App. 1977).'
 resource: >-
   https://www.courtlistener.com/opinion/1737795/dewey-v-american-stair-glide-corp/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

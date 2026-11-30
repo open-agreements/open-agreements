@@ -7,7 +7,7 @@ description: >-
 citation: 'Central Monitoring Service, Inc. v. Zakinski, 1996 SD 116, 553 N.W.2d 513.'
 resource: >-
   https://www.courtlistener.com/opinion/899991/central-monitoring-service-inc-v-zakinski/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

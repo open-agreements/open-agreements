@@ -1,0 +1,38 @@
+---
+type: Case Excerpt
+title: 'Sisk v. Scripps Media, Inc. (order of dismissal)'
+description: >-
+  Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of
+  dismissal). — quoted in 2 document(s).
+citation: >-
+  Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of
+  dismissal).
+resource: >-
+  https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf
+timestamp: '2026-11-28'
+document_references:
+  - type: Reviewer Checklist
+    resource: 'https://openagreements.org/checklists/non-compete/us/nebraska'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-compete/us/nebraska'
+tags:
+  - case-law
+  - non-compete
+---
+
+# Sisk v. Scripps Media, Inc. (order of dismissal)
+
+*Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of dismissal).*
+
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+
+## Quoted passages
+
+### sisk-v-scripps-media-inc-order-of-dismissal-upon-consideration-of-plaintiff-s-motion-6d0a8ee3 {#sisk-v-scripps-media-inc-order-of-dismissal-upon-consideration-of-plaintiff-s-motion-6d0a8ee3}
+
+> Upon consideration of Plaintiff’s Motion for Voluntary Dismissal with Prejudice (Filing No. 33), the settlement agreement with Defendant (Filing No. 32-1), and the Order vacating the temporary restraining order entered on March 18, 2024, it is ordered that the action be dismissed with prejudice and each party to pay their own attorneys’ fees and costs.
+
+- supports: `customer-specific-rule`, `definitions`, `drafting-checklist`, `nebraska-statutory-gates`, `restrictive-covenants-each-independently-includable`
+- source_cards: `ne-sisk-dismissal-cov`, `ne-sisk-dismissal-def`, `ne-sisk-dismissal-gate`, `sisk-dismissal-vacatur-customer`, `sisk-dismissal-vacatur-drafting`
+- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf>

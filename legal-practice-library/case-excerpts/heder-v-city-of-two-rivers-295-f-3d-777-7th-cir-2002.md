@@ -2,25 +2,70 @@
 type: Case Excerpt
 title: 'Heder v. City of Two Rivers, 295 F.3d 777 (7th Cir. 2002)'
 description: >-
-  Heder v. City of Two Rivers, 295 F.3d 777, 780 (7th Cir. 2002). — quoted in 1
+  Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002). — quoted in 17
   document(s).
-citation: 'Heder v. City of Two Rivers, 295 F.3d 777, 780 (7th Cir. 2002).'
+citation: 'Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002).'
 resource: >-
   https://www.courtlistener.com/opinion/778234/christopher-j-heder-v-city-of-two-rivers-wisconsin/
-timestamp: '2026-11-24'
+timestamp: '2026-11-29'
 document_references:
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/arkansas
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/district-of-columbia
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/idaho'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/kansas'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/louisiana
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/maine'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/mississippi
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/nebraska
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/new-mexico
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/oklahoma
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/south-carolina
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/utah'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/vermont
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/west-virginia
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/wisconsin
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/wyoming
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/wisconsin'
 tags:
   - case-law
+  - expense-reimbursement
   - stay-or-pay
 ---
 
 # Heder v. City of Two Rivers, 295 F.3d 777 (7th Cir. 2002)
 
-*Heder v. City of Two Rivers, 295 F.3d 777, 780 (7th Cir. 2002).*
+*Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 17 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -46,9 +91,9 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > That means, in particular, that Heder was entitled to at least the statutory minimum wage for his final two pay periods (leaving the City to collect any residue as an ordinary creditor), see 29 U.S.C. § 206 (a)(1), and that Heder is entitled to time and a half for any overtime hours for which the flsa requires that premium.
 
-- supports: `final-pay-deduction`
-- source_cards: `wi-sop-heder-min-wage-fp`
-- cited_by: [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
+- supports: `deadlines-and-remedies`, `federal-floor`, `final-pay-deduction`
+- source_cards: `ar-er-heder-fed`, `dc-er-heder-federal-floor`, `id-er-heder-federal-floor`, `ks-er-heder-fed`, `la-er-heder-fed`, `me-er-heder-federal-floor`, `ms-er-heder-federal-floor`, `ne-er-heder-fed`, `nm-er-heder-federal-floor`, `ok-er-heder-deadlines-and-remedies`, `sc-er-heder-fed`, `ut-er-heder-fed`, `vt-er-heder-fed`, `wi-er-heder-min-wage-fed`, `wi-sop-heder-min-wage-fp`, `wv-er-heder-federal-floor`, `wy-er-heder-fed`
+- cited_by: [Employee Expense Reimbursement in Arkansas](../expense-reimbursement/us/arkansas.md), [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Idaho](../expense-reimbursement/us/idaho.md), [Employee Expense Reimbursement in Kansas](../expense-reimbursement/us/kansas.md), [Employee Expense Reimbursement in Louisiana](../expense-reimbursement/us/louisiana.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in Mississippi](../expense-reimbursement/us/mississippi.md), [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md), [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md), [Employee Expense Reimbursement in Oklahoma](../expense-reimbursement/us/oklahoma.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Utah](../expense-reimbursement/us/utah.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md), [Employee Expense Reimbursement in Wisconsin](../expense-reimbursement/us/wisconsin.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md), [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/778234/christopher-j-heder-v-city-of-two-rivers-wisconsin/#:~:text=That%20means%2C%20in%20particular%2C%20that,the%20flsa%20requires%20that%20premium.>
 
 ### heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002-the-parties-do-not-cite-and-80d57d55 {#heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002-the-parties-do-not-cite-and-80d57d55}
@@ -64,9 +109,9 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > This statute does not prevent employees from striking agreements that reduce what “in full” means, and as we have held that the collective bargaining agreement’s repayment proviso is valid there is no problem under § 109.03(2).
 
-- supports: `final-pay-deduction`
-- source_cards: `wi-sop-heder-final-pay-fp`
-- cited_by: [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
+- supports: `final-pay-deduction`, `waiver`
+- source_cards: `wi-er-heder-final-pay-waiver`, `wi-sop-heder-final-pay-fp`
+- cited_by: [Employee Expense Reimbursement in Wisconsin](../expense-reimbursement/us/wisconsin.md), [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/778234/christopher-j-heder-v-city-of-two-rivers-wisconsin/#:~:text=This%20statute%20does%20not%20prevent,no%20problem%20under%20%C2%A7%20109.03(2).>
 
 ### heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002-we-do-not-think-that-the-c6acc59e {#heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002-we-do-not-think-that-the-c6acc59e}

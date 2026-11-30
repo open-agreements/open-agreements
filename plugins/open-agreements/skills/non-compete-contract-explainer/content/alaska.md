@@ -2,13 +2,13 @@
 jurisdiction: "Alaska"
 slug: alaska
 countryCode: US
-content_packaged_at: "2026-11-24"
+content_packaged_at: "2026-11-30"
 law_checked_through: "2026-06-01"
 human_reviewed_at: null
 next_review_due: "2026-11-28"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/alaska
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alaska · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alaska · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/alaska.
 
 # Non-Competes in Alaska[^about]
 
@@ -85,7 +88,7 @@ The same opinion gives the limiting principle. A customer restriction can become
 
 ## How are sale-of-business and healthcare covenants treated in Alaska? {#sale-healthcare-covenants}
 
-**Short answer.** Sale-of-business covenants are treated differently from ordinary employment covenants, but Alaska still weighs goodwill, seller hardship, and likely public injury [^wenzell-sale-business-test].
+**Short answer.** Sale-of-business covenants are treated differently from ordinary employment covenants: the particular care Alaska applies to an employee covenant is not applied to one ancillary to a sale [^wenzell-sale-less-scrutiny]. Alaska still weighs goodwill, seller hardship, and likely public injury [^wenzell-sale-business-test].
 
 In *Wenzell*, the covenant arose from a dental-practice sale. Alaska recognized the buyer's legitimate interest in purchased goodwill, while also reading the restraint as a covenant against competition, not a ban on all dentistry in any capacity.
 
@@ -161,6 +164,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^metcalfe-specialty-bar]: **Metcalfe Investments, Inc. v. Garrison** — "For instance, if a business is so large that a restraint on contacting former clients would amount to a bar prohibiting the employee from practicing his or her specialty, the court will require the restraint to be drafted more narrowly." *Metcalfe Invs., Inc. v. Garrison, 919 P.2d 1356, 1362 n.5 (Alaska 1996).* <https://www.courtlistener.com/opinion/1274957/metcalfe-investments-inc-v-garrison/#:~:text=For%20instance%2C%20if%20a%20business,to%20be%20drafted%20more%20narrowly.>
 
 [^metcalfe-confidential-info]: **Metcalfe Investments, Inc. v. Garrison** — "A covenant not to contact former customers will also be unreasonable if the former employee did not have access to confidential information." *Metcalfe Invs., Inc. v. Garrison, 919 P.2d 1356, 1362 n.5 (Alaska 1996).* <https://www.courtlistener.com/opinion/1274957/metcalfe-investments-inc-v-garrison/#:~:text=A%20covenant%20not%20to%20contact,have%20access%20to%20confidential%20information.>
+
+[^wenzell-sale-less-scrutiny]: **Dominic Wenzell, DMD PC v. Ingrim** — "Unlike covenants not to compete ancillary to employment contracts, which ‘are serutinized with particular care because they are often the product of unequal bargaining power,’ 20 this level of serutiny is not applied to covenants ancillary to the sale of a business because the contracting parties are more likely to be of equal bargaining power." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 109 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=Unlike%20covenants%20not%20to%20compete,be%20of%20equal%20bargaining%20power.>
 
 [^wenzell-sale-business-test]: **Dominic Wenzell, DMD PC v. Ingrim** — "Under the second prong, the superior court must balance Wen-zell's need to protect the goodwill he purchased with the hardship to Ingrim from enforcing the covenant and the likely injury to the public." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 111 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=Under%20the%20second%20prong%2C%20the,likely%20injury%20to%20the%20public.>
 

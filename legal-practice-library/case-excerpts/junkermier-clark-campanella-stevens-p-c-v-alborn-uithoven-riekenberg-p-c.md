@@ -11,7 +11,7 @@ citation: >-
   P.C., 2016 MT 218, 384 Mont. 464, 380 P.3d 747.
 resource: >-
   https://www.courtlistener.com/opinion/4254366/junkermier-clark-campanella-stevens-pc-v-alborn-uithoven/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/montana'

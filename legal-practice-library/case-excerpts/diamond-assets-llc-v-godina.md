@@ -5,7 +5,7 @@ description: 'Diamond Assets LLC v. Godina, 2022 WI App 47. — quoted in 2 docu
 citation: 'Diamond Assets LLC v. Godina, 2022 WI App 47.'
 resource: >-
   https://www.courtlistener.com/opinion/10110688/diamond-assets-llc-v-carlos-godina/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

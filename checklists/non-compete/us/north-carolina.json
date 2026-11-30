@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "North Carolina",
       "coverage": "North Carolina (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -198,7 +198,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#identify-governing-law",
-        "requirementGuidance": "Check the stated governing law, and read it separately from the forum clause rather than as one unit. For a contract entered into in North Carolina, an out-of-state forum or arbitration-venue selection is void as against public policy, while an out-of-state choice-of-law clause is not automatically void — the two selections live or die on different rules.",
+        "requirementGuidance": "Check the stated governing law, and read it separately from the forum clause rather than as one unit. For a contract entered into in North Carolina, an out-of-state court forum or arbitration venue is void as against public policy, subject to Section 22B-3's exceptions, including a proceeding all parties consent to when the dispute arises; an out-of-state arbitration venue can also be enforced when the Federal Arbitration Act applies to the agreement. An out-of-state choice-of-law clause is not automatically void — the two selections live or die on different rules.",
         "variants": [],
         "sources": [
           {
@@ -208,9 +208,22 @@
             "title": "N.C. Gen. Stat. § 22B-3",
             "citation": "N.C. Gen. Stat. § 22B-3.",
             "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22B/GS_22B-3.html",
-            "proposition": "Section 22B-3 supports reading the forum selection separately from the choice of law: an out-of-state forum provision in a contract entered into in North Carolina is void.",
-            "verbatimQuote": "Except as otherwise provided in this section, any provision in a contract entered into in North Carolina that requires the prosecution of any action or the arbitration of any dispute that arises from the contract to be instituted or heard in another state is against public policy and is void and unenforceable.",
+            "proposition": "Section 22B-3 supports reading the forum selection separately from the choice of law: an out-of-state forum provision in a contract entered into in North Carolina is void, subject to the statute's exceptions, including a proceeding all parties consent to when the dispute arises.",
+            "verbatimQuote": "Except as otherwise provided in this section, any provision in a contract entered into in North Carolina that requires the prosecution of any action or the arbitration of any dispute that arises from the contract to be instituted or heard in another state is against public policy and is void and unenforceable. This prohibition shall not apply to non-consumer loan transactions or to any action or arbitration of a dispute that is commenced in another state pursuant to a forum selection provision with the consent of all parties to the contract at the time that the dispute arises.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#src-nc-gs-22b-3-cover"
+          },
+          {
+            "sourceId": "nc-earnhardt-faa-preemption-cover",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Earnhardt Plumbing, LLC v. Thomas Builders, Inc.",
+            "citation": "Earnhardt Plumbing, LLC v. Thomas Builders, Inc., No. COA25-36 (N.C. Ct. App. Nov. 19, 2025).",
+            "url": "https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/",
+            "deepLink": "https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/#:~:text=We%20have%20previously%20resolved%20the,public%20policy%20of%20North%20Carolina.",
+            "proposition": "When the Federal Arbitration Act applies to a contract, it preempts Section 22B-3, so an out-of-state arbitration forum-selection clause is enforceable.",
+            "verbatimQuote": "We have previously resolved the conflict between N.C. Gen. Stat. § 22B-3 and this policy, holding when the FAA applies to a contract the forum-selection clause contained in that contract is enforceable even if the forum designation is against the law and public policy of North Carolina.",
+            "date": "2025-11-19",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#src-nc-earnhardt-faa-preemption-cover"
           }
         ]
       },
@@ -1111,7 +1124,7 @@
         "sectionId": "governing-law-venue-dispute-process",
         "itemNumber": "17.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#keep-north-carolina-forum-for-north-carolina-contracts",
-        "requirementGuidance": "For a covenant entered into in North Carolina, the agreement must not require litigation or arbitration in another state — such a provision is against public policy, void and unenforceable. The bar reaches forum-selection and arbitration-venue clauses but not, by itself, an out-of-state choice-of-law clause, so analyze the two selections separately. The clause should still state governing law, venue, and dispute process: an in-state forum is the only forum selection that operates as written, and a national form's out-of-state venue clause is the surest sign the agreement was never localized.",
+        "requirementGuidance": "For a covenant entered into in North Carolina, an out-of-state litigation or arbitration requirement is generally unenforceable, subject to Section 22B-3's exceptions and Federal Arbitration Act preemption. Section 22B-3 makes such a provision void and unenforceable as against public policy, subject to the statute's own exceptions, including a proceeding all parties consent to when the dispute arises. When the Federal Arbitration Act applies to the agreement, it preempts Section 22B-3, so an out-of-state arbitration venue is not automatically void and can be enforced. Whether the Act applies turns on a finding that the contract involves interstate commerce, so as a drafting matter the agreement must not depend on an out-of-state court forum or arbitration venue. The bar does not, by itself, reach an out-of-state choice-of-law clause, so analyze the two selections separately. The clause should still state governing law, venue, and dispute process, and a national form's out-of-state venue clause is the surest sign the agreement was never localized.",
         "variants": [],
         "sources": [
           {
@@ -1121,9 +1134,35 @@
             "title": "N.C. Gen. Stat. § 22B-3",
             "citation": "N.C. Gen. Stat. § 22B-3.",
             "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22B/GS_22B-3.html",
-            "proposition": "A provision in a contract entered into in North Carolina requiring litigation or arbitration in another state is against public policy and void.",
-            "verbatimQuote": "Except as otherwise provided in this section, any provision in a contract entered into in North Carolina that requires the prosecution of any action or the arbitration of any dispute that arises from the contract to be instituted or heard in another state is against public policy and is void and unenforceable.",
+            "proposition": "A provision in a contract entered into in North Carolina requiring litigation or arbitration in another state is against public policy and void, unless all parties consent to the out-of-state proceeding when the dispute arises or another statutory exception applies.",
+            "verbatimQuote": "Except as otherwise provided in this section, any provision in a contract entered into in North Carolina that requires the prosecution of any action or the arbitration of any dispute that arises from the contract to be instituted or heard in another state is against public policy and is void and unenforceable. This prohibition shall not apply to non-consumer loan transactions or to any action or arbitration of a dispute that is commenced in another state pursuant to a forum selection provision with the consent of all parties to the contract at the time that the dispute arises.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#src-nc-gs-22b-3"
+          },
+          {
+            "sourceId": "nc-earnhardt-faa-preemption",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Earnhardt Plumbing, LLC v. Thomas Builders, Inc.",
+            "citation": "Earnhardt Plumbing, LLC v. Thomas Builders, Inc., No. COA25-36 (N.C. Ct. App. Nov. 19, 2025).",
+            "url": "https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/",
+            "deepLink": "https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/#:~:text=We%20have%20previously%20resolved%20the,public%20policy%20of%20North%20Carolina.",
+            "proposition": "When the Federal Arbitration Act applies to a contract, it preempts Section 22B-3, so an out-of-state arbitration forum-selection clause is enforceable.",
+            "verbatimQuote": "We have previously resolved the conflict between N.C. Gen. Stat. § 22B-3 and this policy, holding when the FAA applies to a contract the forum-selection clause contained in that contract is enforceable even if the forum designation is against the law and public policy of North Carolina.",
+            "date": "2025-11-19",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#src-nc-earnhardt-faa-preemption"
+          },
+          {
+            "sourceId": "nc-earnhardt-interstate-commerce-findings",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Earnhardt Plumbing, LLC v. Thomas Builders, Inc.",
+            "citation": "Earnhardt Plumbing, LLC v. Thomas Builders, Inc., No. COA25-36 (N.C. Ct. App. Nov. 19, 2025).",
+            "url": "https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/",
+            "deepLink": "https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/#:~:text=We%20concluded%20we%20could%20not,the%20Contract%20involves%20interstate%20commerce.",
+            "proposition": "Whether the Federal Arbitration Act preempts Section 22B-3 depends on a finding of fact that the contract involves interstate commerce; without that finding, the Court of Appeals could not decide preemption and remanded.",
+            "verbatimQuote": "We concluded we could not determine whether the FAA preempts Section 22B-3 in this case because the trial court did not make any findings of fact regarding whether the Contract involves interstate commerce.",
+            "date": "2025-11-19",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#src-nc-earnhardt-interstate-commerce-findings"
           }
         ]
       },

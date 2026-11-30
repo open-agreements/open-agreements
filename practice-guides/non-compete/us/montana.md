@@ -6,7 +6,7 @@ description: >-
   partial-restraint rule of reason leaves narrow covenants enforceable, while §
   28-2-724 now bans many health-care provider non-competes in 2025 and 2026.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/montana'
-timestamp: '2026-06-02'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Montana
@@ -110,7 +110,7 @@ The partnership exception is narrower and tracks the same geographic areas. It a
 
 The current consolidated statute covers physicians, psychologists, naturopathic physicians, social workers, professional counselors, addiction counselors, marriage and family therapists, behavioral health peer support specialists, registered professional nurses, advanced practice registered nurses, and physician assistants.
 
-The 2025 amendments matter for timing. HB 198 added naturopathic physicians, RNs, APRNs, and PAs and took effect on passage and approval, applying to contracts made or renewed on or after its effective date [^hb198-effective]. HB 620 added all physicians licensed under Title 37, chapter 3 on a delayed effective date of January 1, 2026, applying to contracts made or renewed on or after that date [^hb620-effective]. The practical takeaway is that the covered-provider analysis turns on when the contract was made or renewed, not only on when the dispute arises [^hb198-effective][^hb620-effective].
+The 2025 amendments matter for timing, and where to read that timing rule is itself a trap. Section 28-2-724 as codified states no effective date and no contract-date rule: the made-or-renewed rule is uncodified and appears only in the separate applicability sections of the two session laws, so a reader who checks the code alone will not find it [^montana-healthcare-covered-providers][^hb198-effective]. HB 198 added naturopathic physicians, RNs, APRNs, and PAs and took effect on passage and approval, applying to contracts made or renewed on or after its effective date [^hb198-effective]. HB 620 added all physicians licensed under Title 37, chapter 3 on a delayed effective date of January 1, 2026, applying to contracts made or renewed on or after that date [^hb620-effective]. The practical takeaway is that the covered-provider analysis turns on when the contract was made or renewed, not only on when the dispute arises [^hb198-effective][^hb620-effective].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -146,7 +146,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Montana. This article synthesizes Montana primary law and is not legal advice from a Montana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Montana*, OpenAgreements (last updated June 2, 2026), https://openagreements.org/practice-guides/non-compete/us/montana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Montana. This article synthesizes Montana primary law and is not legal advice from a Montana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Montana*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/montana.
 
 [^montana-restraint-baseline]: **Mont. Code Ann. § 28-2-703** — "28-2-703. Contracts in restraint of trade generally void. Any contract by which anyone is restrained from exercising a lawful profession, trade, or business of any kind, otherwise than is provided for by 28-2-704 or 28-2-705, is to that extent void." *Mont. Code Ann. § 28-2-703.* <https://mca.legmt.gov/bills/mca/title_0280/chapter_0020/part_0070/section_0030/0280-0020-0070-0030.html>
 

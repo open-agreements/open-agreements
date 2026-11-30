@@ -7,7 +7,7 @@ description: >-
 citation: 'National Rejectors, Inc. v. Trieman, 409 S.W.2d 1 (Mo. banc 1966).'
 resource: >-
   https://www.courtlistener.com/opinion/1784282/national-rejectors-inc-v-trieman/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

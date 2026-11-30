@@ -13,7 +13,7 @@ description: >-
   2026 Workplace Transparency Act limits on out-of-state choice-of-law and venue
   clauses.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/illinois'
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Illinois
@@ -33,7 +33,7 @@ Illinois is not a ban state, but it regulates employee non-competes and non-soli
 
 Clearing the statute is necessary but not sufficient: the covenant must also be reasonable under the three-prong rule of reason the Illinois Supreme Court restated in *Reliable Fire Equipment Co. v. Arredondo* [^reliable-fire-3prong]. So the practical question in Illinois is layered — does the worker earn enough to be bound, was the covenant supported and properly noticed, and is the restraint reasonable on the facts. For a clause-by-clause pass over a specific agreement against those layered gates, the [Illinois non-compete reviewer checklist](/checklists/non-compete/us/illinois) walks the full covenant suite item by item with each requirement's force level.
 
-This note reflects current enacted law as of the review date. Two bills introduced in the 104th General Assembly would change it — HB 3213 would prohibit covenants not to compete and not to solicit outright, and HB 1642 would raise the non-compete earnings threshold to $300,000 — but as of the review date both remained in committee and neither had been enacted, so they do not yet affect enforceability.
+This note reflects current enacted law. Two House bills in the 104th General Assembly would change it. HB 3213 as introduced would bar covenants not to compete and not to solicit outright [^il-hb3213-would-ban-covenants]. HB 1642 would set a $300,000 earnings floor for both covenant types [^il-hb1642-300000-floor]. The last action on each bill, in spring 2026, was a re-referral to the House Rules Committee, so neither has been enacted and neither affects enforceability today [^il-hb3213-would-ban-covenants][^il-hb1642-300000-floor].
 
 ## Who can be bound by a non-compete in Illinois? {#earnings-thresholds}
 
@@ -212,11 +212,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Illinois*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/illinois.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Illinois*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/illinois.
 
 [^ifwa-15-enforceability]: **820 ILCS 90/15** — "A covenant not to compete or a covenant not to solicit is illegal and void unless (1) the employee receives adequate consideration, (2) the covenant is ancillary to a valid employment relationship, (3) the covenant is no greater than is required for the protection of a legitimate business interest of the employer, (4) the covenant does not impose undue hardship on the employee, and (5) the covenant is not injurious to the public." *820 ILCS 90/15.* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K15.htm>
 
 [^reliable-fire-3prong]: **Reliable Fire Equipment Co. v. Arredondo** — "A restrictive covenant, assuming it is ancillary to a valid employment relationship, is reasonable only if the covenant: (1) is no greater than is required for the protection of a legitimate business interest of the employer-promisee; (2) does not impose undue hardship on the employee-promisor, and (3) is not injurious to the public." *Reliable Fire Equipment Co. v. Arredondo, 2011 IL 111871.* <https://www.courtlistener.com/opinion/3135645/reliable-fire-equipment-co-v-arredondo/#:~:text=A%20restrictive%20covenant%2C%20assuming%20it,not%20injurious%20to%20the%20public.>
+
+[^il-hb3213-would-ban-covenants]: **Illinois HB 3213 (104th General Assembly), bill status** — "Last Action 4/17/2026 - House: Rule 19(a) / Re-referred to Rules Committee House SponsorsRep. Anna Moeller - Laura Faver Dias - Anne Stava - Lilian Jiménez, Kevin John Olickal and Norma Hernandez Statutes Amended In Order of Appearance Synopsis As Introduced Amends the Illinois Freedom to Work Act. Provides that, on and after January 1, 2026, no employer shall enter into a covenant not to compete or a covenant not to solicit with any employee." *H.B. 3213, 104th Gen. Assemb. (Ill. 2025) (bill status as of Apr. 17, 2026).* <https://www.ilga.gov/Legislation/BillStatus?DocNum=3213&GAID=18&DocTypeID=HB&SessionID=114&GA=104>
+
+[^il-hb1642-300000-floor]: **Illinois HB 1642 (104th General Assembly), bill status** — "Last Action 3/27/2026 - House: Rule 19(a) / Re-referred to Rules Committee Statutes Amended In Order of Appearance Synopsis As Introduced Amends the Illinois Freedom to Work Act. Provides that, beginning on January 1, 2026, no employer shall enter into a covenant not to compete or a covenant not to solicit with any employee unless the employee's actual or expected annualized rate of earnings exceeds $300,000 per year. Effective January 1, 2026." *H.B. 1642, 104th Gen. Assemb. (Ill. 2025) (bill status as of Mar. 27, 2026).* <https://www.ilga.gov/Legislation/BillStatus?DocNum=1642&GAID=18&DocTypeID=HB&SessionID=114&GA=104>
 
 [^ifwa-10-noncompete-threshold]: **820 ILCS 90/10** — "No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year." *820 ILCS 90/10(a).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm>
 

@@ -7,7 +7,7 @@ description: >-
 citation: 'Motorsports of Conyers, LLC v. Burbach, 317 Ga. 206 (2023).'
 resource: >-
   https://www.courtlistener.com/opinion/10680038/motorsports-of-conyers-llc-v-burbach/
-timestamp: '2026-06-30'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/georgia'

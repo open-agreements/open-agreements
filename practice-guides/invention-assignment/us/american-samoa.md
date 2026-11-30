@@ -14,7 +14,7 @@ description: >-
   post-employment holdover clause is unsettled.
 resource: >-
   https://openagreements.org/practice-guides/invention-assignment/us/american-samoa
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 tags:
   - invention-assignment
   - American Samoa
@@ -78,11 +78,11 @@ The principal exception is the employee hired to invent. Under *United States v.
 
 Short of hired-to-invent, an employee who was not bound by a written assignment but used the employer's time, tools, and materials leaves the employer with only an equitable shop right — a non-exclusive, royalty-free license to use the invention, not ownership of it. For American Samoa this convergence is drafting-friendly: whether a court reasons from the imported common law under § 1.0201 or from the federal patent baseline, the employer owns nothing by default, so its rights are only as good as a written present-assignment (*hereby assigns*) clause that transfers title automatically on conception rather than promising a future assignment.
 
-**Open statutory question — copyright.** One federal layer cannot be taken for granted. The Copyright Act's geographic definition of the United States extends to the organized territories, and American Samoa is an unorganized territory, textually outside that definition [^us-17-usc-101-territories].
+**Copyright — federal coverage cannot be assumed.** One federal layer cannot be taken for granted. The Copyright Act's geographic definition of the United States extends to the organized territories, and American Samoa is an unorganized territory, textually outside that definition [^us-17-usc-101-territories].
 
 "The ‘United States’, when used in a geographical sense, comprises the several States, the District of Columbia and the Commonwealth of Puerto Rico, and the organized territories under the jurisdiction of the United States Government."[^us-17-usc-101-territories]
 
-How Title 17's geographically-bounded provisions operate in an unorganized territory is a genuinely open question — this note does not assert that federal copyright law is inapplicable in American Samoa, and the definition should not be read as settling non-application. The drafting consequence is the same either way: do not rest copyright ownership on work-made-for-hire boilerplate alone; take an express assignment of all copyrights, whether arising under statute or common law, alongside the patent assignment [^us-17-usc-101-territories].
+The U.S. Copyright Office reads federal copyright law as not reaching the territory: its circular on international copyright relations states that federal copyright law applies in the U.S. Virgin Islands, Guam, and the Northern Mariana Islands but not in American Samoa [^usco-circ-38a-american-samoa]. That statement is agency guidance rather than a statute or a court holding, and no court decision deciding the point was found in our review, so an employer should plan on federal copyright protection being unavailable in the territory without treating the question as finally settled. The drafting consequence is the same either way: do not rest copyright ownership on work-made-for-hire boilerplate alone; take an express assignment of all copyrights, whether arising under statute or common law, alongside the patent assignment [^us-17-usc-101-territories].
 
 ## Are trailing-assignment (holdover) clauses enforceable in American Samoa? {#holdover-clause-limit}
 
@@ -129,7 +129,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not American Samoa. This article synthesizes American Samoa primary law and is not legal advice from an American Samoa-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employee Invention Assignment in American Samoa*, OpenAgreements (last updated July 3, 2026), https://openagreements.org/practice-guides/invention-assignment/us/american-samoa.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not American Samoa. This article synthesizes American Samoa primary law and is not legal advice from an American Samoa-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employee Invention Assignment in American Samoa*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/invention-assignment/us/american-samoa.
 
 [^asca-1-0201-reception]: **A.S.C.A. § 1.0201 — Laws applicable in American Samoa** — "so much of the common law of England as is suitable to conditions in American Samoa and not inconsistent with this section." *A.S.C.A. § 1.0201.* <https://asbar.org/code-annotated/1-0201-laws-applicable-in-american-samoa/>
 
@@ -154,6 +154,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^us-35-usc-100c]: **35 U.S.C. § 100(c) — Definitions** — "The terms ‘United States’ and ‘this country’ mean the United States of America, its territories and possessions." *35 U.S.C. § 100(c).* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title35-section100&num=0&edition=prelim>
 
 [^us-17-usc-101-territories]: **17 U.S.C. § 101 — Definitions** — "The ‘United States’, when used in a geographical sense, comprises the several States, the District of Columbia and the Commonwealth of Puerto Rico, and the organized territories under the jurisdiction of the United States Government." *17 U.S.C. § 101.* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title17-section101&num=0&edition=prelim>
+
+[^usco-circ-38a-american-samoa]: **U.S. Copyright Office, Circular 38A: International Copyright Relations of the United States** — "The copyright law, regulations, and the Compendium are available on the Copyright Office website at copyright.gov. 2. U.S. federal copyright law applies in the U.S. Virgin Islands, Guam, and the Northern Mariana Islands but not in American Samoa." *U.S. Copyright Office, Circular 38A, International Copyright Relations of the United States, at 19 nn.1–2 (rev. Oct. 2026).* <https://www.copyright.gov/circs/circ38a.pdf>
 
 [^lindgren-covenant-holdover]: **Lindgren v. Betham** — "When presented with a violation of a restrictive covenant, courts are obligated to enforce the covenant unless the complaining party can show that enforcement would be inequitable or contrary to public policy." *Lindgren v. Betham, 20 A.S.R.2d 98 (App. Div. 1992).* <https://asbar.org/case-law/lindgren-v-betham/>
 

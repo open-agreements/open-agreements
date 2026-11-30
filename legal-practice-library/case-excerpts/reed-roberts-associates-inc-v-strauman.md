@@ -52,3 +52,12 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `reed-roberts-sale-reasonable`
 - cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5682269/reed-roberts-associates-inc-v-strauman/#:~:text=Yet%20the%20formulation%20of%20reasonableness,in%20time%2C%20scope%20and%20extent.>
+
+### reed-roberts-associates-inc-v-strauman-yet-the-formulation-of-reasonableness-4384b8fe {#reed-roberts-associates-inc-v-strauman-yet-the-formulation-of-reasonableness-4384b8fe}
+
+> Yet the formulation of reasonableness may vary with the context and type of restriction imposed. For example, where a business is sold, anticompetition covenants will be enforceable, if reasonable in time, scope and extent. These covenants are designed to protect the goodwill integral to the business from usurpation by the former owner while at the same time allowing an owner to profit from the goodwill which he may have spent years creating. (See, e.g., Purchasing Assoc. v Weitz, 13 NY2d 267, 271 , and authorities cited there; see, also, Mandel, Preparation of Commercial Agreements [1970 ed], pp 52-54.) However, where an anticompetition covenant given by an employee to his employer is involved a|stricter standard of reasonableness will be appliedTj
+
+- supports: `sale-of-business`
+- source_cards: `reed-roberts-employee-stricter`
+- cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
+- link_to_source: <https://www.courtlistener.com/opinion/5682269/reed-roberts-associates-inc-v-strauman/#:~:text=Yet%20the%20formulation%20of%20reasonableness,of%20reasonableness%20will%20be%20appliedTj>

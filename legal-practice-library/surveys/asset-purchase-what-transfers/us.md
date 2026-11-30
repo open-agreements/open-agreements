@@ -28,9 +28,12 @@ Each row compares one jurisdiction across the survey columns:
 - `noticeRequirement` — Advance notice required?
 - `incomeThreshold` — Pay or earnings threshold
 - `saleOfBusiness` — Sale-of-business covenants
+- `saleOfBusinessTreatment` — Seller vs. employee
+- `saleOfBusinessExpress` — Seller rule stated by a statute or court?
+- `saleOfBusinessNote` — How we classified the seller’s covenant
 - `customerNonSolicit` — Customer non-solicits
 - `employeeNonSolicit` — Employee non-solicits
 - `futureEffective` — Upcoming changes
 
-| Jurisdiction | Are non-competes enforceable? | Summary | Main law or case | Main exceptions | When the ban took effect | Can a court narrow it? | Applies to contractors? | Restriction extended during a breach? | Maximum length set by law | Must the employer pay to enforce? | Advance notice required? | Pay or earnings threshold | Sale-of-business covenants | Customer non-solicits | Employee non-solicits | Upcoming changes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Jurisdiction | Are non-competes enforceable? | Summary | Main law or case | Main exceptions | When the ban took effect | Can a court narrow it? | Applies to contractors? | Restriction extended during a breach? | Maximum length set by law | Must the employer pay to enforce? | Advance notice required? | Pay or earnings threshold | Sale-of-business covenants | Seller vs. employee | Seller rule stated by a statute or court? | How we classified the seller’s covenant | Customer non-solicits | Employee non-solicits | Upcoming changes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

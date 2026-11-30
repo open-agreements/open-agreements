@@ -7,7 +7,7 @@ description: >-
 citation: 'Ellis v. James V. Hurson Associates, Inc., 565 A.2d 615 (D.C. 1989).'
 resource: >-
   https://www.courtlistener.com/opinion/1561257/ellis-v-james-v-hurson-associates-inc/
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'
@@ -60,14 +60,14 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - cited_by: [Employee Invention Assignment in the District of Columbia](../invention-assignment/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1561257/ellis-v-james-v-hurson-associates-inc/#:~:text=In%20the%20absence%20of%20any,to%20the%20case%20before%20us.>
 
-### ellis-v-james-v-hurson-associates-inc-injunction-appeal-decide-whether-or-not-343fc474 {#ellis-v-james-v-hurson-associates-inc-injunction-appeal-decide-whether-or-not-343fc474}
+### ellis-v-james-v-hurson-associates-inc-since-the-terms-of-the-restraining-42c1db69 {#ellis-v-james-v-hurson-associates-inc-since-the-terms-of-the-restraining-42c1db69}
 
-> injunction appeal decide whether or not to adopt a “blue pencil” rule in this jurisdiction
+> Since the terms of the restraining covenant at issue here are in the main severable on their face, we need not in this prelimi *618 nary injunction appeal decide whether or not to adopt a “blue pencil” rule in this jurisdiction.
 
 - supports: `holdover-clause-limit`
 - source_cards: `ellis-blue-pencil-reserved`
 - cited_by: [Employee Invention Assignment in the District of Columbia](../invention-assignment/us/district-of-columbia.md)
-- link_to_source: <https://www.courtlistener.com/opinion/1561257/ellis-v-james-v-hurson-associates-inc/#:~:text=injunction%20appeal%20decide%20whether%20or,pencil%E2%80%9D%20rule%20in%20this%20jurisdiction>
+- link_to_source: <https://www.courtlistener.com/opinion/1561257/ellis-v-james-v-hurson-associates-inc/#:~:text=Since%20the%20terms%20of%20the,pencil%E2%80%9D%20rule%20in%20this%20jurisdiction.>
 
 ### ellis-v-james-v-hurson-associates-inc-such-promises-are-unreasonably-in-7e73cc4b {#ellis-v-james-v-hurson-associates-inc-such-promises-are-unreasonably-in-7e73cc4b}
 

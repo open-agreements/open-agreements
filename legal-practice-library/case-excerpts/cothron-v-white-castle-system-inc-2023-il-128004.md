@@ -7,7 +7,7 @@ description: >-
 citation: 'Cothron v. White Castle System, Inc., 2023 IL 128004, ¶ 43.'
 resource: >-
   https://www.courtlistener.com/opinion/9413971/cothron-v-white-castle-system-inc/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/privacy/us/illinois'

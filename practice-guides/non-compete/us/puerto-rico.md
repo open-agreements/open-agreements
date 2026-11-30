@@ -7,7 +7,7 @@ description: >-
   Arthur Young & Co. v. Vega III, and courts void rather than rewrite any
   covenant that falls short.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/puerto-rico'
-timestamp: '2026-06-02'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Puerto Rico
@@ -83,6 +83,8 @@ A concurring opinion in *Reyes Ramis CPA Group, P.S.C. v. Serra Torres*, by Just
 
 The Supreme Court's judgment in *Reyes Ramis* held valid a certified public accountant's 16-month covenant not to serve the clientele that the firm had developed [^rr-judgment]. The reasoning that a covenant tied to a stock-redemption arrangement among owners did not have to conform fully to the strict conditions set for employee covenants comes from a concurring opinion by Justice Kolthoff Caraballo, joined by three other justices, not from an opinion of the Court [^rr-stock][^rr-concurrence]. That concurrence described *Arthur Young* as a case arising from a typical employer-employee relationship with a clear disparity in bargaining power [^rr-employment-frame][^rr-ay-test].
 
+An opinion of the Court does support more flexible treatment outside employment. In *MCG Therapy Group, LLC v. Maestre Rivera* (2026), the Supreme Court described *Martin's BBQ v. García de Gracia* (2010) as a decision on a non-compete in the sale of a business through a franchise contract, and as applying the reasonableness rule more strictly to employment contracts because the employer has greater bargaining power [^mcg-martins-bbq-franchise-sale][^mcg-martins-bbq-employment-stricter].
+
 ## Does the restricted period toll or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** Puerto Rico primary law is silent. No Puerto Rico Supreme Court, Court of Appeals, federal district, or First Circuit decision squarely approves or rejects either a contractual extension-on-breach clause or a court-ordered equitable extension of a Puerto Rico non-compete. The safest assumption is that a court will hold the employer to the twelve-month ceiling [^ay-duration-2].
@@ -98,11 +100,13 @@ Because there is no Puerto Rico authority on point, the question is genuinely op
 
 ## What recent developments should employers monitor? {#recent-developments}
 
-**Short answer.** As of June 2, 2026, the governing framework is the three-part reasonableness test of *Arthur Young* [^ay-test-current]. The refinements of the test associated with *Reyes Ramis* (2016) come from a concurring opinion by Justice Kolthoff Caraballo, joined by three other justices, not from an opinion of the Court [^rr-current][^rr-current-concurrence].
+**Short answer.** As of November 28, 2026, a Puerto Rico employee non-compete is governed by the three-part reasonableness test of *Arthur Young*: it must protect a legitimate employer interest, must not impose too onerous a burden on the employee, and must not unduly harm the public [^ay-test-current]. The refinements of the test associated with *Reyes Ramis* (2016) come from a concurring opinion by Justice Kolthoff Caraballo, joined by three other justices, not from an opinion of the Court [^rr-current][^rr-current-concurrence].
+
+The latest Supreme Court decision is *MCG Therapy Group, LLC v. Maestre Rivera* (May 28, 2026), an opinion of the Court. It repeated the *Arthur Young* rule that an employment non-compete may not exceed twelve months [^mcg-twelve-month-employment]. It also held that a non-compete in a professional-services contract with an independent contractor is valid when its time, geographic and subject-matter restrictions are reasonable, it protects the contracting party's legitimate interests, and it neither imposes a disproportionate burden on the professional nor harms the public interest [^mcg-contractor-holding]. Courts judge that question on the particular contractor relationship, which differs from employment [^mcg-contractor-relationship].
 
 Two background developments matter for monitoring but do not change the Puerto Rico rule. Puerto Rico's labor reform legislation did not codify a non-compete standard, so the judge-made *Arthur Young* test still controls. And the federal FTC Non-Compete Rule was challenged and, as of this review, has been treated as unenforceable, so it is not an operative Puerto Rico rule either.
 
-The practical takeaway is stability with a narrow margin. Because the framework is judicial, the most reliable signal of change would be a new Supreme Court decision rather than a bill, and in *Reyes Ramis* the statement that a single territorial or customer limit suffices appears in the concurrence, not in an opinion of the Court [^rr-current][^rr-current-concurrence].
+The practical takeaway is stability with a narrow margin. Because the framework is judicial, the most reliable signal of change is a new Supreme Court decision rather than a bill. *MCG Therapy* was such a decision: it applied reasonableness review to independent contractors in professional-services contracts and repeated the twelve-month ceiling for employee non-competes [^mcg-contractor-holding][^mcg-twelve-month-employment]. In *Reyes Ramis* the statement that a single territorial or customer limit suffices appears in the concurrence, not in an opinion of the Court [^rr-current][^rr-current-concurrence].
 
 ## What does federal law require a non-compete or confidentiality agreement in Puerto Rico to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 
@@ -120,7 +124,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Puerto Rico. This article synthesizes Puerto Rico primary law and is not legal advice from a Puerto Rico-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Puerto Rico*, OpenAgreements (last updated June 2, 2026), https://openagreements.org/practice-guides/non-compete/us/puerto-rico.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Puerto Rico. This article synthesizes Puerto Rico primary law and is not legal advice from a Puerto Rico-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Puerto Rico*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/puerto-rico.
 
 [^ay-test]: **Arthur Young & Co. v. Vega III** — "Para ser razonable, un acuerdo de no competir debe reunir los siguientes requisitos: (1) debe ser necesario para proteger un interés legítimo del patrono, (2) no debe imponer al empleado una carga demasiado onerosa, (3) y no debe afectar demasiado al público." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
@@ -150,19 +154,23 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^ay-scope-place-or-clients]: **Arthur Young & Co. v. Vega III** — "Segundo, el alcance de la prohibición debe corresponder con el interés del patrono, en cuanto a objeto, término y lugar de restricción o clientes afectados." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
-[^rr-scope]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "No obstante, es importante destacar que esta Curia no estableció como requisito constitutivo de un acuerdo de no competencia el que se limite geográficamente las restricciones impuestas y los clientes que estarán comprendidos." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
+[^rr-scope]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "No obstante, es importante destacar que esta Curia no estableció como requisito constitutivo de un acuerdo de no competencia el que se limite geográficamente las restricciones impuestas y los clientes que estarán comprendidos." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff Caraballo, J., concurring).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
 
-[^rr-disjunctive]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Por lo tanto, no es correcto afirmar que todo contrato de no competencia debe contener una restricción territorial y de clientela, basta con una de ellas." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
+[^rr-disjunctive]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Por lo tanto, no es correcto afirmar que todo contrato de no competencia debe contener una restricción territorial y de clientela, basta con una de ellas." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff Caraballo, J., concurring).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
 
 [^rr-concurrence]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "El Juez Asociado señor Kolthoff Caraballo emitió Opinión de Conformidad a la cual se unieron los Jueces Asociados señores Martínez Torres, Rivera García y Feliberti Cintrón." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 2016 TSPR 126 (P.R. 2016).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
 
 [^rr-judgment]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "En el presente caso , concluimos que la cláusula de restricción que contrató la CPA Liza Serra Torres de no atender por un término de 16 meses la clientela que Reyes Ramis CPA Group, P.S.C. posee y desarrolló por su cuenta, es válida." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 2016 TSPR 126 (P.R. 2016) (Sentencia).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
 
-[^rr-stock]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Por lo tanto, contrario a la conclusión a la que llegaron los foros inferiores, la cláusula de no competencia bajo análisis no tenía que ajustarse íntegramente a las estrictas condiciones establecidas en Arthur Young & Co. v. Vega III , supra." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
+[^rr-stock]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Por lo tanto, contrario a la conclusión a la que llegaron los foros inferiores, la cláusula de no competencia bajo análisis no tenía que ajustarse íntegramente a las estrictas condiciones establecidas en Arthur Young & Co. v. Vega III , supra." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff Caraballo, J., concurring).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
 
-[^rr-employment-frame]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Es claro que Arthur Young, supra, es un caso que se enmarca en una relación típica de patrono-empleado, en la que existe una clara disparidad entre las fuerzas para negociar al establecer la cláusula de no competencia." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
+[^rr-employment-frame]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Es claro que Arthur Young, supra, es un caso que se enmarca en una relación típica de patrono-empleado, en la que existe una clara disparidad entre las fuerzas para negociar al establecer la cláusula de no competencia." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff Caraballo, J., concurring).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
 
 [^rr-ay-test]: **Arthur Young & Co. v. Vega III** — "Para ser razonable, un acuerdo de no competir debe reunir los siguientes requisitos: (1) debe ser necesario para proteger un interés legítimo del patrono, (2) no debe imponer al empleado una carga demasiado onerosa, (3) y no debe afectar demasiado al público." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
+
+[^mcg-martins-bbq-franchise-sale]: **MCG Therapy Group, LLC v. Maestre Rivera** — "Posteriormente, en Martin's BBQ v. García de Gracia, supra, pág. 994, examinamos la validez de una cláusula de no competencia en el contexto de la venta de negocios mediante un contrato de franquicia." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
+[^mcg-martins-bbq-employment-stricter]: **MCG Therapy Group, LLC v. Maestre Rivera** — "En Martin's BBQ v. García De Gracia, 178 DPR 978, 995 (2010) señalamos que las cláusulas de no competencia en los contratos de empleo ‘aplica la regla de razonabilidad de forma más estricta al entender que el patrono tiene un mayor poder de negociación y en protección al derecho a trabajar del individuo’." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
 
 [^ay-duration-2]: **Arthur Young & Co. v. Vega III** — "El término de no competencia no debe exceder de doce meses, entendiéndose que cualquier tiempo adicional es excesivo e innecesario para proteger adecuadamente al patrono." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
@@ -170,9 +178,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^ay-test-current]: **Arthur Young & Co. v. Vega III** — "Para ser razonable, un acuerdo de no competir debe reunir los siguientes requisitos: (1) debe ser necesario para proteger un interés legítimo del patrono, (2) no debe imponer al empleado una carga demasiado onerosa, (3) y no debe afectar demasiado al público." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
-[^rr-current]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Por lo tanto, no es correcto afirmar que todo contrato de no competencia debe contener una restricción territorial y de clientela, basta con una de ellas." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
+[^rr-current]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "Por lo tanto, no es correcto afirmar que todo contrato de no competencia debe contener una restricción territorial y de clientela, basta con una de ellas." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff Caraballo, J., concurring).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
 
 [^rr-current-concurrence]: **Reyes Ramis CPA Group, P.S.C. v. Serra Torres** — "El Juez Asociado señor Kolthoff Caraballo emitió Opinión de Conformidad a la cual se unieron los Jueces Asociados señores Martínez Torres, Rivera García y Feliberti Cintrón." *Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 2016 TSPR 126 (P.R. 2016).* <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
+
+[^mcg-twelve-month-employment]: **MCG Therapy Group, LLC v. Maestre Rivera** — "Asimismo, determinamos que, en el ámbito laboral, este tipo de restricción no debe exceder un término mayor de doce (12) meses." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
+[^mcg-contractor-holding]: **MCG Therapy Group, LLC v. Maestre Rivera** — "Por considerar que la cesión de contratos es compatible con nuestro ordenamiento, resolvemos que los acuerdos de no competencia son válidos, siempre que las restricciones temporales, geográficas y materiales resulten razonables, protejan los intereses legítimos del contratante y no impongan cargas desproporcionadas al profesional ni afecten el interés público." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
+[^mcg-contractor-relationship]: **MCG Therapy Group, LLC v. Maestre Rivera** — "Sin embargo, la validez de la cláusula debe analizarse conforme a la relación jurídica particular, distinta del contexto patrono-empleado, ajustado a los hechos particulares de la relación contractual." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

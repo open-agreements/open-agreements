@@ -9,7 +9,7 @@ citation: >-
   (1969).
 resource: >-
   https://www.courtlistener.com/opinion/1345442/zeff-farrington-associates-inc-v-farrington/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

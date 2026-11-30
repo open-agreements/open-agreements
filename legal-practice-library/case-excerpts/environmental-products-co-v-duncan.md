@@ -7,7 +7,7 @@ description: >-
 citation: 'Env''t Prods. Co. v. Duncan, 168 W. Va. 349, 285 S.E.2d 889 (1981).'
 resource: >-
   https://www.courtlistener.com/opinion/8217635/environmental-products-co-v-duncan/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/west-virginia'

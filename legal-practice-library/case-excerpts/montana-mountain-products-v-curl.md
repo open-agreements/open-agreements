@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Mont. Mountain Prods. v. Curl, 2005 MT 102, 327 Mont. 7, 112 P.3d 979.'
 resource: 'https://www.courtlistener.com/opinion/887309/montana-mountain-products-v-curl/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/montana'

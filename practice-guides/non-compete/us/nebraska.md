@@ -6,7 +6,7 @@ description: >-
   common-law reasonableness test, refuses to blue-pencil overbroad employment
   non-competes, and has no general statutory ban as of 2026.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/nebraska'
-timestamp: '2026-10-15'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Nebraska
@@ -18,7 +18,7 @@ Nebraska enforces only narrowly tailored, customer-specific covenants under a co
 
 ## Are employee non-compete agreements enforceable in Nebraska? {#employee-non-compete-enforceability}
 
-**Short answer.** Sometimes, but only if the covenant is narrow and reasonable. Nebraska has no general statutory ban as of June 2026, but Nebraska courts enforce employee restraints only when they protect a legitimate interest and do not go beyond what is reasonably necessary [^q1-brown-three-part-test].
+**Short answer.** Sometimes, but only if the covenant is narrow and reasonable. Nebraska has no general statutory ban as of November 2026, but Nebraska courts enforce employee restraints only when they protect a legitimate interest and do not go beyond what is reasonably necessary [^q1-brown-three-part-test].
 
 The practical rule is stricter than a generic reasonableness label suggests. Nebraska allows protection against unfair competition, such as siphoning customer goodwill, but not ordinary competition from a former employee. Broad bans on working in the same business, serving all company customers, or using general skills are high-risk.
 
@@ -45,7 +45,7 @@ That test is applied to the covenant as written. The employer's legitimate inter
 
 The key case is *Polly*. The employer had many accounts the employee never handled or even knew, so a covenant reaching those accounts was too broad. Nebraska's protectable interest is the goodwill the employee could unfairly take because of personal customer relationships, not every relationship the employer owns.
 
-*Sisk* applied the same rule in 2024. The court rejected a media-company non-solicit because it reached customers with whom the *company* had an actual or prospective relationship, instead of limiting the restraint to customers the employee actually did business with and personally contacted [^q3-sisk-prospective-clients].
+*Sisk*, a 2024 federal ruling on a motion for a temporary restraining order, applied the same rule. The court found a media-company non-solicit likely unenforceable because it reached customers with whom the *company* had an actual or prospective relationship, instead of customers the employee actually did business with and personally contacted [^q3-sisk-prospective-clients]. The court later vacated that restraining order after the parties settled and dismissed the action with prejudice, so the ruling illustrates the rule but is not precedent [^sisk-dismissal-vacatur-customer].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -78,9 +78,9 @@ This is one of Nebraska's most important drafting rules. If the covenant reaches
 
 ## How are sale-of-business non-competes treated in Nebraska? {#sale-of-business}
 
-**Short answer.** Sale-of-business covenants get more room than ordinary employee restraints, because the buyer is paying for goodwill and customer relationships. The covenant still must be reasonable in character, space, and time [^q6-chambers-goodwill-sale].
+**Short answer.** Sale-of-business covenants get more room than ordinary employee restraints, because the buyer is paying for goodwill and customer relationships [^chambers-more-willing-sale][^q6-chambers-goodwill-sale]. The covenant still must be reasonable in character, space, and time [^q6-chambers-goodwill-sale].
 
-*Chambers-Dobson* involved both a sale agreement and a later employment agreement. The sale covenant protected the purchased customer list and goodwill; the employment covenant was upheld separately because the employee acquired customer information and goodwill during employment and the restricted customer pools were limited. Either way, the restrained party could still compete broadly outside those specific customer pools.
+*Chambers-Dobson* involved both a sale agreement and a later employment agreement. The court noted that courts are more willing to uphold a promise not to compete given with a sale of goodwill than one given in an employment contract [^chambers-more-willing-sale]. The sale covenant protected the purchased customer list and goodwill; the employment covenant was upheld separately because the employee acquired customer information and goodwill during employment and the restricted customer pools were limited. Either way, the restrained party could still compete broadly outside those specific customer pools.
 
 That distinction matters. A sale covenant can protect purchased goodwill; an employment covenant cannot be a disguised market ban merely because the employee knows the business.
 
@@ -150,7 +150,7 @@ The conservative read is to treat tolling as another restraint that must be reas
 
 For ordinary employees, avoid all-customer, prospective-customer, all-competitor, and broad geographic bans. Tie any no-solicit or no-deal restriction to customers the employee actually did business with and had personal contact with. Keep sale-of-business, franchise, merger, and trade-secret issues in separate drafting lanes.
 
-For modern media, technology, and sales roles, *Sisk* is the practical warning. Broad definitions of competitive work, including substantially similar products or services, can make even a short covenant too broad under Nebraska law [^q12-sisk-modern-warning].
+For modern media, technology, and sales roles, *Sisk* is a practical illustration, though its restraining order was later vacated on settlement [^sisk-dismissal-vacatur-drafting]. Broad definitions of competitive work, including substantially similar products or services, can make even a short covenant too broad under Nebraska law [^q12-sisk-modern-warning].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -173,7 +173,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-15. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Nebraska. This article synthesizes Nebraska primary law and is not legal advice from a Nebraska-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Nebraska*, OpenAgreements (last updated October 15, 2026), https://openagreements.org/practice-guides/non-compete/us/nebraska.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Nebraska. This article synthesizes Nebraska primary law and is not legal advice from a Nebraska-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Nebraska*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/nebraska.
 
 [^q1-brown-three-part-test]: **Securities Acceptance Corp. v. Brown** — "There are three general requirements relating to partial restraints of trade: First, is the restriction reasonable in the sense that it is not injurious to the public; second, is the restriction reasonable in the sense that it is no greater than is reasonably necessary to protect the employer in some legitimate interest; and, third, is the restriction reasonable in the sense that it is not unduly harsh and oppressive on the employee." *Securities Acceptance Corp. v. Brown, 171 Neb. 406, 417, 106 N.W.2d 456 (1960).* <https://www.courtlistener.com/opinion/1948918/securities-acceptance-corporation-v-brown/#:~:text=There%20are%20three%20general%20requirements,and%20oppressive%20on%20the%20employee.>
 
@@ -197,13 +197,17 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q3-polly-customer-rule]: **Polly v. Ray D. Hilderman & Co.** — "Such a covenant may be valid only if it restricts the former employee from working for or soliciting the former employer’s clients or accounts with whom the former employee actually did business and has personal contact." *Polly v. Ray D. Hilderman & Co., 225 Neb. 662, 668, 407 N.W.2d 751 (1987).* <https://www.courtlistener.com/opinion/1235956/polly-v-ray-d-hilderman-co/#:~:text=Such%20a%20covenant%20may%20be,business%20and%20has%20personal%20contact.>
 
-[^q3-sisk-prospective-clients]: **Sisk v. Scripps Media, Inc.** — "This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law." *Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024).* <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
+[^q3-sisk-prospective-clients]: **Sisk v. Scripps Media, Inc.** — "Instead, it not only restricts Sisk from soliciting customers with whom he had personal contact but with whom Scripps ‘had an actual or prospective relationship’. This provision greatly exceeds the permissible scope of customers an employee may be precluded from contacting by a restrictive covenant under Nebraska law." *Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).* <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
+
+[^sisk-dismissal-vacatur-customer]: **Sisk v. Scripps Media, Inc. (order of dismissal)** — "Upon consideration of Plaintiff’s Motion for Voluntary Dismissal with Prejudice (Filing No. 33), the settlement agreement with Defendant (Filing No. 32-1), and the Order vacating the temporary restraining order entered on March 18, 2024, it is ordered that the action be dismissed with prejudice and each party to pay their own attorneys’ fees and costs." *Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of dismissal).* <https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf>
 
 [^q4-gaver-ordinary-competition]: **Gaver v. Schneider's O.K. Tire Co.** — "The noncompete agreement as written is an attempt to prevent ordinary competition, not improper or unjust competition, and we reject Schneider’s arguments to the contrary." *Gaver v. Schneider's O.K. Tire Co., 289 Neb. 491 (2014).* <https://www.courtlistener.com/opinion/2751413/gaver-v-schneiders-ok-tire-co/#:~:text=The%20noncompete%20agreement%20as%20written,Schneider%E2%80%99s%20arguments%20to%20the%20contrary.>
 
 [^q5-waadah-blue-pencil]: **Unlimited Opportunity, Inc. v. Waadah** — "We decline Jani-King’s invitation to reconsider our rejection of the blue pencil rule." *Unlimited Opportunity, Inc. v. Waadah, 290 Neb. 629, 637, 861 N.W.2d 437 (2015).* <https://www.courtlistener.com/opinion/2792825/unlimited-opportunity-v-waadah/#:~:text=We%20decline%20Jani%2DKing%E2%80%99s%20invitation%20to,of%20the%20blue%20pencil%20rule.>
 
 [^q5-waadah-entire-covenant]: **Unlimited Opportunity, Inc. v. Waadah** — "The district court was correct to consider the two covenants together and find the entire clause invalid if one portion is invalid." *Unlimited Opportunity, Inc. v. Waadah, 290 Neb. 629, 637, 861 N.W.2d 437 (2015).* <https://www.courtlistener.com/opinion/2792825/unlimited-opportunity-v-waadah/#:~:text=The%20district%20court%20was%20correct,if%20one%20portion%20is%20invalid.>
+
+[^chambers-more-willing-sale]: **Chambers-Dobson, Inc. v. Squier** — "CJourts have generally been more willing to uphold promises to refrain from competition made in connection with sales of good will than those made in connection with *756 contracts of employment." *Chambers-Dobson, Inc. v. Squier, 238 Neb. 748, 755, 472 N.W.2d 391 (1991).* <https://www.courtlistener.com/opinion/2189174/chambers-dobson-inc-v-squier/#:~:text=CJourts%20have%20generally%20been%20more,with%20*756%20contracts%20of%20employment.>
 
 [^q6-chambers-goodwill-sale]: **Chambers-Dobson, Inc. v. Squier** — "Thus, a covenant not to compete which is contained in a contract for sale of a business is a seller’s self-imposed restraint from trade and is frequently necessary to make goodwill in the seller’s business a transferable asset and ensure that the buyer receives the full value of acquired goodwill." *Chambers-Dobson, Inc. v. Squier, 238 Neb. 748, 756, 472 N.W.2d 391 (1991).* <https://www.courtlistener.com/opinion/2189174/chambers-dobson-inc-v-squier/#:~:text=Thus%2C%20a%20covenant%20not%20to,full%20value%20of%20acquired%20goodwill.>
 
@@ -237,7 +241,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q12-gaver-no-reform-check]: **Gaver v. Schneider's O.K. Tire Co.** — "We have determined above that the noncompete agreement in this case is unreasonable, and we do not reform it to make it enforceable." *Gaver v. Schneider's O.K. Tire Co., 289 Neb. 491 (2014).* <https://www.courtlistener.com/opinion/2751413/gaver-v-schneiders-ok-tire-co/#:~:text=We%20have%20determined%20above%20that,it%20to%20make%20it%20enforceable.>
 
-[^q12-sisk-modern-warning]: **Sisk v. Scripps Media, Inc.** — "Because both covenants at issue are unreasonable and unenforceable under Nebraska law, Sisk has demonstrated a fair chance of prevailing on the merits of his underlying action." *Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024).* <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
+[^sisk-dismissal-vacatur-drafting]: **Sisk v. Scripps Media, Inc. (order of dismissal)** — "Upon consideration of Plaintiff’s Motion for Voluntary Dismissal with Prejudice (Filing No. 33), the settlement agreement with Defendant (Filing No. 32-1), and the Order vacating the temporary restraining order entered on March 18, 2024, it is ordered that the action be dismissed with prejudice and each party to pay their own attorneys’ fees and costs." *Sisk v. Scripps Media, Inc., No. 8:24CV86 (D. Neb. July 29, 2024) (order of dismissal).* <https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf>
+
+[^q12-sisk-modern-warning]: **Sisk v. Scripps Media, Inc.** — "Because both covenants at issue are unreasonable and unenforceable under Nebraska law, Sisk has demonstrated a fair chance of prevailing on the merits of his underlying action." *Sisk v. Scripps Media, Inc., No. 8:24CV86, 2024 WL 1175140 (D. Neb. Mar. 18, 2024) (memorandum and order on motion for temporary restraining order, granting preliminary injunctive relief), restraining order vacated on settlement, action dismissed with prejudice (D. Neb. July 29, 2024).* <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

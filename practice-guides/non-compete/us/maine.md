@@ -6,7 +6,7 @@ description: >-
   statutory bright-line limits plus Maine common-law reasonableness and
   as-applied review.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/maine'
-timestamp: '2026-06-02'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Maine
@@ -33,7 +33,7 @@ Maine common law points in the same direction. *Lord* says the covenant must swe
 
 **Short answer.** Maine bars non-competes for employees earning at or below 400 percent of the federal poverty level and for non-owner licensed veterinarians in covered veterinary facilities [^maine-599a-prohibited-workers][^maine-599a-veterinarian-prior-agreements].
 
-The wage floor moves with the federal poverty level. Foley reports that Maine updated its threshold from $60,240 in 2024 to $62,600 in 2025 [^foley-2025-maine-threshold].
+The wage floor moves with the federal poverty level. Foley reports that Maine updated its threshold from $60,240 in 2024 to $62,600 in 2025 [^foley-2025-maine-threshold]. Under the 2026 federal poverty guidelines, effective January 13, 2026, the floor is $63,840, which is 400 percent of the $15,960 guideline for one person [^maine-599a-poverty-level-definition][^hhs-2026-poverty-guideline][^hhs-2026-poverty-guideline-effective].
 
 The veterinarian rule is stronger than ordinary non-enforcement. The current statutory text also tells courts not to enforce earlier or renewed veterinarian non-competes unless the veterinarian has an ownership interest in the facility [^maine-599a-veterinarian-prior-agreements].
 
@@ -49,6 +49,8 @@ The veterinarian rule is stronger than ordinary non-enforcement. The current sta
 The notice rule has two parts. First, if the job will require a non-compete, the employer must disclose that requirement before making the offer. Second, the employer must provide the agreement at least 3 business days before the required signing date.
 
 The delayed-effectiveness rule is separate from the signing rule. A compliant agreement can be signed before it takes effect. For most employees, the restriction does not ripen until both the statutory waiting period and the employment-duration rule are satisfied.
+
+A second 2026 law gives the same subsection a different text from January 1, 2027. Part C, section 39 of P.L. 2025, ch. 738 amends the subsection as originally enacted in 2019 and keeps the timing exception for allopathic and osteopathic physicians only, now licensed under Title 32, chapter 153; section 54 makes that change effective January 1, 2027. The two acts leave subsection 5 with conflicting texts until the Legislature reconciles them, so a conservative reading assumes that, from January 1, 2027, a covenant with a health-care practitioner who is not a physician may again be subject to the one-year-or-six-months delay [^maine-ld2200-timing-amendment][^maine-pl738-timing-amendment][^maine-pl738-part-c-effective].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -115,11 +117,13 @@ The remedies are practical. Courts may restrain actual or threatened misappropri
 
 ## What recent Maine non-compete developments should employers track? {#recent-developments}
 
-**Short answer.** Track three moving points: the annually indexed wage threshold, the 2024 veto of L.D. 1496, and the newly enacted L.D. 2200 non-owner employee health-care-practitioner restriction effective July 29, 2026 [^foley-2025-threshold-recent][^bernstein-ld1496-veto-sustained][^maine-599a-current-prohibited-workers][^maine-ld2200-recent-restriction][^maine-ld2200-recent][^maine-2026-session-effective-date].
+**Short answer.** Recent Maine non-compete developments include four moving points: the annually indexed wage threshold, the 2024 veto of L.D. 1496, the newly enacted L.D. 2200 non-owner employee health-care-practitioner restriction effective July 29, 2026, and the conflicting physician-only timing text that P.L. 2025, ch. 738 gives § 599-A(5) from January 1, 2027 [^foley-2025-threshold-recent][^bernstein-ld1496-veto-sustained][^maine-599a-current-prohibited-workers][^maine-ld2200-recent-restriction][^maine-ld2200-recent][^maine-2026-session-effective-date][^maine-ld2200-timing-amendment-recent][^maine-pl738-recent][^maine-pl738-part-c-effective-recent].
 
 The 2024 veto means Maine did not move to a near-total employee non-compete ban then. Bernstein Shur reports that the veto was sustained on April 2, 2024, so employers continued to draft under the existing L.D. 733 framework [^bernstein-ld1496-veto-sustained].
 
 The 2026 health-care amendment is now law. L.D. 2200 was approved on April 15, 2026; it applies to non-competes entered into or renewed on or after July 29, 2026. Its new employee ban concerns practitioners without an ownership interest in their employer [^maine-599a-current-prohibited-workers][^maine-ld2200-recent-restriction][^maine-ld2200-recent][^maine-2026-session-effective-date].
+
+The timing exception is unsettled from 2027. L.D. 2200 extended the delayed-effectiveness exception to all health-care practitioners, but P.L. 2025, ch. 738, effective January 1, 2027, rewrites the same subsection with an exception for physicians only; a later bill reconciling the two texts could change the timing analysis [^maine-ld2200-timing-amendment-recent][^maine-pl738-recent][^maine-pl738-part-c-effective-recent].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -142,7 +146,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Maine. This article synthesizes Maine primary law and is not legal advice from a Maine-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Maine*, OpenAgreements (last updated June 2, 2026), https://openagreements.org/practice-guides/non-compete/us/maine.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Maine. This article synthesizes Maine primary law and is not legal advice from a Maine-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Maine*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/maine.
 
 [^maine-599a-public-policy-narrow-interests]: **26 M.R.S. § 599-A — Noncompete agreements** — "Noncompete agreements are contrary to public policy and are enforceable only to the extent that they are reasonable and are no broader than necessary to protect one or more of the following legitimate business interests of the employer:" *26 M.R.S. § 599-A(2).* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 
@@ -155,6 +159,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^maine-599a-veterinarian-prior-agreements]: **26 M.R.S. § 599-A — Noncompete agreements** — "A court may not enforce a noncompete agreement entered into or renewed with an employee who is a veterinarian licensed under Title 32, chapter 71‑A before the effective date of this paragraph unless the employee is working in a veterinary facility in which the employee has an ownership interest." *26 M.R.S. § 599-A(3).* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 
 [^foley-2025-maine-threshold]: **Noncompete Agreements: Updated Income Thresholds for 2025** — "Accordingly, Maine is updating its $60,240 threshold from 2024 to $62,600 in 2025." *Foley & Lardner, Noncompete Agreements: Updated Income Thresholds for 2025 (2025).* <https://www.foley.com/insights/publications/2025/01/noncompete-agreements-updated-income-thresholds-for-2025/>
+
+[^maine-599a-poverty-level-definition]: **26 M.R.S. § 599-A — Noncompete agreements** — "‘Federal poverty level’ means the nonfarm income official poverty line for an individual, as defined by the federal Office of Management and Budget and revised annually in accordance with the Omnibus Budget Reconciliation Act of 1981, Section 673(2)." *26 M.R.S. § 599-A(1)(A).* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
+
+[^hhs-2026-poverty-guideline]: **HHS Poverty Guidelines** — "2026 POVERTY GUIDELINES FOR THE 48 CONTIGUOUS STATES AND THE DISTRICT OF COLUMBIA | | |---|---| | Persons in family/household | Poverty guideline | | 1 | $15,960 | | 2 | $21,640 | | 3 | $27,320 | | 4 | $33,000 | | 5 | $38,680 | | 6 | $44,360 | | 7 | $50,040 | | 8 | $55,720 | | For families/households with more than 8 persons, add $5,680 for each additional person." *U.S. Dep't of Health & Human Servs., Office of the Assistant Secretary for Planning and Evaluation, Poverty Guidelines (2026 guidelines, published at 91 Fed. Reg. 1797).* <https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines>
+
+[^hhs-2026-poverty-guideline-effective]: **Annual Update of the HHS Poverty Guidelines (2026)** — "Effective Date: January 13, 2026 unless an office administering a program using the guidelines specifies a different effective date for that particular program." *Annual Update of the HHS Poverty Guidelines, 91 Fed. Reg. 1797 (Jan. 15, 2026).* <https://www.federalregister.gov/documents/2026/01/15/2026-00755/annual-update-of-the-hhs-poverty-guidelines>
 
 [^maine-ld2200-enacted]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Sec. 3. 26 MRSA §599-A, sub-§3, ¶C is enacted to read: C. The employee is a health care practitioner who is employed by an entity in which that health care practitioner does not have an ownership interest." *P.L. 2025, ch. 718, §§ 1–5 (approved Apr. 15, 2026).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
 
@@ -173,6 +183,10 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^maine-599a-timing-prohibition]: **26 M.R.S. § 599-A — Noncompete agreements** — "3. Prohibited for certain workers. Notwithstanding subsection 2, an employer may not require or permit an employee to enter into a noncompete agreement with the employer if: A. The employee is earning wages at or below 400% of the federal poverty level; or [PL 2023, c. 118, §1 (NEW).] B. The employee is a veterinarian licensed under Title 32, chapter 71‑A and is employed in a veterinary facility in which the employee does not have an ownership interest. [PL 2023, c. 118, §1 (AMD).] A court may not enforce a noncompete agreement entered into or renewed with an employee who is a veterinarian licensed under Title 32, chapter 71‑A before the effective date of this paragraph unless the employee is working in a veterinary facility in which the employee has an ownership interest. [PL 2023, c. 118, §1 (NEW).]" *26 M.R.S. § 599-A(3); read with P.L. 2025, ch. 718, § 3.* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 
 [^maine-ld2200-timing-eligibility]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Sec. 3. 26 MRSA §599-A, sub-§3, ¶C is enacted to read: C. The employee is a health care practitioner who is employed by an entity in which that health care practitioner does not have an ownership interest." *P.L. 2025, ch. 718, §§ 1–5 (approved Apr. 15, 2026).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
+
+[^maine-pl738-timing-amendment]: **P.L. 2025, ch. 738 (L.D. 2233)** — "Sec. C-39. 26 MRSA §599-A, sub-§5, as enacted by PL 2019, c. 513, §1, is amended to read: 5. Effective date of a noncompete agreement. Except for a noncompete agreement between an employer and an allopathic physician or an osteopathic physician licensed under Title 32, chapter 48 or chapter 36, respectively 153, the terms of a noncompete agreement do not take effect until after one year of the employee's employment with the employer or a period of 6 months from the date the agreement was signed, whichever is later." *P.L. 2025, ch. 738, Pt. C, § 39 (amending 26 M.R.S. § 599-A(5)).* <https://legislature.maine.gov/bills/getPDF.asp?paper=HP1509&item=5&snum=132>
+
+[^maine-pl738-part-c-effective]: **P.L. 2025, ch. 738 (L.D. 2233)** — "Sec. C-54. Effective date. This Part takes effect January 1, 2027." *P.L. 2025, ch. 738, Pt. C, § 54.* <https://legislature.maine.gov/bills/getPDF.asp?paper=HP1509&item=5&snum=132>
 
 [^brignull-as-applied-review]: **Brignull v. Albert** — "Finally, because the reasonableness of a noncompetition agreement depends on the specific facts of the case, we assess the agreement only as Brignull has sought to apply it and not as it might have been enforced on its terms." *Brignull v. Albert, 666 A.2d 82, 84 (Me. 1995).* <https://www.courtlistener.com/opinion/2381411/brignull-v-albert/#:~:text=Finally%2C%20because%20the%20reasonableness%20of,been%20enforced%20on%20its%20terms.>
 
@@ -213,6 +227,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^maine-ld2200-recent]: **P.L. 2025, ch. 718 (L.D. 2200)** — "This Act applies to all noncompete agreements entered into or renewed on or after the effective date of this Act." *P.L. 2025, ch. 718, §§ 3, 5.* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
 
 [^maine-2026-session-effective-date]: **Maine Laws, 132nd Legislature, Second Regular Session** — "The general effective date of the nonemergency laws passed at the Second Regular Session of the 132nd Legislature is July 29, 2026." *Laws of Maine, 132nd Legislature, Second Regular Session, cover; P.L. 2025, ch. 718, § 5.* <https://legislature.maine.gov/doc/12627>
+
+[^maine-ld2200-timing-amendment-recent]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Except for a noncompete agreement between an employer and an allopathic physician or an osteopathic physician licensed under Title 32, chapter 48 or chapter 36, respectively a health care practitioner, the terms of a noncompete agreement do not take effect until after one year of the employee's employment with the employer or a period of 6 months from the date the agreement was signed, whichever is later." *P.L. 2025, ch. 718, § 4 (amending 26 M.R.S. § 599-A(5)).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
+
+[^maine-pl738-recent]: **P.L. 2025, ch. 738 (L.D. 2233)** — "Sec. C-39. 26 MRSA §599-A, sub-§5, as enacted by PL 2019, c. 513, §1, is amended to read: 5. Effective date of a noncompete agreement. Except for a noncompete agreement between an employer and an allopathic physician or an osteopathic physician licensed under Title 32, chapter 48 or chapter 36, respectively 153, the terms of a noncompete agreement do not take effect until after one year of the employee's employment with the employer or a period of 6 months from the date the agreement was signed, whichever is later." *P.L. 2025, ch. 738, Pt. C, § 39 (amending 26 M.R.S. § 599-A(5)).* <https://legislature.maine.gov/bills/getPDF.asp?paper=HP1509&item=5&snum=132>
+
+[^maine-pl738-part-c-effective-recent]: **P.L. 2025, ch. 738 (L.D. 2233)** — "Sec. C-54. Effective date. This Part takes effect January 1, 2027." *P.L. 2025, ch. 738, Pt. C, § 54.* <https://legislature.maine.gov/bills/getPDF.asp?paper=HP1509&item=5&snum=132>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

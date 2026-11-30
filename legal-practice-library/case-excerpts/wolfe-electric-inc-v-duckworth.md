@@ -6,7 +6,7 @@ description: >-
   in 2 document(s).
 citation: 'Wolfe Electric, Inc. v. Duckworth, 293 Kan. 375, 266 P.3d 516 (2011).'
 resource: 'https://www.courtlistener.com/opinion/7970813/wolfe-electric-inc-v-duckworth/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kansas'

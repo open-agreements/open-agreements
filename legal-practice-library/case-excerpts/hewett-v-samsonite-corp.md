@@ -6,7 +6,7 @@ description: >-
   in 1 document(s).
 citation: 'Hewett v. Samsonite Corp., 32 Colo. App. 150, 507 P.2d 1119 (1973).'
 resource: 'https://www.courtlistener.com/opinion/1153604/hewett-v-samsonite-corporation/'
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-
@@ -28,10 +28,28 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > In the case at hand Hewett was neither hired nor paid to invent, and he had not signed any express agreement as some of Samsonite's employees were required to do whereby Samsonite would be entitled to a conveyance or assignment of the employees' rights to inventions or patents.
 
-- supports: `default-ownership`, `statutory-carve-out`
-- source_cards: `hewett-express-agreement-carveout`, `hewett-not-hired-ownership`
+- supports: `statutory-carve-out`
+- source_cards: `hewett-express-agreement-carveout`
 - cited_by: [Employee Invention Assignment in Colorado](../invention-assignment/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1153604/hewett-v-samsonite-corporation/#:~:text=In%20the%20case%20at%20hand,rights%20to%20inventions%20or%20patents.>
+
+### hewett-v-samsonite-corp-in-the-case-at-hand-hewett-fcbe2060 {#hewett-v-samsonite-corp-in-the-case-at-hand-hewett-fcbe2060}
+
+> In the case at hand Hewett was neither hired nor paid to invent, and he had not signed any express agreement as some of Samsonite's employees were required to do whereby Samsonite would be entitled to a conveyance or assignment of the employees' rights to inventions or patents. Therefore, Samsonite had no right to the assignments of Hewett's interest in the three patents, and due to the lack of consideration Samsonite acquired no right by the alleged assignments.
+
+- supports: `default-ownership`
+- source_cards: `hewett-not-hired-ownership`
+- cited_by: [Employee Invention Assignment in Colorado](../invention-assignment/us/colorado.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1153604/hewett-v-samsonite-corporation/#:~:text=In%20the%20case%20at%20hand,right%20by%20the%20alleged%20assignments.>
+
+### hewett-v-samsonite-corp-it-is-undisputed-that-hewett-signed-52fedb3f {#hewett-v-samsonite-corp-it-is-undisputed-that-hewett-signed-52fedb3f}
+
+> It is undisputed that Hewett signed each of the assignments and that the inventions were all done on company time with company material and labor.
+
+- supports: `default-ownership`
+- source_cards: `hewett-signed-assignments`
+- cited_by: [Employee Invention Assignment in Colorado](../invention-assignment/us/colorado.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1153604/hewett-v-samsonite-corporation/#:~:text=It%20is%20undisputed%20that%20Hewett,with%20company%20material%20and%20labor.>
 
 ### hewett-v-samsonite-corp-though-shop-rights-have-accrued-to-9d10e017 {#hewett-v-samsonite-corp-though-shop-rights-have-accrued-to-9d10e017}
 

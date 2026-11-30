@@ -5,7 +5,7 @@ description: >-
   Legal and technical AI vendor lock-in risks, including prompts, fine-tunes,
   embeddings, audit logs, residency terms, and portability rights.
 resource: 'https://openagreements.org/practice-guides/ai-vendors/vendor-lock-in-risk'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 tags:
   - ai-vendors
   - vendor-lock-in-risk
@@ -65,7 +65,7 @@ Observability does not travel cleanly either. OpenAI exposes audit-log and admin
 
 **Short answer.** They can improve leverage, but they do not eliminate switching cost. The company still needs portable artifacts, evaluations, routing rules, and governance outside the vendor boundary.
 
-Open models improve the exit option without making it free. Meta, Mistral, and DeepSeek are now credible enough to matter in negotiations and emergency planning. [^meta-llama][^mistral-ai-docs-api-access-with-ai-studio-server][^deepseek-v3-2-model-materials] But an open model becomes a true exit only if the company preserved the surrounding assets outside the provider boundary: source corpus, prompt assets, tokenizer assumptions, safety settings, evaluation data, and deployable model artifacts. Otherwise the lock-in has not disappeared. It has moved from the service agreement to hosting, tuning, and governance work.
+Open-weight models improve the exit option without making it free. Meta, Mistral, and DeepSeek are now credible enough to matter in negotiations and emergency planning. [^meta-llama][^mistral-ai-docs-api-access-with-ai-studio-server][^deepseek-v3-2-model-materials] But an open model becomes a true exit only if the company preserved the surrounding assets outside the provider boundary: source corpus, prompt assets, tokenizer assumptions, safety settings, evaluation data, and deployable model artifacts. Otherwise the lock-in has not disappeared. It has moved from the service agreement to hosting, tuning, and governance work.
 
 Abstraction layers change the location of dependence more than they erase it. LangChain and LlamaIndex are right that a common interface lowers direct API switching cost. Box's multi-model AI posture shows the same idea at the application layer: keep the content and governance layer stable and let the inference provider vary. [^langchain-docs-langchain-overview][^llamaindex-docs-using-llms][^box-box-ai][^box-developer-docs-supported-ai-models] That is a meaningful reduction in one kind of lock-in. It is not the same thing as zero lock-in. The dependency often moves upward into routing rules, provider adapters, tracing, message schemas, and evaluation harnesses.
 
@@ -74,7 +74,7 @@ Abstraction layers change the location of dependence more than they erase it. La
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-04-20. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Vendor lock-in risk in AI service agreements*, OpenAgreements (last updated April 20, 2026), https://openagreements.org/practice-guides/ai-vendors/vendor-lock-in-risk.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Vendor lock-in risk in AI service agreements*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/ai-vendors/vendor-lock-in-risk.
 
 [^regulation-eu-2023-2854-art-23]: **Regulation (EU) 2023/2854, art. 23** — "commercial, technical, contractual and organisational obstacles" *Regulation (EU) 2023/2854, art. 23.* <https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng>
 
@@ -122,7 +122,7 @@ Abstraction layers change the location of dependence more than they erase it. La
 
 [^aws-docs-data-protection-amazon-bedrock]: **AWS Docs, Data protection - Amazon Bedrock** — "We strongly recommend that you never put confidential or sensitive information, such as your customers' email addresses, into tags or free-form text fields such as a Name field." *AWS Docs, Data protection - Amazon Bedrock.* <https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html>
 
-[^microsoft-learn-data-privacy-and-security-for-az]: **Microsoft Learn, Data, privacy, and security for Azure Direct Models in Microsoft Foundry** — "Your prompts (inputs) and completions (outputs), your embeddings, and your training data: - are NOT available to other customers. - are NOT available to OpenAI or other Azure Direct Model providers. - are NOT used by Azure Direct Model providers to improve their models or services." *Microsoft Learn, Data, privacy, and security for Azure Direct Models in Microsoft Foundry.* <https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy>
+[^microsoft-learn-data-privacy-and-security-for-az]: **Microsoft Learn, Data, privacy, and security for Models sold by Azure in Microsoft Foundry** — "Prompts and responses are processed within the customer-specified geography (unless you are using a Global or DataZone deployment type), but may be processed between regions within the geography for operational purposes (including performance and capacity management)." *Microsoft Learn, Data, privacy, and security for Models sold by Azure in Microsoft Foundry.* <https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy>
 
 [^openai-api-reference-audit-logs-and-admin-endpoi]: **OpenAI API Reference, audit logs and admin endpoints** — "OpenAI recommends logging request IDs in production deployments for more efficient troubleshooting with our support team, should the need arise." *OpenAI API Reference, audit logs and admin endpoints.* <https://developers.openai.com/api/reference/>
 

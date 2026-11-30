@@ -8,7 +8,7 @@ citation: >-
   Crowe Horwath (Aust) Pty Ltd v Loone [2017] VSCA 181 (Ashley, Priest and Beach
   JJA).
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSCA/2017/181.html'
-timestamp: '2026-06-10'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au/victoria'

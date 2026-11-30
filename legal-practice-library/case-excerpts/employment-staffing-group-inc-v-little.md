@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Emp''t Staffing Grp., Inc. v. Little, 243 N.C. App. 266 (2015).'
 resource: 'https://www.courtlistener.com/opinion/3007343/empt-staffing-grp-inc-v-little/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

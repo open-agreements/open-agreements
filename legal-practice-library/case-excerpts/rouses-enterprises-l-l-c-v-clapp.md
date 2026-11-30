@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Rouses Enters., L.L.C. v. Clapp, No. 21-30293 (5th Cir. Mar. 8, 2022).'
 resource: 'https://www.ca5.uscourts.gov/opinions/unpub/21/21-30293.0.pdf'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'

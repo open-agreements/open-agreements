@@ -7,7 +7,7 @@ description: >-
 citation: 'State ex rel. Raoul v. Elite Staffing, Inc., 2024 IL 128763.'
 resource: >-
   https://www.courtlistener.com/opinion/9467526/state-ex-rel-raoul-v-elite-staffing-inc/
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/illinois'

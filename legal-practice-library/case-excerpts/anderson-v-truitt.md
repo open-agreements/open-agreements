@@ -4,7 +4,7 @@ title: Anderson v. Truitt
 description: 'Anderson v. Truitt, 158 Md. 193, 148 A. 223 (1930). — quoted in 1 document(s).'
 citation: 'Anderson v. Truitt, 158 Md. 193, 148 A. 223 (1930).'
 resource: 'https://www.courtlistener.com/opinion/3485410/anderson-v-truitt/'
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/maryland'

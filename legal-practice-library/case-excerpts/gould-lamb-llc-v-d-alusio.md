@@ -6,7 +6,7 @@ description: >-
   1 document(s).
 citation: 'Gould & Lamb, LLC v. D''Alusio, 949 So. 2d 1212 (Fla. 2d DCA 2007).'
 resource: 'https://www.courtlistener.com/opinion/1800559/gould-lamb-llc-v-dalusio/'
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/florida'

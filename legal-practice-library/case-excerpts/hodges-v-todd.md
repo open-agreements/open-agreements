@@ -4,7 +4,7 @@ title: Hodges v. Todd
 description: 'Hodges v. Todd, 698 S.W.2d 317 (Ky. App. 1985). — quoted in 2 document(s).'
 citation: 'Hodges v. Todd, 698 S.W.2d 317 (Ky. App. 1985).'
 resource: 'https://www.courtlistener.com/opinion/1781513/hodges-v-todd/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kentucky'

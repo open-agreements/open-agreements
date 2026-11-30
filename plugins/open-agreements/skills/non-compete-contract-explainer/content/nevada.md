@@ -2,13 +2,13 @@
 jurisdiction: "Nevada"
 slug: nevada
 countryCode: US
-content_packaged_at: "2026-11-24"
+content_packaged_at: "2026-11-30"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/nevada
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/nevada · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/nevada · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/nevada.
 
 # Non-Competes in Nevada[^about]
 
@@ -172,7 +175,7 @@ That supports an inference that a reasonable, clearly drafted contractual extens
 
 ## Can a Nevada non-compete be assigned in a sale of the business or a merger? {#assignment-sale-merger}
 
-**Short answer.** It depends on the transaction. In an asset sale, *Traffic Control Services* treats employee non-competes as personal and unassignable absent the employee's express consent, obtained through arm's-length negotiation and supported by separate consideration [^q10-traffic-control-consent]; in a statutory merger, *HD Supply* says the nonassignability rule does not apply [^q10-hd-supply-merger].
+**Short answer.** Nevada employee non-competes require separately supported employee consent for assignment in an asset sale, while statutory mergers fall outside that nonassignability rule. In an asset sale, *Traffic Control Services* treats employee non-competes as personal and unassignable absent the employee's express consent, obtained through arm's-length negotiation and supported by separate consideration [^q10-traffic-control-consent]; in a statutory merger, *HD Supply* says the nonassignability rule does not apply [^q10-hd-supply-merger].
 
 The asset-sale rule is strict. *Traffic Control Services* held that employee non-competes are personal in nature, so an asset buyer cannot enforce them without the employee's express consent, obtained through arm's-length negotiation and supported by separate consideration.
 
@@ -182,7 +185,7 @@ The court later clarified in *HD Supply* that a statutory merger is different. T
 
 "Traffic Control's rule of nonassignability does not apply when a successor corporation acquires restrictive employment covenants as the result of a merger."[^q10-hd-supply-merger]
 
-Nevada also has a separate sale-of-business antitrust carve-out. Restrictive covenants that are part of a contract for the sale of a business are outside Chapter 598A when they bar the seller from competing within a reasonable market area for a reasonable period of time [^q10-nrs-598a-sale-business].
+Nevada also has a separate sale-of-business antitrust carve-out. Restrictive covenants that are part of a contract for the sale of a business are outside Chapter 598A when they bar the seller from competing within a reasonable market area for a reasonable period of time [^q10-nrs-598a-sale-business][^nrs-598a-040-applicability].
 
 "Restrictive covenants: (a) Which are part of a contract of sale for a business and which bar the seller of the business from competing with the purchaser of the business sold within a reasonable market area for a reasonable period of time; or (b) Which are part of a commercial shopping center lease and which bar the parties from permitting or engaging in the furnishing of certain services or the sale of certain commodities within the commercial shopping center where such leased premises are located."[^q10-nrs-598a-sale-business]
 
@@ -282,6 +285,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q10-hd-supply-merger]: **HD Supply Facilities Maint., Ltd. v. Bymoen** — "Traffic Control's rule of nonassignability does not apply when a successor corporation acquires restrictive employment covenants as the result of a merger." *HD Supply Facilities Maint., Ltd. v. Bymoen, 125 Nev. 200, 210 P.3d 183 (2009).* <https://www.courtlistener.com/opinion/2575254/hd-supply-facilities-maintenance-ltd-v-bymoen/#:~:text=Traffic%20Control's%20rule%20of%20nonassignability,the%20result%20of%20a%20merger.>
 
 [^q10-nrs-598a-sale-business]: **NRS 598A.040** — "Restrictive covenants: (a) Which are part of a contract of sale for a business and which bar the seller of the business from competing with the purchaser of the business sold within a reasonable market area for a reasonable period of time; or (b) Which are part of a commercial shopping center lease and which bar the parties from permitting or engaging in the furnishing of certain services or the sale of certain commodities within the commercial shopping center where such leased premises are located." *NRS 598A.040(5).* <https://www.leg.state.nv.us/nrs/NRS-598A.html>
+
+[^nrs-598a-040-applicability]: **NRS 598A.040** — "The provisions of this chapter do not apply to: 1. Any labor, agricultural or horticultural organizations organized for the purpose of self-help and not for profit to itself nor to individual members thereof, while lawfully carrying out its legitimate objects. 2. Bona fide religious and charitable activities of any nonprofit corporation, trust or organization established exclusively for religious or charitable purposes. 3. Conduct which is expressly authorized, regulated or approved by: (a) A statute of this State or of the United States; (b) An ordinance of any city or county of this State, except for ordinances relating to video service providers; or (c) An administrative agency of this State or of the United States or of a city or county of this State, having jurisdiction of the subject matter. 4. Conduct or agreements relating to rates, fares, classifications, divisions, allowances or charges, including charges between carriers and compensation paid or received for the use of facilities and equipment, that are authorized, regulated or approved by the Nevada Transportation Authority pursuant to chapter 706 of NRS. 5. Restrictive covenants: (a) Which are part of a contract of sale for a business and which bar the seller of the business from competing with the purchaser of the business sold within a reasonable market area for a reasonable period of time;" *NRS 598A.040(5)(a).* <https://www.leg.state.nv.us/nrs/NRS-598A.html>
 
 [^q11-nrs-613-195-healthcare]: **NRS 613.195** — "A noncompetition covenant is void and unenforceable unless the noncompetition covenant: (a) Is supported by valuable consideration; (b) Does not impose any restraint that is greater than is required for the protection of the employer for whose benefit the restraint is imposed; (c) Does not impose any undue hardship on the employee; and (d) Imposes restrictions that are appropriate in relation to the valuable consideration supporting the noncompetition covenant." *NRS 613.195(1).* <https://www.leg.state.nv.us/nrs/NRS-613.html>
 

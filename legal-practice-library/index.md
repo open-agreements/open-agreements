@@ -31,6 +31,7 @@ Published by [openagreements.org](https://openagreements.org). Licensed CC BY 4.
 * [Deed Execution](deed-execution/)
 * [Directors And Officers Insurance](directors-and-officers-insurance/)
 * [Employment Offer Letter](employment-offer-letter/)
+* [Endorsements And Testimonials](endorsements-and-testimonials/)
 * [Event Liability Insurance](event-liability-insurance/)
 * [Expense Reimbursement](expense-reimbursement/)
 * [Founder Separation](founder-separation/)

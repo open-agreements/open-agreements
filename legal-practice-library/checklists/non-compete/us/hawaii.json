@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Hawaii",
       "coverage": "Hawaii (US)",
-      "lastReviewed": "2026-06-12",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -1051,7 +1051,7 @@
         "sectionId": "remedies",
         "itemNumber": "13.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/hawaii#require-injunctive-relief-availability",
-        "requirementGuidance": "Look for the acknowledgement that breach may cause irreparable harm and that an injunction is appropriate relief. Note what Hawaii adds underneath: chapter 480 itself authorizes injunction proceedings for a person injured by conduct the chapter forbids, with fees and costs awarded on a plaintiff's decree — statutory machinery that runs in both directions in a covenant dispute.",
+        "requirementGuidance": "Look for the acknowledgement that breach may cause irreparable harm and that an injunction is appropriate relief. Note what Hawaii adds underneath: chapter 480 itself authorizes injunction proceedings for a person injured by conduct the chapter forbids, with fees and costs awarded on a plaintiff's decree — statutory machinery that runs in both directions in a covenant dispute. An employer that seeks an injunction on a covenant and loses also pays the prevailing employee's reasonable attorneys' fees and costs under HRS 607-14.9.",
         "variants": [],
         "sources": [
           {
@@ -1064,6 +1064,17 @@
             "proposition": "HRS 480-13 supports private damages, treble or statutory-minimum recovery, injunctive proceedings, and fee-and-cost awards for a prevailing plaintiff injured by conduct forbidden by chapter 480.",
             "verbatimQuote": "Except as provided in subsections (b) and (c), any person who is injured in the person's business or property by reason of anything forbidden or declared unlawful by this chapter: (1) May sue for damages sustained by the person, and, if the judgment is for the plaintiff, the plaintiff shall be awarded a sum not less than $1,000 or threefold damages by the plaintiff sustained, whichever sum is the greater, and reasonable attorney's fees together with the costs of suit; provided that indirect purchasers injured by an illegal overcharge shall recover only compensatory damages, and reasonable attorney's fees together with the costs of suit in actions not brought under section 480-14(c); and (2) May bring proceedings to enjoin the unlawful practices, and if the decree is for the plaintiff, the plaintiff shall be awarded reasonable attorney's fees together with the costs of suit.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/hawaii#src-hi-480-13-remedies"
+          },
+          {
+            "sourceId": "hi-607-14-9-employee-fees",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "HRS 607-14.9",
+            "citation": "Haw. Rev. Stat. 607-14.9.",
+            "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0607/HRS_0607-0014_0009.htm",
+            "proposition": "HRS 607-14.9 awards reasonable attorneys' fees and costs to an employee or former employee who prevails in a civil action over the interpretation or enforcement of an agreement restricting the employee from competing or from working for a competitor.",
+            "verbatimQuote": "In a civil action which involves the interpretation or enforcement of an agreement or alleged agreement which purportedly restricts an employee from competing with an employer, or former employer, or working for a competitor of an employer or former employer, any employee or former employee who prevails shall be awarded reasonable attorneys' fees and costs.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/hawaii#src-hi-607-14-9-employee-fees"
           }
         ]
       },
@@ -1076,9 +1087,20 @@
         "sectionId": "remedies",
         "itemNumber": "13.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/hawaii#weigh-statutory-fee-and-treble-exposure-under-chapter-480",
-        "requirementGuidance": "Contractual fee-shifting remains a commercial choice, and the American Rule applies if the agreement is silent. But weigh the clause against the statutory backdrop the parties cannot draft around: a person injured in business or property by anything the chapter forbids recovers the greater of $1,000 or threefold damages plus reasonable attorney fees and costs on a plaintiff's judgment, and fees on an injunction decree. Because the covenants in this agreement are themselves analyzed as restraints of trade, a covenant that fails the framework is not just unenforceable — it is potential fee-bearing, treble-damages exposure for the party pressing it.",
+        "requirementGuidance": "Contractual fee-shifting is only partly a commercial choice. Under HRS 607-14.9, an employee or former employee who prevails in any action interpreting or enforcing a non-compete is awarded reasonable attorneys' fees and costs, so a one-way employer fee clause will not protect the employer on a losing covenant claim. The clause also sits against a statutory backdrop the parties cannot draft around: a person injured in business or property by anything the chapter forbids recovers the greater of $1,000 or threefold damages plus reasonable attorney fees and costs on a plaintiff's judgment, and fees on an injunction decree. Because the covenants in this agreement are themselves analyzed as restraints of trade, a covenant that fails the framework is not just unenforceable — it is potential fee-bearing, treble-damages exposure for the party pressing it.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "hi-607-14-9-employee-fees",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "HRS 607-14.9",
+            "citation": "Haw. Rev. Stat. 607-14.9.",
+            "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0607/HRS_0607-0014_0009.htm",
+            "proposition": "HRS 607-14.9 awards reasonable attorneys' fees and costs to an employee or former employee who prevails in a civil action over the interpretation or enforcement of an agreement restricting the employee from competing or from working for a competitor.",
+            "verbatimQuote": "In a civil action which involves the interpretation or enforcement of an agreement or alleged agreement which purportedly restricts an employee from competing with an employer, or former employer, or working for a competitor of an employer or former employer, any employee or former employee who prevails shall be awarded reasonable attorneys' fees and costs.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/hawaii#src-hi-607-14-9-employee-fees"
+          },
           {
             "sourceId": "hi-480-13-remedies",
             "authorityType": "primary-law",

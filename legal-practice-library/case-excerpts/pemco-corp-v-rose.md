@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Pemco Corp. v. Rose, 163 W. Va. 420, 257 S.E.2d 885 (1979).'
 resource: 'https://www.courtlistener.com/opinion/8217515/pemco-corp-v-rose/'
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/west-virginia'

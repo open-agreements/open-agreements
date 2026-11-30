@@ -7,7 +7,7 @@ description: >-
 citation: 'Barrentine v. Arkansas-Best Freight System, Inc., 450 U.S. 728, 740 (1981).'
 resource: >-
   https://www.courtlistener.com/opinion/110441/barrentine-v-arkansas-best-freight-system-inc/
-timestamp: '2026-09-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

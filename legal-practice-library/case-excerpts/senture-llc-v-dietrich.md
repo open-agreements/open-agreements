@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Senture, LLC v. Dietrich, 575 F. Supp. 2d 724 (E.D. Va. 2008).'
 resource: 'https://www.courtlistener.com/opinion/2465686/senture-llc-v-dietrich/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kentucky'

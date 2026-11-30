@@ -6,7 +6,7 @@ description: >-
   quoted in 1 document(s).
 citation: 'DePuy Orthopaedics, Inc. v. Waxman, 95 So. 3d 928 (Fla. 1st DCA 2012).'
 resource: 'https://www.courtlistener.com/opinion/5061403/depuy-orthopaedics-inc-v-waxman/'
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/florida'

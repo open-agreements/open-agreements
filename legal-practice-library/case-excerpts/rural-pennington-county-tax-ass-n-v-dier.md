@@ -7,7 +7,7 @@ description: >-
 citation: 'Rural Pennington County Tax Ass''n v. Dier, 515 N.W.2d 841 (S.D. 1994).'
 resource: >-
   https://www.courtlistener.com/opinion/2135639/rural-pennington-county-tax-assn-v-dier/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

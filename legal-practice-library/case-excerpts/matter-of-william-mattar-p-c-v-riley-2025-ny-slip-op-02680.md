@@ -7,7 +7,7 @@ description: >-
 citation: 'Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680.'
 resource: >-
   https://www.courtlistener.com/opinion/10579969/matter-of-william-mattar-pc-v-riley
-timestamp: '2026-10-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

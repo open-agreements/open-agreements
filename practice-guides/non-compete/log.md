@@ -1,5 +1,8 @@
 # Non Compete Update Log
 
+## 2026-11-28
+* **Update**: content(non-compete/au): federal ban is a $190,100 exposure draft in NT, Tas, Vic, WA, SA and the national guide (382f790)
+
 ## 2026-10-03
 * **Update**: content: cut the uncited common-law release sentence; trim Singapore's employer-breach caution (#2993) (ec62df0)
 

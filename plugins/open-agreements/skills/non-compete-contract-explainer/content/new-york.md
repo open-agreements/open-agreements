@@ -2,7 +2,7 @@
 jurisdiction: "New York"
 slug: new-york
 countryCode: US
-content_packaged_at: "2026-11-24"
+content_packaged_at: "2026-11-30"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-york · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-york · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in New York[^about]
 
@@ -117,6 +117,8 @@ Customer non-solicitation fares differently when it sweeps too broadly. In *Brow
 ## How are sale-of-business and goodwill non-competes treated in New York? {#sale-of-business}
 
 **Short answer.** New York enforces an express non-compete given on the sale of a business if it is reasonable in time, scope and extent, and when someone sells a business and its goodwill, New York also implies a covenant barring the seller from improperly soliciting the former customers — a duty the Court of Appeals describes as permanent and narrower than an express non-compete [^reed-roberts-sale-reasonable][^bessemer-implied-covenant][^mohawk-permanent-duty][^mohawk-narrower-duty].
+
+A covenant an employee gives an employer does not get that treatment: Reed, Roberts applies a stricter standard of reasonableness to it [^reed-roberts-employee-stricter].
 
 In *Bessemer Trust v. Branin*, the Court of Appeals confirmed that the implied covenant bars a seller of goodwill from improperly soliciting former clients [^bessemer-implied-covenant]. The seller may still accept business that comes without active solicitation, but remains under a permanent duty not to solicit [^mohawk-permanent-duty]. That implied duty is narrower than an express covenant because it restricts solicitation rather than competition generally [^mohawk-narrower-duty].
 
@@ -261,6 +263,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^mohawk-permanent-duty]: **Mohawk Maintenance Co. v. Kessler** — "Although defendants may accept the patronage of those customers who were actively dealing with Mohawk on the date of the sale if such customers choose to leave Mohawk without prompting from defendants, the defendants remain under a positive and permanent duty to refrain from interfering with the rights acquired by plaintiff as a result of its acquisition of Mohawk’s ‘good will’." *Mohawk Maintenance Co. v. Kessler, 52 N.Y.2d 276 (1981).* <https://www.courtlistener.com/opinion/5684701/mohawk-maintenance-co-v-kessler/#:~:text=Although%20defendants%20may%20accept%20the,acquisition%20of%20Mohawk%E2%80%99s%20%E2%80%9Cgood%20will%E2%80%9D.>
 
 [^mohawk-narrower-duty]: **Mohawk Maintenance Co. v. Kessler** — "As such, the ‘implied covenant’ imposes a much narrower duty than do express covenants purporting to restrict the seller’s right to compete in a particular geographical area or field of endeavor." *Mohawk Maintenance Co. v. Kessler, 52 N.Y.2d 276 (1981).* <https://www.courtlistener.com/opinion/5684701/mohawk-maintenance-co-v-kessler/#:~:text=As%20such%2C%20the%20%E2%80%9Cimplied%20covenant%E2%80%9D,area%20or%20field%20of%20endeavor.>
+
+[^reed-roberts-employee-stricter]: **Reed, Roberts Associates, Inc. v. Strauman** — "Yet the formulation of reasonableness may vary with the context and type of restriction imposed. For example, where a business is sold, anticompetition covenants will be enforceable, if reasonable in time, scope and extent. These covenants are designed to protect the goodwill integral to the business from usurpation by the former owner while at the same time allowing an owner to profit from the goodwill which he may have spent years creating. (See, e.g., Purchasing Assoc. v Weitz, 13 NY2d 267, 271 , and authorities cited there; see, also, Mandel, Preparation of Commercial Agreements [1970 ed], pp 52-54.) However, where an anticompetition covenant given by an employee to his employer is involved a|stricter standard of reasonableness will be appliedTj" *Reed, Roberts Assocs. v. Strauman, 40 N.Y.2d 303, 307 (1976).* <https://www.courtlistener.com/opinion/5682269/reed-roberts-associates-inc-v-strauman/#:~:text=Yet%20the%20formulation%20of%20reasonableness,of%20reasonableness%20will%20be%20appliedTj>
 
 [^s4641a-sale-of-business]: **N.Y. Senate Bill 2025-S4641A (pending)** — "NOTWITHSTANDING ANY OTHER PROVISION OF THIS SECTION TO THE CONTRARY, NOTHING IN THIS SECTION SHALL PROHIBIT THE INCLUSION AND ENFORCEMENT OF NON-COMPETE AGREEMENTS OR OTHER SIMILAR COVENANTS IN THE SALE OF THE GOODWILL OF A BUSINESS OR THE SALE OR DISPOSITION OF A MAJORITY OF AN OWNERSHIP INTEREST IN A BUSINESS BY A PARTNER OF A PARTNERSHIP, A MEMBER OF A LIMITED LIABILITY COMPANY, OR AN ENTITY FOR: (A) ANY SUCH PARTNER OF A PARTNERSHIP OR MEMBER OF A LIMITED LIABILITY COMPANY OWNING AT LEAST A FIFTEEN PERCENT INTEREST IN SUCH PARTNERSHIP OR LIMITED LIABILITY COMPANY; OR (B) ANY SUCH PERSON OR ENTITY OWNING FIFTEEN PERCENT OR MORE OWNERSHIP INTEREST IN A BUSINESS. 7. ANY NON-COMPETE AGREEMENT THAT IS PERMISSIBLE OR ENFORCEABLE UNDER THIS SECTION SHALL: (A) MEET ALL REQUIREMENTS FOR DETERMINING ENFORCEABILITY UNDER THE COMMON LAW OF NEW YORK, INCLUDING BUT NOT LIMITED TO: (I) IT IS REASONABLE IN TIME, GEOGRAPHY, AND SCOPE; (II) IT DOES NOT IMPOSE AN UNDUE HARDSHIP ON THE EMPLOYEE; (III) IT DOES NOT HARM THE PUBLIC; (IV) IT IS NECESSARY TO PROTECT THE EMPLOYER'S LEGITIMATE BUSINESS INTERESTS; AND (V) ITS RESTRICTIONS ARE NO GREATER THAN NECESSARY TO PROTECT THE LEGITIMATE BUSINESS INTERESTS OF THE EMPLOYER. A NON-COMPETE AGREEMENT THAT IS REASONABLE IN TIME PURSUANT TO SUBPARAGRAPH (I) OF THIS PARAGRAPH SHALL NOT CONTAIN A TERM OF RESTRICTION GREATER THAN ONE YEAR; AND (B) PROVIDE FOR THE PAYMENT OF SALARY DURING THE PERIOD OF ENFORCEMENT OF THE NON-COMPETE AGREEMENT." *N.Y. S.B. S4641A, § 191-d(6)-(7) (2025-2026 Reg. Sess.) (pending).* <https://www.nysenate.gov/legislation/bills/2025/S4641/amendment/A>
 

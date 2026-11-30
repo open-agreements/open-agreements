@@ -4,7 +4,7 @@ title: Sidco Paper Co. v. Aaron
 description: 'Sidco Paper Co. v. Aaron, 351 A.2d 250 (Pa. 1976). — quoted in 2 document(s).'
 citation: 'Sidco Paper Co. v. Aaron, 351 A.2d 250 (Pa. 1976).'
 resource: 'https://www.courtlistener.com/opinion/1437137/sidco-paper-company-v-aaron/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'

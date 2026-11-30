@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Ixchel Pharma, LLC v. Biogen, Inc., 9 Cal. 5th 1130 (2020).'
 resource: 'https://www.courtlistener.com/opinion/4772471/ixchel-pharma-llc-v-biogen-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

@@ -9,7 +9,7 @@ description: >-
   common gaps to fix before going to market with the fix for each, and the
   public-record searches a seller can run before a buyer does.
 resource: 'https://openagreements.org/practice-guides/sell-side-transaction-readiness/us'
-timestamp: '2026-11-14'
+timestamp: '2026-11-28'
 tags:
   - sell-side-transaction-readiness
 ---
@@ -218,7 +218,7 @@ Some of these searches are open to anyone on a public website, and some sit behi
 | UCC liens | Under the UCC as Delaware enacts it, the law of the state where the debtor is located generally governs perfection, [^ss-ucc-9-301-1] and a corporation, LLC or other registered organization formed under state law is located in its state of formation. [^ss-ucc-9-307e] The central search is therefore through that state's UCC filing office or statewide index; in Delaware it is the Secretary of State. [^ss-ucc-9-501a] A sole proprietor is located at the owner's principal residence, and another organization at its place of business or, with several, its chief executive office. [^ss-ucc-9-307b] Under the same statute, fixture filings and filings on timber or as-extracted collateral go in the real-property records instead, so premises with fixtures also need a search of the local real-property records. [^ss-ucc-9-501a] | Each unlapsed financing statement on file in the office searched that names the company as debtor, with its filing date and contents. [^ss-ucc-9-523c] | The report covers filings that designate the debtor searched, so prior and assumed names need separate searches. Lapsed filings appear only if the request asks for them. [^ss-ucc-9-523c] |
 | Trademarks | USPTO trademark search | Federal applications and registrations for the company's names and brands, and who owns them of record | Federal filings only; common-law marks of others do not appear. [^ss-uspto-trademark-limit] |
 | Patents and IP assignments | USPTO patent and assignment records | Patents and applications naming the company or its founders, and recorded assignments | Recording an assignment is ministerial; it does not establish that the assignment is valid. [^ss-uspto-assignment-limit] |
-| Copyrights | U.S. Copyright Office public catalog | Registrations for software, content and other works by title, author or claimant | The online catalog covers 1978 to the present. [^ss-copyright-limit] |
+| Copyrights | U.S. Copyright Office Copyright Public Records System | Registrations for software, content and other works by title, author or claimant | The online system covers 1898 to 1945 and 1978 to the present; records from 1870 to 1977 are in a separate virtual card catalog. [^ss-copyright-limit] |
 | Federal court cases | PACER, by court or through the PACER Case Locator's nationwide index | Federal cases naming the company or its owners as a party. [^ss-pacer-federal-records] [^ss-pacer-case-locator] | Federal courts only. Access costs $0.10 a page, [^ss-pacer-fees] and fees are waived for a quarter with $30 or less in charges. [^ss-pacer-fee-waiver] |
 | State court cases | The court system of each state and county where the company operates | Contract, collection, employment and injury suits, judgments and liens | Coverage and online access vary by state and county; some need an in-person or clerk search. |
 
@@ -306,7 +306,7 @@ For each material item, the log records the exact target searched, source and UR
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-14. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for United States coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Preparing a Small Business for Sale in the United States: Data Room Index and Pre-Sale Fixes*, OpenAgreements (last updated November 14, 2026), https://openagreements.org/practice-guides/sell-side-transaction-readiness/us.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for United States coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Preparing a Small Business for Sale in the United States: Data Room Index and Pre-Sale Fixes*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/sell-side-transaction-readiness/us.
 
 [^ss-orrick-follow-request-list]: **Orrick — Tech Exit Series: Preparing a Data Room** — "If a prospective buyer has provided a list of questions, consider structuring your files and folders to follow the structure of these questions." *Orrick, Tech Exit Series — Preparing a Data Room (Aug. 14, 2024).* <https://www.orrick.com/en/Insights/2024/08/Tech-Exit-Series-Preparing-a-Data-Room>
 
@@ -368,7 +368,7 @@ For each material item, the log records the exact target searched, source and UR
 
 [^ss-uspto-assignment-limit]: **USPTO Manual of Patent Examining Procedure § 301** — "It should be noted that recording of the assignment is merely a ministerial act; it is not an Office determination of the validity of the assignment document or the effect of the assignment document on the ownership of the patent property." *USPTO, Manual of Patent Examining Procedure § 301 (Apr. 2026).* <https://www.uspto.gov/web/offices/pac/mpep/s301.html>
 
-[^ss-copyright-limit]: **U.S. Copyright Office Circular 22 — How to Investigate the Copyright Status of a Work** — "The online catalog contains entries from 1978 to the present." *U.S. Copyright Office, Circular 22, How to Investigate the Copyright Status of a Work (rev. May 2026).* <https://www.copyright.gov/circs/circ22.pdf>
+[^ss-copyright-limit]: **U.S. Copyright Office, Copyright Public Records Portal** — "Search our online copyright records by choosing from an option below. Please note the timeframe area of search for each database. - Copyright Public Records System (1898-1945 and 1978-Present) - Virtual Card Catalog (1870-1977) - The Catalog of Copyright Entries (1891-1978) - Copyright Historical Records Books (Preview) - Early Copyright Records Collection (1790-1870) Help Searching and Retrieving Records Get help from the Copyright Office to find the records you need." *U.S. Copyright Office, Copyright Public Records Portal (accessed Nov. 28, 2026).* <https://www.copyright.gov/public-records/>
 
 [^ss-uspto-public-database]: **U.S. Patent and Trademark Office — Why register your trademark?** — "This provides public notice to anyone searching for similar trademarks." *U.S. Patent and Trademark Office, Why register your trademark? (published Mar. 31, 2021).* <https://www.uspto.gov/trademarks/basics/why-register-your-trademark>
 

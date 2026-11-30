@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Texas",
       "coverage": "Texas (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -875,9 +875,20 @@
         "sectionId": "physician-specific-notices-and-carve-outs",
         "itemNumber": "9.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/texas#address-physician-specific-rights",
-        "requirementGuidance": "The dedicated clause earns its place in Texas: a physician covenant carries statutory conditions including patient-list access, medical-record access, continuity-of-care protection, and a buyout capped at the physician's total annual salary and wages, and since September 1, 2025 dentists, nurses, and physician assistants have their own buyout-and-limits regime under section 15.501. The clause should either implement those conditions or state plainly that the agreement is not to be used for covered practitioners — the detailed gates sit at the end of this checklist.",
+        "requirementGuidance": "The dedicated clause earns its place in Texas: a physician covenant carries statutory conditions including patient-list access, medical-record access, continuity-of-care protection, and a buyout option, capped at the physician's total annual salary and wages for a covenant entered into or renewed on or after September 1, 2025; covenants entered into or renewed from that date with dentists, nurses, and physician assistants have their own buyout-and-limits regime under section 15.501. The clause should either implement those conditions or state plainly that the agreement is not to be used for covered practitioners — the detailed gates sit at the end of this checklist.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "tx-1550b-conditions-physician",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Tex. Bus. & Com. Code § 15.50",
+            "citation": "Tex. Bus. & Com. Code § 15.50(b)(1)–(3).",
+            "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm",
+            "proposition": "Tex. Bus. & Com. Code § 15.50(b)(1)–(3) supports that a physician covenant must preserve access to the physician's patient list and medical records, provide a buyout, and allow continuing care for a patient during an acute illness.",
+            "verbatimQuote": "(b) A covenant not to compete relating to the practice of medicine is enforceable against a person licensed as a physician by the Texas Medical Board if such covenant complies with the following requirements: (1) the covenant must: (A) not deny the physician access to a list of the physician's patients whom the physician had seen or treated within one year of termination of the contract or employment; (B) provide access to medical records of the physician's patients upon authorization of the patient and any copies of medical records for a reasonable fee as established by the Texas Medical Board under Section 159.008 , Occupations Code; and (C) provide that any access to a list of patients or to patients' medical records after termination of the contract or employment shall not require such list or records to be provided in a format different than that by which such records are maintained except by mutual consent of the parties to the contract; (2) the covenant must provide for a buyout of the covenant by the physician in an amount that is not greater than the physician's total annual salary and wages at the time of termination of the contract or employment; (3) the covenant must provide that the physician will not be prohibited from providing continuing care and treatment to a specific patient or patients during the course of an acute illness even after the contract or employment has been terminated;",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-1550b-conditions-physician"
+          },
           {
             "sourceId": "tx-1550b-buyout-physician",
             "authorityType": "primary-law",
@@ -899,6 +910,18 @@
             "proposition": "Tex. Bus. & Com. Code § 15.501, added by SB 1318 (2025), supports that a non-compete is unenforceable against a dentist, nurse, or physician assistant unless it provides a salary-capped buyout, expires within one year, is limited to a five-mile radius, and is clearly and conspicuously stated in writing.",
             "verbatimQuote": "A covenant not to compete relating to the practice of dentistry or nursing, or practice as a physician assistant, as applicable, is not enforceable against a health care practitioner unless the covenant: (1) provides for a buyout of the covenant by the health care practitioner in an amount that is not greater than the practitioner's total annual salary and wages at the time of termination of the practitioner's contract or employment; (2) expires not later than the one-year anniversary of the date the contract or employment has been terminated; (3) limits the geographical area subject to the covenant to no more than a five-mile radius from the location at which the health care practitioner primarily practiced before the contract or employment terminated; and (4) has terms and conditions that are clearly and conspicuously stated in writing.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-15501-hcp-physician"
+          },
+          {
+            "sourceId": "tx-sb1318-sec4-physician",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Tex. S.B. 1318, 89th Leg., R.S. (2025)",
+            "citation": "Tex. S.B. 1318, 89th Leg., R.S., §§ 4–5 (2025) (eff. Sept. 1, 2025).",
+            "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.htm",
+            "proposition": "SB 1318 § 4 applies the 2025 physician and health-care-practitioner changes only to a covenant entered into or renewed on or after the Act's September 1, 2025 effective date; an earlier covenant stays under the law in effect when it was entered into or renewed.",
+            "verbatimQuote": "The changes in law made by this Act apply only to a covenant not to compete entered into or renewed on or after the effective date of this Act. A covenant not to compete entered into or renewed before the effective date of this Act is governed by the law in effect on the date the covenant was entered into or renewed, and the former law is continued in effect for that purpose. SECTION 5. This Act takes effect September 1, 2025.",
+            "date": "2025-09-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-sb1318-sec4-physician"
           }
         ]
       },
@@ -1266,9 +1289,21 @@
         "sectionId": "texas-statutory-gates",
         "itemNumber": "19.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/texas#provide-physician-covenant-buyout-and-statutory-limits",
-        "requirementGuidance": "A covenant touching the practice of medicine must satisfy the section 15.50(b) conditions: a buyout option priced no higher than the physician's total annual salary and wages at termination, expiry within one year, a territory of at most a five-mile radius around the primary practice location, and terms stated clearly and conspicuously in writing — ceilings, not safe harbors. A general-purpose form rarely carries the physician-specific conditions, so reusing one for a physician fails the package even when its limits look modest. Check the carve-outs before applying the regime: a physician's ownership interest in a licensed hospital or ambulatory surgical center sits outside it, as does managing or directing medical services in a purely administrative capacity.",
+        "requirementGuidance": "A covenant touching the practice of medicine must satisfy the section 15.50(b) conditions: a buyout option priced no higher than the physician's total annual salary and wages at termination, expiry within one year, a territory of at most a five-mile radius around the primary practice location, and terms stated clearly and conspicuously in writing — ceilings, not safe harbors. The salary cap, one-year, five-mile, and conspicuousness conditions apply to covenants entered into or renewed on or after September 1, 2025; an older covenant that has not been renewed is measured under the prior statute, so the signing and renewal dates determine which conditions apply. A general-purpose form rarely carries the physician-specific conditions, so reusing one for a physician fails the package even when its limits look modest. Check the carve-outs before applying the regime: a physician's ownership interest in a licensed hospital or ambulatory surgical center sits outside it, as does managing or directing medical services in a purely administrative capacity.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "tx-sb1318-sec4-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Tex. S.B. 1318, 89th Leg., R.S. (2025)",
+            "citation": "Tex. S.B. 1318, 89th Leg., R.S., §§ 4–5 (2025) (eff. Sept. 1, 2025).",
+            "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.htm",
+            "proposition": "SB 1318 § 4 applies the 2025 physician and health-care-practitioner changes only to a covenant entered into or renewed on or after the Act's September 1, 2025 effective date; an earlier covenant stays under the law in effect when it was entered into or renewed.",
+            "verbatimQuote": "The changes in law made by this Act apply only to a covenant not to compete entered into or renewed on or after the effective date of this Act. A covenant not to compete entered into or renewed before the effective date of this Act is governed by the law in effect on the date the covenant was entered into or renewed, and the former law is continued in effect for that purpose. SECTION 5. This Act takes effect September 1, 2025.",
+            "date": "2025-09-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-sb1318-sec4-gate"
+          },
           {
             "sourceId": "tx-1550b2-buyout-gate",
             "authorityType": "primary-law",
@@ -1324,7 +1359,7 @@
         "sectionId": "texas-statutory-gates",
         "itemNumber": "19.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/texas#void-physician-covenant-on-discharge-without-good-cause",
-        "requirementGuidance": "For agreements on or after September 1, 2025, the covenant must not be written or enforced as if it survives every termination: a physician involuntarily discharged without good cause walks free of it by statute, and good cause means a reasonable basis tied to the physician's conduct, job performance, or employment record. Flag any physician covenant that purports to apply regardless of the reason for separation — the no-fault termination is exactly the case it gets wrong.",
+        "requirementGuidance": "For covenants entered into or renewed on or after September 1, 2025, the covenant must not be written or enforced as if it survives every termination: a physician involuntarily discharged without good cause walks free of it by statute, and good cause means a reasonable basis tied to the physician's conduct, job performance, or employment record. Flag any physician covenant that purports to apply regardless of the reason for separation — the no-fault termination is exactly the case it gets wrong.",
         "variants": [],
         "sources": [
           {
@@ -1337,6 +1372,18 @@
             "proposition": "Tex. Bus. & Com. Code § 15.50(d), as amended by SB 1318 (2025), supports that a physician non-compete is void and unenforceable if the physician is involuntarily discharged without good cause, and defines good cause as a reasonable basis for discharge directly related to the physician's conduct, job performance, or employment record.",
             "verbatimQuote": "a covenant not to compete relating to the practice of medicine is void and unenforceable against a person licensed as a physician by the Texas Medical Board if the physician is involuntarily discharged from contract or employment without good cause. For purposes of this subsection, \"good cause\" means a reasonable basis for discharge of a physician from contract or employment that is directly related to the physician's conduct, including the physician's conduct on the job or otherwise, job performance, and contract or employment record.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-1550d-goodcause-gate"
+          },
+          {
+            "sourceId": "tx-sb1318-sec4-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Tex. S.B. 1318, 89th Leg., R.S. (2025)",
+            "citation": "Tex. S.B. 1318, 89th Leg., R.S., §§ 4–5 (2025) (eff. Sept. 1, 2025).",
+            "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.htm",
+            "proposition": "SB 1318 § 4 applies the 2025 physician and health-care-practitioner changes only to a covenant entered into or renewed on or after the Act's September 1, 2025 effective date; an earlier covenant stays under the law in effect when it was entered into or renewed.",
+            "verbatimQuote": "The changes in law made by this Act apply only to a covenant not to compete entered into or renewed on or after the effective date of this Act. A covenant not to compete entered into or renewed before the effective date of this Act is governed by the law in effect on the date the covenant was entered into or renewed, and the former law is continued in effect for that purpose. SECTION 5. This Act takes effect September 1, 2025.",
+            "date": "2025-09-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-sb1318-sec4-gate"
           }
         ]
       },
@@ -1349,7 +1396,7 @@
         "sectionId": "texas-statutory-gates",
         "itemNumber": "19.5",
         "anchor": "https://openagreements.org/checklists/non-compete/us/texas#cap-health-care-practitioner-covenants-with-buyout-and-limits",
-        "requirementGuidance": "Since September 1, 2025, dentists, professional and vocational nurses, and physician assistants have their own statutory floor: the covenant is unenforceable unless it provides a salary-capped buyout, expires within one year, stays within a five-mile radius of where the practitioner primarily practiced, and states its terms clearly and conspicuously. The structure mirrors the physician rules, so a compliant physician form is the natural starting point — but the section is new, and terms like the primary practice location have little appellate gloss yet.",
+        "requirementGuidance": "For covenants entered into or renewed on or after September 1, 2025, dentists, professional and vocational nurses, and physician assistants have their own statutory floor: the covenant is unenforceable unless it provides a salary-capped buyout, expires within one year, stays within a five-mile radius of where the practitioner primarily practiced, and states its terms clearly and conspicuously. The structure mirrors the physician rules, so a compliant physician form is the natural starting point — but the section is new, and terms like the primary practice location have little appellate gloss yet.",
         "variants": [],
         "sources": [
           {
@@ -1373,6 +1420,18 @@
             "proposition": "Tex. Bus. & Com. Code § 15.501(a) supports that the covered health care practitioners are licensed dentists, persons licensed in professional or vocational nursing, and licensed physician assistants.",
             "verbatimQuote": "(1) a person licensed by the State Board of Dental Examiners to practice dentistry in this state; (2) a person licensed under Chapter 301 , Occupations Code, to engage in professional or vocational nursing; or (3) a physician assistant licensed under Chapter 204 , Occupations Code.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-15501a-class-gate"
+          },
+          {
+            "sourceId": "tx-sb1318-sec4-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Tex. S.B. 1318, 89th Leg., R.S. (2025)",
+            "citation": "Tex. S.B. 1318, 89th Leg., R.S., §§ 4–5 (2025) (eff. Sept. 1, 2025).",
+            "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.htm",
+            "proposition": "SB 1318 § 4 applies the 2025 physician and health-care-practitioner changes only to a covenant entered into or renewed on or after the Act's September 1, 2025 effective date; an earlier covenant stays under the law in effect when it was entered into or renewed.",
+            "verbatimQuote": "The changes in law made by this Act apply only to a covenant not to compete entered into or renewed on or after the effective date of this Act. A covenant not to compete entered into or renewed before the effective date of this Act is governed by the law in effect on the date the covenant was entered into or renewed, and the former law is continued in effect for that purpose. SECTION 5. This Act takes effect September 1, 2025.",
+            "date": "2025-09-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/texas#src-tx-sb1318-sec4-gate"
           }
         ]
       },

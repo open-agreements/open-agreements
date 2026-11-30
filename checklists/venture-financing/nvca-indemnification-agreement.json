@@ -942,7 +942,6 @@
         "sourceClauseRefs": [
           "nvca-ia-review-standard",
           "nvca-ia-favorable-decision",
-          "nvca-ia-enforcement-advance",
           "nvca-ia-enforcement-costs"
         ],
         "requirementLabel": "Review standard and enforcement funding",

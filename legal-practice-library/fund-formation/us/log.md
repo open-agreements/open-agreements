@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-11-28
+* **Update**: content(fund-formation): drop the K Alain disposition clause the card does not quote (157adee)
+* **Update**: content(fund-formation performance comp): add the Second Circuit's Soroban limited-partner decision (3c2e444)
+* **Update**: content: peer-review round 2 fixes (Soroban disposition card; shorter SBA answers) (be70ebe)
+* **Update**: content(fund-formation): refer to the withdrawn Fifth Circuit opinion without naming it (d8ac789)
+
 ## 2026-11-10
 * **Update**: Add practice guide on sharing fund performance compensation (3adf0da)
 * **Update**: Fund performance guide: add pullQuoteLocator overrides to 11 misland source cards (e635b1f)

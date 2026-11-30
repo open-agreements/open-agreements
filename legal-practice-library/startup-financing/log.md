@@ -1,5 +1,19 @@
 # Startup Financing Update Log
 
+## 2026-11-28
+* **Update**: content(nvca): peer-review round 1 — full § 3.3.9 acquihire scope, separate survival from termination, split MRL openers (323d516)
+* **Update**: content(nvca): peer-review round 3 and qa-only migration — drop the off-question licence footers (and their ratchet entries), split the SPA specialist opener, narrow the § 3.3.10 list to quoted items (35c98da)
+* **Update**: content(nvca): content-advisory fixes — name the November 2026 forms without raw docx links; cite the MRL board-materials opener (4aa82f7)
+* **Update**: content(nvca): re-baseline the management rights letter guide to NVCA's November 2026 letter (63d9fdf)
+* **Update**: content(nvca): re-baseline the indemnification agreement guide to NVCA's November 2026 model (6ce7afe)
+* **Update**: content(nvca-spa): drop a repeated opener in the purchase-economics answer (6f2a9ae)
+* **Update**: content(nvca): re-baseline the stock purchase agreement guide to NVCA's November 2026 SPA (82fd455)
+* **Update**: content(nvca): peer-review round 2 — quote notes 44 and 58 for the claims that cite them, optional knowledge qualifier, neutral checklist register (93416f8)
+* **Update**: content(nvca-coi): peer-review round 5 — state the § 3.3.9 acquihire test's in-connection-with and related-series elements (9c176f0)
+* **Update**: content(nvca): re-baseline the certificate of incorporation guide and checklist to NVCA's November 2026 charter (a0c8db1)
+* **Update**: content(nvca-mrl): peer-review round 7 — signal the withholding exceptions in the board-materials opener (a4cf8a2)
+* **Update**: content(nvca-coi): drop two leftover prose links to the October 2025 charter (content advisory) (ac57a7a)
+
 ## 2026-11-06
 * **Update**: content: record Steven Obiajulu's review of the 12 AI-draft pages (5190c83)
 * **Update**: copy(footer): drop the "research preview" label (a3c1988)

@@ -2,18 +2,17 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Alaska
 description: >-
-  Alaska has no employee-invention-assignment statute — the one legislative
-  attempt, 2022 Senate Bill 232, died in committee — so an assignment clause is
-  bounded only by ordinary contract law, the common-law default rules, and the
-  federal patent and copyright overlay, not a California-style own-time
-  carve-out or notice requirement. Absent a written assignment the inventor owns
-  unless hired to invent, no Alaska decision found in our review addresses
-  employee-invention ownership, and a post-employment holdover clause is
-  unsettled — the likeliest analogy is Alaska's restrictive-covenant line, where
-  courts reform overbroad restraints drafted in good faith but refuse to save
-  willful overreach.
+  Alaska has no employee-invention-assignment statute — the carve-out proposed
+  in 2022 Senate Bill 232 is not law — so an assignment clause is bounded only
+  by ordinary contract law, the common-law default rules, and the federal patent
+  and copyright overlay, not a California-style own-time carve-out or notice
+  requirement. Absent a written assignment the inventor owns unless hired to
+  invent, no Alaska decision found in our review addresses employee-invention
+  ownership, and a post-employment holdover clause is unsettled — the likeliest
+  analogy is Alaska's restrictive-covenant line, where courts reform overbroad
+  restraints drafted in good faith but refuse to save willful overreach.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/alaska'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 tags:
   - invention-assignment
   - Alaska
@@ -21,19 +20,19 @@ tags:
 
 # Employee Invention Assignment in Alaska[^about]
 
-Alaska has no employee-invention-assignment statute — the one legislative attempt, 2022 Senate Bill 232, died in committee — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, no Alaska decision found in our review addresses employee-invention ownership, and a post-employment holdover clause is unsettled — the likeliest analogy is Alaska's restrictive-covenant line, where courts reform overbroad restraints drafted in good faith but refuse to save willful overreach.
+Alaska has no employee-invention-assignment statute — the carve-out proposed in 2022 Senate Bill 232 is not law — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, no Alaska decision found in our review addresses employee-invention ownership, and a post-employment holdover clause is unsettled — the likeliest analogy is Alaska's restrictive-covenant line, where courts reform overbroad restraints drafted in good faith but refuse to save willful overreach.
 
 ## Can an Alaska employer require assignment of every invention? {#statutory-carve-out}
 
-**Short answer.** In our review of Alaska's statutes we found no statute limiting which of an employee's inventions an employer may require the employee to assign. Alaska has no employee-invention-assignment statute voiding an assignment of a true own-time, own-resource invention, so an assignment clause's reach is bounded only by ordinary contract law, the common-law inventor-owns default, and the federal patent and copyright overlay. The Legislature considered a California-style carve-out once, in 2022 Senate Bill 232, and let it die in committee [^sb232-own-time-carve-out][^stanford-baseline].
+**Short answer.** In our review of Alaska's statutes we found no statute limiting which of an employee's inventions an employer may require the employee to assign. Alaska has no employee-invention-assignment statute voiding an assignment of a true own-time, own-resource invention, so an assignment clause's reach is bounded only by ordinary contract law, the common-law inventor-owns default, and the federal patent and copyright overlay. A California-style carve-out was proposed in 2022, in Senate Bill 232, but it is not part of the Alaska Statutes [^sb232-own-time-carve-out][^stanford-baseline].
 
 The statutory silence is verifiable. Article 1 of the employment-practices chapter of the Alaska Statutes runs from AS 23.10.015 through AS 23.10.037 and then moves to wage-payment provisions, with no invention or intellectual-property-assignment section, and the trade-and-commerce title contains no employee-invention chapter either. An Alaska employer therefore starts from contract law, not a § 2870-style statutory ceiling on what an assignment promise may capture.
 
-The gap is a legislative choice, not an oversight. On March 15, 2022, the Senate Labor and Commerce Committee introduced Senate Bill 232, which would have added AS 23.10.038 — a classic own-time carve-out paired with an unenforceability rule and a protection against out-of-state forum clauses [^sb232-own-time-carve-out].
+The gap is not for lack of a model. On March 15, 2022, the Senate Labor and Commerce Committee introduced Senate Bill 232, which would have added AS 23.10.038 — a classic own-time carve-out paired with an unenforceability rule and a protection against out-of-state forum clauses [^sb232-own-time-carve-out].
 
 "A person may not require as a condition of employment that an employee assign or offer to assign the employee's rights in an invention that the employee developed entirely on the employee's own time without using the person's equipment, supplies, facilities, or trade secret information unless the invention (1) relates, at the time of conception or reduction to practice of the invention, to the person's business or actual or anticipated research or development; or (2) results from work performed by the employee for the person."[^sb232-own-time-carve-out]
 
-The bill died in its committee of referral without further action, and no similar measure has been introduced in the two Legislatures since. So Alaska considered the own-time carve-out model and declined it — the proposal is useful as a map of what Alaska law does not currently do, and it is a dead bill, not law.
+No AS 23.10.038 appears in the Alaska Statutes today. The proposal is useful as a map of what Alaska law does not currently do, but it is a bill, not law.
 
 The substantive default the contract operates against is the federal patent premise restated in *Stanford v. Roche*: absent an effective assignment, rights in an invention belong to the person who conceived it [^stanford-baseline].
 
@@ -124,7 +123,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Alaska. This article synthesizes Alaska primary law and is not legal advice from an Alaska-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employee Invention Assignment in Alaska*, OpenAgreements (last updated July 3, 2026), https://openagreements.org/practice-guides/invention-assignment/us/alaska.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Alaska. This article synthesizes Alaska primary law and is not legal advice from an Alaska-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employee Invention Assignment in Alaska*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/invention-assignment/us/alaska.
 
 [^sb232-own-time-carve-out]: **Alaska Senate Bill 232 (2022) — proposed AS 23.10.038** — "A person may not require as a condition of employment that an employee assign or offer to assign the employee's rights in an invention that the employee developed entirely on the employee's own time without using the person's equipment, supplies, facilities, or trade secret information unless the invention (1) relates, at the time of conception or reduction to practice of the invention, to the person's business or actual or anticipated research or development; or (2) results from work performed by the employee for the person." *S.B. 232, 32nd Leg., 2d Sess. (Alaska 2022) (proposed AS 23.10.038(a); died in committee).* <https://www.akleg.gov/PDF/32/Bills/SB0232A.PDF>
 

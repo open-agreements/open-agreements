@@ -2,7 +2,7 @@
 jurisdiction: "Arizona"
 slug: arizona
 countryCode: US
-content_packaged_at: "2026-11-24"
+content_packaged_at: "2026-11-30"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/arizona · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/arizona · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Arizona[^about]
 
@@ -179,9 +179,9 @@ A misappropriation claim has a three-year limitations period.
 
 ## Are sale-of-business non-competes treated differently in Arizona? {#sale-of-business}
 
-**Short answer.** Yes, somewhat more leniently. A covenant given as part of the sale of a business protects the goodwill the buyer paid for, so Arizona courts will ordinarily uphold one that is limited in time and geographic scope. The covenant still must be reasonable and cannot bar the seller from all business whatsoever [^q9-gann-validity][^q9-gann-goodwill].
+**Short answer.** Arizona courts give sale-of-business non-competes more latitude than employment non-competes [^gann-sale-greater-reluctance]. A covenant given as part of the sale of a business protects the goodwill the buyer paid for, so Arizona courts will ordinarily uphold one that is limited in time and geographic scope. The covenant still must be reasonable and cannot bar the seller from all business whatsoever [^q9-gann-validity][^q9-gann-goodwill].
 
-In *Gann v. Morris*, the Court of Appeals explained why sale-of-business covenants get more latitude than employment covenants.
+In *Gann v. Morris*, the Court of Appeals explained why sale-of-business covenants get more latitude than employment covenants [^gann-sale-greater-reluctance].
 
 "Where limited as to time and space, the covenant is ordinarily valid unless it is to refrain from all business whatsoever."[^q9-gann-validity]
 
@@ -322,6 +322,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q8-orca2014-nondisplacement]: **Orca Communications Unlimited, LLC v. Noder** — "We hold that AUTSA does not displace common-law claims based on alleged misappropriation of confidential information that is not a trade secret." *Orca Communications Unlimited, LLC v. Noder, 236 Ariz. 180, 337 P.3d 545 (2014).* <https://www.courtlistener.com/opinion/2752976/orca-communications-v-ann-noder-et-virpitch-public/#:~:text=We%20hold%20that%20AUTSA%20does,is%20not%20a%20trade%20secret.>
 
 [^q8-ars-44-406-sol]: **A.R.S. § 44-406** — "An action for misappropriation must be brought within three years after the misappropriation is discovered or by the exercise of reasonable diligence should have been discovered." *A.R.S. § 44-406.* <https://www.azleg.gov/ars/44/00406.htm>
+
+[^gann-sale-greater-reluctance]: **Gann v. Morris** — "Courts have shown greater reluctance to interfere where the contract involves the sale of a business." *Gann v. Morris, 122 Ariz. 517, 596 P.2d 43 (Ct. App. 1979).* <https://www.courtlistener.com/opinion/1362794/gann-v-morris/#:~:text=Courts%20have%20shown%20greater%20reluctance,the%20sale%20of%20a%20business.>
 
 [^q9-gann-validity]: **Gann v. Morris** — "Where limited as to time and space, the covenant is ordinarily valid unless it is to refrain from all business whatsoever." *Gann v. Morris, 122 Ariz. 517, 596 P.2d 43 (Ct. App. 1979).* <https://www.courtlistener.com/opinion/1362794/gann-v-morris/#:~:text=Where%20limited%20as%20to%20time,refrain%20from%20all%20business%20whatsoever.>
 

@@ -2,10 +2,10 @@
 jurisdiction: "West Virginia"
 slug: west-virginia
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-02"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-29"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/west-virginia
 license: CC BY 4.0
 stale: false
@@ -17,11 +17,11 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/west-virginia · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/west-virginia · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in West Virginia[^about]
 
-West Virginia uses the common-law Reddy reasonableness test for employee non-competes, a strict anti-blue-pencil rule, an independent-consideration requirement for mid-employment covenants, special treatment for non-piracy clauses, a physician statute, and more flexible review for sale-of-business covenants.
+West Virginia uses the common-law Reddy reasonableness test for employee non-competes, a facial-reasonableness screen that voids overbroad covenants before any judicial narrowing, an independent-consideration requirement for mid-employment covenants, special treatment for non-piracy clauses, a physician statute, and more flexible review for sale-of-business covenants.
 
 
 ## At a glance
@@ -29,10 +29,10 @@ West Virginia uses the common-law Reddy reasonableness test for employee non-com
 | Question | West Virginia |
 | --- | --- |
 | **Are non-competes enforceable?** | Allowed if reasonable |
-| **Bottom line** | West Virginia enforces employee non-competes under the common-law Reddy reasonableness test, but a facially unreasonable covenant is void with no judicial narrowing, and a physician statute caps medical covenants at one year and thirty miles. |
+| **Bottom line** | West Virginia enforces employee non-competes under the common-law Reddy reasonableness test, but a facially unreasonable covenant is void with no judicial narrowing (only a facially reasonable one can be narrowed), and a physician statute caps medical covenants at one year and thirty miles. |
 | **Main law or case** | Common law governs, with a physician statute; Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982). W. Va. Code § 47-11E-2. |
 | **Main exceptions** | Physician covenants capped at one year/30 road miles and void on employer termination (W. Va. Code § 47-11E); sale-of-business lesser scrutiny; non-piracy clauses less restrictive |
-| **Can a court narrow it?** | No |
+| **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Open question |
 | **Maximum length set by law** | No general statutory limit; physician covenants capped at 1 year |
@@ -54,7 +54,7 @@ Recent application points the same way. In *Special Services Bureau*, the court 
 
 ## Will West Virginia courts narrow an overbroad non-compete? {#court-narrowing}
 
-**Short answer.** Only after the covenant passes the first screen. West Virginia's signature trap is that a covenant unreasonable on its face is void, and the court will not rescue it by rewriting or partially enforcing it [^reddy-facially-unreasonable-void].
+**Short answer.** West Virginia courts may narrow a non-compete only after it passes the facial-reasonableness screen [^reddy-narrow-facially-reasonable]. West Virginia's signature trap is that a covenant unreasonable on its face is void, and the court will not rescue it by rewriting or partially enforcing it [^reddy-facially-unreasonable-void]. A covenant that is reasonable on its face, by contrast, can be narrowed to what the employer's proven interests actually require [^reddy-narrow-facially-reasonable].
 
 *Reddy* allows tailoring only after a covenant is facially reasonable and the employer proves legitimate interests. If the restraint is facially excessive in time, territory, or apparent purpose, the covenant is out before the court reaches partial enforcement [^reddy-facially-unreasonable-void][^huntington-eye-no-partial-enforcement]. For a clause-by-clause pass over a specific agreement against these drafting rules, the [West Virginia non-compete reviewer checklist](/checklists/non-compete/us/west-virginia) walks the full covenant suite item by item with each requirement's force level.
 
@@ -130,7 +130,7 @@ The policy is different from employment. A sale covenant helps transfer goodwill
 
 ## Are low-wage workers protected from non-competes in West Virginia? {#low-wage-workers}
 
-**Short answer.** There is no enacted West Virginia wage-threshold ban in the identified corpus. Low-wage protection instead comes through *Reddy*'s undue-hardship and public-interest prongs, plus the employer's burden to prove a legitimate protectable interest [^reddy-low-wage-undue-hardship].
+**Short answer.** No West Virginia statute establishes a wage-threshold non-compete ban. Low-wage protection instead comes through *Reddy*'s undue-hardship and public-interest prongs, plus the employer's burden to prove a legitimate protectable interest [^reddy-low-wage-undue-hardship].
 
 That means income level is not a standalone statutory cutoff the way it is in some states. It still matters factually. A restraint that makes an employee unable to earn a livelihood, while doing little to protect trade secrets, customer goodwill, or employer-funded training, is vulnerable under the same common-law reasonableness framework that governs other West Virginia employee covenants [^reddy-low-wage-undue-hardship][^helms-low-wage-general-skills].
 
@@ -161,7 +161,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not West Virginia. This article synthesizes West Virginia primary law and is not legal advice from a West Virginia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in West Virginia*, OpenAgreements (last updated June 2, 2026), https://openagreements.org/practice-guides/non-compete/us/west-virginia.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not West Virginia. This article synthesizes West Virginia primary law and is not legal advice from a West Virginia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in West Virginia*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/west-virginia.
 
 [^reddy-employee-rule-of-reason]: **Reddy v. Community Health Foundation of Man** — "The three-dimensional method of inquiry has been summarized in a leading article: ‘A restraint is reasonable only if it (1) is no greater than is required for the protection of the employer, (2) does not impose undue hardship on the employee, and (3) is not injurious to the public,’ H.M. Blake, ‘Employee Agreements Not to Compete,’ supra, at 648." *Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982).* <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=The%20three%2Ddimensional%20method%20of%20inquiry,to%20Compete%2C%E2%80%9D%20supra%2C%20at%20648.>
 
@@ -172,6 +172,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^voorhees-no-protectable-interest]: **Voorhees v. Guyan Machinery Co.** — "In such circumstances, any information to which Mr. Voorhees was privy as a result of his position at Guyan Machinery was not subject to protection by the restrictive covenant." *Voorhees v. Guyan Mach. Co., 191 W. Va. 450, 446 S.E.2d 672 (1994).* <https://www.courtlistener.com/opinion/1347675/voorhees-v-guyan-machinery-co/#:~:text=In%20such%20circumstances%2C%20any%20information,protection%20by%20the%20restrictive%20covenant.>
 
 [^special-services-protectable-interest-gate]: **Special Services Bureau, Inc. v. Friend** — "The circuit court’s consideration of the reasonableness of the covenant was not necessary after the court found that the covenant failed on other grounds." *Special Servs. Bureau, Inc. v. Friend, No. 18-0478 (W. Va. Sept. 9, 2019) (mem. decision).* <https://www.courtlistener.com/opinion/4659311/special-services-bureau-inc-v-stacey-elizabeth-friend/#:~:text=The%20circuit%20court%E2%80%99s%20consideration%20of,covenant%20failed%20on%20other%20grounds.>
+
+[^reddy-narrow-facially-reasonable]: **Reddy v. Community Health Foundation of Man** — "If the reviewing court is satisfied that the covenant is reasonable on its face, hence within the perimeter of the rule of reason, it may then proceed with analysis leading to a ‘rule of best result.’ Pursuant to that analysis, the court may narrow the covenant so that it conforms to the actual requirements of the parties." *Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982).* <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=If%20the%20reviewing%20court%20is,actual%20requirements%20of%20the%20parties.>
 
 [^reddy-facially-unreasonable-void]: **Reddy v. Community Health Foundation of Man** — "If the covenant is unreasonable on its face, then it is utterly void and unenforceable." *Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982).* <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=If%20the%20covenant%20is%20unreasonable,is%20utterly%20void%20and%20unenforceable.>
 

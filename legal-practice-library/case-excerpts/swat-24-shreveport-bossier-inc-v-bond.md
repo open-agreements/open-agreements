@@ -9,7 +9,7 @@ citation: >-
   294.
 resource: >-
   https://www.courtlistener.com/opinion/1860745/swat-24-shreveport-bossier-inc-v-bond/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'

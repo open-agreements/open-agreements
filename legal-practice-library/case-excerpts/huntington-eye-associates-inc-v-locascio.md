@@ -9,7 +9,7 @@ citation: >-
   (2001).
 resource: >-
   https://www.courtlistener.com/opinion/1298767/huntington-eye-associates-inc-v-locascio/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/west-virginia'

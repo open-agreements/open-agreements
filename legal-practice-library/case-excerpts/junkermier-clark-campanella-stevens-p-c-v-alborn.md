@@ -6,7 +6,7 @@ description: >-
   in 2 document(s).
 citation: 'Junkermier, Clark, Campanella, Stevens, P.C. v. Alborn, 2020 MT 179.'
 resource: 'https://www.courtlistener.com/opinion/4767942/jccs-v-alborn/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/montana'

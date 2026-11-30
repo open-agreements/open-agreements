@@ -9,7 +9,7 @@ citation: >-
   2021).
 resource: >-
   https://www.courtlistener.com/opinion/5040408/cara-miller-v-honkamp-krueger-financial/
-timestamp: '2026-07-01'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-dakota'

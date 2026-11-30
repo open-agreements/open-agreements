@@ -6,7 +6,7 @@ description: >-
   covenant agreements — confidentiality, non-solicits, non-competes, and
   non-disparagement under Fla. Stat. § 542.335 and the 2025 CHOICE Act.
 resource: 'https://openagreements.org/checklists/non-compete/us/florida'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - checklist
@@ -22,7 +22,7 @@ This checklist reads a restrictive covenant agreement against Florida's statutor
 
 - [ ] **Parties identified by name** (Recommended) — Name the entity that actually employs the worker in the cover terms. Florida permits a third party, assignee, or successor to enforce only when the contract says so expressly, so an agreement papered to the wrong affiliate can leave the real operating company with nothing to enforce. [#identify-parties]
 
-- [ ] **Effective date** (Recommended) — Date the instrument. Florida's modern framework governs covenants entered into on or after July 1, 1996, and agreements signed from July 1, 2025 can also qualify for the CHOICE Act's covered-employee track — both thresholds run from the execution date this term records. [^fl-choice-effective] [#identify-effective-date]
+- [ ] **Effective date** (Recommended) — Date the instrument. Florida's modern framework governs covenants entered into or having an effective date on or after July 1, 1996 [^fl-542-331-transition]. Separately, agreements signed on or after the CHOICE Act's effective date can also qualify for its covered-employee track. The Act's own text names July 1, 2025, but it became law without the Governor's signature on July 3, 2025, and the Florida Statutes note gives its constitutional effective date as August 15, 2025; an agreement signed before August 15, 2025 is safest re-executed after that date if the covered-employee track matters. [^fl-choice-effective][^fl-choice-constitutional-date] [#identify-effective-date]
 
 - [ ] **Employee title** (Recommended) — Capture the role and its compensation context. CHOICE Act coverage turns on salary measured against the county annual mean wage — and a health care practitioner is excluded no matter the pay — so the title block is where covered-employee review starts. [^fl-543-covered-employee] [#identify-employee-title]
 
@@ -166,9 +166,13 @@ These three items apply only when the worker is a covered employee — a salary 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Florida (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Florida*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/florida.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Florida (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Florida*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/florida.
+
+[^fl-542-331-transition]: **Fla. Stat. § 542.331** — "Section 542.33 is hereby repealed with respect to restrictive covenants entered into or having an effective date on or after July 1, 1996. Section 542.33 shall continue to govern enforcement of restrictive covenants entered into before July 1, 1996." *Fla. Stat. § 542.331 (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/Chapter542/All>
 
 [^fl-choice-effective]: **Ch. 2025-213, Laws of Fla. (Florida CHOICE Act)** — "This act shall take effect July 1, 2025." *Ch. 2025-213, Laws of Fla., § 22.* <https://laws.flrules.org/2025/213>
+
+[^fl-choice-constitutional-date]: **Fla. Stat. ch. 542 (2025), note to §§ 542.41–542.45** — "Created by s. 2, ch. 2025-213, effective July 1, 2025, per s. 22, ch. 2025-213. Chapter 2025-213 became law without the Governor’s signature on July 3, 2025, per s. 8(a), Art. III of the State Constitution. In Re Advisory Opinion to the Governor Request of June 29, 1979, 374 So. 2d 959 (Fla. 1979), specifies the constitutional effective date in s. 9, Art. III of the State Constitution in this situation. The constitutional effective date is August 15, 2025, for ch. 2025-213." *Fla. Stat. § 542.45 (2025) (note).* <https://www.flsenate.gov/Laws/Statutes/2025/Chapter542/All>
 
 [^fl-543-covered-employee]: **Fla. Stat. § 542.43** — "earns or is reasonably expected to earn a salary greater than twice the annual mean wage of the county in this state in which the covered employer has its principal place of business" *Fla. Stat. § 542.43(3) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.43>
 

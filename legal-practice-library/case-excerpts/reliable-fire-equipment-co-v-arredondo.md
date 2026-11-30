@@ -7,7 +7,7 @@ description: >-
 citation: 'Reliable Fire Equipment Co. v. Arredondo, 2011 IL 111871.'
 resource: >-
   https://www.courtlistener.com/opinion/3135645/reliable-fire-equipment-co-v-arredondo/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

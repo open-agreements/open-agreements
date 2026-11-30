@@ -4,7 +4,7 @@ title: Marsh USA Inc. v. Cook
 description: 'Marsh USA Inc. v. Cook, 354 S.W.3d 764 (Tex. 2011). — quoted in 3 document(s).'
 citation: 'Marsh USA Inc. v. Cook, 354 S.W.3d 764 (Tex. 2011).'
 resource: 'https://www.courtlistener.com/opinion/2541088/marsh-usa-inc-v-cook/'
-timestamp: '2026-06-30'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/texas'

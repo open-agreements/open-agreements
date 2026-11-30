@@ -7,7 +7,7 @@ description: >-
 citation: 'Morgan''s Home Equipment Corp. v. Martucci, 136 A.2d 838 (Pa. 1957).'
 resource: >-
   https://www.courtlistener.com/opinion/2330966/morgans-home-equipment-corp-v-martucci/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'

@@ -9,7 +9,7 @@ citation: >-
   125.
 resource: >-
   https://www.courtlistener.com/opinion/1882124/communication-technical-systems-inc-v-densmore/
-timestamp: '2026-07-01'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-dakota'

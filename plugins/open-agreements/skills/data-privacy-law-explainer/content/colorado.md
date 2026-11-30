@@ -2,10 +2,10 @@
 jurisdiction: "Colorado"
 slug: colorado
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-04"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-01"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/colorado
 license: CC BY 4.0
 stale: false
@@ -17,11 +17,11 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/colorado · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/colorado · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Colorado Consumer Privacy Law (CPA)[^about]
 
-The Colorado Privacy Act gives Colorado consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers above defined thresholds — it reaches nonprofits, is enforced by the Attorney General and district attorneys, has no cure period, and provides no private right of action.
+The Colorado Privacy Act gives Colorado consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers above defined thresholds — it reaches nonprofits, is enforced by the Attorney General and district attorneys, has no general cure period, and provides no private right of action.
 
 
 ## At a glance
@@ -29,7 +29,7 @@ The Colorado Privacy Act gives Colorado consumers rights over their personal dat
 | Question | Colorado |
 | --- | --- |
 | **Law coverage** | Comprehensive law |
-| **Summary** | If you do business in Colorado and meet the 100,000-consumer, 25,000 plus data-sale, or biometric-data threshold — nonprofits included — the CPA requires applicable privacy safeguards, enforced by the Attorney General with no consumer lawsuits and no cure period. |
+| **Summary** | If you do business in Colorado and meet the 100,000-consumer, 25,000 plus data-sale, or biometric-data threshold — nonprofits included — the CPA requires applicable privacy safeguards, enforced by the Attorney General with no consumer lawsuits and no general cure period. |
 | **Main law** | Colo. Rev. Stat. § 6-1-1304(1). |
 | **Privacy policy required?** | Yes — a reasonably accessible, clear, and meaningful notice with statutorily fixed contents |
 | **Who does it cover?** | Controllers doing business in Colorado (or targeting Coloradans) that control or process the data of 100,000+ consumers a year, 25,000+ while deriving revenue from selling data, or any amount of biometric identifiers or biometric data — nonprofits included; no revenue floor |
@@ -50,7 +50,7 @@ Two features make Colorado broader than the California or Texas models. First, t
 
 **Short answer.** The CPA imposes a duty of transparency: a controller must give consumers a reasonably accessible, clear, and meaningful privacy notice that lists the categories of personal data processed, the purposes of processing, how to exercise and appeal consumer rights, the categories shared with third parties, and the categories of third parties [^stat-1308-notice].
 
-For a template privacy policy, treat section 6-1-1308 as the content checklist. Two Colorado specifics go beyond the baseline list. If you process personal data for targeted advertising or sell it, the policy must disclose that and provide a clear, conspicuous opt-out method both inside the notice and in a separate, readily accessible location [^stat-1308-optout-disclosure]. And processing sensitive data — or the personal data of a known child — requires consent, so the data practices the notice describes must line up with the consents the controller actually collects [^stat-1308-sensitive-consent].
+For a template privacy policy, treat section 6-1-1308 as the content checklist. Two Colorado specifics go beyond the baseline list. If you process personal data for targeted advertising or sell it, the policy must disclose that and provide a clear, conspicuous opt-out method both inside the notice and in a separate, readily accessible location [^stat-1308-optout-disclosure]. And processing or selling sensitive data — or processing the personal data of a known child — requires consent, so the data practices the notice describes must line up with the consents the controller actually collects [^stat-1308-sensitive-consent]. Because the duty covers selling as well as processing, the consent a controller collects should cover any sale of sensitive data [^stat-1308-sensitive-consent].
 
 ## What must your contracts with processors say? {#vendor-contracts}
 
@@ -66,11 +66,11 @@ In practice that means honoring browser-level signals such as the Global Privacy
 
 ## Can a consumer sue your business under the CPA? {#consumer-lawsuit}
 
-**Short answer.** No. The CPA states that nothing in it provides a basis for a private right of action, so consumers cannot sue under it [^stat-1311-nopra]. Enforcement belongs exclusively to the Colorado Attorney General and district attorneys [^stat-1311-enforce].
+**Short answer.** The CPA states that nothing in it provides a basis for a private right of action, so consumers cannot sue under it [^stat-1311-nopra]. Enforcement belongs exclusively to the Colorado Attorney General and district attorneys [^stat-1311-enforce].
 
-One Colorado wrinkle raises the stakes: the CPA's right-to-cure provision was repealed effective January 1, 2025, so a controller can no longer count on a guaranteed notice-and-cure window before an enforcement action. Violations are deceptive trade practices subject to the Colorado Consumer Protection Act's penalties. The compliance posture, then, is to build the privacy notice, opt-out, and contracting controls in advance rather than relying on a cure period that no longer exists.
+One Colorado wrinkle raises the stakes: the CPA's general right-to-cure provision was repealed effective January 1, 2025, so a controller can no longer count on a guaranteed notice-and-cure window before an enforcement action [^stat-1311-general-cure-repealed]. A narrower cure window applies only to the minors' online-safety duties in sections 6-1-1305.5, 6-1-1308.5 and 6-1-1309.5: before enforcing those, the Attorney General or a district attorney must give notice and 60 days to cure where a cure is deemed possible, and that provision is itself repealed effective December 31, 2026 [^stat-1311-minors-cure]. Violations are deceptive trade practices subject to the Colorado Consumer Protection Act's penalties. The compliance posture, then, is to build the privacy notice, opt-out, and contracting controls in advance rather than relying on a cure period.
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-04. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Colorado. This article synthesizes Colorado primary law and is not legal advice from a Colorado-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Colorado Consumer Privacy Law (CPA)*, OpenAgreements (last updated June 4, 2026), https://openagreements.org/practice-guides/privacy/us/colorado.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Colorado. This article synthesizes Colorado primary law and is not legal advice from a Colorado-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Colorado Consumer Privacy Law (CPA)*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/colorado.
 
 [^stat-1304-apply]: **Colo. Rev. Stat. § 6-1-1304** — "This part 13, other than sections 6-1-1305.5, 6-1-1308.5, and 6-1-1309.5, applies to a controller that: (I) (A) Conducts business in Colorado or produces or delivers commercial products or services that are intentionally targeted to residents of Colorado; and (B) Satisfies one or both of the following thresholds: controls or processes the personal data of one hundred thousand consumers or more during a calendar year; or derives revenue or receives a discount on the price of goods or services from the sale of personal data and processes or controls the personal data of twenty-five thousand consumers or more; or (II) Controls or processes any amount of biometric identifiers or biometric data regardless of the amount of biometric identifiers or biometric data controlled or processed annually; except that a controller that meets the qualifications of this subsection (1)(b) but does not meet the qualifications of subsection (1)(a) of this section shall comply with this part 13 only for the purposes of a biometric identifier or biometric data that the controller collects and processes;" *Colo. Rev. Stat. § 6-1-1304(1).* <https://olls.info/crs/crs2025-title-06.pdf>
 
@@ -78,7 +78,7 @@ One Colorado wrinkle raises the stakes: the CPA's right-to-cure provision was re
 
 [^stat-1308-optout-disclosure]: **Colo. Rev. Stat. § 6-1-1308** — "If a controller sells personal data to third parties or processes personal data for targeted advertising, the controller shall clearly and conspicuously disclose the sale or processing, as well as the manner in which a consumer may exercise the right to opt out of the sale or processing." *Colo. Rev. Stat. § 6-1-1308(1)(b).* <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-06.pdf>
 
-[^stat-1308-sensitive-consent]: **Colo. Rev. Stat. § 6-1-1308** — "A controller shall not process a consumer's sensitive data without first obtaining the consumer's consent or, in the case of the processing of personal data concerning a known child, without first obtaining consent from the child's parent or lawful guardian." *Colo. Rev. Stat. § 6-1-1308(7).* <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-06.pdf>
+[^stat-1308-sensitive-consent]: **Colo. Rev. Stat. § 6-1-1308** — "A controller shall not process or sell a consumer's sensitive data without first obtaining the consumer's consent or, in the case of the processing of personal data concerning a known child, without first obtaining consent from the child's parent or lawful guardian." *Colo. Rev. Stat. § 6-1-1308(7).* <https://olls.info/crs/crs2025-title-06.pdf>
 
 [^stat-1305-contract]: **Colo. Rev. Stat. § 6-1-1305** — "Processing by a processor must be governed by a contract between the controller and the processor that is binding on both parties and that sets out: (a) The processing instructions to which the processor is bound, including the nature and purpose of the processing; (b) The type of personal data subject to the processing, and the duration of the processing; (c) The requirements imposed by this subsection (5) and subsections (3) and (4) of this section; and (d) The following requirements: (I) At the choice of the controller, the processor shall delete or return all personal data to the controller as requested at the end of the provision of services, unless retention of the personal data is required by law; (II) (A) The processor shall make available to the controller all information necessary to demonstrate compliance with the obligations in this part 13; and (B) The processor shall allow for, and contribute to, reasonable audits and inspections by the controller or the controller's designated auditor. Alternatively, the processor may, with the controller's consent, arrange for a qualified and independent auditor to conduct, at least annually and at the processor's expense, an audit of the processor's policies and technical and organizational measures in support of the obligations under this part 13 using an appropriate and accepted control standard or framework and audit procedure for the audits as applicable. The processor shall provide a report of the audit to the controller upon request." *Colo. Rev. Stat. § 6-1-1305(5).* <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-06.pdf>
 
@@ -87,3 +87,7 @@ One Colorado wrinkle raises the stakes: the CPA's right-to-cure provision was re
 [^stat-1311-nopra]: **Colo. Rev. Stat. § 6-1-1311** — "nothing in this part 13 shall be construed as providing the basis for, or being subject to, a private right of action for violations of this part 13 or any other law." *Colo. Rev. Stat. § 6-1-1311(1)(b).* <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-06.pdf>
 
 [^stat-1311-enforce]: **Colo. Rev. Stat. § 6-1-1311** — "the attorney general and district attorneys have exclusive authority to enforce this part 13 by bringing an action in the name of the state or as parens patriae on behalf of persons residing in the state to enforce this part 13 as provided in this article 1, including seeking an injunction to enjoin a violation of this part 13." *Colo. Rev. Stat. § 6-1-1311(1)(a).* <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-06.pdf>
+
+[^stat-1311-general-cure-repealed]: **Colo. Rev. Stat. § 6-1-1311 (2024 edition)** — "Prior to any enforcement action pursuant to subsection (1)(a) of this section, the attorney general or district attorney must issue a notice of violation to the controller if a cure is deemed possible. If the controller fails to cure the violation within sixty days after receipt of the notice of violation, an action may be brought pursuant to this section. This subsection (1)(d) is repealed, effective January 1, 2025." *Colo. Rev. Stat. § 6-1-1311(1)(d) (2024) (version effective until January 1, 2025).* <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-06.pdf>
+
+[^stat-1311-minors-cure]: **Colo. Rev. Stat. § 6-1-1311** — "Prior to any enforcement action pursuant to subsection (1)(a) of this section to enforce section 6-1-1305.5, 6-1-1308.5, or 6-1-1309.5, the attorney general or district attorney must issue a notice of violation to the controller if a cure is deemed possible. If the controller fails to cure the violation within sixty days after receipt of the notice of violation, an action may be brought pursuant to this section. This subsection (1)(d)(II) is repealed, effective December 31, 2026." *Colo. Rev. Stat. § 6-1-1311(1)(d)(II).* <https://olls.info/crs/crs2025-title-06.pdf>

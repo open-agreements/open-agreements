@@ -2,10 +2,10 @@
 jurisdiction: "Hawaii"
 slug: hawaii
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-12"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-09"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/hawaii
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/hawaii · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/hawaii · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Hawaii Consumer Privacy Law[^about]
 
@@ -62,7 +62,7 @@ Build vendor terms around those two state hooks plus the sectoral overlay. The r
 
 ## Do Hawaii residents have rights to access, delete, or opt out? {#consumer-rights}
 
-**Short answer.** No. Hawaii law gives consumers no general rights to access, correct, delete, or port their personal data, no right to opt out of its sale or of targeted advertising, and no duty on businesses to honor universal opt-out signals such as Global Privacy Control. The disclosure Hawaii law does guarantee residents is breach notice: a business that owns or licenses a Hawaii resident's personal information must notify that person of a security breach [^rights-breach-notice]. The closest thing to a state-law handling restriction is the social security number chapter — for example, a business may not require an individual to transmit an entire social security number over the internet unless the connection is secure or the number is encrypted [^rights-ssn-internet].
+**Short answer.** No. Hawaii law gives consumers no general rights to access, correct, delete, or port their personal data, no right to opt out of its sale or of targeted advertising, and no duty on businesses to honor universal opt-out signals such as Global Privacy Control. The generally applicable disclosure Hawaii law guarantees residents is breach notice: a business that owns or licenses a Hawaii resident's personal information must notify that person of a security breach [^rights-breach-notice]. State-law handling restrictions are narrow and sectoral. The social security number chapter is one example: a business may not require an individual to transmit an entire social security number over the internet unless the connection is secure or the number is encrypted [^rights-ssn-internet]. Another took effect July 1, 2026 [^rights-security-device-effective]: an operator of a smart household security device may not make a user's consent to sharing device data with law enforcement a condition of using the device, and must tell the user, through a visible disclaimer, that consent is not required [^rights-security-device-disclaimer].
 
 The data rights a Hawaii resident does hold come from federal sectoral law, where applicable. A GLBA financial institution must give consumers the opportunity to opt out before their nonpublic personal information is disclosed to nonaffiliated third parties [^rights-glba-optout]. Under COPPA, a parent can refuse to permit an operator's further use, maintenance, or future collection of a child's personal information [^rights-coppa-parental]. And a HIPAA covered entity must tell individuals, in its notice of privacy practices, about their rights to inspect and copy, to amend, and to receive an accounting of disclosures of their protected health information [^rights-hipaa-access]. Two practical notes round this out. First, a business serving customers in more than one state should assess the privacy laws of those other states separately — those laws operate on their own terms, and Hawaii law does not decide what they require. Second, if your published privacy policy promises access or deletion choices, honoring them stops being optional: a promise you do not keep is exposed as a deceptive practice under FTC Act § 5 and HRS § 480-2, covered in the privacy-policy section above.
 
@@ -82,7 +82,7 @@ The same enforcement architecture repeats across Hawaii's sectoral privacy statu
 
 The UDAP track has its own contours. Standing on the deceptive-practices side is limited: only a consumer, the attorney general, or the director of the Office of Consumer Protection may sue over unfair or deceptive acts or practices [^suit-480-2-standing] — so business-to-business plaintiffs must frame claims differently. Public UDAP enforcement is backed by civil penalties of not less than $500 and not more than $10,000 per violation, collected in actions brought by the attorney general or the Office of Consumer Protection [^suit-480-3-1-penalty], and a violation directed at an elder — a consumer sixty-two or older — can draw an additional civil penalty of up to $10,000 per violation [^suit-480-13-5-elder]. The operational takeaway: even without an omnibus privacy act, a Hawaii privacy failure can produce a private damages suit under the breach chapter, a consumer treble-damages suit under chapter 480, and stacked public penalties — so breach-response discipline and accurate privacy statements are where Hawaii exposure is actually managed.
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Hawaii. This article synthesizes Hawaii primary law and is not legal advice from a Hawaii-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Hawaii Consumer Privacy Law*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/practice-guides/privacy/us/hawaii.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Hawaii. This article synthesizes Hawaii primary law and is not legal advice from a Hawaii-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Hawaii Consumer Privacy Law*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/hawaii.
 
 [^law-breach-duty]: **HRS § 487N-2** — "Any business that owns or licenses personal information of residents of Hawaii, any business that conducts business in Hawaii that owns or licenses personal information in any form (whether computerized, paper, or otherwise), or any government agency that collects personal information for specific government purposes shall provide notice to the affected person that there has been a security breach following discovery or notification of the breach." *Haw. Rev. Stat. § 487N-2(a).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0002.htm>
 
@@ -125,6 +125,10 @@ The UDAP track has its own contours. Standing on the deceptive-practices side is
 [^rights-breach-notice]: **HRS § 487N-2** — "Any business that owns or licenses personal information of residents of Hawaii, any business that conducts business in Hawaii that owns or licenses personal information in any form (whether computerized, paper, or otherwise), or any government agency that collects personal information for specific government purposes shall provide notice to the affected person that there has been a security breach following discovery or notification of the breach." *Haw. Rev. Stat. § 487N-2(a).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0002.htm>
 
 [^rights-ssn-internet]: **HRS § 487J-2** — "Require an individual to transmit the individual's entire social security number over the Internet, unless the connection is secure or the social security number is encrypted." *Haw. Rev. Stat. § 487J-2(a)(3).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487J/HRS_0487J-0002.htm>
+
+[^rights-security-device-effective]: **Hawaii Act 253 (2026), S.B. 888 C.D. 1** — "This Act shall take effect on July 1, 2026." *2026 Haw. Sess. Laws Act 253, § 5.* <https://data.capitol.hawaii.gov/sessions/session2026/bills/SB888_CD1_.HTM>
+
+[^rights-security-device-disclaimer]: **Hawaii Act 253 (2026), S.B. 888 C.D. 1** — "An operator shall not require a user to consent to the sharing of smart household security device data with a law enforcement agency as a condition of using a smart household security device. An operator shall clearly and conspicuously inform the user, through a visible disclaimer, that the user is not required to consent to sharing data with a law enforcement agency and that refusing to consent will not terminate the user's ability to use the smart household security device." *2026 Haw. Sess. Laws Act 253, § 1 (adding a new section to Haw. Rev. Stat. ch. 481B, subsection (b)); effective July 1, 2026 (§ 5).* <https://data.capitol.hawaii.gov/sessions/session2026/bills/SB888_CD1_.HTM>
 
 [^rights-glba-optout]: **GLBA opt-out** — "A financial institution may not disclose nonpublic personal information to a nonaffiliated third party unless— (A) such financial institution clearly and conspicuously discloses to the consumer, in writing or in electronic form or other form permitted by the regulations prescribed under section 6804 of this title, that such information may be disclosed to such third party; (B) the consumer is given the opportunity, before the time that such information is initially disclosed, to direct that such information not be disclosed to such third party; and (C) the consumer is given an explanation of how the consumer can exercise that nondisclosure option." *15 U.S.C. § 6802(b)(1).* <https://www.law.cornell.edu/uscode/text/15/6802#:~:text=A%20financial%20institution%20may%20not%20disclose,can%20exercise%20that%20nondisclosure%20option.>
 

@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Charles T. Creech, Inc. v. Brown, 433 S.W.3d 345 (Ky. 2014).'
 resource: 'https://www.courtlistener.com/opinion/5444327/charles-t-creech-inc-v-brown/'
-timestamp: '2026-11-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kentucky'

@@ -2,10 +2,10 @@
 jurisdiction: "Texas"
 slug: texas
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-04"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-01"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/texas
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/texas · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/texas · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Texas Consumer Privacy Law (TDPSA)[^about]
 
@@ -36,7 +36,7 @@ The Texas Data Privacy and Security Act gives Texas consumers rights over their 
 | **Can consumers sue?** | No |
 | **Privacy policy rule** | Policy contents fixed by law |
 | **Consent for sensitive data?** | Consent required first |
-| **Browser opt-out signals?** | Not required |
+| **Browser opt-out signals?** | Must be honored |
 | **Lawsuit detail** | No — the statute bars any private right of action |
 | **Who enforces it?** | Texas Attorney General (exclusive) |
 
@@ -50,7 +50,7 @@ This makes the small-business test the practical gatekeeper rather than a dollar
 
 **Short answer.** The TDPSA prescribes the contents of the privacy notice directly. A controller must provide a reasonably accessible and clear privacy notice that lists the categories of personal data processed (including any sensitive data), the purposes of processing, how consumers exercise and appeal their rights, the categories of personal data shared with third parties and the categories of those third parties, and a description of the methods for submitting requests [^stat-102-notice].
 
-For a template privacy policy, treat section 541.102 as a checklist: each of its six items must appear on the face of the policy, not be scattered through product UX. Two Texas-specific drafting points go beyond the generic list. First, if you sell personal data to third parties or process it for targeted advertising, you must clearly and conspicuously disclose that processing and how a consumer can opt out of it [^stat-103-optout]. The Texas text requires opt-out disclosure and request methods, but it does not add a Colorado- or Oregon-style duty to honor universal browser or global device opt-out signals. Second, if you sell sensitive or biometric personal data, the statute requires the policy to carry fixed, word-for-word notice sentences saying so — there is no room to paraphrase them.
+For a template privacy policy, treat section 541.102 as a checklist: each of its six items must appear on the face of the policy, not be scattered through product UX. Two Texas-specific drafting points go beyond the generic list. First, if you sell personal data to third parties or process it for targeted advertising, you must clearly and conspicuously disclose that processing and how a consumer can opt out of it [^stat-103-optout]. Texas also makes browser and device opt-out signals binding: a consumer may designate an authorized agent through an Internet browser setting or extension, or a global setting on an electronic device, and the controller must comply with the resulting opt-out request if it can verify, with commercially reasonable effort, the consumer's identity and the agent's authority [^stat-055-optout-signal]. The statute excuses compliance in four listed cases: the agent does not communicate the request clearly and unambiguously; the controller cannot verify, with commercially reasonable effort, that the consumer is a Texas resident; the controller does not possess the ability to process the request; or the controller does not process similar or identical requests it receives from consumers to comply with similar or identical laws of another state [^stat-055-optout-signal]. Second, if you sell sensitive or biometric personal data, the statute requires the policy to carry fixed, word-for-word notice sentences saying so — there is no room to paraphrase them.
 
 ## What must your contracts with processors say? {#vendor-contracts}
 
@@ -70,13 +70,15 @@ Consent under the statute means a clear affirmative act reflecting a freely give
 
 The practical consequence is that TDPSA exposure is regulatory, not class-action driven. The Attorney General must give written notice identifying the alleged violations and a 30-day window to cure before suing; a business that cures and certifies it has done so avoids the penalty. That posture is already live — the Attorney General has brought and announced TDPSA actions, including a suit over the covert sale of precise-geolocation driving data — so the cure period is a real off-ramp, not a reason to defer compliance.
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-04. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Texas. This article synthesizes Texas primary law and is not legal advice from a Texas-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Texas Consumer Privacy Law (TDPSA)*, OpenAgreements (last updated June 4, 2026), https://openagreements.org/practice-guides/privacy/us/texas.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Texas. This article synthesizes Texas primary law and is not legal advice from a Texas-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Texas Consumer Privacy Law (TDPSA)*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/texas.
 
 [^stat-002-apply]: **Tex. Bus. & Com. Code § 541.002** — "This chapter applies only to a person that: (1) conducts business in this state or produces a product or service consumed by residents of this state; (2) processes or engages in the sale of personal data; and (3) is not a small business as defined by the United States Small Business Administration, except to the extent that Section 541.107 applies to a person described by this subdivision." *Tex. Bus. & Com. Code § 541.002(a).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm>
 
 [^stat-102-notice]: **Tex. Bus. & Com. Code § 541.102** — "A controller shall provide consumers with a reasonably accessible and clear privacy notice that includes: (1) the categories of personal data processed by the controller, including, if applicable, any sensitive data processed by the controller; (2) the purpose for processing personal data; (3) how consumers may exercise their consumer rights under Subchapter B, including the process by which a consumer may appeal a controller's decision with regard to the consumer's request; (4) if applicable, the categories of personal data that the controller shares with third parties; (5) if applicable, the categories of third parties with whom the controller shares personal data; and (6) a description of the methods required under Section 541.055 through which consumers can submit requests to exercise their consumer rights under this chapter." *Tex. Bus. & Com. Code § 541.102(a).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm>
 
 [^stat-103-optout]: **Tex. Bus. & Com. Code § 541.103** — "If a controller sells personal data to third parties or processes personal data for targeted advertising, the controller shall clearly and conspicuously disclose that process and the manner in which a consumer may exercise the right to opt out of that process." *Tex. Bus. & Com. Code § 541.103.* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm>
+
+[^stat-055-optout-signal]: **Tex. Bus. & Com. Code § 541.055** — "A consumer may designate an authorized agent using a technology, including a link to an Internet website, an Internet browser setting or extension, or a global setting on an electronic device, that allows the consumer to indicate the consumer's intent to opt out of the processing. A controller shall comply with an opt-out request received from an authorized agent under this subsection if the controller is able to verify, with commercially reasonable effort, the identity of the consumer and the authorized agent's authority to act on the consumer's behalf. A controller is not required to comply with an opt-out request received from an authorized agent under this subsection if: (1) the authorized agent does not communicate the request to the controller in a clear and unambiguous manner; (2) the controller is not able to verify, with commercially reasonable effort, that the consumer is a resident of this state; (3) the controller does not possess the ability to process the request; or (4) the controller does not process similar or identical requests the controller receives from consumers for the purpose of complying with similar or identical laws or regulations of another state." *Tex. Bus. & Com. Code § 541.055(e).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm>
 
 [^stat-104-contract]: **Tex. Bus. & Com. Code § 541.104** — "A contract between a controller and a processor shall govern the processor's data processing procedures with respect to processing performed on behalf of the controller." *Tex. Bus. & Com. Code § 541.104(b).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm>
 

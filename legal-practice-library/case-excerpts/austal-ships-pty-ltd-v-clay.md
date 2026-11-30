@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Austal Ships Pty Ltd v Clay [2018] WASC 178 (Smith AJ).'
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/wa/WASC/2018/178.html'
-timestamp: '2026-06-10'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

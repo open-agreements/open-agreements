@@ -3,11 +3,11 @@ type: Case Excerpt
 title: 'Systems and Software, Inc. v. Barnes'
 description: >-
   Systems & Software, Inc. v. Barnes, 2005 VT 95, 178 Vt. 389, 886 A.2d 762. —
-  quoted in 3 document(s).
+  quoted in 4 document(s).
 citation: 'Systems & Software, Inc. v. Barnes, 2005 VT 95, 178 Vt. 389, 886 A.2d 762.'
 resource: >-
   https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/
-timestamp: '2026-10-09'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/vermont'
@@ -15,17 +15,20 @@ document_references:
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/vermont'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/vermont'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/vermont'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - stay-or-pay
 ---
 
 # Systems and Software, Inc. v. Barnes
 
 *Systems & Software, Inc. v. Barnes, 2005 VT 95, 178 Vt. 389, 886 A.2d 762.*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -56,6 +59,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=noncompetition%20agreements%20may%20protect%20legitimate,secrets%20and%20confidential%20customer%20information.>
 
+### systems-and-software-inc-v-barnes-nonetheless-we-will-enforce-such-fe5d4867 {#systems-and-software-inc-v-barnes-nonetheless-we-will-enforce-such-fe5d4867}
+
+> Nonetheless, we will enforce such agreements “unless the agreement is found to be contrary to public policy, unnecessary for protection of the employer, or unnecessarily restrictive of the rights of the employee, with due regard being given to the subject matter of the contract and the circumstances and conditions under which it is to be performed.”
+
+- supports: `training-repayment`
+- source_cards: `vt-sop-sys-enforce-training`
+- cited_by: [Stay-or-Pay and Employee Repayment in Vermont](../stay-or-pay/us/vermont.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=Nonetheless%2C%20we%20will%20enforce%20such,it%20is%20to%20be%20performed.%E2%80%9D>
+
 ### systems-and-software-inc-v-barnes-the-trial-court-found-that-during-93a3fd5b {#systems-and-software-inc-v-barnes-the-trial-court-found-that-during-93a3fd5b}
 
 > The trial court found that during his employment with plaintiff, defendant had acquired inside knowledge about the strengths and weaknesses of plaintiff’s products — knowledge that he could use to compete against plaintiff.
@@ -78,7 +90,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > We have stated that “we will proceed with caution” when asked to enforce covenants against competitive employment because such restraints run counter to public policy favoring the right of individuals to engage in the commercial activity of their choice.
 
-- supports: `employee-non-compete-enforceability`, `restrictive-covenants-each-independently-includable`
-- source_cards: `barnes-proceed-with-caution`, `barnes-restatement-framing`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- supports: `employee-non-compete-enforceability`, `restrictive-covenants-each-independently-includable`, `training-repayment`
+- source_cards: `barnes-proceed-with-caution`, `barnes-restatement-framing`, `vt-sop-sys-caution-training`
+- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md), [Stay-or-Pay and Employee Repayment in Vermont](../stay-or-pay/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=We%20have%20stated%20that%20%E2%80%9Cwe,commercial%20activity%20of%20their%20choice.>

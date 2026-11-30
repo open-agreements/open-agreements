@@ -1,5 +1,14 @@
 # Ai Layoffs Update Log
 
+## 2026-11-28
+* **Update**: topics: narrow claims the peer reviewer found unsupported (031bc79)
+* **Update**: content(retention-bonus-ai): drop the unsourced no-regulatory-mandate claim from the Farient card (#3364) (0910323)
+* **Update**: content(business-rationale): cite 42 U.S.C. 2000e-2(k)(1)(A), not the (m) motivating-factor text (#3342) (5bdb724)
+* **Update**: topics: drop the Dynamex comparison and the transparency clause the excerpts do not support (5f38c31)
+* **Update**: topics: narrow the EU date sentences to Annex III systems; drop the uncited SEP AI-priority clause (9aa651a)
+* **Update**: contractor-displacement-ai-efficiency: DOL final contractor rule (91 FR 75646, eff. Jan 22, 2027); EU Annex III date moved to Dec 2, 2027 (ab445ee)
+* **Update**: content(ai-layoff): state Washington's June 30, 2027 near-total non-compete ban beside the layoff-pay rule (b6ed670)
+
 ## 2026-10-19
 * **Update**: Tie Colorado SB26-189 cards to their quotes and keep the human-review limit (1db2885)
 * **Update**: Give each Colorado statement same-question support and trim unsupported SB24-205 history (3c97385)

@@ -2,10 +2,10 @@
 jurisdiction: "Texas"
 slug: texas
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/texas
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/texas · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/texas · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Texas[^about]
 
@@ -35,7 +35,7 @@ A question-by-question summary of Texas non-compete law under the Covenants Not 
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Unsettled — any extension must satisfy § 15.50(a) reasonableness |
-| **Maximum length set by law** | No statutory limit (1 year for covered physicians/health-care) |
+| **Maximum length set by law** | No statutory limit (1 year for covered physician/health-care covenants entered or renewed on/after Sept. 1, 2025) |
 
 ## Are employee non-compete agreements enforceable in Texas? {#employee-non-compete-enforceability}
 
@@ -154,30 +154,30 @@ Employers often pair a non-compete claim with a trade-secret claim precisely bec
 
 ## What special rules apply to Texas physician non-competes? {#physician-noncompetes}
 
-**Short answer.** Several statutory conditions, plus a 2025 good-cause rule. A physician covenant is enforceable only if it meets § 15.50(b)'s conditions, including a buyout capped at the physician's total annual salary and wages [^bc-1550b-buyout]. As amended by SB 1318, a physician covenant is void if the physician is involuntarily discharged without good cause [^bc-1550d-goodcause].
+**Short answer.** A Texas physician non-compete is enforceable only if it meets § 15.50(b)'s conditions, including a buyout option [^bc-1550b-buyout]. For a covenant entered into or renewed on or after September 1, 2025, SB 1318 caps the buyout at the physician's total annual salary and wages, limits the covenant to one year and five miles, and makes it void if the physician is involuntarily discharged without good cause. An earlier covenant that has not been renewed stays under the prior law [^bc-1550b-buyout][^bc-1550b4-limits][^bc-1550d-goodcause][^sb1318-sec4-physician].
 
-Texas has regulated physician non-competes for decades through § 15.50(b), which layers specific requirements on top of the general test, including patient-list access, medical-record access, continuity-of-care protection, and a buyout option. The buyout cap is a defining feature: the covenant must let the physician buy out of the restraint for no more than the physician's total annual salary and wages at the time of termination [^bc-1550b-buyout].
+Texas has regulated physician non-competes for decades through § 15.50(b), which layers specific requirements on top of the general test, including patient-list access, medical-record access, continuity-of-care protection, and a buyout option. As amended by SB 1318, the statute caps that buyout: the covenant must let the physician buy out of the restraint for no more than the physician's total annual salary and wages at the time of termination [^bc-1550b-buyout].
 
-Senate Bill 1318, effective September 1, 2025, tightened these rules. Among other changes, it added a good-cause condition: a physician non-compete is void and unenforceable if the physician is involuntarily discharged without good cause [^bc-1550d-goodcause].
+Senate Bill 1318, effective September 1, 2025, tightened these rules for covenants entered into or renewed on or after that date. A covenant entered into or renewed before then is governed by the law in effect when it was signed or renewed [^sb1318-sec4-physician]. Among other changes, it added a good-cause condition: a physician non-compete is void and unenforceable if the physician is involuntarily discharged without good cause [^bc-1550d-goodcause].
 
 "a covenant not to compete relating to the practice of medicine is void and unenforceable against a person licensed as a physician by the Texas Medical Board if the physician is involuntarily discharged from contract or employment without good cause."[^bc-1550d-goodcause]
 
 The statute supplies its own definition. Good cause means a reasonable basis for discharge that is directly related to the physician's conduct, job performance, or employment record, so a discharge for genuine performance or conduct problems can leave the covenant intact, while a no-fault termination cannot [^bc-1550d-goodcause].
 
-Section 15.50(b) also caps a physician covenant at a one-year duration and a five-mile radius from the physician's primary practice location and requires the terms to be clearly and conspicuously stated in writing [^bc-1550b4-limits]. Those are statutory ceilings for the covered physician covenant, not a safe harbor that makes any covenant within them automatically reasonable in other contexts. A separate carve-out protects ownership: the physician requirements do not apply to a physician's business ownership interest in a licensed hospital or licensed ambulatory surgical center [^bc-1550c-ownership]. And for integrated-care structures, the statute provides that practicing medicine, for these purposes, does not include managing or directing medical services in an administrative capacity [^bc-1550b1-admin], which preserves room for certain management arrangements.
+For a covenant entered into or renewed on or after September 1, 2025, Section 15.50(b) also caps a physician covenant at a one-year duration and a five-mile radius from the physician's primary practice location and requires the terms to be clearly and conspicuously stated in writing [^bc-1550b4-limits][^sb1318-sec4-physician]. Those are statutory ceilings for the covered physician covenant, not a safe harbor that makes any covenant within them automatically reasonable in other contexts. A separate carve-out protects ownership: the physician requirements do not apply to a physician's business ownership interest in a licensed hospital or licensed ambulatory surgical center [^bc-1550c-ownership]. And for integrated-care structures, the statute provides that practicing medicine, for these purposes, does not include managing or directing medical services in an administrative capacity [^bc-1550b1-admin], which preserves room for certain management arrangements.
 
 "the practice of medicine does not include managing or directing medical services in an administrative capacity for a medical practice or other health care provider."[^bc-1550b1-admin]
 
 > [!NOTE]
 > **Practice note.**
 >
-> Do not reuse a general Texas non-compete for a physician. Section 15.50(b) requires patient-list and record access, continuity-of-care terms, and a salary-capped buyout, and since September 1, 2025 the covenant is void if the physician is fired without good cause [^bc-1550b-buyout][^bc-1550d-goodcause].
+> A general Texas non-compete form reused for a physician without the patient-list and record access, continuity-of-care, and buyout provisions leaves the physician covenant unenforceable under § 15.50(b). If it was entered into or renewed on or after September 1, 2025, it also needs the salary-capped buyout and does not survive a discharge without good cause [^bc-1550b-physician-conditions][^bc-1550b-buyout][^bc-1550d-goodcause][^sb1318-sec4-physician].
 
 ## What does SB 1318 require for dentists, nurses, and physician assistants? {#health-care-practitioners}
 
-**Short answer.** A new statutory cap, effective September 1, 2025. Section 15.501, added by SB 1318, makes a non-compete unenforceable against a dentist, professional or vocational nurse, or physician assistant unless it provides a salary-capped buyout, expires within one year, is limited to a five-mile radius, and is clearly and conspicuously in writing [^bc-15501-hcp].
+**Short answer.** A Texas non-compete with a dentist, nurse, or physician assistant entered into or renewed on or after September 1, 2025 is enforceable only subject to four statutory conditions. Section 15.501, added by SB 1318, requires a salary-capped buyout, expiry within one year, a five-mile radius limit, and clear and conspicuous written terms [^bc-15501-hcp][^sb1318-sec4-hcp].
 
-Before 2025, the statutory buyout-and-limits regime applied chiefly to physicians. SB 1318 extended a parallel set of limits to a broader group of health-care practitioners by enacting § 15.501, effective September 1, 2025 [^bc-15501-hcp]. The section defines that group precisely as licensed dentists, professional or vocational nurses, and physician assistants [^bc-15501a-def].
+Before 2025, the statutory buyout-and-limits regime applied chiefly to physicians. SB 1318 extended a parallel set of limits to a broader group of health-care practitioners by enacting § 15.501, which applies to covenants entered into or renewed on or after September 1, 2025 [^bc-15501-hcp][^sb1318-sec4-hcp]. The section defines that group precisely as licensed dentists, professional or vocational nurses, and physician assistants [^bc-15501a-def].
 
 "A covenant not to compete relating to the practice of dentistry or nursing, or practice as a physician assistant, as applicable, is not enforceable against a health care practitioner unless the covenant: (1) provides for a buyout of the covenant by the health care practitioner in an amount that is not greater than the practitioner's total annual salary and wages at the time of termination of the practitioner's contract or employment; (2) expires not later than the one-year anniversary of the date the contract or employment has been terminated; (3) limits the geographical area subject to the covenant to no more than a five-mile radius from the location at which the health care practitioner primarily practiced before the contract or employment terminated; and (4) has terms and conditions that are clearly and conspicuously stated in writing."[^bc-15501-hcp]
 
@@ -186,7 +186,7 @@ These four requirements mirror the physician buyout, one-year, and five-mile str
 > [!NOTE]
 > **Practice note.**
 >
-> Do not apply an unlimited or out-of-state non-compete to a Texas dentist, nurse, or physician assistant on or after September 1, 2025. Section 15.501 makes such a covenant unenforceable unless it includes a salary-capped buyout, a one-year expiry, a five-mile limit, and clear, conspicuous written terms [^bc-15501-hcp].
+> An unlimited or out-of-state non-compete signed with or renewed for a Texas dentist, nurse, or physician assistant on or after September 1, 2025 is unenforceable under § 15.501 unless it includes a salary-capped buyout, a one-year expiry, a five-mile limit, and clear, conspicuous written terms [^bc-15501-hcp][^sb1318-sec4-hcp].
 
 ## Can a choice-of-law or forum-selection clause change the outcome in Texas? {#choice-of-law-forum}
 
@@ -254,7 +254,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Texas. This article synthesizes Texas primary law and is not legal advice from a Texas-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Texas*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/texas.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Texas. This article synthesizes Texas primary law and is not legal advice from a Texas-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Texas*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/texas.
 
 [^bc-1550a-test]: **Tex. Bus. & Com. Code § 15.50** — "a covenant not to compete is enforceable if it is ancillary to or part of an otherwise enforceable agreement at the time the agreement is made to the extent that it contains limitations as to time, geographical area, and scope of activity to be restrained that are reasonable and do not impose a greater restraint than is necessary to protect the goodwill or other business interest of the promisee." *Tex. Bus. & Com. Code § 15.50(a).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
 
@@ -290,15 +290,21 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^bc-1550b-buyout]: **Tex. Bus. & Com. Code § 15.50** — "the covenant must provide for a buyout of the covenant by the physician in an amount that is not greater than the physician's total annual salary and wages at the time of termination of the contract or employment;" *Tex. Bus. & Com. Code § 15.50(b)(2).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
 
+[^bc-1550b4-limits]: **Tex. Bus. & Com. Code § 15.50** — "(A) expire not later than the one-year anniversary of the date the contract or employment has been terminated; (B) limit the geographical area subject to the covenant to no more than a five-mile radius from the location at which the physician primarily practiced before the contract or employment terminated; and (C) have terms and conditions clearly and conspicuously stated in writing." *Tex. Bus. & Com. Code § 15.50(b)(4).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
+
 [^bc-1550d-goodcause]: **Tex. Bus. & Com. Code § 15.50** — "a covenant not to compete relating to the practice of medicine is void and unenforceable against a person licensed as a physician by the Texas Medical Board if the physician is involuntarily discharged from contract or employment without good cause. For purposes of this subsection, ‘good cause’ means a reasonable basis for discharge of a physician from contract or employment that is directly related to the physician's conduct, including the physician's conduct on the job or otherwise, job performance, and contract or employment record." *Tex. Bus. & Com. Code § 15.50(d).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
 
-[^bc-1550b4-limits]: **Tex. Bus. & Com. Code § 15.50** — "(A) expire not later than the one-year anniversary of the date the contract or employment has been terminated; (B) limit the geographical area subject to the covenant to no more than a five-mile radius from the location at which the physician primarily practiced before the contract or employment terminated; and (C) have terms and conditions clearly and conspicuously stated in writing." *Tex. Bus. & Com. Code § 15.50(b)(4).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
+[^sb1318-sec4-physician]: **Tex. S.B. 1318, 89th Leg., R.S. (2025)** — "The changes in law made by this Act apply only to a covenant not to compete entered into or renewed on or after the effective date of this Act. A covenant not to compete entered into or renewed before the effective date of this Act is governed by the law in effect on the date the covenant was entered into or renewed, and the former law is continued in effect for that purpose. SECTION 5. This Act takes effect September 1, 2025." *Tex. S.B. 1318, 89th Leg., R.S., §§ 4–5 (2025) (eff. Sept. 1, 2025).* <https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.htm>
 
 [^bc-1550c-ownership]: **Tex. Bus. & Com. Code § 15.50** — "Subsection (b) does not apply to a physician's business ownership interest in a licensed hospital or licensed ambulatory surgical center." *Tex. Bus. & Com. Code § 15.50(c).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
 
 [^bc-1550b1-admin]: **Tex. Bus. & Com. Code § 15.50** — "the practice of medicine does not include managing or directing medical services in an administrative capacity for a medical practice or other health care provider." *Tex. Bus. & Com. Code § 15.50(b-1).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
 
+[^bc-1550b-physician-conditions]: **Tex. Bus. & Com. Code § 15.50** — "(b) A covenant not to compete relating to the practice of medicine is enforceable against a person licensed as a physician by the Texas Medical Board if such covenant complies with the following requirements: (1) the covenant must: (A) not deny the physician access to a list of the physician's patients whom the physician had seen or treated within one year of termination of the contract or employment; (B) provide access to medical records of the physician's patients upon authorization of the patient and any copies of medical records for a reasonable fee as established by the Texas Medical Board under Section 159.008 , Occupations Code; and (C) provide that any access to a list of patients or to patients' medical records after termination of the contract or employment shall not require such list or records to be provided in a format different than that by which such records are maintained except by mutual consent of the parties to the contract; (2) the covenant must provide for a buyout of the covenant by the physician in an amount that is not greater than the physician's total annual salary and wages at the time of termination of the contract or employment; (3) the covenant must provide that the physician will not be prohibited from providing continuing care and treatment to a specific patient or patients during the course of an acute illness even after the contract or employment has been terminated;" *Tex. Bus. & Com. Code § 15.50(b)(1)–(3).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
+
 [^bc-15501-hcp]: **Tex. Bus. & Com. Code § 15.501** — "A covenant not to compete relating to the practice of dentistry or nursing, or practice as a physician assistant, as applicable, is not enforceable against a health care practitioner unless the covenant: (1) provides for a buyout of the covenant by the health care practitioner in an amount that is not greater than the practitioner's total annual salary and wages at the time of termination of the practitioner's contract or employment; (2) expires not later than the one-year anniversary of the date the contract or employment has been terminated; (3) limits the geographical area subject to the covenant to no more than a five-mile radius from the location at which the health care practitioner primarily practiced before the contract or employment terminated; and (4) has terms and conditions that are clearly and conspicuously stated in writing." *Tex. Bus. & Com. Code § 15.501(b).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
+
+[^sb1318-sec4-hcp]: **Tex. S.B. 1318, 89th Leg., R.S. (2025)** — "The changes in law made by this Act apply only to a covenant not to compete entered into or renewed on or after the effective date of this Act. A covenant not to compete entered into or renewed before the effective date of this Act is governed by the law in effect on the date the covenant was entered into or renewed, and the former law is continued in effect for that purpose. SECTION 5. This Act takes effect September 1, 2025." *Tex. S.B. 1318, 89th Leg., R.S., §§ 4–5 (2025) (eff. Sept. 1, 2025).* <https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01318F.htm>
 
 [^bc-15501a-def]: **Tex. Bus. & Com. Code § 15.501** — "(1) a person licensed by the State Board of Dental Examiners to practice dentistry in this state; (2) a person licensed under Chapter 301 , Occupations Code, to engage in professional or vocational nursing; or (3) a physician assistant licensed under Chapter 204 , Occupations Code." *Tex. Bus. & Com. Code § 15.501(a).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
 

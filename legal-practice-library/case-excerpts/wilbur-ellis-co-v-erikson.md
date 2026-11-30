@@ -7,7 +7,7 @@ description: >-
 citation: 'Wilbur-Ellis Co. v. Erikson, 103 F.4th 1352, 1357 (8th Cir. 2024).'
 resource: >-
   https://www.courtlistener.com/opinion/9511796/wilbur-ellis-company-v-kevin-erikson/
-timestamp: '2026-07-01'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-dakota'

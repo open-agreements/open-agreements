@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'DeSantis v. Wackenhut Corp., 793 S.W.2d 670 (Tex. 1990).'
 resource: 'https://www.courtlistener.com/opinion/2376061/desantis-v-wackenhut-corp/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/texas'

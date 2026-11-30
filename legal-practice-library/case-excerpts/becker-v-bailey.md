@@ -4,7 +4,7 @@ title: Becker v. Bailey
 description: 'Becker v. Bailey, 268 Md. 93 (1973). — quoted in 2 document(s).'
 citation: 'Becker v. Bailey, 268 Md. 93 (1973).'
 resource: 'https://www.courtlistener.com/opinion/2322561/becker-v-bailey/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maryland'

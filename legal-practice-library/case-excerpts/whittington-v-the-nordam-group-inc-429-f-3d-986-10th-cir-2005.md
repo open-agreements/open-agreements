@@ -7,7 +7,7 @@ description: >-
 citation: 'Whittington v. The Nordam Group Inc., 429 F.3d 986 (10th Cir. 2005).'
 resource: >-
   https://www.courtlistener.com/opinion/166694/whittington-v-the-nordam-group-inc
-timestamp: '2026-04-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

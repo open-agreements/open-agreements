@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Southwest Airlines Co. v. Saxon, 596 U.S. 450 (2022).'
 resource: 'https://www.courtlistener.com/opinion/6475112/southwest-airlines-co-v-saxon/'
-timestamp: '2026-09-30'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

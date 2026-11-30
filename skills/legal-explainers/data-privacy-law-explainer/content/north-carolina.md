@@ -2,10 +2,10 @@
 jurisdiction: "North Carolina"
 slug: north-carolina
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-11"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-12-08"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/north-carolina
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/north-carolina · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/north-carolina · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # North Carolina Consumer Privacy Law[^about]
 
@@ -100,7 +100,7 @@ The absence of a cure period is a structural point, not an oversight — North C
 
 Pending proposals could change that, but no comprehensive consumer-privacy law has been enacted as of this review. The durable planning assumption is the current one: injured-consumer treble-damages suits where a section expressly bridges to § 75-1.1, Attorney General breach-report intake under § 75-65(e1), and sector regulators (the FTC, federal banking agencies, HHS) layered on top for businesses inside the federal regimes. For the student-privacy statute the Attorney General is also the named enforcer — it may bring a civil action for injunctive and other equitable relief, and that section creates no private right of action [^enforce-115c-ag].
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not North Carolina. This article synthesizes North Carolina primary law and is not legal advice from a North Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *North Carolina Consumer Privacy Law*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/practice-guides/privacy/us/north-carolina.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not North Carolina. This article synthesizes North Carolina primary law and is not legal advice from a North Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *North Carolina Consumer Privacy Law*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/north-carolina.
 
 [^itpa-7560-title]: **N.C. Gen. Stat. § 75-60** — "This Article shall be known and may be cited as the ‘Identity Theft Protection Act’." *N.C. Gen. Stat. § 75-60.* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-60.html>
 
@@ -108,7 +108,7 @@ Pending proposals could change that, but no comprehensive consumer-privacy law h
 
 [^itpa-115c-student-targeting]: **N.C. Gen. Stat. § 115C-401.2** — "Engage in targeted advertising on the operator's site, service, or application, or target advertising on any other site, service, or application if the targeting of the advertising is based on any information, including covered information and persistent unique identifiers, that the operator has acquired because of the use of that operator's site, service, or application for K-12 school purposes." *N.C. Gen. Stat. § 115C-401.2(b)(1).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-401.2.html>
 
-[^itpa-115c-student]: **N.C. Gen. Stat. § 115C-401.2** — "Sell or rent a student's information, including covered information." *N.C. Gen. Stat. § 115C-401.2(b)(3).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-401.2.html>
+[^itpa-115c-student]: **N.C. Gen. Stat. § 115C-401.2** — "An operator shall not knowingly do any of the following: (1) Engage in targeted advertising on the operator's site, service, or application, or target advertising on any other site, service, or application if the targeting of the advertising is based on any information, including covered information and persistent unique identifiers, that the operator has acquired because of the use of that operator's site, service, or application for K-12 school purposes. (2) Use information, including persistent unique identifiers, created or gathered by the operator's site, service, or application, to amass a profile about a student except in furtherance of K-12 school purposes. As used in this subdivision, ‘amass a profile’ does not include the collection and retention of account information that remains under the control of the student, the student's parent or guardian, or K-12 school. (3) Sell or rent a student's information, including covered information." *N.C. Gen. Stat. § 115C-401.2(b)(3).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-401.2.html>
 
 [^itpa-583215-genetic]: **N.C. Gen. Stat. § 58-3-215** — "No insurer shall: (1) Raise the premium or contribution rates paid by a group for a group health benefit plan on the basis of genetic information obtained about an individual member of the group. (2) Refuse to issue or deliver a health benefit plan because of genetic information obtained about any person to be insured by the health benefit plan. (3) Charge a higher premium rate or charge for a health benefit plan because of genetic information obtained about any person to be insured by the health benefit plan." *N.C. Gen. Stat. § 58-3-215(c).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-3-215.html>
 
@@ -158,7 +158,7 @@ Pending proposals could change that, but no comprehensive consumer-privacy law h
 
 [^rights-7563-freeze]: **N.C. Gen. Stat. § 75-63** — "A consumer may place a security freeze on the consumer's credit report by making a request to a consumer reporting agency in accordance with this subsection." *N.C. Gen. Stat. § 75-63(a).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-63.html>
 
-[^rights-7562-ssn]: **N.C. Gen. Stat. § 75-62** — "Sell, lease, loan, trade, rent, or otherwise intentionally disclose an individual's social security number to a third party without written consent to the disclosure from the individual, when the party making the disclosure knows or in the exercise of reasonable diligence would have reason to believe that the third party lacks a legitimate purpose for obtaining the individual's social security number." *N.C. Gen. Stat. § 75-62(a)(6).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-62.html>
+[^rights-7562-ssn]: **N.C. Gen. Stat. § 75-62** — "(a) Except as provided in subsection (b) of this section, a business may not do any of the following: (1) Intentionally communicate or otherwise make available to the general public an individual's social security number. (2) Intentionally print or imbed an individual's social security number on any card required for the individual to access products or services provided by the person or entity. (3) Require an individual to transmit his or her social security number over the internet, unless the connection is secure or the social security number is encrypted. (4) Require an individual to use his or her social security number to access a website, unless a password or unique personal identification number or other authentication device is also required to access the website. (5) Print an individual's social security number on any materials that are mailed to the individual, unless state or federal law requires the social security number to be on the document to be mailed. (6) Sell, lease, loan, trade, rent, or otherwise intentionally disclose an individual's social security number to a third party without written consent to the disclosure from the individual, when the party making the disclosure knows or in the exercise of reasonable diligence would have reason to believe that the third party lacks a legitimate purpose for obtaining the individual's social security number." *N.C. Gen. Stat. § 75-62(a)(6).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-62.html>
 
 [^rights-7566-publication]: **N.C. Gen. Stat. § 75-66** — "It shall be a violation of this section for any person to knowingly broadcast or publish to the public on radio, television, cable television, in a writing of any kind, or on the internet, the personal information of another with actual knowledge that the person whose personal information is disclosed has previously objected to any such disclosure." *N.C. Gen. Stat. § 75-66(a).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-66.html>
 

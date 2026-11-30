@@ -49,7 +49,7 @@
       "description": "A clause-by-clause reviewer checklist for employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement.",
       "eyebrow": "Reviewer Checklist",
       "coverage": "Jurisdiction-neutral (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -188,8 +188,8 @@
             "title": "820 ILCS 90/10(a)",
             "citation": "820 ILCS 90/10(a).",
             "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm",
-            "proposition": "Illinois voids employee non-competes unless the employee's actual or expected annualized earnings exceed a statutory floor.",
-            "verbatimQuote": "No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year.",
+            "proposition": "Illinois bars employee non-competes unless the employee's actual or expected annualized earnings exceed a statutory floor of $75,000, which rises to $80,000 on January 1, 2027 and steps up again in 2032 and 2037.",
+            "verbatimQuote": "No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year. This amount shall increase to $80,000 per year beginning on January 1, 2027, $85,000 per year beginning on January 1, 2032, and $90,000 per year beginning on January 1, 2037.",
             "anchor": "https://openagreements.org/checklists/non-compete/us#src-il-noncompete-floor"
           }
         ]

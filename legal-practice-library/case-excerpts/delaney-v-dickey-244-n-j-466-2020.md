@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Delaney v. Dickey, 244 N.J. 466, 242 A.3d 257 (2020).'
 resource: 'https://www.njcourts.gov/system/files/court-opinions/2020/a_30_19.pdf'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

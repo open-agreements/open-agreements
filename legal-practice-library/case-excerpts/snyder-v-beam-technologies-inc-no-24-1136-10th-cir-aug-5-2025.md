@@ -6,7 +6,7 @@ description: >-
   quoted in 1 document(s).
 citation: 'Snyder v. Beam Technologies, Inc., No. 24-1136 (10th Cir. Aug. 5, 2025).'
 resource: 'https://www.courtlistener.com/opinion/10648006/snyder-v-beam-technologies'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

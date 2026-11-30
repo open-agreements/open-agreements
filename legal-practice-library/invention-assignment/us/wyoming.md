@@ -13,7 +13,7 @@ description: >-
   operates as a covenant not to compete risks voidness under Wyo. Stat. §
   1-23-108 unless a statutory exception applies.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/wyoming'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 tags:
   - invention-assignment
   - Wyoming
@@ -37,7 +37,7 @@ Wyoming has also decided how easily an employer may put such a contract in place
 
 "no additional consideration is required to support an employee's post-employment execution of an agreement to assign intellectual property to his employer."[^preston-continued-employment-consideration]
 
-That holding makes assignment agreements easier to roll out mid-employment in Wyoming than non-competes. For non-competes signed by an existing employee, Wyoming requires separate consideration beyond continued employment; *Preston* expressly declined to extend that requirement to assignment agreements because an assignment affects property rights rather than restraining trade [^hopper-separate-consideration][^preston-continued-employment-consideration].
+That holding makes assignment agreements easier to roll out mid-employment in Wyoming than non-competes. For non-competes signed by an existing employee, Wyoming requires separate consideration beyond continued employment; *Preston* expressly declined to extend that requirement to assignment agreements because an assignment affects property rights rather than restraining trade [^hopper-separate-consideration][^preston-continued-employment-consideration]. For agreements signed on or after July 1, 2025, most employee non-competes are void under Wyo. Stat. § 1-23-108(a) unless an exception applies, so the separate-consideration rule matters only for a non-compete the statute leaves standing [^sf107-applies-from-july-2025-intro][^wyo-1-23-108-void-labor-intro][^wyo-1-23-108-executive-exception-intro].
 
 The breadth is not unlimited. An assignment clause is still an ordinary contract term subject to general contract defenses, and where a clause goes beyond transferring property rights and functions as a restraint on the employee's ability to work, Wyoming's restraint-of-trade limits — including, for contracts entered into on or after July 1, 2025, a statutory void rule — come into play. The trailing-clause question below covers those limits.
 
@@ -127,7 +127,7 @@ The consequence of overreach is severe, because Wyoming abolished the blue-penci
 > [!NOTE]
 > **Practice note.**
 >
-> Do not paper a mid-employment rollout of a combined assignment-plus-non-compete agreement on continued employment alone. In Wyoming the two halves have different consideration rules — continued at-will employment supports an intellectual-property assignment [^preston-consideration-practice], but a non-compete signed by an existing employee requires separate consideration [^hopper-separate-consideration-practice] — so a hybrid agreement can have its restraint provisions fail for lack of consideration even while the assignment stands.
+> A combined assignment-plus-non-compete agreement rolled out mid-employment that names continued employment as its only consideration can keep the assignment [^preston-consideration-practice] and lose the non-compete, which for an agreement signed on or after July 1, 2025 must first fit a statutory exception and then still needs separate consideration [^sf107-applies-from-july-2025-practice][^wyo-1-23-108-void-labor][^wyo-1-23-108-trade-secret-exception][^wyo-1-23-108-executive-exception][^hopper-separate-consideration-practice].
 
 ## What does federal law require a confidentiality and invention assignment agreement in Wyoming to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 
@@ -145,7 +145,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Wyoming. This article synthesizes Wyoming primary law and is not legal advice from a Wyoming-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employee Invention Assignment in Wyoming*, OpenAgreements (last updated July 3, 2026), https://openagreements.org/practice-guides/invention-assignment/us/wyoming.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Wyoming. This article synthesizes Wyoming primary law and is not legal advice from a Wyoming-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employee Invention Assignment in Wyoming*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/invention-assignment/us/wyoming.
 
 [^preston-inventor-default]: **Preston v. Marathon Oil Co.** — "Generally an invention is the property of the inventor who conceived, developed, and perfected it, and the law protects and enforces the inventor's property rights in an invention unless he or she has contracted them away." *Preston v. Marathon Oil Co., 2012 WY 66, 277 P.3d 81 (Wyo. 2012).* <https://www.courtlistener.com/opinion/2330166/preston-v-marathon-oil-co/#:~:text=Generally%20an%20invention%20is%20the,she%20has%20contracted%20them%20away.>
 
@@ -154,6 +154,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^preston-continued-employment-consideration]: **Preston v. Marathon Oil Co.** — "no additional consideration is required to support an employee's post-employment execution of an agreement to assign intellectual property to his employer." *Preston v. Marathon Oil Co., 2012 WY 66, 277 P.3d 81 (Wyo. 2012).* <https://www.courtlistener.com/opinion/2330166/preston-v-marathon-oil-co/#:~:text=no%20additional%20consideration%20is%20required,intellectual%20property%20to%20his%20employer.>
 
 [^hopper-separate-consideration]: **Hopper v. All Pet Animal Clinic, Inc.** — "We believe strong public policy favors separate consideration." *Hopper v. All Pet Animal Clinic, Inc., 861 P.2d 531 (Wyo. 1993).* <https://www.courtlistener.com/opinion/1158134/hopper-v-all-pet-animal-clinic-inc/#:~:text=We%20believe%20strong%20public%20policy%20favors%20separate%20consideration.>
+
+[^sf107-applies-from-july-2025-intro]: **SF 107 § 2(a)** — "(a) This act shall apply to contracts entered into on and after July 1, 2025." *S.F. 107, Enrolled Act No. 87, § 2(a), 68th Leg., Gen. Sess. (Wyo. 2025).* <https://wyoleg.gov/2025/Enroll/SF0107.pdf>
+
+[^wyo-1-23-108-void-labor-intro]: **Wyo. Stat. § 1-23-108(a)** — "Any covenant not to compete that restricts the right of any person to receive compensation for performance of skilled or unskilled labor shall be void. This subsection shall not apply to: (i) Any covenant not to compete contained in a contract for the purchase and sale of a business or the assets of a business; (ii) Any covenant not to compete to the extent the covenant provides for the protection of trade secrets as defined by W.S. 6-3-501(a)(xi);" *Wyo. Stat. § 1-23-108(a)(i)-(ii) (2025) (SF 107, Enrolled Act No. 87).* <https://wyoleg.gov/2025/Enroll/SF0107.pdf>
+
+[^wyo-1-23-108-executive-exception-intro]: **Wyo. Stat. § 1-23-108(a)(iv)** — "Executive and management personnel and officers and employees who constitute professional staff to executive and management personnel." *Wyo. Stat. § 1-23-108(a)(iv) (2025) (SF 107, Enrolled Act No. 87).* <https://wyoleg.gov/2025/Enroll/SF0107.pdf>
 
 [^preston-contract-based-duties]: **Preston v. Marathon Oil Co.** — "Generally an invention is the property of the inventor who conceived, developed, and perfected it, and the law protects and enforces the inventor's property rights in an invention unless he or she has contracted them away." *Preston v. Marathon Oil Co., 2012 WY 66, 277 P.3d 81 (Wyo. 2012).* <https://www.courtlistener.com/opinion/2330166/preston-v-marathon-oil-co/#:~:text=Generally%20an%20invention%20is%20the,she%20has%20contracted%20them%20away.>
 
@@ -193,7 +199,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^preston-consideration-practice]: **Preston v. Marathon Oil Co.** — "no additional consideration is required to support an employee's post-employment execution of an agreement to assign intellectual property to his employer." *Preston v. Marathon Oil Co., 2012 WY 66, 277 P.3d 81 (Wyo. 2012).* <https://www.courtlistener.com/opinion/2330166/preston-v-marathon-oil-co/#:~:text=no%20additional%20consideration%20is%20required,intellectual%20property%20to%20his%20employer.>
 
-[^hopper-separate-consideration-practice]: **Hopper v. All Pet Animal Clinic, Inc.** — "We believe strong public policy favors separate consideration." *Hopper v. All Pet Animal Clinic, Inc., 861 P.2d 531 (Wyo. 1993).* <https://www.courtlistener.com/opinion/1158134/hopper-v-all-pet-animal-clinic-inc/#:~:text=We%20believe%20strong%20public%20policy%20favors%20separate%20consideration.>
+[^sf107-applies-from-july-2025-practice]: **SF 107 § 2(a)** — "(a) This act shall apply to contracts entered into on and after July 1, 2025." *S.F. 107, Enrolled Act No. 87, § 2(a), 68th Leg., Gen. Sess. (Wyo. 2025).* <https://wyoleg.gov/2025/Enroll/SF0107.pdf>
+
+[^hopper-separate-consideration-practice]: **Hopper v. All Pet Animal Clinic, Inc.** — "We believe strong public policy favors separate consideration. The better view, even in the at-will relationship, is to require additional consideration to support a restrictive covenant entered into during the term of the employment." *Hopper v. All Pet Animal Clinic, Inc., 861 P.2d 531 (Wyo. 1993).* <https://www.courtlistener.com/opinion/1158134/hopper-v-all-pet-animal-clinic-inc/#:~:text=We%20believe%20strong%20public%20policy,the%20term%20of%20the%20employment.>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

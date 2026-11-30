@@ -9,7 +9,7 @@ citation: >-
   2018).
 resource: >-
   https://www.courtlistener.com/opinion/7328330/hcc-specialty-underwriters-inc-v-woodbury/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'

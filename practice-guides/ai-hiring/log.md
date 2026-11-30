@@ -1,5 +1,29 @@
 # Ai Hiring Update Log
 
+## 2026-11-28
+* **Update**: topics: narrow claims the peer reviewer found unsupported (031bc79)
+* **Update**: can-ai-make-hiring-decisions: quote Anthropic's revised Usage Policy; date the superseded version; Ogletree card describes the repealed SB24-205 (0458238)
+* **Update**: content(ai-monitoring): split the Connecticut definition card so neither quote uses an ellipsis (05821c2)
+* **Update**: topics: drop the Formal Opinion 512 human-review attribution and the undated policy end date (081407b)
+* **Update**: content(disparate-impact-ai-performance-review): cite 2000e-2(k)(1)(A) and (a); repair garbled sentence (#3350) (0b527df)
+* **Update**: content(ai-monitoring): peer-review round 3 (Connecticut definition's public-area security and prohibited-collection exclusions) (1388da6)
+* **Update**: ai-hiring-law-compliance: drop the uncited claim that the EEOC's 2022 AI documents were removed (2a6a0d6)
+* **Update**: ai-hiring-law-compliance: quote Connecticut PA 26-15 § 10's written-notice text in its own card (3297efd)
+* **Update**: content: complete-sentence quotes for the CT notice, DE § 705, CT definition and LEO 1707 cards (497c480)
+* **Update**: content(hr-ai-bias-audit): peer-review round 3 minor — narrow to disparate-impact challenges (#3298) (5bd0dbe)
+* **Update**: adverse-action-ai-driven: CFPB Circular 2024-06 withdrawn May 12, 2025; CPPA ADMT compliance date (678a89d)
+* **Update**: content(hr-ai-bias-audit): cite DCWP's enforced AEDT rule, not the proposed rule; date the EEOC guidance cards (#3298) (70a80a2)
+* **Update**: content: peer-review round 1 (CT definition and posting cards; LEO 1707 per-se and disclosure cards; full LACBA schedule plus San Diego) (8a012ca)
+* **Update**: content(ai-monitoring): peer-review round 5 (definition card quote runs through the start of the security-purpose exclusion) (91a71e4)
+* **Update**: topics: narrow the EU date sentences to Annex III systems; drop the uncited SEP AI-priority clause (9aa651a)
+* **Update**: content(disparate-impact-ai-skill): date the EEOC AI materials; cite the June 2026 enforcement plan (#3299) (a5c6beb)
+* **Update**: content(ai-employment topics): peer-review round 2 — same-question support for the Title VII, NYC audit and accommodation sentences (#3298, #3299, #3332) (b0729f5)
+* **Update**: content: Connecticut PA 26-73 monitoring notice, mis-sectioned CT/DE cards, fee-dispute source repairs (b2ed973)
+* **Update**: content(ai-employment topics): give the copied cards semantic ids; drop removed ids from the baseline (#3299, #3332, #3350) (b994003)
+* **Update**: content(ai-employment topics): peer-review round 1 — support the private-suit and OFCCP-accessibility sentences (#3298, #3299, #3332) (c0e5159)
+* **Update**: ai-hiring-law-compliance: Connecticut PA 26-15, EEOC National Enforcement Plan, California SB 947, IDHR rule withdrawal (c81d8f3)
+* **Update**: topics: narrow the EEOC overlay sentences to what the quoted guidance says (f48691a)
+
 ## 2026-11-06
 * **Update**: Cite the archived in-force Anthropic Usage Policy on the AI hiring topic (2e376d5)
 

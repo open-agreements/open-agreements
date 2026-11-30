@@ -10,7 +10,7 @@ citation: >-
   J), citing Herbert Morris Ltd v Saxelby [1916] 1 AC 688 and Lindner v
   Murdock's Garage (1950) 83 CLR 628.
 resource: 'https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/1993/113.html'
-timestamp: '2026-06-10'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/au/tasmania'

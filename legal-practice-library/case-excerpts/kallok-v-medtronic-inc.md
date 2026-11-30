@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Kallok v. Medtronic, Inc., 573 N.W.2d 356 (Minn. 1998).'
 resource: 'https://www.courtlistener.com/opinion/1251773/kallok-v-medtronic-inc/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/minnesota'

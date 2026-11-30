@@ -9,7 +9,7 @@ description: >-
   who enforces it — with links to every state's practice note and the 50-state
   survey.
 resource: 'https://openagreements.org/practice-guides/privacy/us'
-timestamp: '2026-10-19'
+timestamp: '2026-11-28'
 tags:
   - privacy
 ---
@@ -80,7 +80,7 @@ In the baseline states, enforcement runs through general consumer-protection and
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-19. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + 50-state + DC coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Privacy Policies: What U.S. State Privacy Laws Require a Business to Post, Say, and Honor*, OpenAgreements (last updated October 19, 2026), https://openagreements.org/practice-guides/privacy/us.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + 50-state + DC coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Privacy Policies: What U.S. State Privacy Laws Require a Business to Post, Say, and Honor*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us.
 
 [^tx-tdpsa-privacy-notice-duty]: **Tex. Bus. & Com. Code § 541.102** — "A controller shall provide consumers with a reasonably accessible and clear privacy notice that includes: (1) the categories of personal data processed by the controller, including, if applicable, any sensitive data processed by the controller; (2) the purpose for processing personal data; (3) how consumers may exercise their consumer rights under Subchapter B, including the process by which a consumer may appeal a controller's decision with regard to the consumer's request; (4) if applicable, the categories of personal data that the controller shares with third parties; (5) if applicable, the categories of third parties with whom the controller shares personal data; and (6) a description of the methods required under Section 541.055 through which consumers can submit requests to exercise their consumer rights under this chapter." *Tex. Bus. & Com. Code § 541.102(a).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm>
 
@@ -116,7 +116,7 @@ In the baseline states, enforcement runs through general consumer-protection and
 
 [^tx-tdpsa-sensitive-consent]: **Tex. Bus. & Com. Code § 541.101** — "process the sensitive data of a consumer without obtaining the consumer's consent, or, in the case of processing the sensitive data of a known child, without processing that data in accordance with the Children's Online Privacy Protection Act of 1998 (15 U.S.C. Section 6501 et seq.)." *Tex. Bus. & Com. Code § 541.101(b)(4).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm>
 
-[^va-vcdpa-sensitive-consent]: **Va. Code § 59.1-578** — "process sensitive data concerning a consumer without obtaining the consumer's consent, or, in the case of the processing of sensitive data concerning a known child, without processing such data in accordance with the federal Children's Online Privacy Protection Act" *Va. Code § 59.1-578(A)(5).* <https://law.lis.virginia.gov/vacode/59.1-578/>
+[^va-vcdpa-sensitive-consent]: **Va. Code § 59.1-578** — "5. Not process sensitive data concerning a consumer without obtaining the consumer's consent, or, in the case of the processing of sensitive data concerning a known child, without processing such data in accordance with the federal Children's Online Privacy Protection Act (15 U.S.C. § 6501 et seq.); and 6. Not sell or offer for sale precise geolocation data concerning a consumer." *Va. Code § 59.1-578(A)(5)–(6) (subdivision 6 added by 2026 Va. Acts c. 820).* <https://law.lis.virginia.gov/vacode/59.1-578/>
 
 [^ia-icdpa-sensitive-optout]: **Iowa Code § 715D.4** — "A controller shall not process sensitive data collected from a consumer for a nonexempt purpose without the consumer having been presented with clear notice and an opportunity to opt out of such processing, or, in the case of the processing of sensitive data concerning a known child, without processing such data in accordance with the federal Children’s Online Privacy Protection Act, 15 U.S.C. §6501 et seq." *Iowa Code § 715D.4(2).* <https://www.legis.iowa.gov/docs/code/2025/715D.4.pdf>
 

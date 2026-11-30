@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Phoenix Capital, Inc. v. Dowell, 176 P.3d 835 (Colo. App. 2007).'
 resource: 'https://www.courtlistener.com/opinion/2633761/phoenix-capital-inc-v-dowell/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

@@ -7,7 +7,7 @@ description: >-
 citation: 'Soto v. State Indus. Prods., Inc., 642 F.3d 67 (1st Cir. 2011).'
 resource: >-
   https://www.courtlistener.com/opinion/214787/soto-v-state-industrial-products-inc/
-timestamp: '2026-06-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/puerto-rico'

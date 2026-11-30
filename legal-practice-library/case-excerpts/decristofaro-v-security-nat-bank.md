@@ -7,7 +7,7 @@ description: >-
 citation: 'DeCristofaro v. Sec. Nat''l Bank, 664 P.2d 167, 168-69 (Alaska 1983).'
 resource: >-
   https://www.courtlistener.com/opinion/1234367/decristofaro-v-security-national-bank/
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/alaska'

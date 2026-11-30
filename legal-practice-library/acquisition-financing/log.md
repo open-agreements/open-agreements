@@ -1,5 +1,12 @@
 # Acquisition Financing Update Log
 
+## 2026-11-28
+* **Update**: content(sba-7a-equity): cite the veteran-exception qualifier in the worked-example opening (advisory) (132aad7)
+* **Update**: content(sba-7a-equity): add SBA's temporary Veteran Business Acquisition exception to the half cap (30e4628)
+* **Update**: content: peer-review round 2 fixes (Soroban disposition card; shorter SBA answers) (be70ebe)
+* **Update**: content(sba-7a-equity): peer-review round 4 (veteran-exception source conditions; full eligibility window) (d89ccd3)
+* **Update**: content: peer-review round 1 fixes (VA Rule 1.16(e) copies paragraph; SBA operating-company ownership) (ed31db9)
+
 ## 2026-11-14
 * **Update**: SBA 7(a) guide: second peer-review round (#2328) (1875825)
 * **Update**: SBA 7(a) guide: bookmark-test fixes (loan term, before/after table, lender floor) (#2328) (1d60ad6)

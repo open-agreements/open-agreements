@@ -7,7 +7,7 @@ description: >-
 citation: 'United Laboratories, Inc. v. Kuykendall, 322 N.C. 643 (1988).'
 resource: >-
   https://www.courtlistener.com/opinion/1294109/united-laboratories-inc-v-kuykendall/
-timestamp: '2026-06-30'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'

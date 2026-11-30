@@ -9,7 +9,7 @@ citation: >-
   2009).
 resource: >-
   https://www.courtlistener.com/opinion/1050674/columbus-medical-services-llc-v-thomas/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/tennessee'

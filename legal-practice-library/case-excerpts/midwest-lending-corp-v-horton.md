@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Midwest Lending Corp. v. Horton, 2023 IL App (3d) 220132.'
 resource: 'https://www.courtlistener.com/opinion/9401053/midwest-lending-corp-v-horton/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/illinois'

@@ -11,7 +11,7 @@ description: >-
   attorney-fee recovery, trade-secret alternatives, and the pending HB 269 and
   SB 673 bills.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/north-carolina'
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - North Carolina
@@ -190,7 +190,7 @@ The court applies a set of public-health factors to that question.
 
 ## Can an out-of-state employer force a North Carolina non-compete dispute into another state's courts? {#out-of-state-employers}
 
-**Short answer.** Not for a contract entered into in North Carolina. North Carolina voids any provision in a contract entered into in the State that requires a lawsuit or arbitration arising from the contract to be brought or heard in another state [^q9-gs-22b-3]. A national employer that drops its standard out-of-state forum or venue clause into an agreement entered into in North Carolina cannot count on that clause to move the dispute out of state. Section 22B-3 reaches forum and arbitration provisions; it does not by itself void an out-of-state choice-of-law clause.
+**Short answer.** North Carolina generally voids out-of-state litigation clauses in contracts entered into in the State, subject to Section 22B-3's exceptions [^q9-gs-22b-3]. Those exceptions are non-consumer loan transactions and a proceeding commenced in another state with the consent of all parties to the contract at the time the dispute arises [^q9-gs-22b-3]. A national employer that drops its standard out-of-state court forum or venue clause into an agreement entered into in North Carolina cannot count on that clause to move the dispute out of state. An arbitration clause is the exception: when the Federal Arbitration Act applies to the agreement, the North Carolina Court of Appeals holds that the Act preempts Section 22B-3, so an out-of-state arbitration venue can be enforced [^nc-earnhardt-faa-preempts-22b-3]. Section 22B-3 does not by itself void an out-of-state choice-of-law clause.
 
 Section 22B-3 directly targets out-of-state forum-selection clauses.
 
@@ -199,7 +199,7 @@ Section 22B-3 directly targets out-of-state forum-selection clauses.
 > [!CAUTION]
 > **Drafting note.**
 >
-> An out-of-state forum, venue, or arbitration clause dropped into an agreement entered into in North Carolina does not move the dispute out of state: Section 22B-3 makes any such provision void and unenforceable as against public policy, so the action can proceed in a North Carolina court [^q9-gs-22b-3]. The bar reaches forum-selection and arbitration-venue terms but does not by itself void an out-of-state choice-of-law clause, so a governing-law selection and a forum selection are measured separately — and a governing-law and venue pairing that tracks where the employee actually lives and works leaves the covenant measured against the law it was drafted for.
+> An out-of-state court forum or venue clause dropped into an agreement entered into in North Carolina does not move the dispute out of state: Section 22B-3 makes such a provision void and unenforceable as against public policy, unless an exception in the statute applies, such as a proceeding all parties consent to when the dispute arises [^q9-gs-22b-3]. An arbitration clause drafted on the assumption that Section 22B-3 guarantees a North Carolina venue can leave the employee required to arbitrate elsewhere when the Federal Arbitration Act applies [^nc-earnhardt-faa-preempts-22b-3]. The statute does not by itself void an out-of-state choice-of-law clause, so a governing-law selection and a forum selection are measured separately — and a governing-law and venue pairing that tracks where the employee actually lives and works leaves the covenant measured against the law it was drafted for.
 
 ## Can a party recover attorney fees in a North Carolina non-compete dispute? {#attorney-fees}
 
@@ -272,7 +272,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not North Carolina. This article synthesizes North Carolina primary law and is not legal advice from a North Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in North Carolina*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/north-carolina.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not North Carolina. This article synthesizes North Carolina primary law and is not legal advice from a North Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in North Carolina*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/north-carolina.
 
 [^q1-ridgway-five-factor]: **Medical Staffing Network, Inc. v. Ridgway** — "To be enforceable under North Carolina law, a non-competition agreement must be: (1) in writing; (2) part of an employment contract; (3) based on valuable consideration; (4) reasonable as to time and territory; and (5) designed to protect a legitimate business interest." *Med. Staffing Network, Inc. v. Ridgway, 194 N.C. App. 649 (2009).* <https://www.courtlistener.com/opinion/1156110/medical-staffing-network-inc-v-ridgway/#:~:text=To%20be%20enforceable%20under%20North,protect%20a%20legitimate%20business%20interest.>
 
@@ -336,7 +336,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q8-zaldivar-publicpolicy]: **Aesthetic Facial & Ocular Plastic Surgery Center, P.A. v. Zaldivar** — "After carefully reviewing the covenants, we find that they are unenforceable because they violate public policy and affirm the trial court’s grant of summary judgment for defendants." *Aesthetic Facial & Ocular Plastic Surgery Ctr., P.A. v. Zaldivar, 264 N.C. App. 260 (2019).* <https://www.courtlistener.com/opinion/4601038/aesthetic-facial-ocular-plastic-surgery-ctr-pa-v-zaldivar/#:~:text=After%20carefully%20reviewing%20the%20covenants%2C,of%20summary%20judgment%20for%20defendants.>
 
-[^q9-gs-22b-3]: **N.C. Gen. Stat. § 22B-3** — "Except as otherwise provided in this section, any provision in a contract entered into in North Carolina that requires the prosecution of any action or the arbitration of any dispute that arises from the contract to be instituted or heard in another state is against public policy and is void and unenforceable." *N.C. Gen. Stat. § 22B-3.* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22B/GS_22B-3.html>
+[^q9-gs-22b-3]: **N.C. Gen. Stat. § 22B-3** — "Except as otherwise provided in this section, any provision in a contract entered into in North Carolina that requires the prosecution of any action or the arbitration of any dispute that arises from the contract to be instituted or heard in another state is against public policy and is void and unenforceable. This prohibition shall not apply to non-consumer loan transactions or to any action or arbitration of a dispute that is commenced in another state pursuant to a forum selection provision with the consent of all parties to the contract at the time that the dispute arises." *N.C. Gen. Stat. § 22B-3.* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22B/GS_22B-3.html>
+
+[^nc-earnhardt-faa-preempts-22b-3]: **Earnhardt Plumbing, LLC v. Thomas Builders, Inc.** — "We have previously resolved the conflict between N.C. Gen. Stat. § 22B-3 and this policy, holding when the FAA applies to a contract the forum-selection clause contained in that contract is enforceable even if the forum designation is against the law and public policy of North Carolina." *Earnhardt Plumbing, LLC v. Thomas Builders, Inc., No. COA25-36 (N.C. Ct. App. Nov. 19, 2025).* <https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/#:~:text=We%20have%20previously%20resolved%20the,public%20policy%20of%20North%20Carolina.>
 
 [^q10-gs-6-21-6]: **N.C. Gen. Stat. § 6-21.6** — "Business contract. - A contract entered into primarily for business or commercial purposes. The term does not include a consumer contract, an employment contract, or a contract to which a government or a governmental agency of this State is a party." *N.C. Gen. Stat. § 6-21.6(1).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_6/GS_6-21.6.html>
 

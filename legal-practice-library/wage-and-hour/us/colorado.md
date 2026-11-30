@@ -9,7 +9,7 @@ description: >-
   pay periods and itemized statements, worker classification, tip credits, and
   enforcement.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/colorado'
-timestamp: '2026-08-12'
+timestamp: '2026-11-28'
 tags:
   - wage-and-hour
   - Colorado
@@ -18,8 +18,6 @@ tags:
 # Wage and Hour Law in Colorado[^about]
 
 A question-by-question guide to Colorado wage-and-hour law, covering the $15.16 indexed minimum wage for 2026 and higher local rates, daily and weekly overtime and agricultural exceptions, paid rest periods and meal periods, immediate final pay after a discharge, statutory late-pay penalties, regular pay periods and itemized statements, worker classification, tip credits, and enforcement.
-
-This note summarizes Colorado wage-and-hour rules for employers and employees, using verified primary law and current official rate publications. Colorado combines a statewide floor with higher local minimum wages, daily overtime, and detailed break and wage-payment rules. Coverage and exemptions can change the answer for a particular worker, so each question identifies the general rule for covered employees and links to the authority behind it.
 
 ## What is the minimum wage? {#minimum-wage}
 
@@ -83,8 +81,9 @@ Local rules can produce a larger dollar offset, but they cannot reduce the direc
 
 ## Do local minimum wages apply? {#local-minimum-wages}
 
-**Short answer.** They can. Colorado expressly authorizes a local government to set a wage above the state or federal minimum for an individual who performs, or is expected to perform, at least four hours of work for an employer in a week within that locality [^co-local-authority]. Mere travel through the locality, without an employment-related or commercial stop other than refueling or personal meals or errands, is excluded [^co-local-travel]. A county rate ordinarily applies only in the county's unincorporated area unless an intergovernmental agreement extends the arrangement to participating municipalities [^co-local-county-scope].
+**Short answer.** Colorado expressly authorizes a local government to set a wage above the state or federal minimum for an individual who performs, or is expected to perform, at least four hours of work for an employer in a week within that locality [^co-local-authority]. Mere travel through the locality, without an employment-related or commercial stop other than refueling or personal meals or errands, is excluded [^co-local-travel]. A county rate ordinarily applies only in the county's unincorporated area unless an intergovernmental agreement extends the arrangement to participating municipalities [^co-local-county-scope].
 CDLE's current 2026 table reports **$19.29 regular and $16.27 with tip credit in Denver City and County; $18.17 regular and $13.50 with tip credit in the City of Edgewater; and $16.82 regular and $13.80 with tip credit in both unincorporated Boulder County and the City of Boulder** [^co-cdle-local-rates].
+For 2027, Denver's own minimum-wage page announces a rate of $19.84 per hour from January 1, 2027 [^co-denver-2027-rate], and Boulder County's page announces $17.43 per hour in unincorporated Boulder County from January 1, 2027 [^co-boulder-county-2027-rate].
 One current exception concerns Colorado itself: Chapter 317's amendment took effect upon passage on June 2, 2026, and the statute's definition of an employer for this local-minimum-wage section now excludes the state to the extent a state employer has a collective-bargaining agreement as to employee wages [^co-local-state-cba-exclusion][^co-local-state-cba-effective]. When a locality enacts an increase, state law requires it to take effect on the same date as the scheduled statewide increase and caps annual local increases until the enacted rate is reached [^co-local-annual-adjustments]. Because the figures change and coverage follows where work is performed, payroll set to an outdated rate or the wrong geography can underpay the controlling local minimum [^co-cdle-local-rates][^co-local-authority].
 
 "Notwithstanding any other provision of law, a local government may enact through its governing body or, when available, through its initiative or referendum powers, a law establishing minimum wages for individuals performing, or expected to perform, four or more hours of work for an employer in a given week within the geographic boundaries of the local government's jurisdiction."[^co-local-authority]
@@ -99,7 +98,7 @@ The general Wage Act limitations period is two years after accrual, extended to 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-08-12. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Colorado. This article synthesizes Colorado primary law and is not legal advice from a Colorado-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Colorado*, OpenAgreements (last updated August 12, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/colorado.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Colorado. This article synthesizes Colorado primary law and is not legal advice from a Colorado-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Colorado*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/colorado.
 
 [^co-pay-calc-minimum]: **2026 PAY CALC Order** — "Following are the 2026 minimum pay and income levels and future adjustments in each cited COMPS Order rule, and/or mandated by constitutional, statutory, or rule provisions the COMPS Order implements, or from which it derives. Minimum Pay Level in COMPS Order Rule 2026 Level (Yearly Calculation) Future Annual Adjustments (A) Full Colorado minimum wage (R. 3.1) $15.16 per hour Last year’s minimum adjusted by CPI (Consumer Price Index) for Colorado (B) Amount of Colorado minimum wage that employers must pay to tipped employees (R. 1.10, 6.2.3) $12.14 per hour to the extent that adding tips raises total pay to full minimum wage $3.02 per hour below full Colorado minimum wage to the extent that adding tips raises total pay to full Colorado minimum wage" *7 CCR 1103-14, Rule 1.2.1(A)* <https://www.sos.state.co.us/CCR/GenerateRulePdf.do?fileName=7+CCR+1103-14&ruleVersionId=12404>
 
@@ -204,6 +203,10 @@ The general Wage Act limitations period is two years after accrual, extended to 
 [^co-local-county-scope]: **Colorado local-minimum-wage authorization** — "Except as provided in subsection (3)(c)(II) of this section, a local minimum wage adopted by a county is only enforceable within the unincorporated portion of the county. (II) One or more contiguous counties and any municipality within each county may enter into intergovernmental agreements to establish a local minimum wage law within the unincorporated portion of each county and within each municipality." *C.R.S. § 8-6-101(3)(c)(I)-(II)* <https://olls.info/crs/crs2025-title-08.pdf>
 
 [^co-cdle-local-rates]: **Colorado Department of Labor and Employment annual minimum wages** — "Denver City/County | $19.29 | $16.27 | $18.81 | $15.79 | $18.29 | $15.27 | | City of Edgewater | $18.17 | 13.50* | $16.52 | $13.50 | $15.02 | $12.00 | | Boulder County(only unincorporated areas) | $16.82 | $13.80 | $16.57 | $13.55 | $15.69 | $12.67 | | City of Boulder | $16.82 | $13.80 | $15.57 | $12.55 | -- | -- | *On December 16, 2025, the City of Edgewater City Council passed Ordinance 2025-23 to increase the City’s tip offset to $4.67 per hour in 2026, as authorized by House Bill 25-1208. The result of this vote is that Edgewater’s tipped minimum wage in 2026 is $13.50." *Colorado Department of Labor and Employment, Annual Minimum Wages (accessed Aug. 12, 2026)* <https://cdle.colorado.gov/dlss>
+
+[^co-denver-2027-rate]: **Denver Labor, Citywide Minimum Wage** — "The rate increased to $19.29 per hour in 2026 and will adjust to $19.84 per hour on January 1, 2027." *Denver Labor, Citywide Minimum Wage (accessed Nov. 28, 2026)* <https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Denver-Labor/Citywide-Minimum-Wage>
+
+[^co-boulder-county-2027-rate]: **Boulder County, Local Minimum Wage** — "Starting on Jan. 1, 2027, the local minimum wage in unincorporated Boulder County is $17.43/hour." *Boulder County, Local Minimum Wage (accessed Nov. 28, 2026)* <https://bouldercounty.gov/departments/commissioners/local-minimum-wage>
 
 [^co-local-state-cba-exclusion]: **Colorado Session Laws 2026, Chapter 317** — "‘Employer’ does not include the state of Colorado, in accordance with section 24-50-104 (4)(d)(I), to the extent that a state employer has a collective bargaining agreement as to employee wages." *2026 Colo. Sess. Laws ch. 317, § 2 (amending C.R.S. § 8-6-101(4)(a)(II))* <https://leg.colorado.gov/laws/session-laws/SB26-193/317/download>
 

@@ -2,16 +2,20 @@
 type: Case Excerpt
 title: 'Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018)'
 description: >-
-  Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018) — quoted in 1
+  Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018) — quoted in 2
   document(s).
 citation: 'Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018)'
 resource: 'https://www.courtlistener.com/opinion/4541306/mays-v-midnite-dreams/'
-timestamp: '2026-11-23'
+timestamp: '2026-11-29'
 document_references:
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/nebraska
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/nebraska'
 tags:
   - case-law
+  - expense-reimbursement
   - wage-and-hour
 ---
 
@@ -19,7 +23,7 @@ tags:
 
 *Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018)*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -36,7 +40,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > The appellants fail to cite any authority for their argument that the protections of the WHA may be waived, and we find no basis for such in the WHA.
 
-- supports: `minimum-wage`
-- source_cards: `ne-mays-no-waiver-wage-hour-act`
-- cited_by: [Wage and Hour Law in Nebraska](../wage-and-hour/us/nebraska.md)
+- supports: `minimum-wage`, `waiver`
+- source_cards: `ne-er-mays-waiver`, `ne-mays-no-waiver-wage-hour-act`
+- cited_by: [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md), [Wage and Hour Law in Nebraska](../wage-and-hour/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4541306/mays-v-midnite-dreams/#:~:text=The%20appellants%20fail%20to%20cite,for%20such%20in%20the%20WHA.>

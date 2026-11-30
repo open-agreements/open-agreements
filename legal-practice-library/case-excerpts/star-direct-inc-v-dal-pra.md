@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Star Direct, Inc. v. Dal Pra, 2009 WI 76, 319 Wis. 2d 274, 767 N.W.2d 898.'
 resource: 'https://www.courtlistener.com/opinion/1835915/star-direct-inc-v-dal-pra/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'

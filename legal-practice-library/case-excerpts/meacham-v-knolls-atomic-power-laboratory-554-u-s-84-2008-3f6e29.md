@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Meacham v. Knolls Atomic Power Laboratory, 554 U.S. 84 (2008).'
 resource: 'https://www.law.cornell.edu/supct/html/06-1505.ZX.html'
-timestamp: '2026-04-19'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

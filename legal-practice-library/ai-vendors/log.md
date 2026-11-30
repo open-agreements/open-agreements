@@ -1,5 +1,19 @@
 # Ai Vendors Update Log
 
+## 2026-11-28
+* **Update**: content(topics): peer-review round 7 — BAA card proposition matches its quote (006da5d)
+* **Update**: zdr-cross-provider-comparison: Fable 5.2 Covered Model, Claude Code Enterprise ZDR, Grok sharing (1866adb)
+* **Update**: content(topics): peer-review round 2 — transition option names Fable models; drop gpt-6-luna exclusivity (4e32c88)
+* **Update**: content(topics): peer-review round 1 — quote antecedents, drop unsupported model lists (79691bf)
+* **Update**: prompt-logging-exceptions-by-provider: Covered Models caveat; Cursor ZDR cites its data-use page (7f5c0ae)
+* **Update**: content(topics): peer-review round 4 minor — pricing card proposition matches its quote (8d4d76d)
+* **Update**: content(topics): give the residual-risks Covered Models cards semantic ids (9cb200c)
+* **Update**: content(topics): peer-review round 5 — cite the two-year flagged-session rule in the residual-risks row (a3fc5bc)
+* **Update**: data-residency-options: OpenAI regional processing now covers more than Europe and the US (a441bfd)
+* **Update**: trade-secret-leakage-containment: add Anthropic Covered Models caveat (c5530e3)
+* **Update**: vendor-lock-in-risk, vendor-evaluation-skills-file: narrow provider cards to published text (f316223)
+* **Update**: content(topics): peer-review round 3 — add the product-customer ZDR route and cite the two-year flagged-session rule (f98153b)
+
 ## 2026-10-15
 * **Update**: fix(zdr-providers): drop stale Gemini sanitized-log claim (freshness #3543) (1dc76c7)
 * **Update**: fix(zdr-providers): address peer review round 2 (freshness #3543) (35f329b)

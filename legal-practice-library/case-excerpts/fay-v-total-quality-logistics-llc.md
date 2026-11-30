@@ -9,7 +9,7 @@ citation: >-
   App. 2017).
 resource: >-
   https://www.courtlistener.com/opinion/8328279/fay-v-total-quality-logistics-llc/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'

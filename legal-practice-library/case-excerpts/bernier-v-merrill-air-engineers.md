@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Bernier v. Merrill Air Engineers, 2001 ME 17, 770 A.2d 97.'
 resource: 'https://www.courtlistener.com/opinion/2361851/bernier-v-merrill-air-engineers/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maine'

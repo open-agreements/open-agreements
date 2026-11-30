@@ -4,7 +4,7 @@ title: Robbins v. Finlay
 description: 'Robbins v. Finlay, 645 P.2d 623 (Utah 1982). — quoted in 3 document(s).'
 citation: 'Robbins v. Finlay, 645 P.2d 623 (Utah 1982).'
 resource: 'https://www.courtlistener.com/opinion/1231169/robbins-v-finlay/'
-timestamp: '2026-06-30'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/utah'

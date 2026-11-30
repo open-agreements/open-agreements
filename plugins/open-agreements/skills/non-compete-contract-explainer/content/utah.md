@@ -2,10 +2,10 @@
 jurisdiction: "Utah"
 slug: utah
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-02"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-29"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/utah
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/utah · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/utah · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Utah[^about]
 
@@ -142,7 +142,7 @@ The bans reach beyond pure non-competes. From the same date, a healthcare nonsol
 > [!CAUTION]
 > **Drafting note.**
 >
-> The Post-Employment Restrictions Act attaches by the date an agreement is entered, so a covenant re-executed through a renewal or amendment falls under the regime in force on the new date, including the healthcare-worker and veterinarian non-compete bans for agreements entered on or after May 6, 2026 [^hc-ban][^vet-ban]. A non-compete with a healthcare worker that was valid when first signed becomes a prohibited healthcare non-compete once it is re-signed on or after that date, and a veterinarian non-compete is void from that date unless the veterinarian holds at least a 5% ownership interest [^vet-exception].
+> The Post-Employment Restrictions Act attaches by the date an agreement is entered, so a covenant re-executed through a renewal or amendment falls under the regime in force on the new date, including the healthcare-worker and veterinarian non-compete bans for agreements entered on or after May 6, 2026 [^hc-ban][^vet-ban]. A non-compete with a healthcare worker that was valid when first signed becomes a prohibited healthcare non-compete once it is re-signed on or after that date, unless it falls within the severance or sale-of-business exception [^utah-34-51-202-healthcare-exceptions], and a veterinarian non-compete entered or re-signed on or after that date is void unless the veterinarian holds at least a 5% ownership interest [^vet-exception][^utah-vet-noncompete-void].
 
 ## Will a Utah court blue-pencil or rewrite an overbroad non-compete? {#court-narrowing}
 
@@ -193,7 +193,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Utah. This article synthesizes Utah primary law and is not legal advice from a Utah-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Utah*, OpenAgreements (last updated June 2, 2026), https://openagreements.org/practice-guides/non-compete/us/utah.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Utah. This article synthesizes Utah primary law and is not legal advice from a Utah-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Utah*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/utah.
 
 [^upera-one-year]: **Utah Code § 34-51-201** — "an employer and an employee may not enter into a non-compete agreement for a period of more than one year from the day on which the employee is no longer employed by the employer." *Utah Code Ann. § 34-51-201(1)(a).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S201.html>
 
@@ -248,6 +248,10 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^hc-nonsolicit]: **Utah Code § 34-51-203** — "On or after May 6, 2026, a person and a healthcare worker may not enter into nonsolicitation agreement that prevents a healthcare worker from informing a patient of any of the following: (a) the healthcare worker's current place of employment; or (b) the healthcare worker's future place of employment." *Utah Code Ann. § 34-51-203(1).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S203.html>
 
 [^hc-worker-def]: **Utah Code § 34-51-102** — "‘Healthcare worker’ does not include an individual: (i) who holds a license described in Subsection (5)(a)(i) through (xxxiii) ; and (ii) whose employment or contractual agreement does not require or involve practicing under the scope of the individual's license." *Utah Code Ann. § 34-51-102(5)(b).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S102.html>
+
+[^utah-34-51-202-healthcare-exceptions]: **Utah Code § 34-51-202** — "This chapter does not prohibit: (a) a reasonable severance agreement mutually and freely agreed upon in good faith at or after the time of termination that includes a non-compete agreement or a healthcare non-compete agreement; or (b) a non-compete agreement or a healthcare non-compete agreement related to or arising out of the sale of a business, if the individual subject to the non-compete agreement or healthcare non-compete agreement receives value related to the sale of the business." *Utah Code Ann. § 34-51-202(1).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S202.html>
+
+[^utah-vet-noncompete-void]: **Utah Code § 34-51-201** — "A veterinarian non-compete agreement that violates this Subsection (3) is void." *Utah Code Ann. § 34-51-201(3)(c).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S201.html>
 
 [^narrow-void]: **Utah Code § 34-51-201** — "A non-compete agreement that violates this Subsection (1) is void." *Utah Code Ann. § 34-51-201(1)(c).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S201.html>
 

@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Ingersoll-Rand Co. v. Ciavatta, 110 N.J. 609 (1988).'
 resource: 'https://www.courtlistener.com/opinion/1916343/ingersoll-rand-co-v-ciavatta/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-jersey'

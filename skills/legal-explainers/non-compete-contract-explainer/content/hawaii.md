@@ -2,10 +2,10 @@
 jurisdiction: "Hawaii"
 slug: hawaii
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-02"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-29"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/hawaii
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/hawaii · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/hawaii · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Hawaii[^about]
 
@@ -106,14 +106,16 @@ For technology-business employees, the statutory rule is stricter. HRS 480-4(d) 
 
 For damages claims under HRS 480-13(a), the award is at least $1,000 or threefold damages, whichever is greater, plus reasonable attorney fees and costs for a prevailing plaintiff. For injunction proceedings, a plaintiff who obtains the decree is also awarded reasonable attorney fees and costs [^remedies-hrs-480-13-injunction-fees].
 
-The fee rule is therefore plaintiff-focused, not a general loser-pays rule. In a non-compete dispute, the party suing under chapter 480 must still show injury to business or property by something forbidden or declared unlawful by the chapter [^remedies-hrs-480-13-private-remedies].
+The chapter 480 fee rule is therefore plaintiff-focused, not a general loser-pays rule. In a non-compete dispute, the party suing under chapter 480 must still show injury to business or property by something forbidden or declared unlawful by the chapter [^remedies-hrs-480-13-private-remedies].
+
+A separate statute, HRS 607-14.9, shifts fees toward the employee. In any civil action over the interpretation or enforcement of an agreement that restricts an employee from competing with an employer or from working for a competitor, an employee or former employee who prevails is awarded reasonable attorneys' fees and costs. The rule covers an employee who wins as the defendant in an employer's enforcement suit as well as one who sues, and it does not depend on any fee clause in the agreement [^remedies-hrs-607-14-9-employee-fees].
 
 HRS 480-2 can also matter because it separately declares unfair methods of competition unlawful and allows any person to bring an action based on that theory [^remedies-hrs-480-2-unfair-competition][^remedies-hrs-480-2-person-actions].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> Because the covenants in a Hawaii agreement are themselves analyzed as restraints of trade under chapter 480, a covenant that fails the HRS 480-4 framework is not merely unenforceable but a potential source of chapter 480 liability for the party pressing it. HRS 480-13(a) lets a person injured in business or property by anything the chapter forbids recover the greater of $1,000 or threefold damages plus reasonable attorney fees and costs on a plaintiff's judgment, and fees and costs again on a plaintiff's injunction decree — a plaintiff-focused, one-way regime the parties cannot draft around, and one that applies regardless of any contractual fee provision [^remedies-hrs-480-13-private-remedies][^remedies-hrs-480-13-injunction-fees]. HRS 480-2 separately declares unfair methods of competition unlawful and lets any person sue on that theory, so warning a future employer off an employee on the strength of a covenant that fails the restraint-of-trade screen carries its own exposure [^remedies-hrs-480-2-unfair-competition][^remedies-hrs-480-2-person-actions].
+> Because the covenants in a Hawaii agreement are themselves analyzed as restraints of trade under chapter 480, a covenant that fails the HRS 480-4 framework is not merely unenforceable but a potential source of chapter 480 liability for the party pressing it. HRS 480-13(a) lets a person injured in business or property by anything the chapter forbids recover the greater of $1,000 or threefold damages plus reasonable attorney fees and costs on a plaintiff's judgment, and fees and costs again on a plaintiff's injunction decree — a plaintiff-focused, one-way regime the parties cannot draft around, and one that applies regardless of any contractual fee provision [^remedies-hrs-480-13-private-remedies][^remedies-hrs-480-13-injunction-fees]. A one-way fee clause that awards fees only to the employer does not account for HRS 607-14.9: an employer that sues on the covenant and loses still pays the prevailing employee's reasonable attorneys' fees and costs [^remedies-hrs-607-14-9-employee-fees]. HRS 480-2 separately declares unfair methods of competition unlawful and lets any person sue on that theory, so warning a future employer off an employee on the strength of a covenant that fails the restraint-of-trade screen carries its own exposure [^remedies-hrs-480-2-unfair-competition][^remedies-hrs-480-2-person-actions].
 
 ## Are trade-secret, confidentiality, and NDA alternatives available in Hawaii? {#trade-secrets-ndas}
 
@@ -166,7 +168,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Hawaii. This article synthesizes Hawaii primary law and is not legal advice from a Hawaii-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Hawaii*, OpenAgreements (last updated June 2, 2026), https://openagreements.org/practice-guides/non-compete/us/hawaii.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Hawaii. This article synthesizes Hawaii primary law and is not legal advice from a Hawaii-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Hawaii*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/hawaii.
 
 [^employee-hrs-480-4-baseline]: **HRS 480-4** — "Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce in the State, or in any section of this State is illegal." *Haw. Rev. Stat. 480-4(a).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0004.htm>
 
@@ -229,6 +231,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^remedies-hrs-480-13-private-remedies]: **HRS 480-13** — "Except as provided in subsections (b) and (c), any person who is injured in the person's business or property by reason of anything forbidden or declared unlawful by this chapter: (1) May sue for damages sustained by the person, and, if the judgment is for the plaintiff, the plaintiff shall be awarded a sum not less than $1,000 or threefold damages by the plaintiff sustained, whichever sum is the greater, and reasonable attorney's fees together with the costs of suit; provided that indirect purchasers injured by an illegal overcharge shall recover only compensatory damages, and reasonable attorney's fees together with the costs of suit in actions not brought under section 480-14(c); and (2) May bring proceedings to enjoin the unlawful practices, and if the decree is for the plaintiff, the plaintiff shall be awarded reasonable attorney's fees together with the costs of suit." *Haw. Rev. Stat. 480-13(a).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0013.htm>
 
 [^remedies-hrs-480-13-injunction-fees]: **HRS 480-13** — "Except as provided in subsections (b) and (c), any person who is injured in the person's business or property by reason of anything forbidden or declared unlawful by this chapter: (1) May sue for damages sustained by the person, and, if the judgment is for the plaintiff, the plaintiff shall be awarded a sum not less than $1,000 or threefold damages by the plaintiff sustained, whichever sum is the greater, and reasonable attorney's fees together with the costs of suit; provided that indirect purchasers injured by an illegal overcharge shall recover only compensatory damages, and reasonable attorney's fees together with the costs of suit in actions not brought under section 480-14(c); and (2) May bring proceedings to enjoin the unlawful practices, and if the decree is for the plaintiff, the plaintiff shall be awarded reasonable attorney's fees together with the costs of suit." *Haw. Rev. Stat. 480-13(a)(2).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0013.htm>
+
+[^remedies-hrs-607-14-9-employee-fees]: **HRS 607-14.9** — "In a civil action which involves the interpretation or enforcement of an agreement or alleged agreement which purportedly restricts an employee from competing with an employer, or former employer, or working for a competitor of an employer or former employer, any employee or former employee who prevails shall be awarded reasonable attorneys' fees and costs." *Haw. Rev. Stat. 607-14.9.* <https://www.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0607/HRS_0607-0014_0009.htm>
 
 [^remedies-hrs-480-2-unfair-competition]: **HRS 480-2** — "Unfair methods of competition and unfair or deceptive acts or practices in the conduct of any trade or commerce are unlawful." *Haw. Rev. Stat. 480-2(a).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0002.htm>
 

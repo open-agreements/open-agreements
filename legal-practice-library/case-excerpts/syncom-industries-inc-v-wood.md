@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Syncom Industries, Inc. v. Wood, 155 N.H. 73 (2007).'
 resource: 'https://www.courtlistener.com/opinion/1896769/syncom-industries-inc-v-wood/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'

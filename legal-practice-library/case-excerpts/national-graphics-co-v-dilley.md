@@ -7,7 +7,7 @@ description: >-
 citation: 'Nat''l Graphics Co. v. Dilley, 681 P.2d 546 (Colo. App. 1984).'
 resource: >-
   https://www.courtlistener.com/opinion/1397044/national-graphics-company-v-dilley/
-timestamp: '2026-07-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: >-

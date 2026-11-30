@@ -5,10 +5,10 @@ description: >-
   A clause-by-clause reviewer checklist for Tennessee employee restrictive
   covenant agreements — confidentiality, non-solicits, non-competes, and
   non-disparagement under the Hasty reasonableness test and the 2026 statute
-  that voids non-competes below $70,000 and presumes long time restraints
+  that bars non-competes below $70,000 and presumes long time restraints
   unreasonable.
 resource: 'https://openagreements.org/checklists/non-compete/us/tennessee'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - checklist
@@ -16,11 +16,11 @@ tags:
 
 # Non-Compete Agreement Reviewer Checklist — Tennessee[^about]
 
-A clause-by-clause reviewer checklist for Tennessee employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Hasty reasonableness test and the 2026 statute that voids non-competes below $70,000 and presumes long time restraints unreasonable.
+A clause-by-clause reviewer checklist for Tennessee employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Hasty reasonableness test and the 2026 statute that bars non-competes below $70,000 and presumes long time restraints unreasonable.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
-Review every item below the way a Tennessee court would: covenants not to compete are disfavored restraints of trade enforced only when they protect a legitimate interest and stay reasonable, and an enacted statute with a delayed July 1, 2026 effective date will void non-competes against employees earning under $70,000 and presume overlong time restraints unreasonable, reaching proceedings occurring and agreements entered into, renewed, or amended on or after that date. For the question-by-question legal analysis behind these items, see the [Tennessee non-compete practice note](/practice-guides/non-compete/us/tennessee).
+A Tennessee court reviews each item below on two layers. Covenants not to compete are disfavored restraints of trade, enforced only when special facts beyond ordinary competition support them and they are reasonable under the particular circumstances. [^tn-hasty-not-favored-overview][^tn-hasty-special-facts-overview][^tn-hasty-reasonable-overview] A statute in effect since July 1, 2026 bars an employer from requiring, requesting, or enforcing a non-compete against an employee whose annualized compensation is under $70,000, makes a non-compete executed in violation of that bar void, and presumes overlong time restraints unreasonable; it reaches proceedings occurring and agreements entered into, renewed, or amended on or after that date. [^tn-ch934-effective][^tn-ch934-threshold-overview][^tn-ch934-void-overview][^tn-ch934-time-presumptions-overview] For the question-by-question legal analysis behind these items, see the [Tennessee non-compete practice note](/practice-guides/non-compete/us/tennessee).
 
 - [ ] **Parties identified by name** (Recommended) — Confirm the named employer is the entity that actually employs and pays the worker. Tennessee tests a non-compete against the employee's annualized compensation from July 1, 2026, and the consideration analysis runs between the covenant parties — a covenant signed with an affiliate that pays nothing muddies both showings at once. [#identify-parties]
 
@@ -160,9 +160,21 @@ The six items below exist only on this Tennessee page: they implement the protec
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Tennessee (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Tennessee*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/tennessee.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Tennessee (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Tennessee*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/tennessee.
+
+[^tn-hasty-not-favored-overview]: **Hasty v. Rent-A-Driver, Inc.** — "Such covenants are not favored in Tennessee because they are in restraint of trade. Further, we note that the modern trend is to construe covenants favorably to the employee." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=Such%20covenants%20are%20not%20favored,covenants%20favorably%20to%20the%20employee.>
+
+[^tn-hasty-special-facts-overview]: **Hasty v. Rent-A-Driver, Inc.** — "In order for an employer to be entitled to protection, there must be special facts present over and above ordinary competition." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=In%20order%20for%20an%20employer,over%20and%20above%20ordinary%20competition.>
+
+[^tn-hasty-reasonable-overview]: **Hasty v. Rent-A-Driver, Inc.** — "They are not, however, invalid per se and may be enforced, provided, they are reasonable under the particular circumstances." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=They%20are%20not%2C%20however%2C%20invalid,reasonable%20under%20the%20particular%20circumstances.>
 
 [^tn-ch934-effective]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "This act takes effect July 1, 2026, the public welfare requiring it, and applies to proceedings occurring and agreements entering into, renewed, or amended, on or after that date." *2026 Tenn. Pub. Acts, ch. 934, § 3.* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
+
+[^tn-ch934-threshold-overview]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "Notwithstanding a law to the contrary, an employer shall not require, request, or enforce a noncompete agreement against an employee whose annualized compensation is less than seventy thousand dollars ($70,000)." *Tenn. Code Ann. § 50-1-211(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
+
+[^tn-ch934-void-overview]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "A noncompete agreement executed in violation of this section is void and unenforceable as a matter of public policy." *Tenn. Code Ann. § 50-1-211(c) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
+
+[^tn-ch934-time-presumptions-overview]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "In determining the reasonableness in time of a restrictive covenant sought to be enforced after the termination of an employment or business relationship, a court shall apply the rebuttable presumptions established in this section. A court shall presume that a time restraint greater than the applicable restraint described in subdivision (b)(1), (b)(2), or (b)(3) is unreasonable." *Tenn. Code Ann. § 50-1-210(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
 
 [^vantage-choice-requirements]: **Vantage Technology, LLC v. Cross** — "If the parties manifest an intent to instead apply the laws of another jurisdiction, then that intent will be honored provided certain requirements are met." *Vantage Technology, LLC v. Cross, 17 S.W.3d 637, 650 (Tenn. Ct. App. 1999).* <https://www.courtlistener.com/opinion/1561156/vantage-technology-llc-v-cross/#:~:text=If%20the%20parties%20manifest%20an,provided%20certain%20requirements%20are%20met.>
 

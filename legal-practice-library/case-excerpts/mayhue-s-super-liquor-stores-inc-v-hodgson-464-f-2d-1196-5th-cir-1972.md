@@ -1,0 +1,73 @@
+---
+type: Case Excerpt
+title: 'Mayhue''s Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972)'
+description: >-
+  Mayhue's Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972).
+  — quoted in 15 document(s).
+citation: 'Mayhue''s Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972).'
+resource: >-
+  https://www.courtlistener.com/opinion/304991/mayhues-super-liquor-stores-inc-v-hodgson/
+timestamp: '2026-11-29'
+document_references:
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/arkansas
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/district-of-columbia
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/idaho'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/kansas'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/louisiana
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/maine'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/mississippi
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/nebraska
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/new-mexico
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/oklahoma
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/south-carolina
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/utah'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/vermont
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/west-virginia
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/wyoming
+tags:
+  - case-law
+  - expense-reimbursement
+---
+
+# Mayhue's Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972)
+
+*Mayhue's Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972).*
+
+Supporting case-law excerpt. Quoted across 15 document(s) in the OpenAgreements legal practice library.
+
+## Quoted passages
+
+### mayhue-s-super-liquor-stores-inc-v-hodgson-464-f-2d-1196-5th-cir-1972-an-agreement-that-an-employee-will-982da2ca {#mayhue-s-super-liquor-stores-inc-v-hodgson-464-f-2d-1196-5th-cir-1972-an-agreement-that-an-employee-will-982da2ca}
+
+> An agreement that an employee will repay to his employer any shortages in money entrusted to him, when shortages occur through misappropriation, theft, or otherwise, violates the minimum wage requirements of the Fair Labor Standards Act to the extent that such required payments reduce below the minimum wage the amount of money and compensation which the employee receives.
+
+- supports: `federal-floor`, `waiver`
+- source_cards: `ar-er-mayhue-fed`, `dc-er-mayhue-waiver`, `id-er-mayhue-waiver`, `ks-er-mayhue-fed`, `la-er-mayhue-fed`, `la-er-mayhue-waiver`, `me-er-mayhue-waiver`, `ms-er-mayhue-waiver`, `ne-er-mayhue-fed`, `nm-er-mayhue-waiver`, `ok-er-mayhue-waiver`, `sc-er-mayhue-fed`, `ut-er-mayhue-fed`, `ut-er-mayhue-waiver`, `vt-er-mayhue-fed`, `wv-er-mayhue-waiver`, `wy-er-mayhue-fed`
+- cited_by: [Employee Expense Reimbursement in Arkansas](../expense-reimbursement/us/arkansas.md), [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Idaho](../expense-reimbursement/us/idaho.md), [Employee Expense Reimbursement in Kansas](../expense-reimbursement/us/kansas.md), [Employee Expense Reimbursement in Louisiana](../expense-reimbursement/us/louisiana.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in Mississippi](../expense-reimbursement/us/mississippi.md), [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md), [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md), [Employee Expense Reimbursement in Oklahoma](../expense-reimbursement/us/oklahoma.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Utah](../expense-reimbursement/us/utah.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md)
+- link_to_source: <https://www.courtlistener.com/opinion/304991/mayhues-super-liquor-stores-inc-v-hodgson/#:~:text=An%20agreement%20that%20an%20employee,compensation%20which%20the%20employee%20receives.>

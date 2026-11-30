@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Oregon",
       "coverage": "Oregon (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -705,7 +705,7 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "7.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#permit-employee-nonsolicit",
-        "requirementGuidance": "Optional, and in Oregon statutorily privileged: covenants not to solicit the employer's employees sit entirely outside the non-compete checklist, so no offer-letter notice, salary threshold, or 12-month cap applies. The privilege rewards staying recognizably a non-solicit — keep it inside the Covered Employees class and a sensible period rather than letting it grow into a hiring ban.",
+        "requirementGuidance": "Optional, and in Oregon statutorily privileged: covenants not to solicit the employer's employees sit entirely outside the non-compete checklist, so no offer-letter notice, salary threshold, or 12-month cap applies. The privilege rewards staying recognizably a non-solicit — keep it inside the Covered Employees class and a sensible period rather than letting it grow into a hiring ban. Exception: for a home care worker or personal support worker as defined in ORS 410.600, an employee or customer non-solicit is voidable by the worker and unenforceable in Oregon courts.",
         "variants": [],
         "sources": [
           {
@@ -718,6 +718,17 @@
             "proposition": "ORS 653.295(5)(b) exempts covenants not to solicit employees, and not to solicit or transact business with customers, from the non-compete requirements.",
             "verbatimQuote": "Subsections (1) and (3) of this section do not apply to: (a) Bonus restriction agreements, which are lawful agreements that may be enforced by the courts in this state; or (b) A covenant not to solicit employees of the employer or solicit or transact business with customers of the employer.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-carveout-covenants"
+          },
+          {
+            "sourceId": "or-410-632-caregiver-covenants",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "ORS 410.632",
+            "citation": "ORS 410.632.",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors410.html",
+            "proposition": "ORS 410.632 makes a covenant not to solicit employees, or not to solicit or transact business with customers, voidable by a home care worker or personal support worker and unenforceable in Oregon courts.",
+            "verbatimQuote": "A covenant between an employee and an employer not to solicit employees of the employer or solicit or transact business with customers of the employer made in the context of an employment relationship or contract with a home care worker or personal support worker, as defined in ORS 410.600, is voidable by the home care worker or personal support worker and may not be enforced by a court of this state.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-410-632-caregiver-covenants"
           }
         ]
       },
@@ -730,7 +741,7 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "7.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#permit-customer-nonsolicit",
-        "requirementGuidance": "Also outside the checklist — and sometimes the survivor when the non-compete fails: Oregon's Court of Appeals treated a covenant that flunked the non-compete requirements as at least partly enforceable through the customer-restriction carve-out. The same case narrowed the carve-out to active, ongoing customer relationships, so the clause earns its protected status only when drafted that tightly.",
+        "requirementGuidance": "Also outside the checklist — and sometimes the survivor when the non-compete fails: Oregon's Court of Appeals treated a covenant that flunked the non-compete requirements as at least partly enforceable through the customer-restriction carve-out. The same case narrowed the carve-out to active, ongoing customer relationships, so the clause earns its protected status only when drafted that tightly. Exception: for a home care worker or personal support worker as defined in ORS 410.600, an employee or customer non-solicit is voidable by the worker and unenforceable in Oregon courts.",
         "variants": [],
         "sources": [
           {
@@ -758,6 +769,17 @@
             "verbatimQuote": "Those definitions support defendant's contention that the phrase “customers of the employer” refers to those people with an active or ongoing relationship with the employer and does not include former or merely incidental patrons.",
             "date": "2018-08-22",
             "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-henry-customers-covenants"
+          },
+          {
+            "sourceId": "or-410-632-caregiver-covenants",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "ORS 410.632",
+            "citation": "ORS 410.632.",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors410.html",
+            "proposition": "ORS 410.632 makes a covenant not to solicit employees, or not to solicit or transact business with customers, voidable by a home care worker or personal support worker and unenforceable in Oregon courts.",
+            "verbatimQuote": "A covenant between an employee and an employer not to solicit employees of the employer or solicit or transact business with customers of the employer made in the context of an employment relationship or contract with a home care worker or personal support worker, as defined in ORS 410.600, is voidable by the home care worker or personal support worker and may not be enforced by a court of this state.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-410-632-caregiver-covenants"
           }
         ]
       },
@@ -770,7 +792,7 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "7.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#permit-non-dealing",
-        "requirementGuidance": "Oregon's carve-out is unusually generous here: it exempts covenants not to solicit or transact business with customers of the employer, so even the broader no-dealing form escapes the statutory checklist when confined to the employer's customers. The boundary still matters — stretch the customer class past active, ongoing relationships and the clause starts looking like the non-compete the checklist was written for.",
+        "requirementGuidance": "Oregon's carve-out is unusually generous here: it exempts covenants not to solicit or transact business with customers of the employer, so even the broader no-dealing form escapes the statutory checklist when confined to the employer's customers. The boundary still matters — stretch the customer class past active, ongoing relationships and the clause starts looking like the non-compete the checklist was written for. The carve-out does not help with a home care worker or personal support worker, who can void a covenant not to solicit or transact business with customers.",
         "variants": [],
         "sources": [
           {
@@ -783,6 +805,17 @@
             "proposition": "ORS 653.295(5)(b) exempts covenants not to solicit employees, and not to solicit or transact business with customers, from the non-compete requirements.",
             "verbatimQuote": "Subsections (1) and (3) of this section do not apply to: (a) Bonus restriction agreements, which are lawful agreements that may be enforced by the courts in this state; or (b) A covenant not to solicit employees of the employer or solicit or transact business with customers of the employer.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-carveout-covenants"
+          },
+          {
+            "sourceId": "or-410-632-caregiver-covenants",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "ORS 410.632",
+            "citation": "ORS 410.632.",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors410.html",
+            "proposition": "ORS 410.632 makes a covenant not to solicit employees, or not to solicit or transact business with customers, voidable by a home care worker or personal support worker and unenforceable in Oregon courts.",
+            "verbatimQuote": "A covenant between an employee and an employer not to solicit employees of the employer or solicit or transact business with customers of the employer made in the context of an employment relationship or contract with a home care worker or personal support worker, as defined in ORS 410.600, is voidable by the home care worker or personal support worker and may not be enforced by a court of this state.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-410-632-caregiver-covenants"
           }
         ]
       },
@@ -795,7 +828,7 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "7.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#permit-non-compete",
-        "requirementGuidance": "An Oregon employee non-compete is void and unenforceable unless the employer clears every statutory condition — notice or advancement, exempt status, protectable interest, post-termination delivery, and the salary threshold, with garden leave as the fallback. If this clause appears at all, route the review straight through the Oregon statutory gates at the end of this checklist before evaluating any of its terms.",
+        "requirementGuidance": "An Oregon employee non-compete is void and unenforceable unless the employer clears every statutory condition — notice or advancement, exempt status, protectable interest, post-termination delivery, and the salary threshold, with garden leave as the fallback. If this clause appears at all, route the review straight through the Oregon statutory gates at the end of this checklist before evaluating any of its terms. Even a compliant non-compete is voidable by a home care worker or personal support worker as defined in ORS 410.600, and an Oregon court may not enforce it.",
         "variants": [],
         "sources": [
           {
@@ -808,6 +841,17 @@
             "proposition": "ORS 653.295(1) makes an Oregon employee non-compete void and unenforceable unless every statutory condition is met, beginning with the notice-or-advancement gateway.",
             "verbatimQuote": "A noncompetition agreement entered into between an employer and employee is void and unenforceable unless: (a)(A) The employer informs the employee in a written employment offer received by the employee at least two weeks before the first day of the employee's employment that a noncompetition agreement is required as a condition of employment; or (B) The noncompetition agreement is entered into upon a subsequent bona fide advancement of the employee by the employer",
             "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-void-unless-covenants"
+          },
+          {
+            "sourceId": "or-410-631-caregiver-covenants",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "ORS 410.631",
+            "citation": "ORS 410.631.",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors410.html",
+            "proposition": "ORS 410.631 makes a non-compete with a home care worker or personal support worker voidable by the worker and unenforceable in Oregon courts, notwithstanding ORS 653.295.",
+            "verbatimQuote": "Notwithstanding ORS 653.295, a noncompetition agreement as defined in ORS 653.295 made in the context of an employment relationship or contract with a home care worker or personal support worker, as defined in ORS 410.600, is voidable by the home care worker or personal support worker and may not be enforced by a court of this state.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/oregon#src-or-410-631-caregiver-covenants"
           }
         ]
       },

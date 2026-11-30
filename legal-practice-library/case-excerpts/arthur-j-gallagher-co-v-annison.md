@@ -6,7 +6,7 @@ description: >-
   quoted in 2 document(s).
 citation: 'Arthur J. Gallagher & Co. v. Annison, 391 So. 3d 1089 (La. Ct. App. 2024).'
 resource: 'https://caselaw.findlaw.com/court/la-court-of-appeal/116265798.html'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'

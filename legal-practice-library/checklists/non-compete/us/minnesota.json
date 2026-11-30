@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Minnesota",
       "coverage": "Minnesota (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-11-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -1057,7 +1057,7 @@
         "sectionId": "minnesota-statutory-gates",
         "itemNumber": "18.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#confine-post-ban-non-competes-to-sale-or-dissolution-exceptions",
-        "requirementGuidance": "A post-ban non-compete survives only as a genuine transaction restraint: agreed during the sale of a business by the seller, partners, members, or shareholders and the buyer, or agreed in anticipation of a dissolution — and even then only as a temporary covenant limited to a reasonable geographic area and length of time. The statute never defines reasonable, so the exception is not a blank check; and an ordinary employee non-compete relocated into a purchase agreement or operating document does not become a seller covenant by changing addresses.",
+        "requirementGuidance": "A post-ban non-compete survives only as a genuine transaction restraint: agreed during the sale of a business by the seller, partners, members, or shareholders and the buyer, as a temporary covenant limited to a reasonable geographic area and length of time, or agreed in anticipation of a dissolution, limited to a reasonable geographic area where the business has been transacted. The statute never defines reasonable, so the exception is not a blank check; and an ordinary employee non-compete relocated into a purchase agreement or operating document does not become a seller covenant by changing addresses.",
         "variants": [],
         "sources": [
           {
@@ -1078,8 +1078,8 @@
             "title": "Minn. Stat. § 181.988, subd. 2(b)(2)",
             "citation": "Minn. Stat. § 181.988, subd. 2(b)(2) (2025).",
             "url": "https://www.revisor.mn.gov/statutes/cite/181.988",
-            "proposition": "Minn. Stat. § 181.988, subd. 2(b)(2), supports the dissolution exception.",
-            "verbatimQuote": "the covenant not to compete is agreed upon in anticipation of the dissolution of a business.",
+            "proposition": "Minn. Stat. § 181.988, subd. 2(b)(2), supports the dissolution exception, limited to a reasonable geographic area where the business has been transacted.",
+            "verbatimQuote": "The partners, members, or shareholders, upon or in anticipation of a dissolution of a partnership, limited liability company, or corporation may agree that all or any number of the parties will not carry on a similar business within a reasonable geographic area where the business has been transacted.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#src-minn-dissolution-exception-gate"
           },
           {
@@ -1240,9 +1240,20 @@
         "sectionId": "minnesota-statutory-gates",
         "itemNumber": "18.7",
         "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#keep-service-contracts-free-of-customer-no-hire-restrictions",
-        "requirementGuidance": "If the agreement sits in a staffing, consulting, or vendor relationship, check the business-to-business layer too: since July 1, 2024 a service provider may not restrict a customer from soliciting or hiring the provider's workers, a violating provision is void even in a contract that predates the rule, and the provider owes affected employees notice of the violating covenant. The narrow statutory exemption covers professional software-development consulting arrangements — outside it, strike the no-hire clause.",
+        "requirementGuidance": "Staffing, consulting, and vendor agreements also implicate Minnesota's service-contract rule. In a contract entered into on or after July 1, 2024, a service provider may not restrict a customer from soliciting or hiring the provider's workers. A violating provision is void. The provider owes affected employees notice of the violating covenant. The enacting session law limits the rule to contracts signed on or after that date, so an older service contract is not voided by it. The narrow statutory exemption covers workers providing professional software-development consulting who seek work through the provider intending to be considered for a later permanent position with the customer; outside it, a covered no-hire clause is void.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "minn-9881-employee-notice-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Minn. Stat. § 181.9881, subd. 2(c)",
+            "citation": "Minn. Stat. § 181.9881, subd. 2(c) (2025).",
+            "url": "https://www.revisor.mn.gov/statutes/cite/181.9881",
+            "proposition": "Minn. Stat. § 181.9881, subd. 2(c), supports the employee-notice requirement when an existing service contract contains a violating covenant.",
+            "verbatimQuote": "When a provision in an existing contract violates this section, the service provider must provide notice to their employees of this section and the restrictive covenant in the existing contract that violates this section.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#src-minn-9881-employee-notice-gate"
+          },
           {
             "sourceId": "minn-9881-no-hire-gate",
             "authorityType": "primary-law",
@@ -1261,9 +1272,20 @@
             "title": "Minn. Stat. § 181.9881, subd. 2(a)–(b)",
             "citation": "Minn. Stat. § 181.9881, subd. 2(a)–(b) (2025).",
             "url": "https://www.revisor.mn.gov/statutes/cite/181.9881",
-            "proposition": "Minn. Stat. § 181.9881, subd. 2(b), supports voiding violating provisions even in existing contracts.",
+            "proposition": "Minn. Stat. § 181.9881, subd. 2(b), supports voiding a violating provision in a covered service contract.",
             "verbatimQuote": "Any provision of an existing contract that violates paragraph (a) is void and unenforceable.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#src-minn-9881-void-gate"
+          },
+          {
+            "sourceId": "minn-9881-effective-date-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "2024 Minn. Laws ch. 110, art. 2, § 12",
+            "citation": "2024 Minn. Laws ch. 110, art. 2, § 12 (effective date).",
+            "url": "https://www.revisor.mn.gov/laws/2024/0/Session+Law/Chapter/110/",
+            "proposition": "The effective-date clause of the 2024 session law that enacted Minn. Stat. § 181.9881 limits the section to contracts and agreements entered into on or after July 1, 2024.",
+            "verbatimQuote": "This section is effective July 1, 2024, and applies to contracts and agreements entered into on or after that date.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#src-minn-9881-effective-date-gate"
           },
           {
             "sourceId": "minn-9881-software-gate",
@@ -1273,7 +1295,7 @@
             "citation": "Minn. Stat. § 181.9881, subd. 3 (2025).",
             "url": "https://www.revisor.mn.gov/statutes/cite/181.9881",
             "proposition": "Minn. Stat. § 181.9881, subd. 3, supports the professional software-consulting exemption.",
-            "verbatimQuote": "This section does not apply to workers providing professional business consulting for computer software development and related services",
+            "verbatimQuote": "This section does not apply to workers providing professional business consulting for computer software development and related services who are seeking employment through a service provider with the knowledge and intention of being considered for a permanent position of employment with the customer as their employer at a later date.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#src-minn-9881-software-gate"
           }
         ]

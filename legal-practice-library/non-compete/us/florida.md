@@ -6,7 +6,7 @@ description: >-
   employer-friendly states, requiring a legitimate business interest and
   reasonable terms, with a separate 2025 CHOICE Act track for high earners.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/florida'
-timestamp: '2026-06-03'
+timestamp: '2026-11-28'
 tags:
   - non-compete
   - Florida
@@ -78,18 +78,20 @@ This makes Florida unusually predictable for employers. The familiar argument th
 
 ## What did the 2025 CHOICE Act change for high earners? {#choice-act-high-earners}
 
-**Short answer.** The CHOICE Act, effective July 1, 2025, created a second, even more employer-favorable track for high-earning *covered employees* — those earning more than twice the annual mean wage of the relevant Florida county. It authorizes covered non-competes of up to four years and *garden leave* agreements of up to four years, and it makes a preliminary injunction mandatory on an employer's application [^q6-choice-effective][^q6-543-covered-employee][^q6-545-injunction].
+**Short answer.** The CHOICE Act, in effect since August 15, 2025, created a second, even more employer-favorable track for high-earning *covered employees* — those earning more than twice the annual mean wage of the relevant Florida county, other than health care practitioners. It authorizes covered non-competes of up to four years and *garden leave* agreements of up to four years, and it makes a preliminary injunction mandatory on an employer's application [^q6-choice-effective][^fl-choice-constitutional-effective-date][^q6-543-covered-employee][^q6-545-injunction].
 
 To qualify, the employer must advise the worker of the right to counsel, give at least seven days' written notice, and obtain a written acknowledgment of access to confidential information or customer relationships; a compliant covered non-compete is then *fully enforceable according to its terms* [^q6-545-fully-enforceable][^q6-545-counsel][^q6-545-notice]. A covered non-compete may run up to four years and reach work *similar* to the prior role or work likely to use the employer's confidential information [^q6-543-covered-noncompete].
 
 Garden leave is new to Florida statutory law: the employee stays on payroll during a notice period of up to four years, but after the first 90 days need not perform services and may engage in nonwork activities — and may work for another employer only with the covered employer's permission [^q6-544-garden-leave][^q6-544-outside-work]. The two tools do not simply stack: a covered non-compete must reduce its noncompete period day-for-day by any nonworking portion of a garden-leave notice period [^q6-545-offset]. Once an employer applies to enforce a covered non-compete, the court must enjoin the employee and may dissolve the injunction only if the employee shows, by *clear and convincing evidence*, one of the narrow statutory grounds [^q6-545-injunction].
 
-"This act shall take effect July 1, 2025."[^q6-effective-law]
+The Act's closing section named July 1, 2025 as its effective date [^q6-effective-law]. The Act became law without the Governor's signature on July 3, 2025, two days after that date, so the Florida Statutes note on each CHOICE Act section gives its constitutional effective date as August 15, 2025 [^fl-choice-constitutional-effective-date]. In our review, we found no decision addressing how the Act treats an agreement signed between July 1 and August 15, 2025. Because the Act's constitutional effective date is August 15, 2025, the conservative course for such an agreement is a fresh covered agreement signed after that date [^fl-choice-constitutional-effective-date].
+
+"The constitutional effective date is August 15, 2025, for ch. 2025-213."[^fl-choice-constitutional-effective-date]
 
 > [!NOTE]
 > **Practice note.**
 >
-> The CHOICE Act is new and largely untested in court. Treat the four-year duration and mandatory-injunction mechanics as the statute's design, not yet as settled judicial practice, and confirm the current threshold before relying on coverage — it is measured by the statutory *salary* definition and the annual mean wage of the employer's principal-place-of-business county (or the employee's residence county if the employer is out of state) [^q6-543-covered-employee][^q6-effective-law].
+> The CHOICE Act is new and largely untested in court. Treat the four-year duration and mandatory-injunction mechanics as the statute's design, not yet as settled judicial practice, and confirm the current threshold before relying on coverage — it is measured by the statutory *salary* definition and the annual mean wage of the employer's principal-place-of-business county (or the employee's residence county if the employer is out of state) [^q6-543-covered-employee][^fl-choice-constitutional-effective-date].
 
 ## Are physician and health care non-competes treated differently in Florida? {#physician-healthcare}
 
@@ -173,7 +175,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Florida. This article synthesizes Florida primary law and is not legal advice from a Florida-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Florida*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/florida.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Florida. This article synthesizes Florida primary law and is not legal advice from a Florida-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Florida*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/florida.
 
 [^q1-542018-baseline]: **Fla. Stat. § 542.18** — "Every contract, combination, or conspiracy in restraint of trade or commerce in this state is unlawful." *Fla. Stat. § 542.18 (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.18>
 
@@ -213,7 +215,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q6-choice-effective]: **Fla. Stat. § 542.41** — "This part may be cited as the ‘Florida Contracts Honoring Opportunity, Investment, Confidentiality, and Economic Growth (CHOICE) Act.’" *Fla. Stat. § 542.41 (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.41>
 
-[^q6-543-covered-employee]: **Fla. Stat. § 542.43** — "earns or is reasonably expected to earn a salary greater than twice the annual mean wage of the county in this state in which the covered employer has its principal place of business" *Fla. Stat. § 542.43(3) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.43>
+[^fl-choice-constitutional-effective-date]: **Fla. Stat. ch. 542 (2025), note to §§ 542.41–542.45** — "Created by s. 2, ch. 2025-213, effective July 1, 2025, per s. 22, ch. 2025-213. Chapter 2025-213 became law without the Governor’s signature on July 3, 2025, per s. 8(a), Art. III of the State Constitution. In Re Advisory Opinion to the Governor Request of June 29, 1979, 374 So. 2d 959 (Fla. 1979), specifies the constitutional effective date in s. 9, Art. III of the State Constitution in this situation. The constitutional effective date is August 15, 2025, for ch. 2025-213." *Fla. Stat. § 542.45 (2025) (note).* <https://www.flsenate.gov/Laws/Statutes/2025/Chapter542/All>
+
+[^q6-543-covered-employee]: **Fla. Stat. § 542.43** — "(3) ‘Covered employee’ means an employee or individual contractor who earns or is reasonably expected to earn a salary greater than twice the annual mean wage of the county in this state in which the covered employer has its principal place of business, or the county in this state in which the employee resides if the covered employer’s principal place of business is not in this state. The term does not include a person classified as a health care practitioner as defined in s. 456.001." *Fla. Stat. § 542.43(3) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.43>
 
 [^q6-545-injunction]: **Fla. Stat. § 542.45** — "a court must preliminarily enjoin a covered employee from providing services to any business, entity, or individual other than the covered employer during the noncompete period." *Fla. Stat. § 542.45(5)(a) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.45>
 

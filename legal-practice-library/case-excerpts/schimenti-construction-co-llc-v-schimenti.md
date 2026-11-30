@@ -7,7 +7,7 @@ description: >-
 citation: 'Schimenti Constr. Co., LLC v. Schimenti, 217 Conn. App. 224 (2023).'
 resource: >-
   https://www.courtlistener.com/opinion/9367427/schimenti-construction-co-llc-v-schimenti/
-timestamp: '2026-10-02'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'

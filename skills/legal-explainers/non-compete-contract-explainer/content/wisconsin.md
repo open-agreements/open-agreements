@@ -2,10 +2,10 @@
 jurisdiction: "Wisconsin"
 slug: wisconsin
 countryCode: US
-content_packaged_at: "2026-11-24"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-11-30"
+law_checked_through: "2026-11-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-05-27"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/wisconsin
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/wisconsin · **Snapshot as of:** 2026-11-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/wisconsin · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Wisconsin[^about]
 
@@ -31,7 +31,7 @@ A question-by-question summary of Wisconsin non-compete law under Wis. Stat. § 
 | **Are non-competes enforceable?** | Allowed if reasonable |
 | **Bottom line** | Wisconsin enforces employee non-competes only if they are reasonably necessary to protect a legitimate employer interest under a demanding five-factor test, and an overbroad covenant is voided in full because courts will not blue-pencil it. |
 | **Main law or case** | Wis. Stat. § 103.465. |
-| **Main exceptions** | Sale-of-business/equity covenants judged under common-law rule of reason; lawyers barred (SCR 20:5.6) |
+| **Main exceptions** | Genuine sale-of-business covenants judged under common-law rule of reason (Reiman); employee equity or benefit-plan covenants may fall under § 103.465 (Steffes); lawyers barred (SCR 20:5.6) |
 | **Can a court narrow it?** | No |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | No — an extension-during-breach clause voids the entire covenant (H&R Block v. Swenson) |
@@ -156,20 +156,24 @@ The takeaway is to scope confidentiality obligations to genuine trade secrets an
 
 ## Are sale-of-business and ownership covenants treated differently in Wisconsin? {#sale-of-business}
 
-**Short answer.** Yes. A covenant given outside the employer-employee relationship — as part of a genuine business sale or equity transaction rather than as a condition of employment — falls outside § 103.465's exacting scrutiny and is judged under the common-law rule of reason. *Reiman Associates, Inc. v. R/A Advertising, Inc.* applied the more lenient rule of partial enforcement to a sale-of-business covenant, and *Selmer Co. v. Rinn* evaluated a covenant it found outside the employment relationship under the rule of reason instead of the statute [^q8-reiman][^q8-selmer].
+**Short answer.** Wisconsin applies the common-law rule of reason, with its more lenient rule of partial enforcement, to covenants incidental to a genuine business sale, as *Reiman Associates, Inc. v. R/A Advertising, Inc.* held [^q8-reiman]. Covenants that employees give through equity or benefit plans are less secure. *Selmer Co. v. Rinn* judged an employee's stock-purchase covenant under the rule of reason instead of the statute [^q8-selmer][^steffes-describes-selmer-stock-purchase], but in 2026 the Court of Appeals found no support for *Selmer*'s limit in supreme court precedent and applied § 103.465 to a covenant in an employee's supplemental retirement plan [^steffes-selmer-limit-lacks-supreme-court-support][^steffes-supplemental-retirement-plan-covenant][^steffes-retirement-plan-statute-applies].
 
-The statute by its terms governs covenants by an employee or agent. A covenant given by a seller of a business, or tied to an equity interest, is analyzed under the older common-law rule of reason — which, critically, *does* permit partial enforcement.
+The statute by its terms governs covenants by an employee or agent. A covenant given by a seller of a business is analyzed under the older common-law rule of reason — which, critically, *does* permit partial enforcement.
 
 "Additionally, covenants incidental to the sale of a business benefit from full application of the rule of partial enforcement: even an unreasonable restraint will be enforced to the extent necessary and reasonable under the circumstances."[^q8-reiman]
 
-*Selmer* confirms that the dividing line is the employment relationship, not the label on the document. A covenant connected to ownership or equity is measured against the common-law standard, not § 103.465.
+The line for equity and other covenants given by employees is less secure. *Selmer* applied the rule of reason to an employee's stock-purchase covenant, limiting § 103.465 to covenants that are a condition of employment or rest on an unfair bargaining advantage [^steffes-describes-selmer-stock-purchase][^steffes-selmer-condition-of-employment-limit].
 
 "Having determined Wis. Stat. § 103.465 does not apply, we must determine whether the covenant not to compete satisfies the common law's rule of reason."[^q8-selmer]
+
+In *Steffes v. Fond du Lac Regional Clinic, S.C.* (2026 WI App 35), the Court of Appeals found no support for *Selmer*'s limit in Wisconsin Supreme Court precedent and applied § 103.465 to a restrictive covenant in an employee's supplemental retirement plan [^steffes-selmer-limit-lacks-supreme-court-support][^steffes-supplemental-retirement-plan-covenant][^steffes-retirement-plan-statute-applies].
+
+"Because the restrictive covenant in this case falls squarely within the language of WIS. STAT. § 103.465, that statute applies, with Holsen nailing the coffin shut on that question."[^steffes-retirement-plan-statute-applies]
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> The legal framework follows the substance of the deal, not the caption on the document. A covenant given as part of a genuine business sale or equity transaction — one separable from the employment relationship and not imposed through the employer's hiring leverage — is judged under the common-law rule of reason, which allows partial enforcement, while an employee covenant is locked into § 103.465's all-or-nothing rule; a sale-related covenant routed through an employment agreement risks recharacterization as an employee covenant and the harsher rule that comes with it [^q8-reiman][^q8-selmer].
+> An employee's equity, bonus or retirement-plan covenant drafted on the assumption that § 103.465 does not apply risks being measured against that statute instead [^steffes-retirement-plan-statute-applies].
 
 ## Can an out-of-state choice-of-law clause avoid Wisconsin's non-compete rules? {#choice-of-law}
 
@@ -263,7 +267,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Wisconsin. This article synthesizes Wisconsin primary law and is not legal advice from a Wisconsin-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Wisconsin*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/wisconsin.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Wisconsin. This article synthesizes Wisconsin primary law and is not legal advice from a Wisconsin-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Wisconsin*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/wisconsin.
 
 [^q1-103465-core]: **Wis. Stat. § 103.465** — "A covenant by an assistant, servant or agent not to compete with his or her employer or principal during the term of the employment or agency, or after the termination of that employment or agency, within a specified territory and during a specified time is lawful and enforceable only if the restrictions imposed are reasonably necessary for the protection of the employer or principal." *Wis. Stat. § 103.465.* <https://docs.legis.wisconsin.gov/statutes/statutes/103/465>
 
@@ -290,6 +294,16 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q8-reiman]: **Reiman Assocs., Inc. v. R/A Advertising, Inc.** — "Additionally, covenants incidental to the sale of a business benefit from full application of the rule of partial enforcement: even an unreasonable restraint will be enforced to the extent necessary and reasonable under the circumstances." *Reiman Assocs., Inc. v. R/A Advertising, Inc., 102 Wis. 2d 305 (Ct. App. 1981).* <https://www.courtlistener.com/opinion/2033820/reiman-associates-inc-v-ra-advertising-inc/#:~:text=Additionally%2C%20covenants%20incidental%20to%20the,and%20reasonable%20under%20the%20circumstances.>
 
 [^q8-selmer]: **Selmer Co. v. Rinn** — "Having determined Wis. Stat. § 103.465 does not apply, we must determine whether the covenant not to compete satisfies the common law's rule of reason." *Selmer Co. v. Rinn, 2010 WI App 106.* <https://www.courtlistener.com/opinion/8238275/selmer-co-v-rinn/#:~:text=Having%20determined%20Wis.%20Stat.%20%C2%A7,common%20law's%20rule%20of%20reason.>
+
+[^steffes-describes-selmer-stock-purchase]: **Steffes v. Fond du Lac Regional Clinic, S.C.** — "In Selmer, employees were afforded an opportunity to purchase stock in Selmer’s parent company at a reduced price, but the purchase agreement included provisions in which a participating employee agreed that both during and for one year after employment with the company, the employee would neither solicit business from persons with whom the company does business nor disclose confidential information to anyone." *Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).* <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
+
+[^steffes-selmer-limit-lacks-supreme-court-support]: **Steffes v. Fond du Lac Regional Clinic, S.C.** — "Absent from all of these supreme court decisions is any indication that § 103.465 applies only to restrictive covenants that are a condition of the employee’s employment or where the employer had an unfair bargaining advantage over the employee." *Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).* <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
+
+[^steffes-supplemental-retirement-plan-covenant]: **Steffes v. Fond du Lac Regional Clinic, S.C.** — "He asserts the court erred in concluding that the restrictive covenant of the supplemental Retirement Plan he entered into with the Clinic is enforceable and that Cole, as the Plan’s administrator, properly refused his claim for benefits under the Plan." *Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).* <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
+
+[^steffes-retirement-plan-statute-applies]: **Steffes v. Fond du Lac Regional Clinic, S.C.** — "Because the restrictive covenant in this case falls squarely within the language of WIS. STAT. § 103.465, that statute applies, with Holsen nailing the coffin shut on that question." *Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).* <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
+
+[^steffes-selmer-condition-of-employment-limit]: **Steffes v. Fond du Lac Regional Clinic, S.C.** — "Thus, we limited the application of § 103.465 to only restrictive covenants that are a condition of employment or where the employer had an unfair bargaining advantage." *Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).* <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
 
 [^q9-beilfuss]: **Beilfuss v. Huffy Corp.** — "We hold the choice of law provision is unenforceable because it violates Wisconsin's long-standing public policy controlling covenants not to compete, in that Wisconsin does not permit severability as a matter of public policy, while Ohio does." *Beilfuss v. Huffy Corp., 2004 WI App 118.* <https://www.courtlistener.com/opinion/2084488/beilfuss-v-huffy-corp/#:~:text=We%20hold%20the%20choice%20of%20law%20provision%20is,public%20policy%2C%20while%20Ohio%20does.>
 

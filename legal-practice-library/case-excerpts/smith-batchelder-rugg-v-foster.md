@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Smith, Batchelder & Rugg v. Foster, 119 N.H. 679 (1979).'
 resource: 'https://www.courtlistener.com/opinion/2375592/smith-batchelder-rugg-v-foster/'
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'

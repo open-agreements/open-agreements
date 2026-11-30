@@ -7,7 +7,7 @@ description: >-
 citation: 'Maintenance Specialties, Inc. v. Gottus, 314 A.2d 279 (Pa. 1974).'
 resource: >-
   https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'
@@ -26,11 +26,11 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 ## Quoted passages
 
-### maintenance-specialties-inc-v-gottus-an-employee-s-continued-employment-is-48a89b58 {#maintenance-specialties-inc-v-gottus-an-employee-s-continued-employment-is-48a89b58}
+### maintenance-specialties-inc-v-gottus-in-other-words-a-restrictive-covenant-fa95a7f5 {#maintenance-specialties-inc-v-gottus-in-other-words-a-restrictive-covenant-fa95a7f5}
 
-> An employee's continued employment is not sufficient consideration for a covenant not to compete which the employee signed after the inception of his employment, where the employer makes no promise of continued employment for a definite term.
+> In other words, a restrictive covenant is enforceable if supported by new consideration, either in the form of an initial employment contract or a change in the conditions of employment.
 
 - supports: `consideration`, `timing-and-execution-acknowledgements`
 - source_cards: `maintenance-continued-employment`, `pa-maintenance-continued`
 - cited_by: [Non-Compete Agreement Reviewer Checklist — Pennsylvania](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
-- link_to_source: <https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/#:~:text=An%20employee's%20continued%20employment%20is,employment%20for%20a%20definite%20term.>
+- link_to_source: <https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/#:~:text=In%20other%20words%2C%20a%20restrictive,in%20the%20conditions%20of%20employment.>

@@ -7,7 +7,7 @@ description: >-
 citation: 'Daneshgari v. Patriot Towing Services, LLC, 361 Ga. App. 555 (2021).'
 resource: >-
   https://www.courtlistener.com/opinion/5295364/khosrow-daneshgari-v-patriot-towing-services-llc/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/georgia'

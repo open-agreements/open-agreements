@@ -2,11 +2,13 @@
 type: Case Excerpt
 title: 'Reyes Ramis CPA Group, P.S.C. v. Serra Torres'
 description: >-
-  Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016). — quoted
-  in 1 document(s).
-citation: 'Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016).'
+  Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff
+  Caraballo, J., concurring). — quoted in 1 document(s).
+citation: >-
+  Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff
+  Caraballo, J., concurring).
 resource: 'http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm'
-timestamp: '2026-06-02'
+timestamp: '2026-11-28'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/puerto-rico'
@@ -17,7 +19,7 @@ tags:
 
 # Reyes Ramis CPA Group, P.S.C. v. Serra Torres
 
-*Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 194 D.P.R. ___ (2016).*
+*Reyes Ramis CPA Group, P.S.C. v. Serra Torres, 195 D.P.R. 828 (2016) (Kolthoff Caraballo, J., concurring).*
 
 Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
 

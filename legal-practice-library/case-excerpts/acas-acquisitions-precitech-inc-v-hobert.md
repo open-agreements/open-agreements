@@ -7,7 +7,7 @@ description: >-
 citation: 'ACAS Acquisitions (Precitech) Inc. v. Hobert, 155 N.H. 381 (2007).'
 resource: >-
   https://www.courtlistener.com/opinion/2320967/acas-acquisitions-precitech-inc-v-hobert/
-timestamp: '2026-06-11'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'

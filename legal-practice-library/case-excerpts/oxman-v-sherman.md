@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Oxman v. Sherman, 239 S.C. 218, 122 S.E.2d 559 (1961).'
 resource: 'https://www.courtlistener.com/opinion/1336916/oxman-v-sherman/'
-timestamp: '2026-06-12'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'

@@ -6,7 +6,7 @@ description: >-
   output rights, privacy promises, contract terms, and risk tiers.
 resource: >-
   https://openagreements.org/practice-guides/ai-vendors/vendor-evaluation-skills-file
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 tags:
   - ai-vendors
   - vendor-evaluation-skills-file
@@ -74,7 +74,7 @@ And there is a structural uncertainty in publishing the file itself. Once a publ
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-04-20. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *AI vendor evaluation as an executable skills file*, OpenAgreements (last updated April 20, 2026), https://openagreements.org/practice-guides/ai-vendors/vendor-evaluation-skills-file.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for Federal + multi-state coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *AI vendor evaluation as an executable skills file*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/ai-vendors/vendor-evaluation-skills-file.
 
 [^regulation-eu-2016-679-art-28]: **Regulation (EU) 2016/679, art. 28** — "sufficient guarantees" *Regulation (EU) 2016/679, art. 28.* <https://eur-lex.europa.eu/eli/reg/2016/679/oj>
 
@@ -106,7 +106,7 @@ And there is a structural uncertainty in publishing the file itself. Once a publ
 
 [^educause-higher-education-community-vendor-asses]: **EDUCAUSE, Higher Education Community Vendor Assessment Toolkit** — "The Higher Education Community Vendor Assessment Toolkit™ (HECVAT) is a tool designed to help college and university professionals more easily measure vendor risk." *EDUCAUSE, Higher Education Community Vendor Assessment Toolkit.* <https://www.educause.edu/higher-education-community-vendor-assessment-toolkit>
 
-[^cloud-security-alliance-ai-consensus-assessments]: **Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ) v1.0.2** — "The AI-CAIQ (AI Consensus Assessment Initiative Questionnaire) is a structured framework designed to help organizations self-assess and validate their adherence to AI-specific controls across critical domains such as governance, security, privacy, and operational resilience." *Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ) v1.0.2.* <https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq>
+[^cloud-security-alliance-ai-consensus-assessments]: **Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ)** — "The AI-CAIQ (AI Consensus Assessment Initiative Questionnaire) is a structured framework designed to help organizations self-assess and validate their adherence to AI-specific controls across critical domains such as governance, security, privacy, and operational resilience." *Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ).* <https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq>
 
 [^nist-ai-rmf-playbook]: **NIST AI RMF Playbook** — "neither a checklist nor set of steps to be followed in its entirety" *NIST AI RMF Playbook.* <https://airc.nist.gov/airmf-resources/playbook/>
 
@@ -118,7 +118,7 @@ And there is a structural uncertainty in publishing the file itself. Once a publ
 
 [^google-scalable-vendor-security-reviews-2]: **Google, Scalable vendor security reviews** — "We scale our efforts through automating much of the initial information gathering and triage portions of the vendor review process." *Google, Scalable vendor security reviews.* <https://opensource.googleblog.com/2016/03/scalable-vendor-security-reviews.html>
 
-[^cloud-security-alliance-ai-consensus-assessments-2]: **Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ) v1.0.2** — "The AI-CAIQ (AI Consensus Assessment Initiative Questionnaire) is a structured framework designed to help organizations self-assess and validate their adherence to AI-specific controls across critical domains such as governance, security, privacy, and operational resilience." *Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ) v1.0.2.* <https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq>
+[^cloud-security-alliance-ai-consensus-assessments-2]: **Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ)** — "The AI-CAIQ (AI Consensus Assessment Initiative Questionnaire) is a structured framework designed to help organizations self-assess and validate their adherence to AI-specific controls across critical domains such as governance, security, privacy, and operational resilience." *Cloud Security Alliance, AI Consensus Assessments Initiative Questionnaire (AI-CAIQ).* <https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq>
 
 [^nist-ai-rmf-playbook-2]: **NIST AI RMF Playbook** — "neither a checklist nor set of steps to be followed in its entirety" *NIST AI RMF Playbook.* <https://airc.nist.gov/airmf-resources/playbook/>
 
@@ -126,15 +126,15 @@ And there is a structural uncertainty in publishing the file itself. Once a publ
 
 [^openai-data-controls-in-the-openai-platform]: **OpenAI, Data controls in the OpenAI platform** — "As of March 1, 2023, data sent to the OpenAI API is not used to train or improve OpenAI models (unless you explicitly opt in to share data with us)." *OpenAI, Data controls in the OpenAI platform.* <https://developers.openai.com/api/docs/guides/your-data>
 
-[^anthropic-is-my-data-used-for-model-training]: **Anthropic, Is my data used for model training?** — "By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models." *Anthropic, Is my data used for model training?.* <https://privacy.anthropic.com/en/articles/7996868-i-want-to-opt-out-of-my-prompts-and-results-being-used-for-training-models>
+[^anthropic-is-my-data-used-for-model-training]: **Anthropic, Is my data used for model training?** — "By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models." *Anthropic, Is my data used for model training?.* <https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training>
 
 [^google-cloud-service-specific-terms]: **Google Cloud, Service Specific Terms** — "Google will not use Customer Data to train or fine-tune any AI/ML models without Customer's prior permission or instruction." *Google Cloud, Service Specific Terms.* <https://cloud.google.com/terms/service-terms>
 
-[^microsoft-data-privacy-and-security-for-azure-di]: **Microsoft, Data, privacy, and security for Azure Direct Models in Microsoft Foundry** — "Your prompts (inputs) and completions (outputs), your embeddings, and your training data: - are NOT available to other customers. - are NOT available to OpenAI or other Azure Direct Model providers. - are NOT used by Azure Direct Model providers to improve their models or services." *Microsoft, Data, privacy, and security for Azure Direct Models in Microsoft Foundry.* <https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy>
+[^microsoft-data-privacy-and-security-for-azure-di]: **Microsoft, Data, privacy, and security for Models sold by Azure in Microsoft Foundry** — "Customer Data, Prompts, and Completions are NOT used to improve Microsoft or third-party products or services without your explicit permission or instruction." *Microsoft, Data, privacy, and security for Models sold by Azure in Microsoft Foundry.* <https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy>
 
 [^openai-enterprise-privacy-at-openai]: **OpenAI, Enterprise privacy at OpenAI** — "We do not train our models on your data by default" *OpenAI, Enterprise privacy at OpenAI.* <https://openai.com/enterprise-privacy/>
 
-[^anthropic-business-associate-agreements-baa-for]: **Anthropic, Business Associate Agreements (BAA) for Commercial Products** — "For Claude Enterprise features to be covered under a BAA, an administrator must activate HIPAA compliance in the HIPAA-ready Claude Enterprise admin settings under ‘Data & Privacy’ and sign Anthropic's BAA." *Anthropic, Business Associate Agreements (BAA) for Commercial Products.* <https://privacy.anthropic.com/en/articles/8114513-will-anthropic-sign-a-business-associate-agreement-baa-and-if-so-for-which-products>
+[^anthropic-business-associate-agreements-baa-for]: **Anthropic, Business Associate Agreements (BAA) for Commercial Products** — "As part of the BAA, customers of Anthropic’s HIPAA-ready services are subject to certain configuration requirements and limitations on what features/integrations are available." *Anthropic, Business Associate Agreements (BAA) for Commercial Products.* <https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers>
 
 [^google-cloud-vertex-ai-and-zero-data-retention]: **Google Cloud, Vertex AI and zero data retention** — "Google won't use your data to train or fine-tune any AI/ML models without your prior permission or instruction." *Google Cloud, Vertex AI and zero data retention.* <https://docs.cloud.google.com/vertex-ai/generative-ai/docs/vertex-ai-zero-data-retention>
 

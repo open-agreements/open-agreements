@@ -4,7 +4,7 @@ title: 'Delaney v. Dickey, 242 A.3d 257 (N.J. 2020)'
 description: 'Delaney v. Dickey, 242 A.3d 257 (N.J. 2020). — quoted in 1 document(s).'
 citation: 'Delaney v. Dickey, 242 A.3d 257 (N.J. 2020).'
 resource: 'https://law.justia.com/cases/new-jersey/supreme-court/2020/a-30-19.html'
-timestamp: '2026-04-20'
+timestamp: '2026-11-28'
 document_references:
   - type: Practice Guide
     resource: >-

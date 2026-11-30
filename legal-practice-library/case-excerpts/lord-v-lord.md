@@ -4,7 +4,7 @@ title: Lord v. Lord
 description: 'Lord v. Lord, 454 A.2d 830, 834 (Me. 1983). — quoted in 3 document(s).'
 citation: 'Lord v. Lord, 454 A.2d 830, 834 (Me. 1983).'
 resource: 'https://www.courtlistener.com/opinion/2367150/lord-v-lord/'
-timestamp: '2026-07-03'
+timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maine'
