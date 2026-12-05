@@ -247,6 +247,6 @@ A sale-of-business covenant routed through this employment form loses the relaxe
 
 A Restricted Period stated as a fixed, definite term that expires on its stated end date, with no tolling bolted on to extend it, matches where South Carolina points: extending a covenant's time period past its stated expiration would be against public policy, because it would be arbitrary and would let a court disrupt the parties' private right to contract, and no South Carolina decision endorses automatic judicial tolling during a breach. A pause-the-clock term drafted as a separate, reasonable term tied to the actual duration of the breach still has to satisfy the reasonably-limited-in-time factor; an open-ended or indefinite extension does not.
 
-### Physician covenants and pending H.4767
+### Physician covenants after H.4767
 
-South Carolina has no enacted physician statute, so a covenant restraining the practice of medicine is reviewed under the ordinary five-factor test, with patient access to care the likely pressure point on the sound-public-policy factor. For a physician hire, a narrow radius and a short term preserve patient access and continuity of care, and the deal prices against H.4767: the pending Physician Noncompete Contract Prohibition Act would declare physician noncompete clauses against the public policy of the State, and as of this review it had passed the House and drawn a favorable Senate committee report without being enacted. A covenant drafted as if the bill had already become law overreaches the current rule, and the bill's status can move before signing.
+An overbroad duration or territory provision risks making a physician covenant unenforceable under the time-and-place reasonableness factor.

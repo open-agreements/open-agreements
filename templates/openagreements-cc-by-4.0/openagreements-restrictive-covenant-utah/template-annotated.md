@@ -204,7 +204,7 @@ Label is not protection. A nonsolicitation or confidentiality clause drafted so 
 
 ### The entered-into date and the 2026 bans
 
-The Post-Employment Restrictions Act attaches by the date an agreement is entered, so a covenant re-executed through a renewal or amendment falls under the regime in force on the new date, including the healthcare-worker and veterinarian non-compete bans for agreements entered on or after May 6, 2026. A non-compete with a healthcare worker that was valid when first signed becomes a prohibited healthcare non-compete once it is re-signed on or after that date, and a veterinarian non-compete is void from that date unless the veterinarian holds at least a 5% ownership interest.
+The Post-Employment Restrictions Act attaches by the date an agreement is entered, so a covenant re-executed through a renewal or amendment falls under the regime in force on the new date, including the healthcare-worker and veterinarian non-compete bans for agreements entered on or after May 6, 2026. A non-compete with a healthcare worker that was valid when first signed becomes a prohibited healthcare non-compete once it is re-signed on or after that date, unless it falls within the severance or sale-of-business exception, and a veterinarian non-compete entered or re-signed on or after that date is void unless the veterinarian holds at least a 5% ownership interest.
 
 ### Tolling
 
