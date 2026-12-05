@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-04
+* **Update**: content(non-compete/MA): Anaplan peer review round 1 (1cef0d5)
+* **Update**: content(non-compete/MA): Anaplan peer review round 3 (954c4a1)
+* **Update**: content(non-compete/MA): cite the SJC's Anaplan decision on the employer-signature requirement (de8a357)
+
 ## 2026-11-28
 * **Update**: content(non-compete): peer-review round 1 fixes for western and territorial guides (01819ae)
 * **Update**: content: citation strings the freshness-baseline parser reads cleanly; regenerate OA mirror hashes for the LA and SC checklists (043fe45)

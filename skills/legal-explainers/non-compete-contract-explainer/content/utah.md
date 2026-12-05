@@ -2,7 +2,7 @@
 jurisdiction: "Utah"
 slug: utah
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/utah · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/utah · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Utah[^about]
 
@@ -28,7 +28,7 @@ Utah caps employee non-competes at one year under the Post-Employment Restrictio
 
 | Question | Utah |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Utah enforces employee non-competes only if they satisfy both the common-law Rose Park reasonableness test and a hard one-year statutory cap, and it bans healthcare and veterinarian non-competes entered on or after May 6, 2026. |
 | **Main law or case** | Utah Code Ann. § 34-51-201(1)(a). England Logistics, Inc. v. Kelle's Transp. Serv., LLC, 2024 UT App 137. Utah Code Ann. § 34-51-201(1)(b). Utah Code Ann. § 34-51-201(3)(a). |
 | **Main exceptions** | Health-care worker & veterinarian bans (5% owner carve-out) from May 6, 2026; sale-of-business; reasonable severance; narrow broadcasting exception |

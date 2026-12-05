@@ -2,7 +2,7 @@
 jurisdiction: "South Dakota"
 slug: south-dakota
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in South Dakota[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of South Dakota non-compete law under SDCL chapte
 
 | Question | South Dakota |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | South Dakota voids restraints on a lawful profession, trade, or business unless they fit a narrowly construed statutory exception, and SDCL 53-9-11 permits an employee non-compete only within its two-year, geographic, existing-customer, and like-business limits. |
 | **Main law or case** | S.D. Codified Laws § 53-9-8. S.D. Codified Laws § 53-9-11. |
 | **Main exceptions** | Sale-of-goodwill (§ 53-9-9); partnership dissolution (§ 53-9-10); captive insurance agent contractors (§ 53-9-12); healthcare practitioner restrictions voidable for contracts on/after July 1, 2023; developmental-disability community services provider restrictions voidable for contracts on/after July 1, 2026 (SB 153); owner covenants on transfer of an ownership interest in a business entity, up to three years (HB 1180, SDCL 53-9-10.1, effective July 1, 2026) |

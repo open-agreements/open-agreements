@@ -2,7 +2,7 @@
 jurisdiction: "Pennsylvania"
 slug: pennsylvania
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/pennsylvania · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/pennsylvania · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Pennsylvania[^about]
 
@@ -28,7 +28,7 @@ Pennsylvania enforces non-competes only when they are ancillary to employment, s
 
 | Question | Pennsylvania |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Pennsylvania enforces an employee non-compete only if it is ancillary to employment, supported by adequate consideration, reasonably limited in time and territory, and tied to a legitimate business interest, with a 2024 statute sharply restricting health care covenants. |
 | **Main law or case** | Common law governs, with a health-care practitioner statute; Socko v. Mid-Atlantic Systems of CPA, Inc., 126 A.3d 1266 (Pa. 2015). Fair Contracting for Health Care Practitioners Act, Act of July 17, 2024, P.L. 846, No. 74, § 4(a) (Pa.). |
 | **Main exceptions** | Health-care practitioner restrictions (Act 74 of 2024, eff. Jan 1, 2025 — voids covenants over one year and any where employer dismissed practitioner); B2B no-hire clauses unenforceable (Beemac) |

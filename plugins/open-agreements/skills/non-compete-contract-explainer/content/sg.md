@@ -2,13 +2,13 @@
 jurisdiction: "Singapore"
 slug: sg
 countryCode: SG
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/sg
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/sg · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/sg · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/sg.
 
 # Non-Competes in Singapore[^about]
 
@@ -28,7 +31,7 @@ Singapore has no non-compete statute; a post-employment restraint is presumptive
 
 | Question | Singapore |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Singapore has no non-compete statute; a post-employment restraint is presumptively void and binds a former employee only if the employer proves a legitimate proprietary interest and shows the clause is reasonable between the parties and in the public interest. |
 | **Main law or case** | Common law governs employee non-competes; Man Financial (S) Pte Ltd v Wong Bark Chuan David [2007] SGCA 53; [2008] 1 SLR(R) 663. |
 | **Main exceptions** | No statutory industry carve-outs; sale-of-business covenants are judged more leniently (CLAAS Medical Centre [2010] SGCA 3). The confidentiality over-and-above trap (Stratech [2005] SGCA 17) often defeats employment non-competes. |

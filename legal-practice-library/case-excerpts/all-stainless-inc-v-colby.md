@@ -4,7 +4,7 @@ title: 'All Stainless, Inc. v. Colby'
 description: 'All Stainless, Inc. v. Colby, 364 Mass. 773 (1974). — quoted in 3 document(s).'
 citation: 'All Stainless, Inc. v. Colby, 364 Mass. 773 (1974).'
 resource: 'https://www.courtlistener.com/opinion/2151844/all-stainless-inc-v-colby/'
-timestamp: '2026-07-11'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'

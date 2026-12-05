@@ -2,7 +2,7 @@
 jurisdiction: "Australia"
 slug: au
 countryCode: AU
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Australia[^about]
 
@@ -28,7 +28,7 @@ Australia treats post-employment non-competes under the common-law restraint-of-
 
 | Question | Australia |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Australian non-competes are presumptively void restraints of trade and bind a former worker only so far as reasonably necessary to protect a legitimate business interest, with NSW adding a statutory read-down power. |
 | **Main law or case** | Common law governs Australian employee restraints of trade; Lindner v Murdock's Garage [1950] HCA 48; (1950) 83 CLR 628 (per Kitto J). |
 | **Main exceptions** | Sale-of-business judged more leniently; NSW statutory read-down; federal exposure-draft ban for most national-system employees at or below the $190,100 (2026–27) high-income threshold (not yet law) |

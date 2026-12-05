@@ -2,7 +2,7 @@
 jurisdiction: "Connecticut"
 slug: connecticut
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/connecticut · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/connecticut · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Connecticut (CT) — Agreement Enforceability[^about]
 
@@ -28,7 +28,7 @@ Connecticut generally enforces non-competes only when the restraint is reasonabl
 
 | Question | Connecticut |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Connecticut enforces employee non-competes only if reasonable under common law, but several occupation-specific statutes cap or void covenants for covered workers. |
 | **Main law or case** | Common law governs, with occupation-specific statutory caps and bans; Scott v. Gen. Iron & Welding Co., 171 Conn. 132 (1976). Conn. Gen. Stat. § 20-14p(b)(2). Conn. Gen. Stat. § 20-681. |
 | **Main exceptions** | Physician/PA/APRN 1-yr & 15-mile caps; security guards; broadcast employees; homemaker-companion/home-health bans |

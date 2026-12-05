@@ -2,7 +2,7 @@
 jurisdiction: "Louisiana"
 slug: louisiana
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Louisiana[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of Louisiana non-compete law under La. R.S. 23:92
 
 | Question | Louisiana |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Louisiana voids every non-compete by default and enforces one only if it fits a narrow statutory exception with named parishes and a two-year cap, so most out-of-state templates fail. |
 | **Main law or case** | La. R.S. 23:921(A)(1). |
 | **Main exceptions** | Employee exception (subsection C, 2-yr/named parishes); sale of business; physician burn-off limits; automobile salesmen banned; intern/apprentice ban (Aug 1, 2026) |

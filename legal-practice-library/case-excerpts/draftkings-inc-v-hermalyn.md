@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'DraftKings Inc. v. Hermalyn, 118 F.4th 416 (1st Cir. 2024).'
 resource: 'https://www.courtlistener.com/opinion/10125471/draftkings-inc-v-hermalyn/'
-timestamp: '2026-07-11'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/california'

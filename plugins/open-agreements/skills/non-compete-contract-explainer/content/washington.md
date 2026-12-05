@@ -2,7 +2,7 @@
 jurisdiction: "Washington"
 slug: washington
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-09-30"
 human_reviewed_at: null
 next_review_due: "2027-03-29"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/washington · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/washington · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Washington[^about]
 
@@ -28,7 +28,7 @@ Washington State enforces employee non-competes today only above high, inflation
 
 | Question | Washington |
 | --- | --- |
-| **Are non-competes enforceable?** | Income-based limits |
+| **Are non-competes enforceable?** | Employee non-competes limited by an income threshold |
 | **Bottom line** | Employee non-competes are void unless earnings exceed an inflation-adjusted threshold ($126,858.83 in 2026); a near-total ban takes effect June 30, 2027. |
 | **Main law or case** | RCW 49.62.020(1)(b). |
 | **Main exceptions** | Confidentiality, trade-secret, qualifying sale-of-business and franchise covenants; narrow non-solicits |
@@ -38,7 +38,7 @@ Washington State enforces employee non-competes today only above high, inflation
 | **Restriction extended during a breach?** | Not addressed by statute |
 | **Maximum length set by law** | 18 months (longer presumed unreasonable) |
 | **Must the employer pay to enforce?** | Yes — if laid off |
-| **Upcoming changes** | Near-total non-compete ban (ESHB 1155) [RCW 49.62.020(1) (effective June 30, 2027) (as amended by Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026). Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 7(1) (amending RCW 49.62.100). Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 7(2) (amending RCW 49.62.100). Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 9.], effective 2027-06-30 (Are non-competes enforceable?: Banned; Can a court narrow it?: No; Must the employer pay to enforce?: No; Maximum length set by law: Not applicable — void) — Beginning on June 30, 2027, all noncompetition covenants are void and unenforceable regardless of when the parties entered into the noncompetition covenant. ESHB 1155 takes effect that day, and its amended RCW 49.62.010, 49.62.020, 49.62.080, and 49.62.090 apply to all proceedings commenced on or after that date, regardless of when the cause of action arose. Legal proceedings commenced before June 30, 2027 stay governed by chapter 49.62 RCW as it read before that date. |
+| **Upcoming changes** | Near-total non-compete ban (ESHB 1155) [RCW 49.62.020(1) (effective June 30, 2027) (as amended by Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026). Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 7(1) (amending RCW 49.62.100). Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 7(2) (amending RCW 49.62.100). Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 9.], effective 2027-06-30 (Are non-competes enforceable?: Employee non-competes banned; Can a court narrow it?: No; Must the employer pay to enforce?: No; Maximum length set by law: Not applicable — void) — Beginning on June 30, 2027, all noncompetition covenants are void and unenforceable regardless of when the parties entered into the noncompetition covenant. ESHB 1155 takes effect that day, and its amended RCW 49.62.010, 49.62.020, 49.62.080, and 49.62.090 apply to all proceedings commenced on or after that date, regardless of when the cause of action arose. Legal proceedings commenced before June 30, 2027 stay governed by chapter 49.62 RCW as it read before that date. |
 
 ## Are employee non-compete agreements enforceable in Washington? {#employee-non-compete-enforceability}
 

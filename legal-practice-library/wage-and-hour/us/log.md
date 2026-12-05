@@ -2,13 +2,17 @@
 
 ## 2026-11-28
 * **Update**: content(wage-and-hour): Georgia FLSA civil penalty is $2,515 as adjusted; New Jersey 2027 minimum and tipped wages (06b8497)
+* **Update**: content(wage-and-hour): drop the Colorado 2027 minimum-wage futureEffective entry (25ca293)
 * **Update**: content(wage-and-hour): Nevada NRS 608.016 donning/doffing and Portal-to-Portal rules expire Oct 31, 2029 (#3409) (376f376)
 * **Update**: content(wage-and-hour): New Jersey tip-credit opening states the tip-retention condition (3d7de87)
+* **Update**: content(wage-and-hour): Colorado 2027 PAY CALC Order is adopted; cite it and state the 2027 figures as law (52cb661)
 * **Update**: content(wage-and-hour): keep main's New Jersey description so the PR stops touching the generated search index (58654dc)
+* **Update**: content(wage-and-hour): restore Colorado proposed 2027 PAY CALC figures, now that the source is published (5ed2e6a)
 * **Update**: content(wage-and-hour): Georgia enforcement opening also cites the FLSA right-of-action card (64f5415)
 * **Update**: content(wage-and-hour): Colorado proposed 2027 PAY CALC figures (not yet adopted) and 2027 Denver and Boulder County rates (#3343) (67561e9)
 * **Update**: content(wage-and-hour): drop Colorado proposed 2027 PAY CALC figures until the source is published (9aad7b6)
 * **Update**: content(wage-and-hour): narrow the New Jersey 2027 tip sentence to its card; name the claim in Georgia's enforcement opening (9c58a96)
+* **Update**: content(wage-and-hour): state Colorado 2027 figures as conditional on adoption (a243ed6)
 * **Update**: content(wage-and-hour): attribute the New Jersey 2027 card propositions to NJDOL (a6aeb31)
 * **Update**: content(wage-and-hour): New Jersey cites the federal floor and the employer's duty to pay the tip shortfall; regenerate library search index (cdcf61d)
 * **Update**: content(wage-and-hour): cited, standalone openings for Georgia enforcement, New Jersey tip credit and Colorado local minimum wages (f42d7ce)

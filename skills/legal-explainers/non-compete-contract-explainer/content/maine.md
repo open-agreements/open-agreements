@@ -2,7 +2,7 @@
 jurisdiction: "Maine"
 slug: maine
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maine · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maine · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Maine[^about]
 
@@ -28,7 +28,7 @@ Maine regulates employee non-competes through 26 M.R.S. § 599-A, using statutor
 
 | Question | Maine |
 | --- | --- |
-| **Are non-competes enforceable?** | Income-based limits |
+| **Are non-competes enforceable?** | Employee non-competes limited by an income threshold |
 | **Bottom line** | Maine treats non-competes as contrary to public policy and enforces them only when reasonable. It bars them for employees earning at or below 400% of the federal poverty level and non-owner veterinarians; the non-owner employee health-care-practitioner ban applies to agreements entered into or renewed on or after July 29, 2026. |
 | **Main law or case** | 26 M.R.S. § 599-A(2). 26 M.R.S. § 599-A(3); read with P.L. 2025, ch. 718, § 3. P.L. 2025, ch. 718, § 3. |
 | **Main exceptions** | Veterinarian (non-owner) ban; non-owner employee health-care-practitioner ban (P.L. 2025, ch. 718, eff. July 29, 2026); employer no-poach ban (§ 599-B) |

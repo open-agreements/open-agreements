@@ -2,7 +2,7 @@
 jurisdiction: "Florida"
 slug: florida
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/florida · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/florida · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Florida[^about]
 
@@ -28,7 +28,7 @@ Florida enforces non-competes by statute and is among the most employer-friendly
 
 | Question | Florida |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Among the most employer-friendly states — enforceable with a legitimate business interest and reasonable terms, with a 2025 CHOICE Act high-earner track. |
 | **Main law or case** | Fla. Stat. § 542.335(1) (2025). Fla. Stat. § 542.45(2) (2025). |
 | **Main exceptions** | Specialist-physician ban in monopolized counties (§ 542.336) |

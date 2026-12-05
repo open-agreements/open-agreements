@@ -1,5 +1,9 @@
 # Stay Or Pay Update Log
 
+## 2026-12-04
+* **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)
+* **Update**: search: keep reader synonyms in content/search-synonyms.json, not guide frontmatter (aa6ed1d)
+
 ## 2026-11-18
 * **Update**: content(stay-or-pay): pillar states California's AB 1697 start date in the future tense; advisory fixes on NY and pillar (#3251, #3287, #2787) (0369b68)
 * **Update**: content(stay-or-pay): pillar narrows New York to withholding earned bonus wages (peer review round 6) (2732b6e)

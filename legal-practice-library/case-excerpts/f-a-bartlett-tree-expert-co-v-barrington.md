@@ -7,7 +7,7 @@ description: >-
 citation: 'F.A. Bartlett Tree Expert Co. v. Barrington, 353 Mass. 585 (1968).'
 resource: >-
   https://www.courtlistener.com/opinion/2013561/f-a-bartlett-tree-expert-co-v-barrington/
-timestamp: '2026-07-11'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'

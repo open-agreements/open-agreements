@@ -42,6 +42,7 @@ Published by [openagreements.org](https://openagreements.org). Licensed CC BY 4.
 * [Leases](leases/)
 * [Legal Due Diligence](legal-due-diligence/)
 * [Non Compete](non-compete/)
+* [Non Solicitation](non-solicitation/)
 * [Nonprofit For Profit Subsidiaries](nonprofit-for-profit-subsidiaries/)
 * [Nonprofit Governance](nonprofit-governance/)
 * [Outside Counsel](outside-counsel/)

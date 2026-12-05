@@ -46,7 +46,7 @@
 * [AMN Healthcare, Inc. v. Aya Healthcare Services, Inc.](amn-healthcare-inc-v-aya-healthcare-services-inc.md) - AMN Healthcare, Inc. v. Aya Healthcare Servs., Inc., 28 Cal. App. 5th 923 (2018). — quoted in 2 document(s).
 * [Amoco Production Co. v. Lindley](amoco-production-co-v-lindley.md) - Amoco Production Co. v. Lindley, 1980 OK 6, 609 P.2d 733. — quoted in 1 document(s).
 * [Anadarko Petroleum Corp. v. Panhandle Eastern Corp. (Del. 1988)](anadarko-petroleum-corp-v-panhandle-eastern-corp-del-1988.md) - Anadarko Petroleum Corp. v. Panhandle E. Corp., 545 A.2d 1171, 1174 (Del. 1988). — quoted in 1 document(s).
-* [Anaplan Parent, LP v. Brennan](anaplan-parent-lp-v-brennan.md) - Anaplan Parent, LP v. Brennan, No. 2584CV02350 (Mass. Super. Ct. 2025). — quoted in 2 document(s).
+* [Anaplan Parent, LP v. Brennan](anaplan-parent-lp-v-brennan.md) - Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026). — quoted in 2 document(s).
 * [Anderson v. Truitt](anderson-v-truitt.md) - Anderson v. Truitt, 158 Md. 193, 148 A. 223 (1930). — quoted in 1 document(s).
 * [Anesthesia Medical Group, P.C. v. Chandler, No. M2005-00034-COA-R3-CV (Tenn. Ct. App. Feb. 6, 2007)](anesthesia-medical-group-p-c-v-chandler-no-m2005-00034-coa-r3-cv-tenn-ct-app-feb.md) - Anesthesia Medical Group, P.C. v. Chandler, No. M2005-00034-COA-R3-CV (Tenn. Ct. App. Feb. 6, 2007). — quoted in 1 document(s).
 * [Anniston Urologic Associates v. Kline, 689 So. 2d 54 (Ala. 1997)](anniston-urologic-associates-v-kline-689-so-2d-54-ala-1997.md) - Anniston Urologic Associates v. Kline, 689 So. 2d 54, 56 (Ala. 1997). — quoted in 1 document(s).
@@ -55,7 +55,8 @@
 * [Aon Risk Services of Louisiana, Inc. v. Ryan](aon-risk-services-of-louisiana-inc-v-ryan.md) - Aon Risk Servs. of La., Inc. v. Ryan, 807 So. 2d 1058 (La. Ct. App. 2002). — quoted in 2 document(s).
 * [Apprio, Inc. v. Zaccari](apprio-inc-v-zaccari.md) - Apprio, Inc. v. Zaccari, 104 F.4th 897 (D.C. Cir. 2024). — quoted in 1 document(s).
 * [Aqreva, LLC v. Eide Bailly, LLP](aqreva-llc-v-eide-bailly-llp.md) - Aqreva, LLC v. Eide Bailly, LLP, 2020 S.D. 59, ¶ 32, 950 N.W.2d 774. — quoted in 2 document(s).
-* [Arimizu v. Financial Security Insurance Co., 5 Haw. App. 106, 679 P.2d 627 (1984)](arimizu-v-financial-security-insurance-co-5-haw-app-106-679-p-2d-627-1984.md) - Arimizu v. Financial Security Insurance Co., 5 Haw. App. 106, 679 P.2d 627 (1984). — quoted in 1 document(s).
+* [Arimizu v. Financial Security Insurance Co., 5 Haw. App. 106, 679 P.2d 627 (1984)](arimizu-v-financial-security-insurance-co-5-haw-app-106-679-p-2d-627-1984.md) - Arimizu v. Financial Security Insurance Co., 5 Haw. App. 106, 679 P.2d 627 (1984). — quoted in 2 document(s).
+* [Arpac Corp. v. Murray](arpac-corp-v-murray.md) - Arpac Corp. v. Murray, 226 Ill. App. 3d 65, 76 (1st Dist. 1992) — quoted in 1 document(s).
 * [Arrowhead School District No. 75 v. Klyap, 2003 MT 294, 318 Mont. 103, 79 P.3d 250](arrowhead-school-district-no-75-v-klyap-2003-mt-294-318-mont-103-79-p-3d-250.md) - Arrowhead Sch. Dist. No. 75 v. Klyap, 2003 MT 294, ¶ 54, 318 Mont. 103, 79 P.3d 250 — quoted in 1 document(s).
 * [Arthur J. Gallagher & Co. v. Annison](arthur-j-gallagher-co-v-annison.md) - Arthur J. Gallagher & Co. v. Annison, 391 So. 3d 1089 (La. Ct. App. 2024). — quoted in 2 document(s).
 * [Arthur J. Gallagher & Co. v. Marchese](arthur-j-gallagher-co-v-marchese.md) - Arthur J. Gallagher & Co. v. Marchese, 96 A.D.3d 791 (2d Dep't 2012). — quoted in 2 document(s).
@@ -68,6 +69,7 @@
 * [Associated Mgmt. Servs., Inc. v. Ruff](associated-mgmt-servs-inc-v-ruff.md) - Associated Mgmt. Servs., Inc. v. Ruff, 2018 MT 182, 392 Mont. 139, 424 P.3d 571. — quoted in 1 document(s).
 * [Associated Surgeons, P.A. v. Watwood, 295 Ala. 229 (1976)](associated-surgeons-p-a-v-watwood-295-ala-229-1976.md) - Associated Surgeons, P.A. v. Watwood, 295 Ala. 229, 326 So. 2d 721 (1976). — quoted in 1 document(s).
 * [Assurance Data, Inc. v. Malyevac](assurance-data-inc-v-malyevac.md) - Assurance Data, Inc. v. Malyevac, 286 Va. 137, 747 S.E.2d 804 (2013). — quoted in 3 document(s).
+* [AssuredPartners, Inc. v. Schmitt](assuredpartners-inc-v-schmitt-e4873a.md) - AssuredPartners, Inc. v. Schmitt, 2015 IL App (1st) 141863, ¶ 41 — quoted in 1 document(s).
 * [AssuredPartners, Inc. v. Schmitt](assuredpartners-inc-v-schmitt.md) - AssuredPartners, Inc. v. Schmitt, 2015 IL App (1st) 141863. — quoted in 2 document(s).
 * [Atalig v. M.I.C. Corp.](atalig-v-m-i-c-corp.md) - Atalig v. M.I.C. Corp., 3 N. Mar. I. Commw. 270 (N. Mar. I. Commw. Trial Ct. 1987). — quoted in 1 document(s).
 * [Atofau v. Tuufuli](atofau-v-tuufuli.md) - Atofau v. Tuufuli, 2 A.S.R. 414 (1948). — quoted in 1 document(s).
@@ -87,7 +89,8 @@
 * [Baker v. Starkey](baker-v-starkey.md) - Baker v. Starkey, 144 N.W.2d 889 (Iowa 1966). — quoted in 2 document(s).
 * [Balasco v. Gulf Auto Holding, Inc.](balasco-v-gulf-auto-holding-inc.md) - Balasco v. Gulf Auto Holding, Inc., 707 So. 2d 858 (Fla. 2d DCA 1998). — quoted in 2 document(s).
 * [Bandag, Inc. v. Morenings](bandag-inc-v-morenings.md) - Bandag, Inc. v. Morenings, 259 Iowa 998, 146 N.W.2d 916 (1966). — quoted in 1 document(s).
-* [Banks v. International Rental & Leasing Corp.](banks-v-international-rental-leasing-corp.md) - Banks v. Int'l Rental & Leasing Corp., 55 V.I. 967 (V.I. 2011). — quoted in 3 document(s).
+* [Bankers Life & Casualty Co. v. American Senior Benefits LLC](bankers-life-casualty-co-v-american-senior-benefits-llc.md) - Bankers Life & Casualty Co. v. American Senior Benefits LLC, 2017 IL App (1st) 160687, ¶¶ 23–24 — quoted in 1 document(s).
+* [Banks v. International Rental & Leasing Corp. (quoting 1 V.I.C. § 4)](banks-v-international-rental-leasing-corp-quoting-1-v-i-c-4.md) - Banks v. Int'l Rental & Leasing Corp., 55 V.I. 967 (V.I. 2011) (quoting 1 V.I.C. § 4). — quoted in 3 document(s).
 * [Banks v. Unisys Corp.](banks-v-unisys-corp.md) - Banks v. Unisys Corp., 228 F.3d 1357 (Fed. Cir. 2000). — quoted in 4 document(s).
 * [Baouch v. Werner Enterprises, Inc., 908 F.3d 1107 (8th Cir. 2018)](baouch-v-werner-enterprises-inc-908-f-3d-1107-8th-cir-2018.md) - Baouch v. Werner Enterprises, Inc., 908 F.3d 1107 (8th Cir. 2018). — quoted in 1 document(s).
 * [Barlow & Seelig Manufacturing Co. v. Patch](barlow-seelig-manufacturing-co-v-patch.md) - Barlow & Seelig Mfg. Co. v. Patch, 232 Wis. 220, 286 N.W. 577 (1939). — quoted in 1 document(s).
@@ -103,7 +106,8 @@
 * [Bayly, Martin & Fay, Inc. v. Pickard](bayly-martin-fay-inc-v-pickard.md) - Bayly, Martin & Fay, Inc. v. Pickard, 1989 OK 122, 780 P.2d 1168. — quoted in 2 document(s).
 * [Bd. of Trustees of the Leland Stanford Junior Univ. v. Roche Molecular Systems](bd-of-trustees-of-the-leland-stanford-junior-univ-v-roche-molecular-systems-990cda.md) - Bd. of Trustees of the Leland Stanford Junior Univ. v. Roche Molecular Sys., Inc., 563 U.S. 776 (2011). — quoted in 57 document(s).
 * [Bd. of Trustees of the Leland Stanford Junior Univ. v. Roche Molecular Systems](bd-of-trustees-of-the-leland-stanford-junior-univ-v-roche-molecular-systems.md) - Bd. of Trustees of the Leland Stanford Junior Univ. v. Roche Molecular Sys., Inc., 583 F.3d 832, 842 (Fed. Cir. 2009). — quoted in 1 document(s).
-* [BDO Seidman v. Hirshberg](bdo-seidman-v-hirshberg.md) - BDO Seidman v. Hirshberg, 93 N.Y.2d 382 (1999). — quoted in 3 document(s).
+* [BDO Seidman v. Hirshberg](bdo-seidman-v-hirshberg-5e3162.md) - BDO Seidman v. Hirshberg, 93 N.Y.2d 382, 391–94 (1999). — quoted in 1 document(s).
+* [BDO Seidman v. Hirshberg](bdo-seidman-v-hirshberg.md) - BDO Seidman v. Hirshberg, 93 N.Y.2d 382 (1999). — quoted in 4 document(s).
 * [Becker v. Bailey](becker-v-bailey.md) - Becker v. Bailey, 268 Md. 93 (1973). — quoted in 2 document(s).
 * [Beilfuss v. Huffy Corp.](beilfuss-v-huffy-corp.md) - Beilfuss v. Huffy Corp., 2004 WI App 118. — quoted in 2 document(s).
 * [Belt Power, LLC v. Reed](belt-power-llc-v-reed.md) - Belt Power, LLC v. Reed, 354 Ga. App. 289 (2020). — quoted in 3 document(s).
@@ -144,7 +148,10 @@
 * [Brock Services, L.L.C. v. Rogillio](brock-services-l-l-c-v-rogillio.md) - Brock Servs., L.L.C. v. Rogillio, 936 F.3d 290 (5th Cir. 2019). — quoted in 2 document(s).
 * [Brooklyn Savings Bank v. O'Neil](brooklyn-savings-bank-v-o-neil.md) - Brooklyn Savings Bank v. O'Neil, 324 U.S. 697, 707 (1945). — quoted in 1 document(s).
 * [Brooks v. Bankson, 248 Va. 197 (1994)](brooks-v-bankson-248-va-197-1994.md) - Brooks v. Bankson, 248 Va. 197, 445 S.E.2d 473 (1994). — quoted in 1 document(s).
+* [Brown & Brown, Inc. v. Johnson](brown-brown-inc-v-johnson-206726.md) - Brown & Brown, Inc. v. Johnson, 25 N.Y.3d 364, 369–70 (2015). — quoted in 1 document(s).
+* [Brown & Brown, Inc. v. Johnson](brown-brown-inc-v-johnson-eada82.md) - Brown & Brown, Inc. v. Johnson, 158 A.D.3d 1148, 1149–50 (4th Dep't 2018). — quoted in 1 document(s).
 * [Brown & Brown, Inc. v. Johnson](brown-brown-inc-v-johnson.md) - Brown & Brown, Inc. v. Johnson, 25 N.Y.3d 364 (2015). — quoted in 6 document(s).
+* [Brown & Brown, Inc. v. Mudron](brown-brown-inc-v-mudron.md) - Brown & Brown, Inc. v. Mudron, 379 Ill. App. 3d 724, 728–29 (3d Dist. 2008) — quoted in 1 document(s).
 * [Brown & Root Industrial Services, LLC v. Farris](brown-root-industrial-services-llc-v-farris.md) - Brown & Root Indus. Servs., LLC v. Farris, 392 So. 3d 424 (La. Ct. App. 2024). — quoted in 2 document(s).
 * [Brown v. Best Home Health & Hospice, LLC](brown-v-best-home-health-hospice-llc.md) - Brown v. Best Home Health & Hospice, LLC, 2021 WY 83, 491 P.3d 1021. — quoted in 2 document(s).
 * [Brown v. TGS Management Co., LLC](brown-v-tgs-management-co-llc.md) - Brown v. TGS Mgmt. Co., 57 Cal. App. 5th 303 (2020). — quoted in 4 document(s).
@@ -249,6 +256,7 @@
 * [Dai-Chi Electronics Mfg. Corp. v. Villarama](dai-chi-electronics-mfg-corp-v-villarama.md) - Dai-Chi Electronics Mfg. Corp. v. Villarama, G.R. No. 112940, Nov. 21, 1994. — quoted in 1 document(s).
 * [Dallenbach v. MAPCO Gas Products, Inc.](dallenbach-v-mapco-gas-products-inc.md) - Dallenbach v. MAPCO Gas Prods., Inc., 459 N.W.2d 483 (Iowa 1990) — quoted in 1 document(s).
 * [Daly v. Parete (In re Carrozzella & Richardson)](daly-v-parete-in-re-carrozzella-richardson.md) - Daly v. Parete (In re Carrozzella & Richardson), 270 B.R. 92 (Bankr. D. Conn. 2001). — quoted in 1 document(s).
+* [Dam, Snell & Taveirne, Ltd. v. Verchota](dam-snell-taveirne-ltd-v-verchota.md) - Dam, Snell & Taveirne, Ltd. v. Verchota, 324 Ill. App. 3d 146 (2d Dist. 2001) — quoted in 1 document(s).
 * [Daneshgari v. Patriot Towing Services, LLC](daneshgari-v-patriot-towing-services-llc.md) - Daneshgari v. Patriot Towing Services, LLC, 361 Ga. App. 555 (2021). — quoted in 2 document(s).
 * [Daniel Boone Clinic, P.S.C. v. Dahhan, 734 S.W.2d 488 (Ky. Ct. App. 1987)](daniel-boone-clinic-p-s-c-v-dahhan-734-s-w-2d-488-ky-ct-app-1987.md) - Daniel Boone Clinic, P.S.C. v. Dahhan, 734 S.W.2d 488 (Ky. Ct. App. 1987). — quoted in 1 document(s).
 * [Data Management, Inc. v. Greene](data-management-inc-v-greene.md) - Data Mgmt., Inc. v. Greene, 757 P.2d 62, 64 (Alaska 1988). — quoted in 4 document(s).
@@ -314,6 +322,7 @@
 * [EEOC v. Fremont Christian School](eeoc-v-fremont-christian-school.md) - EEOC v. Fremont Christian School, 781 F.2d 1362 (9th Cir. 1986). — quoted in 1 document(s).
 * [EEOC v. MacMillan Bloedel Containers, Inc. (6th Cir. 1974), holding](eeoc-v-macmillan-bloedel-containers-inc-6th-cir-1974-holding.md) - EEOC v. MacMillan Bloedel Containers, Inc., 503 F.2d 1086, 1091 (6th Cir. 1974). — quoted in 1 document(s).
 * [Ehlers v. Iowa Warehouse Co.](ehlers-v-iowa-warehouse-co.md) - Ehlers v. Iowa Warehouse Co., 188 N.W.2d 368 (Iowa 1971). — quoted in 2 document(s).
+* [Eichmann v. National Hospital & Health Care Services, Inc.](eichmann-v-national-hospital-health-care-services-inc.md) - Eichmann v. National Hospital & Health Care Services, Inc., 308 Ill. App. 3d 337, 339 n.1 (1st Dist. 1999) — quoted in 1 document(s).
 * [Eldridge v. Johnston](eldridge-v-johnston.md) - Eldridge v. Johnston, 195 Or. 379, 245 P.2d 239 (Or. 1952). — quoted in 1 document(s).
 * [Ellis v. James V. Hurson Associates, Inc.](ellis-v-james-v-hurson-associates-inc.md) - Ellis v. James V. Hurson Associates, Inc., 565 A.2d 615 (D.C. 1989). — quoted in 4 document(s).
 * [EMC Corp. v. Arturi](emc-corp-v-arturi.md) - EMC Corp. v. Arturi, 655 F.3d 75 (1st Cir. 2011). — quoted in 5 document(s).
@@ -347,7 +356,10 @@
 * [Fay v. Total Quality Logistics, LLC](fay-v-total-quality-logistics-llc.md) - Fay v. Total Quality Logistics, LLC, 419 S.C. 622, 799 S.E.2d 318 (S.C. Ct. App. 2017). — quoted in 3 document(s).
 * [Federal Express Corp. v. Dutschmann](federal-express-corp-v-dutschmann.md) - Federal Express Corp. v. Dutschmann, 846 S.W.2d 282 (Tex. 1993) (per curiam). — quoted in 1 document(s).
 * [Federal Screw Works v. Interface Systems, Inc.](federal-screw-works-v-interface-systems-inc.md) - Federal Screw Works v. Interface Systems, Inc., 569 F. Supp. 1562 (E.D. Mich. 1983). — quoted in 1 document(s).
+* [Feiner & Lavy, P.C. v. Zohar](feiner-lavy-p-c-v-zohar.md) - Feiner & Lavy, P.C. v. Zohar, 195 A.D.3d 411, 412 (1st Dep't 2021). — quoted in 1 document(s).
 * [Ferrazzini v. Gsell](ferrazzini-v-gsell.md) - Ferrazzini v. Gsell, G.R. No. L-10712, Aug. 10, 1916. — quoted in 1 document(s).
+* [Fewer v. GFI Group Inc.](fewer-v-gfi-group-inc.md) - Fewer v. GFI Group Inc., 124 A.D.3d 457, 458 (1st Dep't 2015). — quoted in 1 document(s).
+* [Fifield v. Premier Dealer Services, Inc.](fifield-v-premier-dealer-services-inc-9af3b6.md) - Fifield v. Premier Dealer Services, Inc., 2013 IL App (1st) 120327, ¶¶ 12–19 — quoted in 1 document(s).
 * [Fifield v. Premier Dealer Services, Inc.](fifield-v-premier-dealer-services-inc.md) - Fifield v. Premier Dealer Services, Inc., 2013 IL App (1st) 120327. — quoted in 2 document(s).
 * [Fillpoint, LLC v. Maas](fillpoint-llc-v-maas.md) - Fillpoint, LLC v. Maas, 208 Cal. App. 4th 1170 (2012). — quoted in 3 document(s).
 * [Fin. Oversight & Mgmt. Bd. for P.R. v. Hernández-Montañez, No. 23-1267 (1st Cir. Aug. 10, 2023)](fin-oversight-mgmt-bd-for-p-r-v-hern-ndez-monta-ez-no-23-1267-1st-cir-aug-10-202.md) - Fin. Oversight & Mgmt. Bd. for P.R. v. Hernández-Montañez, No. 23-1267 (1st Cir. Aug. 10, 2023) — quoted in 1 document(s).
@@ -398,6 +410,7 @@
 * [Gemco Engineering & Mfg. Co. v. Henderson](gemco-engineering-mfg-co-v-henderson.md) - Gemco Engineering & Mfg. Co. v. Henderson, 151 Ohio St. 95 (1949). — quoted in 1 document(s).
 * [George W. Kistler, Inc. v. O'Brien](george-w-kistler-inc-v-o-brien.md) - George W. Kistler, Inc. v. O'Brien, 347 A.2d 311 (Pa. 1975). — quoted in 2 document(s).
 * [Georgia-Pacific Corp. v. Lieberam](georgia-pacific-corp-v-lieberam.md) - Georgia-Pacific Corp. v. Lieberam, 959 F.2d 901 (11th Cir. 1992). — quoted in 1 document(s).
+* [Gessner v. Southern Company, No. SC2024-1835, slip op. at 2 (Fla. May 28, 2026)](gessner-v-southern-company-no-sc2024-1835-slip-op-at-2-fla-may-28-2026.md) - Gessner v. Southern Company, No. SC2024-1835, slip op. at 2 (Fla. May 28, 2026) — quoted in 1 document(s).
 * [Gilbane Building Co./TDX Construction Corp. v. St. Paul Fire & Marine Insurance Co.](gilbane-building-co-tdx-construction-corp-v-st-paul-fire-marine-insurance-co.md) - Gilbane Bldg. Co./TDX Constr. Corp. v. St. Paul Fire & Marine Ins. Co., 31 N.Y.3d 131 (2018). — quoted in 1 document(s).
 * [Gilley v. Southern Research Institute](gilley-v-southern-research-institute.md) - Gilley v. S. Research Inst., 176 So. 3d 1214 (Ala. 2015). — quoted in 1 document(s).
 * [Gimbel v. Signal Cos., 316 A.2d 599 (Del. Ch. 1974) — the substantially-all test](gimbel-v-signal-cos-316-a-2d-599-del-ch-1974-the-substantially-all-test.md) - Gimbel v. Signal Cos., 316 A.2d 599 (Del. Ch. 1974). — quoted in 2 document(s).
@@ -442,7 +455,7 @@
 * [HD Supply Facilities Maint., Ltd. v. Bymoen](hd-supply-facilities-maint-ltd-v-bymoen.md) - HD Supply Facilities Maint., Ltd. v. Bymoen, 125 Nev. 200, 210 P.3d 183 (2009). — quoted in 2 document(s).
 * [Healthcare Services of the Ozarks, Inc. v. Copeland](healthcare-services-of-the-ozarks-inc-v-copeland.md) - Healthcare Servs. of the Ozarks, Inc. v. Copeland, 198 S.W.3d 604 (Mo. banc 2006). — quoted in 2 document(s).
 * [Hebb v. Stump, Harvey & Cook, Inc.](hebb-v-stump-harvey-cook-inc.md) - Hebb v. Stump, Harvey & Cook, Inc., 25 Md. App. 478 (1975). — quoted in 2 document(s).
-* [Heder v. City of Two Rivers, 295 F.3d 777 (7th Cir. 2002)](heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002.md) - Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002). — quoted in 17 document(s).
+* [Heder v. City of Two Rivers, 295 F.3d 777 (7th Cir. 2002)](heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002.md) - Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002). — quoted in 22 document(s).
 * [Hejl v. Hood, Hargett & Associates, Inc.](hejl-v-hood-hargett-associates-inc.md) - Hejl v. Hood, Hargett & Assocs., 196 N.C. App. 299 (2009). — quoted in 2 document(s).
 * [Helms Boys, Inc. v. Brady](helms-boys-inc-v-brady.md) - Helms Boys, Inc. v. Brady, 171 W. Va. 66, 297 S.E.2d 840 (1982). — quoted in 2 document(s).
 * [Henao v. Professional Shoe Repair, Inc.](henao-v-professional-shoe-repair-inc.md) - Henao v. Prof'l Shoe Repair, Inc., 929 So. 2d 723 (Fla. 5th DCA 2006). — quoted in 1 document(s).
@@ -463,6 +476,7 @@
 * [Hillam v. Hillam](hillam-v-hillam.md) - Hillam v. Hillam, 2024 UT App 102, n.6, 554 P.3d 1137. — quoted in 1 document(s).
 * [Hinckley Allen, AI Platforms and the Risk of Privilege Waiver: Critical Lesso...](hinckley-allen-ai-platforms-and-the-risk-of-privilege-waiver-critical-lesso.md) - Hinckley Allen, AI Platforms and the Risk of Privilege Waiver: Critical Lessons from United States v. Heppner. — quoted in 1 document(s).
 * [Hirshhorn v. Mine Safety Appliances Co.](hirshhorn-v-mine-safety-appliances-co.md) - Hirshhorn v. Mine Safety Appliances Co., 106 F. Supp. 594 (W.D. Pa. 1952), aff'd, 203 F.2d 279 (3d Cir. 1953). — quoted in 1 document(s).
+* [HMS Holdings Corp. v. Arendt](hms-holdings-corp-v-arendt.md) - HMS Holdings Corp. v. Arendt, 48 Misc. 3d 1210(A), 2015 N.Y. Slip Op. 51034(U) (Sup. Ct. Albany Cnty. 2015). — quoted in 1 document(s).
 * [Hobbs v. United States](hobbs-v-united-states.md) - Hobbs v. United States, 376 F.2d 488 (5th Cir. 1967). — quoted in 1 document(s).
 * [Hodges v. Todd](hodges-v-todd.md) - Hodges v. Todd, 698 S.W.2d 317 (Ky. App. 1985). — quoted in 2 document(s).
 * [Hoffman-La Roche, Inc. v. Campbell](hoffman-la-roche-inc-v-campbell.md) - Hoffman-La Roche, Inc. v. Campbell, 512 So. 2d 725 (Ala. 1987) — quoted in 1 document(s).
@@ -560,6 +574,7 @@
 * [Lamp v. American Prosthetics, Inc.](lamp-v-american-prosthetics-inc.md) - Lamp v. American Prosthetics, Inc., 379 N.W.2d 909 (Iowa 1986). — quoted in 4 document(s).
 * [Lane v. Barker](lane-v-barker.md) - Lane v. Barker, 241 A.D.2d 739 (3d Dep't 1997). — quoted in 1 document(s).
 * [Larson Latham Huettl LLP v. Iversen](larson-latham-huettl-llp-v-iversen.md) - Larson Latham Huettl LLP v. Iversen, 2023 ND 16 — quoted in 1 document(s).
+* [Lazer Inc. v. Kesselring](lazer-inc-v-kesselring.md) - Lazer Inc. v. Kesselring, 13 Misc. 3d 427, 432–34 (Sup. Ct. Monroe Cnty. 2005). — quoted in 1 document(s).
 * [Leaana v. Laban](leaana-v-laban.md) - Leaana v. Laban, 12 A.S.R.2d 93 (Land & Titles Div. 1989). — quoted in 1 document(s).
 * [Lefemine v. Baron, 573 So. 2d 326 (Fla. 1991)](lefemine-v-baron-573-so-2d-326-fla-1991.md) - Lefemine v. Baron, 573 So. 2d 326 (Fla. 1991). — quoted in 1 document(s).
 * [Lefever v. K.P. Hovnanian Enterprises, Inc., 160 N.J. 307 (1999) — the general rule and its four traditional exceptions](lefever-v-k-p-hovnanian-enterprises-inc-160-n-j-307-1999-the-general-rule-and-it.md) - Lefever v. K.P. Hovnanian Enters., Inc., 160 N.J. 307, 734 A.2d 290 (1999). — quoted in 1 document(s).
@@ -618,7 +633,7 @@
 * [Mattison v. Johnston](mattison-v-johnston.md) - Mattison v. Johnston, 152 Ariz. 109, 730 P.2d 286 (Ct. App. 1986). — quoted in 2 document(s).
 * [Maxey v. Glindmeyer, 379 So. 2d 297 (Miss. 1980)](maxey-v-glindmeyer-379-so-2d-297-miss-1980.md) - Maxey v. Glindmeyer, 379 So. 2d 297 (Miss. 1980). — quoted in 1 document(s).
 * [Mayer Hoffman McCann, P.C. v. Barton](mayer-hoffman-mccann-p-c-v-barton.md) - Mayer Hoffman McCann, P.C. v. Barton, 614 F.3d 893 (8th Cir. 2010). — quoted in 1 document(s).
-* [Mayhue's Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972)](mayhue-s-super-liquor-stores-inc-v-hodgson-464-f-2d-1196-5th-cir-1972.md) - Mayhue's Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972). — quoted in 15 document(s).
+* [Mayhue's Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972)](mayhue-s-super-liquor-stores-inc-v-hodgson-464-f-2d-1196-5th-cir-1972.md) - Mayhue's Super Liquor Stores, Inc. v. Hodgson, 464 F.2d 1196 (5th Cir. 1972). — quoted in 20 document(s).
 * [Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018)](mays-v-midnite-dreams-300-neb-485-915-n-w-2d-71-2018.md) - Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018) — quoted in 2 document(s).
 * [McCabe v. St. Paul Fire & Marine Insurance Co.](mccabe-v-st-paul-fire-marine-insurance-co.md) - McCabe v. St. Paul Fire & Marine Ins. Co., 79 A.D.3d 1612 (4th Dep't 2010). — quoted in 1 document(s).
 * [McCarthy Tétrault, Moffatt v. Air Canada: A Misrepresentation by an AI Chatbot](mccarthy-t-trault-moffatt-v-air-canada-a-misrepresentation-by-an-ai-chatbot.md) - McCarthy Tétrault, Moffatt v. Air Canada: A Misrepresentation by an AI Chatbot. — quoted in 1 document(s).
@@ -646,7 +661,8 @@
 * [MetroHealth System v. Khandelwal](metrohealth-system-v-khandelwal.md) - MetroHealth Sys. v. Khandelwal, 2022-Ohio-77, 183 N.E.3d 590 (8th Dist.). — quoted in 2 document(s).
 * [Michels v. Dyna-Kote Industries, Inc.](michels-v-dyna-kote-industries-inc.md) - Michels v. Dyna-Kote Industries, Inc., 497 N.E.2d 586 (Ind. Ct. App. 1986). — quoted in 1 document(s).
 * [Mid Michigan Medical Billing Service, Inc. v. Williams](mid-michigan-medical-billing-service-inc-v-williams.md) - Mid Mich. Med. Billing Serv., Inc. v. Williams, No. 323890 (Mich. Ct. App. Feb. 18, 2016). — quoted in 2 document(s).
-* [Midwest Lending Corp. v. Horton](midwest-lending-corp-v-horton.md) - Midwest Lending Corp. v. Horton, 2023 IL App (3d) 220132. — quoted in 2 document(s).
+* [Midwest Lending Corp. v. Horton](midwest-lending-corp-v-horton-3f9c60.md) - Midwest Lending Corp. v. Horton, 2023 IL App (3d) 220132. — quoted in 2 document(s).
+* [Midwest Lending Corp. v. Horton](midwest-lending-corp-v-horton.md) - Midwest Lending Corp. v. Horton, 2023 IL App (3d) 220132, ¶¶ 12–18 — quoted in 1 document(s).
 * [Miele v. Foundation Medicine, Inc.](miele-v-foundation-medicine-inc.md) - Miele v. Foundation Medicine, Inc., 496 Mass. 171 (2025). — quoted in 3 document(s).
 * [Milhollin v. Salomon Smith Barney, Inc., 272 Ga. App. 267 (2005)](milhollin-v-salomon-smith-barney-inc-272-ga-app-267-2005.md) - Milhollin v. Salomon Smith Barney, Inc., 272 Ga. App. 267, 612 S.E.2d 72 (2005) — quoted in 2 document(s).
 * [Miller v. Component Homes, Inc., 356 N.W.2d 213 (Iowa 1984)](miller-v-component-homes-inc-356-n-w-2d-213-iowa-1984.md) - Miller v. Component Homes, Inc., 356 N.W.2d 213, 216 (Iowa 1984) — quoted in 1 document(s).
@@ -663,7 +679,7 @@
 * [Monsanto Chemical Works v. Jaeger](monsanto-chemical-works-v-jaeger.md) - Monsanto Chemical Works v. Jaeger, 31 F.2d 188 (W.D. Pa. 1929). — quoted in 1 document(s).
 * [Montana Mountain Products v. Curl](montana-mountain-products-v-curl.md) - Mont. Mountain Prods. v. Curl, 2005 MT 102, 327 Mont. 7, 112 P.3d 979. — quoted in 2 document(s).
 * [Montgomery County Hospital District v. Brown](montgomery-county-hospital-district-v-brown.md) - Montgomery Cnty. Hosp. Dist. v. Brown, 965 S.W.2d 501 (Tex. 1998). — quoted in 1 document(s).
-* [Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015)](moodie-v-kiawah-island-inn-co-124-f-supp-3d-711-d-s-c-2015.md) - Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015) — quoted in 5 document(s).
+* [Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015)](moodie-v-kiawah-island-inn-co-124-f-supp-3d-711-d-s-c-2015.md) - Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015) — quoted in 10 document(s).
 * [Morgan's Home Equipment Corp. v. Martucci](morgan-s-home-equipment-corp-v-martucci.md) - Morgan's Home Equipment Corp. v. Martucci, 136 A.2d 838 (Pa. 1957). — quoted in 2 document(s).
 * [Morris James, DecisiveEdge v. VNU Group PDF](morris-james-decisiveedge-v-vnu-group-pdf.md) - Morris James, DecisiveEdge v. VNU Group PDF. — quoted in 1 document(s).
 * [Morris v. New York State Department of Taxation & Finance (N.Y. 1993)](morris-v-new-york-state-department-of-taxation-finance-n-y-1993.md) - Morris v. New York State Dep't of Taxation & Fin., 82 N.Y.2d 135, 141 (1993). — quoted in 1 document(s).
@@ -711,6 +727,7 @@
 * [NPS, LLC v. Minihane](nps-llc-v-minihane.md) - NPS, LLC v. Minihane, 451 Mass. 417 (2008) — quoted in 1 document(s).
 * [Nunez v. Syncsort Inc.](nunez-v-syncsort-inc.md) - Nunez v. Syncsort Inc., 496 Mass. 706 (2025) — quoted in 1 document(s).
 * [NuVasive, Inc. v. Day](nuvasive-inc-v-day.md) - NuVasive, Inc. v. Day, 954 F.3d 439 (1st Cir. 2020). — quoted in 3 document(s).
+* [NYC Medical Practice, P.C. v. Kalsow](nyc-medical-practice-p-c-v-kalsow.md) - NYC Med. Prac., P.C. v. Kalsow, 2020 N.Y. Slip Op. 32784(U), at 3 (Sup. Ct. Kings Cnty. 2020). — quoted in 1 document(s).
 * [Nye v. University of Delaware (Del. Super. Ct. 2003)](nye-v-university-of-delaware-del-super-ct-2003.md) - Nye v. Univ. of Del., C.A. No. 02C-12-065JRJ (Del. Super. Ct. Sept. 17, 2003) — quoted in 1 document(s).
 * [OAMPS Insurance Brokers Limited v Shackcloth](oamps-insurance-brokers-limited-v-shackcloth.md) - OAMPS Insurance Brokers Limited v Shackcloth [2008] NTSC 29 (Southwood J). — quoted in 1 document(s).
 * [Off-Spec Solutions, LLC v. Transportation Investors, LLC](off-spec-solutions-llc-v-transportation-investors-llc.md) - Off-Spec Sols., LLC v. Transp. Invs., LLC, No. 47940 (Idaho May 19, 2021). — quoted in 2 document(s).
@@ -724,7 +741,7 @@
 * [Orca Communications Unlimited, LLC v. Noder](orca-communications-unlimited-llc-v-noder-ece1f6.md) - Orca Communications Unlimited, LLC v. Noder, 233 Ariz. 411 (Ct. App. 2013). — quoted in 2 document(s).
 * [Orca Communications Unlimited, LLC v. Noder](orca-communications-unlimited-llc-v-noder.md) - Orca Communications Unlimited, LLC v. Noder, 236 Ariz. 180, 337 P.3d 545 (2014). — quoted in 1 document(s).
 * [Oregon Psychiatric Partners, LLP v. Henry](oregon-psychiatric-partners-llp-v-henry.md) - Oregon Psychiatric Partners, LLP v. Henry, 293 Or. App. 471, 429 P.3d 399 (2018). — quoted in 2 document(s).
-* [Oriental Financial Services Corp. v. Nieves, 2007 TSPR 193, 172 D.P.R. 462 (2007)](oriental-financial-services-corp-v-nieves-2007-tspr-193-172-d-p-r-462-2007.md) - Oriental Financial Services Corp. v. Nieves, 2007 TSPR 193, 172 D.P.R. 462 (2007). — quoted in 1 document(s).
+* [Oriental Financial Services Corp. v. Nieves, 2007 TSPR 193, 172 D.P.R. 462 (2007)](oriental-financial-services-corp-v-nieves-2007-tspr-193-172-d-p-r-462-2007.md) - Oriental Financial Services Corp. v. Nieves, 2007 TSPR 193, 172 D.P.R. 462 (2007). — quoted in 2 document(s).
 * [Osage Glass, Inc. v. Donovan](osage-glass-inc-v-donovan.md) - Osage Glass, Inc. v. Donovan, 693 S.W.2d 71 (Mo. banc 1985). — quoted in 1 document(s).
 * [Osborne v. Brown & Saenger, Inc.](osborne-v-brown-saenger-inc.md) - Osborne v. Brown & Saenger, Inc., 2017 ND 288, 904 N.W.2d 34. — quoted in 3 document(s).
 * [OTG Management, LLC v. Konstantinidis](otg-management-llc-v-konstantinidis.md) - OTG Mgt., LLC v. Konstantinidis, 40 Misc. 3d 617 (Sup. Ct. N.Y. County 2013). — quoted in 2 document(s).
@@ -746,7 +763,7 @@
 * [Pappas v. Holloway, 114 Wash. 2d 198, 787 P.2d 30 (1990)](pappas-v-holloway-114-wash-2d-198-787-p-2d-30-1990.md) - Pappas v. Holloway, 114 Wash. 2d 198, 787 P.2d 30 (1990). — quoted in 1 document(s).
 * [Paradise v. Midwest Asphalt Coatings, Inc.](paradise-v-midwest-asphalt-coatings-inc.md) - Paradise v. Midwest Asphalt Coatings, Inc., 316 S.W.3d 327 (Mo. App. W.D. 2010). — quoted in 2 document(s).
 * [Pardue v. Center City Consortium Schools of the Archdiocese of Washington](pardue-v-center-city-consortium-schools-of-the-archdiocese-of-washington.md) - Pardue v. Ctr. City Consortium Schs. of the Archdiocese of Wash., Inc., 875 A.2d 669 (D.C. 2005). — quoted in 1 document(s).
-* [Parker v. Battle Creek Pizza, Inc. (6th Cir. 2024)](parker-v-battle-creek-pizza-inc-6th-cir-2024.md) - Parker v. Battle Creek Pizza, Inc., Nos. 22-2119/3561 (6th Cir. Mar. 12, 2024) — quoted in 9 document(s).
+* [Parker v. Battle Creek Pizza, Inc. (6th Cir. 2024)](parker-v-battle-creek-pizza-inc-6th-cir-2024.md) - Parker v. Battle Creek Pizza, Inc., Nos. 22-2119/3561 (6th Cir. Mar. 12, 2024) — quoted in 14 document(s).
 * [Parker v. Battle Creek Pizza, Inc., 95 F.4th 1009 (6th Cir. 2024)](parker-v-battle-creek-pizza-inc-95-f-4th-1009-6th-cir-2024.md) - Parker v. Battle Creek Pizza, Inc., 95 F.4th 1009 (6th Cir. 2024) — quoted in 12 document(s).
 * [Pathway Medical Technologies, Inc. v. Nelson](pathway-medical-technologies-inc-v-nelson.md) - Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011). — quoted in 2 document(s).
 * [Payroll Advance, Inc. v. Yates](payroll-advance-inc-v-yates.md) - Payroll Advance, Inc. v. Yates, 270 S.W.3d 428 (Mo. App. S.D. 2008). — quoted in 2 document(s).
@@ -756,6 +773,7 @@
 * [People v. Hardy](people-v-hardy.md) - People v. Hardy, 47 N.Y.2d 500, 392 N.E.2d 1233, 419 N.Y.S.2d 49 (1979). — quoted in 1 document(s).
 * [Pepsi Midamerica v. Harris, 232 S.W.3d 648 (Mo. App. S.D. 2007)](pepsi-midamerica-v-harris-232-s-w-3d-648-mo-app-s-d-2007.md) - Pepsi Midamerica v. Harris, 232 S.W.3d 648 (Mo. App. S.D. 2007). — quoted in 1 document(s).
 * [Percept D'Mark (India) Pvt. Ltd. v. Zaheer Khan](percept-d-mark-india-pvt-ltd-v-zaheer-khan.md) - Percept D'Mark (India) Pvt. Ltd. v. Zaheer Khan, (2006) 4 SCC 227. — quoted in 1 document(s).
+* [Perella Weinberg Partners LLC v. Kramer](perella-weinberg-partners-llc-v-kramer.md) - Perella Weinberg Partners LLC v. Kramer, 230 A.D.3d 451, 451–52 (1st Dep't 2024). — quoted in 1 document(s).
 * [Perlin v. Time Inc., 237 F. Supp. 3d 623 (E.D. Mich. 2017)](perlin-v-time-inc-237-f-supp-3d-623-e-d-mich-2017.md) - Perlin v. Time Inc., 237 F. Supp. 3d 623 (E.D. Mich. 2017). — quoted in 1 document(s).
 * [Perpetual Limited v Maglis](perpetual-limited-v-maglis.md) - Perpetual Limited v Maglis [2025] QSC 71 (Bowskill CJ). — quoted in 1 document(s).
 * [Perrin v. Papa John's International, Inc., 114 F. Supp. 3d 707 (E.D. Mo. 2015)](perrin-v-papa-john-s-international-inc-114-f-supp-3d-707-e-d-mo-2015.md) - Perrin v. Papa John's International, Inc., 114 F. Supp. 3d 707 (E.D. Mo. 2015) — quoted in 1 document(s).
@@ -781,6 +799,7 @@
 * [Pratt v. KSE Sportsman Media, Inc., 586 F. Supp. 3d 666 (E.D. Mich. 2022)](pratt-v-kse-sportsman-media-inc-586-f-supp-3d-666-e-d-mich-2022.md) - Pratt v. KSE Sportsman Media, Inc., 586 F. Supp. 3d 666 (E.D. Mich. 2022). — quoted in 1 document(s).
 * [Precision Strip, Inc. v. Dircksen](precision-strip-inc-v-dircksen.md) - Precision Strip, Inc. v. Dircksen, 2020-Ohio-6668 (3d Dist.). — quoted in 1 document(s).
 * [Preferred Systems Solutions, Inc. v. GP Consulting, LLC](preferred-systems-solutions-inc-v-gp-consulting-llc.md) - Preferred Sys. Sols., Inc. v. GP Consulting, LLC, 284 Va. 382 (2012). — quoted in 2 document(s).
+* [Premium Products, Inc. v. O'Malley](premium-products-inc-v-o-malley.md) - Premium Prods., Inc. v. O'Malley, 246 A.D.3d 948 (2d Dep't 2026). — quoted in 1 document(s).
 * [Prentice v. Classen, 355 N.W.2d 352 (S.D. 1984)](prentice-v-classen-355-n-w-2d-352-s-d-1984.md) - Prentice v. Classen, 355 N.W.2d 352 (S.D. 1984). — quoted in 1 document(s).
 * [Press-A-Dent, Inc. v. Weigel, 849 N.E.2d 661 (Ind. Ct. App. 2006)](press-a-dent-inc-v-weigel-849-n-e-2d-661-ind-ct-app-2006.md) - Press-A-Dent, Inc. v. Weigel, 849 N.E.2d 661, 670 (Ind. Ct. App. 2006). — quoted in 1 document(s).
 * [Pressed Steel Car Co. v. Hansen](pressed-steel-car-co-v-hansen.md) - Pressed Steel Car Co. v. Hansen, 137 F. 403 (3d Cir. 1905). — quoted in 1 document(s).
@@ -795,7 +814,9 @@
 * [Puritan-Bennett Corp. v. Richter](puritan-bennett-corp-v-richter.md) - Puritan-Bennett Corp. v. Richter, 8 Kan. App. 2d 311, 657 P.2d 589 (1983). — quoted in 2 document(s).
 * [QIS, Inc. v. Industrial Quality Control, Inc.](qis-inc-v-industrial-quality-control-inc.md) - QIS, Inc. v. Indus. Quality Control, Inc., 262 Mich. App. 592 (2004). — quoted in 2 document(s).
 * [QSP, Inc. v. Hair](qsp-inc-v-hair.md) - QSP, Inc. v. Hair, 152 N.C. App. 174 (2002). — quoted in 2 document(s).
+* [Quaker Oats Co. v. Jewell](quaker-oats-co-v-jewell.md) - Quaker Oats Co. v. Jewell, 818 So. 2d 574, 578 (Fla. 5th DCA 2002) — quoted in 1 document(s).
 * [Quaker State Oil Refining Co. v. Talbot](quaker-state-oil-refining-co-v-talbot.md) - Quaker State Oil Refining Co. v. Talbot, 315 Pa. 517, 174 A. 99 (Pa. 1934). — quoted in 1 document(s).
+* [Quality Transportation Services, Inc. v. Mark Thompson Trucking, Inc.](quality-transportation-services-inc-v-mark-thompson-trucking-inc.md) - Quality Transportation Services, Inc. v. Mark Thompson Trucking, Inc., 2017 IL App (3d) 160761, ¶¶ 25–29, 32 — quoted in 1 document(s).
 * [Raimonde v. Van Vlerah](raimonde-v-van-vlerah.md) - Raimonde v. Van Vlerah, 42 Ohio St.2d 21 (1975). — quoted in 4 document(s).
 * [Raines v. Bottrell Insurance Agency, Inc.](raines-v-bottrell-insurance-agency-inc.md) - Raines v. Bottrell Ins. Agency, Inc., 992 So. 2d 642 (Miss. Ct. App. 2008). — quoted in 2 document(s).
 * [Ramirez v. Amsted Industries, Inc., 86 N.J. 332 (1981) — New Jersey adopts the product line rule](ramirez-v-amsted-industries-inc-86-n-j-332-1981-new-jersey-adopts-the-product-li.md) - Ramirez v. Amsted Indus., Inc., 86 N.J. 332 (1981). — quoted in 1 document(s).
@@ -814,6 +835,7 @@
 * [Regents of the Univ. of N.M. v. Knight](regents-of-the-univ-of-n-m-v-knight.md) - Regents of the Univ. of N.M. v. Knight, 321 F.3d 1111 (Fed. Cir. 2003). — quoted in 1 document(s).
 * [Reiman Assocs., Inc. v. R/A Advertising, Inc.](reiman-assocs-inc-v-r-a-advertising-inc.md) - Reiman Assocs., Inc. v. R/A Advertising, Inc., 102 Wis. 2d 305 (Ct. App. 1981). — quoted in 2 document(s).
 * [Reims Investments Pty Ltd v City Fertility Sydney CBD Pty Ltd](reims-investments-pty-ltd-v-city-fertility-sydney-cbd-pty-ltd.md) - Reims Investments Pty Ltd v City Fertility Sydney CBD Pty Ltd [2025] QCA 243 (Doyle JA). — quoted in 1 document(s).
+* [Reliable Fire Equipment Co. v. Arredondo](reliable-fire-equipment-co-v-arredondo-5bda2e.md) - Reliable Fire Equipment Co. v. Arredondo, 2011 IL 111871, ¶ 42 — quoted in 1 document(s).
 * [Reliable Fire Equipment Co. v. Arredondo](reliable-fire-equipment-co-v-arredondo.md) - Reliable Fire Equipment Co. v. Arredondo, 2011 IL 111871. — quoted in 3 document(s).
 * [Rental Uniform Serv. of Florence, Inc. v. Dudley](rental-uniform-serv-of-florence-inc-v-dudley.md) - Rental Uniform Serv. of Florence, Inc. v. Dudley, 278 S.C. 674, 301 S.E.2d 142 (S.C. 1983). — quoted in 1 document(s).
 * [Research & Trading Corp. v. Powell](research-trading-corp-v-powell.md) - Research & Trading Corp. v. Powell, 468 A.2d 1301, 1305 (Del. Ch. 1983). — quoted in 2 document(s).
@@ -956,6 +978,7 @@
 * [Sun Ridge Investors, Ltd. v. Parker, 1998 OK 22, 956 P.2d 876](sun-ridge-investors-ltd-v-parker-1998-ok-22-956-p-2d-876.md) - Sun Ridge Investors, Ltd. v. Parker, 1998 OK 22, ¶ 8, 956 P.2d 876. — quoted in 1 document(s).
 * [Sunder Energy, LLC v. Jackson](sunder-energy-llc-v-jackson-252465.md) - Sunder Energy, LLC v. Jackson, 305 A.3d 723, 754 (Del. Ch. 2023), aff'd in relevant part, 332 A.3d 472 (Del. 2024). — quoted in 2 document(s).
 * [Sunder Energy, LLC v. Jackson](sunder-energy-llc-v-jackson.md) - Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024). — quoted in 3 document(s).
+* [Sunny Isle Shopping Center, Inc. v. Xtra Super Food Centers, Inc. (quoting 11 V.I.C. § 1503(2))](sunny-isle-shopping-center-inc-v-xtra-super-food-centers-inc-quoting-11-v-i-c-15.md) - Sunny Isle Shopping Ctr., Inc. v. Xtra Super Food Ctrs., Inc., 237 F. Supp. 2d 606 (D.V.I. 2002) (quoting 11 V.I.C. § 1503(2)). — quoted in 1 document(s).
 * [Superintendence Co. of India (P) Ltd. v. Krishan Murgai](superintendence-co-of-india-p-ltd-v-krishan-murgai.md) - Superintendence Co. of India (P) Ltd. v. Krishan Murgai, (1981) 2 SCC 246. — quoted in 1 document(s).
 * [Sutton v. Epperson, 631 So. 2d 832 (Ala. 1993)](sutton-v-epperson-631-so-2d-832-ala-1993.md) - Sutton v. Epperson, 631 So. 2d 832, 835 (Ala. 1993) (quoting Camelot Music, Inc. v. Marx Realty & Improvement Co., 514 So. 2d 987, 990 (Ala. 1987)). — quoted in 1 document(s).
 * [SWAT 24 Shreveport Bossier, Inc. v. Bond](swat-24-shreveport-bossier-inc-v-bond.md) - SWAT 24 Shreveport Bossier, Inc. v. Bond, 2000-1695 (La. 6/29/01), 808 So. 2d 294. — quoted in 3 document(s).
@@ -991,6 +1014,7 @@
 * [Tiu v. Platinum Plans Phil., Inc.](tiu-v-platinum-plans-phil-inc.md) - Tiu v. Platinum Plans Phil., Inc., G.R. No. 163512, Feb. 28, 2007. — quoted in 1 document(s).
 * [TLS Management & Marketing Services, LLC v. Rodríguez-Toledo](tls-management-marketing-services-llc-v-rodr-guez-toledo.md) - TLS Mgmt. & Mktg. Servs., LLC v. Rodríguez-Toledo, 966 F.3d 46 (1st Cir. 2020). — quoted in 3 document(s).
 * [TNS Holdings, Inc. v. MKI Securities Corp. (N.Y. 1998)](tns-holdings-inc-v-mki-securities-corp-n-y-1998.md) - TNS Holdings, Inc. v. MKI Sec. Corp., 92 N.Y.2d 335, 339 (1998). — quoted in 1 document(s).
+* [Tomei v. Tomei](tomei-v-tomei.md) - Tomei v. Tomei, 235 Ill. App. 3d 166, 170–71 (1st Dist. 1992) — quoted in 1 document(s).
 * [Total Quality, Inc. v. Fewless](total-quality-inc-v-fewless.md) - Total Quality, Inc. v. Fewless, 332 Mich. App. 681, 958 N.W.2d 294 (2020). — quoted in 1 document(s).
 * [Tough Turtle Turf, LLC v. Scott](tough-turtle-turf-llc-v-scott.md) - Tough Turtle Turf, LLC v. Scott, 139 Nev. Adv. Op. 47, 537 P.3d 883 (2023). — quoted in 2 document(s).
 * [Town of Bennington v. Knight, 2020 VT 17](town-of-bennington-v-knight-2020-vt-17.md) - Town of Bennington v. Knight, 2020 VT 17. — quoted in 1 document(s).
@@ -1037,6 +1061,7 @@
 * [Vermont Microsystems, Inc. v. Autodesk, Inc.](vermont-microsystems-inc-v-autodesk-inc.md) - Vermont Microsystems, Inc. v. Autodesk, Inc., 88 F.3d 142 (2d Cir. 1996). — quoted in 1 document(s).
 * [Vessel Medical, Inc. v. Elliott](vessel-medical-inc-v-elliott.md) - Vessel Med., Inc. v. Elliott, No. 6:15-cv-00330-MGL, 2015 U.S. Dist. LEXIS 122436 (D.S.C. Sept. 15, 2015). — quoted in 3 document(s).
 * [VFS Global Services Pvt. Ltd. v. Suprit Roy](vfs-global-services-pvt-ltd-v-suprit-roy.md) - VFS Global Services Pvt. Ltd. v. Suprit Roy, 2008 (2) Bom CR 446 (Bombay HC). — quoted in 1 document(s).
+* [VI 4d LLLP v. Crucians in Focus, Inc.](vi-4d-lllp-v-crucians-in-focus-inc.md) - VI 4d LLLP v. Crucians in Focus, Inc., 57 V.I. 143 (Super. Ct. V.I. 2012). — quoted in 1 document(s).
 * [Victor Stanley, Inc. v. Creative Pipe, Inc., 250 F.R.D. 251 (D. Md. 2008)](victor-stanley-inc-v-creative-pipe-inc-250-f-r-d-251-d-md-2008.md) - Victor Stanley, Inc. v. Creative Pipe, Inc., 250 F.R.D. 251 (D. Md. 2008). — quoted in 1 document(s).
 * [Vigitron, Inc. v. Ferguson](vigitron-inc-v-ferguson.md) - Vigitron, Inc. v. Ferguson, 120 N.H. 626, 629-30, 419 A.2d 1115 (1980) (citing United States v. Dubilier Condenser Corp., 289 U.S. 178 (1933)). — quoted in 1 document(s).
 * [Vijaya Bank v. Prashant B. Narnaware](vijaya-bank-v-prashant-b-narnaware.md) - Vijaya Bank v. Prashant B. Narnaware, 2025 INSC 691. — quoted in 1 document(s).
@@ -1054,7 +1079,7 @@
 * [Warner v. Gilbarco, Inc. (E.D. Mich.)](warner-v-gilbarco-inc-e-d-mich.md) - Warner v. Gilbarco, Inc., No. 2:24-cv-12333, 2026 WL 373043 (E.D. Mich. Feb. 10, 2026). — quoted in 1 document(s).
 * [Warner v. Gilbarco Inc. et al. (E.D. Mich.)](warner-v-gilbarco-inc-et-al-e-d-mich.md) - Warner v. Gilbarco Inc. et al., Case No. 2:24-cv-12333 (E.D. Mich. Feb. 10, 2026). — quoted in 2 document(s).
 * [Wasanyi v. Rite Aid Corp., No. 14-0844 (W. Va. Oct. 20, 2015) (memorandum decision)](wasanyi-v-rite-aid-corp-no-14-0844-w-va-oct-20-2015-memorandum-decision.md) - Wasanyi v. Rite Aid Corp., No. 14-0844 (W. Va. Oct. 20, 2015) (memorandum decision). — quoted in 1 document(s).
-* [Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010)](wass-v-npc-international-inc-688-f-supp-2d-1282-d-kan-2010.md) - Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010) — quoted in 9 document(s).
+* [Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010)](wass-v-npc-international-inc-688-f-supp-2d-1282-d-kan-2010.md) - Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010) — quoted in 12 document(s).
 * [Wassenaar v. Panos, 111 Wis. 2d 518, 331 N.W.2d 357 (1983)](wassenaar-v-panos-111-wis-2d-518-331-n-w-2d-357-1983.md) - Wassenaar v. Panos, 111 Wis. 2d 518, 529, 331 N.W.2d 357 (1983). — quoted in 1 document(s).
 * [Wasserman's Inc. v. Township of Middletown, 137 N.J. 238 (1994)](wasserman-s-inc-v-township-of-middletown-137-n-j-238-1994.md) - Wasserman's Inc. v. Township of Middletown, 137 N.J. 238, 645 A.2d 100 (1994). — quoted in 1 document(s).
 * [Watercolor Salon, LLC v. Hixon](watercolor-salon-llc-v-hixon.md) - Watercolor Salon, LLC v. Hixon, No. 2021-IA-01151-SCT (Miss. 2022). — quoted in 2 document(s).
@@ -1100,6 +1125,7 @@
 * [Wrigg v. Junkermier, Clark, Campanella, Stevens, P.C.](wrigg-v-junkermier-clark-campanella-stevens-p-c.md) - Wrigg v. Junkermier, Clark, Campanella, Stevens, P.C., 2011 MT 290, 362 Mont. 496, 265 P.3d 646. — quoted in 3 document(s).
 * [Yusen Air & Sea Service Phils., Inc. v. Villamor](yusen-air-sea-service-phils-inc-v-villamor.md) - Yusen Air & Sea Service Phils., Inc. v. Villamor, G.R. No. 154060, Aug. 16, 2005. — quoted in 1 document(s).
 * [Zeff, Farrington & Associates, Inc. v. Farrington](zeff-farrington-associates-inc-v-farrington.md) - Zeff, Farrington & Assocs., Inc. v. Farrington, 168 Colo. 508, 449 P.2d 813 (1969). — quoted in 1 document(s).
-* [Zellner v. Stephen D. Conrad, M.D., P.C.](zellner-v-stephen-d-conrad-m-d-p-c.md) - Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250 (2d Dep't 1992). — quoted in 2 document(s).
+* [Zellner v. Stephen D. Conrad, M.D., P.C.](zellner-v-stephen-d-conrad-m-d-p-c-aa3d6b.md) - Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250 (2d Dep't 1992). — quoted in 2 document(s).
+* [Zellner v. Stephen D. Conrad, M.D., P.C.](zellner-v-stephen-d-conrad-m-d-p-c.md) - Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250, 256 (2d Dep't 1992). — quoted in 1 document(s).
 * [Zerbetz v. Alaska Energy Center](zerbetz-v-alaska-energy-center.md) - Zerbetz v. Alaska Energy Ctr., 708 P.2d 1270 (Alaska 1985) — quoted in 1 document(s).
 * [Zollinger v. Wagner-Meinert Engineering, LLC](zollinger-v-wagner-meinert-engineering-llc.md) - Zollinger v. Wagner-Meinert Eng'g, LLC, 146 N.E.3d 1060 (Ind. Ct. App. 2020). — quoted in 2 document(s).

@@ -1,5 +1,16 @@
 # Us Update Log
 
+## 2026-12-04
+* **Update**: content(virgin-islands): pullQuoteLocators for the VI 4d and Sunny Isle deep links (01ff8e8)
+* **Update**: content(non-compete/MA): name and link the form in the Anaplan drafting caution (04bc9b7)
+* **Update**: content(non-compete/MA): Anaplan peer review round 1 (1cef0d5)
+* **Update**: content(virgin-islands): remove the uncarded §§ 1008 and 1702 claims (37c1911)
+* **Update**: content(virgin-islands): drop Lexis-linked source cards; re-cite to court opinions where they quote the statute (7359ac8)
+* **Update**: content(non-compete/MA): Anaplan peer review round 3 (954c4a1)
+* **Update**: content(non-compete/MA): cite the SJC's Anaplan decision on the employer-signature requirement (de8a357)
+* **Update**: content(virgin-islands): keep §§ 1008(b)(1) and 1702(a)(2) as plain statutory citations (f413e68)
+* **Update**: content(virgin-islands): narrow the two sentences peer review found unsupported (fbec4c6)
+
 ## 2026-11-28
 * **Update**: content(non-compete): peer-review round 1 fixes for western and territorial guides (01819ae)
 * **Update**: content(non-compete): scope new chips to cards in the same question; semantic Steffes card id (035990e)

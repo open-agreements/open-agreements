@@ -3,16 +3,28 @@ type: Case Excerpt
 title: 'Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015)'
 description: >-
   Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015) — quoted in
-  5 document(s).
+  10 document(s).
 citation: 'Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015)'
 resource: 'https://www.courtlistener.com/opinion/7315176/moodie-v-kiawah-island-inn-co/'
-timestamp: '2026-11-29'
+timestamp: '2026-11-30'
 document_references:
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/cnmi'
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/district-of-columbia
   - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/guam'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/hawaii'
+  - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/maine'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/puerto-rico
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/rhode-island
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/south-carolina
@@ -31,7 +43,7 @@ tags:
 
 *Moodie v. Kiawah Island Inn Co., 124 F. Supp. 3d 711 (D.S.C. 2015)*
 
-Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 10 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -58,6 +70,6 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 > Thus, under the FLSA, employers must reimburse costs that are “primarily for the benefit and convenience of the employer” to the extent that having the employee pay them causes wages to fall below the minimum wage for the first week of work.
 
 - supports: `covered-expenses`, `federal-floor`
-- source_cards: `dc-er-moodie-federal-floor`, `me-er-moodie-federal-floor`, `sc-er-moodierule-cov`, `vt-er-moodie-cov`, `wy-er-moodierule-cov`
-- cited_by: [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md)
+- source_cards: `dc-er-moodie-federal-floor`, `gu-er-moodie-fed`, `hi-er-moodie-cov`, `me-er-moodie-federal-floor`, `mp-er-moodie-cov`, `pr-er-moodie-cov`, `ri-er-moodierule-cov`, `sc-er-moodierule-cov`, `vt-er-moodie-cov`, `wy-er-moodierule-cov`
+- cited_by: [Employee Expense Reimbursement in the Northern Mariana Islands](../expense-reimbursement/us/cnmi.md), [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Guam](../expense-reimbursement/us/guam.md), [Employee Expense Reimbursement in Hawaii](../expense-reimbursement/us/hawaii.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in Puerto Rico](../expense-reimbursement/us/puerto-rico.md), [Employee Expense Reimbursement in Rhode Island](../expense-reimbursement/us/rhode-island.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7315176/moodie-v-kiawah-island-inn-co/#:~:text=Thus%2C%20under%20the%20FLSA%2C%20employers,the%20first%20week%20of%20work.>

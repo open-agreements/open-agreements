@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Boulanger v. Dunkin'' Donuts Inc., 442 Mass. 635 (2004).'
 resource: 'https://www.courtlistener.com/opinion/6579005/boulanger-v-dunkin-donuts-inc/'
-timestamp: '2026-07-11'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'

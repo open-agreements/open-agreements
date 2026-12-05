@@ -7,7 +7,7 @@ description: >-
   non-disparagement under the Noncompetition Agreement Act, G.L. c. 149, § 24L,
   and Massachusetts case law.
 resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'
-timestamp: '2026-06-11'
+timestamp: '2026-12-04'
 tags:
   - non-compete
   - checklist
@@ -21,7 +21,7 @@ A clause-by-clause reviewer checklist for Massachusetts employee restrictive cov
 
 Every item below reads the agreement the way a Massachusetts court would — against a 2018 statute that conditions a non-compete on paid garden leave or other specified consideration, a 12-month ceiling, and strict formation formalities, while leaving non-solicits and confidentiality clauses outside those rules. For the question-by-question legal analysis behind these items, see the [Massachusetts non-compete practice note](/practice-guides/non-compete/us/massachusetts).
 
-- [ ] **Parties identified by name** (Recommended) — Match the employer named in the cover terms against the entity that actually employs the worker. The statute regulates an agreement between an employer and an employee, and a Massachusetts trial court has already declined to enforce a covenant that ran to a parent holding company instead of the operating employer — so a mismatched counterparty is a live enforceability defect here, not a formality. [^anaplan-wrong-entity] [#identify-parties]
+- [ ] **Parties identified by name** (Recommended) — Match the employer named in the cover terms against the entity that actually employs the worker. The statute requires the employer to sign, and the Supreme Judicial Court has held unenforceable a covenant that a parent holding company signed instead of the operating employer, so a mismatched counterparty is an enforceability defect here, not a formality. [^anaplan-wrong-entity][^anaplan-parent-signed-not-employer] [#identify-parties]
 
 - [ ] **Effective date** (Recommended) — The date the agreement was entered into selects the legal regime: covenants signed on or after October 1, 2018 are governed by the Noncompetition Agreement Act and its validity stack, while older covenants stay under common-law reasonableness. An undated instrument leaves that threshold open — and an updated or re-signed covenant becomes a new agreement tested under the act. [^mnaa-prospective-reach] [#identify-effective-date]
 
@@ -159,13 +159,15 @@ The seven items below exist only on this Massachusetts page: they implement the 
 
 - [ ] **Fresh covenant after a material role change** (Recommended) — Ask when the covenant was signed relative to the worker's current role. Massachusetts courts have treated far-reaching changes in pay and position as abandoning the original contract — and the covenant inside it — so an agreement signed several promotions ago may no longer bind. The conservative practice is a fresh, statute-compliant covenant at each material change, which also re-triggers the act's notice and consideration rules. [^bartlett-abandoned-arrangement] [#re-paper-covenants-after-material-change]
 
-- [ ] **Direct employer signs, not a parent entity** (Recommended) — Confirm the covenant runs to the entity that actually employs the worker. A Massachusetts trial court has refused preliminary relief on a non-compete tucked into equity paperwork signed with a parent holding company, reasoning that the statutory term for employer has never been read to cover a parent corporation. The ruling is persuasive rather than binding — but the fix at signing costs nothing, and the defect at enforcement may cost the covenant. [^anaplan-parent-not-employer] [#name-direct-employer-as-counterparty]
+- [ ] **Direct employer signs, not a parent entity** (Recommended) — Confirm the covenant runs to, and is signed by, the entity that actually employs the worker. The Supreme Judicial Court has held unenforceable a non-compete that the employer did not sign, reasoning that the employer is ordinarily the entity for which the worker directly performs services, not its parent. The fix at signing costs nothing, and the defect at enforcement costs the covenant. [^anaplan-direct-employer-signature-holding][^anaplan-subsidiary-is-employer][^anaplan-parent-not-employer] [#name-direct-employer-as-counterparty]
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Massachusetts (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Massachusetts*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/massachusetts.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-04. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Massachusetts (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Massachusetts*, OpenAgreements (last updated December 4, 2026), https://openagreements.org/checklists/non-compete/us/massachusetts.
 
-[^anaplan-wrong-entity]: **Anaplan Parent, LP v. Brennan** — "It has never been held to include a parent corporation as an ‘employer.’" *Anaplan Parent, LP v. Brennan, No. 2584CV02350 (Mass. Super. Ct. 2025).* <https://www.mintz.com/sites/default/files/media/documents/2025-11-07/Anaplan-Parent%2C-LP-v.-Brennan-Noncompete%20Order.pdf>
+[^anaplan-wrong-entity]: **Anaplan Parent, LP v. Brennan** — "For the foregoing reasons, we conclude that the noncompetition covenants are unenforceable for failing to comply with the act's minimum requirement that the agreement be in writing and signed by both the employee and the employer." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-parent-signed-not-employer]: **Anaplan Parent, LP v. Brennan** — "The agreement was signed by the parent's interim chief financial officer on behalf of the parent and was also signed by Brennan. It was not signed by, or on behalf of, the subsidiary." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 5 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 [^mnaa-prospective-reach]: **NuVasive, Inc. v. Day** — "the MNCA ‘only applies to employee noncompetition agreements entered into on or after October 1, 2018,’" *NuVasive, Inc. v. Day, 954 F.3d 439 (1st Cir. 2020).* <https://www.courtlistener.com/opinion/4743298/nuvasive-inc-v-day/#:~:text=the%20MNCA%20%22only%20applies%20to,or%20after%20October%201%2C%202018%2C%22>
 
@@ -257,4 +259,8 @@ The seven items below exist only on this Massachusetts page: they implement the 
 
 [^bartlett-abandoned-arrangement]: **F.A. Bartlett Tree Expert Co. v. Barrington** — "Such far reaching changes strongly suggest that the parties had abandoned their old arrangement and had entered into a new relationship." *F.A. Bartlett Tree Expert Co. v. Barrington, 353 Mass. 585 (1968).* <https://www.courtlistener.com/opinion/2013561/f-a-bartlett-tree-expert-co-v-barrington/#:~:text=Such%20far%20reaching%20changes%20strongly,entered%20into%20a%20new%20relationship.>
 
-[^anaplan-parent-not-employer]: **Anaplan Parent, LP v. Brennan** — "It has never been held to include a parent corporation as an ‘employer.’" *Anaplan Parent, LP v. Brennan, No. 2584CV02350 (Mass. Super. Ct. 2025).* <https://www.mintz.com/sites/default/files/media/documents/2025-11-07/Anaplan-Parent%2C-LP-v.-Brennan-Noncompete%20Order.pdf>
+[^anaplan-direct-employer-signature-holding]: **Anaplan Parent, LP v. Brennan** — "For the foregoing reasons, we conclude that the noncompetition covenants are unenforceable for failing to comply with the act's minimum requirement that the agreement be in writing and signed by both the employee and the employer." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-subsidiary-is-employer]: **Anaplan Parent, LP v. Brennan** — "Here, the record shows that Brennan performed services for the subsidiary; thus, the subsidiary is Brennan's ‘employer’ for purposes of the MNAA." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 15 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-parent-not-employer]: **Anaplan Parent, LP v. Brennan** — "Application of the general rule -- that the entity for which the individual directly performs services is ordinarily the individual's employer -- demonstrates that the parent was not Brennan's employer." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 18 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>

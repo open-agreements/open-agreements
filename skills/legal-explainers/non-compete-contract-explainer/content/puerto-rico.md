@@ -2,7 +2,7 @@
 jurisdiction: "Puerto Rico"
 slug: puerto-rico
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/puerto-rico · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/puerto-rico · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Puerto Rico[^about]
 
@@ -28,7 +28,7 @@ Puerto Rico has no non-compete statute; post-employment covenants are enforceabl
 
 | Question | Puerto Rico |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Puerto Rico has no non-compete statute; a covenant is enforceable only if it satisfies the strict three-part Arthur Young reasonableness test — capped at twelve months, supported by real consideration, and in writing — and courts void rather than rewrite any covenant that falls short. |
 | **Main law or case** | Case law governs employee non-competes; Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994). |
 | **Main exceptions** | Covenants between businesspeople, such as a sale of a business through a franchise, are judged more flexibly than the strict Arthur Young employer-employee test (Martin's BBQ, 2010, as described in MCG Therapy, 2026); extending that flexibility to owner exits such as stock redemptions comes from the Reyes Ramis concurrence, not an opinion of the Court |

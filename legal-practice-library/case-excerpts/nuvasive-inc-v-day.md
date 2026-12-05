@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'NuVasive, Inc. v. Day, 954 F.3d 439 (1st Cir. 2020).'
 resource: 'https://www.courtlistener.com/opinion/4743298/nuvasive-inc-v-day/'
-timestamp: '2026-11-19'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'

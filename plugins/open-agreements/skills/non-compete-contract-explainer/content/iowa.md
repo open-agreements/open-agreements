@@ -2,7 +2,7 @@
 jurisdiction: "Iowa"
 slug: iowa
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/iowa · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/iowa · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/iowa.
@@ -31,7 +31,7 @@ Iowa non-compete law uses a three-prong common-law reasonableness test, lets a c
 
 | Question | Iowa |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Iowa enforces an employee non-compete only if it satisfies a three-prong reasonableness test, with the employer bearing the burden; courts may reform an overbroad covenant rather than void it. |
 | **Main law or case** | Common law governs most employee non-competes; Revere Transducers, Inc. v. Deere & Co., 595 N.W.2d 751 (Iowa 1999). |
 | **Main exceptions** | Mental-health professionals (§ 147.161); health-care staffing workers (§ 135Q.2); franchise nonrenewal (§ 537A.10); UIHC clinical roles (HF 2254, 2026) |

@@ -2,13 +2,13 @@
 jurisdiction: "India"
 slug: in
 countryCode: IN
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/in
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/in · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/in · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/in.
 
 # Non-Competes in India[^about]
 
@@ -28,7 +31,7 @@ India voids post-employment non-compete agreements under Section 27 of the India
 
 | Question | India |
 | --- | --- |
-| **Are non-competes enforceable?** | Banned |
+| **Are non-competes enforceable?** | Employee non-competes banned |
 | **Bottom line** | Post-employment non-competes are void under Section 27 of the Indian Contract Act, 1872 regardless of how reasonable they are, and Indian law offers no reasonableness saving for post-term restraints — leaving only the sale-of-goodwill exception, in-term covenants, confidentiality, non-solicitation, garden leave during the notice period, and cost-based employment bonds. |
 | **Main law or case** | Indian Contract Act, 1872, § 27. |
 | **Main exceptions** | Sale of business goodwill (Exception 1 to § 27); partnership carve-outs (§§ 11(2), 36(2), 54); in-term exclusive-service covenants |

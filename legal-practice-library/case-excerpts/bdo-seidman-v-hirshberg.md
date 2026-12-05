@@ -1,10 +1,10 @@
 ---
 type: Case Excerpt
 title: BDO Seidman v. Hirshberg
-description: 'BDO Seidman v. Hirshberg, 93 N.Y.2d 382 (1999). — quoted in 3 document(s).'
+description: 'BDO Seidman v. Hirshberg, 93 N.Y.2d 382 (1999). — quoted in 4 document(s).'
 citation: 'BDO Seidman v. Hirshberg, 93 N.Y.2d 382 (1999).'
 resource: 'https://www.courtlistener.com/opinion/2117265/bdo-seidman-v-hirshberg/'
-timestamp: '2026-06-30'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-york'
@@ -13,17 +13,20 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/new-york
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/new-york'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/new-york'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # BDO Seidman v. Hirshberg
 
 *BDO Seidman v. Hirshberg, 93 N.Y.2d 382 (1999).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -53,6 +56,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `bdo-partial-enforcement-standard`, `q5-bdo-partial-enforcement`
 - cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2117265/bdo-seidman-v-hirshberg/#:~:text=Instead%2C%20when%2C%20as%20here%2C%20the,partial%20enforcement%20may%20be%20justified>
+
+### bdo-seidman-v-hirshberg-instead-when-as-here-the-unenforceable-06f9cdde {#bdo-seidman-v-hirshberg-instead-when-as-here-the-unenforceable-06f9cdde}
+
+> Instead, when, as here, the unenforceable portion is not an essential part of the agreed exchange, a court should conduct a case specific analysis, focusing on the conduct of the employer in imposing the terms of the agreement (see, Restatement [Second] of Contracts § 184). Under this approach, if the employer demonstrates an absence of overreaching, coercive use of dominant bargaining power, or other anti-competitive misconduct, but has in good faith sought to protect a legitimate business interest, consistent with reasonable standards of fair dealing, partial enforcement may be justified (see, Blake, op. cit, at 633; Restatement [Second] of Contracts § 184 [1], [2]).
+
+- supports: `partial-enforcement`
+- source_cards: `bdo-partial-enforcement`
+- cited_by: [Employee Non-Solicitation Agreements in New York](../non-solicitation/us/new-york.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2117265/bdo-seidman-v-hirshberg/#:~:text=Instead%2C%20when%2C%20as%20here%2C%20the,Contracts%20%C2%A7%20184%20%5B1%5D%2C%20%5B2%5D).>
 
 ### bdo-seidman-v-hirshberg-the-employer-has-a-legitimate-interest-a0b7e1d7 {#bdo-seidman-v-hirshberg-the-employer-has-a-legitimate-interest-a0b7e1d7}
 

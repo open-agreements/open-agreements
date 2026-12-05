@@ -2,7 +2,7 @@
 jurisdiction: "Montana"
 slug: montana
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/montana · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/montana · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Montana[^about]
 
@@ -28,7 +28,7 @@ Montana starts from § 28-2-703's restraint-of-trade rule, but the Dobbins parti
 
 | Question | Montana |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Montana's restraint-of-trade statute voids absolute restraints, but reasonable partial restraints survive under the Dobbins rule of reason, and covered health-care provider non-competes are now banned. |
 | **Main law or case** | Mont. Code Ann. § 28-2-703. Dobbins, DeGuire & Tucker, P.C. v. Rutherford, MacDonald & Olson, 218 Mont. 392, 708 P.2d 577 (1985). Mont. Code Ann. § 28-2-724(1). |
 | **Main exceptions** | Health-care provider ban (§ 28-2-724, HB 198/HB 620, all physicians Jan 1, 2026); sale-of-goodwill (§ 28-2-704); partnership dissolution (§ 28-2-705); employer-initiated termination usually defeats enforcement (Wrigg) |

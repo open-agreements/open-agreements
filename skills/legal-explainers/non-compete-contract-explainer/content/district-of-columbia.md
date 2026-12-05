@@ -2,13 +2,13 @@
 jurisdiction: "District of Columbia"
 slug: district-of-columbia
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/district-of-columbia
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/district-of-columbia · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/district-of-columbia · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/district-of-columbia.
 
 # Non-Competes in the District of Columbia[^about]
 
@@ -28,7 +31,7 @@ The District of Columbia bans non-compete provisions for most employees and allo
 
 | Question | District of Columbia |
 | --- | --- |
-| **Are non-competes enforceable?** | Income-based limits |
+| **Are non-competes enforceable?** | Employee non-competes limited by an income threshold |
 | **Bottom line** | The District bans non-competes for most employees and permits them only for highly compensated employees (at or above an annually adjusted pay floor) whose covenant meets strict scope, duration, and advance-notice requirements. |
 | **Main law or case** | D.C. Code § 32-581.02(a)(1). D.C. Code § 32-581.03(a). |
 | **Main exceptions** | Highly compensated employees at or above the pay threshold ($162,164 in 2026); medical specialists ($270,274 in 2026, 730-day cap); sale-of-business; confidentiality/long-term-incentive carve-outs; broadcast employees cannot be bound; pre-Oct 1, 2022 agreements under common law |

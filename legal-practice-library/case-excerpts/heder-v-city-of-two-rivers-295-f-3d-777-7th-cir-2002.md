@@ -2,19 +2,25 @@
 type: Case Excerpt
 title: 'Heder v. City of Two Rivers, 295 F.3d 777 (7th Cir. 2002)'
 description: >-
-  Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002). — quoted in 17
+  Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002). — quoted in 22
   document(s).
 citation: 'Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002).'
 resource: >-
   https://www.courtlistener.com/opinion/778234/christopher-j-heder-v-city-of-two-rivers-wisconsin/
-timestamp: '2026-11-29'
+timestamp: '2026-11-30'
 document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/arkansas
   - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/cnmi'
+  - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/district-of-columbia
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/guam'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/hawaii'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/idaho'
   - type: State Law Practice Guide
@@ -36,6 +42,12 @@ document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/oklahoma
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/puerto-rico
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/rhode-island
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/south-carolina
@@ -65,7 +77,7 @@ tags:
 
 *Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002).*
 
-Supporting case-law excerpt. Quoted across 17 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 22 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -92,8 +104,8 @@ Supporting case-law excerpt. Quoted across 17 document(s) in the OpenAgreements 
 > That means, in particular, that Heder was entitled to at least the statutory minimum wage for his final two pay periods (leaving the City to collect any residue as an ordinary creditor), see 29 U.S.C. § 206 (a)(1), and that Heder is entitled to time and a half for any overtime hours for which the flsa requires that premium.
 
 - supports: `deadlines-and-remedies`, `federal-floor`, `final-pay-deduction`
-- source_cards: `ar-er-heder-fed`, `dc-er-heder-federal-floor`, `id-er-heder-federal-floor`, `ks-er-heder-fed`, `la-er-heder-fed`, `me-er-heder-federal-floor`, `ms-er-heder-federal-floor`, `ne-er-heder-fed`, `nm-er-heder-federal-floor`, `ok-er-heder-deadlines-and-remedies`, `sc-er-heder-fed`, `ut-er-heder-fed`, `vt-er-heder-fed`, `wi-er-heder-min-wage-fed`, `wi-sop-heder-min-wage-fp`, `wv-er-heder-federal-floor`, `wy-er-heder-fed`
-- cited_by: [Employee Expense Reimbursement in Arkansas](../expense-reimbursement/us/arkansas.md), [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Idaho](../expense-reimbursement/us/idaho.md), [Employee Expense Reimbursement in Kansas](../expense-reimbursement/us/kansas.md), [Employee Expense Reimbursement in Louisiana](../expense-reimbursement/us/louisiana.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in Mississippi](../expense-reimbursement/us/mississippi.md), [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md), [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md), [Employee Expense Reimbursement in Oklahoma](../expense-reimbursement/us/oklahoma.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Utah](../expense-reimbursement/us/utah.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md), [Employee Expense Reimbursement in Wisconsin](../expense-reimbursement/us/wisconsin.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md), [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
+- source_cards: `ar-er-heder-fed`, `dc-er-heder-federal-floor`, `gu-er-heder-fed`, `hi-er-heder-fed`, `id-er-heder-federal-floor`, `ks-er-heder-fed`, `la-er-heder-fed`, `me-er-heder-federal-floor`, `mp-er-heder-fed`, `ms-er-heder-federal-floor`, `ne-er-heder-fed`, `nm-er-heder-federal-floor`, `ok-er-heder-deadlines-and-remedies`, `pr-er-heder-fed`, `ri-er-heder-fed`, `sc-er-heder-fed`, `ut-er-heder-fed`, `vt-er-heder-fed`, `wi-er-heder-min-wage-fed`, `wi-sop-heder-min-wage-fp`, `wv-er-heder-federal-floor`, `wy-er-heder-fed`
+- cited_by: [Employee Expense Reimbursement in Arkansas](../expense-reimbursement/us/arkansas.md), [Employee Expense Reimbursement in the Northern Mariana Islands](../expense-reimbursement/us/cnmi.md), [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Guam](../expense-reimbursement/us/guam.md), [Employee Expense Reimbursement in Hawaii](../expense-reimbursement/us/hawaii.md), [Employee Expense Reimbursement in Idaho](../expense-reimbursement/us/idaho.md), [Employee Expense Reimbursement in Kansas](../expense-reimbursement/us/kansas.md), [Employee Expense Reimbursement in Louisiana](../expense-reimbursement/us/louisiana.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in Mississippi](../expense-reimbursement/us/mississippi.md), [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md), [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md), [Employee Expense Reimbursement in Oklahoma](../expense-reimbursement/us/oklahoma.md), [Employee Expense Reimbursement in Puerto Rico](../expense-reimbursement/us/puerto-rico.md), [Employee Expense Reimbursement in Rhode Island](../expense-reimbursement/us/rhode-island.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Utah](../expense-reimbursement/us/utah.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md), [Employee Expense Reimbursement in Wisconsin](../expense-reimbursement/us/wisconsin.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md), [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/778234/christopher-j-heder-v-city-of-two-rivers-wisconsin/#:~:text=That%20means%2C%20in%20particular%2C%20that,the%20flsa%20requires%20that%20premium.>
 
 ### heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002-the-parties-do-not-cite-and-80d57d55 {#heder-v-city-of-two-rivers-295-f-3d-777-7th-cir-2002-the-parties-do-not-cite-and-80d57d55}
