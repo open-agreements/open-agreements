@@ -7,7 +7,7 @@ description: >-
 citation: 'Miele v. Foundation Medicine, Inc., 496 Mass. 171 (2025).'
 resource: >-
   https://www.courtlistener.com/opinion/10604382/susan-miele-v-foundation-medicine-inc/
-timestamp: '2026-11-19'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'

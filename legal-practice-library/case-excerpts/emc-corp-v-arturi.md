@@ -4,7 +4,7 @@ title: EMC Corp. v. Arturi
 description: 'EMC Corp. v. Arturi, 655 F.3d 75 (1st Cir. 2011). — quoted in 5 document(s).'
 citation: 'EMC Corp. v. Arturi, 655 F.3d 75 (1st Cir. 2011).'
 resource: 'https://www.courtlistener.com/opinion/612666/emc-corp-v-arturi/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'

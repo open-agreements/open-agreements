@@ -1,5 +1,9 @@
 # Non Compete Update Log
 
+## 2026-12-04
+* **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)
+* **Update**: search: keep reader synonyms in content/search-synonyms.json, not guide frontmatter (aa6ed1d)
+
 ## 2026-11-28
 * **Update**: content(non-compete/au): federal ban is a $190,100 exposure draft in NT, Tas, Vic, WA, SA and the national guide (382f790)
 

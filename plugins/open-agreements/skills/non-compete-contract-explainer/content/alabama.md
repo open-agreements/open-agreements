@@ -2,13 +2,13 @@
 jurisdiction: "Alabama"
 slug: alabama
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/alabama
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alabama · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alabama · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/alabama.
 
 # Non-Competes in Alabama[^about]
 
@@ -28,7 +31,7 @@ A question-by-question summary of Alabama non-compete law under the 2016 Restric
 
 | Question | Alabama |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Alabama voids non-competes by default but enforces an employee covenant that fits the Restrictive Covenant Act's narrow safe harbor, protects a statutory interest, and is properly signed. |
 | **Main law or case** | Ala. Code § 8-1-190(a). |
 | **Main exceptions** | Sale of business; current-customer non-solicit (18-mo); employee no-hire for uniquely essential workers; professional exemption (physicians, CPAs, veterinarians, physical therapists) |

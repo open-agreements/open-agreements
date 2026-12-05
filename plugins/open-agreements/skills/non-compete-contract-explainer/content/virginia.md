@@ -2,7 +2,7 @@
 jurisdiction: "Virginia"
 slug: virginia
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-07-03"
 human_reviewed_at: null
 next_review_due: "2026-12-30"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virginia · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virginia · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Virginia[^about]
 
@@ -28,7 +28,7 @@ Virginia non-compete law combines Va. Code § 40.1-28.7:8, a common-law reasonab
 
 | Question | Virginia |
 | --- | --- |
-| **Are non-competes enforceable?** | Income-based limits |
+| **Are non-competes enforceable?** | Employee non-competes limited by an income threshold |
 | **Bottom line** | Virginia bans non-competes outright for statutory low-wage employees, FLSA non-exempt employees, and health care professionals, while other workers remain subject to a strict common-law reasonableness test with no judicial blue-penciling. |
 | **Main law or case** | Common law governs workers outside the statutory ban; Va. Code Ann. § 40.1-28.7:8(B). Omniplex World Servs. Corp. v. U.S. Investigations Servs., Inc., 270 Va. 246, 618 S.E.2d 340 (2005). |
 | **Main exceptions** | Low-wage/FLSA-non-exempt ban (commission/incentive-earner exclusion); health-care-professional ban; severance-or-disclosed-comp rule for without-cause discharge; NDAs/trade-secret preserved |

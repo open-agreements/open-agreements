@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-04
+* **Update**: content(virgin-islands): drop Lexis-linked source cards; re-cite to court opinions where they quote the statute (7359ac8)
+* **Update**: content(virgin-islands): narrow the two sentences peer review found unsupported (fbec4c6)
+
 ## 2026-11-28
 * **Update**: content(invention-assignment): peer-review round 1 — source-card support for Hewett assignments, § 8-2-113(6) forum sentence, § 431.202 conditions; D.C. caution states the consequence (032146b)
 * **Update**: content: peer review round 4 — scoped absence claim, Tennessee opening signals the pay bar, Louisiana physician opening limited to covered physicians, narrowed severance sentence, § 542.43(3) card, neutral cautions (0af59e9)

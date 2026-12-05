@@ -2,7 +2,7 @@
 jurisdiction: "Hawaii"
 slug: hawaii
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/hawaii · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/hawaii · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Hawaii[^about]
 
@@ -28,7 +28,7 @@ Hawaii treats non-competes through HRS chapter 480's antitrust framework, includ
 
 | Question | Hawaii |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Hawaii treats non-competes as restraints of trade under its antitrust statute, enforcing only covenants ancillary to a legitimate purpose, and flatly banning non-compete/non-solicit clauses for technology-business employees. |
 | **Main law or case** | Haw. Rev. Stat. 480-4(c). Haw. Rev. Stat. 480-4(d). |
 | **Main exceptions** | Technology-business employee ban (§ 480-4(d)); statutory categories: sale-of-business, partner-withdrawal, lease-use, trade-secret covenants |

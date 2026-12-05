@@ -15,7 +15,7 @@ tags:
 
 Each row compares one jurisdiction across the survey columns:
 
-- `enforceability` — Are non-competes enforceable?
+- `enforceability` — Employee non-compete enforceability
 - `bottomLine` — Summary
 - `keyLaw` — Main law or case
 - `exceptions` — Main exceptions
@@ -28,14 +28,14 @@ Each row compares one jurisdiction across the survey columns:
 - `noticeRequirement` — Advance notice required?
 - `incomeThreshold` — Pay or earnings threshold
 - `saleOfBusiness` — Sale-of-business covenants
-- `saleOfBusinessTreatment` — Seller vs. employee
+- `saleOfBusinessTreatment` — Seller non-compete rule
 - `saleOfBusinessExpress` — Seller rule stated by a statute or court?
 - `saleOfBusinessNote` — How we classified the seller’s covenant
 - `customerNonSolicit` — Customer non-solicits
 - `employeeNonSolicit` — Employee non-solicits
 - `futureEffective` — Upcoming changes
 
-| Jurisdiction | Are non-competes enforceable? | Summary | Main law or case | Main exceptions | When the ban took effect | Can a court narrow it? | Applies to contractors? | Restriction extended during a breach? | Maximum length set by law | Must the employer pay to enforce? | Advance notice required? | Pay or earnings threshold | Sale-of-business covenants | Seller vs. employee | Seller rule stated by a statute or court? | How we classified the seller’s covenant | Customer non-solicits | Employee non-solicits | Upcoming changes |
+| Jurisdiction | Employee non-compete enforceability | Summary | Main law or case | Main exceptions | When the ban took effect | Can a court narrow it? | Applies to contractors? | Restriction extended during a breach? | Maximum length set by law | Must the employer pay to enforce? | Advance notice required? | Pay or earnings threshold | Sale-of-business covenants | Seller non-compete rule | Seller rule stated by a statute or court? | How we classified the seller’s covenant | Customer non-solicits | Employee non-solicits | Upcoming changes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Alabama](https://openagreements.org/practice-guides/non-compete/us/alabama) | reasonable | Alabama voids non-competes by default but enforces an employee covenant that fits the Restrictive Covenant Act's narrow safe harbor, protects a statutory interest, and is properly signed. | Ala. Code § 8-1-190(a). | Sale of business; current-customer non-solicit (18-mo); employee no-hire for uniquely essential workers; professional exemption (physicians, CPAs, veterinarians, physical therapists) |  | rewrite | unclear | Not addressed by statute or case law | 2 years presumed reasonable (employee) |  | None | None | Allowed by statute (§ 8-1-190(b)(3)), but only 1 year is presumed reasonable, against 2 years for an employee | stricter | true | Both covenants are statutory exceptions to the general ban in Ala. Code § 8-1-190, but the statute presumes a seller's restraint reasonable only up to one year, against two years for an employee's (§ 8-1-190(b)(3)-(4)). On that presumption the seller gets the shorter safe harbor. | Allowed for current customers (18 months) | Allowed no-hire for uniquely essential workers |  |
 | [Alaska](https://openagreements.org/practice-guides/non-compete/us/alaska) | reasonable | Alaska has no non-compete statute; employee covenants are enforceable under common law if reasonably necessary to protect a legitimate business interest and no broader than needed. | Common law governs employee non-competes; Data Mgmt., Inc. v. Greene, 757 P.2d 62, 65 (Alaska 1988). |  |  | rewrite | unclear | Silent — no Alaska authority | No statutory limit |  | None | None | Less scrutiny than an employee covenant (Wenzell); reasonableness test still applies | lighterReview | true | Wenzell v. Ingrim (Alaska 2010) holds that the particular care courts apply to employee covenants is not applied to a covenant ancillary to the sale of a business; the Restatement reasonableness test still governs. | Customer-list restraint allowed as a narrower alternative to a non-compete (Metcalfe) | Same Data Management reasonableness factors; no Alaska case squarely on point in our review |  |

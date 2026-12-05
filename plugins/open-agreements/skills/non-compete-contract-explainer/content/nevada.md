@@ -2,7 +2,7 @@
 jurisdiction: "Nevada"
 slug: nevada
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/nevada · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/nevada · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/nevada.
@@ -31,7 +31,7 @@ A question-by-question summary of Nevada non-compete law, including NRS 613.195,
 
 | Question | Nevada |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Nevada enforces employee non-competes that meet a four-part statutory reasonableness test, but bans them for solely hourly-wage workers and requires courts to revise overbroad covenants. |
 | **Main law or case** | NRS 613.195(1). |
 | **Main exceptions** | Hourly-wage workers excluded; volunteer-customer safe harbor; layoff/RIF enforceable only while employer pays; sale-of-business antitrust carve-out (NRS 598A.040) |

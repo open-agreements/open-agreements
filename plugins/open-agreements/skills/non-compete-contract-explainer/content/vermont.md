@@ -2,7 +2,7 @@
 jurisdiction: "Vermont"
 slug: vermont
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-10-09"
 human_reviewed_at: null
 next_review_due: "2027-04-07"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/vermont · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/vermont · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Vermont[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of Vermont's common-law reasonableness test for r
 
 | Question | Vermont |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Vermont has no general non-compete statute and enforces most covenants under a common-law reasonableness test, but 21 V.S.A. § 495q voids non-competes in professional agreements about a health care provider's Vermont services entered into on or after July 1, 2026, apart from a narrow nonclinical-support territory exception. |
 | **Main law or case** | Common law governs employee non-competes; Vt. Elec. Supply Co. v. Andrus, 132 Vt. 195, 315 A.2d 456 (1974). 21 V.S.A. § 495q(a)(1), as added by 2026, No. 177 (Act 177), Sec. 8e. |
 | **Main exceptions** | Health care provider covenants void in agreements entered into on or after July 1, 2026, apart from a nonclinical-support territory exception (21 V.S.A. § 495q, added by Act 177); barber/cosmetology training covenants void (26 V.S.A. § 281(c)); attorneys (R. Prof. Conduct 5.6); sale-of-business more leeway |

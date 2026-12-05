@@ -2,7 +2,7 @@
 jurisdiction: "Kentucky"
 slug: kentucky
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kentucky · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kentucky · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Kentucky[^about]
 
@@ -28,7 +28,7 @@ Kentucky enforces non-competes only when the restraint is reasonable under commo
 
 | Question | Kentucky |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Kentucky enforces a non-compete only if it is supported by valid consideration and reasonable in scope; existing employees must get new consideration, and courts may blue-pencil overbroad terms. |
 | **Main law or case** | Common law governs most employee non-competes; Kegel v. Tillotson, 297 S.W.3d 908 (Ky. App. 2009). Charles T. Creech, Inc. v. Brown, 433 S.W.3d 345 (Ky. 2014). |
 | **Main exceptions** | Temporary health-care staffing ban (KRS 216.724) |

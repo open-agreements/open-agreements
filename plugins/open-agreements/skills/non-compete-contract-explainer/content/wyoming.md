@@ -2,7 +2,7 @@
 jurisdiction: "Wyoming"
 slug: wyoming
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-04-14"
 human_reviewed_at: null
 next_review_due: "2026-10-11"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/wyoming · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/wyoming · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/wyoming.
@@ -31,7 +31,7 @@ A question-by-question summary of Wyoming's 2025 non-compete statute, recent Wyo
 
 | Question | Wyoming |
 | --- | --- |
-| **Are non-competes enforceable?** | Banned with employee carve-outs |
+| **Are non-competes enforceable?** | Employee non-competes banned, with statutory employee carve-outs |
 | **Bottom line** | For contracts entered into on or after July 1, 2025, Wyoming voids employee non-competes restricting compensation for labor but excepts executive and management personnel and their professional staff, alongside sale-of-business and trade-secret covenants; earlier contracts retain the prior common-law test. |
 | **Main law or case** | Wyo. Stat. § 1-23-108(a) (2025) (SF 107, Enrolled Act No. 87). Malave v. Western Wyoming Beverages, Inc., 2022 WY 14, 503 P.3d 36. |
 | **Main exceptions** | Section 1-23-108(a) excepts sale-of-business covenants, trade-secret protection to its extent, tenure-capped relocation/education/training expense recovery, and executive/management personnel and officers and employees who constitute professional staff to those personnel; subsection (b) separately voids physician-to-physician practice restrictions. |

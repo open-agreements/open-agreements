@@ -2,7 +2,7 @@
 jurisdiction: "North Carolina"
 slug: north-carolina
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-carolina · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-carolina · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in North Carolina[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of North Carolina non-compete law, including the 
 
 | Question | North Carolina |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | North Carolina enforces an employee non-compete only if it is in writing, supported by consideration, reasonable in time and territory, and protects a legitimate business interest. |
 | **Main law or case** | Common law governs, with a statutory writing requirement; Whittaker Gen. Med. Corp. v. Daniel, 324 N.C. 523 (1989). N.C. Gen. Stat. § 75-4. |
 | **Main exceptions** | Physician/health-care covenants face a public-policy bar (Zaldivar); pending HB 269 (<$75k) and SB 673 (hospital) not enacted |

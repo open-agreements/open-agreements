@@ -3,17 +3,21 @@ type: Case Excerpt
 title: 'Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010)'
 description: >-
   Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010) — quoted
-  in 9 document(s).
+  in 12 document(s).
 citation: 'Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010)'
 resource: 'https://www.courtlistener.com/opinion/2316737/wass-v-npc-international-inc/'
-timestamp: '2026-11-29'
+timestamp: '2026-11-30'
 document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/arkansas
   - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/cnmi'
+  - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/district-of-columbia
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/hawaii'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/maine'
   - type: State Law Practice Guide
@@ -22,6 +26,9 @@ document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/oklahoma
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/rhode-island
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/expense-reimbursement/us/south-carolina
@@ -43,7 +50,7 @@ tags:
 
 *Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010)*
 
-Supporting case-law excerpt. Quoted across 9 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 12 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -52,6 +59,6 @@ Supporting case-law excerpt. Quoted across 9 document(s) in the OpenAgreements l
 > Based on the applicable regulations, the Court concludes that defendant was entitled to reimburse plaintiffs for their vehicle expenses by reasonably approximating those expenses, without affecting the amount of plaintiffs’ wages for purposes of applying the FLSA’s minimum wage provisions.
 
 - supports: `remote-work-costs`
-- source_cards: `ar-er-wass-remote`, `dc-er-wass-remote-work-costs`, `me-er-wass-remote-work-costs`, `nm-er-wass-remote-work-costs`, `ok-er-wass-remote-work-costs`, `sc-er-wass-remote`, `vt-er-wass-remote`, `wv-er-wass-remote-work-costs`, `wy-er-wass-remote`
-- cited_by: [Employee Expense Reimbursement in Arkansas](../expense-reimbursement/us/arkansas.md), [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md), [Employee Expense Reimbursement in Oklahoma](../expense-reimbursement/us/oklahoma.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md)
+- source_cards: `ar-er-wass-remote`, `dc-er-wass-remote-work-costs`, `hi-er-wass-remote`, `me-er-wass-remote-work-costs`, `mp-er-wass-remote`, `nm-er-wass-remote-work-costs`, `ok-er-wass-remote-work-costs`, `ri-er-wass-remote`, `sc-er-wass-remote`, `vt-er-wass-remote`, `wv-er-wass-remote-work-costs`, `wy-er-wass-remote`
+- cited_by: [Employee Expense Reimbursement in Arkansas](../expense-reimbursement/us/arkansas.md), [Employee Expense Reimbursement in the Northern Mariana Islands](../expense-reimbursement/us/cnmi.md), [Employee Expense Reimbursement in the District of Columbia](../expense-reimbursement/us/district-of-columbia.md), [Employee Expense Reimbursement in Hawaii](../expense-reimbursement/us/hawaii.md), [Employee Expense Reimbursement in Maine](../expense-reimbursement/us/maine.md), [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md), [Employee Expense Reimbursement in Oklahoma](../expense-reimbursement/us/oklahoma.md), [Employee Expense Reimbursement in Rhode Island](../expense-reimbursement/us/rhode-island.md), [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Employee Expense Reimbursement in Vermont](../expense-reimbursement/us/vermont.md), [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2316737/wass-v-npc-international-inc/#:~:text=Based%20on%20the%20applicable%20regulations%2C,the%20FLSA%E2%80%99s%20minimum%20wage%20provisions.>

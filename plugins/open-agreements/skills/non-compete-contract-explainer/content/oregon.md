@@ -2,7 +2,7 @@
 jurisdiction: "Oregon"
 slug: oregon
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/oregon · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/oregon · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Oregon[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of Oregon non-compete law, including ORS 653.295,
 
 | Question | Oregon |
 | --- | --- |
-| **Are non-competes enforceable?** | Income-based limits |
+| **Are non-competes enforceable?** | Employee non-competes limited by an income threshold |
 | **Bottom line** | An Oregon employee non-compete is void by default. The employer must meet ORS 653.295's notice, protectable-interest, signed-copy, and duration rules; ordinarily the worker must also be exempt and earn above $119,541 in 2026, but a written restriction-period payment can replace only those two worker-eligibility conditions. |
 | **Main law or case** | ORS 653.295(1). ORS 653.295(7). |
 | **Main exceptions** | Medical-licensee covenants restricting the practice of medicine or nursing under ORS 653.297 (licensee definition in ORS 676.555), subject to ownership, documented recruitment investment of at least 20% of annual salary, and nonclinical-work exceptions; non-solicit/bonus/sale-of-business outside the general checklist; optional paid path |

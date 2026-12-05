@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: Add Florida independent-school employee handbook guide (#4108) (143f57e)
+
 ## 2026-11-28
 * **Update**: content: Washington 2027 minimum wage ($17.73) on the expense-reimbursement guide; D.C. school leave guide gives the 2027 HCE threshold ($170,000) (7e6930f)
 

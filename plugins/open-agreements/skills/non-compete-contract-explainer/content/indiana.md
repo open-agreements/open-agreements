@@ -2,13 +2,13 @@
 jurisdiction: "Indiana"
 slug: indiana
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/indiana
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/indiana · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/indiana · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/indiana.
 
 # Non-Competes in Indiana[^about]
 
@@ -28,7 +31,7 @@ Indiana enforces non-competes only when they are reasonable and protect a legiti
 
 | Question | Indiana |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Indiana enforces a non-compete only if the employer proves it is reasonable in time, activity, and geography and protects a legitimate interest; courts disfavor them and use a strict eraser blue pencil. |
 | **Main law or case** | Common law governs most employee non-competes; Central Indiana Podiatry, P.C. v. Krueger, 882 N.E.2d 723 (Ind. 2008). |
 | **Main exceptions** | Physician-hospital covenants banned (SEA 475, 2025); primary-care physician non-competes banned (SEA 7, 2023); physician covenants must meet HEA 1004 |

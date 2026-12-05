@@ -2,7 +2,7 @@
 jurisdiction: "Maryland"
 slug: maryland
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maryland · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maryland · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Maryland[^about]
 
@@ -28,7 +28,7 @@ Maryland enforces non-competes only when the restraint is reasonable under commo
 
 | Question | Maryland |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Maryland enforces an ordinary employee non-compete only if it is reasonable under the Becker common-law test, but a statute voids covenants outright for low-wage, veterinary, and many health care workers. |
 | **Main law or case** | Common law governs, with statutory bans for some worker groups; Becker v. Bailey, 268 Md. 93 (1973). Md. Code, Lab. & Empl. § 3-716(a)(4). |
 | **Main exceptions** | Low-wage ban (≤150% min wage); veterinary ban; health-care ≤$350k ban; conditional licensed-architect ban (employer had more than 30 mostly Maryland-based employees when the architect started but no longer has that Maryland majority or Maryland principal place of business on the enforcement date; agreements from Oct. 1, 2026); high-earner clinician cap (1 yr/10 mi); client/patient-list carve-out |

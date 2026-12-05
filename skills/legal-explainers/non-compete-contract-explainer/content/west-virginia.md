@@ -2,7 +2,7 @@
 jurisdiction: "West Virginia"
 slug: west-virginia
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/west-virginia · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/west-virginia · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in West Virginia[^about]
 
@@ -28,7 +28,7 @@ West Virginia uses the common-law Reddy reasonableness test for employee non-com
 
 | Question | West Virginia |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | West Virginia enforces employee non-competes under the common-law Reddy reasonableness test, but a facially unreasonable covenant is void with no judicial narrowing (only a facially reasonable one can be narrowed), and a physician statute caps medical covenants at one year and thirty miles. |
 | **Main law or case** | Common law governs, with a physician statute; Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982). W. Va. Code § 47-11E-2. |
 | **Main exceptions** | Physician covenants capped at one year/30 road miles and void on employer termination (W. Va. Code § 47-11E); sale-of-business lesser scrutiny; non-piracy clauses less restrictive |

@@ -2,10 +2,10 @@
 jurisdiction: "Massachusetts"
 slug: massachusetts
 countryCode: US
-content_packaged_at: "2026-11-30"
-law_checked_through: "2026-07-11"
+content_packaged_at: "2026-12-05"
+law_checked_through: "2026-12-04"
 human_reviewed_at: null
-next_review_due: "2027-01-07"
+next_review_due: "2027-06-02"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/massachusetts
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/massachusetts · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/massachusetts · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Massachusetts[^about]
 
@@ -28,7 +28,7 @@ Massachusetts enforces employee non-competes only when they meet the Noncompetit
 
 | Question | Massachusetts |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Massachusetts enforces an employee non-compete only if it meets the 2018 Noncompetition Agreement Act — paid garden leave or agreed consideration, a 12-month cap, and strict notice — and voids them entirely for physicians, nurses, psychologists, social workers, and most broadcasters. |
 | **Main law or case** | Mass. Gen. Laws ch. 149, § 24L(b). |
 | **Main exceptions** | Physician, nurse, psychologist, social-worker, broadcaster bans; excluded workers (FLSA-nonexempt, interns, laid-off/no-cause, age ≤18); sale-of-business & non-solicit/NDA carve-outs |
@@ -173,14 +173,14 @@ The Supreme Judicial Court takes the same view of judicial extension. In *Automi
 
 ## Can a parent or affiliated company enforce a Massachusetts non-compete? {#parent-company-enforcement}
 
-**Short answer.** A parent company that is not the employee's direct employer risks being unable to enforce a Massachusetts non-compete, because the Superior Court in *Anaplan Parent, LP v. Brennan* observed that the Act's term employer has never been held to include a parent corporation [^anaplan-employer].
+**Short answer.** A parent company generally cannot enforce a Massachusetts non-compete that the employee's direct employer did not sign, because the Supreme Judicial Court held in *Anaplan Parent, LP v. Brennan* that a covenant signed only by the employee and the employer's parent fails the Act's requirement that the employer sign [^anaplan-signature-requirement-holding][^anaplan-parent-signed-not-subsidiary].
 
-In *Anaplan Parent, LP v. Brennan*, the Business Litigation Session denied a preliminary injunction on a non-compete contained in equity-grant agreements signed with the employee's parent company, reasoning that the term *employer* has not been read to include a parent corporation [^anaplan-employer]. The decision is a trial-court order on a preliminary injunction — persuasive rather than binding — but it flags a concrete drafting risk.
+In *Anaplan Parent, LP v. Brennan*, an employee of an operating subsidiary signed agreements containing non-compete covenants, and only the subsidiary's corporate parent signed them on the company side [^anaplan-parent-signed-not-subsidiary]. The Supreme Judicial Court treated the subsidiary as the employer because the employee performed services for it [^anaplan-subsidiary-is-employer], held the covenants unenforceable for lack of the employer's signature, and affirmed the denial of a preliminary injunction [^anaplan-signature-requirement-holding]. The court reasoned that the entity for which an individual directly performs services is ordinarily the employer, so the parent was not the employer [^anaplan-employer]. A parent can be a joint employer where it retains enough control over the subsidiary's employees, but the parent in *Anaplan* did not claim that status [^anaplan-joint-employer-exception][^anaplan-no-joint-employer-claim]. The court also rejected the argument that the covenant fell outside the Act as an agreement outside an employment relationship merely because the employer did not sign it [^anaplan-employment-relationship-exclusion]. The ruling does not bar a parent from enforcing a non-compete with a subsidiary's employee who is a limited partner of the parent, as long as the agreement complies with the Act's minimum requirements [^anaplan-minimum-requirements-suffice].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> Fill the Employer name in Cover Terms with the legal entity that actually employs the employee, not a parent, holding company, or affiliate. The Noncompetition Agreement Act governs an agreement between an *employer* and an *employee*, and a Massachusetts court has declined to let a parent company enforce a non-compete signed only with the parent, reasoning that the statutory term *employer* has not been read to include a parent corporation [^anaplan-employer]. The decision is a trial-level order, persuasive rather than binding, but naming the wrong entity puts the covenant's enforceability in Massachusetts at risk.
+> Naming only a parent, holding company, or affiliate in the Employer field of Cover Terms in the [OpenAgreements Massachusetts restrictive covenant form](/templates/openagreements-restrictive-covenant-massachusetts), without the signature of the entity that actually employs the employee, leaves a covenant governed by the Act unenforceable [^anaplan-signature-requirement-holding][^anaplan-parent-signed-not-subsidiary].
 
 ## If a non-compete is unavailable, what protects a Massachusetts employer? {#trade-secrets}
 
@@ -190,11 +190,12 @@ Because so many workers and covenants fall outside the act — laid-off employee
 
 ## What are the key recent developments in Massachusetts non-compete law? {#recent-developments}
 
-**Short answer.** The key recent developments in Massachusetts non-compete law are the Noncompetition Agreement Act, which governs agreements entered into on or after October 1, 2018, and the Supreme Judicial Court's 2025 decision in *Miele* holding that non-solicitation agreements fall outside the Act [^rd-nuvasive-effective-date][^rd-miele-plain-language]. Bills filed in the 2025–2026 legislative session would void non-competes generally or for veterinarians, and H.2090 would disable a non-Massachusetts choice-of-law term for a remote employee when the employer fails to comply with that jurisdiction's employment obligations [^bill-s1336][^bill-s1366][^bill-h2090].
+**Short answer.** The key recent developments in Massachusetts non-compete law are the Noncompetition Agreement Act, which governs agreements entered into on or after October 1, 2018, and the Supreme Judicial Court's 2025 decision in *Miele* holding that non-solicitation agreements fall outside the Act [^rd-nuvasive-effective-date][^rd-miele-plain-language]. In 2026 the Supreme Judicial Court held in *Anaplan* that a non-compete signed by the employer's parent company, but not by the employer, is unenforceable [^rd-anaplan-employer-signature][^rd-anaplan-parent-signed-not-subsidiary]. Bills filed in the 2025–2026 legislative session would void non-competes generally or for veterinarians, and H.2090 would disable a non-Massachusetts choice-of-law term for a remote employee when the employer fails to comply with that jurisdiction's employment obligations [^bill-s1336][^bill-s1366][^bill-h2090].
 
 - **October 1, 2018:** The Massachusetts Noncompetition Agreement Act took effect, applying only to agreements entered into on or after that date [^rd-nuvasive-effective-date].
 - **September 2024:** In *DraftKings Inc. v. Hermalyn*, the First Circuit held that the district judge did not err in ruling that Massachusetts law governed an executive's non-compete [^rd-draftkings-massachusetts-law], or in including California within the one-year countrywide preliminary injunction [^rd-draftkings-injunction-range][^rd-draftkings-one-year]. The court also held that the executive's facts were unlike those of an earlier Supreme Judicial Court choice-of-law case [^rd-draftkings-choice-of-law]. That earlier case, *Oxford Global Resources, LLC v. Hernandez*, refused to enforce a Massachusetts choice-of-law clause where California law would otherwise apply and Massachusetts law would violate California's fundamental public policy [^rd-oxford-choice-of-law].
 - **June 2025:** In *Miele v. Foundation Medicine*, the Supreme Judicial Court held that the act does not reach non-solicitation agreements or a forfeiture clause triggered by breaching one [^rd-miele-plain-language].
+- **November 2026:** In *Anaplan Parent, LP v. Brennan*, the Supreme Judicial Court held that a non-compete signed by the employee and the employer's parent company, but not by the employer, fails the act's requirement that the employer sign and is unenforceable [^rd-anaplan-employer-signature][^rd-anaplan-parent-signed-not-subsidiary].
 - **2025–2026 session:** Reform bills are pending but none has been enacted. S.1336 would make noncompetition agreements void and unenforceable outright, and S.1366 would void veterinarian non-competes on the model of the physician ban; both were reported favorably and referred to Senate Ways and Means on December 22, 2025 [^bill-s1336][^bill-s1366]. H.2090 would apply Massachusetts law to remote employees of employers incorporated or operating in Massachusetts absent a negotiated waiver; it was reported favorably and referred to House Ways and Means on October 29, 2025 [^bill-h2090].
 
 > [!NOTE]
@@ -216,7 +217,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-11. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Massachusetts. This article synthesizes Massachusetts primary law and is not legal advice from a Massachusetts-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Massachusetts*, OpenAgreements (last updated July 11, 2026), https://openagreements.org/practice-guides/non-compete/us/massachusetts.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-04. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Massachusetts. This article synthesizes Massachusetts primary law and is not legal advice from a Massachusetts-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Massachusetts*, OpenAgreements (last updated December 4, 2026), https://openagreements.org/practice-guides/non-compete/us/massachusetts.
 
 [^mnaa-validity]: **Mass. Gen. Laws ch. 149, § 24L** — "To be valid and enforceable, a noncompetition agreement must meet the minimum requirements of paragraphs (i) through (viii)." *Mass. Gen. Laws ch. 149, § 24L(b).* <https://malegislature.gov/Laws/GeneralLaws/Chapter149/Section24L>
 
@@ -302,7 +303,21 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^emc-expired]: **EMC Corp. v. Arturi** — "We explained that ‘when the period of restraint has expired, even when the delay was substantially caused by the time consumed in legal appeals, specific relief is inappropriate and the injured party is left to his damages remedy." *EMC Corp. v. Arturi, 655 F.3d 75 (1st Cir. 2011).* <https://www.courtlistener.com/opinion/612666/emc-corp-v-arturi/#:~:text=We%20explained%20that%20%22when%20the,left%20to%20his%20damages%20remedy.>
 
-[^anaplan-employer]: **Anaplan Parent, LP v. Brennan** — "It has never been held to include a parent corporation as an ‘employer.’" *Anaplan Parent, LP v. Brennan, No. 2584CV02350 (Mass. Super. Ct. 2025).* <https://www.mintz.com/sites/default/files/media/documents/2025-11-07/Anaplan-Parent%2C-LP-v.-Brennan-Noncompete%20Order.pdf>
+[^anaplan-signature-requirement-holding]: **Anaplan Parent, LP v. Brennan** — "For the foregoing reasons, we conclude that the noncompetition covenants are unenforceable for failing to comply with the act's minimum requirement that the agreement be in writing and signed by both the employee and the employer. Accordingly, the order denying the motion for a temporary restraining order and preliminary injunction is affirmed." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-parent-signed-not-subsidiary]: **Anaplan Parent, LP v. Brennan** — "The agreement was signed by the parent's interim chief financial officer on behalf of the parent and was also signed by Brennan. It was not signed by, or on behalf of, the subsidiary." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 5 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-subsidiary-is-employer]: **Anaplan Parent, LP v. Brennan** — "Here, the record shows that Brennan performed services for the subsidiary; thus, the subsidiary is Brennan's ‘employer’ for purposes of the MNAA." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 15 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-employer]: **Anaplan Parent, LP v. Brennan** — "Application of the general rule -- that the entity for which the individual directly performs services is ordinarily the individual's employer -- demonstrates that the parent was not Brennan's employer." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 18 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-joint-employer-exception]: **Anaplan Parent, LP v. Brennan** — "An entity other than the entity for which the individual directly performs services can be considered a ‘joint employer’ where it ‘has retained for itself sufficient control over the terms and conditions of the second entity's employees.’" *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 17 n.17 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-no-joint-employer-claim]: **Anaplan Parent, LP v. Brennan** — "The parent does not contend that it qualifies as Brennan's joint employer." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 17 n.17 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-employment-relationship-exclusion]: **Anaplan Parent, LP v. Brennan** — "An agreement does not fall ‘outside’ the employment relationship simply because the employer failed to sign the agreement; instead, we look to the agreement itself to determine whether it is a ‘noncompetition agreement’ as defined in the act as either one ‘between an employer and an employee,’ or one ‘otherwise arising out of an . . . employment relationship.’" *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 21 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^anaplan-minimum-requirements-suffice]: **Anaplan Parent, LP v. Brennan** — "Contrary to the parent and the subsidiary's contention, our conclusion does not mean that a parent company cannot enforce a noncompetition agreement whenever its own limited partner works for one of the parent's subsidiaries. All that is needed is compliance with the act's minimum requirements." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 25 n.22 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 [^mutsa-definition]: **Mass. Gen. Laws ch. 93, § 42** — "(4) ''Trade secret'', specified or specifiable information, whether or not fixed in tangible form or embodied in any tangible thing, including but not limited to a formula, pattern, compilation, program, device, method, technique, process, business strategy, customer list, invention, or scientific, technical, financial or customer data" *Mass. Gen. Laws ch. 93, § 42(4).* <https://malegislature.gov/Laws/GeneralLaws/Chapter93/Section42>
 
@@ -313,6 +328,10 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^rd-nuvasive-effective-date]: **NuVasive, Inc. v. Day** — "the MNCA ‘only applies to employee noncompetition agreements entered into on or after October 1, 2018,’" *NuVasive, Inc. v. Day, 954 F.3d 439 (1st Cir. 2020).* <https://www.courtlistener.com/opinion/4743298/nuvasive-inc-v-day/#:~:text=the%20MNCA%20%22only%20applies%20to,or%20after%20October%201%2C%202018%2C%22>
 
 [^rd-miele-plain-language]: **Miele v. Foundation Medicine, Inc.** — "Under the plain language of the Massachusetts Noncompetition Agreement Act, (1) noncompetition agreements do not include nonsolicitation agreements, and (2) forfeiture for competition agreements are a subset of noncompetition agreements." *Miele v. Foundation Medicine, Inc., 496 Mass. 171 (2025).* <https://www.courtlistener.com/opinion/10604382/susan-miele-v-foundation-medicine-inc/#:~:text=Under%20the%20plain%20language%20of,a%20subset%20of%20noncompetition%20agreements.>
+
+[^rd-anaplan-employer-signature]: **Anaplan Parent, LP v. Brennan** — "For the foregoing reasons, we conclude that the noncompetition covenants are unenforceable for failing to comply with the act's minimum requirement that the agreement be in writing and signed by both the employee and the employer. Accordingly, the order denying the motion for a temporary restraining order and preliminary injunction is affirmed." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[^rd-anaplan-parent-signed-not-subsidiary]: **Anaplan Parent, LP v. Brennan** — "The agreement was signed by the parent's interim chief financial officer on behalf of the parent and was also signed by Brennan. It was not signed by, or on behalf of, the subsidiary." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 5 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 [^bill-s1336]: **S.1336 — An Act relative to banning noncompetition agreements in the Commonwealth** — "Effective January 1, 2026, noncompetition agreements, as defined in this section, shall be void and unenforceable." *S.1336, 194th Gen. Court (Mass. 2025) (not enacted; reported favorably and referred to Senate Ways and Means, Dec. 22, 2025).* <https://malegislature.gov/Bills/194/S1336.pdf>
 

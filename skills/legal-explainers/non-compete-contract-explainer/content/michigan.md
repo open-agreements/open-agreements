@@ -2,13 +2,13 @@
 jurisdiction: "Michigan"
 slug: michigan
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/michigan
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/michigan · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/michigan · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/michigan.
 
 # Non-Competes in Michigan[^about]
 
@@ -28,7 +31,7 @@ Michigan enforces employee non-competes only when they are reasonable under MCL 
 
 | Question | Michigan |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Michigan enforces an employee non-compete if it protects a reasonable competitive business interest and is reasonable in duration, geography, and type of employment, with no categorical worker or profession ban. |
 | **Main law or case** | MCL § 445.774a(1). St. Clair Med., P.C. v. Borgiel, 270 Mich. App. 260 (2006). |
 | **Main exceptions** | B2B/sale-of-business covenants judged under antitrust rule of reason; no physician or profession ban |

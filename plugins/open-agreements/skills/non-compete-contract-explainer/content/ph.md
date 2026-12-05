@@ -2,13 +2,13 @@
 jurisdiction: "Philippines"
 slug: ph
 countryCode: PH
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/ph
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/ph · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/ph · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/ph.
 
 # Non-Competes in the Philippines[^about]
 
@@ -28,7 +31,7 @@ The Philippines has no non-compete statute; a post-employment restraint is enfor
 
 | Question | Philippines |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | The Philippines has no non-compete statute. A post-employment restraint is enforceable only if it is reasonable — limited as to time, trade, and place, tied to a legitimate business interest, and not contrary to public policy — and suing on one is a civil case for the regular courts, not the labor tribunals. |
 | **Main law or case** | Case law governs employee non-competes; Rivera v. Solidbank Corp., G.R. No. 163269, Apr. 19, 2006. Tiu v. Platinum Plans Phil., Inc., G.R. No. 163512, Feb. 28, 2007. |
 | **Main exceptions** | No statutory industry carve-outs. Independent-contractor restraints are treated as ordinary civil/commercial contracts rather than labor matters (Consulta v. CA, G.R. No. 145443). A forfeiture clause can bite for competition during employment (Century Properties v. Babiano, G.R. No. 220978). |

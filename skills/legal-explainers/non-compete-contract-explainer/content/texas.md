@@ -2,7 +2,7 @@
 jurisdiction: "Texas"
 slug: texas
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/texas · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/texas · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Texas[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of Texas non-compete law under the Covenants Not 
 
 | Question | Texas |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Texas enforces non-competes that are ancillary to an otherwise enforceable agreement and reasonable in time, geography, and scope, with overbroad covenants reformed rather than voided. |
 | **Main law or case** | Tex. Bus. & Com. Code § 15.50(a). |
 | **Main exceptions** | Physician buyout/1-yr limits & good-cause rule (§ 15.50(b),(d)); dentist/nurse/PA buyout limits (§ 15.501) |

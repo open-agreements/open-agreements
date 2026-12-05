@@ -2,13 +2,13 @@
 jurisdiction: "California"
 slug: california
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/california
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/california · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/california · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/california.
 
 # Non-Competes in California[^about]
 
@@ -28,7 +31,7 @@ California voids employee non-compete agreements by statute and treats customer 
 
 | Question | California |
 | --- | --- |
-| **Are non-competes enforceable?** | Banned |
+| **Are non-competes enforceable?** | Employee non-competes banned |
 | **Bottom line** | Employee non-competes and customer non-solicits are void by statute, and since 2024 entering or enforcing one is a civil violation with a private right of action. |
 | **Main law or case** | Cal. Bus. & Prof. Code § 16600(a). |
 | **Main exceptions** | Sale of a business or ownership interest (§§ 16601–16602.5) |

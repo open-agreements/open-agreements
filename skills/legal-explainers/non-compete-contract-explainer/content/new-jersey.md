@@ -2,13 +2,13 @@
 jurisdiction: "New Jersey"
 slug: new-jersey
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/new-jersey
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-jersey · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-jersey · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/new-jersey.
 
 # Non-Competes in New Jersey[^about]
 
@@ -28,7 +31,7 @@ New Jersey enforces non-competes under the common-law Solari/Whitmyer reasonable
 
 | Question | New Jersey |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | New Jersey enforces employee non-competes under the common-law Solari/Whitmyer three-part reasonableness test and readily blue-pencils overbroad covenants, though a pending bill would ban most of them. |
 | **Main law or case** | Common law governs employee non-competes; Solari Industries, Inc. v. Malady, 55 N.J. 571 (1970). Whitmyer Bros., Inc. v. Doyle, 58 N.J. 25 (1971). |
 | **Main exceptions** | Sale-of-business more freely enforceable; physician public-interest scrutiny; psychologist rule (N.J.A.C. 13:42-10.16); attorney ban (RPC 5.6) |

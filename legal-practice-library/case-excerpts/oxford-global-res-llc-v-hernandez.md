@@ -7,7 +7,7 @@ description: >-
 citation: 'Oxford Global Res., LLC v. Hernandez, 480 Mass. 462 (2018).'
 resource: >-
   https://www.courtlistener.com/opinion/7175264/oxford-global-res-llc-v-hernandez/
-timestamp: '2026-07-11'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'

@@ -1,5 +1,9 @@
 # Ai Layoffs Update Log
 
+## 2026-12-04
+* **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)
+* **Update**: search: keep reader synonyms in content/search-synonyms.json, not guide frontmatter (aa6ed1d)
+
 ## 2026-11-28
 * **Update**: topics: narrow claims the peer reviewer found unsupported (031bc79)
 * **Update**: content(retention-bonus-ai): drop the unsourced no-regulatory-mandate claim from the Farient card (#3364) (0910323)

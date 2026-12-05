@@ -2,7 +2,7 @@
 jurisdiction: "South Carolina"
 slug: south-carolina
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-carolina · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-carolina · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in South Carolina[^about]
 
@@ -28,7 +28,7 @@ South Carolina enforces non-competes only when the restraint is reasonable under
 
 | Question | South Carolina |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | South Carolina has no non-compete statute and enforces a covenant only if it meets all five common-law reasonableness factors, strictly construes it against the employer, and will not blue-pencil or reform an overbroad covenant. |
 | **Main law or case** | Common law governs employee non-competes; Team IA, Inc. v. Lucas, 395 S.C. 237, 717 S.E.2d 103 (Ct. App. 2011). Standard Register Co. v. Kerrigan, 238 S.C. 54, 119 S.E.2d 533 (1961). |
 | **Main exceptions** | Sale-of-business reviewed more leniently (Palmetto Mortuary); 2026 physician-ban bill H.4767 passed the House but was not enacted |

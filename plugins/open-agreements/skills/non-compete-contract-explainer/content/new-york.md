@@ -2,13 +2,13 @@
 jurisdiction: "New York"
 slug: new-york
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/new-york
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-york · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-york · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/new-york.
 
 # Non-Competes in New York[^about]
 
@@ -28,7 +31,7 @@ New York has no general non-compete statute; employee non-competes are enforceab
 
 | Question | New York |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | New York has no general non-compete statute; employee non-competes are enforceable only to the extent reasonable under the common-law BDO Seidman three-part test, with a statutory ban only for broadcast-industry employees. |
 | **Main law or case** | Common law governs, with a broadcast-industry ban; BDO Seidman v. Hirshberg, 93 N.Y.2d 382, 388 (1999). N.Y. Lab. Law § 202-k(2). |
 | **Main exceptions** | Broadcast-employee ban (N.Y. Labor Law § 202-k); sale-of-business/goodwill more favorable |

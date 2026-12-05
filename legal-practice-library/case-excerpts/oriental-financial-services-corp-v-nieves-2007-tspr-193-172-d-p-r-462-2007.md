@@ -5,17 +5,21 @@ title: >-
   (2007)
 description: >-
   Oriental Financial Services Corp. v. Nieves, 2007 TSPR 193, 172 D.P.R. 462
-  (2007). — quoted in 1 document(s).
+  (2007). — quoted in 2 document(s).
 citation: >-
   Oriental Financial Services Corp. v. Nieves, 2007 TSPR 193, 172 D.P.R. 462
   (2007).
 resource: 'https://dts.poderjudicial.pr/ts/2007/2007tspr193.pdf'
-timestamp: '2026-11-29'
+timestamp: '2026-11-30'
 document_references:
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/puerto-rico
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/puerto-rico'
 tags:
   - case-law
+  - expense-reimbursement
   - stay-or-pay
 ---
 
@@ -23,7 +27,7 @@ tags:
 
 *Oriental Financial Services Corp. v. Nieves, 2007 TSPR 193, 172 D.P.R. 462 (2007).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -40,9 +44,9 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > El adiestramiento ofrecido no tan sólo tiene que ser de carácter especializado --es decir, no del proceso de aprendizaje ordinario que ocurre simultáneamente al ejercicio de cualquier oficio y profesión-- sino también, tiene que conllevar una inversión económica considerable de parte del patrono.
 
-- supports: `repayment-enforceability`, `safest-structure`, `training-repayment`
-- source_cards: `pr-sop-ofs-considerable-enf`, `pr-sop-ofs-considerable-safest`, `pr-sop-ofs-considerable-train`
-- cited_by: [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
+- supports: `covered-expenses`, `repayment-enforceability`, `safest-structure`, `training-repayment`
+- source_cards: `pr-er-ofsspec-cov`, `pr-sop-ofs-considerable-enf`, `pr-sop-ofs-considerable-safest`, `pr-sop-ofs-considerable-train`
+- cited_by: [Employee Expense Reimbursement in Puerto Rico](../expense-reimbursement/us/puerto-rico.md), [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
 - link_to_source: <https://dts.poderjudicial.pr/ts/2007/2007tspr193.pdf>
 
 ### oriental-financial-services-corp-v-nieves-2007-tspr-193-172-d-p-r-462-2007-el-resultado-a-que-llegamos-hoy-ea0d4426 {#oriental-financial-services-corp-v-nieves-2007-tspr-193-172-d-p-r-462-2007-el-resultado-a-que-llegamos-hoy-ea0d4426}
@@ -76,9 +80,9 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > Igualmente, el término pactado para el reembolso debe ser moderado y debe existir una correlación entre ese término y los costes del adiestramiento.
 
-- supports: `repayment-enforceability`, `safest-structure`, `training-repayment`
-- source_cards: `pr-sop-ofs-term-enf`, `pr-sop-ofs-term-safest`, `pr-sop-ofs-term-train`
-- cited_by: [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
+- supports: `repayment-enforceability`, `safest-structure`, `training-repayment`, `waiver`
+- source_cards: `pr-er-ofsterm-waiver`, `pr-sop-ofs-term-enf`, `pr-sop-ofs-term-safest`, `pr-sop-ofs-term-train`
+- cited_by: [Employee Expense Reimbursement in Puerto Rico](../expense-reimbursement/us/puerto-rico.md), [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
 - link_to_source: <https://dts.poderjudicial.pr/ts/2007/2007tspr193.pdf>
 
 ### oriental-financial-services-corp-v-nieves-2007-tspr-193-172-d-p-r-462-2007-iii-en-nuestra-jurisdicci-n-como-sabemos-9d88e855 {#oriental-financial-services-corp-v-nieves-2007-tspr-193-172-d-p-r-462-2007-iii-en-nuestra-jurisdicci-n-como-sabemos-9d88e855}
@@ -103,7 +107,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > Recapitulando, las cláusulas de reembolso son válidas en la medida en que éstas pretendan recuperar los costes reales -–directos e indirectos-- incurridos por el patrono en el adiestramiento o educación especializada ofrecida al empleado, quien carece de tal conocimiento o de experiencia.
 
-- supports: `repayment-enforceability`, `safest-structure`, `training-repayment`
-- source_cards: `pr-sop-ofs-rule-enf`, `pr-sop-ofs-rule-safest`, `pr-sop-ofs-rule-train`
-- cited_by: [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
+- supports: `covered-expenses`, `repayment-enforceability`, `safest-structure`, `training-repayment`, `waiver`
+- source_cards: `pr-er-ofs-cov`, `pr-er-ofs-waiver`, `pr-sop-ofs-rule-enf`, `pr-sop-ofs-rule-safest`, `pr-sop-ofs-rule-train`
+- cited_by: [Employee Expense Reimbursement in Puerto Rico](../expense-reimbursement/us/puerto-rico.md), [Stay-or-Pay and Employee Repayment in Puerto Rico](../stay-or-pay/us/puerto-rico.md)
 - link_to_source: <https://dts.poderjudicial.pr/ts/2007/2007tspr193.pdf>

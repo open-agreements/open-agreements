@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Massachusetts",
       "coverage": "Massachusetts (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-12-04",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -145,7 +145,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/massachusetts#identify-parties",
-        "requirementGuidance": "Match the employer named in the cover terms against the entity that actually employs the worker. The statute regulates an agreement between an employer and an employee, and a Massachusetts trial court has already declined to enforce a covenant that ran to a parent holding company instead of the operating employer — so a mismatched counterparty is a live enforceability defect here, not a formality.",
+        "requirementGuidance": "Match the employer named in the cover terms against the entity that actually employs the worker. The statute requires the employer to sign, and the Supreme Judicial Court has held unenforceable a covenant that a parent holding company signed instead of the operating employer, so a mismatched counterparty is an enforceability defect here, not a formality.",
         "variants": [],
         "sources": [
           {
@@ -153,12 +153,24 @@
             "authorityType": "case-law",
             "tier": "primary-source-backed",
             "title": "Anaplan Parent, LP v. Brennan",
-            "citation": "Anaplan Parent, LP v. Brennan, No. 2584CV02350 (Mass. Super. Ct. 2025).",
-            "url": "https://www.mintz.com/sites/default/files/media/documents/2025-11-07/Anaplan-Parent%2C-LP-v.-Brennan-Noncompete%20Order.pdf",
-            "proposition": "Anaplan supports the point that the statutory term employer has not been read to include a parent corporation, so a covenant signed only with a parent risks being unenforceable.",
-            "verbatimQuote": "It has never been held to include a parent corporation as an \"employer.\"",
-            "date": "2025-09-11",
+            "citation": "Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).",
+            "url": "https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download",
+            "proposition": "Anaplan holds that a non-compete signed by the employee and the employer's parent company, but not by the employer, is unenforceable because it fails the Act's requirement that the agreement be signed by both the employer and the employee.",
+            "verbatimQuote": "For the foregoing reasons, we conclude that the noncompetition covenants are unenforceable for failing to comply with the act's minimum requirement that the agreement be in writing and signed by both the employee and the employer.",
+            "date": "2026-11-17",
             "anchor": "https://openagreements.org/checklists/non-compete/us/massachusetts#src-anaplan-wrong-entity"
+          },
+          {
+            "sourceId": "anaplan-parent-signed-not-employer",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Anaplan Parent, LP v. Brennan",
+            "citation": "Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 5 (Mass. Nov. 17, 2026).",
+            "url": "https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download",
+            "proposition": "Anaplan supports the point that the agreement containing the non-compete was signed by the employee and on behalf of the parent, but not by or on behalf of the subsidiary that employed him.",
+            "verbatimQuote": "The agreement was signed by the parent's interim chief financial officer on behalf of the parent and was also signed by Brennan. It was not signed by, or on behalf of, the subsidiary.",
+            "date": "2026-11-17",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/massachusetts#src-anaplan-parent-signed-not-employer"
           }
         ]
       },
@@ -1437,19 +1449,43 @@
         "sectionId": "massachusetts-statutory-gates",
         "itemNumber": "19.8",
         "anchor": "https://openagreements.org/checklists/non-compete/us/massachusetts#name-direct-employer-as-counterparty",
-        "requirementGuidance": "Confirm the covenant runs to the entity that actually employs the worker. A Massachusetts trial court has refused preliminary relief on a non-compete tucked into equity paperwork signed with a parent holding company, reasoning that the statutory term for employer has never been read to cover a parent corporation. The ruling is persuasive rather than binding — but the fix at signing costs nothing, and the defect at enforcement may cost the covenant.",
+        "requirementGuidance": "Confirm the covenant runs to, and is signed by, the entity that actually employs the worker. The Supreme Judicial Court has held unenforceable a non-compete that the employer did not sign, reasoning that the employer is ordinarily the entity for which the worker directly performs services, not its parent. The fix at signing costs nothing, and the defect at enforcement costs the covenant.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "anaplan-direct-employer-signature-holding",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Anaplan Parent, LP v. Brennan",
+            "citation": "Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).",
+            "url": "https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download",
+            "proposition": "Anaplan holds that a non-compete signed by the employee and the employer's parent company, but not by the employer, is unenforceable because it fails the Act's requirement that the agreement be signed by both the employer and the employee.",
+            "verbatimQuote": "For the foregoing reasons, we conclude that the noncompetition covenants are unenforceable for failing to comply with the act's minimum requirement that the agreement be in writing and signed by both the employee and the employer.",
+            "date": "2026-11-17",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/massachusetts#src-anaplan-direct-employer-signature-holding"
+          },
+          {
+            "sourceId": "anaplan-subsidiary-is-employer",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Anaplan Parent, LP v. Brennan",
+            "citation": "Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 15 (Mass. Nov. 17, 2026).",
+            "url": "https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download",
+            "proposition": "Anaplan holds that the subsidiary for which the employee performed services was his employer for purposes of the Act.",
+            "verbatimQuote": "Here, the record shows that Brennan performed services for the subsidiary; thus, the subsidiary is Brennan's \"employer\" for purposes of the MNAA.",
+            "date": "2026-11-17",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/massachusetts#src-anaplan-subsidiary-is-employer"
+          },
           {
             "sourceId": "anaplan-parent-not-employer",
             "authorityType": "case-law",
             "tier": "primary-source-backed",
             "title": "Anaplan Parent, LP v. Brennan",
-            "citation": "Anaplan Parent, LP v. Brennan, No. 2584CV02350 (Mass. Super. Ct. 2025).",
-            "url": "https://www.mintz.com/sites/default/files/media/documents/2025-11-07/Anaplan-Parent%2C-LP-v.-Brennan-Noncompete%20Order.pdf",
-            "proposition": "Anaplan supports the point that the statutory term employer has not been read to include a parent corporation, so a non-compete signed with a parent rather than the direct employing entity risks being unenforceable.",
-            "verbatimQuote": "It has never been held to include a parent corporation as an \"employer.\"",
-            "date": "2025-09-11",
+            "citation": "Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 18 (Mass. Nov. 17, 2026).",
+            "url": "https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download",
+            "proposition": "Anaplan supports the rule that the entity for which an individual directly performs services is ordinarily the employer under the Act, so the parent was not the employee's employer.",
+            "verbatimQuote": "Application of the general rule -- that the entity for which the individual directly performs services is ordinarily the individual's employer -- demonstrates that the parent was not Brennan's employer.",
+            "date": "2026-11-17",
             "anchor": "https://openagreements.org/checklists/non-compete/us/massachusetts#src-anaplan-parent-not-employer"
           }
         ]

@@ -2,13 +2,13 @@
 jurisdiction: "Missouri"
 slug: missouri
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/missouri
 license: CC BY 4.0
-stale: false
+stale: true
 ---
 
 > [!IMPORTANT]
@@ -17,7 +17,10 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/missouri · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/missouri · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+
+> [!WARNING]
+> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/missouri.
 
 # Non-Competes in Missouri[^about]
 
@@ -28,7 +31,7 @@ Missouri enforces non-competes only when the restraint is reasonable and tied to
 
 | Question | Missouri |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Missouri enforces a non-compete only to the extent it is reasonable and protects the employer's trade secrets or customer contacts, not mere competition, with the employer bearing the burden. |
 | **Main law or case** | Common law governs employee non-competes; Healthcare Servs. of the Ozarks, Inc. v. Copeland, 198 S.W.3d 604 (Mo. banc 2006). |
 | **Main exceptions** | Employee no-hire/anti-raiding safe harbor (§ 431.202, ≤1 yr); owner/sale covenants (§ 431.204); no physician statutory cap |

@@ -2,7 +2,7 @@
 jurisdiction: "New South Wales, Australia"
 slug: new-south-wales
 countryCode: AU
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/new-south-wales · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/new-south-wales · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in New South Wales[^about]
 
@@ -28,7 +28,7 @@ In New South Wales a post-employment non-compete is presumptively void as a rest
 
 | Question | New South Wales, Australia |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | A NSW non-compete is presumptively void and binds a former employee only to the extent it is reasonable to protect a legitimate interest, but the Restraints of Trade Act 1976 (NSW) lets the Supreme Court enforce an overbroad clause to a reasonable extent instead of voiding it outright. |
 | **Main law or case** | Restraints of Trade Act 1976 (NSW) s 4(1). Lindner v Murdock's Garage [1950] HCA 48; (1950) 83 CLR 628 (per Kitto J). |
 | **Main exceptions** | Sale-of-business covenants are judged more leniently; a federal exposure-draft bill would, if enacted, ban non-competes for national-system casual employees and pieceworkers at any earnings and for other national-system employees whose annualised full-time equivalent earnings are at or below the Fair Work Act high-income threshold ($190,100 for 2026–27), leave sale-of-business restraints and some defence, national-security and public-sector-integrity restraints by government bodies outside the ban and subject other employees' above-threshold restraints to a reasonableness test, but it is not yet law. |

@@ -2,7 +2,7 @@
 jurisdiction: "Kansas"
 slug: kansas
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kansas · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kansas · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Kansas[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of Kansas non-compete law, including the Weber re
 
 | Question | Kansas |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Kansas enforces an employee non-compete that is ancillary, reasonable under the four-factor Weber test, and not adverse to the public welfare, and is one of the more employer-friendly states; courts will narrow an overbroad restraint. |
 | **Main law or case** | Common law governs employee non-competes; Weber v. Tillman, 259 Kan. 457, 913 P.2d 84 (1996). |
 | **Main exceptions** | Non-competes excluded from K.S.A. 50-163 Restraint of Trade Act; non-solicit & owner safe harbors; no physician/healthcare ban |

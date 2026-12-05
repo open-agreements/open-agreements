@@ -2,7 +2,7 @@
 jurisdiction: "Wisconsin"
 slug: wisconsin
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/wisconsin · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/wisconsin · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Wisconsin[^about]
 
@@ -28,7 +28,7 @@ A question-by-question summary of Wisconsin non-compete law under Wis. Stat. § 
 
 | Question | Wisconsin |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Wisconsin enforces employee non-competes only if they are reasonably necessary to protect a legitimate employer interest under a demanding five-factor test, and an overbroad covenant is voided in full because courts will not blue-pencil it. |
 | **Main law or case** | Wis. Stat. § 103.465. |
 | **Main exceptions** | Genuine sale-of-business covenants judged under common-law rule of reason (Reiman); employee equity or benefit-plan covenants may fall under § 103.465 (Steffes); lawyers barred (SCR 20:5.6) |

@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Automile Holdings, LLC v. McGovern, 483 Mass. 797 (2020).'
 resource: 'https://caselaw.findlaw.com/court/ma-supreme-judicial-court/2042227.html'
-timestamp: '2026-07-11'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'

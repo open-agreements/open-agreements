@@ -2,7 +2,7 @@
 jurisdiction: "U.S. Virgin Islands"
 slug: virgin-islands
 countryCode: US
-content_packaged_at: "2026-11-30"
+content_packaged_at: "2026-12-05"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virgin-islands · **Snapshot as of:** 2026-11-30 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virgin-islands · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in the U.S. Virgin Islands[^about]
 
@@ -28,7 +28,7 @@ The U.S. Virgin Islands may enforce a reasonable non-compete but has no statute 
 
 | Question | U.S. Virgin Islands |
 | --- | --- |
-| **Are non-competes enforceable?** | Allowed if reasonable |
+| **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | The U.S. Virgin Islands enforces a non-compete only if it is reasonable in duration, area, and scope under a single trial-court decision, and aggressive restraints are hard to enforce in a small-island, non-at-will economy. |
 | **Main law or case** | Common law governs employee non-competes; Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019). Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014). |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
@@ -115,19 +115,19 @@ Because there is no on-point authority, a Virgin Islands court asked to enforce 
 
 ## If a non-compete is shaky, what protects trade secrets and confidential information? {#trade-secrets}
 
-**Short answer.** The Virgin Islands has adopted the Uniform Trade Secrets Act, which gives an employer a statutory remedy for misappropriation independent of any covenant [^vic-11-1001]. It defines a trade secret broadly [^vic-11-1002], preserves contractual remedies alongside the Act [^vic-11-1008], and the evidence code adds a privilege to resist disclosing trade secrets in litigation [^vic-5-858].
+**Short answer.** The Virgin Islands has adopted the Uniform Trade Secrets Act, which gives an employer a statutory remedy for misappropriation independent of any covenant, including an injunction against someone who plans to reveal a trade secret in violation of a confidentiality contract [^vi4d-utsa-confidentiality-injunction]. The Act defines a trade secret broadly [^vi4d-trade-secret-definition].
 
-This matters because trade-secret and confidentiality protection does not depend on the reasonableness test that makes non-competes hard to enforce. The Act both displaces conflicting common-law misappropriation remedies and preserves contractual ones, so a confidentiality agreement and the statutory claim work together [^vic-11-1008]. A narrowly drafted confidentiality and trade-secret program is often the more durable protection in the territory, and *Dixon* shows the risk of relying on a covenant without a documented protectable interest — the employer there failed to prove any trade secret worth protecting [^dixon-notrade].
+This matters because trade-secret and confidentiality protection does not depend on the reasonableness test that makes non-competes hard to enforce. Because the Act's injunction reaches a planned disclosure in breach of a confidentiality contract, a confidentiality agreement and the statutory claim work together [^vi4d-utsa-confidentiality-injunction]. A narrowly drafted confidentiality and trade-secret program is often the more durable protection in the territory, and *Dixon* shows the risk of relying on a covenant without a documented protectable interest — the employer there failed to prove any trade secret worth protecting [^dixon-notrade].
 
 ## Can an overbroad covenant run afoul of the Virgin Islands Antimonopoly Law? {#antimonopoly}
 
-**Short answer.** It may supply an additional, untested ground of attack. The Virgin Islands Antimonopoly Law makes it a violation to unreasonably restrain trade or commerce by *contract, combination, or conspiracy* [^vic-11-1503]. An employee challenging a sweeping covenant — especially in a small market where the restraint could foreclose competition — might invoke that statute alongside the common-law reasonableness defense.
+**Short answer.** It may supply an additional, untested ground of attack. The Virgin Islands Antimonopoly Law makes it a violation to unreasonably restrain trade or commerce by *contract, combination, or conspiracy* [^sunny-isle-antimonopoly-restraint]. An employee challenging a sweeping covenant — especially in a small market where the restraint could foreclose competition — might invoke that statute alongside the common-law reasonableness defense.
 
 This is a secondary tool rather than the main event, and an untested one: the statute's concerted-action language (*combination or conspiracy with one or more other persons*) fits horizontal market conduct more naturally than a two-party employment covenant, and no Virgin Islands case has applied § 1503 to an employee non-compete. The day-to-day enforceability question is decided under the *Arvidson* reasonableness test. But the statute reinforces why a covenant that goes beyond protecting a legitimate interest is vulnerable, because the same overreach that fails the reasonableness test can also look like an unreasonable restraint of trade.
 
 ## How are non-solicits, NDAs, and sale-of-business or LLC covenants treated? {#other-covenants}
 
-**Short answer.** An employee non-solicit that restrains competitive activity should be drafted to satisfy *Arvidson*'s reasonableness principles, because a restraint dressed up as a non-solicit is still a partial restraint of trade [^q10-arvidson]. Confidentiality and trade-secret clauses are supported separately by contract law and the Uniform Trade Secrets Act rather than by the non-compete test — though an overbroad confidentiality clause that operates as a de facto non-compete may draw similar scrutiny. Entity-governance covenants have a clear statutory foothold: the LLC statute expressly contemplates a court-ordered *covenant not to compete* as a term of a member buyout [^vic-13-1702].
+**Short answer.** An employee non-solicit that restrains competitive activity should be drafted to satisfy *Arvidson*'s reasonableness principles, because a restraint dressed up as a non-solicit is still a partial restraint of trade [^q10-arvidson]. Confidentiality and trade-secret clauses are supported separately by contract law and the Uniform Trade Secrets Act rather than by the non-compete test — though an overbroad confidentiality clause that operates as a de facto non-compete may draw similar scrutiny. An entity-governance covenant, such as an LLC member's promise not to compete, is best drafted to the same reasonableness principles, because *Arvidson* states its rule for any contract in partial restraint of trade [^q10-arvidson].
 
 *Arvidson* states its rule for any contract in partial restraint of trade, so we infer that a sale-of-business covenant is analyzed under the same reasonableness principles [^q10-arvidson]; in our review we found no Virgin Islands court applying it to a seller. Mainland practice often treats a seller or departing owner who is paid for goodwill more favorably than an ordinary employee, because the legitimate interest is stronger and the hardship is offset by the purchase price — but in the Virgin Islands that more-favorable treatment is an inference from common-law context, not a territorial appellate holding. A sale-of-business covenant is still measured for reasonable duration, area, and scope, and a *worldwide* restraint on a Virgin Islands business will draw the same skepticism a worldwide employee covenant would.
 
@@ -196,21 +196,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q7-arvidson]: **Arvidson v. Buchar** — "reasonableness is a fact intensive inquiry that depends on weighing the totality of the circumstances" *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).* <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
 
-[^vic-11-1001]: **11 V.I.C. § 1001 — Uniform Trade Secrets Act (short title)** — "This chapter may be cited as the Uniform Trade Secrets Act." *11 V.I.C. § 1001.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9KS1-6G1M-90D3-00008-00>
+[^vi4d-utsa-confidentiality-injunction]: **VI 4d LLLP v. Crucians in Focus, Inc.** — "The Virgin Islands Uniform Trade Secrets Act is not unconstitutional on its face, as an injunction may issue against one who plans to reveal a trade secret in violation of a confidentiality contract or in breach of a fiduciary duty." *VI 4d LLLP v. Crucians in Focus, Inc., 57 V.I. 143 (Super. Ct. V.I. 2012).* <https://www.courtlistener.com/opinion/8676330/vi-4d-lllp-v-crucians-in-focus-inc/#:~:text=The%20Virgin%20Islands%20Uniform%20Trade%20Secrets%20Act%20is,breach%20of%20a%20fiduciary%20duty.>
 
-[^vic-11-1002]: **11 V.I.C. § 1002 — Definitions** — "‘Trade secret’ means information, including a formula, pattern, compilation, program, device, method, technique, or process" *11 V.I.C. § 1002.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9KS1-6G1M-90D5-00008-00>
-
-[^vic-11-1008]: **11 V.I.C. § 1008 — Effect of other law** — "This chapter does not affect: (1) contractual remedies, whether or not based upon misappropriation of a trade secret" *11 V.I.C. § 1008.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9KS1-6G1M-90DK-00008-00>
-
-[^vic-5-858]: **5 V.I.C. § 858 — Trade secrets privilege** — "A person has a privilege which may be claimed by him or his agent or employee, to refuse to disclose and to prevent other persons from disclosing a trade secret, owned by him, if the allowance of the privilege will not tend to conceal fraud or otherwise work injustice." *5 V.I.C. § 858.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9JF1-6G1M-90PJ-00008-00>
+[^vi4d-trade-secret-definition]: **VI 4d LLLP v. Crucians in Focus, Inc. (quoting 11 V.I.C. § 1002(d))** — "information, including a formula, pattern, compilation, program, device, method, technique, or process, that: (1) derives independent economic value, actual or potential, from not being generally known to, and not being readily ascertainable by proper means by, other persons who can obtain economic value from its disclosure or use, and (2) is the subject of efforts that are reasonable under the circumstances to maintain its secrecy." *VI 4d LLLP v. Crucians in Focus, Inc., 57 V.I. 143 (Super. Ct. V.I. 2012) (quoting 11 V.I.C. § 1002(d)).* <https://www.courtlistener.com/opinion/8676330/vi-4d-lllp-v-crucians-in-focus-inc/#:~:text=information%2C%20including%20a%20formula%2C%20pattern%2C,circumstances%20to%20maintain%20its%20secrecy.>
 
 [^dixon-notrade]: **V.I. Diving Schools/Supplies, Inc. v. Dixon** — "Plaintiff Virgin Islands Diving Schools presented no evidence of any trade secrets which the Defendants obtained that is worthy of protection." *V.I. Diving Schools/Supplies, Inc. v. Dixon, Civ. No. 1046/1982 (Terr. Ct. V.I. Oct. 7, 1983).* <https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_12810747/File/Opinions/Archive/VI%20Diving%20Sch%20v.%20Dixon%20%28IAM%29.pdf>
 
-[^vic-11-1503]: **11 V.I.C. § 1503 — Violations enumerated** — "By contract, combination, or conspiracy with one or more other persons unreasonably restrain trade or commerce" *11 V.I.C. § 1503.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9KS1-6G1M-90M3-00008-00>
+[^sunny-isle-antimonopoly-restraint]: **Sunny Isle Shopping Center, Inc. v. Xtra Super Food Centers, Inc. (quoting 11 V.I.C. § 1503(2))** — "Every person shall be deemed to have committed a violation of this chapter who shall: By Contract, combination, or conspiracy with one or more other persons unreasonably restrain trade or commerce." *Sunny Isle Shopping Ctr., Inc. v. Xtra Super Food Ctrs., Inc., 237 F. Supp. 2d 606 (D.V.I. 2002) (quoting 11 V.I.C. § 1503(2)).* <https://www.courtlistener.com/opinion/2462807/sunny-isle-shopping-center-inc-v-xtra-super-food-centers-inc/#:~:text=Every%20person%20shall%20be%20deemed%20to%20have%20committed%20a%20violation%20of%20this%20chapter%20who%20shall%3A%20By,unreasonably%20restrain%20trade%20or%20commerce.>
 
 [^q10-arvidson]: **Arvidson v. Buchar** — "In accordance, this Court similarly adopts the same rule of reasonableness, which establishes ‘not that a limited restraint is good, but that it may be good ’68 While ‘there is no inflexible formula for deciding the ubiquitous question of reasonableness there are certain elements which should always be considered in ascertaining the reasonableness ' of covenants to not compete ’59 Accordingly, in the Virgin Islands, a contract which is only in partial restraint of trade may be valid and enforceable when it (1) is ancillary to the main purpose of a valid contract or transaction, (2) is supported by valid consideration, (3) passes a three pronged test assessing whether the covenant safeguards a protectable" *Arvidson v. Buchar, 2019 VI SUPER 122 (Super. Ct. V.I. Sept. 10, 2019).* <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
-
-[^vic-13-1702]: **13 V.I.C. § 1702 — Court action to determine fair value of distributional interest** — "a covenant not to compete or other restriction on a dissociated member" *13 V.I.C. § 1702.* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:56WP-9M71-6G1M-90VX-00008-00>
 
 [^ftc-removal]: **Removal of the Non-Compete Rule from the CFR** — "this final rule removes the Non-Compete Rule codified at 16 CFR part 910 from the Code of Federal Regulations" *Removal of the Non-Compete Rule, 91 Fed. Reg. 6507 (Feb. 12, 2026).* <https://www.federalregister.gov/documents/2026/02/12/2026-02866/revision-of-the-negative-option-rule-withdrawal-of-the-cars-rule-removal-of-the-non-compete-rule-to>
 

@@ -15,16 +15,16 @@ tags:
 
 Each row compares one jurisdiction across the survey columns:
 
-- `statutoryCarveOut` — Own-time invention carve-out?
+- `statutoryCarveOut` — Own-time invention protection
 - `bottomLine` — Bottom line
 - `keyLaw` — Main law or case
-- `employeeNoticeRequired` — Employee notice required?
-- `defaultOwnership` — Who owns by default?
+- `employeeNoticeRequired` — Employer notice to the employee
+- `defaultOwnership` — Default invention ownership
 - `holdoverClauseLimit` — Trailing-clause limit
 - `carveOutScope` — Carve-out scope
 - `futureEffective` — Upcoming changes
 
-| Jurisdiction | Own-time invention carve-out? | Bottom line | Main law or case | Employee notice required? | Who owns by default? | Trailing-clause limit | Carve-out scope | Upcoming changes |
+| Jurisdiction | Own-time invention protection | Bottom line | Main law or case | Employer notice to the employee | Default invention ownership | Trailing-clause limit | Carve-out scope | Upcoming changes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Alabama](https://openagreements.org/practice-guides/invention-assignment/us/alabama) | none | Alabama has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement; absent a written assignment the inventor owns unless hired to invent under the federal baseline (no Alabama appellate decision found in our review addresses the default), the Supreme Court of Alabama has treated a broad contractual invention-ownership clause as operative, and the enforceability of a post-employment holdover clause is unsettled — the Restrictive Covenant Act voids restraints of a lawful profession outside its exceptions, but no Alabama authority found in our review applies it to a trailing invention assignment. | No Alabama invention-assignment statute; Gilley v. S. Research Inst., 176 So. 3d 1214 (Ala. 2015). Ala. Code § 8-1-190 (Act 2015-465, eff. Jan. 1, 2016). | n/a | employee | unsettled | Alabama has no statutory own-time carve-out; the reach of an assignment clause is limited only by ordinary contract law, the common-law inventor-owns default (subject to the hired-to-invent exception and the employer's shop right, neither of which any Alabama appellate decision found in our review has articulated), and the federal patent and copyright overlay. |  |
 | [Alaska](https://openagreements.org/practice-guides/invention-assignment/us/alaska) | none | Alaska has no employee-invention-assignment statute — the carve-out proposed in 2022 Senate Bill 232 is not law — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, with no own-time carve-out and no notice requirement; absent a written assignment the inventor owns unless hired to invent, no Alaska decision found in our review addresses employee-invention ownership or a trailing clause, and a holdover clause would most likely be tested by analogy under Alaska's restrictive-covenant line, where courts reform overbroad restraints drafted in good faith but refuse to alter willful overreach. | No Alaska invention-assignment statute; Data Mgmt., Inc. v. Greene, 757 P.2d 62, 64 (Alaska 1988). | n/a | employee | unsettled | Alaska has no statutory own-time carve-out — the one proposed in 2022 Senate Bill 232 is not law — so the reach of an assignment clause is limited only by ordinary contract law, the common-law inventor-owns default (subject to the hired-to-invent exception and the employer's shop right), and the federal patent and copyright overlay. |  |
