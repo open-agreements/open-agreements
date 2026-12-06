@@ -226,7 +226,7 @@ A confidentiality or non-disclosure clause that sweeps in ordinary, non-secret b
 
 ### Sale-of-business covenants
 
-The legal framework follows the substance of the deal, not the caption on the document. A covenant given as part of a genuine business sale or equity transaction — one separable from the employment relationship and not imposed through the employer's hiring leverage — is judged under the common-law rule of reason, which allows partial enforcement, while an employee covenant is locked into § 103.465's all-or-nothing rule; a sale-related covenant routed through an employment agreement risks recharacterization as an employee covenant and the harsher rule that comes with it.
+An employee's equity, bonus or retirement-plan covenant drafted on the assumption that § 103.465 does not apply risks being measured against that statute instead.
 
 ### The lawyer-practice bar
 

@@ -242,7 +242,7 @@ A duration or radius carried from another Maryland agreement is measured against
 
 ### Severable tiers over reformation reliance
 
-A Maryland savings clause that asks a court to invent a narrower radius or duration runs into a court that blue-pencils but does not rewrite. Whether a court applies a strict blue pencil or a more granular severance, an indivisible overbroad term gives it nothing to strike and leaves the whole covenant void, while restrictions written as severable, independent tiers let a court excise an excessive tier and enforce the lawful remainder.
+A Maryland savings clause that asks a court to invent a narrower radius or duration relies on a power the Maryland Supreme Court has left undecided. Whether a court applies a strict blue pencil or a more granular severance, an indivisible overbroad term gives it nothing to strike and leaves the whole covenant void, while restrictions written as severable, independent tiers let a court excise an excessive tier and enforce the lawful remainder.
 
 ### Return and certification of company property
 
