@@ -66,14 +66,8 @@ jobs:
               },
               files: ["dist/", "templates/", "runtime-capabilities.json"],
               dependencies: {
+                ...require("./package.json").dependencies,
                 "@usejunior/docx-core": process.env.DOCX_CORE_VERSION,
-                "@xmldom/xmldom": "^0.9.9",
-                "adm-zip": "^0.5.16",
-                "commander": "^13.1.0",
-                "docx-templates": "^4.13.0",
-                "js-yaml": "^4.1.0",
-                "minisearch": "^7.2.0",
-                "zod": "^4.0.0"
               },
               bundleDependencies: ["@usejunior/docx-core"],
               publishConfig: { registry: "https://npm.pkg.github.com" },
@@ -118,6 +112,11 @@ jobs:
           //npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
           always-auth=true
           EOF
+          package_name='@open-agreements/openagreements-runtime'
+          echo "Previous registry releases:"
+          npm view "$package_name" versions --json
           npm publish
+          npm view "$package_name@$PKG_VERSION" version dist --json
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PKG_VERSION: ${{ inputs.version }}
