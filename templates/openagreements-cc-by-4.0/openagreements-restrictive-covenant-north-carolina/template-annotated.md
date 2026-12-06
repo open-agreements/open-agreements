@@ -249,7 +249,7 @@ A physician covenant carries a hurdle no recital removes. North Carolina courts 
 
 ### The § 22B-3 forum bar
 
-An out-of-state forum, venue, or arbitration clause dropped into an agreement entered into in North Carolina does not move the dispute out of state: Section 22B-3 makes any such provision void and unenforceable as against public policy, so the action can proceed in a North Carolina court. The bar reaches forum-selection and arbitration-venue terms but does not by itself void an out-of-state choice-of-law clause, so a governing-law selection and a forum selection are measured separately — and a governing-law and venue pairing that tracks where the employee actually lives and works leaves the covenant measured against the law it was drafted for.
+An out-of-state court forum or venue clause dropped into an agreement entered into in North Carolina does not move the dispute out of state: Section 22B-3 makes such a provision void and unenforceable as against public policy, unless an exception in the statute applies, such as a proceeding all parties consent to when the dispute arises. An arbitration clause drafted on the assumption that Section 22B-3 guarantees a North Carolina venue can leave the employee required to arbitrate elsewhere when the Federal Arbitration Act applies. The statute does not by itself void an out-of-state choice-of-law clause, so a governing-law selection and a forum selection are measured separately — and a governing-law and venue pairing that tracks where the employee actually lives and works leaves the covenant measured against the law it was drafted for.
 
 ### Fee-shifting in employment covenants
 
