@@ -2,11 +2,11 @@
 type: Case Excerpt
 title: Gaver v. Schneider's O.K. Tire Co.
 description: >-
-  Gaver v. Schneider's O.K. Tire Co., 289 Neb. 491 (2014). — quoted in 3
+  Gaver v. Schneider's O.K. Tire Co., 289 Neb. 491 (2014). — quoted in 4
   document(s).
 citation: 'Gaver v. Schneider''s O.K. Tire Co., 289 Neb. 491 (2014).'
 resource: 'https://www.courtlistener.com/opinion/2751413/gaver-v-schneiders-ok-tire-co/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/nebraska'
@@ -15,17 +15,20 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/nebraska
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/nebraska'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/nebraska'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Gaver v. Schneider's O.K. Tire Co.
 
 *Gaver v. Schneider's O.K. Tire Co., 289 Neb. 491 (2014).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -51,9 +54,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > We have determined above that the noncompete agreement in this case is unreasonable, and we do not reform it to make it enforceable.
 
-- supports: `drafting-checklist`, `severability-and-reformation`
-- source_cards: `ne-gaver-noreform-sev`, `q12-gaver-no-reform-check`
-- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- supports: `drafting-checklist`, `overbroad-covenants`, `severability-and-reformation`
+- source_cards: `gaver-no-reformation`, `ne-gaver-noreform-sev`, `q12-gaver-no-reform-check`
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md), [Employee Non-Solicitation Agreements in Nebraska](../non-solicitation/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2751413/gaver-v-schneiders-ok-tire-co/#:~:text=We%20have%20determined%20above%20that,it%20to%20make%20it%20enforceable.>
 
 [Directory index](index.md)

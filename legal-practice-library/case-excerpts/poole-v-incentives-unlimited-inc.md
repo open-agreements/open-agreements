@@ -3,26 +3,30 @@ type: Case Excerpt
 title: 'Poole v. Incentives Unlimited, Inc.'
 description: >-
   Poole v. Incentives Unlimited, Inc., 345 S.C. 378, 548 S.E.2d 207 (2001). —
-  quoted in 2 document(s).
+  quoted in 3 document(s).
 citation: 'Poole v. Incentives Unlimited, Inc., 345 S.C. 378, 548 S.E.2d 207 (2001).'
 resource: >-
   https://www.courtlistener.com/opinion/1328953/poole-v-incentives-unlimited-inc/
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/south-carolina'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/south-carolina
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Poole v. Incentives Unlimited, Inc.
 
 *Poole v. Incentives Unlimited, Inc., 345 S.C. 378, 548 S.E.2d 207 (2001).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,9 +43,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Therefore, we adopt the rule that when a covenant is entered into after the inception of employment, separate consideration, in addition to continued at-will employment, is necessary in order for the covenant to be enforceable.
 
-- supports: `continued-employment-consideration`, `entire-agreement-amendment-waiver-e-signatures`, `south-carolina-statutory-gates`, `timing-and-execution-acknowledgements`
-- source_cards: `poole-separate-consideration`, `sc-poole-entire`, `sc-poole-rule-gate`, `sc-poole-rule-timing`
-- cited_by: [South Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md)
+- supports: `continued-employment-consideration`, `entire-agreement-amendment-waiver-e-signatures`, `south-carolina-statutory-gates`, `timing-and-execution-acknowledgements`, `workers-and-agreements`
+- source_cards: `poole-later-consideration`, `poole-separate-consideration`, `sc-poole-entire`, `sc-poole-rule-gate`, `sc-poole-rule-timing`
+- cited_by: [South Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md), [Employee Non-Solicitation Agreements in South Carolina](../non-solicitation/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1328953/poole-v-incentives-unlimited-inc/#:~:text=Therefore%2C%20we%20adopt%20the%20rule,the%20covenant%20to%20be%20enforceable.>
 
 [Directory index](index.md)

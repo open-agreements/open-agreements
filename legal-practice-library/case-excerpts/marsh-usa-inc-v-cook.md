@@ -1,10 +1,10 @@
 ---
 type: Case Excerpt
 title: Marsh USA Inc. v. Cook
-description: 'Marsh USA Inc. v. Cook, 354 S.W.3d 764 (Tex. 2011). — quoted in 3 document(s).'
+description: 'Marsh USA Inc. v. Cook, 354 S.W.3d 764 (Tex. 2011). — quoted in 4 document(s).'
 citation: 'Marsh USA Inc. v. Cook, 354 S.W.3d 764 (Tex. 2011).'
 resource: 'https://www.courtlistener.com/opinion/2541088/marsh-usa-inc-v-cook/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/texas'
@@ -12,17 +12,20 @@ document_references:
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/texas'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/texas'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/texas'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Marsh USA Inc. v. Cook
 
 *Marsh USA Inc. v. Cook, 354 S.W.3d 764 (Tex. 2011).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -33,6 +36,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - supports: `non-solicitation-sale-of-business`
 - source_cards: `tx-ns-marsh`
 - cited_by: [Non-Competes in Texas](../non-compete/us/texas.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2541088/marsh-usa-inc-v-cook/#:~:text=Covenants%20that%20place%20limits%20on,are%20governed%20by%20the%20Act.>
+
+### marsh-usa-inc-v-cook-covenants-that-place-limits-on-former-5a46d17c {#marsh-usa-inc-v-cook-covenants-that-place-limits-on-former-5a46d17c}
+
+> Covenants that place limits on former employees’ professional mobility or restrict their solicitation of the former employers’ customers and employees are restraints on trade and are governed by the Act.
+
+- supports: `customer-non-solicitation`, `employee-non-recruitment`
+- source_cards: `tx-marsh-coverage`, `tx-marsh-personnel-coverage`
+- cited_by: [Employee Non-Solicitation Agreements in Texas](../non-solicitation/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2541088/marsh-usa-inc-v-cook/#:~:text=Covenants%20that%20place%20limits%20on,are%20governed%20by%20the%20Act.>
 
 ### marsh-usa-inc-v-cook-if-the-trial-court-determines-that-85c2ae17 {#marsh-usa-inc-v-cook-if-the-trial-court-determines-that-85c2ae17}

@@ -3,26 +3,30 @@ type: Case Excerpt
 title: Pruco Securities Corp. v. Montgomery
 description: >-
   Pruco Sec. Corp. v. Montgomery, 264 F. Supp. 2d 862, 869 (D.N.D. 2003). —
-  quoted in 2 document(s).
+  quoted in 3 document(s).
 citation: 'Pruco Sec. Corp. v. Montgomery, 264 F. Supp. 2d 862, 869 (D.N.D. 2003).'
 resource: >-
   https://www.courtlistener.com/opinion/2507357/pruco-securities-corp-v-montgomery/
-timestamp: '2026-06-11'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-dakota'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/north-dakota'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/north-dakota
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Pruco Securities Corp. v. Montgomery
 
 *Pruco Sec. Corp. v. Montgomery, 264 F. Supp. 2d 862, 869 (D.N.D. 2003).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,9 +43,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Simply stated, the record at this stage is devoid of any competent evidence that Montgomery improperly solicited Prudential agents to follow him to Minnesota Life.
 
-- supports: `definitions`, `employee-nonsolicits`, `remedies`, `restrictive-covenants-each-independently-includable`
-- source_cards: `nd-pruco-evidence-defs`, `nd-pruco-injunction-rem`, `nd-pruco-proof-cov`, `pruco-no-clear-solicitation`
-- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md)
+- supports: `definitions`, `employee-non-recruitment`, `employee-nonsolicits`, `remedies`, `restrictive-covenants-each-independently-includable`
+- source_cards: `nd-pruco-evidence-defs`, `nd-pruco-injunction-rem`, `nd-pruco-proof`, `nd-pruco-proof-cov`, `pruco-no-clear-solicitation`
+- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md), [Employee Non-Solicitation Agreements in North Dakota](../non-solicitation/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2507357/pruco-securities-corp-v-montgomery/#:~:text=Simply%20stated%2C%20the%20record%20at,follow%20him%20to%20Minnesota%20Life.>
 
 [Directory index](index.md)

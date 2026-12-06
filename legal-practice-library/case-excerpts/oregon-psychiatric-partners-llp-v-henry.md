@@ -2,48 +2,37 @@
 type: Case Excerpt
 title: 'Oregon Psychiatric Partners, LLP v. Henry'
 description: >-
-  Oregon Psychiatric Partners, LLP v. Henry, 293 Or. App. 471, 429 P.3d 399
-  (2018). — quoted in 2 document(s).
+  Oregon Psychiatric Partners, LLP v. Henry, 316 Or. App. 726, 735–36, 739–40
+  (2022). — quoted in 1 document(s).
 citation: >-
-  Oregon Psychiatric Partners, LLP v. Henry, 293 Or. App. 471, 429 P.3d 399
-  (2018).
+  Oregon Psychiatric Partners, LLP v. Henry, 316 Or. App. 726, 735–36, 739–40
+  (2022).
 resource: >-
-  https://www.courtlistener.com/opinion/6657507/or-psychiatric-partners-llp-v-henry/
-timestamp: '2026-11-28'
+  https://www.courtlistener.com/opinion/10134866/oregon-psychiatric-partners-llp-v-henry/
+timestamp: '2026-12-04'
 document_references:
-  - type: Reviewer Checklist
-    resource: 'https://openagreements.org/checklists/non-compete/us/oregon'
   - type: State Law Practice Guide
-    resource: 'https://openagreements.org/practice-guides/non-compete/us/oregon'
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/oregon'
 tags:
   - case-law
-  - non-compete
+  - non-solicitation
 ---
 
 # Oregon Psychiatric Partners, LLP v. Henry
 
-*Oregon Psychiatric Partners, LLP v. Henry, 293 Or. App. 471, 429 P.3d 399 (2018).*
+*Oregon Psychiatric Partners, LLP v. Henry, 316 Or. App. 726, 735–36, 739–40 (2022).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
-### oregon-psychiatric-partners-llp-v-henry-for-the-reasons-that-follow-we-2871d0e4 {#oregon-psychiatric-partners-llp-v-henry-for-the-reasons-that-follow-we-2871d0e4}
+### oregon-psychiatric-partners-llp-v-henry-the-trial-court-therefore-did-not-c533ed93 {#oregon-psychiatric-partners-llp-v-henry-the-trial-court-therefore-did-not-c533ed93}
 
-> For the reasons that follow, we agree with plaintiff's alternative argument that the agreement is at least in part enforceable under ORS 653.295(4)(b), and we leave to further proceedings in the trial court the resolution of any factual issues that may remain.
+> The trial court therefore did not err in placing the burden of proof on the “customer” issue on plaintiff, rather than defendant.
 
-- supports: `nonsolicitation`, `restrictive-covenants-each-independently-includable`
-- source_cards: `or-henry-partial-covenants`, `q9-henry-partial`
-- cited_by: [Oregon Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oregon.md), [Non-Competes in Oregon](../non-compete/us/oregon.md)
-- link_to_source: <https://www.courtlistener.com/opinion/6657507/or-psychiatric-partners-llp-v-henry/#:~:text=For%20the%20reasons%20that%20follow%2C,factual%20issues%20that%20may%20remain.>
-
-### oregon-psychiatric-partners-llp-v-henry-those-definitions-support-defendant-s-483508b7 {#oregon-psychiatric-partners-llp-v-henry-those-definitions-support-defendant-s-483508b7}
-
-> Those definitions support defendant's contention that the phrase “customers of the employer” refers to those people with an active or ongoing relationship with the employer and does not include former or merely incidental patrons.
-
-- supports: `definitions`, `nonsolicitation`, `restrictive-covenants-each-independently-includable`
-- source_cards: `or-henry-customers-covenants`, `or-henry-customers-defs`, `q9-henry-customers`
-- cited_by: [Oregon Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oregon.md), [Non-Competes in Oregon](../non-compete/us/oregon.md)
-- link_to_source: <https://www.courtlistener.com/opinion/6657507/or-psychiatric-partners-llp-v-henry/#:~:text=Those%20definitions%20support%20defendant's%20contention,former%20or%20merely%20incidental%20patrons.>
+- supports: `overbreadth`
+- source_cards: `henry-employer-customer-proof`
+- cited_by: [Employee Non-Solicitation Agreements in Oregon](../non-solicitation/us/oregon.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10134866/oregon-psychiatric-partners-llp-v-henry/#:~:text=The%20trial%20court%20therefore%20did,on%20plaintiff%2C%20rather%20than%20defendant.>
 
 [Directory index](index.md)

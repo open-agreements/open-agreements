@@ -3,13 +3,15 @@ type: Case Excerpt
 title: Doan Family Corp. v. Arnberger
 description: >-
   Doan Family Corp. v. Arnberger, 522 P.3d 364 (Kan. Ct. App. 2022). — quoted in
-  2 document(s).
+  3 document(s).
 citation: 'Doan Family Corp. v. Arnberger, 522 P.3d 364 (Kan. Ct. App. 2022).'
 resource: 'https://www.courtlistener.com/opinion/9367497/doan-family-corp-v-arnberger/'
 timestamp: '2026-11-28'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/kansas'
+  - type: Law Topic
+    resource: 'https://openagreements.org/practice-guides/non-compete/us'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/kansas'
 tags:
@@ -21,7 +23,7 @@ tags:
 
 *Doan Family Corp. v. Arnberger, 522 P.3d 364 (Kan. Ct. App. 2022).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -47,9 +49,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > The district court did not err, however, when it declined to enforce the noncompete clause's tolling provision.
 
-- supports: `extended-for-breach`, `tolling-during-breach`
+- supports: `extended-for-breach`, `tolling-during-breach`, `tolling-reformation-consideration`
 - source_cards: `doan-tolling-declined`, `doan-tolling-declined-ks`
-- cited_by: [Kansas Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/kansas.md), [Non-Competes in Kansas](../non-compete/us/kansas.md)
+- cited_by: [Kansas Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/kansas.md), [Restrictive Covenants: How Non-Competes, Non-Solicits, and Confidentiality Clauses Work Across the United States](../non-compete/us.md), [Non-Competes in Kansas](../non-compete/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9367497/doan-family-corp-v-arnberger/#:~:text=The%20district%20court%20did%20not,the%20noncompete%20clause's%20tolling%20provision.>
 
 ### doan-family-corp-v-arnberger-while-a-two-year-period-is-a-94262caa {#doan-family-corp-v-arnberger-while-a-two-year-period-is-a-94262caa}

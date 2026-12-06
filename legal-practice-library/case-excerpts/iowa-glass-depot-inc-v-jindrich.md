@@ -2,11 +2,11 @@
 type: Case Excerpt
 title: 'Iowa Glass Depot, Inc. v. Jindrich'
 description: >-
-  Iowa Glass Depot, Inc. v. Jindrich, 338 N.W.2d 376 (Iowa 1983). — quoted in 4
+  Iowa Glass Depot, Inc. v. Jindrich, 338 N.W.2d 376 (Iowa 1983). — quoted in 5
   document(s).
 citation: 'Iowa Glass Depot, Inc. v. Jindrich, 338 N.W.2d 376 (Iowa 1983).'
 resource: 'https://www.courtlistener.com/opinion/2223795/iowa-glass-depot-inc-v-jindrich/'
-timestamp: '2026-11-19'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/iowa'
@@ -15,11 +15,14 @@ document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/iowa'
   - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/iowa'
+  - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/iowa'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
   - stay-or-pay
 ---
 
@@ -27,7 +30,7 @@ tags:
 
 *Iowa Glass Depot, Inc. v. Jindrich, 338 N.W.2d 376 (Iowa 1983).*
 
-Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -53,9 +56,9 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > The general rule in Iowa is that we will enforce a noncompetitive provision in an employment contract if the covenant is reasonably necessary for the protection of the employer's business and is not unreasonably restrictive of the employee's rights nor prejudicial to the public interest.
 
-- supports: `holdover-clause-limit`
-- source_cards: `iowa-glass-general-rule`
-- cited_by: [Employee Invention Assignment in Iowa](../invention-assignment/us/iowa.md)
+- supports: `customer-non-solicitation`, `employee-non-recruitment`, `holdover-clause-limit`
+- source_cards: `iowa-glass-general-rule`, `jindrich-reasonableness-test`, `jindrich-recruiting-analogy`
+- cited_by: [Employee Invention Assignment in Iowa](../invention-assignment/us/iowa.md), [Employee Non-Solicitation Agreements in Iowa](../non-solicitation/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2223795/iowa-glass-depot-inc-v-jindrich/#:~:text=The%20general%20rule%20in%20Iowa,prejudicial%20to%20the%20public%20interest.>
 
 ### iowa-glass-depot-inc-v-jindrich-thus-while-his-continued-employment-b4e5a784 {#iowa-glass-depot-inc-v-jindrich-thus-while-his-continued-employment-b4e5a784}
@@ -66,5 +69,14 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `ia-glass-consideration`, `q8-iowa-glass-consideration`
 - cited_by: [Iowa Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/iowa.md), [Non-Competes in Iowa](../non-compete/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2223795/iowa-glass-depot-inc-v-jindrich/#:~:text=Thus%2C%20while%20his%20continued%20employment,enforcement%20of%20the%20restrictive%20covenant.>
+
+### iowa-glass-depot-inc-v-jindrich-we-believe-from-the-testimony-of-7d07e9bd {#iowa-glass-depot-inc-v-jindrich-we-believe-from-the-testimony-of-7d07e9bd}
+
+> We believe from the testimony of the witnesses that Glass's business in Iowa City did not lend itself to the type of close personal relationship with the customers that a normal route salesman ordinarily would develop.
+
+- supports: `customer-non-solicitation`
+- source_cards: `jindrich-route-relationships`
+- cited_by: [Employee Non-Solicitation Agreements in Iowa](../non-solicitation/us/iowa.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2223795/iowa-glass-depot-inc-v-jindrich/#:~:text=We%20believe%20from%20the%20testimony,route%20salesman%20ordinarily%20would%20develop.>
 
 [Directory index](index.md)

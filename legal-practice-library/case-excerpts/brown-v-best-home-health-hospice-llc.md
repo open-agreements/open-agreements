@@ -3,26 +3,29 @@ type: Case Excerpt
 title: 'Brown v. Best Home Health & Hospice, LLC'
 description: >-
   Brown v. Best Home Health & Hospice, LLC, 2021 WY 83, 491 P.3d 1021. — quoted
-  in 2 document(s).
+  in 3 document(s).
 citation: 'Brown v. Best Home Health & Hospice, LLC, 2021 WY 83, 491 P.3d 1021.'
 resource: >-
   https://www.courtlistener.com/opinion/9998787/jennifer-brown-fka-jennifer-stringer-nora-youngren-and-carol-wolfe-v/
-timestamp: '2026-06-11'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/wyoming'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/wyoming'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/wyoming'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Brown v. Best Home Health & Hospice, LLC
 
 *Brown v. Best Home Health & Hospice, LLC, 2021 WY 83, 491 P.3d 1021.*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -30,9 +33,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Continued employment is not sufficient consideration to support a non-compete agreement.
 
-- supports: `recent-developments`, `template-updates`
-- source_cards: `brown-baseline`, `brown-consideration-backdrop`
-- cited_by: [Non-Competes in Wyoming](../non-compete/us/wyoming.md)
+- supports: `covered-workers-and-agreements`, `recent-developments`, `template-updates`
+- source_cards: `brown-baseline`, `brown-consideration-backdrop`, `wy-brown-consideration`
+- cited_by: [Non-Competes in Wyoming](../non-compete/us/wyoming.md), [Employee Non-Solicitation Agreements in Wyoming](../non-solicitation/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9998787/jennifer-brown-fka-jennifer-stringer-nora-youngren-and-carol-wolfe-v/#:~:text=Continued%20employment%20is%20not%20sufficient,to%20support%20a%20non%2Dcompete%20agreement.>
 
 ### brown-v-best-home-health-hospice-llc-contracts-which-hinder-them-from-doing-bf5600b7 {#brown-v-best-home-health-hospice-llc-contracts-which-hinder-them-from-doing-bf5600b7}

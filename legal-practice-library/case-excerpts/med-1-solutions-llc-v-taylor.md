@@ -3,28 +3,40 @@ type: Case Excerpt
 title: 'Med-1 Solutions, LLC v. Taylor'
 description: >-
   Med-1 Solutions, LLC v. Taylor, No. 24A-PL-450 (Ind. Ct. App. Nov. 25, 2024).
-  — quoted in 2 document(s).
+  — quoted in 3 document(s).
 citation: 'Med-1 Solutions, LLC v. Taylor, No. 24A-PL-450 (Ind. Ct. App. Nov. 25, 2024).'
 resource: >-
   https://www.courtlistener.com/opinion/10283022/med-1-solutions-llc-v-jennifer-taylor/
-timestamp: '2026-06-12'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/indiana'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/indiana'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/indiana'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Med-1 Solutions, LLC v. Taylor
 
 *Med-1 Solutions, LLC v. Taylor, No. 24A-PL-450 (Ind. Ct. App. Nov. 25, 2024).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
+
+### med-1-solutions-llc-v-taylor-because-the-parties-exchanged-valid-14e3d61b {#med-1-solutions-llc-v-taylor-because-the-parties-exchanged-valid-14e3d61b}
+
+> Because the parties exchanged valid consideration in the 2014 Agreement, and this consideration is independent of the consideration for the 2010 Agreement, the trial court erred in concluding that the 2014 Agreement is not supported by sufficient consideration.
+
+- supports: `workers-and-agreements`
+- source_cards: `med-one-consideration`
+- cited_by: [Employee Non-Solicitation Agreements in Indiana](../non-solicitation/us/indiana.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10283022/med-1-solutions-llc-v-jennifer-taylor/#:~:text=Because%20the%20parties%20exchanged%20valid,not%20supported%20by%20sufficient%20consideration.>
 
 ### med-1-solutions-llc-v-taylor-we-find-that-the-scope-of-11b35803 {#med-1-solutions-llc-v-taylor-we-find-that-the-scope-of-11b35803}
 

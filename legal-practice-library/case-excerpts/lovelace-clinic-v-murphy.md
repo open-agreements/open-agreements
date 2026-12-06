@@ -2,11 +2,11 @@
 type: Case Excerpt
 title: Lovelace Clinic v. Murphy
 description: >-
-  Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966). — quoted in 3
+  Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966). — quoted in 4
   document(s).
 citation: 'Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966).'
 resource: 'https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/'
-timestamp: '2026-07-01'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-mexico'
@@ -15,17 +15,20 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/new-mexico
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/new-mexico'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/new-mexico'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Lovelace Clinic v. Murphy
 
 *Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -64,5 +67,14 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `lovelace-public-interest`, `lovelace-public-interest-balance`, `q8-lovelace-public-policy`
 - cited_by: [New Mexico Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-mexico.md), [Non-Competes in New Mexico](../non-compete/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/#:~:text=The%20public%20has%20an%20interest,enforcing%20contractual%20rights%20and%20obligations.>
+
+### lovelace-clinic-v-murphy-we-recognize-that-equity-may-refuse-21365fa3 {#lovelace-clinic-v-murphy-we-recognize-that-equity-may-refuse-21365fa3}
+
+> We recognize that equity may refuse to enforce such contracts if great hardships will thus be imposed on the cov-enantor and relatively small benefits would thereby accrue to the covenantee.
+
+- supports: `customer-non-solicitation`
+- source_cards: `nm-lovelace-hardship`
+- cited_by: [Employee Non-Solicitation Agreements in New Mexico](../non-solicitation/us/new-mexico.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/#:~:text=We%20recognize%20that%20equity%20may,thereby%20accrue%20to%20the%20covenantee.>
 
 [Directory index](index.md)

@@ -4,14 +4,14 @@ title: 'Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LL
 description: >-
   Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC, 368
   N.C. 693 (2016) (quoting Whittaker Gen. Med. Corp. v. Daniel, 324 N.C. 523
-  (1989)). — quoted in 3 document(s).
+  (1989)). — quoted in 4 document(s).
 citation: >-
   Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC, 368
   N.C. 693 (2016) (quoting Whittaker Gen. Med. Corp. v. Daniel, 324 N.C. 523
   (1989)).
 resource: >-
   https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'
@@ -20,17 +20,21 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/north-carolina
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/north-carolina'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/north-carolina
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC
 
 *Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC, 368 N.C. 693 (2016) (quoting Whittaker Gen. Med. Corp. v. Daniel, 324 N.C. 523 (1989)).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,8 +43,8 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 > However, parties cannot contract to give a court power that it does not have.
 
 - supports: `court-narrowing`, `severability-and-reformation`
-- source_cards: `nc-beverage-contract`, `q5-beverage-contract`
-- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- source_cards: `nc-beverage-contract`, `nc-beverage-no-reformation`, `q5-beverage-contract`
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md), [Employee Non-Solicitation in North Carolina](../non-solicitation/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=However%2C%20parties%20cannot%20contract%20to,that%20it%20does%20not%20have.>
 
 ### beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-north-carolina-has-adopted-the-strict-2b9f9233 {#beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-north-carolina-has-adopted-the-strict-2b9f9233}

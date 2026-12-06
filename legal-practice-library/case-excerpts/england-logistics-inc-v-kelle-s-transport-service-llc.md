@@ -3,26 +3,29 @@ type: Case Excerpt
 title: 'England Logistics, Inc. v. Kelle''s Transport Service, LLC'
 description: >-
   England Logistics, Inc. v. Kelle's Transp. Serv., LLC, 2024 UT App 137. —
-  quoted in 2 document(s).
+  quoted in 3 document(s).
 citation: 'England Logistics, Inc. v. Kelle''s Transp. Serv., LLC, 2024 UT App 137.'
 resource: >-
   https://www.courtlistener.com/opinion/10141125/england-logistics-v-kelles-transport-service/
-timestamp: '2026-11-28'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/utah'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/utah'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/utah'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # England Logistics, Inc. v. Kelle's Transport Service, LLC
 
 *England Logistics, Inc. v. Kelle's Transp. Serv., LLC, 2024 UT App 137.*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -52,6 +55,15 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `consid-england`, `ut-consideration-timing`
 - cited_by: [Utah Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/utah.md), [Non-Competes in Utah](../non-compete/us/utah.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10141125/england-logistics-v-kelles-transport-service/#:~:text=Regardless%20of%20what%20other%20jurisdictions,consideration%20for%20a%20noncompete%20agreement.>
+
+### england-logistics-inc-v-kelle-s-transport-service-llc-since-an-offer-of-new-employment-7a242437 {#england-logistics-inc-v-kelle-s-transport-service-llc-since-an-offer-of-new-employment-7a242437}
+
+> Since an offer of new employment can constitute valid consideration for signing a noncompete agreement, it stands to reason that an offer of continued employment for an otherwise terminable employee can constitute consideration too.
+
+- supports: `coverage-and-formation`
+- source_cards: `ut-england-consideration`
+- cited_by: [Employee Non-Solicitation Agreements in Utah](../non-solicitation/us/utah.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10141125/england-logistics-v-kelles-transport-service/#:~:text=Since%20an%20offer%20of%20new,employee%20can%20constitute%20consideration%20too.>
 
 ### england-logistics-inc-v-kelle-s-transport-service-llc-the-reasonableness-of-the-restraints-in-9175f375 {#england-logistics-inc-v-kelle-s-transport-service-llc-the-reasonableness-of-the-restraints-in-9175f375}
 

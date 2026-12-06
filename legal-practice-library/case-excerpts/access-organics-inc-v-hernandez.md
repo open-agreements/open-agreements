@@ -3,10 +3,10 @@ type: Case Excerpt
 title: 'Access Organics, Inc. v. Hernandez'
 description: >-
   Access Organics, Inc. v. Hernandez, 2008 MT 4, 341 Mont. 73, 175 P.3d 899. —
-  quoted in 3 document(s).
+  quoted in 4 document(s).
 citation: 'Access Organics, Inc. v. Hernandez, 2008 MT 4, 341 Mont. 73, 175 P.3d 899.'
 resource: 'https://www.courtlistener.com/opinion/888657/access-organics-inc-v-hernandez/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/montana'
@@ -14,17 +14,20 @@ document_references:
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/montana'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/montana'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/montana'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Access Organics, Inc. v. Hernandez
 
 *Access Organics, Inc. v. Hernandez, 2008 MT 4, 341 Mont. 73, 175 P.3d 899.*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -36,6 +39,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `access-organics-three-part-test`
 - cited_by: [Employee Invention Assignment in Montana](../invention-assignment/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/888657/access-organics-inc-v-hernandez/#:~:text=(1)%20%5BI%5Dt%20must%20be%20partial,the%20interests%20of%20the%20public.>
+
+### access-organics-inc-v-hernandez-for-example-where-an-at-will-employee-64a6b244 {#access-organics-inc-v-hernandez-for-example-where-an-at-will-employee-64a6b244}
+
+> For example, where an at-will employee is specifically guaranteed a definite period of continued employment, the employee receives consideration in the form of contracted-for job security.
+
+- supports: `covered-workers-agreements`
+- source_cards: `mt-access-consideration`
+- cited_by: [Employee Non-Solicitation in Montana](../non-solicitation/us/montana.md)
+- link_to_source: <https://www.courtlistener.com/opinion/888657/access-organics-inc-v-hernandez/#:~:text=For%20example%2C%20where%20an%20at%2Dwill,form%20of%20contracted%2Dfor%20job%20security.>
 
 ### access-organics-inc-v-hernandez-in-such-circumstances-the-simple-fact-cabf9f82 {#access-organics-inc-v-hernandez-in-such-circumstances-the-simple-fact-cabf9f82}
 

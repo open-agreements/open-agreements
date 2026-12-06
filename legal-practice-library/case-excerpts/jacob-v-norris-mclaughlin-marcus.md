@@ -2,27 +2,30 @@
 type: Case Excerpt
 title: 'Jacob v. Norris, McLaughlin & Marcus'
 description: >-
-  Jacob v. Norris, McLaughlin & Marcus, 128 N.J. 10 (1992). — quoted in 2
+  Jacob v. Norris, McLaughlin & Marcus, 128 N.J. 10 (1992). — quoted in 3
   document(s).
 citation: 'Jacob v. Norris, McLaughlin & Marcus, 128 N.J. 10 (1992).'
 resource: >-
   https://www.courtlistener.com/opinion/1984610/jacob-v-norris-mclaughlin-marcus/
-timestamp: '2026-06-12'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-jersey'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/new-jersey'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/new-jersey'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Jacob v. Norris, McLaughlin & Marcus
 
 *Jacob v. Norris, McLaughlin & Marcus, 128 N.J. 10 (1992).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,9 +42,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > We conclude that the Agreement's competitive departure provision restricts the practice of law in contravention of RPC 5.6 and is therefore unenforceable as against public policy.
 
-- supports: `professional-carveouts`
-- source_cards: `jacob-public-policy`
-- cited_by: [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
+- supports: `employee-non-recruitment`, `professional-carveouts`
+- source_cards: `jacob-lawyer-staff-recruiting`, `jacob-public-policy`
+- cited_by: [Non-Competes in New Jersey](../non-compete/us/new-jersey.md), [Employee Non-Solicitation Agreements in New Jersey](../non-solicitation/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1984610/jacob-v-norris-mclaughlin-marcus/#:~:text=We%20conclude%20that%20the%20Agreement's,unenforceable%20as%20against%20public%20policy.>
 
 [Directory index](index.md)

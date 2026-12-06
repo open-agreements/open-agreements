@@ -3,11 +3,11 @@ type: Case Excerpt
 title: Reddy v. Community Health Foundation of Man
 description: >-
   Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982). —
-  quoted in 4 document(s).
+  quoted in 5 document(s).
 citation: 'Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982).'
 resource: >-
   https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/
-timestamp: '2026-11-29'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/west-virginia'
@@ -17,11 +17,15 @@ document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/west-virginia'
   - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/west-virginia
+  - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/west-virginia'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
   - stay-or-pay
 ---
 
@@ -29,7 +33,7 @@ tags:
 
 *Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982).*
 
-Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -55,9 +59,9 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > If the covenant is unreasonable on its face, then it is utterly void and unenforceable.
 
-- supports: `court-narrowing`, `extended-for-breach`, `notice-to-future-employers-and-other-third-parties`, `restrictive-covenants-each-independently-includable`, `severability-and-reformation`, `tolling-during-breach`
-- source_cards: `reddy-facially-unreasonable-void`, `reddy-tolling-facially-unreasonable`, `wv-reddy-void-cov`, `wv-reddy-void-notice`, `wv-reddy-void-sev`, `wv-reddy-void-toll`
-- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
+- supports: `court-narrowing`, `extended-for-breach`, `notice-to-future-employers-and-other-third-parties`, `reformation`, `restrictive-covenants-each-independently-includable`, `severability-and-reformation`, `tolling-during-breach`
+- source_cards: `reddy-facial-invalidity`, `reddy-facially-unreasonable-void`, `reddy-tolling-facially-unreasonable`, `wv-reddy-void-cov`, `wv-reddy-void-notice`, `wv-reddy-void-sev`, `wv-reddy-void-toll`
+- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md), [Employee Non-Solicitation Agreements in West Virginia](../non-solicitation/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=If%20the%20covenant%20is%20unreasonable,is%20utterly%20void%20and%20unenforceable.>
 
 ### reddy-v-community-health-foundation-of-man-if-the-reviewing-court-is-satisfied-a498da6f {#reddy-v-community-health-foundation-of-man-if-the-reviewing-court-is-satisfied-a498da6f}
@@ -77,6 +81,15 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `wv-sop-re-amortize-training-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in West Virginia](../stay-or-pay/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=On%20the%20other%20hand%2C%20the,cost%20in%20the%20employee%E2%80%99s%20training.>
+
+### reddy-v-community-health-foundation-of-man-pursuant-to-that-analysis-the-court-c9a9a532 {#reddy-v-community-health-foundation-of-man-pursuant-to-that-analysis-the-court-c9a9a532}
+
+> Pursuant to that analysis, the court may narrow the covenant so that it conforms to the actual requirements of the parties.
+
+- supports: `reformation`
+- source_cards: `reddy-limited-enforcement`
+- cited_by: [Employee Non-Solicitation Agreements in West Virginia](../non-solicitation/us/west-virginia.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=Pursuant%20to%20that%20analysis%2C%20the,actual%20requirements%20of%20the%20parties.>
 
 ### reddy-v-community-health-foundation-of-man-the-covenant-in-question-must-be-6126a110 {#reddy-v-community-health-foundation-of-man-the-covenant-in-question-must-be-6126a110}
 

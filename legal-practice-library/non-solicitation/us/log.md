@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: Enable publication for the reviewed state guides (15018a0)
+* **Update**: Publish employee non-solicitation guides for the remaining states (559c84f)
+* **Update**: Ground named cases in their captured decisions (844e4ad)
+
 ## 2026-12-04
 * **Update**: Use contiguous passages in restrictive covenant source cards (00ee1b3)
 * **Update**: Align non-solicitation quote excerpts with official source text (2b73cf3)

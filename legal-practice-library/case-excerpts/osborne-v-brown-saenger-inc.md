@@ -2,11 +2,11 @@
 type: Case Excerpt
 title: 'Osborne v. Brown & Saenger, Inc.'
 description: >-
-  Osborne v. Brown & Saenger, Inc., 2017 ND 288, 904 N.W.2d 34. — quoted in 3
+  Osborne v. Brown & Saenger, Inc., 2017 ND 288, 904 N.W.2d 34. — quoted in 4
   document(s).
 citation: 'Osborne v. Brown & Saenger, Inc., 2017 ND 288, 904 N.W.2d 34.'
 resource: 'https://www.courtlistener.com/opinion/4449595/osborne-v-brown-saenger-inc/'
-timestamp: '2026-07-02'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/north-dakota'
@@ -15,17 +15,21 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/north-dakota
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/north-dakota'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/north-dakota
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Osborne v. Brown & Saenger, Inc.
 
 *Osborne v. Brown & Saenger, Inc., 2017 ND 288, 904 N.W.2d 34.*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -33,9 +37,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > Simply put, one may not contract for application of another state’s law or forum if the natural result is to allow enforcement of a non-compete agreement in violation of North Dakota’s longstanding and strong public policy against non-compete agreements.
 
-- supports: `choice-of-law-forum`, `governing-law-venue-dispute-process`, `parties-and-cover-term-identification`
-- source_cards: `nd-osborne-cover`, `nd-osborne-gl`, `osborne-choice-forum-unenforceable`
-- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md)
+- supports: `choice-of-law`, `choice-of-law-forum`, `governing-law-venue-dispute-process`, `parties-and-cover-term-identification`
+- source_cards: `nd-osborne-cover`, `nd-osborne-forum`, `nd-osborne-gl`, `osborne-choice-forum-unenforceable`
+- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md), [Employee Non-Solicitation Agreements in North Dakota](../non-solicitation/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4449595/osborne-v-brown-saenger-inc/#:~:text=Simply%20put%2C%20one%20may%20not,public%20policy%20against%20non%2Dcompete%20agreements.>
 
 ### osborne-v-brown-saenger-inc-the-forum-selection-clause-in-the-a21ab7f7 {#osborne-v-brown-saenger-inc-the-forum-selection-clause-in-the-a21ab7f7}

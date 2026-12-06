@@ -3,7 +3,7 @@ type: Case Excerpt
 title: 'Anaplan Parent, LP v. Brennan'
 description: >-
   Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17,
-  2026). — quoted in 2 document(s).
+  2026). — quoted in 3 document(s).
 citation: >-
   Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17,
   2026).
@@ -14,16 +14,20 @@ document_references:
     resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/massachusetts'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/massachusetts
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Anaplan Parent, LP v. Brennan
 
 *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -88,6 +92,15 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - supports: `massachusetts-statutory-gates`, `parent-company-enforcement`
 - source_cards: `anaplan-subsidiary-is-employer`
 - cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
+- link_to_source: <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+### anaplan-parent-lp-v-brennan-in-addition-to-the-covenant-not-9a9f609a {#anaplan-parent-lp-v-brennan-in-addition-to-the-covenant-not-9a9f609a}
+
+> In addition to the covenant not to compete at issue in this appeal, the equity incentive agreement between the parent and Brennan also contained a nonsolicitation provision, prohibiting Brennan from soliciting any of the parent or the subsidiary's other participants, associates, consultants, agents, or representatives.
+
+- supports: `workers-and-agreements`
+- source_cards: `anaplan-separate-nonsolicit`
+- cited_by: [Employee Non-Solicitation Agreements in Massachusetts](../non-solicitation/us/massachusetts.md)
 - link_to_source: <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 ### anaplan-parent-lp-v-brennan-the-agreement-was-signed-by-the-ac26269a {#anaplan-parent-lp-v-brennan-the-agreement-was-signed-by-the-ac26269a}

@@ -4,14 +4,14 @@ title: Home Paramount Pest Control Cos. v. Shaffer
 description: >-
   Home Paramount Pest Control Cos. v. Shaffer, 282 Va. 412, 718 S.E.2d 762
   (2011) (quoting Omniplex World Servs. Corp. v. US Investigations Servs., Inc.,
-  270 Va. 246, 618 S.E.2d 340 (2005)). — quoted in 3 document(s).
+  270 Va. 246, 618 S.E.2d 340 (2005)). — quoted in 4 document(s).
 citation: >-
   Home Paramount Pest Control Cos. v. Shaffer, 282 Va. 412, 718 S.E.2d 762
   (2011) (quoting Omniplex World Servs. Corp. v. US Investigations Servs., Inc.,
   270 Va. 246, 618 S.E.2d 340 (2005)).
 resource: >-
   https://www.courtlistener.com/opinion/1057978/home-paramount-pest-control-v-shaffer/
-timestamp: '2026-07-03'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/virginia'
@@ -20,19 +20,31 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/virginia
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/virginia'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/virginia'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Home Paramount Pest Control Cos. v. Shaffer
 
 *Home Paramount Pest Control Cos. v. Shaffer, 282 Va. 412, 718 S.E.2d 762 (2011) (quoting Omniplex World Servs. Corp. v. US Investigations Servs., Inc., 270 Va. 246, 618 S.E.2d 340 (2005)).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
+
+### home-paramount-pest-control-cos-v-shaffer-although-we-weigh-the-function-element-8202d8a9 {#home-paramount-pest-control-cos-v-shaffer-although-we-weigh-the-function-element-8202d8a9}
+
+> Although we weigh the function element of a provision that restricts competition together with its geographic scope and duration elements, 2 the clear overbreadth of the function here cannot be saved by narrow tailoring of geographic scope and duration.
+
+- supports: `court-narrowing`
+- source_cards: `home-paramount-function`
+- cited_by: [Employee Non-Solicitation Agreements in Virginia](../non-solicitation/us/virginia.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1057978/home-paramount-pest-control-v-shaffer/#:~:text=Although%20we%20weigh%20the%20function,of%20geographic%20scope%20and%20duration.>
 
 ### home-paramount-pest-control-cos-v-shaffer-because-home-paramount-did-not-confine-73ce5111 {#home-paramount-pest-control-cos-v-shaffer-because-home-paramount-did-not-confine-73ce5111}
 

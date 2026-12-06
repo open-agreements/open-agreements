@@ -2,26 +2,29 @@
 type: Case Excerpt
 title: 'Labriola v. Pollard Group, Inc.'
 description: >-
-  Labriola v. Pollard Group, Inc., 152 Wn.2d 828 (2004). — quoted in 2
+  Labriola v. Pollard Group, Inc., 152 Wn.2d 828 (2004). — quoted in 3
   document(s).
 citation: 'Labriola v. Pollard Group, Inc., 152 Wn.2d 828 (2004).'
 resource: 'https://www.courtlistener.com/opinion/4908367/labriola-v-pollard-group-inc/'
-timestamp: '2026-09-30'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/washington'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/washington'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/washington'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Labriola v. Pollard Group, Inc.
 
 *Labriola v. Pollard Group, Inc., 152 Wn.2d 828 (2004).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -29,9 +32,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > A noncompete agreement entered into after employment has commenced is validly formed only when there is independent consideration at the time the agreement is reached.
 
-- supports: `disclosure-and-consideration`, `timing-and-execution-acknowledgements`
-- source_cards: `labriola-independent-consideration`, `wa-labriola-1`
-- cited_by: [Washington Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/washington.md), [Non-Competes in Washington](../non-compete/us/washington.md)
+- supports: `covered-workers`, `disclosure-and-consideration`, `timing-and-execution-acknowledgements`
+- source_cards: `labriola-independent-consideration`, `labriola-new-consideration`, `wa-labriola-1`
+- cited_by: [Washington Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/washington.md), [Non-Competes in Washington](../non-compete/us/washington.md), [Employee Non-Solicitation in Washington](../non-solicitation/us/washington.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4908367/labriola-v-pollard-group-inc/#:~:text=A%20noncompete%20agreement%20entered%20into,time%20the%20agreement%20is%20reached.>
 
 ### labriola-v-pollard-group-inc-we-hold-that-continued-employment-in-662f8c92 {#labriola-v-pollard-group-inc-we-hold-that-continued-employment-in-662f8c92}

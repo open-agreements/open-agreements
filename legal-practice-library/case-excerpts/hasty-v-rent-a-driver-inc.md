@@ -2,7 +2,7 @@
 type: Case Excerpt
 title: 'Hasty v. Rent-A-Driver, Inc.'
 description: >-
-  Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471 (Tenn. 1984). — quoted in 3
+  Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471 (Tenn. 1984). — quoted in 4
   document(s).
 citation: 'Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471 (Tenn. 1984).'
 resource: 'https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/'
@@ -13,6 +13,8 @@ document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/invention-assignment/us/tennessee
+  - type: Law Topic
+    resource: 'https://openagreements.org/practice-guides/non-compete/us'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/tennessee'
 tags:
@@ -25,7 +27,7 @@ tags:
 
 *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471 (Tenn. 1984).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -33,9 +35,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > An employer, however, cannot by contract restrain ordinary competition.
 
-- supports: `definitions`, `holdover-clause-limit`, `reasonableness-test`
+- supports: `definitions`, `holdover-clause-limit`, `protected-interests`, `reasonableness-test`
 - source_cards: `hasty-no-ordinary-competition`, `hasty-ordinary-competition`
-- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Restrictive Covenants: How Non-Competes, Non-Solicits, and Confidentiality Clauses Work Across the United States](../non-compete/us.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=An%20employer%2C%20however%2C%20cannot%20by%20contract%20restrain%20ordinary%20competition.>
 
 ### hasty-v-rent-a-driver-inc-in-order-for-an-employer-to-17b29ca2 {#hasty-v-rent-a-driver-inc-in-order-for-an-employer-to-17b29ca2}

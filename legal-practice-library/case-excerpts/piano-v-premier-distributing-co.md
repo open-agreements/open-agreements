@@ -2,26 +2,29 @@
 type: Case Excerpt
 title: Piano v. Premier Distributing Co.
 description: >-
-  Piano v. Premier Distrib. Co., 2005-NMCA-018, 107 P.3d 11. — quoted in 2
+  Piano v. Premier Distrib. Co., 2005-NMCA-018, 107 P.3d 11. — quoted in 3
   document(s).
 citation: 'Piano v. Premier Distrib. Co., 2005-NMCA-018, 107 P.3d 11.'
 resource: 'https://www.courtlistener.com/opinion/2509475/piano-v-premier-distributing-co/'
-timestamp: '2026-06-12'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-mexico'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/new-mexico'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/new-mexico'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Piano v. Premier Distributing Co.
 
 *Piano v. Premier Distrib. Co., 2005-NMCA-018, 107 P.3d 11.*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -47,9 +50,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Continued at-will employment is an illusory promise that cannot be consideration.
 
-- supports: `consideration`, `timing-and-execution-acknowledgements`
-- source_cards: `piano-continued-employment-illusory`, `piano-illusory`
-- cited_by: [New Mexico Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-mexico.md), [Non-Competes in New Mexico](../non-compete/us/new-mexico.md)
+- supports: `consideration`, `covered-workers-and-agreements`, `timing-and-execution-acknowledgements`
+- source_cards: `nm-piano-consideration`, `piano-continued-employment-illusory`, `piano-illusory`
+- cited_by: [New Mexico Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-mexico.md), [Non-Competes in New Mexico](../non-compete/us/new-mexico.md), [Employee Non-Solicitation Agreements in New Mexico](../non-solicitation/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2509475/piano-v-premier-distributing-co/#:~:text=Continued%20at%2Dwill%20employment%20is%20an,promise%20that%20cannot%20be%20consideration.>
 
 ### piano-v-premier-distributing-co-the-implied-promise-of-continued-at-will-da5719fd {#piano-v-premier-distributing-co-the-implied-promise-of-continued-at-will-da5719fd}

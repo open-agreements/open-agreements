@@ -2,27 +2,30 @@
 type: Case Excerpt
 title: 'Technicolor, Inc. v. Traeger'
 description: >-
-  Technicolor, Inc. v. Traeger, 57 Haw. 113, 551 P.2d 163 (1976). — quoted in 2
+  Technicolor, Inc. v. Traeger, 57 Haw. 113, 551 P.2d 163 (1976). — quoted in 3
   document(s).
 citation: 'Technicolor, Inc. v. Traeger, 57 Haw. 113, 551 P.2d 163 (1976).'
 resource: 'https://www.courtlistener.com/opinion/1175722/technicolor-inc-v-traeger/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-05'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/hawaii'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/hawaii'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/hawaii'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Technicolor, Inc. v. Traeger
 
 *Technicolor, Inc. v. Traeger, 57 Haw. 113, 551 P.2d 163 (1976).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -48,9 +51,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > This “reasonableness analysis” is done by the court, as a matter of law, and not as appellant contends, by a jury, as a matter of fact.
 
-- supports: `court-narrowing`
-- source_cards: `narrowing-traeger-reasonableness-factors`
-- cited_by: [Non-Competes in Hawaii](../non-compete/us/hawaii.md)
+- supports: `court-narrowing`, `overbroad-covenants`
+- source_cards: `hi-traeger-factors`, `narrowing-traeger-reasonableness-factors`
+- cited_by: [Non-Competes in Hawaii](../non-compete/us/hawaii.md), [Employee Non-Solicitation in Hawaii](../non-solicitation/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1175722/technicolor-inc-v-traeger/#:~:text=This%20%E2%80%9Creasonableness%20analysis%E2%80%9D%20is%20done,as%20a%20matter%20of%20fact.>
 
 [Directory index](index.md)

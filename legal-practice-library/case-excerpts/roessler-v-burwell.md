@@ -1,25 +1,28 @@
 ---
 type: Case Excerpt
 title: Roessler v. Burwell
-description: 'Roessler v. Burwell, 119 Conn. 289 (1934). — quoted in 2 document(s).'
+description: 'Roessler v. Burwell, 119 Conn. 289 (1934). — quoted in 3 document(s).'
 citation: 'Roessler v. Burwell, 119 Conn. 289 (1934).'
 resource: 'https://www.courtlistener.com/opinion/3323907/roessler-v-burwell/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/connecticut'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/connecticut'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Roessler v. Burwell
 
 *Roessler v. Burwell, 119 Conn. 289 (1934).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -27,9 +30,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > The defendant received the benefit he sought in that he was continued in the employment more than four years after the agreement was made, until he voluntarily left it.
 
-- supports: `continued-employment-consideration`
-- source_cards: `roessler-continued-employment-consideration`
-- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
+- supports: `continued-employment-consideration`, `worker-agreement-coverage`
+- source_cards: `roessler-bargained-continuation`, `roessler-continued-employment-consideration`
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md), [Employee Non-Solicitation Agreements in Connecticut](../non-solicitation/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3323907/roessler-v-burwell/#:~:text=The%20defendant%20received%20the%20benefit,until%20he%20voluntarily%20left%20it.>
 
 ### roessler-v-burwell-the-limitation-of-the-solicitation-to-d8c159e0 {#roessler-v-burwell-the-limitation-of-the-solicitation-to-d8c159e0}
