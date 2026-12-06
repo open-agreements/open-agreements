@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `etproducts-goodwill`
 - cited_by: [Non-Competes in Indiana](../non-compete/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4427509/et-products-llc-v-de-miller-holdings-inc/#:~:text=Indiana%20courts%20recognize%20that%20in,receives%20that%20which%20he%20purchased.%22>
+
+[Directory index](index.md)

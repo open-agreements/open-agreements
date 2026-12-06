@@ -47,7 +47,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `leave-schedule`, `pay-hours-and-leave`
 - source_cards: `za-checklist-leave-van-wyk-order`, `za-leave-van-wyk-order`
-- cited_by: [Hiring Reviewer Checklist — South Africa](../checklists/hiring/south-africa.md), [Hire an employee in South Africa](../hiring/hire-an-employee-south-africa.md)
+- cited_by: [South Africa Hiring Reviewer Checklist](../checklists/hiring/south-africa.md), [Hire an employee in South Africa](../hiring/hire-an-employee-south-africa.md)
 - link_to_source: <https://www.parliament.gov.za/storage/app/media/OISD/ISD_Related_Constitutional_Court_Judgements/2026/5-may/14-05-2026/judgment-for-issuance-cct-309-23-cct-308-23-werner-van-wyk-others-v-minister-for-employment-and-labour-cge-and-others.pdf>
 
 ### van-wyk-and-others-v-minister-of-employment-and-labour-commission-for-gender-equ-5-pending-the-coming-into-force-c80f163f {#van-wyk-and-others-v-minister-of-employment-and-labour-commission-for-gender-equ-5-pending-the-coming-into-force-c80f163f}
@@ -56,5 +56,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `leave-schedule`, `pay-hours-and-leave`
 - source_cards: `za-checklist-leave-van-wyk-interim`, `za-leave-van-wyk-interim-allocation`
-- cited_by: [Hiring Reviewer Checklist — South Africa](../checklists/hiring/south-africa.md), [Hire an employee in South Africa](../hiring/hire-an-employee-south-africa.md)
+- cited_by: [South Africa Hiring Reviewer Checklist](../checklists/hiring/south-africa.md), [Hire an employee in South Africa](../hiring/hire-an-employee-south-africa.md)
 - link_to_source: <https://www.parliament.gov.za/storage/app/media/OISD/ISD_Related_Constitutional_Court_Judgements/2026/5-may/14-05-2026/judgment-for-issuance-cct-309-23-cct-308-23-werner-van-wyk-others-v-minister-for-employment-and-labour-cge-and-others.pdf>
+
+[Directory index](index.md)

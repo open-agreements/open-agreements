@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gear-grinding-hired-to-invent`
 - cited_by: [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3522278/gear-grinding-machine-co-v-stuber/#:~:text=We%20agree%20with%20plaintiff%20that,an%20assignment%20of%20the%20patent.>
+
+[Directory index](index.md)

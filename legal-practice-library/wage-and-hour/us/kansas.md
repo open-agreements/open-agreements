@@ -318,3 +318,5 @@ These tip rules are part of the Kansas minimum wage section, which does not appl
 [^ks-three-year-statutory-liability]: **K.S.A. 60-512** — "The following actions shall be brought within three (3) years: (1) All actions upon contracts, obligations or liabilities expressed or implied but not in writing. (2) An action upon a liability created by a statute other than a penalty or forfeiture." *K.S.A. 60-512* <https://ksrevisor.gov/statutes/chapters/ch60/060_005_0012.html>
 
 [^ks-one-year-statutory-penalty]: **K.S.A. 60-514** — "The following actions shall be brought within one year: (a) An action for libel or slander. (b) An action for assault, battery, malicious prosecution, or false imprisonment. (c) An action upon statutory penalty or forfeiture. (d) An action brought pursuant to K.S.A. 43-173." *K.S.A. 60-514* <https://ksrevisor.gov/statutes/chapters/ch60/060_005_0014.html>
+
+[Directory index](index.md)

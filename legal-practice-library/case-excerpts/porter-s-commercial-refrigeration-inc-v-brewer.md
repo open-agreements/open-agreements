@@ -43,5 +43,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `injunction-remedies`, `remedies`
 - source_cards: `porters-statutory-harm`, `q9-porters-statutory-harm`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Arkansas](../checklists/non-compete/us/arkansas.md), [Non-Competes in Arkansas](../non-compete/us/arkansas.md)
+- cited_by: [Arkansas Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/arkansas.md), [Non-Competes in Arkansas](../non-compete/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9490284/porters-commercial-refrigeration-inc-v-danny-a-brewer-jason-spears/#:~:text=This%20means%20that%20a%20party,a%20breach%20of%20the%20noncompete.>
+
+[Directory index](index.md)

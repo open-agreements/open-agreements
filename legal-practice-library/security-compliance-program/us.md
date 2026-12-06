@@ -148,3 +148,5 @@ The [privacy practice guide](/practice-guides/privacy) addresses separate legal 
 [^soc-operating-effectiveness-later]: **AICPA Journal of Accountancy — Expanding Service Organization Controls Reporting** — "The service auditor’s report contains the same opinions as those in a type 1 report but also includes an opinion on whether the controls were operating effectively." *Chris Halterman, Expanding Service Organization Controls Reporting, Journal of Accountancy (July 2011), SOC 2 Reports.* <https://www.journalofaccountancy.com/issues/2011/jul/20103500/>
 
 [^nist-policy-maintain]: **NIST SP 1300 — Policy-maintenance guidance** — "Communicate, enforce, and maintain policies for managing cybersecurity risks." *NIST SP 1300 (February 2024), Govern, PDF page 3.* <https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf>
+
+[Directory index](index.md)

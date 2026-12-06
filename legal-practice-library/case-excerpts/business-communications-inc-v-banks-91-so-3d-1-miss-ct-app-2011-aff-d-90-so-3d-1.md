@@ -135,3 +135,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ms-sop-banks-unsigned-unenforceable-enf`, `ms-sop-banks-unsigned-unenforceable-safest`, `ms-sop-banks-unsigned-unenforceable-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5059821/business-communications-inc-v-banks/#:~:text=Without%20the%20execution%20of%20the,that%20it%20can%20be%20enforced.>
+
+[Directory index](index.md)

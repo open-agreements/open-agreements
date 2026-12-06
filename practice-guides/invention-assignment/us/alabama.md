@@ -4,7 +4,7 @@ title: Employee Invention Assignment in Alabama
 description: >-
   Alabama has no employee-invention-assignment statute, so an assignment clause
   is bounded only by ordinary contract law, the common-law default rules, and
-  the federal patent and copyright overlay — not a California-style own-time
+  the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
   under the federal baseline (no Alabama appellate decision found in our review
   addresses the default), the Supreme Court of Alabama has treated a broad
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Alabama[^about]
 
-Alabama has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns under the federal baseline (no Alabama appellate decision found in our review addresses the default), the Supreme Court of Alabama has treated a broad contractual invention-ownership clause as operative, and a post-employment holdover clause's enforceability is unsettled against the Restrictive Covenant Act's anti-restraint backdrop.
+Alabama has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns under the federal baseline (no Alabama appellate decision found in our review addresses the default), the Supreme Court of Alabama has treated a broad contractual invention-ownership clause as operative, and a post-employment holdover clause's enforceability is unsettled against the Restrictive Covenant Act's anti-restraint backdrop.
 
 ## Can an Alabama employer require assignment of every invention? {#statutory-carve-out}
 

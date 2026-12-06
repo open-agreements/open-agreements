@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `samoa-aviation-excise`, `samoa-aviation-excise-holdover`
 - cited_by: [Employee Invention Assignment in American Samoa](../invention-assignment/us/american-samoa.md), [Non-Competes in American Samoa](../non-compete/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/american-samoa-govt-v-samoa-aviation-inc-d96/>
+
+[Directory index](index.md)

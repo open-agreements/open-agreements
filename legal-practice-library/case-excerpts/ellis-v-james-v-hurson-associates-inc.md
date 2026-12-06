@@ -48,7 +48,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `restrictive-covenants-each-independently-includable`, `sale-of-business`
 - source_cards: `dc-ellis-cov`, `ellis-reasonableness`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — District of Columbia](../checklists/non-compete/us/district-of-columbia.md), [Non-Competes in the District of Columbia](../non-compete/us/district-of-columbia.md)
+- cited_by: [District of Columbia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/district-of-columbia.md), [Non-Competes in the District of Columbia](../non-compete/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1561257/ellis-v-james-v-hurson-associates-inc/#:~:text=A%20promise%20is%20unenforceable%20on,unreasonably%20in%20restraint%20of%20trade.>
 
 ### ellis-v-james-v-hurson-associates-inc-in-the-absence-of-any-current-49cb4744 {#ellis-v-james-v-hurson-associates-inc-in-the-absence-of-any-current-49cb4744}
@@ -84,5 +84,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `customer-non-solicitation`, `district-of-columbia-statutory-gates`, `older-agreements-common-law`
 - source_cards: `dc-cust-ellis-partial`, `dc-ellis-gates`, `ellis-partial`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — District of Columbia](../checklists/non-compete/us/district-of-columbia.md), [Non-Competes in the District of Columbia](../non-compete/us/district-of-columbia.md)
+- cited_by: [District of Columbia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/district-of-columbia.md), [Non-Competes in the District of Columbia](../non-compete/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1561257/ellis-v-james-v-hurson-associates-inc/#:~:text=we%20join%20those%20jurisdictions%20which,whole%20or%20not%20at%20all.>
+
+[Directory index](index.md)

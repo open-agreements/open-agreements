@@ -177,3 +177,5 @@ Collecting the balance by separate demand or action is safer than withholding pa
 [^ia-91d1-rate-structure]: **Iowa Code § 91D.1** — "1. a. The state hourly wage shall be at least $6.20 as of April 1, 2007, and $7.25 as of January 1, 2008." *Iowa Code § 91D.1(1)(a)* <https://www.legis.iowa.gov/docs/code/2026/91D.1.pdf>
 
 [^ia-91d1-floor-structure]: **Iowa Code § 91D.1** — "b. Every employer, as defined in the federal Fair Labor Standards Act of 1938, as amended to January 1, 2007, shall pay to each of the employer’s employees, as defined in the federal Fair Labor Standards Act of 1938, as amended to January 1, 2007, the state hourly wage stated in paragraph ‘a’, or the current federal minimum wage, pursuant to 29 U.S.C. §206, as amended, whichever is greater." *Iowa Code § 91D.1(1)(b)* <https://www.legis.iowa.gov/docs/code/2026/91D.1.pdf>
+
+[Directory index](index.md)

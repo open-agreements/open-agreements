@@ -37,7 +37,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `alaska-statutory-gates`, `alternatives`, `definitions`, `employee-non-compete-enforceability`, `employee-non-solicitation`, `parties-and-cover-term-identification`, `reasonableness-test`, `restrictive-covenants-each-independently-includable`, `tolling-during-breach`, `writing-requirement`
 - source_cards: `ak-data-management-factors-cov`, `ak-data-management-factors-cover`, `ak-data-management-factors-defs`, `ak-data-management-factors-gate`, `ak-data-management-factors-tolling`, `ak-ens-factors`, `data-management-reasonableness-factors`, `data-management-reasonableness-factors-alternatives`, `data-management-reasonableness-factors-reasonable`, `data-management-reasonableness-factors-writing`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
+- cited_by: [Alaska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1350283/data-management-inc-v-greene/#:~:text=Among%20the%20factors%20properly%20to,incidental%20to%20the%20main%20employment.%E2%80%9D>
 
 ### data-management-inc-v-greene-the-third-approach-and-the-one-ac287b2c {#data-management-inc-v-greene-the-third-approach-and-the-one-ac287b2c}
@@ -46,7 +46,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `holdover-clause-limit`, `repayment-enforceability`, `severability-and-reformation`, `timing-and-execution-acknowledgements`
 - source_cards: `ak-data-management-alteration-sev`, `ak-data-management-good-faith-timing`, `ak-data-management-reasonable-alteration`, `data-management-reasonable-alteration`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Employee Invention Assignment in Alaska](../invention-assignment/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md), [Stay-or-Pay and Employee Repayment in Alaska](../stay-or-pay/us/alaska.md)
+- cited_by: [Alaska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alaska.md), [Employee Invention Assignment in Alaska](../invention-assignment/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md), [Stay-or-Pay and Employee Repayment in Alaska](../stay-or-pay/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1350283/data-management-inc-v-greene/#:~:text=The%20third%20approach%2C%20and%20the,faith%20is%20on%20the%20employer.>
 
 ### data-management-inc-v-greene-the-trial-court-must-determine-whether-2053a178 {#data-management-inc-v-greene-the-trial-court-must-determine-whether-2053a178}
@@ -55,5 +55,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `employee-non-solicitation`, `holdover-clause-limit`, `severability-and-reformation`
 - source_cards: `ak-data-management-overreach-sev`, `ak-ens-goodfaith`, `data-management-good-faith-gate`, `data-management-overreach-good-faith`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Employee Invention Assignment in Alaska](../invention-assignment/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
+- cited_by: [Alaska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alaska.md), [Employee Invention Assignment in Alaska](../invention-assignment/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1350283/data-management-inc-v-greene/#:~:text=The%20trial%20court%20must%20determine,refuse%20to%20alter%20the%20covenant.>
+
+[Directory index](index.md)

@@ -21,7 +21,7 @@ stale: false
 
 # Non-Competes in Washington[^about]
 
-Washington State enforces employee non-competes today only above high, inflation-adjusted earnings thresholds and under strict notice and consideration rules — and a near-total statutory ban takes effect June 30, 2027 under Engrossed Substitute House Bill 1155.
+Washington State enforces employee non-competes today only above high, inflation-adjusted earnings thresholds and under strict notice and consideration rules, and a near-total statutory ban takes effect June 30, 2027 under Engrossed Substitute House Bill 1155.
 
 
 ## At a glance

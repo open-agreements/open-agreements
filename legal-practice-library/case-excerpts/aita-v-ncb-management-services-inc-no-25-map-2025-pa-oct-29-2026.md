@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pa-sop-aita-standalone-enforce`
 - cited_by: [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
 - link_to_source: <https://www.pacourts.us/assets/opinions/Supreme/out/J-16-2026mo%20-%20106978457379409784.pdf>
+
+[Directory index](index.md)

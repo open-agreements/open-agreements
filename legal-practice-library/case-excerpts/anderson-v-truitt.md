@@ -74,3 +74,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `anderson-improper-parties`
 - cited_by: [Non-Competes in Maryland](../non-compete/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3485410/anderson-v-truitt/#:~:text=There%20can%20be%20no%20substitution,cannot%20be%20substituted%20by%20amendment.>
+
+[Directory index](index.md)

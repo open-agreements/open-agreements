@@ -205,3 +205,5 @@ Small and segmented hiring funnels are where this gap is sharpest. UGESP insists
 [^nist-ai-risk-management-framework-2]: **NIST AI Risk Management Framework** — "The NIST AI Risk Management Framework (AI RMF) is intended for voluntary use and to improve the ability to incorporate trustworthiness considerations into the design, development, use, and evaluation of AI products, services, and systems." *NIST AI Risk Management Framework.* <https://www.nist.gov/itl/ai-risk-management-framework>
 
 [^inioluwa-deborah-raji-et-al-closing-the-ai-accou-3]: **Inioluwa Deborah Raji et al., Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing** — "In this paper, we introduce a framework for algorithmic auditing that supports artificial intelligence system development end-to-end, to be applied throughout the internal organization development lifecycle." *Inioluwa Deborah Raji et al., Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing.* <https://arxiv.org/abs/2001.00973>
+
+[Directory index](index.md)

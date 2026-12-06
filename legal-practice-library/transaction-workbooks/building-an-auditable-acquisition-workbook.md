@@ -160,3 +160,5 @@ Download the [free acquisition financial model Excel workbook](/tools/acquisitio
 [^icaew-regression-review]: **ICAEW, How to Review a Spreadsheet** — "Different approaches are needed to review the business logic and assumptions in a spreadsheet versus the formulas and construction of it – neither alone is sufficient." *Institute of Chartered Accountants in England and Wales, How to Review a Spreadsheet, at 5.* <https://www.icaew.com/-/media/corporate/files/technical/technology/excel/how-to-review-a-spreadsheet-report.ashx>
 
 [^public-example-workbook]: **OpenAgreements synthetic acquisition financial model** — "This workbook is an illustrative modeling aid. Confirm legal, tax, accounting, valuation, financing, and wire details with appropriate advisers." *OpenAgreements, Synthetic Acquisition Financial Model example (2026).* <https://openagreements.org/downloads/acquisition-financial-model-example.xlsx>
+
+[Directory index](index.md)

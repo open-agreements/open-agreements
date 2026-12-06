@@ -120,3 +120,5 @@ There is a second-order consequence too. Replacing contractors with AI may reduc
 [^morgan-lewis-building-exit-rights-and-portabilit-2]: **Morgan Lewis commentary** — "AI agreements that lack clear exit mechanics can leave the customer stranded if costs increase, performance degrades, a provider’s roadmap changes, or regulatory and compliance expectations evolve." *Morgan Lewis, Building Exit Rights and Portability into AI Deals.* <https://www.morganlewis.com/blogs/sourcingatmorganlewis/2026/02/building-exit-rights-and-portability-into-ai-deals>
 
 [^ogletree-deakins-cybersecurity-awareness-month-i-2]: **Ogletree Deakins commentary** — "inventory HR and workforce AI, align contracts and governance, and operationalize notice, oversight, and recordkeeping" *Ogletree Deakins, Cybersecurity Awareness Month in Focus, Part III: The EU AI Act Is Here-What It Means for U.S. Employers.* <https://ogletree.com/insights-resources/blog-posts/cybersecurity-awareness-month-in-focus-part-iii-the-eu-ai-act-is-here-what-it-means-for-u-s-employers/>
+
+[Directory index](index.md)

@@ -2,11 +2,9 @@
 type: State Law Practice Guide
 title: Maine Consumer Privacy Law
 description: >-
-  Maine has no comprehensive consumer-privacy statute — LD 1822 was placed in
-  the Legislative Files (DEAD) on April 13, 2026 after the chambers insisted on
-  opposing enactment positions — but it has the nation's strictest ISP privacy
-  law (35-A M.R.S. § 9301, opt-in consent) plus a 30-day breach-notice clock
-  under the Notice of Risk to Personal Data Act.
+  Maine has no comprehensive consumer-privacy statute. Maine does have the
+  nation's strictest ISP privacy law (35-A M.R.S. § 9301, opt-in consent) plus a
+  30-day breach-notice clock under the Notice of Risk to Personal Data Act.
 resource: 'https://openagreements.org/practice-guides/privacy/us/maine'
 timestamp: '2026-06-11'
 tags:
@@ -16,7 +14,7 @@ tags:
 
 # Maine Consumer Privacy Law[^about]
 
-Maine has no comprehensive consumer-privacy statute — LD 1822 was placed in the Legislative Files (DEAD) on April 13, 2026 after the chambers insisted on opposing enactment positions — but it has the nation's strictest ISP privacy law (35-A M.R.S. § 9301, opt-in consent) plus a 30-day breach-notice clock under the Notice of Risk to Personal Data Act.
+Maine has no comprehensive consumer-privacy statute. Maine does have the nation's strictest ISP privacy law (35-A M.R.S. § 9301, opt-in consent) plus a 30-day breach-notice clock under the Notice of Risk to Personal Data Act.
 
 ## Which privacy laws apply to your business in Maine? {#which-privacy-laws-apply}
 

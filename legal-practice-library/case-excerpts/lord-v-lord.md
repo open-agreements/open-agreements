@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `definitions`, `severability-and-reformation`
 - source_cards: `lord-goodwill-defs`, `lord-specificity-goodwill-restraint`, `lord-specificity-sev`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maine](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
+- cited_by: [Maine Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2367150/lord-v-lord/#:~:text=Upon%20remand%2C%20on%20the%20basis,the%20value%20of%20the%20asset.>
 
 ### lord-v-lord-we-have-long-recognized-that-31ba07cc {#lord-v-lord-we-have-long-recognized-that-31ba07cc}
@@ -41,5 +41,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `holdover-clause-limit`, `maine-statutory-gates`, `restrictive-covenants-each-independently-includable`, `sale-of-business`
 - source_cards: `lord-no-wider`, `lord-no-wider-cov`, `lord-no-wider-gate`, `lord-no-wider-than-necessary`, `me-sob-lord`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maine](../checklists/non-compete/us/maine.md), [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
+- cited_by: [Maine Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maine.md), [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2367150/lord-v-lord/#:~:text=We%20have%20long%20recognized%20that,the%20business%20interests%20in%20issue.>
+
+[Directory index](index.md)

@@ -21,7 +21,7 @@ stale: false
 
 # New Mexico Consumer Privacy Law[^about]
 
-New Mexico has no comprehensive consumer-privacy statute — the 2026 omnibus bill died despite aggregator claims it was enacted. The operative framework is the Data Breach Notification Act (NMSA 1978, §§ 57-12C-1 to -12), the Unfair Practices Act, and the federal overlay.
+New Mexico has no comprehensive consumer-privacy statute. The 2026 omnibus bill died despite aggregator claims it was enacted. The operative framework is the Data Breach Notification Act (NMSA 1978, §§ 57-12C-1 to -12), the Unfair Practices Act, and the federal overlay.
 
 
 ## At a glance

@@ -2,14 +2,15 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Rhode Island
 description: >-
-  Rhode Island has no employee-invention-assignment statute — no own-time
-  carve-out and no notice requirement — and its Noncompetition Agreement Act
+  Rhode Island has no employee-invention-assignment statute (no own-time
+  carve-out and no notice requirement), and its Noncompetition Agreement Act
   expressly excludes invention assignment agreements from the state's noncompete
   ban, shielding the clause rather than limiting it. Absent a written assignment
   the inventor owns unless hired to invent, and the only on-point
-  trailing-clause authority is a 1952 federal decision applying Rhode Island law
-  that upheld a one-year, subject-matter-limited holdover under a reasonableness
-  test — no Rhode Island state appellate court has ruled on a holdover clause.
+  trailing-clause authority found in our review is a 1952 federal decision
+  applying Rhode Island law that upheld a one-year, subject-matter-limited
+  holdover under a reasonableness test. Our review found no Rhode Island state
+  appellate decision ruling on a holdover clause.
 resource: >-
   https://openagreements.org/practice-guides/invention-assignment/us/rhode-island
 timestamp: '2026-07-03'
@@ -20,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in Rhode Island[^about]
 
-Rhode Island has no employee-invention-assignment statute — no own-time carve-out and no notice requirement — and its Noncompetition Agreement Act expressly excludes invention assignment agreements from the state's noncompete ban, shielding the clause rather than limiting it. Absent a written assignment the inventor owns unless hired to invent, and the only on-point trailing-clause authority is a 1952 federal decision applying Rhode Island law that upheld a one-year, subject-matter-limited holdover under a reasonableness test — no Rhode Island state appellate court has ruled on a holdover clause.
+Rhode Island has no employee-invention-assignment statute (no own-time carve-out and no notice requirement), and its Noncompetition Agreement Act expressly excludes invention assignment agreements from the state's noncompete ban, shielding the clause rather than limiting it. Absent a written assignment the inventor owns unless hired to invent, and the only on-point trailing-clause authority found in our review is a 1952 federal decision applying Rhode Island law that upheld a one-year, subject-matter-limited holdover under a reasonableness test. Our review found no Rhode Island state appellate decision ruling on a holdover clause.
 
 ## Can a Rhode Island employer require assignment of every invention? {#statutory-carve-out}
 

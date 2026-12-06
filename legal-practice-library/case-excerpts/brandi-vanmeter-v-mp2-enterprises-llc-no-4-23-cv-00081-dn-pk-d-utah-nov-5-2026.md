@@ -64,3 +64,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nm-er-utdfn47-remote-work-costs`
 - cited_by: [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-utd-4_23-cv-00081/pdf/USCOURTS-utd-4_23-cv-00081-3.pdf>
+
+[Directory index](index.md)

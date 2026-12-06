@@ -3,7 +3,7 @@ type: Reviewer Checklist
 title: NVCA Stock Purchase Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for the NVCA Model Stock Purchase
-  Agreement, covering the full agreement — the Section 1 purchase-and-sale
+  Agreement, covering the full agreement: the Section 1 purchase-and-sale
   mechanics, the Section 2 company and Section 3 purchaser representations, the
   Section 4 and Section 5 closing conditions, the Section 6 miscellaneous
   provisions, and the exhibit-package completeness checks.
@@ -17,7 +17,7 @@ tags:
 
 # NVCA Stock Purchase Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for the NVCA Model Stock Purchase Agreement, covering the full agreement — the Section 1 purchase-and-sale mechanics, the Section 2 company and Section 3 purchaser representations, the Section 4 and Section 5 closing conditions, the Section 6 miscellaneous provisions, and the exhibit-package completeness checks.
+A clause-by-clause reviewer checklist for the NVCA Model Stock Purchase Agreement, covering the full agreement: the Section 1 purchase-and-sale mechanics, the Section 2 company and Section 3 purchaser representations, the Section 4 and Section 5 closing conditions, the Section 6 miscellaneous provisions, and the exhibit-package completeness checks.
 
 ## Purchase and Sale {#purchase-and-sale}
 
@@ -287,3 +287,5 @@ This section covers the completeness and finality of the exhibits and schedules 
 [^nvca-spa-note-99]: **NVCA Model Stock Purchase Agreement (v10-28-2025), n.99** — "Section 6.14 is to be used for transactions governed by California law that are not relying on NSMIA for a state securities law exemption." *NVCA Model Stock Purchase Agreement n.99 (v10-28-2025).* <https://nvca.org/document/nvca-model-stock-purchase-agreement-updated-oct-2025/>
 
 [^nvca-spa-note-102]: **NVCA Model Stock Purchase Agreement (v10-28-2025), n.102** — "If the parties select California state court as the forum for any dispute resolution, a jury trial waiver will likely be unenforceable. Instead, the parties can choose to submit to trial by judicial referee, a private person (typically a retired judge) the parties select." *NVCA Model Stock Purchase Agreement n.102 (v10-28-2025).* <https://nvca.org/document/nvca-model-stock-purchase-agreement-updated-oct-2025/>
+
+[Directory index](index.md)

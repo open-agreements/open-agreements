@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nw-bec-corp-employee-mobility`
 - cited_by: [Employee Invention Assignment in Idaho](../invention-assignment/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2600800/northwest-bec-corp-v-home-living-service/#:~:text=An%20employee%20will%20naturally%20take,her%20livelihood%20by%20changing%20employers.>
+
+[Directory index](index.md)

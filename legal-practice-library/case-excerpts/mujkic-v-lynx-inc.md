@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ia-mujkic-no-authorization`
 - cited_by: [Stay-or-Pay and Employee Repayment in Iowa](../stay-or-pay/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2785324/rifet-mujkic-v-lynx-inc-dba-lynx-transportation-in/#:~:text=Lynx%E2%80%99s%20action%20in%20withholding%20escrow,a%20violation%20of%20chapter%2091A.>
+
+[Directory index](index.md)

@@ -89,5 +89,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `confidentiality-ndas`, `south-carolina-statutory-gates`, `statutory-carve-out`
 - source_cards: `milliken-clauses-not-restraints`, `milliken-not-restraint`, `sc-milliken-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Carolina](../checklists/non-compete/us/south-carolina.md), [Employee Invention Assignment in South Carolina](../invention-assignment/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md)
+- cited_by: [South Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-carolina.md), [Employee Invention Assignment in South Carolina](../invention-assignment/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8327160/milliken-co-v-morin/#:~:text=We%20therefore%20hold%20confidentiality%20and,in%20favor%20of%20the%20employee.>
+
+[Directory index](index.md)

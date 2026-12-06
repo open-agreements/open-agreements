@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `de-kosloski-resignation-trigger`
 - cited_by: [Stay-or-Pay and Employee Repayment in Delaware](../stay-or-pay/us/delaware.md)
 - link_to_source: <https://courts.delaware.gov/Opinions/Download.aspx?id=378390>
+
+[Directory index](index.md)

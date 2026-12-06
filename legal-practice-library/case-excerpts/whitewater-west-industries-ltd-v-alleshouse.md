@@ -103,3 +103,5 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `whitewater-void-holding`
 - cited_by: [Employee Invention Assignment in Guam](../invention-assignment/us/guam.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/#:~:text=We%20reverse.%20In%20particular%2C%20we,is%20void%20under%20California%20law.>
+
+[Directory index](index.md)

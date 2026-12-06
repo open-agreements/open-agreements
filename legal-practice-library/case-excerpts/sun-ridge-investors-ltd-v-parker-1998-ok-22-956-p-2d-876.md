@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ok-sop-sun-ridge-penalty-holding`, `ok-sop-sun-ridge-penalty-holding-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Oklahoma](../stay-or-pay/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1433775/sun-ridge-investors-ltd-v-parker/#:~:text=In%20reviewing%20the%20case%20at,costs%20incurred%20by%20the%20Landlord.>
+
+[Directory index](index.md)

@@ -62,3 +62,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `welco-mere-continuation-entity-not-business`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6876109/welco-industries-inc-v-applied-companies/#:~:text=We%20have%20held%20that%20the,This%20is%20actually%20a%20reorganization.%E2%80%9D>
+
+[Directory index](index.md)

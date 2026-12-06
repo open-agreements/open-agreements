@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `phillips-v-phillips-1991`
 - cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1522113/phillips-v-phillips/#:~:text=All%20agree%20that%20to%20be,the%20stipulation%20must%20be%20reasonable.>
+
+[Directory index](index.md)

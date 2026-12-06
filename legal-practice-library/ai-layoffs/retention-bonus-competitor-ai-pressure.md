@@ -176,3 +176,5 @@ The final consequence is that legal design does not defeat market pricing. Ravio
 [^the-tax-adviser-key-cross-border-compensation-is]: **The Tax Adviser, Key cross-border compensation issues** — "non-U.S. companies often do not realize that punitive U.S. tax consequences exist for awards that fail to satisfy, or fit into an exemption to, Sec. 409A rules." *The Tax Adviser, Key cross-border compensation issues.* <https://www.thetaxadviser.com/issues/2019/jun/key-cross-border-compensation-issues/>
 
 [^covington-burling-llp-the-united-states-inbound]: **Covington & Burling LLP, The United States - Inbound and Outbound Employees** — "Employers must navigate a complex legal landscape when implementing remote working programs." *Covington & Burling LLP, The United States - Inbound and Outbound Employees.* <https://www.cov.com/-/media/files/corporate/publications/2021/08/global-workforce-solutions-remote-working-across-international-borders-us-inbound-outbound.pdf>
+
+[Directory index](index.md)

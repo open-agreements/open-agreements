@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gould-lbi-proof`
 - cited_by: [Employee Invention Assignment in Florida](../invention-assignment/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1800559/gould-lamb-llc-v-dalusio/#:~:text=Generalized%20statements%20of%20concern%20cannot%20substitute%20for%20proof.>
+
+[Directory index](index.md)

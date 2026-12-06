@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q6-adolph`
 - cited_by: [Drafting a U.S. Employment Offer Letter: Overtime Classification and Companion Documents](../employment-offer-letter/us/classification-and-companion-documents.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9413810/adolph-v-uber-technologies-inc/#:~:text=In%20sum%2C%20where%20a%20plaintiff,litigate%20non%2Dindividual%20claims%20in%20court.>
+
+[Directory index](index.md)

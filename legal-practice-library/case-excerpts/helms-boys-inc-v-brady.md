@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `low-wage-workers`, `parties-and-cover-term-identification`, `west-virginia-statutory-gates`
 - source_cards: `helms-general-managerial-skills`, `helms-low-wage-general-skills`, `wv-helms-cover`, `wv-helms-def`, `wv-helms-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — West Virginia](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
+- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1356394/helms-boys-inc-v-brady/#:~:text=When%20the%20skills%20and%20information,are%20not%20protectible%20employer%20interests.>
+
+[Directory index](index.md)

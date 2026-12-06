@@ -39,3 +39,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gaines-five-factors`
 - cited_by: [School Policy Compliance in New Jersey: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/new-jersey-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2320454/gaines-v-bellino/#:~:text=Those%20factors%20included%20the%20existence,policy%20commitment%20by%20consistent%20practice.>
+
+[Directory index](index.md)

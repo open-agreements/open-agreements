@@ -1,6 +1,6 @@
 ---
 type: State Law Practice Guide
-title: Non-Competes in Connecticut (CT) — Agreement Enforceability
+title: 'Non-Competes in Connecticut (CT): Agreement Enforceability'
 description: >-
   Connecticut generally enforces non-competes only when the restraint is
   reasonable under common law and not displaced by an occupation-specific
@@ -12,7 +12,7 @@ tags:
   - Connecticut
 ---
 
-# Non-Competes in Connecticut (CT) — Agreement Enforceability[^about]
+# Non-Competes in Connecticut (CT): Agreement Enforceability[^about]
 
 Connecticut generally enforces non-competes only when the restraint is reasonable under common law and not displaced by an occupation-specific statutory limit.
 
@@ -168,7 +168,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Connecticut (CT) — Agreement Enforceability*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/connecticut.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Connecticut (CT): Agreement Enforceability*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/connecticut.
 
 [^scott-employee-noncompete-reasonableness]: **Scott v. General Iron & Welding Co.** — "In order to be valid and binding, a covenant which restricts the activities of an employee following the termination of his employment must be partial and restricted in its operation ‘in respect either to time or place, . . . and must be reasonable — that is, it should afford only a fair protection to the interest of the party in whose favor it is made and must not be so large in its operation as to interfere with the interests of the public." *Scott v. Gen. Iron & Welding Co., 171 Conn. 132 (1976).* <https://www.courtlistener.com/opinion/2268855/scott-v-general-iron-welding-co/#:~:text=In%20order%20to%20be%20valid,the%20interests%20of%20the%20public.>
 
@@ -271,3 +271,5 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[Directory index](index.md)

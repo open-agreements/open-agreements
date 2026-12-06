@@ -251,3 +251,5 @@ If the employer wants to deduct a balance from pay, the deduction should run thr
 [^oh-4113-15-semimonthly-pay-structure]: **Ohio Rev. Code § 4113.15** — "(A) Every employer doing business in this state shall, on or before the first day of each month, pay all its employees the wages earned by them during the first half of the preceding month ending with the fifteenth day thereof, and shall, on or before the fifteenth day of each month, pay such employees the wages earned by them during the last half of the preceding calendar month." *Ohio Rev. Code § 4113.15(A)* <https://codes.ohio.gov/ohio-revised-code/section-4113.15>
 
 [^oh-4113-15-other-intervals-structure]: **Ohio Rev. Code § 4113.15** — "This section does not prohibit the daily or weekly payment of wages. The use of a longer time lapse that is customary to a given trade, profession or occupation, or establishment of a different time lapse by written contract or by operation of law." *Ohio Rev. Code § 4113.15(A)* <https://codes.ohio.gov/ohio-revised-code/section-4113.15>
+
+[Directory index](index.md)

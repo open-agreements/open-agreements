@@ -129,3 +129,5 @@ Education Law § 20(5), which supplies the definitions for § 21, defines a scho
 [^edn-21-investigation]: **N.Y. Educ. Law § 21(4)** — "4. Upon a report of bullying, harassment, or retaliation, the principal or head of school, or the principal or head of school's designee, must investigate promptly, communicate their findings with the victim and take immediate steps and appropriate follow-up action reasonably calculated to ensure that such conduct has stopped and ensure the safety of the student or students including retaliation against any individual who in good faith reports such bullying or assists in the investigation." *N.Y. Educ. Law § 21(4).* <https://www.nysenate.gov/legislation/laws/EDN/21>
 
 [^edn-20-school-defined]: **N.Y. Educ. Law § 20(5)** — "5. ‘School’ shall mean any nonpublic elementary or secondary school." *N.Y. Educ. Law § 20(5).* <https://www.nysenate.gov/legislation/laws/EDN/20>
+
+[Directory index](index.md)

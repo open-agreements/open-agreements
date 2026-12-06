@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `holdover-clause-limit`, `iowa-statutory-gates`
 - source_cards: `ia-revere-test`, `q1-revere-three-prong`, `revere-three-prong`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Iowa](../checklists/non-compete/us/iowa.md), [Employee Invention Assignment in Iowa](../invention-assignment/us/iowa.md), [Non-Competes in Iowa](../non-compete/us/iowa.md)
+- cited_by: [Iowa Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/iowa.md), [Employee Invention Assignment in Iowa](../invention-assignment/us/iowa.md), [Non-Competes in Iowa](../non-compete/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1989929/revere-transducers-inc-v-deere-co/#:~:text=(1)%20Is%20the%20restriction%20reasonably,prejudicial%20to%20the%20public%20interest%3F>
 
 ### revere-transducers-inc-v-deere-co-employment-agreements-requiring-an-699fcb4f {#revere-transducers-inc-v-deere-co-employment-agreements-requiring-an-699fcb4f}
@@ -53,7 +53,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `legitimate-business-interest`
 - source_cards: `ia-revere-factors`, `q3-revere-factors`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Iowa](../checklists/non-compete/us/iowa.md), [Non-Competes in Iowa](../non-compete/us/iowa.md)
+- cited_by: [Iowa Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/iowa.md), [Non-Competes in Iowa](../non-compete/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1989929/revere-transducers-inc-v-deere-co/#:~:text=Factors%20we%20consider%20in%20determining,the%20occupation%20which%20is%20restrained.>
 
 ### revere-transducers-inc-v-deere-co-i-hereby-assign-all-of-my-59564916 {#revere-transducers-inc-v-deere-co-i-hereby-assign-all-of-my-59564916}
@@ -82,3 +82,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `revere-provision-upheld`
 - cited_by: [Employee Invention Assignment in Iowa](../invention-assignment/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1989929/revere-transducers-inc-v-deere-co/#:~:text=We%20further%20conclude%20that%20the,provision%20is%20reasonable%20and%20enforceable.>
+
+[Directory index](index.md)

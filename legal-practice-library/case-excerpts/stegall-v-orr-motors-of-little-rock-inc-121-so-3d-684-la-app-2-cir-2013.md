@@ -46,3 +46,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-er-stegall-consent-waiver`
 - cited_by: [Employee Expense Reimbursement in Louisiana](../expense-reimbursement/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4994027/stegall-v-orr-motors-of-little-rock-inc/#:~:text=Since%20%E2%80%9Cfines%E2%80%9D%20are%20against%20public,employee%20consents%20to%20the%20deduction.>
+
+[Directory index](index.md)

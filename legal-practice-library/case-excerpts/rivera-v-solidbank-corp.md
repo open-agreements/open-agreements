@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q4-rivera-interest`, `rivera-five-factors`
 - cited_by: [Non-Competes in the Philippines](../non-compete/ph.md)
 - link_to_source: <https://lawphil.net/judjuris/juri2006/apr2006/gr_163269_2006.html>
+
+[Directory index](index.md)

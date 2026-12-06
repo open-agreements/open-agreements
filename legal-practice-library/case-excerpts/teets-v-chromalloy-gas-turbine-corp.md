@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `teets-inventive-work-timing`
 - cited_by: [Employee Invention Assignment in Florida](../invention-assignment/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/717644/j-michael-teets-plaintiffcross-appellant-v-chromalloy-gas-turbine/#:~:text=To%20apply%20this%20contract%20principle%2C,contract%20to%20assign%20patent%20rights.>
+
+[Directory index](index.md)

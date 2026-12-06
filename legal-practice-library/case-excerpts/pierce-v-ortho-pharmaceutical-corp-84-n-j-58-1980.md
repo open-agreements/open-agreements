@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pierce-v-ortho-pharmaceutical-corp-84-n-j-58-198`
 - cited_by: [When companies make AI use a condition of employment](../ai-policies/conditioning-employment-on-ai-use.md)
 - link_to_source: <https://law.justia.com/cases/new-jersey/supreme-court/1980/84-n-j-58-0.html#:~:text=We%20hold%20that%20an%20employee,clear%20mandate%20of%20public%20policy.>
+
+[Directory index](index.md)

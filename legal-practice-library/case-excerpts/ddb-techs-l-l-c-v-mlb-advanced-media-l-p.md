@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ddb-present-assignment`, `ddb-present-assignment-practice`
 - cited_by: [Employee Invention Assignment in Texas](../invention-assignment/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/210069/ddb-technologies-v-mlb-advanced-media/#:~:text=would%20have%20been%20automatically%20assigned,the%20part%20of%20the%20company.>
+
+[Directory index](index.md)

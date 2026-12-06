@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Ohio
+title: Ohio Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Ohio employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under the Raimonde reasonableness test, with discretionary
-  reformation and litigation tolling in view.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under the Raimonde reasonableness test, with discretionary reformation and
+  litigation tolling in view.
 resource: 'https://openagreements.org/checklists/non-compete/us/ohio'
 timestamp: '2026-06-12'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Ohio[^about]
+# Ohio Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Ohio employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Raimonde reasonableness test, with discretionary reformation and litigation tolling in view.
+A clause-by-clause reviewer checklist for Ohio employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Raimonde reasonableness test, with discretionary reformation and litigation tolling in view.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this Ohio page: they implement the three-pron
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Ohio (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Ohio*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/ohio.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Ohio (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Ohio Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/ohio.
 
 [^oh-raimonde-factors-cover]: **Raimonde v. Van Vlerah** — "whether the employee is possessed with confidential information or trade secrets; whether the covenant seeks to eliminate competition which would be unfair to the employer or merely seeks to eliminate ordinary competition" *Raimonde v. Van Vlerah, 42 Ohio St. 2d 21, 325 N.E.2d 544 (1975).* <https://www.courtlistener.com/opinion/6865409/raimonde-v-van-vlerah/#:~:text=whether%20the%20employee%20is%20possessed,seeks%20to%20eliminate%20ordinary%20competition>
 
@@ -216,3 +216,5 @@ The four items below exist only on this Ohio page: they implement the three-pron
 [^oh-outsa-definition-gate]: **Ohio Rev. Code § 1333.61** — "(1) It derives independent economic value, actual or potential, from not being generally known to, and not being readily ascertainable by proper means by, other persons who can obtain economic value from its disclosure or use.(2) It is the subject of efforts that are reasonable under the circumstances to maintain its secrecy." *Ohio Rev. Code § 1333.61(D).* <https://codes.ohio.gov/ohio-revised-code/section-1333.61>
 
 [^oh-outsa-injunction-gate]: **Ohio Rev. Code § 1333.62** — "Actual or threatened misappropriation may be enjoined." *Ohio Rev. Code § 1333.62(A).* <https://codes.ohio.gov/ohio-revised-code/section-1333.62>
+
+[Directory index](index.md)

@@ -66,3 +66,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vrw-survivorship-needs-both-spouses`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5688406/vrw-inc-v-klein/#:~:text=What%20makes%20this%20right%20of,86%2D87%3B%20Hiles%20v%20Fisher%2C%20supra).>
+
+[Directory index](index.md)

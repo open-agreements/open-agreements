@@ -6,7 +6,7 @@ description: >-
   state laws are the breach-notification act (SDCL §§ 22-40-19 to 22-40-26), a
   knowledge-gated deceptive-practices chapter, the new Genetic Data Privacy Act
   effective July 1, 2026, and a social-media data-portability law arriving July
-  1, 2027 — with the federal overlay carrying the rest.
+  1, 2027. The federal overlay carries the rest.
 resource: 'https://openagreements.org/practice-guides/privacy/us/south-dakota'
 timestamp: '2026-06-11'
 tags:
@@ -16,7 +16,7 @@ tags:
 
 # South Dakota Consumer Privacy Law[^about]
 
-South Dakota has no comprehensive consumer-privacy statute. The operative state laws are the breach-notification act (SDCL §§ 22-40-19 to 22-40-26), a knowledge-gated deceptive-practices chapter, the new Genetic Data Privacy Act effective July 1, 2026, and a social-media data-portability law arriving July 1, 2027 — with the federal overlay carrying the rest.
+South Dakota has no comprehensive consumer-privacy statute. The operative state laws are the breach-notification act (SDCL §§ 22-40-19 to 22-40-26), a knowledge-gated deceptive-practices chapter, the new Genetic Data Privacy Act effective July 1, 2026, and a social-media data-portability law arriving July 1, 2027. The federal overlay carries the rest.
 
 ## Which privacy laws apply to your business in South Dakota? {#which-privacy-laws-apply}
 

@@ -4,8 +4,8 @@ title: Employee Invention Assignment in the District of Columbia
 description: >-
   The District of Columbia has no employee-invention-assignment statute, so an
   assignment clause is bounded by ordinary contract law, the common-law default
-  rules, and the federal patent and copyright overlay — but the District layers
-  a broad statutory non-compete ban on top, and the ban's definition of a
+  rules, and the federal patent and copyright overlay. But the District layers a
+  broad statutory non-compete ban on top, and the ban's definition of a
   non-compete provision contains no invention-assignment exclusion. Absent a
   written assignment the inventor owns unless hired to invent, the D.C. Circuit
   applying District of Columbia law has enforced a click-acknowledged assignment
@@ -22,7 +22,7 @@ tags:
 
 # Employee Invention Assignment in the District of Columbia[^about]
 
-The District of Columbia has no employee-invention-assignment statute, so an assignment clause is bounded by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — but the District layers a broad statutory non-compete ban on top, and the ban's definition of a non-compete provision contains no invention-assignment exclusion. Absent a written assignment the inventor owns unless hired to invent, the D.C. Circuit applying District of Columbia law has enforced a click-acknowledged assignment agreement even for own-time work related to the business, and whether a post-employment holdover clause is a banned non-compete provision or an ordinary restraint judged for reasonableness is unsettled.
+The District of Columbia has no employee-invention-assignment statute, so an assignment clause is bounded by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay. But the District layers a broad statutory non-compete ban on top, and the ban's definition of a non-compete provision contains no invention-assignment exclusion. Absent a written assignment the inventor owns unless hired to invent, the D.C. Circuit applying District of Columbia law has enforced a click-acknowledged assignment agreement even for own-time work related to the business, and whether a post-employment holdover clause is a banned non-compete provision or an ordinary restraint judged for reasonableness is unsettled.
 
 ## Can a District of Columbia employer require assignment of every invention? {#statutory-carve-out}
 

@@ -4,7 +4,7 @@ title: New Jersey Consumer Privacy Law (NJDPA)
 description: >-
   The New Jersey Data Privacy Act gives New Jersey consumers rights over their
   personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — it is enforced exclusively by the
+  controllers above defined thresholds. It is enforced exclusively by the
   Attorney General as an unlawful practice under the Consumer Fraud Act, with no
   private right of action and, since July 1, 2026, no mandatory right to cure.
 resource: 'https://openagreements.org/practice-guides/privacy/us/new-jersey'
@@ -16,7 +16,7 @@ tags:
 
 # New Jersey Consumer Privacy Law (NJDPA)[^about]
 
-The New Jersey Data Privacy Act gives New Jersey consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — it is enforced exclusively by the Attorney General as an unlawful practice under the Consumer Fraud Act, with no private right of action and, since July 1, 2026, no mandatory right to cure.
+The New Jersey Data Privacy Act gives New Jersey consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. It is enforced exclusively by the Attorney General as an unlawful practice under the Consumer Fraud Act, with no private right of action and, since July 1, 2026, no mandatory right to cure.
 
 ## Does the New Jersey Data Privacy Act apply to your business? {#does-njdpa-apply}
 

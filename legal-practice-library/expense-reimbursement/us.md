@@ -96,3 +96,5 @@ Illinois permits policy specifications for necessary expenses, but its text bars
 [^cochran-required-personal-phone-is-expense]: **Cochran v. Schwan's Home Service, Inc., 228 Cal. App. 4th 1137 (2014)** — "If an employee is required to make work-related calls on a personal cell phone, then he or she is incurring an expense for purposes of section 2802." *Cochran v. Schwan's Home Service, Inc., 228 Cal. App. 4th 1137 (2014).* <https://www.courtlistener.com/opinion/2717454/cochran-v-schwans-home-service-inc/#:~:text=If%20an%20employee%20is%20required,for%20purposes%20of%20section%202802.>
 
 [^ca-remote-text]: **Cal. Lab. Code § 2802** — "(a) An employer shall indemnify his or her employee for all necessary expenditures or losses incurred by the employee in direct consequence of the discharge of his or her duties, or of his or her obedience to the directions of the employer, even though unlawful, unless the employee, at the time of obeying the directions, believed them to be unlawful." *Cal. Lab. Code § 2802(a)* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2802>
+
+[Directory index](index.md)

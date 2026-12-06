@@ -56,3 +56,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `as-sop-lindgren-covenant-enforce`, `lindgren-covenant`, `lindgren-covenant-2`, `lindgren-covenant-holdover`
 - cited_by: [Employee Invention Assignment in American Samoa](../invention-assignment/us/american-samoa.md), [Non-Competes in American Samoa](../non-compete/us/american-samoa.md), [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/lindgren-v-betham/>
+
+[Directory index](index.md)

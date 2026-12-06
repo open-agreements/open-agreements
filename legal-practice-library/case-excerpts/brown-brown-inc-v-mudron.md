@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-mudron-consideration`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://www.illinoiscourts.gov/Resources/4db44399-29bf-4041-9677-122395ab95ed/3060908.pdf>
+
+[Directory index](index.md)

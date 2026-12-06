@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `daichi-civil`
 - cited_by: [Non-Competes in the Philippines](../non-compete/ph.md)
 - link_to_source: <https://lawphil.net/judjuris/juri1994/nov1994/gr_112940_1994.html>
+
+[Directory index](index.md)

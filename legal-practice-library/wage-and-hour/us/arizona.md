@@ -313,3 +313,5 @@ There is one defense worth knowing. An employer is not liable for failing to pay
 [^enf-posting]: **A.R.S. § 23-364(D)** — "Employers shall post notices in the workplace, in such format specified by the commission, notifying employees of their rights under this article." *A.R.S. § 23-364(D)* <https://www.azleg.gov/ars/23/00364.htm>
 
 [^enf-good-faith]: **A.R.S. § 23-365** — "In any action or proceeding commenced on or after January 1, 2007, an employer or other entity is not liable if the employer or entity fails to pay the minimum wage if the employer or entity proves that the act or omission was in good faith, conformed with and relied on an administrative regulation, order, ruling, approval or interpretation, administrative practice or enforcement policy issued by the commission pursuant to and in accordance with the commission's authority under this article." *A.R.S. § 23-365* <https://www.azleg.gov/ars/23/00365.htm>
+
+[Directory index](index.md)

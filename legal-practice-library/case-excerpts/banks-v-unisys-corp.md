@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `banks-hired-to-invent`
 - cited_by: [Employee Invention Assignment in Nebraska](../invention-assignment/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/770700/gerald-banks-and-kelly-banks-v-unisys-corporation-and-burroughs/#:~:text=There%20are%20two%20exceptions%20to,may%20belong%20to%20the%20employer.>
+
+[Directory index](index.md)

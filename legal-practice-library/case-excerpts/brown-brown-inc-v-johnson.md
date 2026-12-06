@@ -48,7 +48,7 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `new-york-doctrine-gates`, `restrictive-covenants-each-independently-includable`
 - source_cards: `brown-brown-never-served-covenants`, `brown-brown-never-served-defs`, `brown-brown-never-served-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New York](../checklists/non-compete/us/new-york.md)
+- cited_by: [New York Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2807346/brown-brown-v-theresa-a-johnson/#:~:text=even%20those%20Johnson%20had%20never,she%20had%20done%20no%20work>
 
 ### brown-brown-inc-v-johnson-on-this-appeal-we-hold-that-d05d2d21 {#brown-brown-inc-v-johnson-on-this-appeal-we-hold-that-d05d2d21}
@@ -57,7 +57,7 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 
 - supports: `choice-of-law`, `choice-of-law-multistate`, `governing-law-venue-dispute-process`, `parties-and-cover-term-identification`
 - source_cards: `brown-brown-choice-of-law`, `brown-brown-policy-cover`, `brown-brown-policy-override`, `brown-brown-publicpolicy`, `q12-brown-publicpolicy`
-- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Non-Compete Agreement Reviewer Checklist — Florida](../checklists/non-compete/us/florida.md), [Non-Compete Agreement Reviewer Checklist — New York](../checklists/non-compete/us/new-york.md), [Non-Compete Agreement Reviewer Checklist — Wyoming](../checklists/non-compete/us/wyoming.md), [Non-Competes in Florida](../non-compete/us/florida.md), [Non-Competes in New York](../non-compete/us/new-york.md)
+- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Florida Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/florida.md), [New York Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-york.md), [Wyoming Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wyoming.md), [Non-Competes in Florida](../non-compete/us/florida.md), [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2807346/brown-brown-v-theresa-a-johnson/#:~:text=On%20this%20appeal%2C%20we%20hold,public%20policy%20of%20this%20state.>
 
 ### brown-brown-inc-v-johnson-this-public-policy-exception-is-reserved-4d00c66b {#brown-brown-inc-v-johnson-this-public-policy-exception-is-reserved-4d00c66b}
@@ -77,3 +77,5 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 - source_cards: `brown-brown-overbroad-customers`
 - cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2807346/brown-brown-v-theresa-a-johnson/#:~:text=We%20turn%20next%20to%20the,denied%203%20NY3d%20612%20%5B2004%5D).>
+
+[Directory index](index.md)

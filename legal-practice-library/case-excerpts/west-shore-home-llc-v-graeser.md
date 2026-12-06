@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `westshore-nondisclosure-distinction`
 - cited_by: [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-pamd-1_22-cv-00499>
+
+[Directory index](index.md)

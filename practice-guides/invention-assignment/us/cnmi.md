@@ -7,8 +7,8 @@ description: >-
   our review. Its rules-of-decision statute, 7 CMC § 3401, makes the common law
   as expressed in the Restatements the rule of decision, so the predicted
   framework is the common-law employee-inventor default (hired-to-invent
-  exception, employer shop right) — matching the federal patent baseline — and
-  the treatment of a post-employment holdover clause is unsettled, with
+  exception, employer shop right), which matches the federal patent baseline.
+  The treatment of a post-employment holdover clause is unsettled, with
   Restatement reasonableness the predicted test.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/cnmi'
 timestamp: '2026-07-02'
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in the Northern Mariana Islands[^about]
 
-The Commonwealth of the Northern Mariana Islands has no employee-invention-assignment statute and no local invention case law found in our review. Its rules-of-decision statute, 7 CMC § 3401, makes the common law as expressed in the Restatements the rule of decision, so the predicted framework is the common-law employee-inventor default (hired-to-invent exception, employer shop right) — matching the federal patent baseline — and the treatment of a post-employment holdover clause is unsettled, with Restatement reasonableness the predicted test.
+The Commonwealth of the Northern Mariana Islands has no employee-invention-assignment statute and no local invention case law found in our review. Its rules-of-decision statute, 7 CMC § 3401, makes the common law as expressed in the Restatements the rule of decision, so the predicted framework is the common-law employee-inventor default (hired-to-invent exception, employer shop right), which matches the federal patent baseline. The treatment of a post-employment holdover clause is unsettled, with Restatement reasonableness the predicted test.
 
 ## Can a CNMI employer require assignment of every invention? {#statutory-carve-out}
 

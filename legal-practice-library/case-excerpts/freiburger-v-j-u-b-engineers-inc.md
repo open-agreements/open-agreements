@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `freiburger-disfavored`
 - cited_by: [Employee Invention Assignment in Idaho](../invention-assignment/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2534334/freiburger-v-j-u-b-engineers-inc/#:~:text=Restrictive%20covenants%20not%20to%20compete,strictly%20construed%20against%20the%20employer.>
+
+[Directory index](index.md)

@@ -62,3 +62,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sale-covenant-seller-covenants`
 - cited_by: [Small-Business Asset Purchase Agreements: After Closing](../asset-purchase-after-closing/us.md)
 - link_to_source: <https://courts.delaware.gov/Opinions/Download.aspx?id=338810>
+
+[Directory index](index.md)

@@ -4,7 +4,7 @@ title: Employee Invention Assignment in Iowa
 description: >-
   Iowa has no employee-invention-assignment statute, so an assignment clause is
   bounded only by ordinary contract law, the common-law default rules, and the
-  reasonableness limits Iowa applies to restraints arising from employment — not
+  reasonableness limits Iowa applies to restraints arising from employment, not
   a California-style own-time carve-out or notice requirement. Absent a written
   assignment the inventor owns unless hired to invent, and the Iowa Supreme
   Court tests invention-assignment provisions under its restrictive-covenant
@@ -18,7 +18,7 @@ tags:
 
 # Employee Invention Assignment in Iowa[^about]
 
-Iowa has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the reasonableness limits Iowa applies to restraints arising from employment — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, and the Iowa Supreme Court tests invention-assignment provisions under its restrictive-covenant reasonableness standard.
+Iowa has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the reasonableness limits Iowa applies to restraints arising from employment, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, and the Iowa Supreme Court tests invention-assignment provisions under its restrictive-covenant reasonableness standard.
 
 ## Can an Iowa employer require assignment of every invention? {#statutory-carve-out}
 

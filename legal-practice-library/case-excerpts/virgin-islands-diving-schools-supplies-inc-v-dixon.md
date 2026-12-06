@@ -65,3 +65,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `dixon-restraint-overbroad`
 - cited_by: [Employee Invention Assignment in the U.S. Virgin Islands](../invention-assignment/us/virgin-islands.md)
 - link_to_source: <https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_12810747/File/Opinions/Archive/VI%20Diving%20Sch%20v.%20Dixon%20%28IAM%29.pdf>
+
+[Directory index](index.md)

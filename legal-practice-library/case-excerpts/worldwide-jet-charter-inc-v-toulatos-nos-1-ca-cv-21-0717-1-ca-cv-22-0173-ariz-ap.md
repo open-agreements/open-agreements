@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `az-sop-worldwide-jet-one-year`
 - cited_by: [Stay-or-Pay and Employee Repayment in Arizona](../stay-or-pay/us/arizona.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9330957/worldwide-v-toulatos-silberman/#:~:text=The%20Offer%2C%20including%20the%20incorporated,limitations%20in%20A.R.S.%20%C2%A7%2012%2D541(3).>
+
+[Directory index](index.md)

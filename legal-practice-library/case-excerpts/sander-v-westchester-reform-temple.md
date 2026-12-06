@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sander-ministerial-201-d`, `sander-ministerial-201-d-conduct`
 - cited_by: [School Policy Compliance in New York: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-york-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10771265/sander-v-westchester-reform-temple/#:~:text=Whatever%20the%20scope%20of%20section,affirm%20on%20this%20alternative%20ground.>
+
+[Directory index](index.md)

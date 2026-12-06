@@ -62,3 +62,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nc-sop-faidas-payment-not-prohibition`
 - cited_by: [Stay-or-Pay and Employee Repayment in North Carolina](../stay-or-pay/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1214248/eastern-carolina-internal-medicine-pa-v-faidas/#:~:text=The%20Contract%20does%20not%20prohibit,sum%20for%20making%20this%20choice.>
+
+[Directory index](index.md)

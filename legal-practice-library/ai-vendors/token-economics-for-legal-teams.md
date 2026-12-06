@@ -133,3 +133,5 @@ These early 2026 rulings suggest that enterprise deployment and consumer deploym
 [^zylo-ai-pricing-what-s-the-true-ai-cost-for-busi]: **Zylo, AI Pricing: What's the True AI Cost for Businesses in 2026?** — "Consumption-based pricing and AI add-ons make budgets harder to predict and control." *Zylo, AI Pricing: What's the True AI Cost for Businesses in 2026?.* <https://zylo.com/blog/ai-cost/>
 
 [^north-carolina-bar-association-beyond-the-ban-wh]: **North Carolina Bar Association, Beyond the Ban: Why Your Law Firm Needs a Realistic AI Policy in 2026** — "A robust AI use policy is vital for balancing innovation with responsibility." *North Carolina Bar Association, Beyond the Ban: Why Your Law Firm Needs a Realistic AI Policy in 2026.* <https://www.ncbar.org/2026/01/13/beyond-the-ban-why-your-law-firm-needs-a-realistic-ai-policy-in-2026/>
+
+[Directory index](index.md)

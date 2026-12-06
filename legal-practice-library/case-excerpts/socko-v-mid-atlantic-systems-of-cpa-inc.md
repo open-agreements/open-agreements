@@ -41,7 +41,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `pennsylvania-statutory-gates`, `repayment-enforceability`, `restrictive-covenants-each-independently-includable`, `safest-structure`
 - source_cards: `pa-socko-four-part-gate`, `pa-socko-test-covs`, `pa-sop-socko-test-enf`, `pa-sop-socko-test-safe`, `socko-four-part-test`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Pennsylvania](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md), [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
+- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md), [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3155889/socko-d-v-mid-atantic-systems-of-cpa-inc-aplt/#:~:text=Consistent%20with%20this%20legal%20background%2C,legitimate%20interests%20of%20the%20employer.>
 
 ### socko-v-mid-atlantic-systems-of-cpa-inc-in-the-context-of-requiring-an-68fe583e {#socko-v-mid-atlantic-systems-of-cpa-inc-in-the-context-of-requiring-an-68fe583e}
@@ -50,7 +50,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `consideration`, `timing-and-execution-acknowledgements`
 - source_cards: `pa-socko-mid-employment`, `socko-mid-employment`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Pennsylvania](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
+- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3155889/socko-d-v-mid-atantic-systems-of-cpa-inc-aplt/#:~:text=In%20the%20context%20of%20requiring,to%20support%20the%20restrictive%20clause.>
 
 ### socko-v-mid-atlantic-systems-of-cpa-inc-more-specifically-the-mere-continuation-974571c3 {#socko-v-mid-atlantic-systems-of-cpa-inc-more-specifically-the-mere-continuation-974571c3}
@@ -68,5 +68,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `consideration`, `timing-and-execution-acknowledgements`
 - source_cards: `pa-socko-uwoa`, `socko-uwoa`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Pennsylvania](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
+- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3155889/socko-d-v-mid-atantic-systems-of-cpa-inc-aplt/#:~:text=we%20conclude%20that%20a%20construction,of%20employment%20would%20be%20unreasonable.>
+
+[Directory index](index.md)

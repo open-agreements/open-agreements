@@ -95,3 +95,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `klabacka-separate-property-agreement-transmutation`
 - cited_by: [Nevada Asset Protection Trusts: Self-Settled Spendthrift Trusts Under NRS Chapter 166](../asset-protection-trusts/us/nevada.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4550358/klabacka-vs-nelson-cw-66772/#:~:text=We%20conclude%20the%20SPA%20is%20a%20valid%20transmutation%20agreement%20and,was%20converted%20into%20separate%20property.>
+
+[Directory index](index.md)

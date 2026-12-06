@@ -2,11 +2,9 @@
 type: State Law Practice Guide
 title: Maine Consumer Privacy Law
 description: >-
-  Maine has no comprehensive consumer-privacy statute — LD 1822 was placed in
-  the Legislative Files (DEAD) on April 13, 2026 after the chambers insisted on
-  opposing enactment positions — but it has the nation's strictest ISP privacy
-  law (35-A M.R.S. § 9301, opt-in consent) plus a 30-day breach-notice clock
-  under the Notice of Risk to Personal Data Act.
+  Maine has no comprehensive consumer-privacy statute. Maine does have the
+  nation's strictest ISP privacy law (35-A M.R.S. § 9301, opt-in consent) plus a
+  30-day breach-notice clock under the Notice of Risk to Personal Data Act.
 resource: 'https://openagreements.org/practice-guides/privacy/us/maine'
 timestamp: '2026-06-11'
 tags:
@@ -16,7 +14,7 @@ tags:
 
 # Maine Consumer Privacy Law[^about]
 
-Maine has no comprehensive consumer-privacy statute — LD 1822 was placed in the Legislative Files (DEAD) on April 13, 2026 after the chambers insisted on opposing enactment positions — but it has the nation's strictest ISP privacy law (35-A M.R.S. § 9301, opt-in consent) plus a 30-day breach-notice clock under the Notice of Risk to Personal Data Act.
+Maine has no comprehensive consumer-privacy statute. Maine does have the nation's strictest ISP privacy law (35-A M.R.S. § 9301, opt-in consent) plus a 30-day breach-notice clock under the Notice of Risk to Personal Data Act.
 
 ## Which privacy laws apply to your business in Maine? {#which-privacy-laws-apply}
 
@@ -143,3 +141,5 @@ Public enforcement carries the heavier artillery. The substantive prohibition is
 [^utpa-ag-remedies]: **5 M.R.S. § 209** — "Whenever the Attorney General has reason to believe that a person is using or is about to use any method, act or practice declared by section 207 to be unlawful, and that proceedings would be in the public interest, the Attorney General may bring an action in the name of the State against the person to restrain by temporary or permanent injunction the use of the method, act or practice and the court may make such other orders or judgments as may be necessary to restore to any person who has suffered any ascertainable loss by reason of the use or employment of the unlawful method, act or practice, any moneys or property, real or personal, that may have been acquired by means of the method, act or practice." *5 M.R.S. § 209.* <https://legislature.maine.gov/statutes/5/title5sec209.html>
 
 [^utpa-ag-penalty]: **5 M.R.S. § 209** — "Each intentional violation of section 207 in which the Attorney General establishes that the conduct giving rise to the violation is either unfair or deceptive is a violation for which a civil penalty of not more than $10,000 shall be adjudged." *5 M.R.S. § 209.* <https://legislature.maine.gov/statutes/5/title5sec209.html>
+
+[Directory index](index.md)

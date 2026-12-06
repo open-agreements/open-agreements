@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `definitions`, `reasonableness-test`, `severability-and-reformation`, `tolling-during-breach`
 - source_cards: `roys-85-no-extension`, `roys-85-no-make-contracts`, `roys-85-no-make-contracts-reasonableness`, `roys-85-no-rewrite`, `roys-85-term-defs`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2359631/roys-orthopedic-inc-v-lavigne/#:~:text=The%20term%20of%20the%20noncompetition,make%20them%20for%20the%20parties.>
+
+[Directory index](index.md)

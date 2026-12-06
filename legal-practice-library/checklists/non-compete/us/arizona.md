@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Arizona
+title: Arizona Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Arizona employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Valley Medical Specialists v. Farber
   reasonableness test and Arizona's strict trim-only blue pencil, which strikes
   overbroad terms but never rewrites them.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Arizona[^about]
+# Arizona Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Arizona employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Valley Medical Specialists v. Farber reasonableness test and Arizona's strict trim-only blue pencil, which strikes overbroad terms but never rewrites them.
+A clause-by-clause reviewer checklist for Arizona employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Valley Medical Specialists v. Farber reasonableness test and Arizona's strict trim-only blue pencil, which strikes overbroad terms but never rewrites them.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -156,7 +156,7 @@ The four items below exist only on this Arizona page: the common-law reasonablen
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Arizona (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Arizona*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/arizona.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Arizona (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Arizona Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/arizona.
 
 [^farber-strict-cover]: **Valley Medical Specialists v. Farber** — "In light of the great public policy interest involved in covenants not to compete between physicians, each agreement will be strictly construed for reasonableness." *Valley Medical Specialists v. Farber, 194 Ariz. 363, 982 P.2d 1277 (1999).* <https://www.courtlistener.com/opinion/1253291/valley-medical-specialists-v-farber/#:~:text=In%20light%20of%20the%20great,be%20strictly%20construed%20for%20reasonableness.>
 
@@ -257,3 +257,5 @@ The four items below exist only on this Arizona page: the common-law reasonablen
 [^gann-goodwill-gate]: **Gann v. Morris** — "The sale of such a business necessarily includes the sale of good will and the purchaser has the right to assure himself as best he can of the transfer of the good will." *Gann v. Morris, 122 Ariz. 517, 596 P.2d 43 (Ct. App. 1979).* <https://www.courtlistener.com/opinion/1362794/gann-v-morris/#:~:text=The%20sale%20of%20such%20a,transfer%20of%20the%20good%20will.>
 
 [^berkadia-unreasonable-gate]: **Berkadia Real Estate Advisors LLC v. Wadlund** — "The Court finds that the scope of activity, the geographic scope, and the duration of the TCRA restrictive covenants, singularly and in combination, are unreasonable." *Berkadia Real Estate Advisors LLC v. Wadlund, No. CV-22-00049-TUC-CKJ, 2024 WL 4125533 (D. Ariz. June 27, 2024).* <https://www.govinfo.gov/app/details/USCOURTS-azd-4_22-cv-00049/USCOURTS-azd-4_22-cv-00049-10>
+
+[Directory index](index.md)

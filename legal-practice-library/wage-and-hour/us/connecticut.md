@@ -282,3 +282,5 @@ For a construction contract entered into on or after January 1, 2027, other than
 [^ct-construction-wage-claim-notice]: **Conn. Pub. Act 26-12, § 56 (amending Conn. Gen. Stat. § 31-72; pre-suit notice)** — "Not less than thirty days prior to bringing a civil action under this section, if a contractor is a party in such action, an employee shall provide notice of an alleged violation by the subcontractor to such contractor." *Conn. Pub. Act 26-12, § 56 (Conn. Gen. Stat. § 31-72(b), eff. Jan. 1, 2027)* <https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00012-R00HB-05003-PA.PDF>
 
 [^ct-construction-notice-exception]: **Conn. Pub. Act 26-12, § 56 (notice exception)** — "No employee shall be required to provide notice pursuant to this subsection if such employee has previously given notice to a contractor of either the same violation or a prior violation by the same subcontractor." *Conn. Pub. Act 26-12, § 56 (Conn. Gen. Stat. § 31-72(b), eff. Jan. 1, 2027)* <https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00012-R00HB-05003-PA.PDF>
+
+[Directory index](index.md)

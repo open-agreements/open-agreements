@@ -1,5 +1,8 @@
 # Au Update Log
 
+## 2026-12-05
+* **Update**: content(non-compete): reword 13 guide descriptions without em dashes (3bab47b)
+
 ## 2026-11-28
 * **Update**: content(non-compete/au): federal ban is a $190,100 exposure draft in NT, Tas, Vic, WA, SA and the national guide (382f790)
 

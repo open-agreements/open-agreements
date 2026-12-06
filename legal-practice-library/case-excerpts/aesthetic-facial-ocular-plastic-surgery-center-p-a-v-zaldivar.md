@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `physician-specific-notices-and-carve-outs`, `physicians`
 - source_cards: `nc-zaldivar-balance`, `q8-zaldivar-balance`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4601038/aesthetic-facial-ocular-plastic-surgery-ctr-pa-v-zaldivar/#:~:text=If%20ordering%20the%20covenantor%20to,refuse%20to%20enforce%20the%20covenant.>
 
 ### aesthetic-facial-ocular-plastic-surgery-center-p-a-v-zaldivar-this-court-considers-the-following-37fb565e {#aesthetic-facial-ocular-plastic-surgery-center-p-a-v-zaldivar-this-court-considers-the-following-37fb565e}
@@ -52,5 +52,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `physician-specific-notices-and-carve-outs`, `physicians`
 - source_cards: `nc-zaldivar-factors`, `q8-zaldivar-factors`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4601038/aesthetic-facial-ocular-plastic-surgery-ctr-pa-v-zaldivar/#:~:text=This%20Court%20considers%20the%20following,the%20selection%20of%20a%20physician.>
+
+[Directory index](index.md)

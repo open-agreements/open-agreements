@@ -74,3 +74,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hannaford-execution-party-witness`, `hannaford-party-may-not-witness`
 - cited_by: [Notary and Deed-Execution Requirements Under Connecticut Law](../deed-execution/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7914561/hannaford-v-mann/#:~:text=We%20are%20persuaded%20that%20the,of%20the%20deed%20cannot%20stand.>
+
+[Directory index](index.md)

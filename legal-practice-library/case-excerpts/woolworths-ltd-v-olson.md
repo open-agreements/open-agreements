@@ -121,3 +121,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `olson-interests-extend`
 - cited_by: [Non-Compete Enforceability in New South Wales](../non-compete/au/new-south-wales.md)
 - link_to_source: <https://www.caselaw.nsw.gov.au/decision/549fb2db3004262463b8633d>
+
+[Directory index](index.md)

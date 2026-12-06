@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-gallo-forfeiture`, `la-sop-gallo-forfeiture-enf`, `la-sop-gallo-forfeiture-final`, `la-sop-gallo-forfeiture-tr`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10611288/mashanna-gallo-v-greenpath-international-inc/#:~:text=We%20conclude%20the%20reimbursement%20of,contract%20was%20against%20public%20policy.>
+
+[Directory index](index.md)

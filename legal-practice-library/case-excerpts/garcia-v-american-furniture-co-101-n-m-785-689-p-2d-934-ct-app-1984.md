@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nm-garcia-economic-reality`
 - cited_by: [Wage and Hour Law in New Mexico](../wage-and-hour/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1432130/garcia-v-american-furniture-co/#:~:text=Facts%20such%20as%20pay%2C%20contract%2C%20control%20and%20voluntary%20action%20are,and%20managing%20the%20softball%20team.>
+
+[Directory index](index.md)

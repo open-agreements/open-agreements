@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nj-sop-wass-reason-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in New Jersey](../stay-or-pay/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1959626/wassermans-inc-v-township-of-middletown/#:~:text=So%20viewed%2C%20%E2%80%9Creasonableness%E2%80%9D%20emerges%20as,validity%20of%20stipulated%20damages%20clauses.>
+
+[Directory index](index.md)

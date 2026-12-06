@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `holiday-injury-outside-control-no-duty`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6084734/holiday-v-poffenbarger/#:~:text=Here%2C%20the%20Sigma%20Pi%20defendants,Lounge%2C%20215%20AD2d%20650%20%5B1995%5D).>
+
+[Directory index](index.md)

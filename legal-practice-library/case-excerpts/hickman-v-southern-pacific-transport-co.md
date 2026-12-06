@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-hickman-right-of-control-test`
 - cited_by: [Wage and Hour Law in Louisiana](../wage-and-hour/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1131722/hickman-ex-rel-iles-v-southern-pacific-transport-co/#:~:text=The%20law%20further%20recognizes%20that,right%20to%20do%20so%20exists.>
+
+[Directory index](index.md)

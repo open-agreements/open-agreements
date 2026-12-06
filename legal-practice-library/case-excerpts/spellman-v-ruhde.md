@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `spellman-shop-right-no-title`
 - cited_by: [Employee Invention Assignment in Wisconsin](../invention-assignment/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1799033/spellman-v-ruhde/#:~:text=Note%20that%20shop%20rights%20generally,the%20employee%20may%20have%20received.>
+
+[Directory index](index.md)

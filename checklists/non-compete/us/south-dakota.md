@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — South Dakota
+title: South Dakota Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for South Dakota employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under SDCL 53-9-11's statutory whitelist, the two-year and
   specified-area limits, the existing-customer rule, and the healthcare
   practitioner provision.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — South Dakota[^about]
+# South Dakota Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for South Dakota employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under SDCL 53-9-11's statutory whitelist, the two-year and specified-area limits, the existing-customer rule, and the healthcare practitioner provision.
+A clause-by-clause reviewer checklist for South Dakota employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under SDCL 53-9-11's statutory whitelist, the two-year and specified-area limits, the existing-customer rule, and the healthcare practitioner provision.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -160,7 +160,7 @@ The six items below exist only on this South Dakota page: they implement the cha
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Dakota (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — South Dakota*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/south-dakota.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Dakota (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *South Dakota Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/south-dakota.
 
 [^sd-5911-cover]: **S.D. Codified Laws § 53-9-11** — "Except as otherwise provided in § 53-9-11.2, an employee may agree with an employer at the time of employment or at any time during employment not to engage directly or indirectly in the same business or profession as that of the employer for any period not exceeding two years from the date of termination of the agreement and not to solicit existing customers of the employer within a specified county, first- or second-class municipality, or other specified area for any period not exceeding two years from the date of termination of the agreement, if the employer continues to carry on a like business therein." *S.D. Codified Laws § 53-9-11.* <https://sdlegislature.gov/Statutes/53-9-11>
 

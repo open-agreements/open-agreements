@@ -246,3 +246,5 @@ The fourth consequence is that the exceptions are real, not hypothetical. Morgan
 [^openai-zdr-customers-responsible-for-moderation]: **OpenAI, Data controls in the OpenAI platform** — "Customers who enable Modified Abuse Monitoring or Zero Data Retention are responsible for ensuring their users abide by OpenAI’s policies for safe and responsible use of AI and complying with any moderation and reporting requirements under applicable law." *OpenAI, Data controls in the OpenAI platform (retrieved Sept. 30, 2026).* <https://developers.openai.com/api/docs/guides/your-data>
 
 [^azure-human-review-off-under-modified-monitoring]: **Microsoft, Abuse monitoring (Azure OpenAI in Microsoft Foundry)** — "This human review abuse monitoring process won't take place if the customer has been approved for modified abuse monitoring." *Microsoft, Abuse monitoring, Microsoft Learn (updated May 19, 2026).* <https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/abuse-monitoring>
+
+[Directory index](index.md)

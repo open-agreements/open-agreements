@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Maine
+title: Maine Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Maine employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under 26 M.R.S. § 599-A's wage-floor ban, disclosure duties,
-  and delayed-effectiveness rule.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under 26 M.R.S. § 599-A's wage-floor ban, disclosure duties, and
+  delayed-effectiveness rule.
 resource: 'https://openagreements.org/checklists/non-compete/us/maine'
 timestamp: '2026-11-28'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Maine[^about]
+# Maine Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Maine employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under 26 M.R.S. § 599-A's wage-floor ban, disclosure duties, and delayed-effectiveness rule.
+A clause-by-clause reviewer checklist for Maine employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under 26 M.R.S. § 599-A's wage-floor ban, disclosure duties, and delayed-effectiveness rule.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -161,7 +161,7 @@ The seven items below exist only on this Maine page: they implement the wage-flo
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Maine (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Maine*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/maine.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Maine (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Maine Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/maine.
 
 [^me-599a-delayed-cover]: **26 M.R.S. § 599-A — Noncompete agreements** — "Except for a noncompete agreement between an employer and an allopathic physician or an osteopathic physician licensed under Title 32, chapter 48 or chapter 36, respectively, the terms of a noncompete agreement do not take effect until after one year of the employee's employment with the employer or a period of 6 months from the date the agreement was signed, whichever is later." *26 M.R.S. § 599-A(5).* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 

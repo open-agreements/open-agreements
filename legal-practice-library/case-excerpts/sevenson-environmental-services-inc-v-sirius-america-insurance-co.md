@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sevenson-certificate-estoppel-reliance`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5945274/sevenson-environmental-services-inc-v-sirius-america-insurance/#:~:text=Nevertheless%2C%20an%20insurance%20company%20that,151%20AD2d%20207%2C%20210%2D211%20%5B1989%5D).>
+
+[Directory index](index.md)

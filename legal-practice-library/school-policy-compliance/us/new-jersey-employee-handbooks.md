@@ -227,3 +227,5 @@ As of the November 22, 2026 review, the most recent Board record cited here is t
 [^catholic-bishop-facts]: **NLRB v. Catholic Bishop of Chicago** — "This case arises out of the National Labor Relations Board’s exercise of jurisdiction over lay faculty members at two groups of Catholic high schools." *NLRB v. Catholic Bishop of Chicago, 440 U.S. 490 (1979).* <https://www.govinfo.gov/content/pkg/USREPORTS-440/pdf/USREPORTS-440-490.pdf>
 
 [^catholic-bishop-church-schools]: **NLRB v. Catholic Bishop of Chicago** — "Accordingly, in the absence of a clear expression of Congress’ intent to bring teachers in church-operated schools within the jurisdiction of the Board, we decline to construe the Act in a manner that could in turn call upon the Court to resolve difficult and sensitive questions arising out of the guarantees of the First Amendment Religion Clauses." *NLRB v. Catholic Bishop of Chicago, 440 U.S. 490 (1979) (decided Mar. 21, 1979).* <https://www.govinfo.gov/content/pkg/USREPORTS-440/pdf/USREPORTS-440-490.pdf>
+
+[Directory index](index.md)

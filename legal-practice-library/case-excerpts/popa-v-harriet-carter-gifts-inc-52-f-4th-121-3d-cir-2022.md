@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `case-popa`
 - cited_by: [Pennsylvania Consumer Privacy Law](../privacy/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8403630/ashley-popa-v-harriet-carter-gifts-inc/#:~:text=Thus%20if%20someone%20consents%20to,WESCA%20does%20not%20impose%20liability.>
+
+[Directory index](index.md)

@@ -4,7 +4,7 @@ title: Employee Invention Assignment in West Virginia
 description: >-
   West Virginia has no employee-invention-assignment statute, so an assignment
   clause is bounded only by ordinary contract law, the common-law default rules,
-  and the federal patent and copyright overlay — not a California-style own-time
+  and the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
   unless hired to invent; the leading West Virginia-connected case is a Federal
   Circuit decision enforcing a written present-tense assignment in a West
@@ -22,7 +22,7 @@ tags:
 
 # Employee Invention Assignment in West Virginia[^about]
 
-West Virginia has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the leading West Virginia-connected case is a Federal Circuit decision enforcing a written present-tense assignment in a West Virginia university dispute, and a post-employment holdover clause would most likely be tested under West Virginia's general restrictive-covenant reasonableness framework, which no West Virginia case has yet applied to an invention-assignment clause in our review.
+West Virginia has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the leading West Virginia-connected case is a Federal Circuit decision enforcing a written present-tense assignment in a West Virginia university dispute, and a post-employment holdover clause would most likely be tested under West Virginia's general restrictive-covenant reasonableness framework, which no West Virginia case has yet applied to an invention-assignment clause in our review.
 
 ## Can a West Virginia employer require assignment of every invention? {#statutory-carve-out}
 

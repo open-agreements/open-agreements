@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `md-sop-credible-holding-enf`, `md-sop-credible-holding-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Maryland](../stay-or-pay/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10048642/credible-behavioral-health-v-johnson/#:~:text=Under%20the%20promissory%20note%20at,employee%20is%20fired%20or%20quits.>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `soto-scope`
 - cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/214787/soto-v-state-industrial-products-inc/#:~:text=For%20these%20reasons%2C%20we%20reject,consideration%20for%20an%20arbitration%20agreement.>
+
+[Directory index](index.md)

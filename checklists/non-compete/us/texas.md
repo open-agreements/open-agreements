@@ -1,12 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Texas
+title: Texas Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Texas employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under Tex. Bus. & Com. Code § 15.50's ancillary-agreement
-  test, mandatory reformation, and the physician and health-care-practitioner
-  buyout rules.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under Tex. Bus. & Com. Code § 15.50's ancillary-agreement test, mandatory
+  reformation, and the physician and health-care-practitioner buyout rules.
 resource: 'https://openagreements.org/checklists/non-compete/us/texas'
 timestamp: '2026-11-28'
 tags:
@@ -14,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Texas[^about]
+# Texas Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Texas employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under Tex. Bus. & Com. Code § 15.50's ancillary-agreement test, mandatory reformation, and the physician and health-care-practitioner buyout rules.
+A clause-by-clause reviewer checklist for Texas employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under Tex. Bus. & Com. Code § 15.50's ancillary-agreement test, mandatory reformation, and the physician and health-care-practitioner buyout rules.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -160,7 +159,7 @@ The six items below exist only on this Texas page: they implement the Covenants 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Texas (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Texas*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/texas.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Texas (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Texas Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/texas.
 
 [^tx-sheshunoff-cover]: **Alex Sheshunoff Management Services, L.P. v. Johnson** — "The fact that the employer was not bound to perform because he could have fired the employee is irrelevant; if he has performed, he has accepted the employee's offer and created a binding unilateral contract." *Alex Sheshunoff Mgmt. Servs., L.P. v. Johnson, 209 S.W.3d 644 (Tex. 2006).* <https://www.courtlistener.com/opinion/894789/alex-sheshunoff-management-services-lp-v-johnson/#:~:text=The%20fact%20that%20the%20employer,created%20a%20binding%20unilateral%20contract.>
 

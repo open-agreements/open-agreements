@@ -143,3 +143,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ne-er-aust-severable-waiver`, `ne-sop-aust-severable-final-pay`
 - cited_by: [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md), [Stay-or-Pay and Employee Repayment in Nebraska](../stay-or-pay/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2023018/suburban-air-freight-inc-v-aust/#:~:text=We%20conclude%20that%20paragraph%205,this%20provision%20from%20the%20agreement.>
+
+[Directory index](index.md)

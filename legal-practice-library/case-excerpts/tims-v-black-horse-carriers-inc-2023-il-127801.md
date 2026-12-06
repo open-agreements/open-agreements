@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `case-tims`
 - cited_by: [Illinois Consumer Privacy Law (BIPA)](../privacy/us/illinois.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9372460/tims-v-black-horse-carriers-inc/#:~:text=For%20the%20aforementioned%20reasons%2C%20we,controls%20claims%20under%20the%20Act.>
+
+[Directory index](index.md)

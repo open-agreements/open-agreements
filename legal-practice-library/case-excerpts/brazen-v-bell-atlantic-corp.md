@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `de-brazen-lee-builders-test`, `de-brazen-test-clawback`, `de-brazen-test-structure`, `de-brazen-test-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Delaware](../stay-or-pay/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1952344/brazen-v-bell-atlantic-corp/#:~:text=Analyzing%20the%20Validity%20of%20Liquidated%20Damages%20In,agreement%20will%20not%20be%20disturbed.%E2%80%9D>
+
+[Directory index](index.md)

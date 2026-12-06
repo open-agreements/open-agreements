@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `oubre-v-entergy-operations-inc-522-u-s-422-1998`
 - cited_by: [Business rationale documentation for AI-driven layoffs](../ai-layoffs/business-rationale-documentation.md)
 - link_to_source: <https://www.law.cornell.edu/supremecourt/text/522/422#:~:text=strict%2C%20unqualified%20statutory%20stricture>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `franklin-ray-limited-to-product-liability`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2287235/darrel-franklin-v-usx-corp/#:~:text=As%20did%20those%20two%20courts,the%20arena%20of%20product%20liability.>
+
+[Directory index](index.md)

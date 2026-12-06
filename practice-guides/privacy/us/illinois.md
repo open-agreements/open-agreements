@@ -4,7 +4,7 @@ title: Illinois Consumer Privacy Law (BIPA)
 description: >-
   Illinois has no comprehensive consumer-privacy act, but the Biometric
   Information Privacy Act (740 ILCS 14) is the most litigated state privacy
-  statute in the country — written consent and a public retention policy are
+  statute in the country. Written consent and a public retention policy are
   required, and private plaintiffs can sue for liquidated damages without
   proving actual harm.
 resource: 'https://openagreements.org/practice-guides/privacy/us/illinois'
@@ -16,7 +16,7 @@ tags:
 
 # Illinois Consumer Privacy Law (BIPA)[^about]
 
-Illinois has no comprehensive consumer-privacy act, but the Biometric Information Privacy Act (740 ILCS 14) is the most litigated state privacy statute in the country — written consent and a public retention policy are required, and private plaintiffs can sue for liquidated damages without proving actual harm.
+Illinois has no comprehensive consumer-privacy act, but the Biometric Information Privacy Act (740 ILCS 14) is the most litigated state privacy statute in the country. Written consent and a public retention policy are required, and private plaintiffs can sue for liquidated damages without proving actual harm.
 
 ## Which privacy laws apply to your business in Illinois? {#which-privacy-laws-apply}
 

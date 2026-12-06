@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `whittington-v-the-nordam-group-inc-429-f-3d-986`
 - cited_by: [Business rationale documentation for AI-driven layoffs](../ai-layoffs/business-rationale-documentation.md)
 - link_to_source: <https://www.courtlistener.com/opinion/166694/whittington-v-the-nordam-group-inc#:~:text=does%20not%20accord%20with%20the,criteria%20articulated%20by%20the%20employer>
+
+[Directory index](index.md)

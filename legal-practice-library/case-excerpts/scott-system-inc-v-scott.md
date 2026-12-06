@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `scott-hired-to-invent`
 - cited_by: [Employee Invention Assignment in Colorado](../invention-assignment/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1316345/scott-system-inc-v-scott/#:~:text=If%20an%20employee%E2%80%99s%20job%20duties,responsibilities%20belongs%20to%20the%20employer.>
+
+[Directory index](index.md)

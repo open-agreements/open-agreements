@@ -148,3 +148,5 @@ The private path is narrower than the public one, and its boundary comes from th
 [^stat-51-15-11-penalty]: **N.D. Cent. Code § 51-15-11** — "The court may assess for the benefit of the state a civil penalty of not more than five thousand dollars for each violation of this chapter or for each violation of chapter 51-12, 51-13, 51-14, or 51-18." *N.D. Cent. Code § 51-15-11.* <https://ndlegis.gov/cencode/t51c15.pdf>
 
 [^stat-51-15-12-limitations]: **N.D. Cent. Code § 51-15-12** — "Notwithstanding chapter 28-01, an action for relief under this chapter is barred if the claim is not commenced within four years after the claim for relief accrues. The period of limitation for a claim for relief may not be deemed to have accrued until the aggrieved party discovers the facts constituting the violation of this chapter." *N.D. Cent. Code § 51-15-12.* <https://ndlegis.gov/cencode/t51c15.pdf>
+
+[Directory index](index.md)

@@ -72,3 +72,5 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 - source_cards: `va-re-doe-panel`
 - cited_by: [School Policy Compliance in Virginia: Discrimination Law and Religious Employers](../school-policy-compliance/us/virginia-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/11037825/john-doe-v-catholic-relief-services/#:~:text=Judge%20Floyd%20wrote%20the%20majority,Quattlebaum%20wrote%20a%20dissenting%20opinion.>
+
+[Directory index](index.md)

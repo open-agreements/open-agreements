@@ -57,7 +57,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `extended-for-breach`, `notice-to-future-employers-and-other-third-parties`, `restrictive-covenants-each-independently-includable`, `severability-and-reformation`, `tolling-during-breach`
 - source_cards: `reddy-facially-unreasonable-void`, `reddy-tolling-facially-unreasonable`, `wv-reddy-void-cov`, `wv-reddy-void-notice`, `wv-reddy-void-sev`, `wv-reddy-void-toll`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — West Virginia](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
+- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=If%20the%20covenant%20is%20unreasonable,is%20utterly%20void%20and%20unenforceable.>
 
 ### reddy-v-community-health-foundation-of-man-if-the-reviewing-court-is-satisfied-a498da6f {#reddy-v-community-health-foundation-of-man-if-the-reviewing-court-is-satisfied-a498da6f}
@@ -102,7 +102,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `parties-and-cover-term-identification`, `restrictive-covenants-each-independently-includable`, `west-virginia-statutory-gates`
 - source_cards: `reddy-employer-burden`, `wv-reddy-burden-cov`, `wv-reddy-burden-cover`, `wv-reddy-burden-def`, `wv-reddy-burden-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — West Virginia](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
+- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=The%20employer%20must%20first%20show,has%20an%20interest%20requiring%20protection.>
 
 ### reddy-v-community-health-foundation-of-man-the-employer-must-show-that-the-297b5e04 {#reddy-v-community-health-foundation-of-man-the-employer-must-show-that-the-297b5e04}
@@ -120,7 +120,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `extended-for-breach`, `low-wage-workers`, `tolling-during-breach`, `west-virginia-statutory-gates`
 - source_cards: `reddy-employee-rule-of-reason`, `reddy-low-wage-undue-hardship`, `reddy-tolling-reasonableness-test`, `wv-reddy-test-gate`, `wv-reddy-test-toll`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — West Virginia](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
+- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=The%20three%2Ddimensional%20method%20of%20inquiry,to%20Compete%2C%E2%80%9D%20supra%2C%20at%20648.>
 
 ### reddy-v-community-health-foundation-of-man-the-trouble-with-this-arrangement-is-812471f2 {#reddy-v-community-health-foundation-of-man-the-trouble-with-this-arrangement-is-812471f2}
@@ -138,5 +138,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `confidentiality-and-trade-secret-treatment`, `definitions`, `trade-secrets-ndas`
 - source_cards: `reddy-trade-secrets-customer-lists`, `wv-reddy-assets-conf`, `wv-reddy-assets-def`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — West Virginia](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
+- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=Trade%20secrets%20are%20very%20unlikely,to%20permit%20their%20competitive%20use.>
+
+[Directory index](index.md)

@@ -70,3 +70,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `arthur-young-mere-permanence-consideration`, `arthur-young-mere-permanence-consideration-practice`
 - cited_by: [Employee Invention Assignment in Puerto Rico](../invention-assignment/us/puerto-rico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8588745/young-v-vega/#:~:text=Sin%20embargo%2C%20no%20se%20admitir%C3%A1,mera%20permanencia%20en%20el%20empleo.>
+
+[Directory index](index.md)

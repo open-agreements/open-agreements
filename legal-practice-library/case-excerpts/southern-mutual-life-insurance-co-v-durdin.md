@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `durdin-assignment-intent`
 - cited_by: [Employee Invention Assignment in Georgia](../invention-assignment/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5726484/southern-mutual-life-insurance-v-durdin/#:~:text=No%20special%20form%20of%20words,the%20property%20in%20the%20assignee.>
+
+[Directory index](index.md)

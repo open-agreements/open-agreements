@@ -62,3 +62,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ky-mouanda-economic-dependence-central`
 - cited_by: [Wage and Hour Law in Kentucky](../wage-and-hour/us/kentucky.md)
 - link_to_source: <https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/47faa9c0a9028678d04073e9a61e96171c3ab6a5ba857e2ebe164733cc8a68f9/download>
+
+[Directory index](index.md)

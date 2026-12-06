@@ -87,3 +87,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `hanna-nine-restraints`
 - cited_by: [Non-Competes in Australia](../non-compete/au.md), [Non-Compete Enforceability in New South Wales](../non-compete/au/new-south-wales.md)
 - link_to_source: <https://www.caselaw.nsw.gov.au/decision/549ff3313004262463c5979a>
+
+[Directory index](index.md)

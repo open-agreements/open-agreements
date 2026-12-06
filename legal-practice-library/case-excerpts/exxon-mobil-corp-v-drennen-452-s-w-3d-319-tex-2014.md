@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `exxon-mobil-v-drennen-2014-choice-of-law`
 - cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2831439/exxon-mobil-corporation-v-william-t-drennen-iii/#:~:text=We%20hold%20that%20the%20New,enforceable%20under%20New%20York%20law.>
+
+[Directory index](index.md)

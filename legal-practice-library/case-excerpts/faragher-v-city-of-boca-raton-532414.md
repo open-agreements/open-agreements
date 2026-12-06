@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `va-hb-faragher-policy`
 - cited_by: [School Policy Compliance in Virginia: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/virginia-employee-handbooks.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USREPORTS-524/pdf/USREPORTS-524-775.pdf>
+
+[Directory index](index.md)

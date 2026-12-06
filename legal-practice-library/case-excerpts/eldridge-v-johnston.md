@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `eldridge-reasonableness`
 - cited_by: [Employee Invention Assignment in Oregon](../invention-assignment/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1361832/eldridge-v-johnston/#:~:text=Three%20things%20are%20essential%20to,the%20interests%20of%20the%20public.>
+
+[Directory index](index.md)

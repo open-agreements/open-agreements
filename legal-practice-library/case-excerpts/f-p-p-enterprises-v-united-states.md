@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fpp-validity-situs-law`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1750119/fpp-enterprises-v-united-states/#:~:text=The%20validity%20of%20a%20trust,law%20in%20determining%20such%20questions.>
+
+[Directory index](index.md)

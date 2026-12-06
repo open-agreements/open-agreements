@@ -51,7 +51,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `massachusetts-statutory-gates`, `parent-company-enforcement`
 - source_cards: `anaplan-employer`, `anaplan-parent-not-employer`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
 - link_to_source: <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 ### anaplan-parent-lp-v-brennan-contrary-to-the-parent-and-the-845c2f50 {#anaplan-parent-lp-v-brennan-contrary-to-the-parent-and-the-845c2f50}
@@ -69,7 +69,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `massachusetts-statutory-gates`, `parties-and-cover-term-identification`
 - source_cards: `anaplan-direct-employer-signature-holding`, `anaplan-wrong-entity`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md)
 - link_to_source: <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 ### anaplan-parent-lp-v-brennan-for-the-foregoing-reasons-we-conclude-5659c24d {#anaplan-parent-lp-v-brennan-for-the-foregoing-reasons-we-conclude-5659c24d}
@@ -87,7 +87,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `massachusetts-statutory-gates`, `parent-company-enforcement`
 - source_cards: `anaplan-subsidiary-is-employer`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
 - link_to_source: <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 ### anaplan-parent-lp-v-brennan-the-agreement-was-signed-by-the-ac26269a {#anaplan-parent-lp-v-brennan-the-agreement-was-signed-by-the-ac26269a}
@@ -96,7 +96,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `parent-company-enforcement`, `parties-and-cover-term-identification`, `recent-developments`
 - source_cards: `anaplan-parent-signed-not-employer`, `anaplan-parent-signed-not-subsidiary`, `rd-anaplan-parent-signed-not-subsidiary`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
 - link_to_source: <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 
 ### anaplan-parent-lp-v-brennan-the-parent-does-not-contend-that-a9bd0ca0 {#anaplan-parent-lp-v-brennan-the-parent-does-not-contend-that-a9bd0ca0}
@@ -107,3 +107,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `anaplan-no-joint-employer-claim`
 - cited_by: [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
 - link_to_source: <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
+
+[Directory index](index.md)

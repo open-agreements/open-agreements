@@ -55,3 +55,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `segal-no-public-policy-tail-right`
 - cited_by: [Directors and Officers Insurance for Affiliates in New York](../directors-and-officers-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5831921/segal-co-v-certain-underwriters-at-lloyds/#:~:text=We%20therefore%20hold%20that%20the,sell%20ERP%20coverage%20to%20plaintiff.>
+
+[Directory index](index.md)

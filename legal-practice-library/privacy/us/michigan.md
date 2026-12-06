@@ -3,10 +3,10 @@ type: State Law Practice Guide
 title: Michigan Consumer Privacy Law
 description: >-
   Michigan has no comprehensive consumer-privacy act. The operative state laws
-  are sectoral — the Preservation of Personal Privacy Act (a
+  are sectoral: the Preservation of Personal Privacy Act (a
   reading-and-viewing-records law with a private right of action and an active
   class-action docket), the Identity Theft Protection Act's breach-notice duty,
-  and the Michigan Consumer Protection Act — plus the federal overlay (FTC Act §
+  and the Michigan Consumer Protection Act, plus the federal overlay (FTC Act §
   5, GLBA, HIPAA, COPPA).
 resource: 'https://openagreements.org/practice-guides/privacy/us/michigan'
 timestamp: '2026-11-28'
@@ -17,7 +17,7 @@ tags:
 
 # Michigan Consumer Privacy Law[^about]
 
-Michigan has no comprehensive consumer-privacy act. The operative state laws are sectoral — the Preservation of Personal Privacy Act (a reading-and-viewing-records law with a private right of action and an active class-action docket), the Identity Theft Protection Act's breach-notice duty, and the Michigan Consumer Protection Act — plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+Michigan has no comprehensive consumer-privacy act. The operative state laws are sectoral: the Preservation of Personal Privacy Act (a reading-and-viewing-records law with a private right of action and an active class-action docket), the Identity Theft Protection Act's breach-notice duty, and the Michigan Consumer Protection Act, plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 
 ## Which privacy laws apply to your business in Michigan? {#which-privacy-laws-apply}
 
@@ -162,3 +162,5 @@ That statutory-damages remedy, multiplied across a subscriber list, is what buil
 [^q6-itpa-fines]: **MCL 445.72(13)** — "The attorney general or a prosecuting attorney may bring an action to recover a civil fine under this section." *MCL 445.72(13).* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-72>
 
 [^q6-itpa-civil-remedies]: **MCL 445.72(15)** — "Subsections (12) and (13) do not affect the availability of any civil remedy for a violation of state or federal law." *MCL 445.72(15).* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-72>
+
+[Directory index](index.md)

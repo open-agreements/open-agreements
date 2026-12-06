@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `assignment-and-successors`, `successor-assignment`
 - source_cards: `herring-not-enforceable`, `ms-herring-assignment`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Mississippi](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md)
+- cited_by: [Mississippi Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5104773/herring-gas-co-v-pine-belt-gas-inc/#:~:text=We%20find%20that%20the%20covenant,it%20occurred%20after%20Rutland%E2%80%99s%20resignation.>
+
+[Directory index](index.md)

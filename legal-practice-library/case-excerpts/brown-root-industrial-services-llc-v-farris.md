@@ -31,7 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-nonsolicitation`, `restrictive-covenants-each-independently-includable`
 - source_cards: `farris-not-governed`, `la-farris-not-governed-cov`, `la-farris-not-governed-defs`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Louisiana](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
+- cited_by: [Louisiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
 - link_to_source: <https://caselaw.findlaw.com/court/la-court-of-appeal/116318576.html>
 
 ### brown-root-industrial-services-llc-v-farris-in-fact-the-entire-agreement-is-905e5935 {#brown-root-industrial-services-llc-v-farris-in-fact-the-entire-agreement-is-905e5935}
@@ -40,7 +40,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `employee-nonsolicitation`, `louisiana-statutory-gates`
 - source_cards: `farris-no-duration`, `la-farris-no-duration-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Louisiana](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
+- cited_by: [Louisiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
 - link_to_source: <https://caselaw.findlaw.com/court/la-court-of-appeal/116318576.html>
 
 ### brown-root-industrial-services-llc-v-farris-nevertheless-a-review-of-the-limited-6f888d72 {#brown-root-industrial-services-llc-v-farris-nevertheless-a-review-of-the-limited-6f888d72}
@@ -49,5 +49,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-nonsolicitation`, `louisiana-statutory-gates`, `restrictive-covenants-each-independently-includable`
 - source_cards: `farris-reasonable`, `la-farris-reasonable-cov`, `la-farris-reasonable-defs`, `la-farris-reasonable-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Louisiana](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
+- cited_by: [Louisiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
 - link_to_source: <https://caselaw.findlaw.com/court/la-court-of-appeal/116318576.html>
+
+[Directory index](index.md)

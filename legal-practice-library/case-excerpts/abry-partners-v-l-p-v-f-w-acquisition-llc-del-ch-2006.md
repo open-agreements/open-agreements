@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `abry-fraud-limit`, `abry-lies-not-capped`, `abry-lies-not-capped-seller-exposure`
 - cited_by: [Small-Business Asset Purchase Agreements: After Closing](../asset-purchase-after-closing/us.md), [Buying an App Business in the United States](../buying-an-app-business/us.md), [Selling an App Business in the United States](../selling-an-app-business/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2167386/abry-partners-v-lp-v-f-w-acquisition-llc/#:~:text=For%20these%20reasons%2C%20when%20a,or%20for%20full%20compensatory%20damages.>
+
+[Directory index](index.md)

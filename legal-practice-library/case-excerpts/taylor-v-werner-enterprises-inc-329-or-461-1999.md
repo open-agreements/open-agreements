@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `or-er-taylor-duty`, `or-er-taylor-waiver`, `or-sop-taylor-potential-liability`, `or-sop-taylor-potential-liability-clawback`, `or-sop-taylor-potential-liability-final-pay`, `or-sop-taylor-potential-liability-safest`
 - cited_by: [Employee Expense Reimbursement in Oregon](../expense-reimbursement/us/oregon.md), [Stay-or-Pay and Employee Repayment in Oregon](../stay-or-pay/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/836395/taylor-v-werner-enterprises-inc/#:~:text=The%20wording%20of%20ORS%20652.610(3)(b),that%20supports%20a%20lawful%20deduction.>
+
+[Directory index](index.md)

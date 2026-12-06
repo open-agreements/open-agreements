@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Utah
+title: Utah Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Utah employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under the Post-Employment Restrictions Act's one-year cap,
-  employer fee-shifting, and the 2026 healthcare and veterinarian bans.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under the Post-Employment Restrictions Act's one-year cap, employer
+  fee-shifting, and the 2026 healthcare and veterinarian bans.
 resource: 'https://openagreements.org/checklists/non-compete/us/utah'
 timestamp: '2026-06-11'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Utah[^about]
+# Utah Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Utah employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Post-Employment Restrictions Act's one-year cap, employer fee-shifting, and the 2026 healthcare and veterinarian bans.
+A clause-by-clause reviewer checklist for Utah employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Post-Employment Restrictions Act's one-year cap, employer fee-shifting, and the 2026 healthcare and veterinarian bans.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Utah page: they implement the common-law
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Utah (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Utah*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/utah.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Utah (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Utah Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/utah.
 
 [^ut-hc-ban-cover]: **Utah Code § 34-51-201** — "On or after May 6, 2026, a person and a healthcare worker may not enter into a healthcare non-compete agreement." *Utah Code Ann. § 34-51-201(1)(b).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S201.html>
 
@@ -252,3 +252,5 @@ The five items below exist only on this Utah page: they implement the common-law
 [^ut-carve-exclusion-gate]: **Utah Code § 34-51-102** — "‘Non-compete agreement’ does not include: (i) a nonsolicitation agreement; (ii) a nondisclosure agreement; or (iii) a confidentiality agreement." *Utah Code Ann. § 34-51-102(8)(b).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S102.html>
 
 [^ut-fee-shift-gate]: **Utah Code § 34-51-301** — "the employer is liable for the employee's: (1) costs associated with arbitration; (2) attorney fees and court costs; and (3) actual damages." *Utah Code Ann. § 34-51-301.* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S301.html>
+
+[Directory index](index.md)

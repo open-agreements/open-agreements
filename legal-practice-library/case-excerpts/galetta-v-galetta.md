@@ -119,3 +119,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `galetta-certificate-nonconforming`
 - cited_by: [Notary and Deed-Execution Requirements Under New York Law](../deed-execution/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5642248/galetta-v-galetta/#:~:text=Thus%2C%20we%20agree%20with%20the,not%20conform%20with%20statutory%20requirements.>
+
+[Directory index](index.md)

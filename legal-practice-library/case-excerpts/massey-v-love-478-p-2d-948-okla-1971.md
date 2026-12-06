@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ok-sop-massey-burden`, `ok-sop-massey-burden-enforcement`
 - cited_by: [Stay-or-Pay and Employee Repayment in Oklahoma](../stay-or-pay/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1434976/massey-v-love/#:~:text=As%20the%20record%20now%20stands,defendant%20to%20make%20such%20proof.>
+
+[Directory index](index.md)

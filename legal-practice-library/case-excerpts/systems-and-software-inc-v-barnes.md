@@ -47,7 +47,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `alternatives`, `confidentiality-and-trade-secret-treatment`, `definitions`, `employee-non-compete-enforceability`, `restrictive-covenants-each-independently-includable`, `vermont-statutory-gates`
 - source_cards: `alternatives-barnes-restatement-framing`, `barnes-reasonableness-public-policy`, `barnes-restatement-confidentiality`, `barnes-restatement-covenants`, `barnes-restatement-defs`, `barnes-restatement-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=Like%20many%20other%20courts%2C%20this,likely%20injury%20to%20the%20public.%E2%80%9D>
 
 ### systems-and-software-inc-v-barnes-noncompetition-agreements-may-protect-76eea322 {#systems-and-software-inc-v-barnes-noncompetition-agreements-may-protect-76eea322}
@@ -56,7 +56,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `non-solicitation`, `reasonableness-test`, `restrictive-covenants-each-independently-includable`
 - source_cards: `barnes-goodwill-covenants`, `barnes-goodwill-defs`, `barnes-legitimate-interest-not-only-trade-secrets`, `nonsolicit-barnes-interest`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=noncompetition%20agreements%20may%20protect%20legitimate,secrets%20and%20confidential%20customer%20information.>
 
 ### systems-and-software-inc-v-barnes-nonetheless-we-will-enforce-such-fe5d4867 {#systems-and-software-inc-v-barnes-nonetheless-we-will-enforce-such-fe5d4867}
@@ -92,5 +92,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `restrictive-covenants-each-independently-includable`, `training-repayment`
 - source_cards: `barnes-proceed-with-caution`, `barnes-restatement-framing`, `vt-sop-sys-caution-training`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md), [Stay-or-Pay and Employee Repayment in Vermont](../stay-or-pay/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md), [Stay-or-Pay and Employee Repayment in Vermont](../stay-or-pay/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=We%20have%20stated%20that%20%E2%80%9Cwe,commercial%20activity%20of%20their%20choice.>
+
+[Directory index](index.md)

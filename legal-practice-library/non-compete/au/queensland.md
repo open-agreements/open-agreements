@@ -5,7 +5,7 @@ description: >-
   In Queensland a post-employment non-compete is presumptively void as a
   restraint of trade and binds a former employee only so far as it is
   reasonable; Queensland has no statutory read-down power, so courts apply the
-  common-law blue-pencil rule only — they can delete severable words but cannot
+  common-law blue-pencil rule only. They can delete severable words but cannot
   rewrite an overbroad clause, and a clause that severance cannot save fails
   entirely.
 resource: 'https://openagreements.org/practice-guides/non-compete/au/queensland'
@@ -18,7 +18,7 @@ tags:
 
 # Non-Compete Enforceability in Queensland[^about]
 
-In Queensland a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Queensland has no statutory read-down power, so courts apply the common-law blue-pencil rule only — they can delete severable words but cannot rewrite an overbroad clause, and a clause that severance cannot save fails entirely.
+In Queensland a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Queensland has no statutory read-down power, so courts apply the common-law blue-pencil rule only. They can delete severable words but cannot rewrite an overbroad clause, and a clause that severance cannot save fails entirely.
 
 ## Are employee non-competes enforceable in Queensland? {#enforceability}
 
@@ -268,3 +268,5 @@ The same High Court restraint-of-trade doctrine that governs Queensland non-comp
 [^qld-empns-lindner]: **Lindner v Murdock's Garage** — "An employer must be prepared to face the competition of a former employee if it comes." *Lindner v Murdock's Garage [1950] HCA 48; (1950) 83 CLR 628 (per McTiernan J).* <https://www.hcourt.gov.au/sites/default/files/eresources/1950/HCA/48.pdf>
 
 [^qld-empns-aeci-interest]: **AECI Australia Pty Ltd v Convey** — "It may restrain the employee from being involved with a competitive business that could use the confidential information." *AECI Australia Pty Ltd v Convey [2020] QSC 207 (Bradley J), quoting Just Group Ltd v Peck (2016) 344 ALR 162.* <https://archive.sclqld.org.au/qjudgment/2020/QSC20-207.pdf>
+
+[Directory index](index.md)

@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `al-sop-watwood-payment-is-restraint`, `al-sop-watwood-payment-is-restraint-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alabama](../stay-or-pay/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1833120/associated-surgeons-pa-v-watwood/#:~:text=We%20are%20convinced%20that%20a,meaning%20of%20%C2%A7%2022%2C%20supra.>
+
+[Directory index](index.md)

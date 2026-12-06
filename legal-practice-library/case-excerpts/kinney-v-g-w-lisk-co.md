@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `kinney-hogeland-tenant-insurance-upheld`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5690122/kinney-v-g-w-lisk-co/#:~:text=We%20have%20previously%20upheld%20similar,General%20Obligations%20Law%20%C2%A7%205%2D321%5D).>
+
+[Directory index](index.md)

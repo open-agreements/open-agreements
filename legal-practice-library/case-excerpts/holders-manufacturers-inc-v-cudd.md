@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cudd-fruits-of-ingenuity`
 - cited_by: [Employee Invention Assignment in Idaho](../invention-assignment/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1373967/holders-manufacturers-inc-v-cudd/#:~:text=Unless%20there%20were%20express%20terms%2C,the%20acquisition%20of%20property%20rights.>
+
+[Directory index](index.md)

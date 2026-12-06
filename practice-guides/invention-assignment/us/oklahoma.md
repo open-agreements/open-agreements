@@ -2,7 +2,7 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Oklahoma
 description: >-
-  Oklahoma has no employee-invention-assignment statute in either direction — no
+  Oklahoma has no employee-invention-assignment statute in either direction: no
   California-style own-time carve-out or notice duty, and no
   employer-acquisition default. Under Amoco Production Co. v. Lindley an
   employee's invention remains the employee's absent an express or implied
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Oklahoma[^about]
 
-Oklahoma has no employee-invention-assignment statute in either direction — no California-style own-time carve-out or notice duty, and no employer-acquisition default. Under Amoco Production Co. v. Lindley an employee's invention remains the employee's absent an express or implied agreement, and an undefined contractual invention captures only patentable subject matter; the hired-to-invent exception operates as Oklahoma implied-in-fact contract law under Skycam, LLC v. Bennett, and a post-employment holdover clause that functions as a restraint faces outright voidness under 15 O.S. § 217 rather than reasonableness balancing.
+Oklahoma has no employee-invention-assignment statute in either direction: no California-style own-time carve-out or notice duty, and no employer-acquisition default. Under Amoco Production Co. v. Lindley an employee's invention remains the employee's absent an express or implied agreement, and an undefined contractual invention captures only patentable subject matter; the hired-to-invent exception operates as Oklahoma implied-in-fact contract law under Skycam, LLC v. Bennett, and a post-employment holdover clause that functions as a restraint faces outright voidness under 15 O.S. § 217 rather than reasonableness balancing.
 
 ## Can an Oklahoma employer require assignment of every invention? {#statutory-carve-out}
 

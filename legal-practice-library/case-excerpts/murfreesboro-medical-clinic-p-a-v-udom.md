@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `health-care-providers`, `tennessee-statutory-gates`
 - source_cards: `tn-gate-udom-void`, `udom-void`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Tennessee](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1058272/murfreesboro-medical-clinic-pa-v-udom/#:~:text=We%20hold%20that%20except%20for,compete%20are%20unenforceable%20and%20void.>
+
+[Directory index](index.md)

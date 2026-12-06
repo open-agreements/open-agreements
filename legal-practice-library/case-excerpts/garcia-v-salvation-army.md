@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-garcia-roe`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4603413/ann-garcia-v-salvation-army/#:~:text=Because%20the%20ROE%20permits%20religious,practice%20%E2%80%9Copposed%E2%80%9D%20is%20not%20%E2%80%9Cunlawful.%E2%80%9D>
+
+[Directory index](index.md)

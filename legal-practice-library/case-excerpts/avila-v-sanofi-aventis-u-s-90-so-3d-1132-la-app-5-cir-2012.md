@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-avila-installments`, `la-sop-avila-installments-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5059363/avila-v-sanofi-aventis-us/#:~:text=The%20bonus%20was%20to%20be,and%202011%20in%20three%20installments.>
+
+[Directory index](index.md)

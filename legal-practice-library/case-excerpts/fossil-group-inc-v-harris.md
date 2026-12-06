@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-fossil-supervisor-reserved`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9567325/fossil-group-inc-v-nicole-harris/#:~:text=We%20express%20no%20opinion%20on,21.142%20of%20the%20Labor%20Code.>
+
+[Directory index](index.md)

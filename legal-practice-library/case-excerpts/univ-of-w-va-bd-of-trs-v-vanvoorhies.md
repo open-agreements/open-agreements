@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wvu-vanvoorhies-enforced`
 - cited_by: [Employee Invention Assignment in West Virginia](../invention-assignment/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/776388/university-of-west-virginia-board-of-trustees-v-vanvoorhies/#:~:text=Because%20the%20'970%20assignment%20expressly,by%20refusing%20to%20do%20so.>
+
+[Directory index](index.md)

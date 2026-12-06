@@ -4,9 +4,9 @@ title: >-
   Privacy Policies: What U.S. State Privacy Laws Require a Business to Post,
   Say, and Honor
 description: >-
-  The cross-state framework for consumer privacy policies — who must post one,
+  The cross-state framework for consumer privacy policies (who must post one,
   what it must disclose, which consumer rights and consent duties attach, and
-  who enforces it — with links to every state's practice note and the 50-state
+  who enforces it), with links to every state's practice note and the 50-state
   survey.
 resource: 'https://openagreements.org/practice-guides/privacy/us'
 timestamp: '2026-11-28'
@@ -16,7 +16,7 @@ tags:
 
 # Privacy Policies: What U.S. State Privacy Laws Require a Business to Post, Say, and Honor[^about]
 
-The cross-state framework for consumer privacy policies — who must post one, what it must disclose, which consumer rights and consent duties attach, and who enforces it — with links to every state's practice note and the 50-state survey.
+The cross-state framework for consumer privacy policies (who must post one, what it must disclose, which consumer rights and consent duties attach, and who enforces it), with links to every state's practice note and the 50-state survey.
 
 ## Which businesses are required to post a privacy policy? {#who-must-post-a-privacy-policy}
 

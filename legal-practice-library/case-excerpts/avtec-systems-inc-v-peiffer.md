@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `avtec-scope-of-employment-default`
 - cited_by: [Employee Invention Assignment in Virginia](../invention-assignment/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/667588/avtec-systems-incorporated-v-jeffrey-g-peiffer-kisak-kisak-incorporated/#:~:text=conduct%20is%20within%20the%20scope,purpose%20to%20serve%20the%20master.%22>
+
+[Directory index](index.md)

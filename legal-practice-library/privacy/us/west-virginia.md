@@ -120,3 +120,5 @@ The enforcement picture for a West Virginia-facing privacy program therefore has
 [^stat-104-penalty]: **W. Va. Code § 46A-2A-104** — "No civil penalty may be assessed in an action unless the court finds that the defendant has engaged in a course of repeated and willful violations of this article. No civil penalty shall exceed $150,000 per breach of security of the system or series of breaches of a similar nature that are discovered in a single investigation." *W. Va. Code § 46A-2A-104(b).* <https://code.wvlegislature.gov/46A-2A-104/>
 
 [^stat-104c-fininst]: **W. Va. Code § 46A-2A-104** — "A violation of this article by a licensed financial institution shall be enforceable exclusively by the financial institution's primary functional regulator." *W. Va. Code § 46A-2A-104(c).* <https://code.wvlegislature.gov/46A-2A-104/>
+
+[Directory index](index.md)

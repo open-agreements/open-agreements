@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sage-realty-corp-v-proskauer-rose-goetz-mendelso`, `sage-realty-corp-v-proskauer-rose-goetz-mendelso-2`
 - cited_by: [Consequences of switching outside counsel](../outside-counsel/switching-counsel-consequences.md)
 - link_to_source: <https://law.justia.com/cases/new-york/court-of-appeals/1997/91-n-y-2d-30-0.html#:~:text=Affording%20the%20client%20presumptive%20access,representation%20in%20a%20given%20matter.>
+
+[Directory index](index.md)

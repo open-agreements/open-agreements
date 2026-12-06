@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `united-states-v-massachusetts-institute-of-techn`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://caselaw.findlaw.com/us-1st-circuit/1074678.html>
+
+[Directory index](index.md)

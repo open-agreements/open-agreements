@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vanderbilt-third-party-discretionary-trust`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6005489/vanderbilt-credit-corp-v-chase-manhattan-bank-n-a/#:~:text=Where%20there%20is%20a%20discretionary,Trusts%20%5B3d%20ed%5D%2C%20%C2%A7%20155).>
+
+[Directory index](index.md)

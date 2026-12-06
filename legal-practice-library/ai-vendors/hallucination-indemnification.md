@@ -159,3 +159,5 @@ The interesting disagreement is not whether hallucination indemnity exists today
 [^orrick-8-intellectual-property-and-commercial-qu-2]: **Orrick commentary** — "Companies are not immune from legal, regulatory and ethical concerns created by generative AI tools merely because they are a ‘user’ and not the ‘developer.’" *Orrick, 8 Intellectual Property and Commercial Questions to Ask Your Generative AI Tool Provider.* <https://www.orrick.com/en/Insights/2023/08/Eight-Intellectual-Property-and-Commercial-Questions-to-Ask-Your-Generative-AI-Tool-Provider>
 
 [^morgan-lewis-contract-corner-ensuring-ip-provisi-3]: **Morgan Lewis commentary** — "it is important that contracts relating to the use of GenAI and its outputs address the ownership/licensing of such GenAI outputs in order to document the agreement of the parties in the absence of legislative protections." *Morgan Lewis, Contract Corner: Ensuring IP Provisions Are Fit for GenAI.* <https://www.morganlewis.com/blogs/sourcingatmorganlewis/2024/06/contract-corner-ensuring-ip-provisions-are-fit-for-genai>
+
+[Directory index](index.md)

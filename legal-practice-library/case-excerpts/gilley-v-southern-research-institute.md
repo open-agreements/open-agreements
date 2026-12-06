@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gilley-clause-operative`, `gilley-clause-operative-practice`, `gilley-contract-basis`
 - cited_by: [Employee Invention Assignment in Alabama](../invention-assignment/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5010196/gilley-v-southern-research-institute/#:~:text=When%20he%20was%20hired%20by,and%20exclusive%20property%20of%20%5BSRI%5D.%E2%80%9D>
+
+[Directory index](index.md)

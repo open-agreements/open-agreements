@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sermons-standard`
 - cited_by: [Employee Invention Assignment in South Carolina](../invention-assignment/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1368543/sermons-v-caine-estes-insurance-agency-inc/#:~:text=The%20enforceability%20of%20a%20noncompetition,supported%20by%20a%20valuable%20consideration.%E2%80%9D>
+
+[Directory index](index.md)

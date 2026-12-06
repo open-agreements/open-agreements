@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `oh-samson-manifestly-inequitable-clawback`, `oh-samson-manifestly-inequitable-enforceable`
 - cited_by: [Stay-or-Pay and Employee Repayment in Ohio](../stay-or-pay/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6867579/samson-sales-inc-v-honeywell-inc/#:~:text=However%2C%20reasonable%20compensation%20for%20actual,regard%20it%20as%20a%20penalty.>
+
+[Directory index](index.md)

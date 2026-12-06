@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `extended-for-breach`, `tolling-during-breach`
 - source_cards: `ne-brown-unlimited-def`, `ne-brown-unlimited-toll`, `q11-brown-reasonableness`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1948918/securities-acceptance-corporation-v-brown/#:~:text=A%20contract%20in%20restraint%20of,against%20public%20policy%20and%20void.>
 
 ### securities-acceptance-corp-v-brown-there-are-three-general-requirements-a39a7f26 {#securities-acceptance-corp-v-brown-there-are-three-general-requirements-a39a7f26}
@@ -43,5 +43,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `employee-non-solicitation`, `nebraska-statutory-gates`, `trade-secrets`
 - source_cards: `ne-brown-three-part-def`, `ne-brown-three-part-gate`, `ne-ens-brown`, `q1-brown-three-part-test`, `q10-brown-reasonableness`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1948918/securities-acceptance-corporation-v-brown/#:~:text=There%20are%20three%20general%20requirements,and%20oppressive%20on%20the%20employee.>
+
+[Directory index](index.md)

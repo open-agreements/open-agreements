@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gemco-shop-right`
 - cited_by: [Employee Invention Assignment in Ohio](../invention-assignment/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4027978/gemco-engineering-mfg-co-v-henderson/#:~:text=Where%20an%20employee%2C%20even%20though,device%20invented%20by%20the%20employee.>
+
+[Directory index](index.md)

@@ -277,3 +277,5 @@ Under the public-works misclassification law, the attorney general is authorized
 [^mo-attorney-general-misclassification-injunction]: **Mo. Rev. Stat. § 285.512** — "Whenever the attorney general has reason to believe that an employer is engaging in any conduct that would be a violation of sections 285.500 to 285.515, the attorney general may seek an injunction prohibiting the employer from engaging in such conduct. The attorney general may bring an action for injunctive relief in the circuit court of any county where the alleged violation is occurring or about to occur." *Mo. Rev. Stat. § 285.512* <https://revisor.mo.gov/main/OneSection.aspx?section=285.512>
 
 [^mo-attorney-general-misclassification-consent-judgment]: **Mo. Rev. Stat. § 285.515** — "The attorney general may enter into a consent judgment with any person alleged to have violated sections 285.500 to 285.515." *Mo. Rev. Stat. § 285.515* <https://revisor.mo.gov/main/OneSection.aspx?section=285.515>
+
+[Directory index](index.md)

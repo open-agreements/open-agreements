@@ -197,3 +197,5 @@ Phrasing library for [REQ-privacy-law.privacy-policy.describe-third-party-recipi
 - detected_by: A only; no action
 - captured: 2026-06-26T18:10:32.587Z
 - link_to_source: <https://www.loews.com/privacy-policy/default.aspx>
+
+[Directory index](index.md)

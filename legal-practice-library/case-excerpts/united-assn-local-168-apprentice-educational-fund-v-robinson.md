@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `oh-robinson-work-or-pay-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Ohio](../stay-or-pay/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10625177/united-assn-local-168-apprentice-educational-fund-v-robinson/#:~:text=Instead%2C%20the%20provision%20at%20issue,whether%20they%20complete%20their%20apprenticeship.>
+
+[Directory index](index.md)

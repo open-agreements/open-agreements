@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-leprettre-bad-faith`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6653323/leprettre-v-rcs-llc/#:~:text=We%20find%20that%20RCS%20did,for%20work%20done%20on%20appeal.>
+
+[Directory index](index.md)

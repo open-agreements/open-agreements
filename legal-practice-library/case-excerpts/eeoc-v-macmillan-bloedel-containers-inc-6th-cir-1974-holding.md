@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `p2-macmillan-holding`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8907332/equal-employment-opportunity-commission-v-macmillan-bloedel-containers/#:~:text=We%20emphasize%20that%20the%20liability,but%20rather%20mandates%20its%20application.>
+
+[Directory index](index.md)

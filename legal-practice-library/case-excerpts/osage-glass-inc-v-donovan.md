@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `osage-customer-contacts`
 - cited_by: [Non-Competes in Missouri](../non-compete/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1781769/osage-glass-inc-v-donovan/#:~:text=If%20the%20covenant%20is%20lawful,customers%20exists%2C%20enforcement%20is%20appropriate.>
+
+[Directory index](index.md)

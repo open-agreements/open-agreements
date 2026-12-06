@@ -151,3 +151,5 @@ The Illinois Attorney General may bring or intervene in a civil action when ther
 [^il-ifwa-ag-enforcement]: **820 ILCS 90/30** — "In addition, the Attorney General may request and the court may impose a civil penalty not to exceed $5,000 for each violation or $10,000 for each repeat violation within a 5-year period. For purposes of this Section, each violation of this Act for each person who was subject to an agreement in violation of this Act shall constitute a separate and distinct violation." *820 ILCS 90/30(a), (d)(1)* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K30.htm>
 
 [^il-mudron-choice-of-law]: **Brown & Brown, Inc. v. Mudron** — "Florida law, which specifically prohibits considering the hardship a restrictive covenant imposes upon an individual employee, is contrary to Illinois’s fundamental public policy." *Brown & Brown, Inc. v. Mudron, 379 Ill. App. 3d 724, 727–28 (3d Dist. 2008)* <https://www.illinoiscourts.gov/Resources/4db44399-29bf-4041-9677-122395ab95ed/3060908.pdf>
+
+[Directory index](index.md)

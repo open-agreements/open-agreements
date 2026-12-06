@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `choice-of-law`, `governing-law-venue-dispute-process`
 - source_cards: `q9-bush`, `wi-bush-policy`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1236111/bush-v-national-school-studios-inc/#:~:text=In%20general%2C%20however%2C%20statutes%20or,an%20important%20state%20public%20policy.>
+
+[Directory index](index.md)

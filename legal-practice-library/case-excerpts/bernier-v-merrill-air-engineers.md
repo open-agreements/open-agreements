@@ -52,7 +52,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `alternatives`, `confidentiality-and-trade-secret-treatment`, `definitions`, `maine-statutory-gates`
 - source_cards: `bernier-confidential-not-general-skill`, `bernier-gate`, `bernier-general-skill-defs`, `bernier-skill-duration`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maine](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
+- cited_by: [Maine Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2361851/bernier-v-merrill-air-engineers/#:~:text=The%20nondisclosure%20clause%20does%20not,during%20his%20employment%20with%20Merrill.>
 
 ### bernier-v-merrill-air-engineers-the-nondisclosure-clause-in-the-6554cb1e {#bernier-v-merrill-air-engineers-the-nondisclosure-clause-in-the-6554cb1e}
@@ -72,3 +72,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `bernier-reasonableness-question-of-law`
 - cited_by: [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2361851/bernier-v-merrill-air-engineers/#:~:text=To%20be%20enforceable%2C%20however%2C%20restrictive,is%20a%20question%20of%20law.>
+
+[Directory index](index.md)

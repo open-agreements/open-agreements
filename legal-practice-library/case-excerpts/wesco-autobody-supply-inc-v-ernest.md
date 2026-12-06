@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wesco-employee-mobility`
 - cited_by: [Employee Invention Assignment in Idaho](../invention-assignment/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/874208/wesco-autobody-supply-inc-v-ernest/#:~:text=Instead%2C%20%E2%80%9C%5Ba%5Dn%20employee%20will%20naturally,her%20livelihood%20by%20changing%20employers.%E2%80%9D>
+
+[Directory index](index.md)

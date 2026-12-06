@@ -44,5 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `covered-agreements`, `definitions`, `recent-developments`, `repayment-enforceability`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ma-miele-forfeiture-subset`, `miele-nonsolicit-boundary`, `miele-plain-language`, `miele-plain-reading`, `rd-miele-plain-language`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md), [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md), [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10604382/susan-miele-v-foundation-medicine-inc/#:~:text=Under%20the%20plain%20language%20of,a%20subset%20of%20noncompetition%20agreements.>
+
+[Directory index](index.md)

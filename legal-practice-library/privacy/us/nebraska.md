@@ -4,10 +4,10 @@ title: Nebraska Consumer Privacy Law (Data Privacy Act)
 description: >-
   The Nebraska Data Privacy Act gives Nebraska consumers rights over their
   personal data and imposes notice, contracting, and consent duties on most
-  for-profit businesses — unusually, it uses no consumer-volume or revenue
-  threshold and instead exempts only federal small businesses, and it is
-  enforced exclusively by the Attorney General with a 30-day cure period and no
-  private right of action.
+  for-profit businesses. Unusually, it uses no consumer-volume or revenue
+  threshold and instead bases its size exemption on federal small-business
+  status. It is enforced exclusively by the Attorney General with a 30-day cure
+  period and no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/nebraska'
 timestamp: '2026-06-06'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Nebraska Consumer Privacy Law (Data Privacy Act)[^about]
 
-The Nebraska Data Privacy Act gives Nebraska consumers rights over their personal data and imposes notice, contracting, and consent duties on most for-profit businesses — unusually, it uses no consumer-volume or revenue threshold and instead exempts only federal small businesses, and it is enforced exclusively by the Attorney General with a 30-day cure period and no private right of action.
+The Nebraska Data Privacy Act gives Nebraska consumers rights over their personal data and imposes notice, contracting, and consent duties on most for-profit businesses. Unusually, it uses no consumer-volume or revenue threshold and instead bases its size exemption on federal small-business status. It is enforced exclusively by the Attorney General with a 30-day cure period and no private right of action.
 
 ## Does the Nebraska Data Privacy Act apply to your business? {#does-ndpa-apply}
 
@@ -64,3 +64,5 @@ A controller that cures within the 30-day window and provides the required writt
 [^stat-1125-noprivate]: **Neb. Rev. Stat. § 87-1125** — "The Data Privacy Act shall not be construed as providing a basis for, or being subject to, a private right of action for a violation of the Data Privacy Act or any other law." *Neb. Rev. Stat. § 87-1125.* <https://nebraskalegislature.gov/laws/statutes.php?statute=87-1125>
 
 [^stat-1122-cure]: **Neb. Rev. Stat. § 87-1122** — "Before bringing an action under section 87-1124, the Attorney General shall notify a controller or processor in writing, not later than the thirtieth day before bringing the action, identifying the specific provisions of the Data Privacy Act the Attorney General alleges have been or are being violated." *Neb. Rev. Stat. § 87-1122.* <https://nebraskalegislature.gov/laws/statutes.php?statute=87-1122>
+
+[Directory index](index.md)

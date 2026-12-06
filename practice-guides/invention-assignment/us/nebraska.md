@@ -2,15 +2,15 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Nebraska
 description: >-
-  Nebraska has no employee-invention-assignment statute — its only invention
-  statutes are consumer-protection laws — so an assignment clause is bounded
+  Nebraska has no employee-invention-assignment statute (its only invention
+  statutes are consumer-protection laws), so an assignment clause is bounded
   only by ordinary contract law, the common-law default rules, and the federal
   patent and copyright overlay, not a California-style own-time carve-out or
   notice requirement. Absent a written assignment the inventor owns unless hired
   to invent; the Eighth Circuit applying Nebraska law has restated that default,
   the Nebraska Supreme Court left title with employee-inventors and gave the
   employer only an implied royalty-free license, and a post-employment holdover
-  clause is unsettled — with the added hazard that Nebraska courts never reform
+  clause is unsettled, with the added hazard that Nebraska courts never reform
   an overbroad covenant, so an overbroad clause is struck entirely rather than
   trimmed.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/nebraska'
@@ -22,7 +22,7 @@ tags:
 
 # Employee Invention Assignment in Nebraska[^about]
 
-Nebraska has no employee-invention-assignment statute — its only invention statutes are consumer-protection laws — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the Eighth Circuit applying Nebraska law has restated that default, the Nebraska Supreme Court left title with employee-inventors and gave the employer only an implied royalty-free license, and a post-employment holdover clause is unsettled — with the added hazard that Nebraska courts never reform an overbroad covenant, so an overbroad clause is struck entirely rather than trimmed.
+Nebraska has no employee-invention-assignment statute (its only invention statutes are consumer-protection laws), so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the Eighth Circuit applying Nebraska law has restated that default, the Nebraska Supreme Court left title with employee-inventors and gave the employer only an implied royalty-free license, and a post-employment holdover clause is unsettled, with the added hazard that Nebraska courts never reform an overbroad covenant, so an overbroad clause is struck entirely rather than trimmed.
 
 ## Can a Nebraska employer require assignment of every invention? {#statutory-carve-out}
 

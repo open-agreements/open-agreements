@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `oh-grob-days-remaining-enforceable`, `oh-grob-days-remaining-structure`, `oh-grob-days-remaining-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Ohio](../stay-or-pay/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9499660/grob-sys-inc-v-mcdermott/#:~:text=The%20trial%20court%20thus%20employed,the%20course%20of%20the%20contract.>
+
+[Directory index](index.md)

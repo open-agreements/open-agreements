@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `non-solicitation-no-hire`, `restrictive-covenants-each-independently-includable`
 - source_cards: `q8-balasco-nohire`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Florida](../checklists/non-compete/us/florida.md), [Non-Competes in Florida](../non-compete/us/florida.md)
+- cited_by: [Florida Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/florida.md), [Non-Competes in Florida](../non-compete/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1671732/balasco-v-gulf-auto-holding-inc/#:~:text=We%20agree%20that%20the%20agreement,no%20more%20than%20two%20years.>
+
+[Directory index](index.md)

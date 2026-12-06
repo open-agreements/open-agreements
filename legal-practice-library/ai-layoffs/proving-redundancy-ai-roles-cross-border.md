@@ -213,3 +213,5 @@ The discrimination concern is easy to see, but no court cited here has yet ruled
 [^germany-works-constitution-act-s-102-2]: **Germany, Works Constitution Act, s.102** — "The employer and the works council work together in a spirit of mutual trust having regard to the applicable collective agreements and in co-operation with the trade unions and employers’ associations represented in the establishment for the good of the employees and of the establishment." *Germany, Works Constitution Act, s.102.* <https://www.gesetze-im-internet.de/englisch_betrvg/englisch_betrvg.html>
 
 [^fair-work-commission-unfair-dismissals-benchbook-2]: **Fair Work Commission, Unfair dismissals benchbook** — "The content of this benchbook should be used as a general guide only. The benchbook is not intended to be an authority to be used in support of a case at hearing." *Fair Work Commission, Unfair dismissals benchbook.* <https://www.fwc.gov.au/documents/benchbooks/unfair-dismissals-benchbook.pdf>
+
+[Directory index](index.md)

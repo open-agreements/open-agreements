@@ -54,3 +54,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mo-sop-grand-bissell-actual-harm`, `mo-sop-grand-bissell-actual-harm-enforcement`
 - cited_by: [Stay-or-Pay and Employee Repayment in Missouri](../stay-or-pay/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1753463/grand-bissell-towers-inc-v-joan-gagnon-enterprises-inc/#:~:text=We%2C%20in%20Missouri%2C%20have%20rejected,damages%20clause%20can%20be%20triggered.>
+
+[Directory index](index.md)

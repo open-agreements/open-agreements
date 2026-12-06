@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cpk-9th`
 - cited_by: [California Consumer Privacy Law (CCPA/CPRA): Data Privacy for Businesses](../privacy/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10338139/in-re-aviva-kirsten-v-california-pizza-kitchen-inc/#:~:text=The%20district%20court%20also%20considered,the%20adequacy%20of%20the%20settlement.>
+
+[Directory index](index.md)

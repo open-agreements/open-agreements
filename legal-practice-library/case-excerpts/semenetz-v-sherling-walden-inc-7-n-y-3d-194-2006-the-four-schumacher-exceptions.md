@@ -65,3 +65,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `semenetz-schumacher-four-exceptions-listed`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2192271/semenetz-v-sherling-walden-inc/#:~:text=These%20exceptions%20arise%20where%20a,(Schumacher%2C%2059%20NY2d%20at%20245).>
+
+[Directory index](index.md)

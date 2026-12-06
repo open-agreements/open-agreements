@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ca-cochran-phone`, `cochran-reasonable-percentage-phone-bill`
 - cited_by: [Employee Expense Reimbursement Across the United States: When an Employer Must Repay Business Expenses](../expense-reimbursement/us.md), [Employee Expense Reimbursement in California](../expense-reimbursement/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2717454/cochran-v-schwans-home-service-inc/#:~:text=Thus%2C%20to%20be%20in%20compliance,the%20employee%E2%80%99s%20cell%20phone%20bill.>
+
+[Directory index](index.md)

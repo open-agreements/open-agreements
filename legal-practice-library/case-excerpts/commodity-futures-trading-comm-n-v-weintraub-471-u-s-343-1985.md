@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `commodity-futures-trading-comm-n-v-weintraub-471`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.law.cornell.edu/supremecourt/text/471/343#:~:text=the%20authority%20to%20assert%20and%20waive%20the%20corporation's,attorney%2Dclient%20privilege%20passes%20as%20well>
+
+[Directory index](index.md)

@@ -111,3 +111,5 @@ For privacy disputes, the practical distinction is this: a missed breach-notice 
 [^q5-informal-dispute]: **Miss. Code Ann. § 75-24-15** — "In any private action brought under this chapter, the plaintiff must have first made a reasonable attempt to resolve any claim through an informal dispute settlement program approved by the Attorney General." *Miss. Code Ann. § 75-24-15(2).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A627H-RXF3-GXJ9-31SS-00008-00>
 
 [^q5-class-bar]: **Miss. Code Ann. § 75-24-15** — "Nothing in this chapter shall be construed to permit any class action or suit, but every private action must be maintained in the name of and for the sole use and benefit of the individual person." *Miss. Code Ann. § 75-24-15(4).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A627H-RXF3-GXJ9-31SS-00008-00>
+
+[Directory index](index.md)

@@ -68,3 +68,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `smith-tested-at-contract`, `smith-tested-at-contract-gl`, `smith-tested-at-contract-tolling`
 - cited_by: [Non-Compete Enforceability in Western Australia](../non-compete/au/western-australia.md)
 - link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/wa/WASCA/2007/169.html>
+
+[Directory index](index.md)

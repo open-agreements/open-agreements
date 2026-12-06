@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mi-sop-uawgm-liquidated-test`, `mi-sop-uawgm-liquidated-test-enforcement`, `mi-sop-uawgm-liquidated-test-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Michigan](../stay-or-pay/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2054400/uaw-gm-human-resource-center-v-ksl-recreation-corp/#:~:text=The%20courts%20are%20to%20sustain,and%20not%20%E2%80%9Cunconscionable%20or%20excessive.%E2%80%9D>
+
+[Directory index](index.md)

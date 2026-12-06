@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `eighty-p2l-missing-stamp`
 - cited_by: [Notary and Deed-Execution Requirements Under New York Law](../deed-execution/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4887066/80p2l-llc-v-us-bank-trust-na/#:~:text=The%20parties%20do%20not%20dispute,disappear%20from%20the%20imaged%20mortgage.>
+
+[Directory index](index.md)

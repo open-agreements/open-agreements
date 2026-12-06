@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `christopher-tomeck-affirmed-on-limitations`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5957223/christopher-v-tomeck/#:~:text=Surrogate%E2%80%99s%20Court%20awarded%20summary%20judgment,by%20the%20statute%20of%20limitations.>
+
+[Directory index](index.md)

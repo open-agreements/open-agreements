@@ -151,3 +151,5 @@ The second consequence is timing compression. In a live case, the business deadl
 [^d-c-bar-ethics-opinion-250-2]: **D.C. Bar Ethics Opinion 250** — "strongly disfavored" *D.C. Bar Ethics Opinion 250.* <https://dcbar.org/for-lawyers/legal-ethics/ethics-opinions-210-present/ethics-opinion-250>
 
 [^yankwitt-llp-best-practices-when-picking-up-a-ca-2]: **Yankwitt LLP commentary** — "a lawyer discharged without cause is entitled to a common law retaining lien on the client’s file in the lawyer’s possession as security for compensation and is entitled to recover the fair and reasonable value of the services rendered as a condition of releasing the file." *Yankwitt LLP, Best Practices When Picking Up a Case from Prior Counsel.* <https://www.yankwitt.com/blog/fumbling-the-handoff-issues-and-best-practices-when-picking-up-a-case-from-recalcitrant-prior-counsel/>
+
+[Directory index](index.md)

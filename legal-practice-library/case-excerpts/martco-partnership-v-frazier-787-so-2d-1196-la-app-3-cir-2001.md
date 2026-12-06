@@ -94,3 +94,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-martco-enforceable`, `la-sop-martco-enforceable-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1882173/martco-partnership-v-frazier/#:~:text=We%20find%20no%20error%20in%20the%20trial,Understanding%20signed%20by%20James%20Frazier.>
+
+[Directory index](index.md)

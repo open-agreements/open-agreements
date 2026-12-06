@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `p2-fish-product-line`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1755821/fish-v-amsted-industries-inc/#:~:text=We%20decline%20to%20adopt%20the,of%20no%20successor%20corporation%20liability.>
+
+[Directory index](index.md)

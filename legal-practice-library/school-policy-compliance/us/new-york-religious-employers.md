@@ -145,3 +145,5 @@ As of the November 19, 2026 review, the most recent appellate record cited here 
 [^slattery-203-e-expressive-association]: **Slattery v. Hochul** — "The statute forces Evergreen to employ individuals who act or have acted against the very mission of its organization." *Slattery v. Hochul, 61 F.4th 278 (2d Cir. 2023) (decided Feb. 27, 2023).* <https://www.govinfo.gov/content/pkg/USCOURTS-ca2-21-00911/pdf/USCOURTS-ca2-21-00911-0.pdf>
 
 [^compasscare-describes-slattery]: **CompassCare v. Hochul** — "Thereafter, this Court decided Slattery v. Hochul, which held that an employer may have an associational-rights claim if the Act ‘forces [the employer] to employ individuals who act or have acted against the very mission of its organization.’" *CompassCare v. Hochul, 125 F.4th 49 (2d Cir. 2025).* <https://www.govinfo.gov/content/pkg/USCOURTS-ca2-22-00951/pdf/USCOURTS-ca2-22-00951-0.pdf>
+
+[Directory index](index.md)

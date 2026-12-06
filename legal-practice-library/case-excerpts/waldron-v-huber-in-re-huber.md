@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `huber-transfers-void-washington-law`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8523523/waldron-v-huber-in-re-huber/#:~:text=In%20accordance%20with%20RCW%2019.36.020%2C,made%20into%20a%20self%2Dsettled%20trust.>
+
+[Directory index](index.md)

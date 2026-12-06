@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `quaker-state-hired-to-invent`
 - cited_by: [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4086466/quaker-state-oil-refining-co-v-talbot/#:~:text=Where%20an%20employee%20by%20contract,he%20was%20hired%20to%20do>
+
+[Directory index](index.md)

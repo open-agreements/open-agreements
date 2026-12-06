@@ -300,3 +300,5 @@ The NLRB's published work-rule standard asks whether a challenged rule has a rea
 [^fl-nlrb-charges]: **NLRB, Frequently Asked Questions** — "Charges must be filed in a Regional Office, usually with the help of an Information Officer, within six months of the occurrence." *NLRB, Frequently Asked Questions* <https://www.nlrb.gov/resources/faq/nlrb>
 
 [^nlrb-stericycle-standard]: **NLRB, Board Adopts New Standard for Assessing Lawfulness of Work Rules** — "Under the new standard adopted in Stericycle , the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights." *NLRB, Board Adopts New Standard for Assessing Lawfulness of Work Rules* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[Directory index](index.md)

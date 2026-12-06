@@ -134,3 +134,5 @@ Supporting case-law excerpt. Quoted across 22 document(s) in the OpenAgreements 
 - source_cards: `wi-sop-heder-no-proration-tr`
 - cited_by: [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/778234/christopher-j-heder-v-city-of-two-rivers-wisconsin/#:~:text=We%20do%20not%20think%20that,which%20came%20to%20about%20%241%2C400.>
+
+[Directory index](index.md)

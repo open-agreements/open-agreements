@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nd-llh-summary-judgment-affirmed`
 - cited_by: [Stay-or-Pay and Employee Repayment in North Dakota](../stay-or-pay/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9376059/larson-latham-huettl-v-iversen/#:~:text=We%20conclude%2C%20however%2C%20the%20court,LLH%E2%80%99s%20motion%20for%20summary%20judgment.>
+
+[Directory index](index.md)

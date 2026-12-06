@@ -1,5 +1,8 @@
 # Privacy Update Log
 
+## 2026-12-05
+* **Update**: content: reword template, pillar and remaining guide descriptions without em dashes (e9c06e2)
+
 ## 2026-11-28
 * **Update**: content: carry forward unlanded quote and Montana timing fixes from dormant PRs (3effa8a)
 

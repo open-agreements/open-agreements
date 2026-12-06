@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-chamber-bonta-preemption`
 - cited_by: [School Policy Compliance in California: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/california-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9375739/chamber-of-commerce-of-the-us-v-rob-bonta/#:~:text=Because%20all%20provisions%20of%20AB%2051%20work%20together%20to%20burden%20the%20formation%20of%20arbitration%20agreements%2C%20we,it%20applies%20to%20arbitration%20agreements.>
+
+[Directory index](index.md)

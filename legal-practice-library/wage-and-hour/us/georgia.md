@@ -275,3 +275,5 @@ One prohibition applies regardless of whether a credit is taken: an employer may
 [^enf-ga-inspection-records]: **O.C.G.A. 34-4-5** — "The records covering such hours and payments shall be open to inspection by the Commissioner, his deputy, or any authorized agent of the department at any reasonable time." *O.C.G.A. § 34-4-5* <https://advance.lexis.com/documentpage/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:6348-FXM1-DYB7-W3W3-00008-00>
 
 [^enf-ga-posting]: **O.C.G.A. 34-4-5** — "Each employer subject to this chapter shall post copies of any regulation or order issued pursuant to its provisions in a conspicuous place in an area frequented by his employees." *O.C.G.A. § 34-4-5* <https://advance.lexis.com/documentpage/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:6348-FXM1-DYB7-W3W3-00008-00>
+
+[Directory index](index.md)

@@ -37,7 +37,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `reasonableness-test`, `repayment-enforceability`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ia-lamp-test`, `ia-lamp-three-prong`, `q2-lamp-three-prong`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Iowa](../checklists/non-compete/us/iowa.md), [Non-Competes in Iowa](../non-compete/us/iowa.md), [Stay-or-Pay and Employee Repayment in Iowa](../stay-or-pay/us/iowa.md)
+- cited_by: [Iowa Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/iowa.md), [Non-Competes in Iowa](../non-compete/us/iowa.md), [Stay-or-Pay and Employee Repayment in Iowa](../stay-or-pay/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1601399/lamp-v-american-prosthetics-inc/#:~:text=Because%20this%20case%20was%20tried,prejudicial%20to%20the%20public%20interest%3F>
 
 ### lamp-v-american-prosthetics-inc-in-deciding-whether-to-enforce-a-4e7a4cd5 {#lamp-v-american-prosthetics-inc-in-deciding-whether-to-enforce-a-4e7a4cd5}
@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `lamp-three-prong`
 - cited_by: [Employee Invention Assignment in Iowa](../invention-assignment/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1601399/lamp-v-american-prosthetics-inc/#:~:text=In%20deciding%20whether%20to%20enforce,prejudicial%20to%20the%20public%20interest%3F>
+
+[Directory index](index.md)

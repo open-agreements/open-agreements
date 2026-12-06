@@ -2,7 +2,7 @@
 type: State Law Practice Guide
 title: New Mexico Consumer Privacy Law
 description: >-
-  New Mexico has no comprehensive consumer-privacy statute — the 2026 omnibus
+  New Mexico has no comprehensive consumer-privacy statute. The 2026 omnibus
   bill died despite aggregator claims it was enacted. The operative framework is
   the Data Breach Notification Act (NMSA 1978, §§ 57-12C-1 to -12), the Unfair
   Practices Act, and the federal overlay.
@@ -15,7 +15,7 @@ tags:
 
 # New Mexico Consumer Privacy Law[^about]
 
-New Mexico has no comprehensive consumer-privacy statute — the 2026 omnibus bill died despite aggregator claims it was enacted. The operative framework is the Data Breach Notification Act (NMSA 1978, §§ 57-12C-1 to -12), the Unfair Practices Act, and the federal overlay.
+New Mexico has no comprehensive consumer-privacy statute. The 2026 omnibus bill died despite aggregator claims it was enacted. The operative framework is the Data Breach Notification Act (NMSA 1978, §§ 57-12C-1 to -12), the Unfair Practices Act, and the federal overlay.
 
 ## Which privacy laws apply to your business in New Mexico? {#which-privacy-laws-apply}
 
@@ -153,3 +153,5 @@ The Unfair Practices Act is where private exposure lives. The private remedy car
 [^q6-hb214-status]: **New Mexico Legislature HB 214 (2026 Regular Session)** — "Current Location Died (API.)" *New Mexico Legislature, HB 214 (2026 Regular Session).* <https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=214&year=26>
 
 [^q6-hb214-effective-dates]: **HB 214 (2026), § 16** — "SECTION 16. EFFECTIVE DATES.-- A. The effective date of the provisions of Sections 1, 2 and 13 through 15 of this act is July 1, 2026. B. The effective date of the provisions of Sections 3 through 12 of this act is July 1, 2027." *HB 214 (2026), § 16.* <https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/HB0214.HTML>
+
+[Directory index](index.md)

@@ -3,7 +3,7 @@ type: Reviewer Checklist
 title: Founder Stock Repurchase Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for a Delaware founder stock repurchase
-  and cancellation agreement — party and RSPA identification, the timeliness
+  and cancellation agreement: party and RSPA identification, the timeliness
   recital, price and consideration, the DGCL § 160 capital-impairment limit,
   transfer and cancellation mechanics, and the conditional mutual-release rider
   with its party-scoping, OWBPA, and § 1542 traps.
@@ -17,7 +17,7 @@ tags:
 
 # Founder Stock Repurchase Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for a Delaware founder stock repurchase and cancellation agreement — party and RSPA identification, the timeliness recital, price and consideration, the DGCL § 160 capital-impairment limit, transfer and cancellation mechanics, and the conditional mutual-release rider with its party-scoping, OWBPA, and § 1542 traps.
+A clause-by-clause reviewer checklist for a Delaware founder stock repurchase and cancellation agreement: party and RSPA identification, the timeliness recital, price and consideration, the DGCL § 160 capital-impairment limit, transfer and cancellation mechanics, and the conditional mutual-release rider with its party-scoping, OWBPA, and § 1542 traps.
 
 Every item below reads a draft stock repurchase and cancellation agreement against the Delaware General Corporation Law and the private ordering it leaves to the founder's Restricted Stock Purchase Agreement (RSPA). The agreement is the operative transfer instrument of a founder separation: it closes the repurchase the board authorized, moves the shares, states the consideration, and — where the separation is a negotiated buyback — carries the optional mutual-release rider. For the legal background and the companion instruments, see the [Founder Separation Records Pack practice guide](/practice-guides/founder-separation/us). Use this checklist to confirm each element is present and internally consistent; pricing, tax, and release-scope judgments remain for counsel.
 
@@ -58,3 +58,5 @@ Every item below reads a draft stock repurchase and cancellation agreement again
 [^ra2-dgcl-160b]: **8 Del. C. § 160(b)** — "any of its shares theretofore purchased or redeemed out of surplus and which have not been, or are not required by the certificate of incorporation to be, retired" *8 Del. C. § 160(b).* <https://delcode.delaware.gov/title8/c001/sc05>
 
 [^ra3-dgcl-160a]: **8 Del. C. § 160(a)** — "Every corporation may purchase, redeem, receive, take or otherwise acquire, own and hold, sell, lend, exchange, transfer or otherwise dispose of, pledge, use and otherwise deal in and with its own shares" *8 Del. C. § 160(a).* <https://delcode.delaware.gov/title8/c001/sc05>
+
+[Directory index](index.md)

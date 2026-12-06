@@ -4,10 +4,10 @@ title: Utah Consumer Privacy Law (UCPA)
 description: >-
   The Utah Consumer Privacy Act gives Utah consumers rights over their personal
   data and imposes notice, contracting, and sensitive-data duties on larger
-  businesses — it has the narrowest applicability of the state privacy laws,
-  treats sensitive data as notice-and-opt-out rather than opt-in, is enforced
-  exclusively by the Attorney General after a 30-day cure, and provides no
-  private right of action.
+  businesses. It requires both a revenue threshold and a consumer-volume
+  threshold, treats sensitive data as notice-and-opt-out rather than opt-in, is
+  enforced exclusively by the Attorney General after a 30-day cure, and provides
+  no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/utah'
 timestamp: '2026-11-28'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Utah Consumer Privacy Law (UCPA)[^about]
 
-The Utah Consumer Privacy Act gives Utah consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on larger businesses — it has the narrowest applicability of the state privacy laws, treats sensitive data as notice-and-opt-out rather than opt-in, is enforced exclusively by the Attorney General after a 30-day cure, and provides no private right of action.
+The Utah Consumer Privacy Act gives Utah consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on larger businesses. It requires both a revenue threshold and a consumer-volume threshold, treats sensitive data as notice-and-opt-out rather than opt-in, is enforced exclusively by the Attorney General after a 30-day cure, and provides no private right of action.
 
 ## Does the Utah Consumer Privacy Act apply to your business? {#does-ucpa-apply}
 
@@ -66,3 +66,5 @@ Unlike Colorado, Utah's cure period has not been repealed — it remains a built
 [^stat-402-exclusive]: **Utah Code § 13-61-402** — "The attorney general has the exclusive authority to enforce this chapter." *Utah Code § 13-61-402(1).* <https://le.utah.gov/xcode/Title13/Chapter61/13-61-S402.html>
 
 [^stat-402-cure]: **Utah Code § 13-61-402** — "At least 30 days before the day on which the attorney general initiates an enforcement action against a controller or processor, the attorney general shall provide the controller or processor: (i) written notice identifying each provision of this chapter the attorney general alleges the controller or processor has violated or is violating;" *Utah Code § 13-61-402(3)(a).* <https://le.utah.gov/xcode/Title13/Chapter61/13-61-S402.html>
+
+[Directory index](index.md)

@@ -31,7 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `absolute-restraints`, `definitions`, `montana-statutory-gates`, `restrictive-covenants-each-independently-includable`
 - source_cards: `curl-unreasonable-restraint`, `mt-curl-covenants`, `mt-curl-defs`, `mt-curl-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Montana](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
+- cited_by: [Montana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/887309/montana-mountain-products-v-curl/#:~:text=Because%20the%20covenant%20prohibits%20Curl,an%20unlawful%20restraint%20on%20trade.>
 
 ### montana-mountain-products-v-curl-however-because-we-conclude-that-the-ebd19f00 {#montana-mountain-products-v-curl-however-because-we-conclude-that-the-ebd19f00}
@@ -40,5 +40,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `severability-and-reformation`, `trade-secrets-severance`
 - source_cards: `curl-void-covenant`, `mt-curl-affirm`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Montana](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
+- cited_by: [Montana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/887309/montana-mountain-products-v-curl/#:~:text=However%2C%20because%20we%20conclude%20that,judgment%20of%20the%20District%20Court.>
+
+[Directory index](index.md)

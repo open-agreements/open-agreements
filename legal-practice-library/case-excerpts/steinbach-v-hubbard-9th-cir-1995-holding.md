@@ -57,3 +57,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `p2-steinbach-holding`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/693023/steinbach-v-hubbard/#:~:text=We%20hold%20that%20successorship%20liability,we%20find%20Care%20not%20liable.>
+
+[Directory index](index.md)

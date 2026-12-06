@@ -78,3 +78,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `rr-current`, `rr-disjunctive`
 - cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
 - link_to_source: <http://www.lexjuris.com/lexjuris/tspr2016/lexj2016126.htm>
+
+[Directory index](index.md)

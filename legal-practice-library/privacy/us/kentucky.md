@@ -4,8 +4,8 @@ title: Kentucky Consumer Privacy Law (KCDPA)
 description: >-
   The Kentucky Consumer Data Protection Act, effective January 1, 2026, gives
   Kentucky consumers rights over their personal data and imposes notice,
-  contracting, and consent duties on controllers above defined thresholds —
-  closely modeled on Virginia, it is enforced exclusively by the Attorney
+  contracting, and consent duties on controllers above defined thresholds.
+  Closely modeled on Virginia, it is enforced exclusively by the Attorney
   General with a permanent 30-day cure period and provides no private right of
   action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/kentucky'
@@ -17,7 +17,7 @@ tags:
 
 # Kentucky Consumer Privacy Law (KCDPA)[^about]
 
-The Kentucky Consumer Data Protection Act, effective January 1, 2026, gives Kentucky consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — closely modeled on Virginia, it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action.
+The Kentucky Consumer Data Protection Act, effective January 1, 2026, gives Kentucky consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. Closely modeled on Virginia, it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action.
 
 ## Does the Kentucky Consumer Data Protection Act apply to your business? {#does-kcdpa-apply}
 
@@ -76,3 +76,5 @@ Like Virginia, and unlike Colorado and Connecticut, Kentucky's 30-day cure perio
 [^stat-3627-no-pra]: **KRS 367.3627** — "Nothing in KRS 367.3611 to 367.3629 or any other law, regulation, or the equivalent shall be construed as providing the basis for, or give rise to, a private right of action for violations of KRS 367.3611 to 367.3629." *KRS 367.3627(4).* <https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55844>
 
 [^stat-3627-cure]: **KRS 367.3627** — "the Attorney General shall provide a controller or processor thirty (30) days' written notice identifying the specific provisions of KRS 367.3611 to 367.3629, the Attorney General alleges have been or are being violated." *KRS 367.3627(2).* <https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55844>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `me-madore-final-pay-salaried-employees`
 - cited_by: [Wage and Hour Law in Maine](../wage-and-hour/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5143124/madore-v-kennebec-heights-country-club/#:~:text=Having%20determined%20that%20Madore%20is,of%20sections%20623%20and%20663.>
+
+[Directory index](index.md)

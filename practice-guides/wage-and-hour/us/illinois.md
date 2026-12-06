@@ -1,6 +1,6 @@
 ---
 type: State Law Practice Guide
-title: Minimum Wage in Illinois — Wage and Hour Laws
+title: Illinois Minimum Wage and Wage and Hour Laws
 description: >-
   Illinois minimum wage is $15 per hour for covered adult workers. This guide
   explains the state rate, higher Chicago and Cook County rates, tipped wages,
@@ -12,15 +12,9 @@ tags:
   - Illinois
 ---
 
-# Minimum Wage in Illinois — Wage and Hour Laws[^about]
+# Illinois Minimum Wage and Wage and Hour Laws[^about]
 
 Illinois minimum wage is $15 per hour for covered adult workers. This guide explains the state rate, higher Chicago and Cook County rates, tipped wages, overtime, breaks, final pay, and wage enforcement.
-
-Illinois wage and hour law comes mainly from four statutes: the Illinois Minimum Wage Law, the Illinois Wage Payment and Collection Act, the One Day Rest In Seven Act, and the Employee Classification Act. Together they set the hourly wage floor, the overtime rate, meal and rest requirements, how often workers must be paid, and what happens when an employer pays late.
-
-On top of the state rules, Chicago and suburban Cook County set their own, higher minimum wages, covered in their own question below.
-
-This note explains what those laws say, in plain terms, for both employers and workers. Where a law does not answer a question, the note says so rather than filling the gap. For the cross-state framework, see the [wage and hour practice guide](/practice-guides/wage-and-hour).
 
 ## What is the minimum wage in Illinois? {#minimum-wage}
 
@@ -35,7 +29,7 @@ The core rate is stated directly in the statute:
 
 "on and after January 1, 2025, every employer shall pay to each of his or her employees who is 18 years of age or older in every occupation wages of not less than $15 per hour."[^ilcs-105-4a1]
 
-## When is overtime owed? {#overtime}
+## When must an Illinois employer pay overtime? {#overtime}
 
 **Short answer.** Illinois measures overtime by the workweek, not the workday. An employer may not work an employee more than 40 hours in a workweek unless the employee is paid at least one and one-half times the regular rate for the hours over 40 [^ilcs-105-4a-ot].
 The sections cited here do not create a daily overtime rule, and they do not set a double-time rate. Under these provisions, a long single shift does not by itself trigger overtime; what matters is total hours in the workweek.
@@ -43,12 +37,12 @@ Overtime does not reach everyone. The statute exempts employees working in a bon
 
 "no employer shall employ any of his employees for a workweek of more than 40 hours unless such employee receives compensation for his employment in excess of the hours above specified at a rate not less than 1 1/2 times the regular rate at which he is employed."[^ilcs-105-4a-ot]
 
-## Are breaks required? {#meal-rest-breaks}
+## Does Illinois require meal breaks, rest breaks or a weekly day of rest? {#meal-rest-breaks}
 
-**Short answer.** Illinois requires meal periods. An employer must give an employee scheduled to work seven and one-half continuous hours at least 20 minutes for a meal period, and that period must begin no later than five hours after the work period starts [^ilcs-140-3].
+**Short answer.** Illinois requires an employer to give an employee scheduled to work seven and one-half continuous hours a meal period of at least 20 minutes, beginning no later than five hours after the work period starts, except for the employees the statute excludes [^ilcs-140-3]. The rule does not apply to employees whose meal periods are set through collective bargaining, to employees who monitor individuals with developmental disabilities or mental illness and must be on call for an entire eight-hour work period, or to privately employed, non-government individuals licensed under the Emergency Medical Services (EMS) Systems Act who must be on call for an entire eight-hour work period [^ilcs-140-3-meal-period-exclusions]. The two on-call groups must instead be allowed to eat a meal during that period [^ilcs-140-3-meal-period-exclusions].
 Longer shifts get more breaks. An employee who works more than seven and one-half continuous hours is entitled to an additional 20-minute meal period for every additional four and one-half continuous hours worked [^ilcs-140-3-add].
 For most workers, the sections cited here do not state whether the meal period is paid or unpaid, and they do not require separate short rest breaks during the shift; hotel room attendants are the one statutory exception, covered next.
-Hotel room attendants — workers who clean or put in order guest rooms in a hotel or other establishment licensed for transient occupancy [^ilcs-140-3-1-def] — have a break rule of their own, which applies only to hotels and other establishments licensed for transient occupancy in a county with a population greater than 3,000,000 [^ilcs-140-3-1-scope]. Every hotel room attendant must receive a minimum of two 15-minute paid rest breaks and one 30-minute meal period in each workday on which the attendant works at least seven hours [^ilcs-140-3-1-breaks]. An employer that does not provide those breaks owes the attendant three times the attendant's regular hourly rate of pay for each workday during which the required breaks were not provided [^ilcs-140-3-1-remedy].
+Hotel room attendants, the workers who clean or put in order guest rooms in a hotel or other establishment licensed for transient occupancy [^ilcs-140-3-1-def], have a break rule of their own, which applies only to hotels and other establishments licensed for transient occupancy in a county with a population greater than 3,000,000 [^ilcs-140-3-1-scope]. Every hotel room attendant must receive a minimum of two 15-minute paid rest breaks and one 30-minute meal period in each workday on which the attendant works at least seven hours [^ilcs-140-3-1-breaks]. An employer that does not provide those breaks owes the attendant three times the attendant's regular hourly rate of pay for each workday during which the required breaks were not provided [^ilcs-140-3-1-remedy].
 Illinois also guarantees a weekly day off. Every employer must allow each employee at least 24 consecutive hours of rest in every consecutive seven-day period, on top of the regular rest at the end of each workday [^ilcs-140-2a]. A domestic worker may voluntarily agree to work on that rest day if paid at the overtime rate for all hours worked that day [^ilcs-140-2a-dw].
 The day-of-rest rule has exceptions. It does not apply to part-time employees whose hours for one employer in a calendar week do not exceed 20, to employees needed for a machinery breakdown or other emergency requiring immediate skilled labor to prevent injury, property damage, or suspension of necessary operations, or to employees in agriculture or coal mining [^ilcs-140-2b]. It also does not apply to bona fide executive, administrative, professional, or outside sales employees, to supervisors under the National Labor Relations Act, to crew members of uninspected towing vessels operating in Illinois waters, or to employees whose hours, workdays, and rest periods are set through collective bargaining [^ilcs-140-2b6].
 Violations are counted per employee and per period. Each week an employee is not allowed the 24 consecutive hours of rest is a separate offense, and each day an employee is not provided a required meal period is a separate offense [^ilcs-140-7b]. An employer with fewer than 25 employees faces a penalty of up to $250 per offense payable to the Department of Labor plus damages of up to $250 per offense payable to affected employees; for an employer with 25 or more employees, each figure rises to $500 [^ilcs-140-7a].
@@ -57,9 +51,9 @@ Violations are counted per employee and per period. Each week an employee is not
 
 "every hotel room attendant shall receive a minimum of 2 15-minute paid rest breaks and one 30-minute meal period in each workday on which the hotel room attendant works at least 7 hours."[^ilcs-140-3-1-breaks]
 
-## When is final pay due? {#final-pay}
+## When must an Illinois employer pay final wages after a job ends? {#final-pay}
 
-**Short answer.** When employment ends, Illinois expects payment right away when that is workable. An employer must pay a separated employee's final compensation in full at the time of separation if possible, and in no case later than the next regularly scheduled payday for that employee [^ilcs-115-5].
+**Short answer.** An Illinois employer must pay a separated employee's final compensation in full at the time of separation if possible, and in no case later than the next regularly scheduled payday for that employee [^ilcs-115-5].
 Earned vacation is part of that final check. If an employment contract or employment policy provides for paid vacation and the employee resigns or is terminated without having taken all earned vacation time, the monetary equivalent of all earned vacation must be paid as part of final compensation at the employee's final rate of pay. No contract or policy may provide for forfeiture of earned vacation on separation [^ilcs-115-5-vac].
 A dispute over part of the pay does not put the rest on hold. In case of a dispute over wages, the employer must pay, without condition and within the time set by the Act, all wages or parts of wages it concedes to be due, leaving the employee all remedies otherwise available as to any balance claimed [^ilcs-115-9-conceded]. Cashing that check does not give up the rest of the claim: acceptance by an employee of a disputed paycheck is not a release as to the balance of the claim, and any release or restrictive endorsement an employer requires as a condition of payment violates the Act and is void [^ilcs-115-9-release].
 
@@ -67,9 +61,9 @@ The timing rule and the vacation rule sit in the same section:
 
 "Every employer shall pay the final compensation of separated employees in full, at the time of separation, if possible, but in no case later than the next regularly scheduled payday for such employee."[^ilcs-115-5]
 
-## What is the penalty for paying late? {#late-pay-penalty}
+## What penalties does an Illinois employer face for paying wages or final pay late? {#late-pay-penalty}
 
-**Short answer.** Late pay carries a running monthly charge. An employee not timely paid wages, final compensation, or wage supplements may recover the underpayment plus damages of 5 percent of the underpayment for each month it remains unpaid, either through a claim filed with the Illinois Department of Labor or in a civil action, but not both [^ilcs-115-14a].
+**Short answer.** An Illinois employee not timely paid wages, final compensation, or wage supplements may recover the underpayment plus damages of 5 percent of the underpayment for each month it remains unpaid, either through a claim filed with the Illinois Department of Labor or in a civil action, but not both [^ilcs-115-14a].
 Minimum wage and overtime shortfalls carry a heavier remedy. Under the Minimum Wage Law, an employee may recover in a civil action treble the amount of the underpayment, together with costs and reasonable attorney fees, plus damages of 5 percent of the underpayment for each month it remains unpaid [^ilcs-105-12a].
 Once an agency or court orders payment, more charges attach. An employer ordered to pay owes a non-waivable administrative fee to the Department of Labor of $500 if the amount owed is $3,000 or less, $750 if it is more than $3,000 but less than $10,000, and $1,250 if it is $10,000 or more [^ilcs-115-14b-fee]. An employer that does not seek timely review and does not comply within 15 calendar days of a demand or within 35 days of an order also owes a penalty to the Department of 20 percent of the amount found owing and a penalty to the employee of 1 percent per calendar day of that amount for each day of delay [^ilcs-115-14b-pen].
 Deliberate refusal to pay can become a crime. An employer or agent who is able to pay and under a duty to pay but willfully refuses, or falsely denies the amount or validity of the debt, with intent to secure an underpayment or to annoy, harass, oppress, hinder, delay, or defraud the person owed, is guilty of a Class B misdemeanor for amounts of $5,000 or less and a Class A misdemeanor for amounts over $5,000 [^ilcs-115-14a5]. Each day the violation continues is a separate offense, and a repeat violation within two years of a prior conviction under that section is a Class 4 felony [^ilcs-115-14a5-rep].
@@ -78,9 +72,9 @@ Under the Minimum Wage Law, willful, repeated, or reckless conduct exposes the e
 
 "Any employee not timely paid wages, final compensation, or wage supplements by his or her employer as required by this Act shall be entitled to recover through a claim filed with the Department of Labor or in a civil action, but not both, the amount of any such underpayments and damages of 5% of the amount of any such underpayments for each month following the date of payment during which such underpayments remain unpaid."[^ilcs-115-14a]
 
-## How often must workers be paid? {#pay-frequency}
+## How often must an Illinois employer pay workers, and what must a pay stub show? {#pay-frequency}
 
-**Short answer.** The baseline is twice a month. Every employer must pay each employee, at least semi-monthly, all wages earned during the semi-monthly pay period [^ilcs-115-3]. Wages of executive, administrative, and professional employees, as defined in the federal Fair Labor Standards Act, may be paid once a month, and commissions may also be paid once a month [^ilcs-115-3-exempt].
+**Short answer.** An Illinois employer must pay each employee, at least semi-monthly, all wages earned during the semi-monthly pay period, subject to statutory exceptions that allow monthly payment [^ilcs-115-3]. Wages of executive, administrative, and professional employees, as defined in the federal Fair Labor Standards Act, may be paid once a month, and commissions may also be paid once a month [^ilcs-115-3-exempt].
 There is also a deadline for getting the money out. Wages earned during a semi-monthly or bi-weekly pay period must be paid no later than 13 days after the end of the pay period in which they were earned [^ilcs-115-4].
 Employers must give each employee a pay stub for every pay period, and must keep records of employee names and addresses and of wages paid each payday [^ilcs-115-10b]. A pay stub is an itemized statement showing hours worked, rate of pay, overtime pay and overtime hours worked, gross wages earned, deductions from wages, and year-to-date totals of wages and deductions [^ilcs-115-2-stub].
 Employers must also keep copies. A pay stub copy must be maintained for at least three years after the date of payment, whether the stub was furnished on paper or electronically, and regardless of whether the employment ends during that period [^ilcs-115-10c].
@@ -89,7 +83,7 @@ Two notice duties round this out. At hiring, employers must tell employees the r
 
 "‘Pay stub’ means an itemized statement or statements reflecting an employee's hours worked, rate of pay, overtime pay and overtime hours worked, gross wages earned, deductions made from the employee's wages, and the total of wages and deductions year to date."[^ilcs-115-2-stub]
 
-## Employee or independent contractor? {#worker-classification}
+## How does Illinois decide whether a worker is an employee or an independent contractor? {#worker-classification}
 
 **Short answer.** Illinois starts from the presumption that a worker is an employee, and puts the burden on the hiring party to show otherwise.
 Under the Wage Payment and Collection Act, an individual permitted to work by an employer is an employee unless all three of the following are true: the individual has been and will continue to be free from control and direction over the work, both under the contract of service and in fact; the work is either outside the usual course of the employer's business or performed outside all of the employer's places of business, unless the employer is in the business of contracting with third parties to place employees; and the individual is in an independently established trade, occupation, profession, or business [^ilcs-115-2-emp].
@@ -98,13 +92,13 @@ Misclassification is itself a violation. Failing to designate an individual as a
 
 "An individual performing services for a contractor is deemed to be an employee of the contractor unless it is shown that: (1) the individual has been and will continue to be free from control or direction over the performance of the service for the contractor, both under the individual's contract of service and in fact;"[^ilcs-185-10b]
 
-## Is a tip credit allowed? {#tip-credit}
+## Can an Illinois employer count tips toward the minimum wage, and who owns the tips? {#tip-credit}
 
 **Short answer.** Illinois allows a partial tip credit against the minimum wage. In occupations where gratuities are customarily recognized as part of the pay, the employer is entitled to an allowance for gratuities as part of the hourly wage rate, capped at 40 percent of the applicable minimum wage rate [^ilcs-105-4c]. In practice, tips can cover no more than 40 percent of the minimum wage; the employer must make up the rest in wages.
 The Minimum Wage Law builds this into its definition of wages, which includes allowances determined by the Director for gratuities and, when furnished by the employer, for meals and lodging actually used by the employee [^ilcs-105-3b].
 Tips belong to the worker. Gratuities to employees are the property of the employees, and employers may not keep gratuities [^ilcs-115-4-1-property]. They must also be paid promptly: failing to pay gratuities owed to an employee more than 13 days after the end of the pay period in which they were earned violates the Wage Payment and Collection Act [^ilcs-115-4-1-13days].
 Two things stay permitted. The section does not prohibit an employer from withholding from gratuities paid by credit card a proportionate amount of any credit card processing fees the employer must pay in connection with the transaction [^ilcs-115-4-1-proviso], and it does not prohibit tip pooling as permitted by law [^ilcs-115-4-1-pooling].
-Chicago and Cook County apply their own tipped-wage rules; those are covered in the local minimum wages question below.
+The [question on Chicago and Cook County minimum wages](#local-minimum-wages) covers the local tipped-wage rules.
 
 "Every employer of an employee engaged in an occupation in which gratuities have customarily and usually constituted and have been recognized as part of the remuneration for hire purposes is entitled to an allowance for gratuities as part of the hourly wage rate provided in Section 4, subsection (a) in an amount not to exceed 40% of the applicable minimum wage rate."[^ilcs-105-4c]
 
@@ -115,13 +109,13 @@ Chicago and Cook County apply their own tipped-wage rules; those are covered in 
 **Short answer.** Chicago's July 1, 2026 notice and Cook County's July 2026 ordinance page list $17.05 per hour for covered Chicago workers and $15.40 for non-tipped workers covered by the Cook County ordinance. [^chicago-ols-2026-rates] [^cook-mwo-2026-rates] Local coverage and municipal differences are discussed below.
 In Chicago, according to the City of Chicago Office of Labor Standards notice of the laws changing on July 1, 2026, the minimum wage increased from $16.60 to $17.05 per hour, based on a cap of 2.5 percent of the increase of the Consumer Price Index, rounded up to the nearest $0.05 [^chicago-ols-2026]. The notice's rate table, effective July 1, 2026, lists a $17.05 minimum wage for standard employers and $12.96 for tipped workers, with overtime minimums of $25.58 and $21.49 [^chicago-ols-2026-rates]. If the tipped wage plus tips does not equal the minimum wage, the employer must make up the difference [^chicago-ols-2026-makeup]. The tipped minimum wage credit will remain at 24 percent for all employers through June 30, 2028 [^chicago-ols-2026-tipcredit]. Under the same Chicago notice, all domestic workers and youth workers must receive at least the full $17.05 minimum wage [^chicago-ols-2026-domestic]. Chicago publishes updated rates each July 1, so check the current year's notice before relying on a figure.
 Cook County publishes its own rates. According to the Cook County Minimum Wage Ordinance page, updated July 2026, the county minimum wage as of July 1, 2026 is $15.40 per hour for non-tipped employees and $9.25 per hour for tipped employees [^cook-mwo-2026-rates]. The county rate is set by a greatest-of formula: the greatest of the federal minimum wage, the Illinois state minimum wage, or the county's calculation using the Consumer Price Index [^cook-mwo-2026-formula]. Tipped workers have a make-up right here too: if, over any seven-day period, a tipped employee's tips plus tipped wages are less than the full minimum wage, the employer must pay the difference [^cook-mwo-2026-tipped].
-Location decides which rule applies. The county page states that if a municipality has passed its own minimum wage, like the City of Chicago, then the municipality's minimum wage applies to employers located within or doing business in the municipality [^cook-mwo-2026-optout], and the list of municipalities that do not follow the county ordinance changes frequently [^cook-mwo-2026-optlist]. Confirm the rate with the municipality where the work is performed before setting pay.
+Location decides which rule applies. The county page states that if a municipality has passed its own minimum wage, like the City of Chicago, then the municipality's minimum wage applies to employers located within or doing business in the municipality [^cook-mwo-2026-optout], and the list of municipalities that do not follow the county ordinance changes frequently [^cook-mwo-2026-optlist], so the rate that applies turns on the municipality where the work is performed.
 
 "The Chicago minimum wage increased from $16.60 to $17.05 per hour based on a cap of 2.5% of the increase of the Consumer Price Index, then rounded up to the nearest $0.05."[^chicago-ols-2026]
 
 "As of July 1, 2026, the minimum wage in Cook County is $15.40 per hour for non-tipped employees and $9.25 per hour for tipped employees."[^cook-mwo-2026-rates]
 
-## How is it enforced? {#enforcement}
+## How is Illinois wage and hour law enforced, and can workers sue? {#enforcement}
 
 **Short answer.** To use the administrative route under the Wage Payment and Collection Act, an employee files a signed, completed wage claim application on the Department of Labor form with copies of supporting documentation. Complaints must be filed within one year after the wages, final compensation, or wage supplements were due [^ilcs-115-11-claim].
 The Department has real investigative tools. It may investigate and try to equitably adjust wage disputes, and through the Director of Labor or a designee it may administer oaths, subpoena and examine witnesses, and issue subpoenas requiring production of books, papers, records, and documents relevant to the dispute [^ilcs-115-11a].
@@ -136,7 +130,7 @@ Federal law adds a parallel remedy. Under the federal Fair Labor Standards Act, 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Minimum Wage in Illinois — Wage and Hour Laws*, OpenAgreements (last updated October 2, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/illinois.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-02. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Illinois Minimum Wage and Wage and Hour Laws*, OpenAgreements (last updated October 2, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/illinois.
 
 [^ilcs-105-4a1]: **820 ILCS 105/4(a)(1)** — "on and after January 1, 2025, every employer shall pay to each of his or her employees who is 18 years of age or older in every occupation wages of not less than $15 per hour." *820 ILCS 105/4(a)(1)* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001050K4.htm>
 
@@ -163,6 +157,8 @@ Federal law adds a parallel remedy. Under the federal Fair Labor Standards Act, 
 [^ilcs-105-4a2f]: **820 ILCS 105/4a(2)(F)** — "Any commissioned employee as described in paragraph (i) of Section 7 of the Federal Fair Labor Standards Act of 1938 and rules and regulations promulgated thereunder, as now or hereafter amended." *820 ILCS 105/4a(2)(F)* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001050K4a.htm>
 
 [^ilcs-140-3]: **820 ILCS 140/3** — "Every employer shall permit its employees who are to work for 7 1/2 continuous hours, except those specified in this Section, at least 20 minutes for a meal period beginning no later than 5 hours after the start of the work period." *820 ILCS 140/3* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001400K3.htm>
+
+[^ilcs-140-3-meal-period-exclusions]: **820 ILCS 140/3** — "This Section does not apply to employees for whom meal periods are established through the collective bargaining process. This Section does not apply to employees who monitor individuals with developmental disabilities or mental illness, or both, and who, in the course of those duties, are required to be on call during an entire 8 hour work period; however, those employees shall be allowed to eat a meal during the 8 hour work period while continuing to monitor those individuals. This Section does not apply to individuals who are employed by a private company and licensed under the Emergency Medical Services (EMS) Systems Act, are required to be on call during an entire 8-hour work period, and are not local government employees; however, those individuals shall be allowed to eat a meal during the 8-hour work period while on call." *820 ILCS 140/3* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001400K3.htm>
 
 [^ilcs-140-3-add]: **820 ILCS 140/3** — "An employee who works in excess of 7 1/2 continuous hours shall be entitled to an additional 20-minute meal period for every additional 4 1/2 continuous hours worked." *820 ILCS 140/3* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001400K3.htm>
 

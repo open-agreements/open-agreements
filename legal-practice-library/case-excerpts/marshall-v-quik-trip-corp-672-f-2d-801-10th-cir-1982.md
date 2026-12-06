@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ks-er-quiktrip-fed`, `wy-er-quiktrip-fed`
 - cited_by: [Employee Expense Reimbursement in Kansas](../expense-reimbursement/us/kansas.md), [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/400175/ray-marshall-v-quik-trip-corporation/#:~:text=The%20policies%20of%20the%20Act,were%20refused%20or%20went%20unclaimed.>
+
+[Directory index](index.md)

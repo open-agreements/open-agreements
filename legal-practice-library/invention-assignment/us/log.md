@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: content(invention-assignment): narrow Tennessee and Utah descriptions per peer review round 2 (26e4e1e)
+* **Update**: content(invention-assignment): scope description claims per peer review (65eb31b)
+* **Update**: content(invention-assignment): reword 43 guide descriptions without em dashes (ab106e6)
+* **Update**: content(invention-assignment): scope the Rhode Island authority claim to our review (peer review round 3) (f065c70)
+
 ## 2026-12-04
 * **Update**: content(virgin-islands): drop Lexis-linked source cards; re-cite to court opinions where they quote the statute (7359ac8)
 * **Update**: content(virgin-islands): narrow the two sentences peer review found unsupported (fbec4c6)

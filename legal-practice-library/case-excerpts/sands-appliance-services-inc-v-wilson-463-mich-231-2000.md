@@ -79,3 +79,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mi-sop-sands-optional-programs`, `mi-sop-sands-optional-programs-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Michigan](../stay-or-pay/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1830356/sands-appliance-services-inc-v-wilson/#:~:text=We%20note%2C%20also%2C%20that%20some,of%20employment%20or%20continued%20employment.>
+
+[Directory index](index.md)

@@ -46,3 +46,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `corrigan-license-practice`, `corrigan-shop-right-license`
 - cited_by: [Employee Invention Assignment in Missouri](../invention-assignment/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2430352/corrigan-v-armstrong-teasdale-schlafly-davis-dicus/#:~:text=Thus%2C%20the%20%E2%80%9Cright%E2%80%9D%20the%20employer,for%20that%20license%20or%20privilege.>
+
+[Directory index](index.md)

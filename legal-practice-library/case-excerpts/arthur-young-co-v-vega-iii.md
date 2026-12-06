@@ -76,3 +76,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ay-consideration`
 - cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
 - link_to_source: <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
+
+[Directory index](index.md)

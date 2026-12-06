@@ -9,3 +9,5 @@
 * [Disparate impact from AI-skill requirements](disparate-impact-ai-skill-requirements.md) - How AI-skill requirements can create disparate impact risk in hiring and promotions under Title VII, the ADEA, and national-origin laws.
 * [Defensible bias audits for HR AI tools](hr-ai-bias-audit-requirements.md) - When HR AI tools need bias audits under NYC law, Title VII, Colorado rules, and the EU AI Act, plus what vendor audits should prove.
 * [State laws on employer AI monitoring](state-employer-ai-monitoring.md) - State rules for employer AI monitoring, including California ADMT governance, New York notice laws, Delaware consent, and Illinois BIPA risk.
+
+[Parent index](../index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `omni-present-assignment`, `omni-present-assignment-practice`
 - cited_by: [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4904581/omni-medsci-inc-v-apple-inc/#:~:text=reflects%20a%20future%20agreement%20to%20assign>
+
+[Directory index](index.md)

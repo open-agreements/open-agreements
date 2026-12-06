@@ -1,5 +1,8 @@
 # Venture Financing Update Log
 
+## 2026-12-05
+* **Update**: content(checklists): reword 57 checklist descriptions without em dashes (3f983bf)
+
 ## 2026-11-28
 * **Update**: content(nvca): peer-review round 1 — full § 3.3.9 acquihire scope, separate survival from termination, split MRL openers (323d516)
 * **Update**: content(nvca): peer-review round 3 and qa-only migration — drop the off-question licence footers (and their ratchet entries), split the SPA specialist opener, narrow the § 3.3.10 list to quoted items (35c98da)

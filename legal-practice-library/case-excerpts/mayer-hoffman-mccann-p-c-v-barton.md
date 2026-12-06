@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mayer-liquidated-damages`
 - cited_by: [Non-Competes in Missouri](../non-compete/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/152690/mayer-hoffman-mccann-pc-v-barton/#:~:text=If%20both%20requirements%20are%20met%2C,liquidated%20damages%20provision%20is%20valid.>
+
+[Directory index](index.md)

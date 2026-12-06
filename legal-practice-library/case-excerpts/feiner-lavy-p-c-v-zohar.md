@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `feiner-lawyer-practice`
 - cited_by: [Employee Non-Solicitation Agreements in New York](../non-solicitation/us/new-york.md)
 - link_to_source: <https://www.nycourts.gov/REPORTER/3dseries/2021/2021_03407.htm>
+
+[Directory index](index.md)

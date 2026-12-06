@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-mcginnis-three-elements`
 - cited_by: [School Policy Compliance in California: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/california-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2520995/state-department-of-health-services-v-superior-court/#:~:text=We%20hold%2C%20therefore%2C%20that%20in,harm%20that%20the%20employee%20suffered.>
+
+[Directory index](index.md)

@@ -4,11 +4,11 @@ title: Employee Invention Assignment in Kentucky
 description: >-
   Kentucky has no employee-invention-assignment statute, so an assignment clause
   is bounded only by ordinary contract law, the common-law default rules, and
-  the federal patent and copyright overlay — not a California-style own-time
+  the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
   unless hired to invent, with the employer holding at most a shop right to use
   the invention without royalties under the Dorton cases, and the enforceability
-  of a post-employment holdover clause is unsettled — no Kentucky authority
+  of a post-employment holdover clause is unsettled. No Kentucky authority was
   found in our review, and the one in-state federal holdover case applied North
   Carolina law by party agreement.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/kentucky'
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Kentucky[^about]
 
-Kentucky has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, with the employer holding at most a shop right to use the invention without royalties under the Dorton cases, and the enforceability of a post-employment holdover clause is unsettled — no Kentucky authority found in our review, and the one in-state federal holdover case applied North Carolina law by party agreement.
+Kentucky has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, with the employer holding at most a shop right to use the invention without royalties under the Dorton cases, and the enforceability of a post-employment holdover clause is unsettled. No Kentucky authority was found in our review, and the one in-state federal holdover case applied North Carolina law by party agreement.
 
 ## Can a Kentucky employer require assignment of every invention? {#statutory-carve-out}
 

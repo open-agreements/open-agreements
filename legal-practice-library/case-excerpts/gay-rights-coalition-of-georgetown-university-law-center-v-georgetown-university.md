@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dc-georgetown-vote-alignment`, `dc-georgetown-vote-alignment-admissions`, `dc-georgetown-vote-alignment-conduct`
 - cited_by: [School Policy Compliance in the District of Columbia: Discrimination Law and Religious Employers](../school-policy-compliance/us/district-of-columbia-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2350429/gay-rights-coalition-of-georgetown-university-law-center-v-georgetown/#:~:text=Chief%20Judge%20Pryor%20and%20Judges,trial%20court%E2%80%99s%20judgment%20is%20reversed.>
+
+[Directory index](index.md)

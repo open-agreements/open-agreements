@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nd-fargo-foundational-facts-caution`
 - cited_by: [Stay-or-Pay and Employee Repayment in North Dakota](../stay-or-pay/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1894916/city-of-fargo-v-case-development-co/#:~:text=The%20third%20foundational%20inquiry%20is,anticipated%20actual%20damages%20upon%20breach.>
+
+[Directory index](index.md)

@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dynamex-operations-west-inc-v-superior-court`, `dynamex-operations-west-inc-v-superior-court-2`
 - cited_by: [Contractor displacement on AI-efficiency grounds](../ai-layoffs/contractor-displacement-ai-efficiency.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4493839/dynamex-operations-w-inc-v-superior-court-of-l-a-cnty#:~:text=free%20from%20the%20control%20and%20direction>
+
+[Directory index](index.md)

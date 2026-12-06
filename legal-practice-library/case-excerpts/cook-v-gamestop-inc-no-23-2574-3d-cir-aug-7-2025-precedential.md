@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `case-cook-gamestop`
 - cited_by: [Pennsylvania Consumer Privacy Law](../privacy/us/pennsylvania.md)
 - link_to_source: <https://www2.ca3.uscourts.gov/opinarch/232574p.pdf>
+
+[Directory index](index.md)

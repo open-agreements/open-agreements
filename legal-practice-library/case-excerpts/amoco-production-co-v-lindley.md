@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `amoco-contract-duty`, `amoco-employee-default`
 - cited_by: [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1430322/amoco-production-co-v-lindley/#:~:text=were%20it%20otherwise%20but%20for,the%20property%20of%20the%20employee.>
+
+[Directory index](index.md)

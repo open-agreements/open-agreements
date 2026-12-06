@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `smith-bell-personal-covenant`
 - cited_by: [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2336709/smith-bell-hauck-inc-v-cullins/#:~:text=Since%20the%20beneficial%20interest%20in,the%20employee%E2%80%99s%20consent%20or%20ratification.>
+
+[Directory index](index.md)

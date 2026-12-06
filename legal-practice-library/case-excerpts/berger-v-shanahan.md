@@ -76,3 +76,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ct-sop-berger-enforceable`
 - cited_by: [Stay-or-Pay and Employee Repayment in Connecticut](../stay-or-pay/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1911504/berger-v-shanahan/#:~:text=Therefore%2C%20the%20court%20was%20warranted,provision%20was%20valid%20and%20enforceable.>
+
+[Directory index](index.md)

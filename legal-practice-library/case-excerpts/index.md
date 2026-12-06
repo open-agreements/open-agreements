@@ -494,6 +494,7 @@
 * [Hosanna-Tabor Evangelical Lutheran Church & School v. EEOC](hosanna-tabor-evangelical-lutheran-church-school-v-eeoc.md) - Hosanna-Tabor Evangelical Lutheran Church & School v. EEOC, 565 U.S. 171 (2012) (decided Jan. 11, 2012). — quoted in 6 document(s).
 * [Houghton v. United States](houghton-v-united-states.md) - Houghton v. United States, 23 F.2d 386 (4th Cir. 1928). — quoted in 2 document(s).
 * [Howard v. Nitro-Lift Technologies, L.L.C.](howard-v-nitro-lift-technologies-l-l-c.md) - Howard v. Nitro-Lift Techs., L.L.C., 2011 OK 98, 273 P.3d 20, vacated on other grounds sub nom. Nitro-Lift Techs., L.L.C. v. Howard, 568 U.S. 17 (2012). — quoted in 3 document(s).
+* [Hudacs v. Frito-Lay, Inc., 90 N.Y.2d 342 (1997)](hudacs-v-frito-lay-inc-90-n-y-2d-342-1997.md) - Hudacs v. Frito-Lay, Inc., 90 N.Y.2d 342 (1997) — quoted in 1 document(s).
 * [Hunt v. North American Stainless, 482 S.W.3d 796 (Ky. Ct. App. 2016)](hunt-v-north-american-stainless-482-s-w-3d-796-ky-ct-app-2016.md) - Hunt v. North American Stainless, 482 S.W.3d 796 (Ky. Ct. App. 2016). — quoted in 1 document(s).
 * [Hunt v. North American Stainless, No. 2012-CA-000098-MR (Ky. Ct. App. May 9, 2014) (unpublished)](hunt-v-north-american-stainless-no-2012-ca-000098-mr-ky-ct-app-may-9-2014-unpubl.md) - Hunt v. North American Stainless, No. 2012-CA-000098-MR (Ky. Ct. App. May 9, 2014) (not to be published). — quoted in 1 document(s).
 * [Huntington Eye Associates, Inc. v. LoCascio](huntington-eye-associates-inc-v-locascio.md) - Huntington Eye Assocs., Inc. v. LoCascio, 210 W. Va. 76, 553 S.E.2d 773 (2001). — quoted in 2 document(s).
@@ -534,6 +535,7 @@
 * [J.F.D. v. J.D., 2014 NY Slip Op 51547(U)](j-f-d-v-j-d-2014-ny-slip-op-51547-u.md) - J.F.D. v. J.D., 2014 NY Slip Op 51547(U). — quoted in 1 document(s).
 * [Jacob v. Norris, McLaughlin & Marcus](jacob-v-norris-mclaughlin-marcus.md) - Jacob v. Norris, McLaughlin & Marcus, 128 N.J. 10 (1992). — quoted in 2 document(s).
 * [Jacobsen v. Katzer, 535 F.3d 1373 (Fed. Cir. 2008)](jacobsen-v-katzer-535-f-3d-1373-fed-cir-2008.md) - Jacobsen v. Katzer, 535 F.3d 1373, 1380-81 (Fed. Cir. 2008). — quoted in 1 document(s).
+* [Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004)](jameson-realty-group-v-kostiner-351-ill-app-3d-416-2004.md) - Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004) — quoted in 1 document(s).
 * [Jeffcoat v. State, Department of Labor, 732 P.2d 1073 (Alaska 1987)](jeffcoat-v-state-department-of-labor-732-p-2d-1073-alaska-1987.md) - Jeffcoat v. State, Dep't of Labor, 732 P.2d 1073, 1075 (Alaska 1987) — quoted in 1 document(s).
 * [Jennings v. Minco Technology Labs, Inc.](jennings-v-minco-technology-labs-inc.md) - Jennings v. Minco Tech. Labs, Inc., 765 S.W.2d 497 (Tex. App.—Austin 1989). — quoted in 1 document(s).
 * [Jensen v. Fremont Motors Cody, Inc., 2002 WY 173, 58 P.3d 322](jensen-v-fremont-motors-cody-inc-2002-wy-173-58-p-3d-322.md) - Jensen v. Fremont Motors Cody, Inc., 2002 WY 173, ¶ 31, 58 P.3d 322 — quoted in 3 document(s).
@@ -625,7 +627,7 @@
 * [Matter of Tomeck](matter-of-tomeck.md) - Matter of Tomeck, 8 NY3d 724, 731 (2007). — quoted in 1 document(s).
 * [Matter of UBS Securities LLC v. Dondero (N.Y. App. Div. 1st Dep't 2026), domination element](matter-of-ubs-securities-llc-v-dondero-n-y-app-div-1st-dep-t-2026-domination-ele.md) - Matter of UBS Sec. LLC v. Dondero, 2026 NY Slip Op 05460 (1st Dep't Sept. 24, 2026). — quoted in 1 document(s).
 * [Matter of Vega (Postmates Inc.)](matter-of-vega-postmates-inc.md) - Matter of Vega (Postmates Inc.), 35 N.Y.3d 131 (2020). — quoted in 1 document(s).
-* [Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680](matter-of-william-mattar-p-c-v-riley-2025-ny-slip-op-02680.md) - Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680. — quoted in 3 document(s).
+* [Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680](matter-of-william-mattar-p-c-v-riley-2025-ny-slip-op-02680.md) - Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680 (4th Dep't 2025). — quoted in 3 document(s).
 * [Matteson v. Great Eastern Development, Ltd., 18 Conn. App. 618 (1989)](matteson-v-great-eastern-development-ltd-18-conn-app-618-1989.md) - Matteson v. Great Eastern Development, Ltd., 18 Conn. App. 618, 621 n.2 (1989) — quoted in 1 document(s).
 * [Matthew v. Herman](matthew-v-herman.md) - Matthew v. Herman, 56 V.I. 674 (V.I. 2012). — quoted in 1 document(s).
 * [Mattingly Bridge Co. v. Holloway & Son Construction Co., 694 S.W.2d 702 (Ky. 1985)](mattingly-bridge-co-v-holloway-son-construction-co-694-s-w-2d-702-ky-1985.md) - Mattingly Bridge Co. v. Holloway & Son Construction Co., 694 S.W.2d 702 (Ky. 1985). — quoted in 1 document(s).
@@ -649,6 +651,7 @@
 * [Meacham v. Knolls Atomic Power Laboratory, 554 U.S. 84 (2008)](meacham-v-knolls-atomic-power-laboratory-554-u-s-84-2008.md) - Meacham v. Knolls Atomic Power Laboratory, 554 U.S. 84 (2008). — quoted in 1 document(s).
 * [Meadows v. Wal-Mart Stores, Inc., 207 W. Va. 203, 530 S.E.2d 676 (1999)](meadows-v-wal-mart-stores-inc-207-w-va-203-530-s-e-2d-676-1999.md) - Meadows v. Wal-Mart Stores, Inc., 207 W. Va. 203, 530 S.E.2d 676 (1999). — quoted in 2 document(s).
 * [Med-1 Solutions, LLC v. Taylor](med-1-solutions-llc-v-taylor.md) - Med-1 Solutions, LLC v. Taylor, No. 24A-PL-450 (Ind. Ct. App. Nov. 25, 2024). — quoted in 2 document(s).
+* [Med+Plus Neck & Back Pain Center, S.C. v. Noffsinger, 311 Ill. App. 3d 853 (2000)](med-plus-neck-back-pain-center-s-c-v-noffsinger-311-ill-app-3d-853-2000.md) - Med+Plus Neck & Back Pain Center, S.C. v. Noffsinger, 311 Ill. App. 3d 853 (2000) — quoted in 1 document(s).
 * [Medex v. McCabe, 372 Md. 28, 811 A.2d 297 (2002)](medex-v-mccabe-372-md-28-811-a-2d-297-2002.md) - Medex v. McCabe, 372 Md. 28, 811 A.2d 297 (2002). — quoted in 1 document(s).
 * [Medical Staffing Network, Inc. v. Ridgway](medical-staffing-network-inc-v-ridgway.md) - Med. Staffing Network, Inc. v. Ridgway, 194 N.C. App. 649 (2009). — quoted in 2 document(s).
 * [Medispec, Ltd. v. Chouinard](medispec-ltd-v-chouinard.md) - Medispec, Ltd. v. Chouinard, 133 F. Supp. 3d 771 (D. Md. 2015). — quoted in 2 document(s).
@@ -1023,6 +1026,7 @@
 * [Transparent Ruler Co. v. C-Thru Ruler Co.](transparent-ruler-co-v-c-thru-ruler-co.md) - Transparent Ruler Co. v. C-Thru Ruler Co., 129 Conn. 369, 28 A.2d 232 (1942). — quoted in 1 document(s).
 * [Tribeca Broadway Associates, LLC v. Mount Vernon Fire Insurance Co.](tribeca-broadway-associates-llc-v-mount-vernon-fire-insurance-co.md) - Tribeca Broadway Assocs., LLC v. Mount Vernon Fire Ins. Co., 5 A.D.3d 198 (1st Dep't 2004). — quoted in 1 document(s).
 * [Troy Ventures, LLC v. Kosloski](troy-ventures-llc-v-kosloski.md) - Troy Ventures, LLC v. Kosloski, C.A. No. N23C-01-183 PAW (Del. Super. Ct. Apr. 21, 2025) — quoted in 1 document(s).
+* [Truck Rent-A-Center, Inc. v. Puritan Farms 2nd, Inc., 41 N.Y.2d 420 (1977)](truck-rent-a-center-inc-v-puritan-farms-2nd-inc-41-n-y-2d-420-1977.md) - Truck Rent-A-Center, Inc. v. Puritan Farms 2nd, Inc., 41 N.Y.2d 420 (1977) — quoted in 1 document(s).
 * [Truelove v. Northeast Capital & Advisory, Inc., 95 N.Y.2d 220 (2000)](truelove-v-northeast-capital-advisory-inc-95-n-y-2d-220-2000.md) - Truelove v. Northeast Capital & Advisory, Inc., 95 N.Y.2d 220, 225 (2000). — quoted in 2 document(s).
 * [Tung v. Ah Sam](tung-v-ah-sam.md) - Tung v. Ah Sam, 4 A.S.R. 764 (Trial Div. 1971). — quoted in 3 document(s).
 * [UAW-GM Human Resource Center v. KSL Recreation Corp., 228 Mich. App. 486 (1998)](uaw-gm-human-resource-center-v-ksl-recreation-corp-228-mich-app-486-1998.md) - UAW-GM Human Resource Center v. KSL Recreation Corp., 228 Mich. App. 486, 579 N.W.2d 411 (1998). — quoted in 1 document(s).
@@ -1086,6 +1090,7 @@
 * [Waterjet Technology, Inc. v. Flow International Corp.](waterjet-technology-inc-v-flow-international-corp.md) - Waterjet Tech., Inc. v. Flow Int'l Corp., 140 Wn.2d 313 (2000). — quoted in 1 document(s).
 * [Waters v. City of Pioneer Village, 299 S.W.3d 278 (Ky. Ct. App. 2009)](waters-v-city-of-pioneer-village-299-s-w-3d-278-ky-ct-app-2009.md) - Waters v. City of Pioneer Village, 299 S.W.3d 278 (Ky. Ct. App. 2009). — quoted in 1 document(s).
 * [Watson v. Fort Worth Bank & Trust, 487 U.S. 977 (1988)](watson-v-fort-worth-bank-trust-487-u-s-977-1988.md) - Watson v. Fort Worth Bank & Trust, 487 U.S. 977 (1988). — quoted in 2 document(s).
+* [Watson v. Ingram, 124 Wn.2d 845, 881 P.2d 247 (1994)](watson-v-ingram-124-wn-2d-845-881-p-2d-247-1994.md) - Watson v. Ingram, 124 Wn.2d 845, 881 P.2d 247 (1994) — quoted in 1 document(s).
 * [Weaver v. Ritchie](weaver-v-ritchie.md) - Weaver v. Ritchie, 197 W. Va. 690, 478 S.E.2d 363 (1996). — quoted in 2 document(s).
 * [Weber v. Tillman](weber-v-tillman.md) - Weber v. Tillman, 259 Kan. 457, 464, 913 P.2d 84 (1996). — quoted in 3 document(s).
 * [Weddell v. H2O, Inc.](weddell-v-h2o-inc.md) - Weddell v. H2O, Inc., 128 Nev. 94, 97, 271 P.3d 743 (2012). — quoted in 1 document(s).
@@ -1129,3 +1134,5 @@
 * [Zellner v. Stephen D. Conrad, M.D., P.C.](zellner-v-stephen-d-conrad-m-d-p-c.md) - Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250, 256 (2d Dep't 1992). — quoted in 1 document(s).
 * [Zerbetz v. Alaska Energy Center](zerbetz-v-alaska-energy-center.md) - Zerbetz v. Alaska Energy Ctr., 708 P.2d 1270 (Alaska 1985) — quoted in 1 document(s).
 * [Zollinger v. Wagner-Meinert Engineering, LLC](zollinger-v-wagner-meinert-engineering-llc.md) - Zollinger v. Wagner-Meinert Eng'g, LLC, 146 N.E.3d 1060 (Ind. Ct. App. 2020). — quoted in 2 document(s).
+
+[Parent index](../index.md)

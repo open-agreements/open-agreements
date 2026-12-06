@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ma-kelly-formation-time-test`
 - cited_by: [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6577793/kelly-v-marx/#:~:text=We%20affirm%20the%20decision%20of,the%20event%20of%20a%20breach.>
+
+[Directory index](index.md)

@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Oklahoma
+title: Oklahoma Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Oklahoma restrictive covenant
-  agreements — screening void non-competes under 15 O.S. § 217, fitting customer
+  agreements: screening void non-competes under 15 O.S. § 217, fitting customer
   non-solicits to § 219A's direct-solicitation shape, and checking the surviving
   confidentiality and anti-raiding suite.
 resource: 'https://openagreements.org/checklists/non-compete/us/oklahoma'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Oklahoma[^about]
+# Oklahoma Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Oklahoma restrictive covenant agreements — screening void non-competes under 15 O.S. § 217, fitting customer non-solicits to § 219A's direct-solicitation shape, and checking the surviving confidentiality and anti-raiding suite.
+A clause-by-clause reviewer checklist for Oklahoma restrictive covenant agreements: screening void non-competes under 15 O.S. § 217, fitting customer non-solicits to § 219A's direct-solicitation shape, and checking the surviving confidentiality and anti-raiding suite.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -147,7 +147,7 @@ The five items below exist only on this Oklahoma page: they implement the county
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Oklahoma (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Oklahoma*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/oklahoma.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Oklahoma (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Oklahoma Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/oklahoma.
 
 [^ok-219a-established-customers]: **15 O.S. § 219A** — "A person who makes an agreement with an employer, whether in writing or verbally, not to compete with the employer after the employment relationship has been terminated, shall be permitted to engage in the same business as that conducted by the former employer or in a similar business as that conducted by the former employer as long as the former employee does not directly solicit the sale of goods, services or a combination of goods and services from the established customers of the former employer." *Okla. Stat. tit. 15, § 219A(A).* <https://oksenate.gov/sites/default/files/2022-05/os15.pdf>
 
@@ -216,3 +216,5 @@ The five items below exist only on this Oklahoma page: they implement the county
 [^ok-219a-b-consideration-gate]: **15 O.S. § 219A** — "Any provision in a contract between an employer and an employee in conflict with the provisions of this section shall be void and unenforceable." *Okla. Stat. tit. 15, § 219A(B).* <https://oksenate.gov/sites/default/files/2022-05/os15.pdf>
 
 [^inergy-rule-of-reason-gate]: **Inergy Propane, LLC v. Lundy** — "That does not, however, require abandonment of the rule of reason analysis required by previously established case law." *Inergy Propane, LLC v. Lundy, 2009 OK CIV APP 8, 219 P.3d 547.* <https://www.courtlistener.com/opinion/2629577/inergy-propane-llc-v-lundy/#:~:text=That%20does%20not%2C%20however%2C%20require,by%20previously%20established%20case%20law.>
+
+[Directory index](index.md)

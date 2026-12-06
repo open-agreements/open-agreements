@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ak-carr-gottstein-case-by-case`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alaska](../stay-or-pay/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2588588/carr-gottstein-properties-ltd-partnership-v-benedict/#:~:text=Courts%20must%20determine%20on%20a,clause%20or%20an%20unenforceable%20penalty.>
+
+[Directory index](index.md)

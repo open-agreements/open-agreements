@@ -4,11 +4,11 @@ title: Employee Invention Assignment in Wisconsin
 description: >-
   Wisconsin has no employee-invention-assignment statute, so an assignment
   clause is bounded by ordinary contract law, the common-law default rules, and
-  the federal patent overlay — not a California-style own-time carve-out or
+  the federal patent overlay, not a California-style own-time carve-out or
   notice requirement. Absent a written assignment the inventor owns unless hired
   to invent, the employer's fallback is a shop right, and a post-employment
   holdover clause would most likely be tested for reasonableness under Wis.
-  Stat. § 103.465 — which voids an unreasonable restraint in its entirety rather
+  Stat. § 103.465, which voids an unreasonable restraint in its entirety rather
   than trimming it.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/wisconsin'
 timestamp: '2026-07-02'
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Wisconsin[^about]
 
-Wisconsin has no employee-invention-assignment statute, so an assignment clause is bounded by ordinary contract law, the common-law default rules, and the federal patent overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, the employer's fallback is a shop right, and a post-employment holdover clause would most likely be tested for reasonableness under Wis. Stat. § 103.465 — which voids an unreasonable restraint in its entirety rather than trimming it.
+Wisconsin has no employee-invention-assignment statute, so an assignment clause is bounded by ordinary contract law, the common-law default rules, and the federal patent overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, the employer's fallback is a shop right, and a post-employment holdover clause would most likely be tested for reasonableness under Wis. Stat. § 103.465, which voids an unreasonable restraint in its entirety rather than trimming it.
 
 ## Can a Wisconsin employer require assignment of every invention? {#statutory-carve-out}
 

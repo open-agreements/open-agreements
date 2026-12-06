@@ -198,3 +198,5 @@ Operationally, that means the Arkansas regulator-relations file is a single file
 [^q7-adtpa-fees]: **Ark. Code Ann. § 4-88-113** — "As compensation for his or her services under this chapter, the Attorney General shall be entitled to all expenses reasonably incurred in the investigation and prosecution of suits, including, but not limited to, expenses for expert witnesses, to be paid by the defendant when judgment is rendered for the state, and, in addition, shall recover attorney's fees and costs." *Ark. Code Ann. § 4-88-113(e).* <https://law.justia.com/codes/arkansas/2024/title-4/subtitle-7/chapter-88/subchapter-1/section-4-88-113/#:~:text=As%20compensation%20for%20his%20or,recover%20attorney's%20fees%20and%20costs.>
 
 [^q7-act952-adtpa-bridge]: **H.B. 1717 (Act 952 of 2025)** — "a violation of subdivisions (b)(2) and (b)(3) of this section shall be treated as an unfair or deceptive act or practice prescribed under the Deceptive Trade Practices Act, § 4-88-101 et seq." *Act 952, 2025 Ark. Acts (H.B. 1717), § 1.* <https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2025R%2FPublic%2FHB1717.pdf>
+
+[Directory index](index.md)

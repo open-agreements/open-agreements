@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `rental-uniform-five-factor-tail`
 - cited_by: [Employee Invention Assignment in South Carolina](../invention-assignment/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1330075/rental-uniform-service-of-florence-inc-v-dudley/#:~:text=sound%20public%20policy%2C%20and%20is,supported%20by%20a%20valuable%20consideration.>
+
+[Directory index](index.md)

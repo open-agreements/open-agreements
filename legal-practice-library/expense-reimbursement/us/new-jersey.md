@@ -158,3 +158,5 @@ New Jersey has no general statute requiring private employers to reimburse busin
 [^nj-min-wage-2027-federal]: **NJDOL Minimum Wage Announcement (Sept. 29, 2026)** — "New Jersey's statewide minimum wage will increase by $0.56 to $16.48 per hour for most employees, effective January 1, 2027." *N.J. Dep't of Labor & Workforce Dev., Minimum Wage Announcement (Sept. 29, 2026)* <https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml>
 
 [^nj-uniform-no-deduction-federal]: **N.J.A.C. 12:56-17.1** — "(e) No deduction from the pay of employees for uniforms shall be permitted. If the employee pays for uniforms in cash and the cash payment brings the employee below the minimum wage, the employer shall make up the difference for the minimum wage for that week." *N.J.A.C. 12:56-17.1(e)* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/wageandhourlaws.shtml>
+
+[Directory index](index.md)

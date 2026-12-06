@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ma-cummings-liquidated-damages-test`, `ma-cummings-test-clawback`, `ma-cummings-test-structure`, `ma-cummings-test-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6579581/cummings-properties-llc-v-national-communications-corp/#:~:text=If%2C%20at%20the%20time%20the,it%20will%20usually%20be%20enforced.>
+
+[Directory index](index.md)

@@ -160,3 +160,5 @@ Michigan has no general statute requiring private employers to reimburse busines
 [^mi-mw-rate-federal-floor]: **MCL § 408.934** — "Subject to the exceptions specified in this act, the minimum hourly wage rate is: (a) Beginning February 21, 2025, $12.48. (b) Beginning January 1, 2026, $13.73. (c) Beginning January 1, 2027, $15.00." *MCL § 408.934(1)* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-408-934>
 
 [^mi-deduct-employer-federal-floor]: **MCL § 408.477** — "Except as provided in this subsection and subsections (4) and (5), a deduction for the benefit of the employer requires written consent from the employee for each wage payment subject to the deduction, and the cumulative amount of the deductions must not reduce the gross wages paid to a rate less than the minimum rate as prescribed in the improved workforce opportunity wage act, 2018 PA 337, MCL 408.931 to 408.945." *MCL § 408.477(2)* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-408-477>
+
+[Directory index](index.md)

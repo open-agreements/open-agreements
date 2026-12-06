@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `apprio-acknowledgment-enforceable`
 - cited_by: [Employee Invention Assignment in the District of Columbia](../invention-assignment/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9682413/apprio-inc-v-neil-zaccari/#:~:text=We%20hold%20that%20Zaccari%E2%80%99s%20%E2%80%9Cacknowledgment%E2%80%9D,the%20Updated%20Software%20to%20Apprio.>
+
+[Directory index](index.md)

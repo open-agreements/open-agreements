@@ -158,3 +158,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ie-no-utsa`
 - cited_by: [Employee Invention Assignment in Guam](../invention-assignment/us/guam.md)
 - link_to_source: <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+
+[Directory index](index.md)

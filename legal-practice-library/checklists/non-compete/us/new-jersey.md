@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — New Jersey
+title: New Jersey Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for New Jersey employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Solari/Whitmyer three-part reasonableness test,
   the occupational bars, and the discrimination-claim concealment rule.
 resource: 'https://openagreements.org/checklists/non-compete/us/new-jersey'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — New Jersey[^about]
+# New Jersey Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for New Jersey employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Solari/Whitmyer three-part reasonableness test, the occupational bars, and the discrimination-claim concealment rule.
+A clause-by-clause reviewer checklist for New Jersey employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Solari/Whitmyer three-part reasonableness test, the occupational bars, and the discrimination-claim concealment rule.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this New Jersey page: the common-law reasonab
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Jersey (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — New Jersey*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/new-jersey.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Jersey (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *New Jersey Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/new-jersey.
 
 [^nj-whitmyer-protectable]: **Whitmyer Bros., Inc. v. Doyle** — "But the employer has a patently legitimate interest in protecting his trade secrets as well as his confidential business information and he has an equally legitimate interest in protecting his customer relationships." *Whitmyer Bros., Inc. v. Doyle, 58 N.J. 25 (1971).* <https://www.courtlistener.com/opinion/2061132/whitmyer-bros-inc-v-doyle/#:~:text=But%20the%20employer%20has%20a,in%20protecting%20his%20customer%20relationships.>
 
@@ -226,3 +226,5 @@ The four items below exist only on this New Jersey page: the common-law reasonab
 [^nj-savage-labels]: **Savage v. Township of Neptune** — "As a result, labels like ‘non-disclosure,’ which is in the text, or ‘non-disparagement,’ which is not, do not control the meaning of section 12.8." *Savage v. Township of Neptune, 257 N.J. 204 (2024).* <https://www.courtlistener.com/opinion/9499942/christine-savage-v-township-of-neptune/#:~:text=As%20a%20result%2C%20labels%20like,the%20meaning%20of%20section%2012.8.>
 
 [^nj-lad-carveout]: **N.J.S.A. 10:5-12.8 (P.L.2019, c.39)** — "this section shall not be construed to prohibit an employer from requiring an employee to sign an agreement: (1) in which the employee agrees not to enter into competition with the employer during or after employment;" *N.J.S.A. 10:5-12.8(c).* <https://pub.njleg.gov/bills/2018/PL19/39_.PDF>
+
+[Directory index](index.md)

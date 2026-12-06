@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `new-york-state-courts-kliger-v-fairmont-ins-brok`
 - cited_by: [AI-driven layoffs: without cause or redundancy in U.S. employment law](../ai-layoffs/ai-layoff-without-cause-vs-redundancy-us.md)
 - link_to_source: <https://www.nycourts.gov/reporter//pdfs/2026/2026_30863.pdf>
+
+[Directory index](index.md)

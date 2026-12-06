@@ -66,3 +66,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `wy-jensen-unliquidated-interest`
 - cited_by: [Wage and Hour Law in Wyoming](../wage-and-hour/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2543899/jensen-v-fremont-motors-cody-inc/#:~:text=Therefore%2C%20the%20claim%20of%20Jensen,to%20Jensen%20in%20these%20circumstances.>
+
+[Directory index](index.md)

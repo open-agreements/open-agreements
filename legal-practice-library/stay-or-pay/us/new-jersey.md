@@ -165,3 +165,5 @@ A bonus that is earned only over the commitment period, so that leaving forfeits
 [^nj-sop-rosen-penalty-safe]: **Rosen v. Smith Barney, Inc., 195 N.J. 423 (2008)** — "That being the case, the operation of the forfeiture clause, because it is unrelated to an underlying breach of contract, cannot be understood to be such a penalty." *Rosen v. Smith Barney, Inc., 195 N.J. 423, 950 A.2d 205 (2008).* <https://www.courtlistener.com/opinion/2335680/rosen-v-smith-barney-inc/#:~:text=That%20being%20the%20case%2C%20the,to%20be%20such%20a%20penalty.>
 
 [^nj-sop-s2105-void-safe]: **S. 2105, 222nd Legislature (N.J. 2026), as introduced** — "No employer shall require, as a condition of employment, any employee or prospective employee to enter into a training repayment agreement. Any agreement which is a training repayment agreement is void and no employee shall be obligated to make payments under that agreement." *S. 2105, 222nd Leg., § 1(a) (N.J. 2026) (as introduced).* <https://pub.njleg.gov/bills/2026/S2500/2105_I1.HTM>
+
+[Directory index](index.md)

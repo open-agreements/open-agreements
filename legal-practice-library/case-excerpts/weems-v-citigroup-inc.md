@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ct-sop-weems-form-approval`, `ct-sop-weems-structure-form`
 - cited_by: [Stay-or-Pay and Employee Repayment in Connecticut](../stay-or-pay/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1915510/weems-v-citigroup-inc/#:~:text=With%20respect%20to%20the%20payroll,of%20action%20for%20the%20employees.>
+
+[Directory index](index.md)

@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ar-sop-mcn-penalty-enf`, `ar-sop-mcn-penalty-enforce`, `ar-sop-mcn-penalty-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Arkansas](../stay-or-pay/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2105080/mcnamara-v-bohn/#:~:text=However%2C%20if%20the%20contract%20stipulation,a%20penalty%2C%20it%20is%20unenforceable.>
+
+[Directory index](index.md)

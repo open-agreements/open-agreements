@@ -86,3 +86,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mcglynn-no-common-law-provision-claim`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6227921/mcglynn-v-st-andrew-the-apostle-church/#:~:text=The%20claims%20against%20Pascarella%20and,(see%20D'Amico%20at%2083%2C%2085).>
+
+[Directory index](index.md)

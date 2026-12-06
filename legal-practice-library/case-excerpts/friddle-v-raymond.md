@@ -29,7 +29,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `alabama-statutory-gates`, `professional-exemption`
 - source_cards: `friddle-cannot-fall`, `friddle-cannot-fall-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alabama](../checklists/non-compete/us/alabama.md), [Non-Competes in Alabama](../non-compete/us/alabama.md)
+- cited_by: [Alabama Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alabama.md), [Non-Competes in Alabama](../non-compete/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1839261/friddle-v-raymond/#:~:text=this%20Court%20has%20stated%20on,fall%20within%20these%20statutory%20exceptions.>
 
 ### friddle-v-raymond-this-court-stated-several-relevant-6e217653 {#friddle-v-raymond-this-court-stated-several-relevant-6e217653}
@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `friddle-factors`
 - cited_by: [Non-Competes in Alabama](../non-compete/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1839261/friddle-v-raymond/#:~:text=this%20Court%20stated%20several%20relevant,need%20to%20make%20instantaneous%20decisions.>
+
+[Directory index](index.md)

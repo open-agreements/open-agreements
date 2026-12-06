@@ -67,3 +67,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ne-sop-kozlik-reasonable-stipulated-sum`, `ne-sop-kozlik-reasonable-stipulated-sum-enforcement`
 - cited_by: [Stay-or-Pay and Employee Repayment in Nebraska](../stay-or-pay/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2224393/kozlik-v-emelco-inc/#:~:text=This%20court%20has%20consistently%20upheld,in%20light%20of%20the%20circumstances.>
+
+[Directory index](index.md)

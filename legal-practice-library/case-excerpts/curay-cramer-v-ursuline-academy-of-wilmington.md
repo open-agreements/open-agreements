@@ -70,3 +70,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `curay-cramer-count-three`
 - cited_by: [School Policy Compliance in New Jersey: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-jersey-religious-employers.md)
 - link_to_source: <https://www2.ca3.uscourts.gov/opinarch/044628p.pdf>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `thea-courts-require-six-years`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8442463/thea-v-kleinhandler/#:~:text=As%20N.Y.%20Est.%20Powers%20%26,be%20brought%20within%20six%20years.>
+
+[Directory index](index.md)

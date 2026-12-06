@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mcelmurry-totality`
 - cited_by: [Employee Invention Assignment in Arkansas](../invention-assignment/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/609217/max-c-mcelmurry-and-white-river-technologies-inc-v-arkansas-power/#:~:text=we%20believe%20that%20the%20proper,the%20totality%20of%20the%20circumstances>
+
+[Directory index](index.md)

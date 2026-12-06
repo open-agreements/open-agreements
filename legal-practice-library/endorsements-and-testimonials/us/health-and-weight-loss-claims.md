@@ -221,3 +221,5 @@ Meta also does not allow prescription drug ads to target people under 18. [^meta
 [^meta-ads-weight-loss-adults-only]: **Meta Transparency Center — Advertising Standards: Health and Wellness** — "Ads promoting or marketing dietary, health, or weight loss or weight gain products and services must be targeted to people at least 18 years or older." *Meta, Advertising Standards: Health and Wellness (retrieved Nov. 24, 2026).* <https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/>
 
 [^meta-ads-rx-weight-loss-routing]: **Meta Transparency Center — Advertising Standards: Health and Wellness** — "Note: For weight loss products that require prescription, please refer to Drugs and Pharmaceuticals ads policy and comply with the geo-targeting, and written permission requirements." *Meta, Advertising Standards: Health and Wellness (retrieved Nov. 24, 2026).* <https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/>
+
+[Directory index](index.md)

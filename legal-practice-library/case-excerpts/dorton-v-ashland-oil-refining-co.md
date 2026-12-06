@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dorton-notice`, `dorton-shop-right`, `dorton-use-not-title`
 - cited_by: [Employee Invention Assignment in Kentucky](../invention-assignment/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3446993/dorton-v-ashland-oil-refining-co/#:~:text=An%20examination%20of%20the%20authorities,without%20the%20payment%20of%20royalties.>
+
+[Directory index](index.md)

@@ -185,3 +185,5 @@ DCWP says some fully remote jobs tied to a NYC office are covered. Illinois keys
 [^colorado-sb26-189-repeals-part-17-statutory-text]: **Colorado Legislative Council Staff, SB26-189 Revised Fiscal Note** — "This bill repeals and reenacts the standards and requirements for the development and use of artificial intelligence (AI) systems initially created in Senate Bill 24-205." *Colorado Legislative Council Staff, Revised Fiscal Note for S.B. 26-189, at 2 (May 6, 2026).* <https://leg.colorado.gov/bill_files/115880/download>
 
 [^new-york-city-local-law-144-int-no-1894-a-3]: **New York City Local Law 144 / Int. No. 1894-A** — "score, classification, or recommendation" *New York City Local Law 144 / Int. No. 1894-A.* <https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=B051915D-A9AC-451E-81F8-6596032FA3F9&ID=4344524>
+
+[Directory index](index.md)

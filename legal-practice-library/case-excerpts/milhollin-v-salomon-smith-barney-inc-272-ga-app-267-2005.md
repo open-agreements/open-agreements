@@ -92,3 +92,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ga-sop-mil-notreached-enf2`, `ga-sop-mil-notreached-final`, `milhollin-claim-not-reached-duty`, `milhollin-claim-not-reached-remedies`, `milhollin-claim-not-reached-waiver`
 - cited_by: [Employee Expense Reimbursement in Georgia](../expense-reimbursement/us/georgia.md), [Stay-or-Pay and Employee Repayment in Georgia](../stay-or-pay/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1300690/milhollin-v-salomon-smith-barney-inc/#:~:text=We%20do%20not%20reach%20the,we%20find%20that%20claim%20untimely.>
+
+[Directory index](index.md)

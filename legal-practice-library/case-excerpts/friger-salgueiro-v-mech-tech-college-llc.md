@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `friger-image-rights-written-transfer`
 - cited_by: [Employee Invention Assignment in Puerto Rico](../invention-assignment/us/puerto-rico.md)
 - link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr30.pdf>
+
+[Directory index](index.md)

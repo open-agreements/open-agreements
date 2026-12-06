@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `delcastillo-time-or-place`, `ph-sob-delcastillo`
 - cited_by: [Non-Competes in the Philippines](../non-compete/ph.md)
 - link_to_source: <https://lawphil.net/judjuris/juri1924/feb1924/gr_21127_1924.html>
+
+[Directory index](index.md)

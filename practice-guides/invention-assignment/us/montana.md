@@ -3,7 +3,7 @@ type: State Law Practice Guide
 title: Employee Invention Assignment in Montana
 description: >-
   Montana has no California-style own-time carve-out and no notice requirement,
-  but it is not a blank slate either — an 1895 Field Civil Code provision, MCA
+  but it is not a blank slate either. An 1895 Field Civil Code provision, MCA
   39-2-102, declares that everything an employee acquires by virtue of
   employment belongs to the employer, and no Montana decision found in our
   review has decided whether that text reaches inventions. The Montana Supreme
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in Montana[^about]
 
-Montana has no California-style own-time carve-out and no notice requirement, but it is not a blank slate either — an 1895 Field Civil Code provision, MCA 39-2-102, declares that everything an employee acquires by virtue of employment belongs to the employer, and no Montana decision found in our review has decided whether that text reaches inventions. The Montana Supreme Court has treated the employment relationship as primarily contractual without automatic employer ownership, so who owns an invention absent a written assignment is genuinely unclear, and a post-employment holdover clause would most likely be tested under Montana's restraint-of-trade reasonableness framework.
+Montana has no California-style own-time carve-out and no notice requirement, but it is not a blank slate either. An 1895 Field Civil Code provision, MCA 39-2-102, declares that everything an employee acquires by virtue of employment belongs to the employer, and no Montana decision found in our review has decided whether that text reaches inventions. The Montana Supreme Court has treated the employment relationship as primarily contractual without automatic employer ownership, so who owns an invention absent a written assignment is genuinely unclear, and a post-employment holdover clause would most likely be tested under Montana's restraint-of-trade reasonableness framework.
 
 ## Can a Montana employer require assignment of every invention? {#statutory-carve-out}
 

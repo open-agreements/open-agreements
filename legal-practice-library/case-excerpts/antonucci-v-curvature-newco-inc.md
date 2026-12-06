@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `antonucci-faa-preemption`
 - cited_by: [School Policy Compliance in New Jersey: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/new-jersey-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6353069/gilbert-antonucci-v-curvature-newco-inc-l-1034-20-gloucester-county/#:~:text=Accordingly%2C%20we%20conclude%20that%20the,agreement%20governed%20by%20the%20FAA.>
+
+[Directory index](index.md)

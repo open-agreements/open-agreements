@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gti-five-year-holdover-void`
 - cited_by: [Employee Invention Assignment in Ohio](../invention-assignment/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2096316/gti-corporation-v-calhoon/#:~:text=The%20provision%20of%20the%20contract,is%20void%20against%20public%20policy.>
+
+[Directory index](index.md)

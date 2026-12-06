@@ -2,8 +2,8 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Vermont
 description: >-
-  Vermont has no employee-invention-assignment statute — the legislature let a
-  California-style carve-out bill die in 2013 — so an assignment clause is
+  Vermont has no employee-invention-assignment statute (the legislature let a
+  California-style carve-out bill die in 2013), so an assignment clause is
   bounded only by ordinary contract law, the common-law default rules, and the
   federal patent and copyright overlay, not an own-time carve-out or notice
   requirement. Absent a written assignment the inventor owns unless hired to
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Vermont[^about]
 
-Vermont has no employee-invention-assignment statute — the legislature let a California-style carve-out bill die in 2013 — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not an own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause is unsettled; a Vermont court would most likely test one under the state's covenant-reasonableness line, proceeding with caution but enforcing restraints shown to be reasonable.
+Vermont has no employee-invention-assignment statute (the legislature let a California-style carve-out bill die in 2013), so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not an own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause is unsettled; a Vermont court would most likely test one under the state's covenant-reasonableness line, proceeding with caution but enforcing restraints shown to be reasonable.
 
 ## Can a Vermont employer require assignment of every invention? {#statutory-carve-out}
 

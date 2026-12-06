@@ -229,3 +229,5 @@ The Utah rule adds these conditions:
 [^ut-mw-limitations]: **Utah Code 34-40-205** — "An action brought under this section shall be brought within two years of the alleged violation." *Utah Code § 34-40-205(3)* <https://le.utah.gov/xcode/Title34/Chapter40/34-40-S205.html>
 
 [^ut-payroll-records]: **Utah Code 34-40-201** — "Employers shall keep payroll records of employees covered by this chapter showing names, addresses, and dates of birth. Such records shall also show hours worked and wages paid to all covered employees. Records shall be maintained for three years." *Utah Code § 34-40-201* <https://le.utah.gov/xcode/Title34/Chapter40/34-40-S201.html>
+
+[Directory index](index.md)

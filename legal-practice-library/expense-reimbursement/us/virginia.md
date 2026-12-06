@@ -115,3 +115,5 @@ Virginia has no general statute requiring private employers to reimburse busines
 [^va-mw2026-federal]: **Va. Code § 40.1-28.10** — "B. From January 1, 2026, until January 1, 2027, every employer shall pay to each of its employees wages at a rate not less than the greater of (i) $12.77 per hour or (ii) the federal minimum wage." *Va. Code § 40.1-28.10(B)* <https://law.lis.virginia.gov/vacode/40.1-28.10/>
 
 [^va-mw2027-federal]: **Va. Code § 40.1-28.10** — "From January 1, 2027, until January 1, 2028, every employer shall pay to each of its employees wages at a rate not less than the greater of (i) $13.75 per hour or (ii) the federal minimum wage." *Va. Code § 40.1-28.10(C)* <https://law.lis.virginia.gov/vacode/40.1-28.10/>
+
+[Directory index](index.md)

@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `advance-transit-claim-outside-period-untimely`
 - cited_by: [Directors and Officers Insurance for Affiliates in New York](../directors-and-officers-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4806649/certain-underwriters-at-lloyds-london-subscribing-to-policy-no/#:~:text=Defendant%20reported%20the%20claim%20to,therefore%2C%20the%20claim%20was%20untimely.>
+
+[Directory index](index.md)

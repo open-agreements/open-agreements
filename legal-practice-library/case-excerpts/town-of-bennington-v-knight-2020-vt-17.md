@@ -66,3 +66,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vt-sop-ben-not-unfair-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Vermont](../stay-or-pay/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4731045/town-of-bennington-v-clay-knight/#:~:text=While%20we%20hold%20that%20the,goals%20were%20unfair%20or%20unreasonable.>
+
+[Directory index](index.md)

@@ -115,3 +115,5 @@ Maryland has no general statute requiring private employers to reimburse busines
 [^md-le-3-413-minimum-federal]: **Md. Code Ann., Lab. & Empl. § 3-413** — "(c) (1) Except as provided in paragraph (2) of this subsection, the State minimum wage rate is: (i) for the 12–month period beginning January 1, 2023, $13.25 per hour; and (ii) beginning January 1, 2024, $15.00 per hour." *Md. Code Ann., Lab. & Empl. § 3-413(c)(1)* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-413>
 
 [^md-comar-09-12-41-18-employer-benefit-federal]: **COMAR 09.12.41.18** — "F. The cost of furnishing board, lodging, or other facilities primarily for the benefit or convenience of the employer may not be included as part of an employee's wage." *COMAR 09.12.41.18F* <https://regs.maryland.gov/us/md/exec/comar/09.12.41.18>
+
+[Directory index](index.md)

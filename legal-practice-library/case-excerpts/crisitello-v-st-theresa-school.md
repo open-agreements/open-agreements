@@ -123,3 +123,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `crisitello-facts-no-pretext`
 - cited_by: [School Policy Compliance in New Jersey: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-jersey-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9439702/victoria-crisitello-v-st-theresa-school-085213/#:~:text=There%20is%20no%20evidence%20that,both%20married%20and%20unmarried%20teachers.>
+
+[Directory index](index.md)

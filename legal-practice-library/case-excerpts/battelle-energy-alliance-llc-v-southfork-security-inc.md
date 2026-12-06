@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `battelle-ambiguity`, `battelle-ambiguity-practice`
 - cited_by: [Employee Invention Assignment in Idaho](../invention-assignment/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7305089/battelle-energy-alliance-llc-v-southfork-security-inc/#:~:text=The%20employment%20agreement%20is%20ambiguous,as%20to%20the%20parties%E2%80%99%20intentions.>
+
+[Directory index](index.md)

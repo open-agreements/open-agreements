@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `whiteheat-clear-language-notice`, `whiteheat-clear-language-practice`, `whiteheat-strict-construction`
 - cited_by: [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6385584/white-heat-products-co-v-thomas/#:~:text=where%20the%20product%20of%20an,the%20intention%20of%20the%20parties>
+
+[Directory index](index.md)

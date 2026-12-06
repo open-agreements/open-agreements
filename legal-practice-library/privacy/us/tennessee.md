@@ -4,11 +4,11 @@ title: Tennessee Consumer Privacy Law (TIPA)
 description: >-
   The Tennessee Information Protection Act gives Tennessee consumers rights over
   their personal information and imposes notice, contracting, and consent duties
-  on large controllers — it stands out for an unusually high entry bar (over $25
+  on large controllers. It stands out for an unusually high entry bar (over $25
   million in revenue plus large consumer-volume tests) and a one-of-a-kind
   affirmative defense for businesses that maintain a written privacy program
-  conforming to the NIST privacy framework, enforced exclusively by the Attorney
-  General with no private right of action.
+  conforming to the NIST privacy framework, and it is enforced exclusively by
+  the Attorney General with no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/tennessee'
 timestamp: '2026-06-06'
 tags:
@@ -18,7 +18,7 @@ tags:
 
 # Tennessee Consumer Privacy Law (TIPA)[^about]
 
-The Tennessee Information Protection Act gives Tennessee consumers rights over their personal information and imposes notice, contracting, and consent duties on large controllers — it stands out for an unusually high entry bar (over $25 million in revenue plus large consumer-volume tests) and a one-of-a-kind affirmative defense for businesses that maintain a written privacy program conforming to the NIST privacy framework, enforced exclusively by the Attorney General with no private right of action.
+The Tennessee Information Protection Act gives Tennessee consumers rights over their personal information and imposes notice, contracting, and consent duties on large controllers. It stands out for an unusually high entry bar (over $25 million in revenue plus large consumer-volume tests) and a one-of-a-kind affirmative defense for businesses that maintain a written privacy program conforming to the NIST privacy framework, and it is enforced exclusively by the Attorney General with no private right of action.
 
 ## Does the Tennessee Information Protection Act apply to your business? {#does-tipa-apply}
 
@@ -71,3 +71,5 @@ A controller that cures within the 60-day window and certifies the cure in writi
 [^stat-3313-cure]: **Tenn. Code Ann. § 47-18-3313** — "Prior to initiating an action under this part, the attorney general and reporter shall provide a controller or processor sixty-days' written notice identifying the specific provisions of this part the attorney general and reporter alleges have been or are being violated." *Tenn. Code Ann. § 47-18-3313(b).* <https://law.justia.com/codes/tennessee/title-47/chapter-18/part-33/section-47-18-3313/#:~:text=Prior%20to%20initiating%20an%20action,been%20or%20are%20being%20violated.>
 
 [^stat-3314-nist]: **Tenn. Code Ann. § 47-18-3314** — "A controller or processor has an affirmative defense to a cause of action for a violation of this part if the controller or processor creates, maintains, and complies with a written privacy policy that: (1) - (A) Reasonably conforms to the National Institute of Standards and Technology (NIST) privacy framework entitled ‘A Tool for Improving Privacy through Enterprise Risk Management Version 1.0.’ or other documented policies, standards, and procedures designed to safeguard consumer privacy;" *Tenn. Code Ann. § 47-18-3314(a).* <https://law.justia.com/codes/tennessee/title-47/chapter-18/part-33/section-47-18-3314/#:~:text=A%20controller%20or%20processor%20has,designed%20to%20safeguard%20consumer%20privacy%3B>
+
+[Directory index](index.md)

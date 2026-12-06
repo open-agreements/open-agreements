@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Iowa
+title: Iowa Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Iowa employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under the Revere Transducers three-prong reasonableness test
-  and Iowa's narrow occupation statutes.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under the Revere Transducers three-prong reasonableness test and Iowa's narrow
+  occupation statutes.
 resource: 'https://openagreements.org/checklists/non-compete/us/iowa'
 timestamp: '2026-06-12'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Iowa[^about]
+# Iowa Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Iowa employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Revere Transducers three-prong reasonableness test and Iowa's narrow occupation statutes.
+A clause-by-clause reviewer checklist for Iowa employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Revere Transducers three-prong reasonableness test and Iowa's narrow occupation statutes.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -161,7 +161,7 @@ The seven items below exist only on this Iowa page: the three-prong reasonablene
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Iowa (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Iowa*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/iowa.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Iowa (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Iowa Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/iowa.
 
 [^ia-hf2254-dates]: **2026 Iowa Acts, House File 2254** — "This subsection applies to all employment contracts between an advanced registered nurse practitioner, a licensed practical nurse, a pharmacist, a physician, a physician assistant, or a registered nurse and the university of Iowa hospitals and clinics entered into, extended, or renewed on or after the effective date of this Act." *2026 Iowa Acts, House File 2254 (codified at Iowa Code § 262.9(43)).* <https://www.legis.iowa.gov/docs/publications/LGE/91/HF2254.pdf>
 
@@ -246,3 +246,5 @@ The seven items below exist only on this Iowa page: the three-prong reasonablene
 [^ia-ts-damages-gate]: **Iowa Code § 550.4** — "Damages may include the actual loss caused by the misappropriation, and the unjust enrichment caused by the misappropriation which is not taken into account in computing the actual loss." *Iowa Code § 550.4.* <https://www.legis.iowa.gov/docs/code/2025/550.4.pdf>
 
 [^ia-brandow-gate]: **205 Corp. v. Brandow** — "Chapter 550 has not preempted all tort theories involving trade secrets." *205 Corp. v. Brandow, 517 N.W.2d 548 (Iowa 1994).* <https://www.courtlistener.com/opinion/1312295/205-corp-v-brandow/#:~:text=Chapter%20550%20has%20not%20preempted,tort%20theories%20involving%20trade%20secrets.>
+
+[Directory index](index.md)

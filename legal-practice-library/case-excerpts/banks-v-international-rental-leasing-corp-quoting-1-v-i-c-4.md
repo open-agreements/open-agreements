@@ -59,3 +59,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `banks-method`, `banks-no-mechanical`, `banks-no-mechanical-holdover`, `banks-no-mechanical-practice`, `banks-selection-notice`, `vi-sop-banks-method-enf`
 - cited_by: [Employee Invention Assignment in the U.S. Virgin Islands](../invention-assignment/us/virgin-islands.md), [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md), [Stay-or-Pay and Employee Repayment in the U.S. Virgin Islands](../stay-or-pay/us/virgin-islands.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8676262/banks-v-international-rental-leasing-corp/#:~:text=We%20conclude%20that%20the%20Legislature,apply%20the%20most%20recent%20Restatement.>
+
+[Directory index](index.md)

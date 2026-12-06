@@ -65,3 +65,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `smarte-carte-public-policy`
 - cited_by: [Employee Invention Assignment in Puerto Rico](../invention-assignment/us/puerto-rico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2527549/smarte-carte-inc-v-colon/#:~:text=violate%20contractual%20good%20faith%20but,general%20public%E2%80%99s%20freedom%20of%20choice.>
+
+[Directory index](index.md)

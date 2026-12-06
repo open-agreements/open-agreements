@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `meacham-v-knolls-atomic-power-laboratory-554-u-s`
 - cited_by: [Business rationale documentation for AI-driven layoffs](../ai-layoffs/business-rationale-documentation.md)
 - link_to_source: <https://www.law.cornell.edu/supct/html/06-1505.ZX.html#:~:text=I%20agree%20that%20the%20RFOA,it%20arises%20in%20disparate%2Dtreatment%20cases.>
+
+[Directory index](index.md)

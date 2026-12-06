@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `md-sop-barrie-elements-enf`, `md-sop-barrie-elements-enforce`, `md-sop-barrie-elements-safe`, `md-sop-barrie-elements-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Maryland](../stay-or-pay/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2194826/barrie-school-v-patch/#:~:text=There%20are%20three%20essential%20elements,damages%20determined%20after%20the%20fact.>
+
+[Directory index](index.md)

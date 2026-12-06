@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `eaton-enforce`
 - cited_by: [Employee Invention Assignment in Minnesota](../invention-assignment/us/minnesota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/587670/eaton-corporation-v-david-w-giere-dikon-manufacturing-company/#:~:text=We%20find%20the%20district%20court%E2%80%99s,III%20(violation%20of%20fiduciary%20duty).>
+
+[Directory index](index.md)

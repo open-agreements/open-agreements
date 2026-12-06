@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ak-klondike-widely-upheld`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alaska](../stay-or-pay/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1143765/klondike-industries-corp-v-gibson/#:~:text=As%20we%20noted%20earlier%2C%20bonus,employment%20have%20been%20widely%20upheld.>
+
+[Directory index](index.md)

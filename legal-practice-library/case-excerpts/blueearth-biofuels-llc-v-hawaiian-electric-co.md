@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `blueearth-same-proof-preemption`
 - cited_by: [Employee Invention Assignment in Hawaii](../invention-assignment/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/870659/blueearth-biofuels-llc-v-hawaiian-electric-co/#:~:text=if%20proof%20of%20a%20non%2DUTSA,were%20necessary%20to%20establish%20it>
+
+[Directory index](index.md)

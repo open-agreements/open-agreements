@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `magliarditi-alter-ego-applies-llcs`
 - cited_by: [Nevada Asset Protection Trusts: Self-Settled Spendthrift Trusts Under NRS Chapter 166](../asset-protection-trusts/us/nevada.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4671402/magliarditi-vs-transfirst-group-inc-nrap-5/#:~:text=We%20conclude%20as%20to%20question,liability%20companies%20(LLCs)%20and%20partnerships.>
+
+[Directory index](index.md)

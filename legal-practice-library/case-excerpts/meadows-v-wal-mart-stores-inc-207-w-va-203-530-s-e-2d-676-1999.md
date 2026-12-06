@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `wv-er-meadows-deadlines-and-remedies`, `wv-sop-mw-express-specific-claw`
 - cited_by: [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md), [Stay-or-Pay and Employee Repayment in West Virginia](../stay-or-pay/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1203242/meadows-v-wal-mart-stores-inc/#:~:text=However%2C%20the%20terms%20of%20employment,employment%20in%20favor%20of%20employees.>
+
+[Directory index](index.md)

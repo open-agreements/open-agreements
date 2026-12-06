@@ -68,5 +68,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `holloway-modification-not-reached`, `md-holloway-modification-not-reached`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maryland](../checklists/non-compete/us/maryland.md), [Non-Competes in Maryland](../non-compete/us/maryland.md)
+- cited_by: [Maryland Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maryland.md), [Non-Competes in Maryland](../non-compete/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1939318/holloway-v-faw-casson-co/#:~:text=We%20shall%20hold%2C%20as%20hereinafter,is%20part%20of%20Maryland%20law.>
+
+[Directory index](index.md)

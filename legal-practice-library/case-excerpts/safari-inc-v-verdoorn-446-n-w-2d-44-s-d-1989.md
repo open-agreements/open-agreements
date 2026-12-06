@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sd-sop-safari-penalty-enf`, `sd-sop-safari-penalty-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in South Dakota](../stay-or-pay/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2200390/safari-inc-v-verdoorn/#:~:text=The%20trial%20court%20held%20that,reasonably%20anticipated%20damages.%20We%20agree.>
+
+[Directory index](index.md)

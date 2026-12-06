@@ -4,11 +4,10 @@ title: Minnesota Consumer Privacy Law (MCDPA)
 description: >-
   The Minnesota Consumer Data Privacy Act gives Minnesota consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds. Built on the Virginia model but
-  distinctively stricter — it lets consumers demand a list of the specific third
-  parties their data was disclosed to, grants profiling-reevaluation rights, has
-  no general nonprofit exemption, and its right to cure has already sunset.
-  Enforced exclusively by the Attorney General with no private right of action.
+  controllers above defined thresholds. Built on the Virginia model but stricter
+  in places, it has no general nonprofit exemption, and its right to cure has
+  already sunset. Enforced exclusively by the Attorney General with no private
+  right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/minnesota'
 timestamp: '2026-06-06'
 tags:
@@ -18,7 +17,7 @@ tags:
 
 # Minnesota Consumer Privacy Law (MCDPA)[^about]
 
-The Minnesota Consumer Data Privacy Act gives Minnesota consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. Built on the Virginia model but distinctively stricter — it lets consumers demand a list of the specific third parties their data was disclosed to, grants profiling-reevaluation rights, has no general nonprofit exemption, and its right to cure has already sunset. Enforced exclusively by the Attorney General with no private right of action.
+The Minnesota Consumer Data Privacy Act gives Minnesota consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. Built on the Virginia model but stricter in places, it has no general nonprofit exemption, and its right to cure has already sunset. Enforced exclusively by the Attorney General with no private right of action.
 
 ## Does the Minnesota Consumer Data Privacy Act apply to your business? {#does-mcdpa-apply}
 

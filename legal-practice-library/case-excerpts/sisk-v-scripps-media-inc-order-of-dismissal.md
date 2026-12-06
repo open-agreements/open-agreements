@@ -34,5 +34,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `customer-specific-rule`, `definitions`, `drafting-checklist`, `nebraska-statutory-gates`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ne-sisk-dismissal-cov`, `ne-sisk-dismissal-def`, `ne-sisk-dismissal-gate`, `sisk-dismissal-vacatur-customer`, `sisk-dismissal-vacatur-drafting`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-ned-8_24-cv-00086/pdf/USCOURTS-ned-8_24-cv-00086-1.pdf>
+
+[Directory index](index.md)

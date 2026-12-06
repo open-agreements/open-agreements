@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wv-er-ftfacts-reimbursement-duty`
 - cited_by: [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5299903/fairmont-tool-inc-v-adam-j-davis-individually-and-on-behalf-of-ot/#:~:text=In%20this%20document%2C%20Fairmont%20Tool,by%20Fairmont%20Tool%20as%20%E2%80%9CMDSE.%E2%80%9D>
+
+[Directory index](index.md)

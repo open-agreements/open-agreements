@@ -54,3 +54,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `nm-sop-gru-estimate-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in New Mexico](../stay-or-pay/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1174894/gruschus-v-cr-davis-contracting-company/#:~:text=Since%20there%20was%20no%20evidence,applying%20the%20liquidated%20damages%20clause.>
+
+[Directory index](index.md)

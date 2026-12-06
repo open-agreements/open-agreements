@@ -198,3 +198,5 @@ On the administrative side, the director of commerce may investigate wages and, 
 [^oh-stat-4111-10-optin]: **Ohio Rev. Code § 4111.10** — "No employee shall join as a party plaintiff in any civil action that is brought under this section by an employee, person acting on behalf of an employee, or person acting on behalf of all similarly situated employees unless that employee first gives written consent to become such a party plaintiff and that consent is filed with the court in which the action is brought." *Ohio Rev. Code § 4111.10(C).* <https://codes.ohio.gov/ohio-revised-code/section-4111.10>
 
 [^oh-stat-4111-04-investigate]: **Ohio Rev. Code § 4111.04** — "In the event the director is prohibited by any employer from carrying out the intent of this section, the director may issue subpoenas and compel attendance of witnesses and production of papers, books, accounts, payrolls, documents, records, and testimony relating and relevant to the director's investigation." *Ohio Rev. Code § 4111.04(C).* <https://codes.ohio.gov/ohio-revised-code/section-4111.04>
+
+[Directory index](index.md)

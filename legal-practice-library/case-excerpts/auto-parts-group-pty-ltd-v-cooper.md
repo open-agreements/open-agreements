@@ -96,3 +96,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `qld-cust-test-necessary`
 - cited_by: [Non-Compete Enforceability in Queensland](../non-compete/au/queensland.md)
 - link_to_source: <https://archive.sclqld.org.au/qjudgment/2015/QSC15-155.pdf>
+
+[Directory index](index.md)

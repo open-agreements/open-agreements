@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `moeai-punitive`
 - cited_by: [Non-Competes in American Samoa](../non-compete/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/9asr2d48/>
+
+[Directory index](index.md)

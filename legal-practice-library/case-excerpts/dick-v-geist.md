@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `healthcare-providers`, `physician-specific-notices-and-carve-outs`
 - source_cards: `dick-public-welfare`, `idaho-dick-welfare-hc`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Idaho](../checklists/non-compete/us/idaho.md), [Non-Competes in Idaho](../non-compete/us/idaho.md)
+- cited_by: [Idaho Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/idaho.md), [Non-Competes in Idaho](../non-compete/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1173077/dick-v-geist/#:~:text=It%20has%20been%20shown%2C%20in,Miles%20from%20practicing%20their%20specialty.>
+
+[Directory index](index.md)

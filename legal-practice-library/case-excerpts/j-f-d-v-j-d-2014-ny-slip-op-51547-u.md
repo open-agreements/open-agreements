@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `j-f-d-v-j-d-2014-ny-slip-op-51547-u`, `j-f-d-v-j-d-2014-ny-slip-op-51547-u-2`
 - cited_by: [Whether outside counsel can withhold files, work product, or exports over unpaid invoices](../outside-counsel/counsel-file-withholding-on-unpaid-invoices.md)
 - link_to_source: <https://www.nycourts.gov/Reporter/3dseries/2014/2014_51547.htm>
+
+[Directory index](index.md)

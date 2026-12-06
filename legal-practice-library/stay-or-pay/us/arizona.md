@@ -153,3 +153,5 @@ The Attorney General has also brought a wage-law case against a public employer'
 [^az-sop-minimum-wage-no-waiver-safest]: **Ariz. Rev. Stat. § 23-364** — "No verbal or written agreement or employment contract may waive any rights under this article." *Ariz. Rev. Stat. § 23-364.* <https://www.azleg.gov/ars/23/00364.htm>
 
 [^az-sop-treble-damages-safest]: **Ariz. Rev. Stat. § 23-355** — "A. Except as provided in subsection B of this section, if an employer, in violation of this chapter, fails to pay wages due any employee, the employee may recover in a civil action against an employer or former employer an amount that is treble the amount of the unpaid wages." *Ariz. Rev. Stat. § 23-355(A).* <https://www.azleg.gov/ars/23/00355.htm>
+
+[Directory index](index.md)

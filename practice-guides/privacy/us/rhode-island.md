@@ -4,10 +4,10 @@ title: Rhode Island Consumer Privacy Law (RIDTPPA)
 description: >-
   The Rhode Island Data Transparency and Privacy Protection Act, effective
   January 1, 2026, sets information-sharing-practices disclosure duties for
-  commercial websites and broader controller obligations — sensitive-data
-  consent and processor contracts — on for-profit entities above defined
-  customer thresholds, enforced exclusively by the Attorney General with no
-  private right of action.
+  commercial websites and broader controller obligations (sensitive-data consent
+  and processor contracts) on for-profit entities above defined customer
+  thresholds, enforced exclusively by the Attorney General with no private right
+  of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/rhode-island'
 timestamp: '2026-06-06'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Rhode Island Consumer Privacy Law (RIDTPPA)[^about]
 
-The Rhode Island Data Transparency and Privacy Protection Act, effective January 1, 2026, sets information-sharing-practices disclosure duties for commercial websites and broader controller obligations — sensitive-data consent and processor contracts — on for-profit entities above defined customer thresholds, enforced exclusively by the Attorney General with no private right of action.
+The Rhode Island Data Transparency and Privacy Protection Act, effective January 1, 2026, sets information-sharing-practices disclosure duties for commercial websites and broader controller obligations (sensitive-data consent and processor contracts) on for-profit entities above defined customer thresholds, enforced exclusively by the Attorney General with no private right of action.
 
 ## Does the Rhode Island privacy law apply to your business? {#does-ridtppa-apply}
 

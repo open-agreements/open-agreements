@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `continued-employment-consideration`, `michigan-statutory-gates`, `timing-and-execution-acknowledgements`
 - source_cards: `mi-qis-holding-gate`, `mi-qis-holding-timing`, `qis-just-cause`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Michigan](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1591214/qis-inc-v-industrial-quality-control-inc/#:~:text=Because%20defendants%20were%20%E2%80%9Cjust%20cause%E2%80%9D,%E2%80%9Cjust%20cause%E2%80%9D%20for%20their%20termination.>
 
 ### qis-inc-v-industrial-quality-control-inc-mere-continuation-of-employment-is-eafe77f7 {#qis-inc-v-industrial-quality-control-inc-mere-continuation-of-employment-is-eafe77f7}
@@ -41,5 +41,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `continued-employment-consideration`, `michigan-statutory-gates`, `timing-and-execution-acknowledgements`
 - source_cards: `mi-qis-rule-gate`, `mi-qis-rule-timing`, `qis-continued-employment`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Michigan](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1591214/qis-inc-v-industrial-quality-control-inc/#:~:text=Mere%20continuation%20of%20employment%20is,in%20an%20at%2Dwill%20employment%20setting.>
+
+[Directory index](index.md)

@@ -47,5 +47,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `reasonableness-test`, `virginia-statutory-gates`
 - source_cards: `omniplex-basic-test`, `omniplex-gate-test`, `omniplex-three-part-test`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Virginia](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
+- cited_by: [Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1058921/omniplex-world-services-v-us-inv/#:~:text=These%20considerations%20form%20the%20basis,of%20a%20sound%20public%20policy%3F>
+
+[Directory index](index.md)

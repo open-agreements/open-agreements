@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `delong-mortgage`
 - cited_by: [Employee Invention Assignment in New York](../invention-assignment/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1484646/de-long-corporation-v-lucas/#:~:text=The%20law%20does%20not%20look,bind%20all%20its%20future%20products%E2%80%9D.>
+
+[Directory index](index.md)

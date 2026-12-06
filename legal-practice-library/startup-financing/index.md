@@ -8,3 +8,5 @@
 * [Reviewing a Delaware Corporation’s Stock Purchase Agreement on the NVCA Form](nvca-stock-purchase-agreement.md) - Source-backed explanations for reviewing an SPA on the NVCA form: purchase terms, disclosures, closing conditions and companion-document consistency.
 * [Reviewing the NVCA Voting Agreement](nvca-voting-agreement.md) - Board seats, director removal, drag-along safeguards, termination and holder consents in the June 2026 NVCA Voting Agreement.
 * [YC SAFE templates: which post-money form should I use?](which-yc-safe-to-use.md) - Choose the YC post-money SAFE template that fits the deal: valuation cap, discount, or MFN. Compare the forms, complete the blanks, understand dilution, and review pro-rata and securities questions.
+
+[Parent index](../index.md)

@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `or-sop-ayala-benefit-final-pay`
 - cited_by: [Stay-or-Pay and Employee Repayment in Oregon](../stay-or-pay/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/11041973/ayala-v-culbertsons-llc/#:~:text=The%20fact%20that%20the%20deductions,to%20the%20repay%2D%20ment%20arrangement.>
+
+[Directory index](index.md)

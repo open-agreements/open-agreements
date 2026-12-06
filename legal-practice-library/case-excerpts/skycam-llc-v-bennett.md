@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `skycam-implied-contract`
 - cited_by: [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8719889/skycam-llc-v-bennett/#:~:text=Oklahoma%20law%20recognizes%20implied%20contracts.%2015%20O.S.%20%C2%A7%20131.>
+
+[Directory index](index.md)

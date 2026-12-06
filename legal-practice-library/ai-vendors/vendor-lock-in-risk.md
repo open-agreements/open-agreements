@@ -151,3 +151,5 @@ Abstraction layers change the location of dependence more than they erase it. La
 [^aws-docs-use-custom-model-import-to-import-a-cus-2]: **AWS Docs, Use Custom model import to import a customized open-source model into Amazon Bedrock** — "You can create a custom model in Amazon Bedrock by using the Amazon Bedrock Custom Model Import feature to import Foundation Models that you have customized in other environments, such as Amazon SageMaker AI." *AWS Docs, Use Custom model import to import a customized open-source model into Amazon Bedrock.* <https://docs.aws.amazon.com/bedrock/latest/userguide/model-customization-import-model.html>
 
 [^deepseek-r1-model-card-2]: **DeepSeek-R1 model card** — "DeepSeek-R1 series support commercial use, allow for any modifications and derivative works, including, but not limited to, distillation for training other LLMs." *DeepSeek-R1 model card.* <https://huggingface.co/deepseek-ai/DeepSeek-R1>
+
+[Directory index](index.md)

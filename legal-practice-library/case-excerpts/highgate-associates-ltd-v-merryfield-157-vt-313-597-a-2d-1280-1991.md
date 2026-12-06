@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vt-sop-hig-ultimate-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Vermont](../stay-or-pay/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1527613/highgate-associates-ltd-v-merryfield/#:~:text=The%20ultimate%20test%20for%20the,the%20totality%20of%20the%20circumstances.>
+
+[Directory index](index.md)

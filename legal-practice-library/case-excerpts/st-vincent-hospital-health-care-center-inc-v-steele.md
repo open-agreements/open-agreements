@@ -56,3 +56,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `in-er-steele-separated-remedies`, `ind-steele-wage-claims-separated-suspended`
 - cited_by: [Employee Expense Reimbursement in Indiana](../expense-reimbursement/us/indiana.md), [Wage and Hour Law in Indiana](../wage-and-hour/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/853188/st-vincent-hospital-health-care-center-inc-v-steele/#:~:text=The%20Wage%20Claims%20Statute%20references,result%20of%20an%20industrial%20dispute.>
+
+[Directory index](index.md)

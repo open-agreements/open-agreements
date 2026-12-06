@@ -4,10 +4,10 @@ title: Montana Consumer Privacy Law (MCDPA)
 description: >-
   The Montana Consumer Data Privacy Act gives Montana consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above notably low thresholds — it requires opt-in consent for
-  sensitive data, recognition of a universal opt-out preference signal, and is
-  enforced exclusively by the Attorney General with no private right of action
-  and, after a 2025 amendment, no general cure period.
+  controllers above notably low thresholds. It requires opt-in consent for
+  sensitive data and recognition of a universal opt-out preference signal, and
+  is enforced exclusively by the Attorney General with no private right of
+  action and, after a 2025 amendment, no general cure period.
 resource: 'https://openagreements.org/practice-guides/privacy/us/montana'
 timestamp: '2026-06-05'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Montana Consumer Privacy Law (MCDPA)[^about]
 
-The Montana Consumer Data Privacy Act gives Montana consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above notably low thresholds — it requires opt-in consent for sensitive data, recognition of a universal opt-out preference signal, and is enforced exclusively by the Attorney General with no private right of action and, after a 2025 amendment, no general cure period.
+The Montana Consumer Data Privacy Act gives Montana consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above notably low thresholds. It requires opt-in consent for sensitive data and recognition of a universal opt-out preference signal, and is enforced exclusively by the Attorney General with no private right of action and, after a 2025 amendment, no general cure period.
 
 ## Does the MCDPA apply to your business? {#does-mcdpa-apply}
 

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `anthone-no-fraudulent-conveyance-burden`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10860105/matter-of-anthone-v-carlo/#:~:text=Initially%2C%20we%20agree%20with%20petitioner,assets%20held%20by%20the%20Trust.>
+
+[Directory index](index.md)

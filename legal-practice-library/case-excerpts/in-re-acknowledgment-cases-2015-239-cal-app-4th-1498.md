@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ca-acknowledgment-void-2804-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in California](../stay-or-pay/us/california.md)
 - link_to_source: <https://www4.courts.ca.gov/opinions/archive/E058460.PDF>
+
+[Directory index](index.md)

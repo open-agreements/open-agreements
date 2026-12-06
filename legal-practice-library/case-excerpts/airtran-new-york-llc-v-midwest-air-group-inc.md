@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `airtran-systematic-regular`, `corp-airtran-systematic-regular`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5882069/airtran-new-york-llc-v-midwest-air-group-inc/#:~:text=Since%20Business%20Corporation%20Law%20%C2%A7,L.L.C.%2C%2024%20AD3d%20392%20%5B2005%5D).>
+
+[Directory index](index.md)

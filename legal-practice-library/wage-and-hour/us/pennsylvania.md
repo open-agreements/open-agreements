@@ -172,3 +172,5 @@ The claim is time-limited: the WPCL sets a three-year window running from the da
 [^pa-wpcl-fees]: **Wage Payment and Collection Law, 43 P.S. § 260.9a** — "The court in any action brought under this section shall, in addition to any judgment awarded to the plaintiff or plaintiffs, allow costs for reasonable attorneys' fees of any nature to be paid by the defendant." *43 P.S. § 260.9a(f).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
 
 [^pa-wpcl-sol]: **Wage Payment and Collection Law, 43 P.S. § 260.9a** — "No administrative proceedings or legal action shall be instituted under the provisions of this act for the collection of unpaid wages or liquidated damages more than three years after the day on which such wages were due and payable as provided in sections 3 and 5." *43 P.S. § 260.9a(g).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
+
+[Directory index](index.md)

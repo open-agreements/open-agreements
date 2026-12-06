@@ -4,8 +4,8 @@ title: 'The Federal FTC Non-Compete Rule: Where It Stands'
 description: >-
   There is no federal ban on non-compete agreements in effect. The FTC's 2024
   Non-Compete Rule was set aside before it took effect and later removed from
-  the Code of Federal Regulations, so non-competes remain governed by state law
-  — though the FTC still challenges specific non-competes case by case under
+  the Code of Federal Regulations, so non-competes remain governed by state law,
+  though the FTC still challenges specific non-competes case by case under
   Section 5 of the FTC Act.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/ftc-rule-status'
 timestamp: '2026-07-22'
@@ -16,7 +16,7 @@ tags:
 
 # The Federal FTC Non-Compete Rule: Where It Stands[^about]
 
-There is no federal ban on non-compete agreements in effect. The FTC's 2024 Non-Compete Rule was set aside before it took effect and later removed from the Code of Federal Regulations, so non-competes remain governed by state law — though the FTC still challenges specific non-competes case by case under Section 5 of the FTC Act.
+There is no federal ban on non-compete agreements in effect. The FTC's 2024 Non-Compete Rule was set aside before it took effect and later removed from the Code of Federal Regulations, so non-competes remain governed by state law, though the FTC still challenges specific non-competes case by case under Section 5 of the FTC Act.
 
 ## Is there a federal ban on non-competes in 2026? {#federal-ban-status}
 

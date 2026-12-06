@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `palmerone-version-at-time-of-conveyance`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4890348/palmerone-v-staples/#:~:text=Pursuant%20to%20the%20version%20of%20Debtor%20and%20Creditor%20Law%20%C2%A7%20274,LLC%2C%20148%20AD3d%20744%2C%20747%2D748).>
+
+[Directory index](index.md)

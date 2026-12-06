@@ -73,3 +73,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dc-eckington-economic-reality-factors`
 - cited_by: [Wage and Hour Law in the District of Columbia](../wage-and-hour/us/district-of-columbia.md)
 - link_to_source: <https://www.dccourts.gov/sites/default/files/2025-11/Eckington%20House%20Mental%20Health%20Servs.%20v.%20OWH%2023-AA-194.pdf>
+
+[Directory index](index.md)

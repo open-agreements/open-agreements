@@ -116,3 +116,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `arvidson-factors`, `vi-sop-arvidson-safest`, `vi-sop-arvidson-training`
 - cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md), [Stay-or-Pay and Employee Repayment in the U.S. Virgin Islands](../stay-or-pay/us/virgin-islands.md)
 - link_to_source: <https://usvipublicportal-api.vicourts.org/courts/87edff36-c02b-4073-aea4-c0652bc123d9/cms/case/7432A3F8-AD71-45C5-B028-B4471D746A4E/docketentrydocuments/27b98266-7d9f-405f-b7ba-c221f8db0a97>
+
+[Directory index](index.md)

@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `amcom-trial-court-severance`
 - cited_by: [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=The%20trial%20court%20found%20the,comply%20with%20the%20statutory%20limitations.>
+
+[Directory index](index.md)

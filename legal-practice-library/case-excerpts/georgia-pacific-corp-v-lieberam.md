@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gapac-prospective`, `gapac-prospective-practice`
 - cited_by: [Employee Invention Assignment in Georgia](../invention-assignment/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/580034/georgia-pacific-corp-v-lieberam/#:~:text=More%20important%2C%20though%2C%20Paragraph%204,or%20which%20I%20may%20conceive%20or%20make.%E2%80%9D>
+
+[Directory index](index.md)

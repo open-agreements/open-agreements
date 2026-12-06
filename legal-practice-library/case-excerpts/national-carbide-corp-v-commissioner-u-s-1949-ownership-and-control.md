@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `national-carbide-true-agent`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/104645/national-carbide-corp-v-commissioner/#:~:text=If%20the%20corporation%20is%20a,if%20such%20is%20the%20case.>
+
+[Directory index](index.md)

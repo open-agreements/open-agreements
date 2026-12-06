@@ -4,7 +4,7 @@ title: Employee Invention Assignment in Arkansas
 description: >-
   Arkansas has no employee-invention-assignment statute, so an assignment clause
   is bounded only by ordinary contract law, the common-law default rules, and
-  the federal patent and copyright overlay — not a California-style own-time
+  the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
   under the federal inventor-first baseline (no Arkansas appellate decision on
   employee-invention ownership found in our review), and the enforceability of a
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Arkansas[^about]
 
-Arkansas has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns under the federal inventor-first baseline (no Arkansas appellate decision on employee-invention ownership found in our review), and the enforceability of a post-employment holdover clause is unsettled because Ark. Code Ann. § 4-75-101 reaches only covenants not to compete unless a court recharacterizes the clause as a restraint on competition.
+Arkansas has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns under the federal inventor-first baseline (no Arkansas appellate decision on employee-invention ownership found in our review), and the enforceability of a post-employment holdover clause is unsettled because Ark. Code Ann. § 4-75-101 reaches only covenants not to compete unless a court recharacterizes the clause as a restraint on competition.
 
 ## Can an Arkansas employer require assignment of every invention? {#statutory-carve-out}
 

@@ -2,11 +2,10 @@
 type: State Law Practice Guide
 title: Wisconsin Consumer Privacy Law
 description: >-
-  Wisconsin has no comprehensive consumer-privacy statute — the 2025–26
-  Wisconsin Data Privacy Act bills failed in March 2026. The operative state law
-  is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice clock
-  with no penalty provision), plus sectoral rules, the codified § 995.50 right
-  of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+  Wisconsin has no comprehensive consumer-privacy statute. The operative state
+  law is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice
+  clock with no penalty provision), plus sectoral rules, the codified § 995.50
+  right of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 resource: 'https://openagreements.org/practice-guides/privacy/us/wisconsin'
 timestamp: '2026-06-11'
 tags:
@@ -16,7 +15,7 @@ tags:
 
 # Wisconsin Consumer Privacy Law[^about]
 
-Wisconsin has no comprehensive consumer-privacy statute — the 2025–26 Wisconsin Data Privacy Act bills failed in March 2026. The operative state law is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice clock with no penalty provision), plus sectoral rules, the codified § 995.50 right of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+Wisconsin has no comprehensive consumer-privacy statute. The operative state law is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice clock with no penalty provision), plus sectoral rules, the codified § 995.50 right of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 
 ## Which privacy laws apply to your business in Wisconsin? {#which-privacy-laws-apply}
 

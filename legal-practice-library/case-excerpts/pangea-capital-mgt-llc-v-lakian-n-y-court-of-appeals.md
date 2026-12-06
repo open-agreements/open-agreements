@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pangea-court-of-appeals-did-not-reach`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4632515/pangea-capital-management-llc-v-john-r-lakian/#:~:text=The%20Second%20Circuit%20posed%20a,the%20disposition%20of%20this%20case.>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `crosse-sham-entity-pleading`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2322994/crosse-v-bcbsd-inc/#:~:text=To%20state%20a%20%E2%80%9Cveil%2Dpiercing%20claim%2C%E2%80%9D,to%20defraud%20investors%20and%20creditors.>
+
+[Directory index](index.md)

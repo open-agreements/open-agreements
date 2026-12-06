@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ca-posco-not-a-restraint`, `ca-posco-not-a-restraint-nc`, `ca-posco-not-a-restraint-safest`, `ca-posco-not-a-restraint-training`
 - cited_by: [Non-Competes in California](../non-compete/us/california.md), [Stay-or-Pay and Employee Repayment in California](../stay-or-pay/us/california.md)
 - link_to_source: <https://www4.courts.ca.gov/opinions/archive/A140457.PDF>
+
+[Directory index](index.md)

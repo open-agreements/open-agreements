@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `mo-sop-mclaurin-valid-debt-setoff`
 - cited_by: [Stay-or-Pay and Employee Repayment in Missouri](../stay-or-pay/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2417280/mclaurin-v-frisella-moving-and-storage-company/#:~:text=To%20deny%20the%20employer%20the,well%20render%20the%20statute%20unconstitutional.>
+
+[Directory index](index.md)

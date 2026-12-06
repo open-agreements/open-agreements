@@ -2,13 +2,13 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Alaska
 description: >-
-  Alaska has no employee-invention-assignment statute — the carve-out proposed
-  in 2022 Senate Bill 232 is not law — so an assignment clause is bounded only
-  by ordinary contract law, the common-law default rules, and the federal patent
+  Alaska has no employee-invention-assignment statute (the carve-out proposed in
+  2022 Senate Bill 232 is not law), so an assignment clause is bounded only by
+  ordinary contract law, the common-law default rules, and the federal patent
   and copyright overlay, not a California-style own-time carve-out or notice
   requirement. Absent a written assignment the inventor owns unless hired to
   invent, no Alaska decision found in our review addresses employee-invention
-  ownership, and a post-employment holdover clause is unsettled — the likeliest
+  ownership, and a post-employment holdover clause is unsettled. The likeliest
   analogy is Alaska's restrictive-covenant line, where courts reform overbroad
   restraints drafted in good faith but refuse to save willful overreach.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/alaska'
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Alaska[^about]
 
-Alaska has no employee-invention-assignment statute — the carve-out proposed in 2022 Senate Bill 232 is not law — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, no Alaska decision found in our review addresses employee-invention ownership, and a post-employment holdover clause is unsettled — the likeliest analogy is Alaska's restrictive-covenant line, where courts reform overbroad restraints drafted in good faith but refuse to save willful overreach.
+Alaska has no employee-invention-assignment statute (the carve-out proposed in 2022 Senate Bill 232 is not law), so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, no Alaska decision found in our review addresses employee-invention ownership, and a post-employment holdover clause is unsettled. The likeliest analogy is Alaska's restrictive-covenant line, where courts reform overbroad restraints drafted in good faith but refuse to save willful overreach.
 
 ## Can an Alaska employer require assignment of every invention? {#statutory-carve-out}
 

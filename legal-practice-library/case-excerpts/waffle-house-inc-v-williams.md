@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-waffle-house-defense`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/895233/waffle-house-inc-v-williams/#:~:text=In%20sexual%2Dharassment%20cases%2C%20an%20employer,or%20to%20avoid%20harm%20otherwise.>
+
+[Directory index](index.md)

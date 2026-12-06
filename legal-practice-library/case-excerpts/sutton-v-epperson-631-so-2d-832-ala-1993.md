@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `al-sop-sutton-three-criteria`, `al-sop-sutton-three-criteria-clawback`, `al-sop-sutton-three-criteria-safest`, `al-sop-sutton-three-criteria-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alabama](../stay-or-pay/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1895779/sutton-v-epperson/#:~:text=The%20courts%20generally%20identify%20three,%5Bestimate%5D%20of%20the%20probable%20loss.>
+
+[Directory index](index.md)

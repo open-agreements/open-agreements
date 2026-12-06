@@ -128,3 +128,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `huckaby-federal-choice-of-law-restatement`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-caed-2_23-cv-00587/pdf/USCOURTS-caed-2_23-cv-00587-3.pdf>
+
+[Directory index](index.md)

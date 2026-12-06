@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-midwest-lending-consideration`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/5f9f5e43-bcad-4e66-ae63-cc622d9b74e1/Midwest%20Lending%20Corp.%20v.%20Horton%2C%202023%20IL%20App%20%283d%29%20220132.pdf>
+
+[Directory index](index.md)

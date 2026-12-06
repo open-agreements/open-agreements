@@ -3,10 +3,10 @@ type: Practice Guide
 title: Non-Competes in India
 description: >-
   India voids post-employment non-compete agreements under Section 27 of the
-  Indian Contract Act, 1872 — no matter how reasonable in time, area, or scope —
-  leaving only a narrow sale-of-goodwill exception, in-term covenants,
-  confidentiality, targeted non-solicitation, garden leave during notice, and
-  cost-based employment bonds.
+  Indian Contract Act, 1872, no matter how reasonable in time, area, or scope.
+  That leaves only a narrow sale-of-goodwill exception, statutory partnership
+  exceptions, in-term covenants, confidentiality, targeted non-solicitation,
+  garden leave during notice, and cost-based employment bonds.
 resource: 'https://openagreements.org/practice-guides/non-compete/in'
 timestamp: '2026-06-03'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Non-Competes in India[^about]
 
-India voids post-employment non-compete agreements under Section 27 of the Indian Contract Act, 1872 — no matter how reasonable in time, area, or scope — leaving only a narrow sale-of-goodwill exception, in-term covenants, confidentiality, targeted non-solicitation, garden leave during notice, and cost-based employment bonds.
+India voids post-employment non-compete agreements under Section 27 of the Indian Contract Act, 1872, no matter how reasonable in time, area, or scope. That leaves only a narrow sale-of-goodwill exception, statutory partnership exceptions, in-term covenants, confidentiality, targeted non-solicitation, garden leave during notice, and cost-based employment bonds.
 
 ## Are post-employment non-compete agreements enforceable in India? {#post-employment-noncompetes}
 
@@ -254,3 +254,5 @@ Because Section 27 applies to all contracts, not just employment, engaging a wor
 [^q8-gujarat-franchise]: **Gujarat Bottling Co. Ltd. v. Coca Cola Co.** — "Since the negatice stipulation in paragraph 14 of the 1993 Agreement is confined in its application to the period of subsistence of the agreement and the restriction imposed therein is operative only during the period the 1993 Agreement is subsisting, the said stipulation cannot be held to be in restraint of trade so as to attract the bar of section 27 of the Contract Act." *Gujarat Bottling Co. Ltd. v. Coca Cola Co., (1995) 5 SCC 545.* <https://indiankanoon.org/doc/104935066/>
 
 [^const-art19]: **Constitution of India, art. 19(1)(g)** — "All citizens shall have the right— (g) to practise any profession, or to carry on any occupation, trade or business." *Constitution of India, art. 19(1)(g).* <https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf>
+
+[Directory index](index.md)

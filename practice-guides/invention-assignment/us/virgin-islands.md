@@ -5,7 +5,7 @@ description: >-
   The U.S. Virgin Islands has no employee-invention-assignment statute, so an
   assignment clause is bounded only by ordinary contract law, the federal patent
   and copyright overlay, and the common-law rules a Virgin Islands court would
-  select under the Banks methodology — not a California-style own-time carve-out
+  select under the Banks methodology, not a California-style own-time carve-out
   or notice requirement. No Virgin Islands decision on employee-invention
   ownership was found in our review; the predicted default is that the inventor
   owns unless hired to invent, with the employer taking at most a shop right,
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in the U.S. Virgin Islands[^about]
 
-The U.S. Virgin Islands has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the federal patent and copyright overlay, and the common-law rules a Virgin Islands court would select under the Banks methodology — not a California-style own-time carve-out or notice requirement. No Virgin Islands decision on employee-invention ownership was found in our review; the predicted default is that the inventor owns unless hired to invent, with the employer taking at most a shop right, and the enforceability of a post-employment holdover clause is unsettled.
+The U.S. Virgin Islands has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the federal patent and copyright overlay, and the common-law rules a Virgin Islands court would select under the Banks methodology, not a California-style own-time carve-out or notice requirement. No Virgin Islands decision on employee-invention ownership was found in our review; the predicted default is that the inventor owns unless hired to invent, with the employer taking at most a shop right, and the enforceability of a post-employment holdover clause is unsettled.
 
 ## Can a U.S. Virgin Islands employer require assignment of every invention? {#statutory-carve-out}
 

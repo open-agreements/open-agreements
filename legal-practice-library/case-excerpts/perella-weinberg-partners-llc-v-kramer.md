@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `perella-client-contact`
 - cited_by: [Employee Non-Solicitation Agreements in New York](../non-solicitation/us/new-york.md)
 - link_to_source: <https://www.nycourts.gov/reporter/3dseries/2024/2024_04349.htm>
+
+[Directory index](index.md)

@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ingle-carey-application`
 - cited_by: [Employee Invention Assignment in the U.S. Virgin Islands](../invention-assignment/us/virgin-islands.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8835283/ingle-v-landis-tool-co/#:~:text=There%20was%20no%20contract%20on,Car%20Company%20v.%20Hansen%2C%20supra.>
+
+[Directory index](index.md)

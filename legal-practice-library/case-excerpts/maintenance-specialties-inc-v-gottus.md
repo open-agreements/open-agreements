@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `consideration`, `timing-and-execution-acknowledgements`
 - source_cards: `maintenance-continued-employment`, `pa-maintenance-continued`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Pennsylvania](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
+- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1925441/maintenance-specialties-inc-v-gottus/#:~:text=In%20other%20words%2C%20a%20restrictive,in%20the%20conditions%20of%20employment.>
+
+[Directory index](index.md)

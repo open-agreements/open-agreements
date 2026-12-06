@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `aero-bolt-common-law-default`, `aero-bolt-mere-relationship`
 - cited_by: [Employee Invention Assignment in Guam](../invention-assignment/us/guam.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2194502/aero-bolt-screw-co-v-iaia/#:~:text=It%20is%20well%20settled%20that,of%20the%20employee%E2%80%99s%20inventive%20genius.>
+
+[Directory index](index.md)

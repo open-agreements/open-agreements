@@ -40,7 +40,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `reasonableness-test`, `virginia-statutory-gates`
 - source_cards: `home-paramount-any-capacity`, `home-paramount-gate-any-capacity`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Virginia](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
+- cited_by: [Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1057978/home-paramount-pest-control-v-shaffer/#:~:text=Because%20Home%20Paramount%20did%20not,while%20employed%20by%20a%20competitor.>
 
 ### home-paramount-pest-control-cos-v-shaffer-home-paramount-thus-was-limited-to-77320031 {#home-paramount-pest-control-cos-v-shaffer-home-paramount-thus-was-limited-to-77320031}
@@ -49,7 +49,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `home-paramount-language-chosen`, `home-paramount-no-extrinsic-narrowing`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Virginia](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
+- cited_by: [Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1057978/home-paramount-pest-control-v-shaffer/#:~:text=Home%20Paramount%20thus%20was%20limited,not%20contrary%20to%20public%20policy.>
 
 ### home-paramount-pest-control-cos-v-shaffer-it-is-enforceable-if-it-is-ac1dd2dc {#home-paramount-pest-control-cos-v-shaffer-it-is-enforceable-if-it-is-ac1dd2dc}
@@ -67,7 +67,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `definitions`, `extended-for-breach`, `reasonableness-test`, `tolling-during-breach`
 - source_cards: `home-paramount-no-save`, `home-paramount-overbreadth`, `home-paramount-overbreadth-no-save`, `home-paramount-overbreadth-tolling`, `tolling-home-paramount-overbreadth`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Virginia](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
+- cited_by: [Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1057978/home-paramount-pest-control-v-shaffer/#:~:text=the%20clear%20overbreadth%20of%20the,of%20geographic%20scope%20and%20duration.>
 
 ### home-paramount-pest-control-cos-v-shaffer-therefore-to-the-extent-that-paramount-8091cd0c {#home-paramount-pest-control-cos-v-shaffer-therefore-to-the-extent-that-paramount-8091cd0c}
@@ -87,3 +87,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `hp-function-scope-duration-holdover`
 - cited_by: [Employee Invention Assignment in Virginia](../invention-assignment/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1057978/home-paramount-pest-control-v-shaffer/#:~:text=When%20evaluating%20whether%20the%20employer,duration%E2%80%9D%20elements%20of%20the%20restriction.>
+
+[Directory index](index.md)

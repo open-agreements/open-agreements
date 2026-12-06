@@ -1,6 +1,6 @@
 ---
 type: Practice Guide
-title: Lease Agreements — Property Types and Public Housing
+title: 'Lease Agreements: Property Types and Public Housing'
 description: >-
   Lease agreements can cover homes, business premises, equipment or vehicles.
   Compare property types and selected federal public-housing rules for lease
@@ -12,7 +12,7 @@ tags:
   - lease-agreements
 ---
 
-# Lease Agreements — Property Types and Public Housing[^about]
+# Lease Agreements: Property Types and Public Housing[^about]
 
 Lease agreements can cover homes, business premises, equipment or vehicles. Compare property types and selected federal public-housing rules for lease contents, rent notices and signatures.
 
@@ -42,7 +42,7 @@ The automatic-renewal exception is part of the execution rule itself. [^public-h
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-02. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for US property types; selected federal public-housing requirements coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Lease Agreements — Property Types and Public Housing*, OpenAgreements (last updated October 2, 2026), https://openagreements.org/practice-guides/leases/lease-agreements.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-02. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for US property types; selected federal public-housing requirements coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Lease Agreements: Property Types and Public Housing*, OpenAgreements (last updated October 2, 2026), https://openagreements.org/practice-guides/leases/lease-agreements.
 
 [^wex-lease-property-types]: **Cornell Wex: Lease** — "Leases may involve real property, such as residential or commercial premises, or personal property, such as equipment or vehicles." *Legal Information Institute, Wex, Lease (reviewed March 2026), property categories. Editorial commentary.* <https://www.law.cornell.edu/wex/lease#:~:text=Leases%20may%20involve%20real%20property%2C,such%20as%20equipment%20or%20vehicles.>
 
@@ -53,3 +53,5 @@ The automatic-renewal exception is part of the execution rule itself. [^public-h
 [^public-housing-initial-rent]: **24 C.F.R. § 966.4(b)(1)(ii) — Initial rent and notice** — "The lease shall specify the initial amount of the tenant rent at the beginning of the initial lease term. The PHA shall give the tenant written notice stating any change in the amount of tenant rent, and when the change is effective." *24 C.F.R. § 966.4(b)(1)(ii). Current text checked against official eCFR as of October 1, 2026.* <https://www.law.cornell.edu/cfr/text/24/966.4#:~:text=The%20lease%20shall%20specify%20the,when%20the%20change%20is%20effective.>
 
 [^public-housing-lease-execution]: **24 C.F.R. § 966.4(a)(3) — Execution** — "The lease must be executed by the tenant and the PHA, except for automatic renewals of a lease." *24 C.F.R. § 966.4(a)(3), first sentence. Current text checked against official eCFR as of October 1, 2026.* <https://www.law.cornell.edu/cfr/text/24/966.4#:~:text=The%20lease%20must%20be%20executed,automatic%20renewals%20of%20a%20lease.>
+
+[Directory index](index.md)

@@ -57,3 +57,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `sage-realty-corp-v-proskauer-rose-goetz-mendelso`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.law.cornell.edu/nyctap/091_0030.htm#:~:text=for%20the%20creation%20of%20which%20they%20paid>
+
+[Directory index](index.md)

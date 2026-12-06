@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `n-harris-nc-law`
 - cited_by: [Employee Invention Assignment in Kentucky](../invention-assignment/us/kentucky.md)
 - link_to_source: <https://business.cch.com/ipld/NHarrisCopmuterDSIInvestments20220617.pdf>
+
+[Directory index](index.md)

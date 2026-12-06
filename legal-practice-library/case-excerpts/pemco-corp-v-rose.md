@@ -35,5 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `holdover-clause-limit`, `mid-employment-consideration`, `west-virginia-statutory-gates`
 - source_cards: `pemco-new-consideration`, `pemco-new-contract-new-consideration`, `wv-pemco-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — West Virginia](../checklists/non-compete/us/west-virginia.md), [Employee Invention Assignment in West Virginia](../invention-assignment/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
+- cited_by: [West Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/west-virginia.md), [Employee Invention Assignment in West Virginia](../invention-assignment/us/west-virginia.md), [Non-Competes in West Virginia](../non-compete/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8217515/pemco-corp-v-rose/#:~:text=We%20believe%20Virginia%E2%80%99s%20highest%20court,based%20upon%20a%20new%20consideration.>
+
+[Directory index](index.md)

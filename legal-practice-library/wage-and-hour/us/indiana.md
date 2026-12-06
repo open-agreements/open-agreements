@@ -325,3 +325,5 @@ The Minimum Wage Law allows an action within three years after the cause of acti
 [^ind-commissioner-no-costs-bond]: **Ind. Code § 22-2-9-6** — "In all actions brought by the labor commissioner as assignee under section 5 of this chapter, no court costs of any nature shall be required to be advanced nor shall any bond or other security therefor be required from the commissioner in connection with the same." *Ind. Code § 22-2-9-6(a)* <https://iga.in.gov/ic/2026/Title_22/Article_2/Chapter_9.pdf>
 
 [^ind-employment-actions-two-years]: **Ind. Code § 34-11-2-1** — "An action relating to the terms, conditions, and privileges of employment except actions based upon a written contract (including, but not limited to, hiring or the failure to hire, suspension, discharge, discipline, promotion, demotion, retirement, wages, or salary) must be brought within two (2) years of the date of the act or omission complained of." *Ind. Code § 34-11-2-1* <https://iga.in.gov/ic/2026/Title_34/Article_11/Chapter_2.pdf>
+
+[Directory index](index.md)

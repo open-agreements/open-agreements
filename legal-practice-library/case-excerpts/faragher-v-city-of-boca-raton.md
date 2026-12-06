@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `faragher-defense-elements-dc-hb`
 - cited_by: [School Policy Compliance in the District of Columbia: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/district-of-columbia-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/118245/faragher-v-boca-raton/#:~:text=When%20no%20tangible%20employment%20action,first%20element%20of%20the%20defense.>
+
+[Directory index](index.md)

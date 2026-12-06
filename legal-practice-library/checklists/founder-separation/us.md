@@ -88,3 +88,5 @@ Two cautions recur throughout. First, the board *cannot* remove a non-resigning 
 [^q5-dgcl-228e]: **8 Del. C. § 228(e)** — "prompt notice of the taking of the action by consent shall be given to those stockholders or members as of the record date for the action by consent who have not consented and who would have been entitled to notice of the meeting if the action had been taken at a meeting" *8 Del. C. § 228(e).* <https://delcode.delaware.gov/title8/c001/sc07/index.html>
 
 [^q5-dgcl-160a]: **8 Del. C. § 160(a)** — "Every corporation may purchase, redeem, receive, take or otherwise acquire, own and hold, sell, lend, exchange, transfer or otherwise dispose of, pledge, use and otherwise deal in and with its own shares" *8 Del. C. § 160(a).* <https://delcode.delaware.gov/title8/c001/sc05>
+
+[Directory index](index.md)

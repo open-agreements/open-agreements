@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-re-braidwood-rfra`
 - cited_by: [School Policy Compliance in Texas: Discrimination Law and Religious Employers](../school-policy-compliance/us/texas-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9407931/braidwood-management-v-eeoc/#:~:text=On%20the%20merits%2C%20and%20as,about%20homosexual%20and%20transgender%20conduct.>
+
+[Directory index](index.md)

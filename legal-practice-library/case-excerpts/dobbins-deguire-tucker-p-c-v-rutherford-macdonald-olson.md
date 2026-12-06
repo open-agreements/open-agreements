@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `dobbins-test`, `montana-statutory-gates`, `tolling-during-breach`
 - source_cards: `dobbins-three-part-test`, `mt-dobbins-gate`, `mt-dobbins-test-defs`, `mt-dobbins-tolling`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Montana](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
+- cited_by: [Montana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1183224/dobbins-deguire-tucker-pc-v-rutherford-macdonald-olson/#:~:text=%E2%80%9C(1)%20the%20covenant%20should%20be,the%20employee%20or%20the%20public.%E2%80%9D>
 
 ### dobbins-deguire-tucker-p-c-v-rutherford-macdonald-olson-we-hold-that-the-written-contract-893477c2 {#dobbins-deguire-tucker-p-c-v-rutherford-macdonald-olson-we-hold-that-the-written-contract-893477c2}
@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `dobbins-partial-restraint`
 - cited_by: [Non-Competes in Montana](../non-compete/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1183224/dobbins-deguire-tucker-pc-v-rutherford-macdonald-olson/#:~:text=We%20hold%20that%20the%20written,prohibited%20by%20Section%2028%2D2%2D703%2C%20MCA.>
+
+[Directory index](index.md)

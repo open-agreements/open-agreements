@@ -116,3 +116,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `p2-ohn-estimate`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4929069/online-healthnow-inc-and-bertelsmann-inc-v-cip-ocl-investments-llc/#:~:text=With%20this%20information%20in%20hand%2C,the%20range%20of%20%248%E2%80%939%20million.>
+
+[Directory index](index.md)

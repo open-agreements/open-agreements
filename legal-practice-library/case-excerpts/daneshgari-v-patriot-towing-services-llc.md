@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `extended-for-breach`, `tolling-during-breach`
 - source_cards: `ga-daneshgari-equity`, `q10-daneshgari-equity`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Georgia](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
+- cited_by: [Georgia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5295364/khosrow-daneshgari-v-patriot-towing-services-llc/#:~:text=But%20the%20Supreme%20Court%20of,period%20of%20a%20non%2Dcompete%20agreement.%E2%80%9D>
 
 ### daneshgari-v-patriot-towing-services-llc-on-appeal-the-defendants-contend-that-c1277c4a {#daneshgari-v-patriot-towing-services-llc-on-appeal-the-defendants-contend-that-c1277c4a}
@@ -41,5 +41,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `extended-for-breach`, `tolling-during-breach`
 - source_cards: `ga-daneshgari-no-extend`, `q10-daneshgari-no-extend`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Georgia](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
+- cited_by: [Georgia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5295364/khosrow-daneshgari-v-patriot-towing-services-llc/#:~:text=On%20appeal%2C%20the%20defendants%20contend,infra%2C%20we%20agree%20and%20reverse.>
+
+[Directory index](index.md)

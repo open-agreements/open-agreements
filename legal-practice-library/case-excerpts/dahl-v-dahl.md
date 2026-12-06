@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dahl-utah-policy-overrides-choice-of-law`
 - cited_by: [Nevada Asset Protection Trusts: Self-Settled Spendthrift Trusts Under NRS Chapter 166](../asset-protection-trusts/us/nevada.md)
 - link_to_source: <http://www.utcourts.gov/opinions/supopin/Dahl150130.pdf>
+
+[Directory index](index.md)

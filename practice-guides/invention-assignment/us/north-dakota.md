@@ -2,7 +2,7 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in North Dakota
 description: >-
-  North Dakota has no California-style own-time carve-out — instead, N.D.C.C. §
+  North Dakota has no California-style own-time carve-out. Instead, N.D.C.C. §
   34-02-11 makes what an employee acquires by virtue of the employment belong to
   the employer, a default the Eighth Circuit construed for patent ownership
   through the hired-to-invent lens in Keller v. Clark Equipment Co. and the
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in North Dakota[^about]
 
-North Dakota has no California-style own-time carve-out — instead, N.D.C.C. § 34-02-11 makes what an employee acquires by virtue of the employment belong to the employer, a default the Eighth Circuit construed for patent ownership through the hired-to-invent lens in Keller v. Clark Equipment Co. and the North Dakota Supreme Court adopted in First American Bank West v. Berdahl. There is no notice requirement, a written present-assignment clause is still needed for clean federal patent title, and a post-employment holdover clause that functions as a restraint faces outright voidness under N.D.C.C. § 9-08-06 rather than reasonableness balancing.
+North Dakota has no California-style own-time carve-out. Instead, N.D.C.C. § 34-02-11 makes what an employee acquires by virtue of the employment belong to the employer, a default the Eighth Circuit construed for patent ownership through the hired-to-invent lens in Keller v. Clark Equipment Co. and the North Dakota Supreme Court adopted in First American Bank West v. Berdahl. There is no notice requirement, a written present-assignment clause is still needed for clean federal patent title, and a post-employment holdover clause that functions as a restraint faces outright voidness under N.D.C.C. § 9-08-06 rather than reasonableness balancing.
 
 ## Can a North Dakota employer require assignment of every invention? {#statutory-carve-out}
 

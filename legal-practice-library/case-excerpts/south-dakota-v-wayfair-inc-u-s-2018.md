@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `p2-wayfair-no-physical-presence`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.law.cornell.edu/supremecourt/text/17-494#:~:text=Physical%20presence%20is%20not%20necessary,to%20create%20a%20substantial%20nexus.>
+
+[Directory index](index.md)

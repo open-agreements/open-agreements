@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `albemarle-paper-co-v-moody-422-u-s-405-1975`
 - cited_by: [Disparate impact from AI-driven performance review](../ai-hiring/disparate-impact-ai-performance-review.md), [Disparate impact from AI-skill requirements](../ai-hiring/disparate-impact-ai-skill-requirements.md)
 - link_to_source: <https://www.courtlistener.com/opinion/109299/albemarle-paper-co-v-moody#:~:text=It%20is%20true%20that%20backpay,which%20the%20courts%20%E2%80%9Cmay%E2%80%9D%20invoke.>
+
+[Directory index](index.md)

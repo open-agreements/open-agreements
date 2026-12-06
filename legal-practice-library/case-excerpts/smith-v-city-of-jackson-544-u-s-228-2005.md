@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `smith-v-city-of-jackson-544-u-s-228-2005`
 - cited_by: [Disparate impact from AI-skill requirements](../ai-hiring/disparate-impact-ai-skill-requirements.md)
 - link_to_source: <https://www.courtlistener.com/opinion/142883/smith-v-city-of-jackson#:~:text=the%20RFOA%20provision%20plays%20its,nonage%20factor%20that%20was%20%E2%80%9Creasonable.%E2%80%9D>
+
+[Directory index](index.md)

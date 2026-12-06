@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Mississippi
+title: Mississippi Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Mississippi employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Texas Road Boring reasonableness balance, the
   Empiregas bad-faith-termination defense, and the Frierson and Cascio tolling
   split.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Mississippi[^about]
+# Mississippi Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Mississippi employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Texas Road Boring reasonableness balance, the Empiregas bad-faith-termination defense, and the Frierson and Cascio tolling split.
+A clause-by-clause reviewer checklist for Mississippi employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Texas Road Boring reasonableness balance, the Empiregas bad-faith-termination defense, and the Frierson and Cascio tolling split.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -156,7 +156,7 @@ The four items below exist only on this Mississippi page: the reasonableness bal
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Mississippi (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Mississippi*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/mississippi.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Mississippi (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Mississippi Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/mississippi.
 
 [^ms-wiggins-parties]: **Wiggins v. Southern Securities Group, LLC** — "Thus, based on the evidence presented at the preliminary-injunction hearing, the trial court did not err by finding that the noncompete provision was binding on Wiggins and that Wiggins was enjoined from competing with SSG" *Wiggins v. Southern Securities Group, LLC, No. 2024-CA-00251-SCT (Miss. 2025).* <https://www.courtlistener.com/opinion/10840985/robert-c-wiggins-v-southern-securities-group-llc-and-brandi-hoover/#:~:text=Thus%2C%20based%20on%20the%20evidence,enjoined%20from%20competing%20with%20SSG>
 
@@ -235,3 +235,5 @@ The four items below exist only on this Mississippi page: the reasonableness bal
 [^ms-kennedy-ambiguous-gate]: **Kennedy v. Metropolitan Life Insurance Co.** — "However, this Court concludes that the non-competition provision in the present case is ambiguous in that, unlike the provisions in Kemper and Girard , the provision in the present case does not expressly prohibit Kennedy from ‘accepting’ business with a former employee." *Kennedy v. Metropolitan Life Ins. Co., 759 So. 2d 362 (Miss. 2000).* <https://www.courtlistener.com/opinion/1855498/kennedy-v-metropolitan-life-ins-co/#:~:text=However%2C%20this%20Court%20concludes%20that,business%20with%20a%20former%20employee.>
 
 [^ms-kennedy-valid-gate]: **Kennedy v. Metropolitan Life Insurance Co.** — "This Court agrees with Met Life that a non-compete provision which prohibits an ex-employee from accepting business with his former customers may, in appropriate cases, constitute a reasonable and enforceable non-compete provision." *Kennedy v. Metropolitan Life Ins. Co., 759 So. 2d 362 (Miss. 2000).* <https://www.courtlistener.com/opinion/1855498/kennedy-v-metropolitan-life-ins-co/#:~:text=This%20Court%20agrees%20with%20Met,reasonable%20and%20enforceable%20non%2Dcompete%20provision.>
+
+[Directory index](index.md)

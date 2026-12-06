@@ -66,3 +66,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `as-sop-tedreck-new-agreement-claw`, `as-sop-tedreck-new-agreement-enf`, `as-sop-tedreck-new-agreement-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/bill-tedreckvpoufa-noga-and-niko-nogaaka-falaniko-noga/>
+
+[Directory index](index.md)

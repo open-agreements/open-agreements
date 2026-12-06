@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `louisiana-statutory-gates`, `prospective-employee`, `timing-and-execution-acknowledgements`
 - source_cards: `la-rouses-gate`, `la-rouses-timing`, `rouses-prospective`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Louisiana](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
+- cited_by: [Louisiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
 - link_to_source: <https://www.ca5.uscourts.gov/opinions/unpub/21/21-30293.0.pdf>
+
+[Directory index](index.md)

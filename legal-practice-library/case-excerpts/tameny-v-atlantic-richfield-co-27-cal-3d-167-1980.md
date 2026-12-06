@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tameny-v-atlantic-richfield-co-27-cal-3d-167-198`
 - cited_by: [When companies make AI use a condition of employment](../ai-policies/conditioning-employment-on-ai-use.md)
 - link_to_source: <https://scocal.stanford.edu/opinion/tameny-v-atlantic-richfield-co-28166>
+
+[Directory index](index.md)

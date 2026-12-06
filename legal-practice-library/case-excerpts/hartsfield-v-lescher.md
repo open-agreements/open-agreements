@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hartsfield-administration-situs-law`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1419833/hartsfield-v-lescher/#:~:text=The%20administration%20of%20a%20trust,remains%20subject%20to%20the%20trust.>
+
+[Directory index](index.md)

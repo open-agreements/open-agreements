@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `physician-rules`, `physician-specific-notices-and-carve-outs`
 - source_cards: `mi-steiner-privilege`, `steiner-patient-privilege`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Michigan](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8006439/isidore-steiner-dpm-pc-v-bonanni/#:~:text=Because%20Michigan%20law%20is%20more,discovery%20of%20defendant's%20patient%20information.>
+
+[Directory index](index.md)

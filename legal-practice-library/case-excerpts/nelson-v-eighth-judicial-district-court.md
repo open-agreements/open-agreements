@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nelson-2021-tracing-mandate-community-claims`
 - cited_by: [Nevada Asset Protection Trusts: Self-Settled Spendthrift Trusts Under NRS Chapter 166](../asset-protection-trusts/us/nevada.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5304718/nelson-vs-dist-ct-nelson/#:~:text=Therefore%2C%20contrary%20to%20Eric's%20assertions%2C,a%20claim%20of%20community%20interest.>
+
+[Directory index](index.md)

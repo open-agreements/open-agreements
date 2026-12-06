@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `loom-default`
 - cited_by: [Employee Invention Assignment in Massachusetts](../invention-assignment/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6556460/american-circular-loom-co-v-wilson/#:~:text=The%20invention%20and%20the%20patent,agreement%20for%20such%20an%20assignment>
+
+[Directory index](index.md)

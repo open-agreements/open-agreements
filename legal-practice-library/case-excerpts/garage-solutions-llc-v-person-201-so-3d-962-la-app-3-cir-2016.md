@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-garage-holding`, `la-sop-garage-holding-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5016430/garage-solutions-llc-v-person/#:~:text=We%20find%20that%20Mr.%20Person,costs%20against%20Defendant%2C%20Mr.%20Person.>
+
+[Directory index](index.md)

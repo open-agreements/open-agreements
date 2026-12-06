@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-reliable-fire-totality`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://www.illinoiscourts.gov/Resources/e5fe4ba1-bedb-45be-8d4f-a9f9be5a9be9/111871.pdf>
+
+[Directory index](index.md)

@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `new-haven-trolley-no-tenancy-by-entirety`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2402828/new-haven-trolley-bus-employees-credit-union-v-hill/#:~:text=At%20common%20law%2C%20a%20conveyance,to%20recognize%20such%20an%20estate.>
+
+[Directory index](index.md)

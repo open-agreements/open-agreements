@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-randi-w-duty`
 - cited_by: [School Policy Compliance in California: Child Abuse Reporting and Prevention](../school-policy-compliance/us/california-child-abuse-reporting.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1801833/randi-w-v-muroc-joint-unified-school-district/#:~:text=In%20light%20of%20these%20factors,injury%20to%20the%20third%20persons.>
+
+[Directory index](index.md)

@@ -59,3 +59,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nd-bowbells-burden-sustained`, `nd-bowbells-structure-sustained`
 - cited_by: [Stay-or-Pay and Employee Repayment in North Dakota](../stay-or-pay/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1701439/bowbells-public-school-district-no-14-v-walker/#:~:text=We%20hold%20that%20the%20school,sustained%20its%20burden%20of%20proof.>
+
+[Directory index](index.md)

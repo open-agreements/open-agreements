@@ -59,3 +59,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ct-tianti-abc-test-applies`
 - cited_by: [Wage and Hour Law in Connecticut](../wage-and-hour/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7895960/tianti-v-william-raveis-real-estate-inc/#:~:text=The%20so%2Dcalled%20%E2%80%9CABC%20test%E2%80%9D%20which,8%20is%20also%20applicable%20here.>
+
+[Directory index](index.md)

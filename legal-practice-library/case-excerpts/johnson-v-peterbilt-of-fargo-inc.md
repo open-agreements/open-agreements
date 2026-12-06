@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nd-johnson-no-public-policy`
 - cited_by: [Stay-or-Pay and Employee Repayment in North Dakota](../stay-or-pay/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1744956/johnson-v-peterbilt-of-fargo-inc/#:~:text=The%20contract%20provision%20at%20issue,against%20any%20stated%20public%20policy.>
+
+[Directory index](index.md)

@@ -1,5 +1,8 @@
 # Non Compete Update Log
 
+## 2026-12-05
+* **Update**: content(checklists): reword 57 checklist descriptions without em dashes (3f983bf)
+
 ## 2026-11-28
 * **Update**: content(non-compete/illinois): correct the pending-bill note; show the 2027 earnings step-up (ebb1c43)
 

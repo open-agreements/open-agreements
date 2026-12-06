@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ashland-shop-right-first-appeal`
 - cited_by: [Employee Invention Assignment in Kentucky](../invention-assignment/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3446015/ashland-oil-refining-co-v-dorton/#:~:text=The%20testimony%20covered%20a%20wide,without%20the%20payment%20of%20royalty.>
+
+[Directory index](index.md)

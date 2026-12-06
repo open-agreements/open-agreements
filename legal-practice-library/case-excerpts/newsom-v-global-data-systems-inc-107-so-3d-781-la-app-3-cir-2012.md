@@ -71,3 +71,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-newsom-void`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4988830/newsom-v-global-data-systems-inc/#:~:text=The%20terms%20in%20GDS%E2%80%99%20employee,unreasonable%20and%20against%20public%20policy.>
+
+[Directory index](index.md)

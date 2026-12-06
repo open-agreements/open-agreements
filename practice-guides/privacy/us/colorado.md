@@ -4,7 +4,7 @@ title: Colorado Consumer Privacy Law (CPA)
 description: >-
   The Colorado Privacy Act gives Colorado consumers rights over their personal
   data and imposes notice, universal-opt-out, contracting, and consent duties on
-  controllers above defined thresholds — it reaches nonprofits, is enforced by
+  controllers above defined thresholds. It reaches nonprofits, is enforced by
   the Attorney General and district attorneys, has no general cure period, and
   provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/colorado'
@@ -16,7 +16,7 @@ tags:
 
 # Colorado Consumer Privacy Law (CPA)[^about]
 
-The Colorado Privacy Act gives Colorado consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers above defined thresholds — it reaches nonprofits, is enforced by the Attorney General and district attorneys, has no general cure period, and provides no private right of action.
+The Colorado Privacy Act gives Colorado consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers above defined thresholds. It reaches nonprofits, is enforced by the Attorney General and district attorneys, has no general cure period, and provides no private right of action.
 
 ## Does the Colorado Privacy Act apply to your business? {#does-cpa-apply}
 

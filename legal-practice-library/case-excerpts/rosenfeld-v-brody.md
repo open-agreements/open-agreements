@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `rosenfeld-uvta-effective-april-2020`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10588335/rosenfeld-v-brody/#:~:text=In%202019%2C%20New%20York%20enacted,AD3d%20420%20%2C%20421%20n).>
+
+[Directory index](index.md)

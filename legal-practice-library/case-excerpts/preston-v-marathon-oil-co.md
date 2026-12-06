@@ -85,3 +85,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `preston-shop-right-scope`
 - cited_by: [Employee Invention Assignment in Wyoming](../invention-assignment/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2330166/preston-v-marathon-oil-co/#:~:text=Where%20the%20employee%20is%20not,invention%20under%20the%20shop%2Dright%20rule.>
+
+[Directory index](index.md)

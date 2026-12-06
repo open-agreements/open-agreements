@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `united-states-v-kovel-296-f-2d-918-2d-cir-1961`
 - cited_by: [Privilege risk when legal teams use external AI vendors](../ai-vendors/external-ai-vendor-privilege-risk.md), [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.courtlistener.com/opinion/255675/united-states-v-louis-kovel#:~:text=What%20is%20vital%20to%20the,legal%20advice%20from%20the%20lawyer.>
+
+[Directory index](index.md)

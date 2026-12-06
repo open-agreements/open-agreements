@@ -116,3 +116,5 @@ Texas has no general statute requiring private employers to reimburse business e
 [^tx-62-051-federal-rate-federal]: **Tex. Lab. Code § 62.051** — "Except as provided by Section 62.057, an employer shall pay to each employee the federal minimum wage under Section 6, Fair Labor Standards Act of 1938 (29 U.S.C. Section 206)." *Tex. Lab. Code § 62.051* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm#62.051>
 
 [^tx-62-151-flsa-covered-federal]: **Tex. Lab. Code § 62.151** — "This chapter and a municipal ordinance or charter provision governing wages in private employment, other than wages under a public contract, do not apply to a person covered by the Fair Labor Standards Act of 1938 (29 U.S.C. Section 201 et seq.)." *Tex. Lab. Code § 62.151* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm#62.151>
+
+[Directory index](index.md)

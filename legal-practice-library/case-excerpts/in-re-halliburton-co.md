@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-halliburton-notice-acceptance`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1768461/in-re-halliburton-co/#:~:text=Yet%20we%20made%20clear%20that,as%20a%20matter%20of%20law.%E2%80%9D>
+
+[Directory index](index.md)

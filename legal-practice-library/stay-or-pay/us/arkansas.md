@@ -159,3 +159,5 @@ If an unauthorized repayment deduction leaves a discharged employee's final wage
 [^ar-sop-final-due-safest]: **Act 853 of 2019, amending Ark. Code § 11-4-405** — "An employer that discharges an employee is required to pay all wages due by the next regular payday." *Ark. Code § 11-4-405(a)* <https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2019R/Public/ACT853.pdf>
 
 [^ar-sop-final-double-safest]: **Act 853 of 2019, amending Ark. Code § 11-4-405** — "An employer that fails to make the payment required under subsection (a) of this section within seven (7) days of the next regular payday shall owe the employee double the wages due." *Ark. Code § 11-4-405(b)* <https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2019R/Public/ACT853.pdf>
+
+[Directory index](index.md)

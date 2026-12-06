@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nv-sop-haromy-penalty-claw`, `nv-sop-haromy-penalty-enf`, `nv-sop-haromy-penalty-safe`, `nv-sop-haromy-penalty-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Nevada](../stay-or-pay/us/nevada.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1369914/haromy-v-sawyer/#:~:text=In%20order%20to%20prove%20a,sustained%20by%20the%20injured%20party.>
+
+[Directory index](index.md)

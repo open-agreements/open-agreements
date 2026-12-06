@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — North Dakota
+title: North Dakota Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for North Dakota restrictive covenant
-  agreements — N.D.C.C. § 9-08-06 voids non-competes and customer non-solicits,
+  agreements. N.D.C.C. § 9-08-06 voids non-competes and customer non-solicits,
   so the review screens for void restraints and then checks the confidentiality,
   trade-secret, and anti-raiding clauses that survive.
 resource: 'https://openagreements.org/checklists/non-compete/us/north-dakota'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — North Dakota[^about]
+# North Dakota Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for North Dakota restrictive covenant agreements — N.D.C.C. § 9-08-06 voids non-competes and customer non-solicits, so the review screens for void restraints and then checks the confidentiality, trade-secret, and anti-raiding clauses that survive.
+A clause-by-clause reviewer checklist for North Dakota restrictive covenant agreements. N.D.C.C. § 9-08-06 voids non-competes and customer non-solicits, so the review screens for void restraints and then checks the confidentiality, trade-secret, and anti-raiding clauses that survive.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -147,7 +147,7 @@ The four items below exist only on this North Dakota page: they implement the vo
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for North Dakota (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — North Dakota*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/north-dakota.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for North Dakota (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *North Dakota Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/north-dakota.
 
 [^nd-werlinger-agent-void-cover]: **Werlinger v. Mutual Service Casualty Insurance Co.** — "The trial court ruled that Paragraph 12(D) was a restraint of trade, void and unenforceable under § 9-08-06, N.D.C.C." *Werlinger v. Mut. Serv. Cas. Ins. Co., 496 N.W.2d 26, 27 (N.D. 1993).* <https://www.courtlistener.com/opinion/1282430/werlinger-v-mutual-service-casualty-insurance-co/#:~:text=The%20trial%20court%20ruled%20that,unenforceable%20under%20%C2%A7%209%2D08%2D06%2C%20N.D.C.C.>
 

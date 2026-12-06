@@ -33,5 +33,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `consideration`, `missouri-statutory-gates`
 - source_cards: `durrell-at-will`, `mo-durrell-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Missouri](../checklists/non-compete/us/missouri.md), [Non-Competes in Missouri](../non-compete/us/missouri.md)
+- cited_by: [Missouri Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/missouri.md), [Non-Competes in Missouri](../non-compete/us/missouri.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-moed-4_16-cv-01367>
+
+[Directory index](index.md)

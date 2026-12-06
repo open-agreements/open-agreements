@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Vermont
+title: Vermont Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Vermont employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Andrus reasonableness test and its Restatement
   (Second) of Contracts § 188 framing, with Vermont's profession-specific
   covenant bars, including the 2026 bar on health care provider non-competes.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Vermont[^about]
+# Vermont Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Vermont employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Andrus reasonableness test and its Restatement (Second) of Contracts § 188 framing, with Vermont's profession-specific covenant bars, including the 2026 bar on health care provider non-competes.
+A clause-by-clause reviewer checklist for Vermont employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Andrus reasonableness test and its Restatement (Second) of Contracts § 188 framing, with Vermont's profession-specific covenant bars, including the 2026 bar on health care provider non-competes.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -156,7 +156,7 @@ The four items below exist only on this Vermont page: the common-law reasonablen
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-09. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Vermont (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Vermont*, OpenAgreements (last updated October 9, 2026), https://openagreements.org/checklists/non-compete/us/vermont.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-09. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Vermont (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Vermont Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated October 9, 2026), https://openagreements.org/checklists/non-compete/us/vermont.
 
 [^miller-distinct-term-parties]: **Miller v. Flegenheimer** — "whether or not the contract includes a form of non compete or non solicitation agreement, the price to be paid for the shares (as opposed to the Non-Compete Agreement), and the structure of the claw-back provision." *Miller v. Flegenheimer, 2016 VT 125, ¶ 21, 203 Vt. 620, 161 A.3d 524.* <https://www.courtlistener.com/opinion/4328779/kenneth-w-miller-ii-v-eric-flegenheimer/#:~:text=whether%20or%20not%20the%20contract,structure%20of%20the%20claw%2Dback%20provision.>
 
@@ -285,3 +285,5 @@ The four items below exist only on this Vermont page: the common-law reasonablen
 [^vt-495q-applies-from-july-2026-sale]: **Act 177 (2026), Sec. 8e — 21 V.S.A. § 495q(f)** — "(f) This section shall apply to contracts and agreements entered into on or after July 1, 2026." *21 V.S.A. § 495q(f), as added by 2026, No. 177 (Act 177), Sec. 8e.* <https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT177/ACT177%20As%20Enacted.pdf>
 
 [^vt-495q-nonclinical-support-exception-sale]: **Act 177 (2026), Sec. 8e — 21 V.S.A. § 495q(c)** — "(c) The provisions in subsection (a) of this section do not apply to restrictions that limit a health care provider who contracts with a third-party company for nonclinical business support services from opening a business within a specific territory supported by a different third-party company providing nonclinical services." *21 V.S.A. § 495q(c), as added by 2026, No. 177 (Act 177), Sec. 8e.* <https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT177/ACT177%20As%20Enacted.pdf>
+
+[Directory index](index.md)

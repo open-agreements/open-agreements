@@ -5,7 +5,7 @@ description: >-
   In Victoria a post-employment non-compete is presumptively void as a restraint
   of trade and binds a former employee only so far as it is reasonable; Victoria
   has no statutory read-down power, so courts apply the common-law blue-pencil
-  rule only — they can delete severable words but cannot rewrite an overbroad
+  rule only. They can delete severable words but cannot rewrite an overbroad
   clause, and as Just Group v Peck shows, even an elaborately drafted restraint
   can fail because severance is not a safety net.
 resource: 'https://openagreements.org/practice-guides/non-compete/au/victoria'
@@ -18,7 +18,7 @@ tags:
 
 # Non-Compete Enforceability in Victoria[^about]
 
-In Victoria a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Victoria has no statutory read-down power, so courts apply the common-law blue-pencil rule only — they can delete severable words but cannot rewrite an overbroad clause, and as Just Group v Peck shows, even an elaborately drafted restraint can fail because severance is not a safety net.
+In Victoria a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Victoria has no statutory read-down power, so courts apply the common-law blue-pencil rule only. They can delete severable words but cannot rewrite an overbroad clause, and as Just Group v Peck shows, even an elaborately drafted restraint can fail because severance is not a safety net.
 
 ## Are employee non-competes enforceable in Victoria? {#enforceability}
 
@@ -257,3 +257,5 @@ Because this is a future legislative matter, employers should treat the timeline
 [^au-draft-schedule2-commencement]: **Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026, Exposure Draft Explanatory Materials** — "Schedule 2 to the Bill commences on the first 1 January, 1 April, 1 July or 1 October to occur after the day the Bill receives Royal Assent." *Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026 (Cth), Exposure Draft Explanatory Materials, para 2.129.* <https://storage.googleapis.com/files-au-treasury/treasury/p/prj3f00a298602dd09b72b97/page/fil3f010d335755068aab08b_c2026_801178_em.pdf>
 
 [^au-draft-existing-terms-continue]: **Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026, Exposure Draft Explanatory Materials** — "Existing post-employment restraint of trade terms in employment arrangements entered into before commencement will continue to apply unless the employment arrangement is varied." *Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026 (Cth), Exposure Draft Explanatory Materials, para 2.133.* <https://storage.googleapis.com/files-au-treasury/treasury/p/prj3f00a298602dd09b72b97/page/fil3f010d335755068aab08b_c2026_801178_em.pdf>
+
+[Directory index](index.md)

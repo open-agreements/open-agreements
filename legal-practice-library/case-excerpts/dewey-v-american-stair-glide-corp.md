@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dewey-common-law-framework`
 - cited_by: [Employee Invention Assignment in Missouri](../invention-assignment/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1737795/dewey-v-american-stair-glide-corp/#:~:text=The%20use%20of%20the%20small,to%20establish%20a%20shop%20right.>
+
+[Directory index](index.md)

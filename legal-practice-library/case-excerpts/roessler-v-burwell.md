@@ -29,7 +29,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `continued-employment-consideration`
 - source_cards: `roessler-continued-employment-consideration`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3323907/roessler-v-burwell/#:~:text=The%20defendant%20received%20the%20benefit,until%20he%20voluntarily%20left%20it.>
 
 ### roessler-v-burwell-the-limitation-of-the-solicitation-to-d8c159e0 {#roessler-v-burwell-the-limitation-of-the-solicitation-to-d8c159e0}
@@ -38,7 +38,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `protectable-interests`, `restrictive-covenants-each-independently-includable`
 - source_cards: `roessler-customer-class`, `roessler-customer-goodwill-protection`, `roessler-goodwill`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Connecticut](../checklists/non-compete/us/connecticut.md), [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Connecticut Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/connecticut.md), [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3323907/roessler-v-burwell/#:~:text=The%20limitation%20of%20the%20solicitation,had%20done%20in%20the%20past.>
 
 ### roessler-v-burwell-the-time-was-only-for-one-b6db59bf {#roessler-v-burwell-the-time-was-only-for-one-b6db59bf}
@@ -47,5 +47,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `duration-limits`
 - source_cards: `roessler-one-year-customer-limit`, `roessler-solicitation-limit`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Connecticut](../checklists/non-compete/us/connecticut.md), [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Connecticut Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/connecticut.md), [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3323907/roessler-v-burwell/#:~:text=The%20time%20was%20only%20for,of%20customers%20of%20the%20plaintiff.>
+
+[Directory index](index.md)

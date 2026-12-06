@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ms-sop-maxey-actual-damages-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1687852/maxey-v-glindmeyer/#:~:text=We%20believe%20this%20state%20of,any%20amount%20in%20excess%20thereof.>
+
+[Directory index](index.md)

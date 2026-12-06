@@ -79,3 +79,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `schenectady-casual-nonrecurring-not-excluded`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5939235/county-of-schenectady-v-travelers-insurance/#:~:text=This%20brings%20us%20to%20the,susceptible%20of%20two%20reasonable%20interpretations.>
+
+[Directory index](index.md)

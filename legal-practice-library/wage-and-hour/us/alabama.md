@@ -288,3 +288,5 @@ Under Alabama law, the rules on this point are:
 [^ala-code-25-1-30-g]: **Ala. Code 25-1-30** — "(g) If an employee recovers an amount under subsection (d), and also files a complaint or brings an action pursuant to federal law which results in an additional recovery under federal law for the same violation, the employee shall return to the employer the amount recovered under subsection (d), or the amount recovered under federal law, whichever is less." *Ala. Code § 25-1-30(g)* <https://alison.legislature.state.al.us/code-of-alabama/25-1-30>
 
 [^ala-code-25-1-30-h]: **Ala. Code 25-1-30** — "A civil action brought pursuant to subsection (d) may be commenced no later than two years after the act of discrimination giving rise to a cause of action." *Ala. Code § 25-1-30(h)* <https://alison.legislature.state.al.us/code-of-alabama/25-1-30>
+
+[Directory index](index.md)

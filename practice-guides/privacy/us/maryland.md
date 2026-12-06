@@ -4,7 +4,7 @@ title: Maryland Consumer Privacy Law (MODPA)
 description: >-
   The Maryland Online Data Privacy Act gives Maryland consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — it is notably stricter than the
+  controllers above defined thresholds. It is notably stricter than the
   Virginia-style model, banning the sale of sensitive data outright and limiting
   sensitive-data collection to what is strictly necessary, and is enforced
   exclusively by the Attorney General with no private right of action.
@@ -17,7 +17,7 @@ tags:
 
 # Maryland Consumer Privacy Law (MODPA)[^about]
 
-The Maryland Online Data Privacy Act gives Maryland consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — it is notably stricter than the Virginia-style model, banning the sale of sensitive data outright and limiting sensitive-data collection to what is strictly necessary, and is enforced exclusively by the Attorney General with no private right of action.
+The Maryland Online Data Privacy Act gives Maryland consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. It is notably stricter than the Virginia-style model, banning the sale of sensitive data outright and limiting sensitive-data collection to what is strictly necessary, and is enforced exclusively by the Attorney General with no private right of action.
 
 ## Does the Maryland Online Data Privacy Act apply to your business? {#does-modpa-apply}
 

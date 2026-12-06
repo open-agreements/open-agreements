@@ -71,3 +71,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `massena-exclusion-burden-broker-table`, `massena-exclusion-burden-on-insurer`
 - cited_by: [Directors and Officers Insurance for Affiliates in New York](../directors-and-officers-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2070600/town-of-massena-v-healthcare-underwriters-mutual-insurance/#:~:text=When%20an%20exclusion%20clause%20is,74%20NY2d%20at%2073%2D74%20).>
+
+[Directory index](index.md)

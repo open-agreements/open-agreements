@@ -1,10 +1,10 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Hawaii
+title: Hawaii Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Hawaii employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under HRS chapter 480's restraint-of-trade framework and the
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under HRS chapter 480's restraint-of-trade framework and the
   technology-business employee ban.
 resource: 'https://openagreements.org/checklists/non-compete/us/hawaii'
 timestamp: '2026-11-28'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Hawaii[^about]
+# Hawaii Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Hawaii employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under HRS chapter 480's restraint-of-trade framework and the technology-business employee ban.
+A clause-by-clause reviewer checklist for Hawaii employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under HRS chapter 480's restraint-of-trade framework and the technology-business employee ban.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this Hawaii page: the legitimate-purpose scre
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Hawaii (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Hawaii*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/hawaii.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Hawaii (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Hawaii Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/hawaii.
 
 [^hi-tech-business-definition]: **HRS 480-4** — "‘Technology business’ means a trade or business that derives the majority of its gross income from the sale or license of products or services resulting from its software development or information technology development, or both. A ‘technology business’ excludes any trade or business that is considered by standard practice as part of the broadcast industry or any telecommunications carrier, as defined in section 269-1, that holds a franchise or charter enacted or granted by the legislative or executive authority of the State or its predecessor governments." *Haw. Rev. Stat. 480-4(d).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0004.htm>
 

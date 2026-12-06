@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q6-pratt-limitations`
 - cited_by: [Michigan Consumer Privacy Law](../privacy/us/michigan.md)
 - link_to_source: <https://caselaw.findlaw.com/court/us-dis-crt-e-d-mic-nor-div/2162951.html>
+
+[Directory index](index.md)

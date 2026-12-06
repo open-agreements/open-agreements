@@ -1,5 +1,18 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: content(wage-and-hour): state Va. Code 2.2-3909's employer-coverage duration; cited openings for four Illinois answers and Virginia enforcement (1069d1f)
+* **Update**: Fix six source quotations blocking corpus publication (146935d)
+* **Update**: Leave the five Q&A-only-frozen guides for their migration (3b5e850)
+* **Update**: content(wage-and-hour): migrate the Illinois and Virginia guides to Q&A-only (5ba348c)
+* **Update**: content(wage-and-hour): qualify Illinois meal-period and pay-frequency openings; Virginia enforcement opening cites both routes (7eb2a60)
+* **Update**: content(wage-and-hour): state the Illinois on-call meal-period exclusions' conditions; restore main's Chicago update sentence (8e2956a)
+* **Update**: check:title-dashes: defer legacy guides frozen by the Q&A-only ratchet (9c11267)
+* **Update**: Remove em dashes from titles, SEO titles and code-owned titles; add check:title-dashes (a34b7d7)
+* **Update**: content(wage-and-hour): pregnancy accommodation is an example, not the only break duty; list all three Illinois meal-period exclusions in one cited sentence (aaf42dd)
+* **Update**: content(wage-and-hour): Virginia breaks answer names the pregnancy-accommodation break duty; neutral Illinois cross-reference (d97dda0)
+* **Update**: content: reword template, pillar and remaining guide descriptions without em dashes (e9c06e2)
+
 ## 2026-11-28
 * **Update**: content(wage-and-hour): Georgia FLSA civil penalty is $2,515 as adjusted; New Jersey 2027 minimum and tipped wages (06b8497)
 * **Update**: content(wage-and-hour): drop the Colorado 2027 minimum-wage futureEffective entry (25ca293)

@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cae-vanguard-no-reformation`
 - cited_by: [Employee Invention Assignment in Nebraska](../invention-assignment/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2196794/cae-vanguard-inc-v-newman/#:~:text=This%20court%20has%20never%20allowed,a%20covenant%20not%20to%20compete.>
+
+[Directory index](index.md)

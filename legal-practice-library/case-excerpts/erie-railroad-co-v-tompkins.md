@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 - source_cards: `erie-state-law`
 - cited_by: [Employee Invention Assignment in Indiana](../invention-assignment/us/indiana.md), [Employee Invention Assignment in Maryland](../invention-assignment/us/maryland.md), [Employee Invention Assignment in Rhode Island](../invention-assignment/us/rhode-island.md), [Employee Invention Assignment in Wisconsin](../invention-assignment/us/wisconsin.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/103012/erie-railroad-v-tompkins/#:~:text=Except%20in%20matters%20governed%20by,no%20federal%20general%20common%20law.>
+
+[Directory index](index.md)

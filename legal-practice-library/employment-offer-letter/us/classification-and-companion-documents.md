@@ -209,3 +209,5 @@ A letter that restates the terms in its own words can create a second, competing
 [^q8-maples-silent]: **Maples v. SolarWinds, Inc.** — "However, the Advisor Agreement is not silent, and, in fact, provides explicit criteria and deadlines governing the exercise of the options which are inconsistent with those purportedly incorporated by reference from the Stock Option Agreement." *Maples v. SolarWinds, Inc., 50 F. Supp. 3d 1221 (N.D. Cal. 2014).* <https://www.courtlistener.com/opinion/7309087/maples-v-solarwinds-inc/#:~:text=However%2C%20the%20Advisor%20Agreement%20is,from%20the%20Stock%20Option%20Agreement.>
 
 [^q8-maples]: **Maples v. SolarWinds, Inc.** — "At the very least, these conflicting expiration provisions create an ambiguity which is construed against Solar-Winds." *Maples v. SolarWinds, Inc., 50 F. Supp. 3d 1221, 1230 (N.D. Cal. 2014).* <https://www.courtlistener.com/opinion/7309087/maples-v-solarwinds-inc/#:~:text=At%20the%20very%20least%2C%20these,which%20is%20construed%20against%20Solar%2DWinds.>
+
+[Directory index](index.md)

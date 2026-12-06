@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hirshhorn-strictly-construed`
 - cited_by: [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1649406/hirshhorn-v-mine-safety-appliances-co/#:~:text=Jackson%E2%80%99s%20covenant%20to%20assign%20to%20Catalyst%20must,be%20strictly%20construed%20against%20Catalyst.>
+
+[Directory index](index.md)

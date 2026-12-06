@@ -81,3 +81,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ut-sop-comcast-award-enforcement`
 - cited_by: [Stay-or-Pay and Employee Repayment in Utah](../stay-or-pay/us/utah.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5327561/commercial-real-estate-investment-lc-v-comcast-of-utah-ii-inc/#:~:text=The%20district%20court%20awarded%20CRE,on%20Comcast's%20breach%20of%20contract.>
+
+[Directory index](index.md)

@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `confidentiality-lad`, `new-jersey-statutory-gates`
 - source_cards: `nj-savage-labels`, `savage-labels-dont-control`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New Jersey](../checklists/non-compete/us/new-jersey.md), [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
+- cited_by: [New Jersey Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-jersey.md), [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9499942/christine-savage-v-township-of-neptune/#:~:text=As%20a%20result%2C%20labels%20like,the%20meaning%20of%20section%2012.8.>
 
 ### savage-v-township-of-neptune-for-all-of-those-reasons-we-2e984e79 {#savage-v-township-of-neptune-for-all-of-those-reasons-we-2e984e79}
@@ -79,5 +79,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `confidentiality-lad`, `non-disparagement`
 - source_cards: `nj-savage-void`, `savage-nondisparagement-void`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New Jersey](../checklists/non-compete/us/new-jersey.md), [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
+- cited_by: [New Jersey Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-jersey.md), [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9499942/christine-savage-v-township-of-neptune/#:~:text=The%20non%2Ddisparagement%20clause%20in%20the,policy%20and%20cannot%20be%20enforced.>
+
+[Directory index](index.md)

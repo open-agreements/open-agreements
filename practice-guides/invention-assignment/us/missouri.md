@@ -2,9 +2,9 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Missouri
 description: >-
-  Missouri has no employee-invention-assignment statute — the only invention
+  Missouri has no employee-invention-assignment statute (the only invention
   statutes in RSMo Chapter 417 are a consumer-protection law for
-  invention-developer services and the trade-secrets act — so an assignment
+  invention-developer services and the trade-secrets act), so an assignment
   clause is bounded only by ordinary contract law, the common-law default rules,
   and the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the employee owns
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in Missouri[^about]
 
-Missouri has no employee-invention-assignment statute — the only invention statutes in RSMo Chapter 417 are a consumer-protection law for invention-developer services and the trade-secrets act — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the employee owns the invention, with at most an equitable shop right in the employer, and no Missouri decision found in our review squarely tests a post-employment holdover clause, which would most likely be judged under Missouri's general reasonableness limits on employment restraints.
+Missouri has no employee-invention-assignment statute (the only invention statutes in RSMo Chapter 417 are a consumer-protection law for invention-developer services and the trade-secrets act), so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the employee owns the invention, with at most an equitable shop right in the employer, and no Missouri decision found in our review squarely tests a post-employment holdover clause, which would most likely be judged under Missouri's general reasonableness limits on employment restraints.
 
 ## Can a Missouri employer require assignment of every invention? {#statutory-carve-out}
 

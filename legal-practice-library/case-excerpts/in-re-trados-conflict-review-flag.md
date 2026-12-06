@@ -39,3 +39,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `trados-conflict-review`
 - cited_by: [NVCA Voting Agreement Reviewer Checklist](../checklists/venture-financing/nvca-voting-agreement.md), [Reviewing the NVCA Voting Agreement](../startup-financing/nvca-voting-agreement.md)
 - link_to_source: <https://courts.delaware.gov/opinions/%28blblqr45iv44er55zszzkunu%29/download.aspx?ID=193520>
+
+[Directory index](index.md)

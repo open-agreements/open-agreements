@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fewless-not-statute`
 - cited_by: [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4767006/total-quality-inc-v-terry-l-fewless/#:~:text=The%20provision%20at%20issue%20in,are%20subject%20to%20MCL%20445.774a(1).>
+
+[Directory index](index.md)

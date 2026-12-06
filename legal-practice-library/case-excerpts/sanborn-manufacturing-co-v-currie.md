@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `minnesota-statutory-gates`, `pre-2023-agreements`, `timing-and-execution-acknowledgements`
 - source_cards: `sanborn-consideration-gate`, `sanborn-consideration-timing`, `sanborn-currie-independent-consideration`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Minnesota](../checklists/non-compete/us/minnesota.md), [Employment Non-Competes in Minnesota](../non-compete/us/minnesota.md)
+- cited_by: [Minnesota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/minnesota.md), [Employment Non-Competes in Minnesota](../non-compete/us/minnesota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1625841/sanborn-manufacturing-co-v-currie/#:~:text=Proof%20of%20continued%20employment%20is,consideration%20for%20a%20noncompetition%20agreement.>
+
+[Directory index](index.md)

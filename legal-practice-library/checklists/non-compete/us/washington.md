@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Washington
+title: Washington Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Washington State employee
-  restrictive covenant agreements — earnings thresholds, disclosure and
+  restrictive covenant agreements: earnings thresholds, disclosure and
   consideration timing, layoff pay, and the 2027 ban under chapter 49.62 RCW.
 resource: 'https://openagreements.org/checklists/non-compete/us/washington'
 timestamp: '2026-06-11'
@@ -12,9 +12,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Washington[^about]
+# Washington Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Washington State employee restrictive covenant agreements — earnings thresholds, disclosure and consideration timing, layoff pay, and the 2027 ban under chapter 49.62 RCW.
+A clause-by-clause reviewer checklist for Washington State employee restrictive covenant agreements: earnings thresholds, disclosure and consideration timing, layoff pay, and the 2027 ban under chapter 49.62 RCW.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -164,7 +164,7 @@ The nine items below exist only on this Washington page: they implement the void
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Washington (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Washington*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/washington.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Washington (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Washington Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/washington.
 
 [^wa-earnings-measure-1]: **RCW 49.62.010** — "annualized and calculated as of the earlier of the date enforcement of the noncompetition covenant is sought or the date of separation from employment" *RCW 49.62.010(1).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.010>
 
@@ -295,3 +295,5 @@ The nine items below exist only on this Washington page: they implement the void
 [^wa-eshb1155-notice-g]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "By October 1, 2027, an employer must make reasonable efforts to provide written notice to all current and former employees and independent contractors whose noncompetition covenant is still within its effective time period, that their noncompetition covenant is void and unenforceable." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 4(3).* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
 
 [^wa-eshb1155-voidall-g]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "regardless of when the parties entered into the noncompetition covenant." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 4(1).* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
+
+[Directory index](index.md)

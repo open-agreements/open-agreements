@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fischel-kahn-ltd-v-van-straaten-gallery-inc-189`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2098712/fischel-kahn-ltd-v-van-straaten-gallery-inc#:~:text=we%20hold%20that%20van%20Straaten,costs%20of%20the%20Mesirow%20litigation.>
+
+[Directory index](index.md)

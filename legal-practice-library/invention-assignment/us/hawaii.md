@@ -2,13 +2,13 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Hawaii
 description: >-
-  Hawaii has no employee-invention-assignment statute — the one California-style
-  carve-out bill (HB 2911, 2008) died without passage — so an assignment clause
-  is bounded by ordinary contract law and the federal inventor-first baseline,
-  and absent a written assignment the inventor owns unless hired to invent. A
-  post-employment holdover clause is unsettled, but unlike most no-statute
-  states Hawaii supplies a statutory restraint-of-trade framework in HRS §
-  480-4, plus a one-way prevailing-employee fee shift.
+  Hawaii has no employee-invention-assignment statute (the one California-style
+  carve-out bill, HB 2911 of 2008, died without passage), so an assignment
+  clause is bounded by ordinary contract law and the federal inventor-first
+  baseline, and absent a written assignment the inventor owns unless hired to
+  invent. A post-employment holdover clause is unsettled, but unlike most
+  no-statute states Hawaii supplies a statutory restraint-of-trade framework in
+  HRS § 480-4, plus a one-way prevailing-employee fee shift.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/hawaii'
 timestamp: '2026-07-03'
 tags:
@@ -18,7 +18,7 @@ tags:
 
 # Employee Invention Assignment in Hawaii[^about]
 
-Hawaii has no employee-invention-assignment statute — the one California-style carve-out bill (HB 2911, 2008) died without passage — so an assignment clause is bounded by ordinary contract law and the federal inventor-first baseline, and absent a written assignment the inventor owns unless hired to invent. A post-employment holdover clause is unsettled, but unlike most no-statute states Hawaii supplies a statutory restraint-of-trade framework in HRS § 480-4, plus a one-way prevailing-employee fee shift.
+Hawaii has no employee-invention-assignment statute (the one California-style carve-out bill, HB 2911 of 2008, died without passage), so an assignment clause is bounded by ordinary contract law and the federal inventor-first baseline, and absent a written assignment the inventor owns unless hired to invent. A post-employment holdover clause is unsettled, but unlike most no-statute states Hawaii supplies a statutory restraint-of-trade framework in HRS § 480-4, plus a one-way prevailing-employee fee shift.
 
 ## Can a Hawaii employer require assignment of every invention? {#statutory-carve-out}
 
@@ -175,3 +175,5 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[Directory index](index.md)

@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `va-sop-taylor-liquidated-test`, `va-sop-taylor-liquidated-test-enforcement`, `va-sop-taylor-liquidated-test-safest`, `va-sop-taylor-liquidated-test-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Virginia](../stay-or-pay/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1393764/taylor-v-sanders/#:~:text=When%20the%20actual%20damages%20contemplated,intended%20as%20enforceable%20liquidated%20damages.>
+
+[Directory index](index.md)

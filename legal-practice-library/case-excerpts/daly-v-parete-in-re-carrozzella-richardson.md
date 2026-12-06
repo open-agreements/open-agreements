@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `carrozzella-future-creditors-doubt`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8520773/daly-v-parete-in-re-carrozzella-richardson/#:~:text=Yet%20even%20if%20that%20Section,intent%20to%20defraud%20future%20creditors.>
+
+[Directory index](index.md)

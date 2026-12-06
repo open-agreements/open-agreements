@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `bourne-express-terms-carveout`, `bourne-express-terms-carveout-practice`, `bourne-express-terms-notice`, `bourne-hired-to-invent`
 - cited_by: [Employee Invention Assignment in Florida](../invention-assignment/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3395988/state-board-of-education-of-fla-v-bourne/#:~:text=We%20have%20found%20no%20case,of%20producing%20the%20thing%20patented.>
+
+[Directory index](index.md)

@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ia-cedar-valley-reasonable`, `ia-cedar-valley-structure`
 - cited_by: [Stay-or-Pay and Employee Repayment in Iowa](../stay-or-pay/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4668139/cedar-valley-medical-specialists-pc-v-james-wright-md/#:~:text=Given%20the%20expenses%20of%20initial,breach%20of%20the%20noncompete%20agreement.>
+
+[Directory index](index.md)

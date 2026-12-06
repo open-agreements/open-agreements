@@ -24,7 +24,7 @@ stale: true
 
 # Non-Competes in India[^about]
 
-India voids post-employment non-compete agreements under Section 27 of the Indian Contract Act, 1872 — no matter how reasonable in time, area, or scope — leaving only a narrow sale-of-goodwill exception, in-term covenants, confidentiality, targeted non-solicitation, garden leave during notice, and cost-based employment bonds.
+India voids post-employment non-compete agreements under Section 27 of the Indian Contract Act, 1872, no matter how reasonable in time, area, or scope. That leaves only a narrow sale-of-goodwill exception, statutory partnership exceptions, in-term covenants, confidentiality, targeted non-solicitation, garden leave during notice, and cost-based employment bonds.
 
 
 ## At a glance

@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `id-er-litlim-deadlines-and-remedies`
 - cited_by: [Employee Expense Reimbursement in Idaho](../expense-reimbursement/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10286059/litster-v-litster-frost/#:~:text=Thus%2C%20in%20that%20instance%2C%20Sarah%E2%80%99s,under%20Idaho%20Code%20section%2045%2D614.>
+
+[Directory index](index.md)

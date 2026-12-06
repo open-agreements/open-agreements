@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `corp-oneill-recipient-collects`, `oneill-recipient-must-collect`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10589918/matter-of-oneill-v-new-york-state-tax-appeals-trib/#:~:text=In%20view%20of%20the%20foregoing%2C,AD3d%20at%20966%2C%20969%20).>
+
+[Directory index](index.md)

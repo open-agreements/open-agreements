@@ -45,5 +45,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `customer-fee-restraints`, `definitions`, `restrictive-covenants-each-independently-includable`
 - source_cards: `alborn-partial-customer-fee`, `mt-alborn-feeclause-cov`, `mt-alborn-feeclause-defs`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Montana](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
+- cited_by: [Montana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4254366/junkermier-clark-campanella-stevens-pc-v-alborn-uithoven/#:~:text=Rather%2C%20the%20Covenant%20requires%20Former,their%20departure%20from%20the%20firm.>
+
+[Directory index](index.md)

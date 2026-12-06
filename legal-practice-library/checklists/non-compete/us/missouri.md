@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Missouri
+title: Missouri Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Missouri employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Copeland trade-secrets-or-customer-contacts test
   and the section 431.202 and 431.204 safe harbors.
 resource: 'https://openagreements.org/checklists/non-compete/us/missouri'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Missouri[^about]
+# Missouri Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Missouri employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Copeland trade-secrets-or-customer-contacts test and the section 431.202 and 431.204 safe harbors.
+A clause-by-clause reviewer checklist for Missouri employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Copeland trade-secrets-or-customer-contacts test and the section 431.202 and 431.204 safe harbors.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Missouri page: they implement the trade-
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Missouri (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Missouri*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/missouri.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Missouri (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Missouri Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/missouri.
 
 [^mo-whelan-burden-cover]: **Whelan Security Co. v. Kennebrew** — "The employer has the burden to prove that the non-compete agreement protects its legitimate interests in trade secrets or customer contacts and that the agreement is reasonable as to time and geographic space." *Whelan Sec. Co. v. Kennebrew, 379 S.W.3d 835 (Mo. banc 2012).* <https://www.courtlistener.com/opinion/5283000/whelan-security-co-v-kennebrew/#:~:text=The%20employer%20has%20the%20burden,to%20time%20and%20geographic%20space.>
 
@@ -246,3 +246,5 @@ The five items below exist only on this Missouri page: they implement the trade-
 [^mo-431-204-customer-gate]: **Mo. Rev. Stat. § 431.204** — "A reasonable covenant in writing promising not to solicit, induce, direct, or otherwise interfere with, directly or indirectly, a business entity's customers, including any reduction, termination, or transfer of any customer's business, in whole or in part, for the purposes of providing any product or any service that is competitive with those provided by the business entity shall be presumed to be enforceable and not a restraint of trade pursuant to subsection 1 of section 416.031 if the covenant is limited to customers with whom the owner dealt and if the covenant is between a business entity and an owner, so long as the covenant does not continue for more than five years following the end of the owner's business relationship with the business entity." *Mo. Rev. Stat. § 431.204.2.* <https://revisor.mo.gov/main/OneSection.aspx?section=431.204>
 
 [^mo-431-204-modify-gate]: **Mo. Rev. Stat. § 431.204** — "If a covenant is overbroad, overlong, or otherwise not reasonably necessary to protect the protectable business interests of the business entity seeking enforcement of the covenant, a court shall modify the covenant, enforce the covenant as modified, and grant only the relief reasonably necessary to protect such interests." *Mo. Rev. Stat. § 431.204.4.* <https://revisor.mo.gov/main/OneSection.aspx?section=431.204>
+
+[Directory index](index.md)

@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `huckaby-judicial-sale-motion`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-caed-2_23-cv-00587/pdf/USCOURTS-caed-2_23-cv-00587-4.pdf>
+
+[Directory index](index.md)

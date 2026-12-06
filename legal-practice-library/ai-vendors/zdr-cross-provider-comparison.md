@@ -240,3 +240,5 @@ That absence is itself a useful conclusion. The firms agree on what to diligence
 [^openai-help-center-sharing-feedback-evaluation-a-2]: **OpenAI Help Center, Sharing feedback, evaluation and fine-tuning data, and API inputs and outputs with OpenAI** — "By default, we don’t use any inputs or outputs from our products for business users, including ChatGPT Business, ChatGPT Enterprise, and the API, to improve our models." *OpenAI Help Center, Sharing feedback, evaluation and fine-tuning data, and API inputs and outputs with OpenAI.* <https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai>
 
 [^anthropic-privacy-center-is-my-data-used-for-mod]: **Anthropic Privacy Center, Is my data used for model training?** — "By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models." *Anthropic Privacy Center, Is my data used for model training?.* <https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training>
+
+[Directory index](index.md)

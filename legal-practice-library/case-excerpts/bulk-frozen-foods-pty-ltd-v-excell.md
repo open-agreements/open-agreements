@@ -114,3 +114,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `bulk-8190`
 - cited_by: [Non-Compete Enforceability in Tasmania](../non-compete/au/tasmania.md)
 - link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/2014/58.html>
+
+[Directory index](index.md)

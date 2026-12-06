@@ -3,10 +3,10 @@ type: State Law Practice Guide
 title: South Carolina Consumer Privacy Law
 description: >-
   South Carolina has no comprehensive consumer-privacy statute. The operative
-  state laws are Act No. 96 of 2026 — an age-appropriate design code for minors,
-  effective at signing on February 5, 2026 — the breach-notification statute
+  state laws are Act No. 96 of 2026 (an age-appropriate design code for minors,
+  effective at signing on February 5, 2026), the breach-notification statute
   (S.C. Code § 39-1-90) with its embedded private right of action, and the
-  Unfair Trade Practices Act; the privacy-policy load rides the federal overlay.
+  Unfair Trade Practices Act. The privacy-policy load rides the federal overlay.
 resource: 'https://openagreements.org/practice-guides/privacy/us/south-carolina'
 timestamp: '2026-06-11'
 tags:
@@ -16,7 +16,7 @@ tags:
 
 # South Carolina Consumer Privacy Law[^about]
 
-South Carolina has no comprehensive consumer-privacy statute. The operative state laws are Act No. 96 of 2026 — an age-appropriate design code for minors, effective at signing on February 5, 2026 — the breach-notification statute (S.C. Code § 39-1-90) with its embedded private right of action, and the Unfair Trade Practices Act; the privacy-policy load rides the federal overlay.
+South Carolina has no comprehensive consumer-privacy statute. The operative state laws are Act No. 96 of 2026 (an age-appropriate design code for minors, effective at signing on February 5, 2026), the breach-notification statute (S.C. Code § 39-1-90) with its embedded private right of action, and the Unfair Trade Practices Act. The privacy-policy load rides the federal overlay.
 
 ## Which privacy laws apply to your business in South Carolina? {#which-privacy-laws-apply}
 
@@ -155,3 +155,5 @@ The minors' design code runs through the Attorney General: the AG shall enforce 
 [^q7-act96-enforcement]: **S.C. Code Ann. § 39-80-80** — "The Attorney General shall enforce the provisions contained in this chapter. (B) A covered online service shall be liable for treble the financial damages incurred as a result of a violation of this chapter. (C) The officers and employees of a covered online service may be held personally liable for wilful and wanton violations of this chapter." *S.C. Code Ann. § 39-80-80 (added by Act No. 96, 2026 S.C. Acts).* <https://www.scstatehouse.gov/sess126_2025-2026/bills/3431.htm>
 
 [^q7-act96-dark-patterns]: **S.C. Code Ann. § 39-80-60(C)** — "Covered online services are prohibited from using dark patterns. (1) Use of dark patterns by a covered online service shall constitute an unlawful trade practice under Section 39-5-20 of the South Carolina Unfair Trade Practices Act. (2) A covered online service that violates the provisions of this section are subject to the provisions, penalties, and damages of the South Carolina Unfair Trade Practices Act." *S.C. Code Ann. § 39-80-60(C) (added by Act No. 96, 2026 S.C. Acts).* <https://www.scstatehouse.gov/sess126_2025-2026/bills/3431.htm>
+
+[Directory index](index.md)

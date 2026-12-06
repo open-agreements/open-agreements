@@ -177,3 +177,5 @@ The technical literature makes it hard to say the risk is imaginary. Carlini and
 [^extracting-memorized-training-data-via-decomposi]: **Extracting Memorized Training Data via Decomposition** — "In this paper, we demonstrate a simple, query-based decompositional method to extract news articles from two frontier LLMs." *Extracting Memorized Training Data via Decomposition.* <https://arxiv.org/html/2409.12367v2>
 
 [^do-llms-really-memorize-personally-identifiable]: **Do LLMs Really Memorize Personally Identifiable Information?** — "Our results show that existing evaluation of PII leakage substantially overestimates privacy risk, as such evaluations conflate cue-driven reconstruction with genuine memorization across languages and evaluation paradigms." *Do LLMs Really Memorize Personally Identifiable Information?.* <https://arxiv.org/html/2601.03791v1>
+
+[Directory index](index.md)

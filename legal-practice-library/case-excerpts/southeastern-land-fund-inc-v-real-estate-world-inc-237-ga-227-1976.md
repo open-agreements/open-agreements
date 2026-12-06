@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ga-sop-slf-agree-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Georgia](../stay-or-pay/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1296112/southeastern-land-fund-inc-v-real-estate-world-inc/#:~:text=Of%20course%2C%20Georgia%20law%20also,sum%20to%20liquidate%20their%20damages.>
+
+[Directory index](index.md)

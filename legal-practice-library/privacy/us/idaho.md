@@ -5,9 +5,9 @@ description: >-
   Idaho has no comprehensive consumer-privacy statute. The operative state
   framework is the data-breach notification provisions of Idaho Code §§
   28-51-104 to 28-51-107 plus the Idaho Consumer Protection Act as the deception
-  hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA) —
-  with two narrow new laws, a social-media minors act in force since July 1,
-  2026 and a conversational-AI act taking effect July 1, 2027.
+  hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA). Two
+  narrow new laws sit alongside it: a social-media minors act in force since
+  July 1, 2026 and a conversational-AI act taking effect July 1, 2027.
 resource: 'https://openagreements.org/practice-guides/privacy/us/idaho'
 timestamp: '2026-11-28'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Idaho Consumer Privacy Law[^about]
 
-Idaho has no comprehensive consumer-privacy statute. The operative state framework is the data-breach notification provisions of Idaho Code §§ 28-51-104 to 28-51-107 plus the Idaho Consumer Protection Act as the deception hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA) — with two narrow new laws, a social-media minors act in force since July 1, 2026 and a conversational-AI act taking effect July 1, 2027.
+Idaho has no comprehensive consumer-privacy statute. The operative state framework is the data-breach notification provisions of Idaho Code §§ 28-51-104 to 28-51-107 plus the Idaho Consumer Protection Act as the deception hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA). Two narrow new laws sit alongside it: a social-media minors act in force since July 1, 2026 and a conversational-AI act taking effect July 1, 2027.
 
 ## Which privacy laws apply to your business in Idaho? {#which-privacy-laws-apply}
 
@@ -140,3 +140,5 @@ Public enforcement faces none of those limits. The Attorney General may sue for 
 [^card-receipt-action]: **Idaho Code § 28-51-103** — "A merchant who accepts a payment card for the transaction of business may not print more than the last five (5) digits of the payment card’s account number or print the payment card’s expiration date on a receipt provided to the cardholder. This subsection does not apply to a transaction in which the sole means of recording the payment card’s account number or expiration date is by handwriting or by an imprint or copy of the payment card. Effective January 1, 2004, this section applies to all receipts that are electronically printed using a cash register or other machine or device that is first used on or after July 1, 2003. Effective January 1, 2005, this section applies to all receipts that are electronically printed, including those printed using a cash register or other machine or device that is first used before July 1, 2003. (3) A merchant who violates this section shall be subject to a civil penalty of not more than two hundred fifty dollars ($250) for the first violation and one thousand dollars ($1,000) for a second or subsequent violation. An action to recover the civil penalty may be brought by a prosecuting attorney. If the prosecuting attorney does not file an action for such a civil penalty within sixty (60) days from the date the violation is reported by the cardholder whose payment card number was printed on a receipt in violation of this section, the cardholder may file such action." *Idaho Code § 28-51-103(2)-(3).* <https://legislature.idaho.gov/statutesrules/idstat/Title28/T28CH51/SECT28-51-103/>
 
 [^social-media-minors-remedies]: **Idaho Code § 48-2105** — "A child or parent shall have a private right of action for declaratory or injunctive relief, damages, including harm to mental health and emotional distress, court costs and reasonable attorney’s fees, and any other appropriate relief as a result of any negligent, reckless, or knowing violation of the provisions of this chapter." *Idaho Code § 48-2105(2)(a).* <https://legislature.idaho.gov/statutesrules/idstat/Title48/T48CH21/SECT48-2105/>
+
+[Directory index](index.md)

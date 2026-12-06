@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ne-er-baouch-holding-fed`
 - cited_by: [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md)
 - link_to_source: <https://ecf.ca8.uscourts.gov/opndir/18/11/171661P.pdf>
+
+[Directory index](index.md)

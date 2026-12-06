@@ -128,3 +128,5 @@ The constraint is scope. The FBPA reaches unfair or deceptive practices in consu
 [^q5-ag-service]: **O.C.G.A. § 10-1-399** — "In any action brought under this Code section the Attorney General shall be served by certified or registered mail or statutory overnight delivery with a copy of the initial complaint and any amended complaint within 20 days of the filing of such complaint." *O.C.G.A. § 10-1-399(g).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A6FX3-0RK3-RWYN-91FC-00008-00>
 
 [^q5-fbpa-unlawful]: **O.C.G.A. § 10-1-393** — "Unfair or deceptive acts or practices in the conduct of consumer transactions and consumer acts or practices in trade or commerce are declared unlawful." *O.C.G.A. § 10-1-393(a).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A6FX8-GHW3-RTDX-K0FH-00008-00>
+
+[Directory index](index.md)

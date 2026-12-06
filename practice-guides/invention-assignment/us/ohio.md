@@ -2,16 +2,16 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Ohio
 description: >-
-  Ohio has no employee-invention-assignment statute for private employment — the
+  Ohio has no employee-invention-assignment statute for private employment (the
   only Ohio statutes on employee inventions vest ownership in state colleges and
-  universities and in charter county hospitals — so an assignment clause is
+  universities and in charter county hospitals), so an assignment clause is
   bounded by ordinary contract law, the common-law default rules, and the
   federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
   unless hired to invent, and a post-employment holdover clause is policed only
-  by Ohio's reasonableness limits on restraints — a federal court applying Ohio
-  law voided a five-year holdover, though no Ohio appellate court has squarely
-  ruled.
+  by Ohio's reasonableness limits on restraints. A federal court applying Ohio
+  law voided a five-year holdover, though our review found no Ohio appellate
+  decision squarely ruling on one.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/ohio'
 timestamp: '2026-07-02'
 tags:
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in Ohio[^about]
 
-Ohio has no employee-invention-assignment statute for private employment — the only Ohio statutes on employee inventions vest ownership in state colleges and universities and in charter county hospitals — so an assignment clause is bounded by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause is policed only by Ohio's reasonableness limits on restraints — a federal court applying Ohio law voided a five-year holdover, though no Ohio appellate court has squarely ruled.
+Ohio has no employee-invention-assignment statute for private employment (the only Ohio statutes on employee inventions vest ownership in state colleges and universities and in charter county hospitals), so an assignment clause is bounded by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause is policed only by Ohio's reasonableness limits on restraints. A federal court applying Ohio law voided a five-year holdover, though our review found no Ohio appellate decision squarely ruling on one.
 
 ## Can an Ohio employer require assignment of every invention? {#statutory-carve-out}
 

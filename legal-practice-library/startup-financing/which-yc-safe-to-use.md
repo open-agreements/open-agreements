@@ -156,3 +156,5 @@ For most founders, then, a SAFE is the better starting point than a note, and th
 [^mintz-obbba-effective-date]: **Mintz, QSBS Benefits Expanded Under One Big Beautiful Bill Act** — "The expanded QSBS tax benefits under the OBBBA apply to QSBS issued or acquired after July 4, 2025" *Mintz, QSBS Benefits Expanded Under One Big Beautiful Bill Act.* <https://www.mintz.com/insights-center/viewpoints/2906/2025-07-09-qsbs-benefits-expanded-under-one-big-beautiful-bill-act>
 
 [^yc-safe-no-maturity-no-interest]: **Y Combinator, Post-Money Safe User Guide** — "Because a safe has no expiration or maturity date, there will be no time or money spent dealing with extending maturity dates, revising interest rates or the like" *Y Combinator, Post-Money Safe User Guide.* <https://www.ycombinator.com/documents>
+
+[Directory index](index.md)

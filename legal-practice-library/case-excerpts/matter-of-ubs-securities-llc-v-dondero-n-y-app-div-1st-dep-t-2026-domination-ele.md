@@ -46,3 +46,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ubs-dondero-place-of-formation-not-argued`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10983032/matter-of-ubs-sec-llc-v-dondero/#:~:text=We%20note%20that%20those%20arguments,limited%20partnerships%20HFP%20and%20CDO.>
+
+[Directory index](index.md)

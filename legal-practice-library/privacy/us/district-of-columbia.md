@@ -2,11 +2,10 @@
 type: State Law Practice Guide
 title: District of Columbia Consumer Privacy Law
 description: >-
-  The District of Columbia has no comprehensive consumer-privacy statute;
-  privacy enforcement runs through the Consumer Protection Procedures Act —
-  whose private right of action extends to testers, nonprofits, and
-  public-interest organizations — and a 2020-strengthened breach and
-  data-security law.
+  The District of Columbia has no comprehensive consumer-privacy statute.
+  Privacy enforcement runs through the Consumer Protection Procedures Act, whose
+  private right of action extends to testers, nonprofits, and public-interest
+  organizations, and through a 2020-strengthened breach and data-security law.
 resource: 'https://openagreements.org/practice-guides/privacy/us/district-of-columbia'
 timestamp: '2026-11-28'
 tags:
@@ -16,7 +15,7 @@ tags:
 
 # District of Columbia Consumer Privacy Law[^about]
 
-The District of Columbia has no comprehensive consumer-privacy statute; privacy enforcement runs through the Consumer Protection Procedures Act — whose private right of action extends to testers, nonprofits, and public-interest organizations — and a 2020-strengthened breach and data-security law.
+The District of Columbia has no comprehensive consumer-privacy statute. Privacy enforcement runs through the Consumer Protection Procedures Act, whose private right of action extends to testers, nonprofits, and public-interest organizations, and through a 2020-strengthened breach and data-security law.
 
 ## Which privacy laws apply to your business in the District of Columbia? {#which-privacy-laws-apply}
 
@@ -139,3 +138,5 @@ The standing grants do real work, but they carry conditions. Testers must fit th
 [^q7-cumulative]: **D.C. Code § 28-3853(c)** — "The rights and remedies available under this section are cumulative to each other and to any other rights and remedies available under law." *D.C. Code § 28-3853(c).* <https://code.dccouncil.gov/us/dc/council/code/sections/28-3853>
 
 [^q7-stay]: **D.C. Code § 28-3905(m)(6), as rewritten by D.C. Law 26-187** — "(6)(A) Commencement of an action by the Attorney General under § 28-3909, including the maintenance of an action previously commenced and pending as the effective date of the Enhancing Consumer Protection Procedures Amendment Act, passed on 2nd reading on June 2, 2026 (Enrolled version of Bill 26-174), shall serve to stay until the resolution of the Attorney General's action in any civil action that includes any claim that is: ‘(i) Made pursuant to this subsection by a public interest organization or on behalf of the general public; and ’(ii) Based in whole or in part on any matter complained of in the action commenced by the Attorney General. ‘(B) A plaintiff that is a public interest organization or is acting on behalf of the general public shall provide notice to the Office of the Attorney General within 10 business days after the filing of an action that includes a claim under this subsection." *D.C. Code § 28-3905(m)(6), as amended by D.C. Law 26-187, § 4(g).* <https://code.dccouncil.gov/us/dc/council/laws/26-187>
+
+[Directory index](index.md)

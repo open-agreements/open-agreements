@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ruff-contract-primacy`, `ruff-contract-primacy-practice`, `ruff-not-heretofore-construed`
 - cited_by: [Employee Invention Assignment in Montana](../invention-assignment/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6657038/associated-mgmt-servs-inc-v-ruff/#:~:text=Though%20we%20have%20not%20heretofore,contractual%20relationship.%20Section%2039%2D2%2D101%2C%20MCA.>
+
+[Directory index](index.md)

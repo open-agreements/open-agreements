@@ -247,3 +247,5 @@ Enforcement in Texas also turns on a structural challenge: in *Space Exploration
 [^spacex-removal-likely-success]: **Space Exploration Technologies Corp. v. NLRB** — "We therefore conclude that the Employers are likely to succeed on the merits of their challenge to the Board Members’ removal protections." *Space Exploration Techs. Corp. v. NLRB, No. 24-50627 (5th Cir. Aug. 19, 2025).* <https://www.courtlistener.com/opinion/10656726/space-exploration-v-nlrb/#:~:text=We%20therefore%20conclude%20that%20the,the%20Board%20Members%E2%80%99%20removal%20protections.>
 
 [^spacex-affirmed-injunctions]: **Space Exploration Technologies Corp. v. NLRB** — "The Employers have made their case and should not have to choose between compliance and constitutionality. When an agency’s structure violates the separation of powers, the harm is immediate—and the remedy must be, too. We AFFIRM." *Space Exploration Techs. Corp. v. NLRB, No. 24-50627 (5th Cir. Aug. 19, 2025).* <https://www.courtlistener.com/opinion/10656726/space-exploration-v-nlrb/#:~:text=The%20Employers%20have%20made%20their,must%20be%2C%20too.%20We%20AFFIRM.>
+
+[Directory index](index.md)

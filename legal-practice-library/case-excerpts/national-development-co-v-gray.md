@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gray-hired-to-invent`
 - cited_by: [Employee Invention Assignment in Massachusetts](../invention-assignment/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6571116/national-development-co-v-gray/#:~:text=the%20invention%20belongs%20to%20the,whatever%20inventions%20may%20be%20developed.>
+
+[Directory index](index.md)

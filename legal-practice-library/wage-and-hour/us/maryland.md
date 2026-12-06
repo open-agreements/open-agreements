@@ -300,3 +300,5 @@ Restaurant employers that use a tip credit have an extra paperwork duty. No late
 [^md-underpayment-misdemeanor-fine]: **Md. Code, Lab. & Empl. 3-428(b)** — "(b) A person who violates this section is guilty of a misdemeanor and on conviction is subject to a fine not exceeding $1,000." *Md. Code Ann., Lab. & Empl. § 3-428(b)* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-428>
 
 [^md-civil-action-limitations-period]: **Md. Code, Cts. & Jud. Proc. 5-101** — "A civil action at law shall be filed within three years from the date it accrues unless another provision of the Code provides a different period of time within which an action shall be commenced." *Md. Code Ann., Cts. & Jud. Proc. § 5-101* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&section=5-101>
+
+[Directory index](index.md)

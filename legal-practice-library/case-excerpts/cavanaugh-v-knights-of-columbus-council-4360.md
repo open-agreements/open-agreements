@@ -59,3 +59,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cavanaugh-recognized-exceptions-absent`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6043029/cavanaugh-v-knights-of-columbus-council-4360/#:~:text=While%20exceptions%20have%20been%20made,such%20relationship%20is%20present%20here.>
+
+[Directory index](index.md)

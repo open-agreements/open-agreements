@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `zeff-reasonableness`
 - cited_by: [Employee Invention Assignment in Colorado](../invention-assignment/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1345442/zeff-farrington-associates-inc-v-farrington/#:~:text=The%20rule%20is%20well%2Dsettled%20in,the%20facts%20of%20each%20case.>
+
+[Directory index](index.md)

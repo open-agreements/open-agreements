@@ -2,10 +2,10 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Arizona
 description: >-
-  Arizona has no employee-invention-assignment statute — the section sometimes
+  Arizona has no employee-invention-assignment statute. The section sometimes
   cited for one (A.R.S. § 44-403) is the damages provision of the state
   trade-secrets act, and the 2013 bill that would have created a carve-out died
-  without enactment — so an assignment clause is bounded only by ordinary
+  without enactment. An assignment clause is therefore bounded only by ordinary
   contract law, the common-law default rules, and the federal patent and
   copyright overlay. Absent a written assignment the inventor owns unless hired
   to invent, and a post-employment holdover clause's enforceability is
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Arizona[^about]
 
-Arizona has no employee-invention-assignment statute — the section sometimes cited for one (A.R.S. § 44-403) is the damages provision of the state trade-secrets act, and the 2013 bill that would have created a carve-out died without enactment — so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause's enforceability is unsettled, with Arizona's restrictive-covenant reasonableness framework the likely but untested measure.
+Arizona has no employee-invention-assignment statute. The section sometimes cited for one (A.R.S. § 44-403) is the damages provision of the state trade-secrets act, and the 2013 bill that would have created a carve-out died without enactment. An assignment clause is therefore bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause's enforceability is unsettled, with Arizona's restrictive-covenant reasonableness framework the likely but untested measure.
 
 ## Can an Arizona employer require assignment of every invention? {#statutory-carve-out}
 

@@ -148,3 +148,5 @@ The Commissioner of Labor and Industry may investigate on a complaint from an em
 [^va-sop-withholding-authorization-safest]: **Va. Code § 40.1-29** — "No employer shall withhold any part of the wages of any employee except for payroll, wage or withholding taxes or in accordance with law, without the written and signed authorization of the employee." *Va. Code § 40.1-29(D)* <https://law.lis.virginia.gov/vacode/40.1-29/>
 
 [^va-sop-liquidated-damages-safest]: **Va. Code § 40.1-29** — "H. In addition to being subject to any other penalty provided by the provisions of this section, any employer who fails to make payment of wages shall be liable for the payment of all wages due, and an additional equal amount as liquidated damages, plus interest at an annual rate of eight percent accruing from the date the wages were due." *Va. Code § 40.1-29(H)* <https://law.lis.virginia.gov/vacode/40.1-29/>
+
+[Directory index](index.md)

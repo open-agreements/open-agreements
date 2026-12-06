@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `prudential-competition-not-legitimate`
 - cited_by: [Employee Invention Assignment in Hawaii](../invention-assignment/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6457170/prudential-locations-llc-v-gagnon/#:~:text=restricting%20competition%20is%20not%20a,or%20commerce%20in%20the%20State>
+
+[Directory index](index.md)

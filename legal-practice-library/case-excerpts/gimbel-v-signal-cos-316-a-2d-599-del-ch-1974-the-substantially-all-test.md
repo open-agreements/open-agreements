@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `gimbel-quantitatively-vital-test`, `p3-gimbel-substantially-all`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md), [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2324516/gimbel-v-signal-companies-inc/#:~:text=If%20the%20sale%20is%20of,of%20the%20Board%20of%20Directors.>
+
+[Directory index](index.md)

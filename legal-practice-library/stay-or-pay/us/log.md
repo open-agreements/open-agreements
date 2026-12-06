@@ -1,5 +1,16 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: Stay-or-pay: write the limited/generally-enforceable test and apply it to all 56 guides (#4114) (0de8db7)
+* **Update**: content(stay-or-pay): classify U.S. Virgin Islands repayment enforceability as unsettled (13b8642)
+* **Update**: Fix six source quotations blocking corpus publication (146935d)
+* **Update**: stay-or-pay: neutral labels, map-key scope line, Maine limited, IL/WA penalty authority, NY earned/contingent/debt, overview middle example (380134a)
+* **Update**: stay-or-pay: NY earned-bonus sentence narrowed to Mattar's holding; 193(3)(a) CBA proviso; Maine opening shortened (peer review round 1) (7ea23cb)
+* **Update**: stay-or-pay: NY penalty authority (Truck Rent-A-Center) and qualified 193 separate-transaction; labels say 'general limit'; key note lists what is not shown; Methodology adds decision/statute rule; ND fixture cite (review round 1) (92ba310)
+* **Update**: stay-or-pay: Maine description carries 629's agriculture and private-home exclusion (review round 4) (98be3e9)
+* **Update**: stay-or-pay: Hudacs limits NY 193 separate-transaction bar to payments from wages; Maine 629 exceptions verbatim; NY opening split; Methodology scopes class-rule to contract defenses and names CBAs; key-note viewport check (review round 2) (ba7728f)
+* **Update**: stay-or-pay: Illinois cites Med+Plus (penalty applied to a training-repayment sum) and scopes the statute claim to private employers; repayment column reads 'Limits on repayment owed for leaving' (review round 3) (e0d662d)
+
 ## 2026-11-29
 * **Update**: content(stay-or-pay): Puerto Rico peer review round 1 (00e5f64)
 * **Update**: content(stay-or-pay): American Samoa peer review round 6 (06b9ee2)

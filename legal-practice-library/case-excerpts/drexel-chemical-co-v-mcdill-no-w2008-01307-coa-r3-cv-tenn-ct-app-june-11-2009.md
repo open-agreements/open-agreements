@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tn-sop-drexel-no-breach-clawback`, `tn-sop-drexel-no-breach-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Tennessee](../stay-or-pay/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1050793/drexel-chemical-company-inc-v-gerald-mcdill/#:~:text=We%20cannot%20say%2C%20therefore%2C%20that,Memphis%20area%20without%20his%20family.>
+
+[Directory index](index.md)

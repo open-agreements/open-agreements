@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Minnesota
+title: Minnesota Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Minnesota restrictive covenant
-  agreements — date-screening against the Minn. Stat. § 181.988 non-compete ban,
+  agreements: date-screening against the Minn. Stat. § 181.988 non-compete ban,
   then checking the confidentiality, non-solicit, and non-disparagement
   covenants that remain lawful.
 resource: 'https://openagreements.org/checklists/non-compete/us/minnesota'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Minnesota[^about]
+# Minnesota Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Minnesota restrictive covenant agreements — date-screening against the Minn. Stat. § 181.988 non-compete ban, then checking the confidentiality, non-solicit, and non-disparagement covenants that remain lawful.
+A clause-by-clause reviewer checklist for Minnesota restrictive covenant agreements: date-screening against the Minn. Stat. § 181.988 non-compete ban, then checking the confidentiality, non-solicit, and non-disparagement covenants that remain lawful.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The seven items below exist only on this Minnesota page: the date screen that se
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Minnesota (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Minnesota*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/minnesota.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Minnesota (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Minnesota Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/minnesota.
 
 [^minn-ban-void-cover]: **Minn. Stat. § 181.988, subd. 2(a)** — "Any covenant not to compete contained in a contract or agreement is void and unenforceable." *Minn. Stat. § 181.988, subd. 2(a) (2025).* <https://www.revisor.mn.gov/statutes/cite/181.988>
 
@@ -238,3 +238,5 @@ The seven items below exist only on this Minnesota page: the date screen that se
 [^minn-9881-effective-date-gate]: **2024 Minn. Laws ch. 110, art. 2, § 12** — "This section is effective July 1, 2024, and applies to contracts and agreements entered into on or after that date." *2024 Minn. Laws ch. 110, art. 2, § 12 (effective date).* <https://www.revisor.mn.gov/laws/2024/0/Session+Law/Chapter/110/>
 
 [^minn-9881-software-gate]: **Minn. Stat. § 181.9881, subd. 3** — "This section does not apply to workers providing professional business consulting for computer software development and related services who are seeking employment through a service provider with the knowledge and intention of being considered for a permanent position of employment with the customer as their employer at a later date." *Minn. Stat. § 181.9881, subd. 3 (2025).* <https://www.revisor.mn.gov/statutes/cite/181.9881>
+
+[Directory index](index.md)

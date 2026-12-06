@@ -115,3 +115,5 @@ Georgia has no general statute requiring private employers to reimburse business
 [^gdol-state-minimum-wage-federal]: **Georgia Department of Labor, Minimum Wage** — "Georgia's minimum wage is $5.15 per hour, however, with some limited exceptions, the federal minimum wage rate applies." *Georgia Department of Labor, Minimum Wage* <https://dol.georgia.gov/minimum-wage>
 
 [^usc-29-206-a-georgia-federal]: **29 U.S.C. § 206** — "Every employer shall pay to each of his employees who in any workweek is engaged in commerce or in the production of goods for commerce, or is employed in an enterprise engaged in commerce or in the production of goods for commerce, wages at the following rates: (1) except as otherwise provided in this section, not less than- (A) $5.85 an hour, beginning on the 60th day after May 25, 2007; (B) $6.55 an hour, beginning 12 months after that 60th day; and (C) $7.25 an hour, beginning 24 months after that 60th day;" *29 U.S.C. § 206(a)(1)(C)* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section206&edition=prelim>
+
+[Directory index](index.md)

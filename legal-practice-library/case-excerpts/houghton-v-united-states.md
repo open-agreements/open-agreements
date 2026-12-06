@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `houghton-employed-to-invent`, `houghton-employed-to-invent-default`
 - cited_by: [Employee Invention Assignment in Maryland](../invention-assignment/us/maryland.md), [Employee Invention Assignment in Virginia](../invention-assignment/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1545138/houghton-v-united-states/#:~:text=During%20the%20period%20that%20he,efforts%20in%20any%20other%20direction.>
+
+[Directory index](index.md)

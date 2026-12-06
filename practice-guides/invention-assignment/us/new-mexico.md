@@ -4,7 +4,7 @@ title: Employee Invention Assignment in New Mexico
 description: >-
   New Mexico has no employee-invention-assignment statute, so an assignment
   clause is bounded only by ordinary contract law, the common-law default rules,
-  and the federal patent and copyright overlay — not a California-style own-time
+  and the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
   unless hired to invent; the Federal Circuit applying New Mexico law has held
   that state contract law governs transfers of patent rights, and a
@@ -18,7 +18,7 @@ tags:
 
 # Employee Invention Assignment in New Mexico[^about]
 
-New Mexico has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the Federal Circuit applying New Mexico law has held that state contract law governs transfers of patent rights, and a post-employment holdover clause's enforceability is unsettled.
+New Mexico has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the Federal Circuit applying New Mexico law has held that state contract law governs transfers of patent rights, and a post-employment holdover clause's enforceability is unsettled.
 
 ## Can a New Mexico employer require assignment of every invention? {#statutory-carve-out}
 

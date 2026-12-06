@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `envtl-products-continued-employment`
 - cited_by: [Employee Invention Assignment in West Virginia](../invention-assignment/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1331693/environmental-products-co-inc-v-duncan/#:~:text=It%20certainly%20is%20not%20adequate%20here.>
+
+[Directory index](index.md)

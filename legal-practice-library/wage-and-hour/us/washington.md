@@ -312,3 +312,5 @@ The private remedy under the minimum wage chapter is stated in terms of making t
 [^rcw-4-16-080-oral-contract]: **RCW 4.16.080** — "The following actions shall be commenced within three years: (1) An action for waste or trespass upon real property; (2) An action for taking, detaining, or injuring personal property, including an action for the specific recovery thereof, or for any other injury to the person or rights of another not hereinafter enumerated; (3) Except as provided in RCW 4.16.040 (2), an action upon a contract or liability, express or implied, which is not in writing, and does not arise out of any written instrument;" *RCW 4.16.080(3)* <https://app.leg.wa.gov/RCW/default.aspx?cite=4.16.080>
 
 [^rcw-49-48-084-final]: **RCW 49.48.084** — "A citation and notice of assessment, a determination of compliance, or an assessment of a civil penalty not appealed within thirty days is final and binding, and not subject to further appeal." *RCW 49.48.084* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.48.084>
+
+[Directory index](index.md)

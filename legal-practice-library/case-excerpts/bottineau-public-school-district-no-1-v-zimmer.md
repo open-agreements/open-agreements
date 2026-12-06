@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nd-bottineau-bound-by-stipulation`
 - cited_by: [Stay-or-Pay and Employee Repayment in North Dakota](../stay-or-pay/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1701858/bottineau-public-school-district-no-1-v-zimmer/#:~:text=When%20parties%20make%20a%20valid,amount%20of%20actual%20damages%20incurred.>
+
+[Directory index](index.md)

@@ -99,3 +99,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mt-sop-kly-evidence-enf`, `mt-sop-kly-evidence-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Montana](../stay-or-pay/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/886354/arrowhead-sch-dist-75-park-co-v-klyap/#:~:text=Whether%20damages%20would%20be%20difficult,expectations%20of%20the%20weaker%20party.>
+
+[Directory index](index.md)

@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sanders-public-policy-merits`
 - cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://cases.justia.com/texas/second-court-of-appeals/2017-02-15-00077-cv.pdf>
+
+[Directory index](index.md)

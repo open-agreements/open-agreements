@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `san-manuel-unjust-enrichment`
 - cited_by: [Employee Invention Assignment in Arizona](../invention-assignment/us/arizona.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1294446/san-manuel-copper-corporation-v-redmond/#:~:text=We%20do%20not%20believe%20it,of%20an%20invention%20or%20idea.>
+
+[Directory index](index.md)

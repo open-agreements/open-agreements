@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `leffler-common-law-default`
 - cited_by: [Employee Invention Assignment in Florida](../invention-assignment/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1712812/city-of-cocoa-v-leffler/#:~:text=The%20common%20law%20generally%20regards,conceived%2C%20developed%2C%20and%20perfected%20it.>
+
+[Directory index](index.md)

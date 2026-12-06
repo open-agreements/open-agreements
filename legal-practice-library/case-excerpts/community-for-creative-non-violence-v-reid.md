@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ia-fed-reid-factors`
 - cited_by: [Employee Invention-Assignment Agreements](../invention-assignment/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/112273/community-for-creative-non-violence-v-reid/#:~:text=No%20one%20of%20these%20factors%20is%20determinative.>
+
+[Directory index](index.md)

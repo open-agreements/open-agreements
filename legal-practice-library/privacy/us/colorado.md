@@ -4,7 +4,7 @@ title: Colorado Consumer Privacy Law (CPA)
 description: >-
   The Colorado Privacy Act gives Colorado consumers rights over their personal
   data and imposes notice, universal-opt-out, contracting, and consent duties on
-  controllers above defined thresholds — it reaches nonprofits, is enforced by
+  controllers above defined thresholds. It reaches nonprofits, is enforced by
   the Attorney General and district attorneys, has no general cure period, and
   provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/colorado'
@@ -16,7 +16,7 @@ tags:
 
 # Colorado Consumer Privacy Law (CPA)[^about]
 
-The Colorado Privacy Act gives Colorado consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers above defined thresholds — it reaches nonprofits, is enforced by the Attorney General and district attorneys, has no general cure period, and provides no private right of action.
+The Colorado Privacy Act gives Colorado consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers above defined thresholds. It reaches nonprofits, is enforced by the Attorney General and district attorneys, has no general cure period, and provides no private right of action.
 
 ## Does the Colorado Privacy Act apply to your business? {#does-cpa-apply}
 
@@ -71,3 +71,5 @@ One Colorado wrinkle raises the stakes: the CPA's general right-to-cure provisio
 [^stat-1311-general-cure-repealed]: **Colo. Rev. Stat. § 6-1-1311 (2024 edition)** — "Prior to any enforcement action pursuant to subsection (1)(a) of this section, the attorney general or district attorney must issue a notice of violation to the controller if a cure is deemed possible. If the controller fails to cure the violation within sixty days after receipt of the notice of violation, an action may be brought pursuant to this section. This subsection (1)(d) is repealed, effective January 1, 2025." *Colo. Rev. Stat. § 6-1-1311(1)(d) (2024) (version effective until January 1, 2025).* <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-06.pdf>
 
 [^stat-1311-minors-cure]: **Colo. Rev. Stat. § 6-1-1311** — "Prior to any enforcement action pursuant to subsection (1)(a) of this section to enforce section 6-1-1305.5, 6-1-1308.5, or 6-1-1309.5, the attorney general or district attorney must issue a notice of violation to the controller if a cure is deemed possible. If the controller fails to cure the violation within sixty days after receipt of the notice of violation, an action may be brought pursuant to this section. This subsection (1)(d)(II) is repealed, effective December 31, 2026." *Colo. Rev. Stat. § 6-1-1311(1)(d)(II).* <https://olls.info/crs/crs2025-title-06.pdf>
+
+[Directory index](index.md)

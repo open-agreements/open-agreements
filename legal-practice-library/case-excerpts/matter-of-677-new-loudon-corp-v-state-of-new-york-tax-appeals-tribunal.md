@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `new-loudon-coa-burden-rule`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5641849/677-new-loudon-corp-v-state-of-new-york-tax-appeals-tribunal/#:~:text=It%20is%20well%20established%20that,37%20NY2d%20193%2C%20195%20%5B1975%5D).>
+
+[Directory index](index.md)

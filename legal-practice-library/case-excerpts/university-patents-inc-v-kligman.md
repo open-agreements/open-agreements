@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `university-patents-clear-convincing`
 - cited_by: [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1619785/university-patents-inc-v-kligman/#:~:text=In%20an%20equitable%20action%20to,the%20assignment%20agreement%20were%20fulfilled.>
+
+[Directory index](index.md)

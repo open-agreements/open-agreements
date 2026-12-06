@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ga-sop-pem-policy-enf`, `ga-sop-pem-policy-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Georgia](../stay-or-pay/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1267593/city-of-pembroke-v-hagin/#:~:text=We%20hold%20the%20trial%20court,void%20for%20public%20policy%20reasons.>
+
+[Directory index](index.md)

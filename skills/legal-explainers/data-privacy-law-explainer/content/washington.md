@@ -21,7 +21,7 @@ stale: false
 
 # Washington Consumer Privacy Law (My Health My Data Act)[^about]
 
-Washington State has no comprehensive consumer-privacy statute, but the My Health My Data Act (ch. 19.373 RCW) reaches biometrics, precise location, and health inferences across most consumer businesses — and a violation is a per se Consumer Protection Act violation that consumers can sue over.
+Washington State has no comprehensive consumer-privacy statute, but the My Health My Data Act (ch. 19.373 RCW) reaches biometrics, location information indicating an attempt to obtain health services or supplies, and health inferences across most consumer businesses. A violation is a per se Consumer Protection Act violation that consumers can sue over.
 
 
 ## At a glance

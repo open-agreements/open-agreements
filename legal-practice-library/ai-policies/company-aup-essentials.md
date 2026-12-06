@@ -164,3 +164,5 @@ For global AUP drafting, the lesson is that a date that looked fixed in January 
 [^regulation-eu-2024-1689-article-113-general-application-date]: **Regulation (EU) 2024/1689 (AI Act), Article 113** — "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union. It shall apply from 2 August 2026." *Regulation (EU) 2024/1689, art. 113, first and second paragraphs, OJ L, 12.7.2024.* <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng>
 
 [^regulation-eu-2026-1744-article-50-2-transition]: **Regulation (EU) 2026/1744 (Digital Omnibus on AI), recital 38** — "To allow sufficient time for providers of generative AI systems subject to the marking obligations laid down in Article 50(2) of Regulation (EU) 2024/1689 to adapt their practices within a reasonable time without disrupting the market, it is appropriate to introduce a transitional period of four months for providers who have already placed their systems on the market before the 2 August 2026." *Regulation (EU) 2026/1744, recital 38, OJ L, 24.7.2026.* <https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng>
+
+[Directory index](index.md)

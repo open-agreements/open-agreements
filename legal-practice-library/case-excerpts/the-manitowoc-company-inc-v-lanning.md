@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `nonsolicitation`, `restrictive-covenants-each-independently-includable`, `wisconsin-statutory-gates`
 - source_cards: `q4-lanning-governed`, `wi-lanning-governed-cov`, `wi-lanning-governed-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4460470/the-manitowoc-company-inc-v-john-m-lanning/#:~:text=Accordingly%2C%20we%20conclude%20that%20Lanning's,by%20Wis.%20Stat.%20%C2%A7%20103.465.>
 
 ### the-manitowoc-company-inc-v-lanning-essentially-deals-with-restraint-of-760a9f0f {#the-manitowoc-company-inc-v-lanning-essentially-deals-with-restraint-of-760a9f0f}
@@ -52,7 +52,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `nonsolicitation`, `wisconsin-statutory-gates`
 - source_cards: `q4-lanning-overbroad`, `wi-lanning-overbroad-def`, `wi-lanning-overbroad-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4460470/the-manitowoc-company-inc-v-john-m-lanning/#:~:text=In%20applying%20the%20prerequisites%20that,is%20overbroad%20on%20its%20face.>
 
 ### the-manitowoc-company-inc-v-lanning-we-conclude-that-lanning-s-42c3ca96 {#the-manitowoc-company-inc-v-lanning-we-conclude-that-lanning-s-42c3ca96}
@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `lanning-restraint`
 - cited_by: [Employee Invention Assignment in Wisconsin](../invention-assignment/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4460470/the-manitowoc-company-inc-v-john-m-lanning/#:~:text=we%20conclude%20that%20Lanning's%20non%2Dsolicitation%20of%20employees%20provision%20is,by%20Wis.%20Stat.%20%C2%A7%20103.465>
+
+[Directory index](index.md)

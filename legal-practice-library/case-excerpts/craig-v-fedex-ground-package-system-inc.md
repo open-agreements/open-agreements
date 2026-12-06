@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ks-craig-economic-reality-control`
 - cited_by: [Wage and Hour Law in Kansas](../wage-and-hour/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7972216/craig-v-fedex-ground-package-system-inc/#:~:text=This%20test%20includes%20economic%20reality,employer%20s%20right%20to%20control.>
+
+[Directory index](index.md)

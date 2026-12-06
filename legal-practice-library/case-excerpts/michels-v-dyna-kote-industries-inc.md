@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `michels-express-terms`, `michels-no-express`
 - cited_by: [Employee Invention Assignment in Indiana](../invention-assignment/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2184212/michels-v-dyna-kote-industries-inc/#:~:text=we%20hold%20that%20there%20was,of%20the%20formulas%20in%20Dyna%2DKote>
+
+[Directory index](index.md)

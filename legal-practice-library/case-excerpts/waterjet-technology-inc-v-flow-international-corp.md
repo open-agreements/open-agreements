@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `waterjet-declined`
 - cited_by: [Employee Invention Assignment in Washington](../invention-assignment/us/washington.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4907586/waterjet-technology-inc-v-flow-international-corp/#:~:text=we%20decline%20to%20reach%20the%20third%20certified%20question.>
+
+[Directory index](index.md)

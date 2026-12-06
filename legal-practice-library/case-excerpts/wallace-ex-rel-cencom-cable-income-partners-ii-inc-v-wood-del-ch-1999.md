@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `wallace-alter-ego-fraud-injustice`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2071392/wallace-ex-rel-cencom-v-wood/#:~:text=Piercing%20the%20corporate%20veil%20under,cause%20fraud%20or%20similar%20injustice.%E2%80%9D>
+
+[Directory index](index.md)

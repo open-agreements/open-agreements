@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `buffalo-bills-government-admission`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.dta.ny.gov/pdf/archive/Decisions/801879.DEC.pdf>
+
+[Directory index](index.md)

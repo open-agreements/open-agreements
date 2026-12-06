@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `consideration`, `timing-and-execution-acknowledgements`
 - source_cards: `jumbosack-consideration`, `mo-jumbosack-timing`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Missouri](../checklists/non-compete/us/missouri.md), [Non-Competes in Missouri](../non-compete/us/missouri.md)
+- cited_by: [Missouri Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/missouri.md), [Non-Competes in Missouri](../non-compete/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5285458/jumbosack-corp-v-buyck/#:~:text=In%20the%20instant%20case%2C%20Employee,at%2Dwill%20employment%2C%20salary%2C%20and%20commissions.>
+
+[Directory index](index.md)

@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — New Hampshire
+title: New Hampshire Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for New Hampshire employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under RSA 275:70's pre-acceptance notice rule, the RSA
   275:70-a low-wage ban, and the three-part reasonableness test.
 resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — New Hampshire[^about]
+# New Hampshire Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for New Hampshire employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under RSA 275:70's pre-acceptance notice rule, the RSA 275:70-a low-wage ban, and the three-part reasonableness test.
+A clause-by-clause reviewer checklist for New Hampshire employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under RSA 275:70's pre-acceptance notice rule, the RSA 275:70-a low-wage ban, and the three-part reasonableness test.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this New Hampshire page: they implement the p
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Hampshire (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — New Hampshire*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/new-hampshire.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Hampshire (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *New Hampshire Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/new-hampshire.
 
 [^nh-275-70-offer-timing]: **RSA 275:70** — "Any employer who requires an employee who has not previously been employed by the employer to execute a noncompete agreement as a condition of employment shall provide a copy of such agreement to the potential employee prior to the employee's acceptance of an offer of employment. A noncompete agreement that has not been disclosed to an employee as required by this section shall not be enforceable against the employee, but all other provisions of any employment, confidentiality, nondisclosure, trade secret, intellectual property assignment, or any other type of employment agreement or provision shall remain in full force and effect." *RSA 275:70.* <https://gc.nh.gov/rsa/html/XXIII/275/275-70.htm>
 
@@ -260,3 +260,5 @@ The four items below exist only on this New Hampshire page: they implement the p
 [^nh-near-goodwill-gate]: **Merrimack Valley Wood Products, Inc. v. Near** — "Thus, the restrictive covenant goes far beyond the defendant’s sphere of customer goodwill, and was more restrictive than necessary to protect the plaintiffs’ legitimate interests." *Merrimack Valley Wood Products, Inc. v. Near, 152 N.H. 192 (2005).* <https://www.courtlistener.com/opinion/8093022/merrimack-valley-wood-products-inc-v-near/#:~:text=Thus%2C%20the%20restrictive%20covenant%20goes,protect%20the%20plaintiffs%E2%80%99%20legitimate%20interests.>
 
 [^nh-forbes-tailoring-gate]: **Concord Orthopaedics Professional Ass'n v. Forbes** — "A restraint on competition must be narrowly tailored in both geography and duration to protect COPA’s legitimate interest in its goodwill." *Concord Orthopaedics Professional Ass'n v. Forbes, 142 N.H. 440 (1997).* <https://www.courtlistener.com/opinion/8091834/concord-orthopaedics-professional-assn-v-forbes/#:~:text=A%20restraint%20on%20competition%20must,legitimate%20interest%20in%20its%20goodwill.>
+
+[Directory index](index.md)

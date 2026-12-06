@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ms-sop-hertz-affirmative-defense-enforcement`
 - cited_by: [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1805693/hertz-commercial-leasing-v-morrison/#:~:text=The%20defense%20of%20penalty%20is%20in,or%20avoidance%20within%20Rule%208(c).>
+
+[Directory index](index.md)

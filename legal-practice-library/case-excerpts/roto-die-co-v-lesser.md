@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `roto-die-no-blue-pencil-holdover`, `roto-die-no-blue-pencil-practice`
 - cited_by: [Employee Invention Assignment in Virginia](../invention-assignment/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1670822/roto-die-co-inc-v-lesser/#:~:text=While%20I%20believe%20paragraphs%207(a),the%20so%2Dcalled%20%E2%80%9Cblue%20pencil%E2%80%9D%20rule.>
+
+[Directory index](index.md)

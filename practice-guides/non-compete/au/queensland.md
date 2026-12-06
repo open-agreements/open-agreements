@@ -5,7 +5,7 @@ description: >-
   In Queensland a post-employment non-compete is presumptively void as a
   restraint of trade and binds a former employee only so far as it is
   reasonable; Queensland has no statutory read-down power, so courts apply the
-  common-law blue-pencil rule only — they can delete severable words but cannot
+  common-law blue-pencil rule only. They can delete severable words but cannot
   rewrite an overbroad clause, and a clause that severance cannot save fails
   entirely.
 resource: 'https://openagreements.org/practice-guides/non-compete/au/queensland'
@@ -18,7 +18,7 @@ tags:
 
 # Non-Compete Enforceability in Queensland[^about]
 
-In Queensland a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Queensland has no statutory read-down power, so courts apply the common-law blue-pencil rule only — they can delete severable words but cannot rewrite an overbroad clause, and a clause that severance cannot save fails entirely.
+In Queensland a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Queensland has no statutory read-down power, so courts apply the common-law blue-pencil rule only. They can delete severable words but cannot rewrite an overbroad clause, and a clause that severance cannot save fails entirely.
 
 ## Are employee non-competes enforceable in Queensland? {#enforceability}
 

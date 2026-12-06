@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: content(checklists): reword 57 checklist descriptions without em dashes (3f983bf)
+* **Update**: Remove em dashes from titles, SEO titles and code-owned titles; add check:title-dashes (a34b7d7)
+
 ## 2026-12-04
 * **Update**: content(non-compete/MA): Anaplan peer review round 1 (1cef0d5)
 * **Update**: content(non-compete/MA): Anaplan peer review round 3 (954c4a1)

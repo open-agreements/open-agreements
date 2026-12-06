@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ri-sop-wholey-intent-claw`, `ri-sop-wholey-intent-enf`, `ri-sop-wholey-intent-enforcement`, `ri-sop-wholey-intent-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Rhode Island](../stay-or-pay/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4104791/wholey-boiler-works-v-lewis/#:~:text=The%20question%20whether%20a%20deposit,disclosed%20is%20the%20decisive%20test.>
+
+[Directory index](index.md)

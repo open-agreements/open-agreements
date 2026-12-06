@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `united-cancer-council-insiders`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/760907/united-cancer-council-inc-v-commissioner-of-internal-revenue/#:~:text=A%20charity%20is%20not%20to,of%20an%20owner%20or%20manager.>
+
+[Directory index](index.md)

@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-mathews-person`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4686677/mathews-v-happy-valley-conference-center-inc/#:~:text=Here%20again%2C%20plaintiff%20points%20to,defendants%20are%20exempt%20from%20FEHA.>
+
+[Directory index](index.md)

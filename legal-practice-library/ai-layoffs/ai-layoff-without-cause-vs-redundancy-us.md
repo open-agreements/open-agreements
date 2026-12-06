@@ -135,3 +135,5 @@ The employment-law answer is not yet in the source set. But the general pattern 
 [^polsinelli-five-things-rif-pretext]: **Polsinelli commentary** — "Litigation may arise when employees affected by layoffs allege that the company’s RIF was actually a pretext for discrimination." *Polsinelli, Five Things Every Employer Must Know Before Engaging in a Reduction in Force.* <https://www.polsinelli.com/polsinelli-at-work/five-things-every-employer-must-know-before-engaging-in-a-reduction-in-force>
 
 [^mayer-brown-ai-as-star-witness-how-a-buyer-s-ai]: **Mayer Brown commentary** — "communications with AI platforms may not be privileged, may be subject to discovery, and may be used against the party that generated them." *Mayer Brown, AI as Star Witness: How a Buyer's AI Conversations Sank Its Earnout Avoidance Strategy.* <https://www.mayerbrown.com/en/insights/publications/2026/04/ai-as-star-witness-how-a-buyers-ai-conversations-sank-its-earnout-avoidance-strategy>
+
+[Directory index](index.md)

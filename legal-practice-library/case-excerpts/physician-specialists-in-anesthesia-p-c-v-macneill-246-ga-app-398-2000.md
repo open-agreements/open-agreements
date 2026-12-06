@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ga-sop-mac-penalty-claw`, `ga-sop-mac-penalty-enf`, `ga-sop-mac-penalty-safe`
 - cited_by: [Stay-or-Pay and Employee Repayment in Georgia](../stay-or-pay/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1358602/physician-specialists-in-anesthesia-pc-v-macneill/#:~:text=The%20evidence%20thus%20shows%20conclusively,the%20clause%20constitutes%20a%20penalty.>
+
+[Directory index](index.md)

@@ -4,7 +4,7 @@ title: Maryland Consumer Privacy Law (MODPA)
 description: >-
   The Maryland Online Data Privacy Act gives Maryland consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — it is notably stricter than the
+  controllers above defined thresholds. It is notably stricter than the
   Virginia-style model, banning the sale of sensitive data outright and limiting
   sensitive-data collection to what is strictly necessary, and is enforced
   exclusively by the Attorney General with no private right of action.
@@ -17,7 +17,7 @@ tags:
 
 # Maryland Consumer Privacy Law (MODPA)[^about]
 
-The Maryland Online Data Privacy Act gives Maryland consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — it is notably stricter than the Virginia-style model, banning the sale of sensitive data outright and limiting sensitive-data collection to what is strictly necessary, and is enforced exclusively by the Attorney General with no private right of action.
+The Maryland Online Data Privacy Act gives Maryland consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. It is notably stricter than the Virginia-style model, banning the sale of sensitive data outright and limiting sensitive-data collection to what is strictly necessary, and is enforced exclusively by the Attorney General with no private right of action.
 
 ## Does the Maryland Online Data Privacy Act apply to your business? {#does-modpa-apply}
 
@@ -70,3 +70,5 @@ There is no standalone private right of action — consumers cannot sue controll
 [^stat-4713-enforce]: **Md. Code Ann., Com. Law § 14-4713** — "a violation of this subtitle is: (1) An unfair, abusive, or deceptive trade practice within the meaning of Title 13 of this article; and (2) Subject to the enforcement and penalty provisions contained in Title 13 of this article, except for § 13–408 of this article." *Md. Code Ann., Com. Law § 14-4713(a).* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4713>
 
 [^stat-4714-cure]: **Md. Code Ann., Com. Law § 14-4714** — "If the Division issues a notice of violation under subsection (b) of this section, the controller or processor shall have at least 60 days to cure the violation after receipt of the notice." *Md. Code Ann., Com. Law § 14-4714(c)(1).* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4714>
+
+[Directory index](index.md)

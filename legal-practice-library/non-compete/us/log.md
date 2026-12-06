@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: content(non-compete): qualify the Massachusetts description per peer review (00f011d)
+* **Update**: content(non-compete): reword 13 guide descriptions without em dashes (3bab47b)
+* **Update**: Remove em dashes from titles, SEO titles and code-owned titles; add check:title-dashes (a34b7d7)
+* **Update**: content(non-compete): name all California statutory exceptions per peer review round 2 (bac6a29)
+
 ## 2026-12-04
 * **Update**: content(virgin-islands): pullQuoteLocators for the VI 4d and Sunny Isle deep links (01ff8e8)
 * **Update**: content(non-compete/MA): name and link the form in the Anaplan drafting caution (04bc9b7)

@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `romano-visible-intoxication-circumstantial-proof`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2247358/romano-v-stanley/#:~:text=The%20Legislature%E2%80%99s%20use%20of%20the,that%20the%20alcohol%20was%20served.>
+
+[Directory index](index.md)

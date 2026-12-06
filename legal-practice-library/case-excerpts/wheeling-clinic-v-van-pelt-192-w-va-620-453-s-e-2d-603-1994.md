@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wv-sop-wc-reasonable-sum-enf`, `wv-sop-wc-reasonable-sum-enforcement`, `wv-sop-wc-reasonable-sum-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in West Virginia](../stay-or-pay/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1265069/wheeling-clinic-v-van-pelt/#:~:text=Thus%2C%20in%20determining%20whether%20a,when%20the%20contract%20was%20made.>
+
+[Directory index](index.md)

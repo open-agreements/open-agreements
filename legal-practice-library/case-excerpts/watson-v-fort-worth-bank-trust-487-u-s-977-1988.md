@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `watson-v-fort-worth-bank-trust-487-u-s-977-1988`
 - cited_by: [Disparate impact from AI-driven performance review](../ai-hiring/disparate-impact-ai-performance-review.md), [Disparate impact from AI-skill requirements](../ai-hiring/disparate-impact-ai-skill-requirements.md)
 - link_to_source: <https://www.courtlistener.com/opinion/112145/watson-v-fort-worth-bank-trust#:~:text=We%20conclude%2C%20accordingly%2C%20that%20subjective,impact%20approach%20in%20appropriate%20cases.>
+
+[Directory index](index.md)

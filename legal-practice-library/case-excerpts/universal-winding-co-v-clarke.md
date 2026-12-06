@@ -80,3 +80,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `universal-winding-reasonableness-test`
 - cited_by: [Employee Invention Assignment in Rhode Island](../invention-assignment/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1417398/universal-winding-co-v-clarke/#:~:text=Under%20the%20law%20of%20Rhode,the%20employee%E2%80%99s%20freedom%20of%20contract>
+
+[Directory index](index.md)

@@ -36,7 +36,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `legitimate-interest`
 - source_cards: `nc-kuykendall-interest`, `q4-kuykendall-interest`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1294109/united-laboratories-inc-v-kuykendall/#:~:text=Before%20a%20covenant%20can%20be,generally%20available%20to%20the%20public.>
 
 ### united-laboratories-inc-v-kuykendall-however-this-position-was-modified-and-b750053a {#united-laboratories-inc-v-kuykendall-however-this-position-was-modified-and-b750053a}
@@ -45,7 +45,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `restrictive-covenants-each-independently-includable`
 - source_cards: `nc-kuykendall-partial-restraint`, `q1-kuykendall-partial-restraint`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1294109/united-laboratories-inc-v-kuykendall/#:~:text=However%2C%20this%20position%20was%20modified,and%20not%20against%20public%20policy.>
 
 ### united-laboratories-inc-v-kuykendall-non-competition-clauses-were-in-partial-27245d67 {#united-laboratories-inc-v-kuykendall-non-competition-clauses-were-in-partial-27245d67}
@@ -65,3 +65,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `nc-reasonableness-necessary`
 - cited_by: [Employee Invention Assignment in North Carolina](../invention-assignment/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1294109/united-laboratories-inc-v-kuykendall/#:~:text=whether%20the%20covenant%20is%20reasonably,from%20improper%20or%20unfair%20competition.>
+
+[Directory index](index.md)

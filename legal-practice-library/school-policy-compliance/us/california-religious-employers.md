@@ -270,3 +270,5 @@ The Education Code supplies a separate rule tied to state funding. Section 220 b
 [^ca-re-ed-210-3]: **Cal. Educ. Code § 210.3** — "‘Educational institution’ means a public or private preschool, elementary, or secondary school or institution; the governing board of a school district; or any combination of school districts or counties recognized as the administrative agency for public elementary or secondary schools." *Cal. Educ. Code § 210.3 (FindLaw, current as of Jan. 1, 2026).* <https://codes.findlaw.com/ca/education-code/edc-sect-210-3/>
 
 [^ca-re-ed-221]: **Cal. Educ. Code § 221** — "This article shall not apply to an educational institution that is controlled by a religious organization if the application would not be consistent with the religious tenets of that organization." *Cal. Educ. Code § 221 (FindLaw, current as of Jan. 1, 2026).* <https://codes.findlaw.com/ca/education-code/edc-sect-221/>
+
+[Directory index](index.md)

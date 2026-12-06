@@ -4,8 +4,8 @@ title: Oklahoma Consumer Privacy Law (OKCDPA)
 description: >-
   The Oklahoma Consumer Data Privacy Act (SB 546) takes effect January 1, 2027,
   bringing consumer rights, notice, consent, and contracting duties with
-  exclusive Attorney General enforcement — while the state's overhauled Security
-  Breach Notification Act has already applied since January 1, 2026.
+  exclusive Attorney General enforcement. The state's overhauled Security Breach
+  Notification Act has already applied since January 1, 2026.
 resource: 'https://openagreements.org/practice-guides/privacy/us/oklahoma'
 timestamp: '2026-06-11'
 tags:
@@ -15,7 +15,7 @@ tags:
 
 # Oklahoma Consumer Privacy Law (OKCDPA)[^about]
 
-The Oklahoma Consumer Data Privacy Act (SB 546) takes effect January 1, 2027, bringing consumer rights, notice, consent, and contracting duties with exclusive Attorney General enforcement — while the state's overhauled Security Breach Notification Act has already applied since January 1, 2026.
+The Oklahoma Consumer Data Privacy Act (SB 546) takes effect January 1, 2027, bringing consumer rights, notice, consent, and contracting duties with exclusive Attorney General enforcement. The state's overhauled Security Breach Notification Act has already applied since January 1, 2026.
 
 ## Which privacy laws apply to your business in Oklahoma — and when? {#which-privacy-laws-apply}
 
@@ -146,3 +146,5 @@ The structure matters for scoping. The GLBA carve-out is written as *a financial
 [^stat-316-coppa]: **75A O.S. § 316 (SB 546)** — "A controller or processor that complies with the verifiable parental consent requirements of the Children's Online Privacy Protection Act of 1998 with respect to data collected online shall be considered to be in compliance with any requirement to obtain parental consent under this act." *75A O.S. § 316 (SB 546, eff. Jan. 1, 2027).* <https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF>
 
 [^fed-ftc5]: **FTC Act § 5** — "Unfair methods of competition in or affecting commerce, and unfair or deceptive acts or practices in or affecting commerce, are hereby declared unlawful. (2) The Commission is hereby empowered and directed to prevent persons, partnerships, or corporations, except banks, savings and loan institutions described in section 57a(f)(3) of this title, Federal credit unions described in section 57a(f)(4) of this title, common carriers subject to the Acts to regulate commerce, air carriers and foreign air carriers subject to part A of subtitle VII of title 49, and persons, partnerships, or corporations insofar as they are subject to the Packers and Stockyards Act, 1921, as amended [7 U.S.C. 181 et seq.], except as provided in section 406(b) of said Act [7 U.S.C. 227(b)], from using unfair methods of competition in or affecting commerce and unfair or deceptive acts or practices in or affecting commerce." *15 U.S.C. § 45(a)(1).* <https://www.law.cornell.edu/uscode/text/15/45#:~:text=Unfair%20methods%20of%20competition%20in,practices%20in%20or%20affecting%20commerce.>
+
+[Directory index](index.md)

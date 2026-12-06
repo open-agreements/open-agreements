@@ -35,5 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `customer-nonsolicitation`, `definitions`, `holdover-clause-limit`, `oklahoma-statutory-gates`, `tolling-during-breach`
 - source_cards: `inergy-rule-of-reason`, `inergy-rule-of-reason-defs`, `inergy-rule-of-reason-gate`, `inergy-rule-of-reason-tolling`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Oklahoma](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
+- cited_by: [Oklahoma Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2629577/inergy-propane-llc-v-lundy/#:~:text=That%20does%20not%2C%20however%2C%20require,by%20previously%20established%20case%20law.>
+
+[Directory index](index.md)

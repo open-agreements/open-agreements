@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `flame-state-of-incorporation-rule`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6065637/flame-sa-v-worldlink-international-holding-ltd/#:~:text=The%20question%20of%20whether%20defendants%E2%80%99,376%2C%20377%20%5B1st%20Dept%202008%5D).>
+
+[Directory index](index.md)

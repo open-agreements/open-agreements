@@ -89,3 +89,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `lefever-bankruptcy-sale-no-shield-nj`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1897659/lefever-v-kp-hovnanian-enterprises-inc/#:~:text=We%20share%20the%20instinctive%20reaction,turns%20out%20to%20be%20unfounded.>
+
+[Directory index](index.md)

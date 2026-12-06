@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `az-sop-crum-treble-discretionary`
 - cited_by: [Stay-or-Pay and Employee Repayment in Arizona](../stay-or-pay/us/arizona.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1111301/crum-v-maricopa-county/#:~:text=We%20hold%20that%20treble%20damages,the%20circumstances%20of%20this%20case.>
+
+[Directory index](index.md)

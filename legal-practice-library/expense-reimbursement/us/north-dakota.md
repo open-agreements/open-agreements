@@ -73,3 +73,5 @@ The federal rule does not depend on state law. North Dakota's statute excludes t
 [^fed-531-35-kickback]: **29 C.F.R. § 531.35** — "The wage requirements of the Act will not be met where the employee ‘kicks-back’ directly or indirectly to the employer or to another person for the employer's benefit the whole or part of the wage delivered to the employee." *29 C.F.R. § 531.35* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-531/subpart-C/subject-group-ECFRd42c2e4b995d7cd/section-531.35>
 
 [^nd-federal-equipment-exclusion]: **N.D. Cent. Code ch. 34-02** — "The obligation to indemnify does not include expenses incurred to purchase or rent tools of a trade or any other equipment that is also used by the employee outside the scope of employment." *N.D. Cent. Code § 34-02-01* <https://ndlegis.gov/cencode/t34c02.pdf>
+
+[Directory index](index.md)

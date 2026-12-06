@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `or-sop-ditommaso-debt-vs-damages`, `or-sop-ditommaso-debt-vs-damages-enforcement`, `or-sop-ditommaso-debt-vs-damages-safest`, `or-sop-ditommaso-debt-vs-damages-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Oregon](../stay-or-pay/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1138413/ditommaso-realty-inc-v-moak-motorcycles-inc/#:~:text=The%20Wright%20court%20erred%20because,because%20a%20breach%20has%20occurred.>
+
+[Directory index](index.md)

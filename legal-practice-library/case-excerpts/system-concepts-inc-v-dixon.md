@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `system-concepts-reasonable`
 - cited_by: [Employee Invention Assignment in Utah](../invention-assignment/us/utah.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1177500/system-concepts-inc-v-dixon/#:~:text=The%20reasonableness%20of%20the%20restraints,case%20and%20the%20subject%20covenant.>
+
+[Directory index](index.md)

@@ -4,7 +4,7 @@ title: Virginia Consumer Privacy Law (VCDPA)
 description: >-
   The Virginia Consumer Data Protection Act gives Virginia consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — the model for many state privacy laws,
+  controllers above defined thresholds. The model for many state privacy laws,
   it is enforced exclusively by the Attorney General with a permanent 30-day
   cure period and provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/virginia'
@@ -16,7 +16,7 @@ tags:
 
 # Virginia Consumer Privacy Law (VCDPA)[^about]
 
-The Virginia Consumer Data Protection Act gives Virginia consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — the model for many state privacy laws, it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action.
+The Virginia Consumer Data Protection Act gives Virginia consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. The model for many state privacy laws, it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action.
 
 ## Does the Virginia Consumer Data Protection Act apply to your business? {#does-vcdpa-apply}
 
@@ -65,3 +65,5 @@ Unlike Colorado and Connecticut, Virginia's 30-day cure period has not sunset �
 [^stat-584-enforce]: **Va. Code § 59.1-584** — "The Attorney General shall have exclusive authority to enforce the provisions of this chapter." *Va. Code § 59.1-584(A).* <https://law.lis.virginia.gov/vacode/59.1-584/>
 
 [^stat-584-cure]: **Va. Code § 59.1-584** — "30 days' written notice identifying the specific provisions of this chapter the Attorney General alleges have been or are being violated." *Va. Code § 59.1-584(B).* <https://law.lis.virginia.gov/vacode/59.1-584/>
+
+[Directory index](index.md)

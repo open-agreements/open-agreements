@@ -108,3 +108,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `billard-ministerial-holding`, `billard-ministerial-holding-conduct`, `va-re-billard-holding`
 - cited_by: [School Policy Compliance in New York: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-york-religious-employers.md), [School Policy Compliance in Virginia: Discrimination Law and Religious Employers](../school-policy-compliance/us/virginia-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9500863/lonnie-billard-v-charlotte-catholic-high-school/#:~:text=We%20conclude%20that%20because%20Billard,ministerial%20exception%20to%20Title%20VII.>
+
+[Directory index](index.md)

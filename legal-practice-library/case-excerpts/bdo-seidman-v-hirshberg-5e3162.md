@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `bdo-client-goodwill`
 - cited_by: [Employee Non-Solicitation Agreements in New York](../non-solicitation/us/new-york.md)
 - link_to_source: <https://www.law.cornell.edu/nyctap/I99_0082.htm?pagewanted=all#:~:text=The%20restraint%20on%20serving%20BDO,clients%20of%20BDO's%20Buffalo%20office.>
+
+[Directory index](index.md)

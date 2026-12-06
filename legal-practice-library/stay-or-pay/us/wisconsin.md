@@ -182,3 +182,5 @@ In a wage claim proceeding the court may allow the prevailing party a reasonable
 [^wi-sop-atcp-disclosure-safest]: **Wis. Admin. Code § ATCP 116.02 (disclosure in work advertisements)** — "A work advertisement shall clearly disclose all of the following: ATCP 116.02(1)(1) The nature and amount of every purchase or investment that a recruit must make in order to obtain a work offer." *Wis. Admin. Code § ATCP 116.02(1)* <https://docs.legis.wisconsin.gov/code/admin_code/atcp/090/116/02>
 
 [^wi-sop-atcp-documented-safest]: **Wis. Admin. Code § ATCP 116.03 (purchase or investment documented)** — "If a recruit is required to make a purchase or investment in order to obtain a work offer, the recruiter shall document that purchase or investment in writing, and shall provide a copy of that written document to the recruit before the recruit agrees to make the purchase or investment." *Wis. Admin. Code § ATCP 116.03* <https://docs.legis.wisconsin.gov/code/admin_code/atcp/090/116/03>
+
+[Directory index](index.md)

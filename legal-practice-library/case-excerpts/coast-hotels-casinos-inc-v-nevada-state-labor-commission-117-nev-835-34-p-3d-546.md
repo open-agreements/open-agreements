@@ -54,3 +54,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nv-sop-coast-future-final`
 - cited_by: [Stay-or-Pay and Employee Repayment in Nevada](../stay-or-pay/us/nevada.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2631872/coast-hotels-casinos-inc-v-nevada-state-labor-commission/#:~:text=The%20language%20in%20the%20pre%2Demployment,not%20occur%20in%20the%20future.>
+
+[Directory index](index.md)

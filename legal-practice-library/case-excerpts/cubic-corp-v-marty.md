@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cubic-either`
 - cited_by: [Employee Invention Assignment in California](../invention-assignment/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2139488/cubic-corp-v-marty/#:~:text=we%20construe%20the%20statutory%20language,invention%20under%20an%20assignment%20agreement.>
+
+[Directory index](index.md)

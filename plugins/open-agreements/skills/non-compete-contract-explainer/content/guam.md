@@ -24,7 +24,7 @@ stale: true
 
 # Non-Competes in Guam[^about]
 
-Guam voids employee non-compete agreements by statute — 18 GCA § 88105 derives from former California Civil Code § 1673 and is virtually identical to California's Business and Professions Code § 16600 — and the Supreme Court of Guam reads it as a per-se ban, leaving only narrow sale-of-business and partnership-dissolution exceptions.
+Guam voids employee non-compete agreements by statute. The statute, 18 GCA § 88105, derives from former California Civil Code § 1673 and is virtually identical to California's Business and Professions Code § 16600, and the Supreme Court of Guam reads it as a per-se ban, leaving only narrow sale-of-business and partnership-dissolution exceptions.
 
 
 ## At a glance

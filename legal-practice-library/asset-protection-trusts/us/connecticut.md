@@ -307,3 +307,5 @@ That treatment could change if the survivor gave something for the bequest, such
 [^netter-spendthrift-trust-definition]: **Netter v. Netter** — "A trust which creates a fund for the benefit of another, secures it against the beneficiary’s own improvidence, and places it beyond the reach of his creditors is a spendthrift trust." *Netter v. Netter, 235 Conn. App. 774 (2025).* <https://www.courtlistener.com/opinion/10706801/netter-v-netter/#:~:text=A%20trust%20which%20creates%20a,creditors%20is%20a%20spendthrift%20trust.>
 
 [^ct-52-321-mandatory-income-reachable]: **Conn. Gen. Stat. § 52-321(a)** — "If property has been given to trustees to pay over the income to any person, without provision for accumulation or express authorization to the trustees to withhold the income, and the income has not been expressly given for the support of the beneficiary or his family, the income shall be liable in equity to the claims of all creditors of the beneficiary." *Conn. Gen. Stat. § 52-321(a).* <https://www.cga.ct.gov/current/pub/chap_904.htm>
+
+[Directory index](index.md)

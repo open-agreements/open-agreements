@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nh-sop-sb-burden-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in New Hampshire](../stay-or-pay/us/new-hampshire.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8090865/shallow-brook-associates-v-dube/#:~:text=As%20the%20party%20alleging%20that,has%20the%20burden%20of%20proof.>
+
+[Directory index](index.md)

@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `wommack-shop-right`
 - cited_by: [Employee Invention Assignment in Texas](../invention-assignment/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/423930/wommack-v-durham-pecan-co/#:~:text=The%20classic%20shop%20rights%20doctrine,an%20implied%20nonexclusive%2C%20royalty%2Dfree%20license.>
+
+[Directory index](index.md)

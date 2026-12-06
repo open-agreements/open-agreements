@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ma-awuah-buy-their-jobs`
 - cited_by: [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6580331/awuah-v-coverall-north-america-inc/#:~:text=Our%20view%20is%20that%20fees,think%20they%20violate%20public%20policy.>
+
+[Directory index](index.md)

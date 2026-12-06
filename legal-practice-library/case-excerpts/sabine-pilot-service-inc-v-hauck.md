@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-sabine-pilot-exception`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1525559/sabine-pilot-service-inc-v-hauck/#:~:text=We%20now%20hold%20that%20public,refusal%20to%20perform%20an%20illegal%20act.>
+
+[Directory index](index.md)

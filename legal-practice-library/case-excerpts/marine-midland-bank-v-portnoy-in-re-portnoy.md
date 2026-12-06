@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `portnoy-new-jersey-residence-waived`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1883787/marine-midland-bank-v-portnoy-in-re-portnoy/#:~:text=However%2C%20Portnoy%20has%20argued%20New,has%20therefore%20waived%20the%20argument.>
+
+[Directory index](index.md)

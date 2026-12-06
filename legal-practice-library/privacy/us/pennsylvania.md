@@ -88,3 +88,5 @@ Enforcement of Pennsylvania's one statewide data-security duty is therefore a pu
 [^case-cook-gamestop]: **Cook v. GameStop, Inc., No. 23-2574 (3d Cir. Aug. 7, 2025) (precedential)** — "Because Cook does not plausibly allege that she was secluded, in solitude, or that her website activity involved her private affairs, she does not allege a kind of harm sufficient for standing." *Cook v. GameStop, Inc., No. 23-2574 (3d Cir. Aug. 7, 2025).* <https://www2.ca3.uscourts.gov/opinarch/232574p.pdf>
 
 [^case-bps-direct]: **In re BPS Direct, LLC & Cabela's, LLC Wiretapping Litigation, No. 23-3235 (3d Cir. May 11, 2026) (precedential)** — "Thus, Cornell and Montecalvo have standing based on their allegations that BPS embedded Session Replay Code in its websites, allowing the Providers to surreptitiously record their billing and payment information absent consent." *In re BPS Direct, LLC, No. 23-3235 (3d Cir. May 11, 2026).* <https://www2.ca3.uscourts.gov/opinarch/233235p.pdf>
+
+[Directory index](index.md)

@@ -31,7 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `other-workers`, `restrictive-covenants-each-independently-includable`
 - source_cards: `dicen-disfavored`, `dicen-disfavored-covenants`, `q11-dicen-common-law`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Indiana](../checklists/non-compete/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
+- cited_by: [Indiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/852724/dicen-v-new-sesco-inc/#:~:text=Covenants%20not%20to%20compete%20are,not%20favored%20in%20the%20law.>
 
 ### dicen-v-new-sesco-inc-we-hold-that-such-promises-not-6999d4e8 {#dicen-v-new-sesco-inc-we-hold-that-such-promises-not-6999d4e8}
@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `dicen-sale-liberal`
 - cited_by: [Non-Competes in Indiana](../non-compete/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/852724/dicen-v-new-sesco-inc/#:~:text=We%20hold%20that%20such%20promises,contracts%20between%20employer%20and%20employee.>
+
+[Directory index](index.md)

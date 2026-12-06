@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `bestfoods-directors-change-hats`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/118219/united-states-v-bestfoods/#:~:text=This%20recognition%20that%20the%20corporate,separately%2C%20despite%20their%20common%20ownership.%E2%80%9D>
+
+[Directory index](index.md)

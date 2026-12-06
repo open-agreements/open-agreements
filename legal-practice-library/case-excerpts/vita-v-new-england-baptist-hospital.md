@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vita-browsing-lenity`
 - cited_by: [Massachusetts Consumer Privacy Law](../privacy/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10281471/kathleen-vita-v-new-england-baptist-hospital-and-a-consolidated-case/#:~:text=We%20conclude%20that%20the%20statutory,of%20the%20statute%20(citation%20omitted).>
+
+[Directory index](index.md)

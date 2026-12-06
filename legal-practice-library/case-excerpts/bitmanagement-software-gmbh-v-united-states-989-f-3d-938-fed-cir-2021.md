@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `bitmanagement-implied-license`
 - cited_by: [IP and Software Ownership in Acquisition Due Diligence](../legal-due-diligence/us/ip-and-software-ownership.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4858986/bitmanagement-software-gmbh-v-united-states/#:~:text=While%20we%20reject%20the%20government%E2%80%99s,on%20the%20record%20before%20it.>
+
+[Directory index](index.md)

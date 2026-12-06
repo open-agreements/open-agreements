@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `anadarko-subsidiary-directors-serve-parent`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1525170/anadarko-petroleum-corp-v-panhandle-eastern-corp/#:~:text=However%2C%20in%20a%20parent%20and,the%20parent%20and%20its%20shareholders.>
+
+[Directory index](index.md)

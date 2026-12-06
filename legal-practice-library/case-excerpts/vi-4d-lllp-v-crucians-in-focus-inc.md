@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vi4d-utsa-confidentiality-injunction`
 - cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8676330/vi-4d-lllp-v-crucians-in-focus-inc/#:~:text=The%20Virgin%20Islands%20Uniform%20Trade%20Secrets%20Act%20is,breach%20of%20a%20fiduciary%20duty.>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ny-vega-postmates`
 - cited_by: [Wage and Hour Law in New York](../wage-and-hour/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4739289/the-matter-of-the-claim-of-luis-a-vega-v-postmates-inc/#:~:text=But%20the%20touchstone%20of%20the,Ophthalmology%2C%2060%20NY2d%20at%20736).>
+
+[Directory index](index.md)

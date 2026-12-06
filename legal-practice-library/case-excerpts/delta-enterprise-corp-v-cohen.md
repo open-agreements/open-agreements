@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `delta-contractual-tolling`
 - cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.nycourts.gov/reporter/3dseries/2012/2012_01558.htm>
+
+[Directory index](index.md)

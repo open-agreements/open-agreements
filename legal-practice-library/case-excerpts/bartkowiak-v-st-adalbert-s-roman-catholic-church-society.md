@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `bartkowiak-sponsor-security-guards`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5926690/bartkowiak-v-st-adalberts-roman-catholic-church-society/#:~:text=There%20were%20security%20guards%20present%20presumably,to%20attend%20this%20lawn%20fete.>
+
+[Directory index](index.md)

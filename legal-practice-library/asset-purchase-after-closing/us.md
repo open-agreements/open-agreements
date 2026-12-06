@@ -205,3 +205,5 @@ Even a clause declaring remedies cumulative can be subject to separate pre-closi
 [^d2-ratschko-empty-shell]: **Imke Ratschko: The Basics of an Asset Purchase Agreement, parties** — "In that case, once the seller sells and transfers all of its assets, there is really nothing left. The entity remains an empty shell." *Imke Ratschko, The Basics of an Asset Purchase Agreement, Ratschko PLLC (July 25, 2022; updated July 28, 2022).* <https://www.newyorksmallbusinesslaw.com/the-basics-of-an-asset-purchase-agreement/>
 
 [^remedy-scope-remedy-allocation]: **Luna–Micron asset purchase agreement (2018)** — "Subject to Section 9.2 until Closing and subject to Section 11.8 after Closing, the rights and remedies of the parties to this Agreement are cumulative and not alternative." *§13.6* <https://www.sec.gov/Archives/edgar/data/1239819/000123981918000071/ex21-assetpurchaseagreement.htm#:~:text=Subject%20to%20Section%209.2%20until,are%20cumulative%20and%20not%20alternative.>
+
+[Directory index](index.md)

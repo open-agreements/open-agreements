@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Florida
+title: Florida Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Florida employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under Fla. Stat. § 542.335 and the 2025 CHOICE Act.
 resource: 'https://openagreements.org/checklists/non-compete/us/florida'
 timestamp: '2026-11-28'
@@ -12,9 +12,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Florida[^about]
+# Florida Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Florida employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under Fla. Stat. § 542.335 and the 2025 CHOICE Act.
+A clause-by-clause reviewer checklist for Florida employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under Fla. Stat. § 542.335 and the 2025 CHOICE Act.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -166,7 +166,7 @@ These three items apply only when the worker is a covered employee — a salary 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Florida (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Florida*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/florida.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Florida (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Florida Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/florida.
 
 [^fl-542-331-transition]: **Fla. Stat. § 542.331** — "Section 542.33 is hereby repealed with respect to restrictive covenants entered into or having an effective date on or after July 1, 1996. Section 542.33 shall continue to govern enforcement of restrictive covenants entered into before July 1, 1996." *Fla. Stat. § 542.331 (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/Chapter542/All>
 

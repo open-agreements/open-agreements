@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `minnesota-statutory-gates`, `pre-2023-agreements`
 - source_cards: `kallok-framework-gate`, `kallok-legitimate-interest-defs`, `kallok-medtronic-legitimate-interest`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Minnesota](../checklists/non-compete/us/minnesota.md), [Employment Non-Competes in Minnesota](../non-compete/us/minnesota.md)
+- cited_by: [Minnesota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/minnesota.md), [Employment Non-Competes in Minnesota](../non-compete/us/minnesota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1251773/kallok-v-medtronic-inc/#:~:text=noncompete%20agreements%20are%20enforceable%20if,necessary%20to%20protect%20this%20interest.>
+
+[Directory index](index.md)

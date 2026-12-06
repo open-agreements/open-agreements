@@ -155,3 +155,5 @@ Perhaps more than companies assume. Shopify-type headcount memos and Box-type ro
 [^box-blog-how-ai-transformation-really-happens]: **Box Blog, How AI transformation really happens** — "Agents are only as good as the curated, reliable content they draw from — making knowledge hubs and content governance non-negotiable prerequisites for any meaningful AI transformation." *Box Blog, How AI transformation really happens.* <https://blog.box.com/coo-ai-transformation-lessons>
 
 [^box-blog-imagining-the-emerging-role-of-the-ai-m]: **Box Blog, Imagining the emerging role of the AI manager** — "Once an agent has moved through rollout and scaled adoption into the wild, the AI manager bears day-to-day responsibility for ensuring the agent is performing as expected, gathering feedback on how it’s being used, how it’s performing, and how the team can update and improve its functionality." *Box Blog, Imagining the emerging role of the AI manager.* <https://blog.box.com/ai-first-part-6>
+
+[Directory index](index.md)

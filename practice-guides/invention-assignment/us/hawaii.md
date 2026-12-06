@@ -2,13 +2,13 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Hawaii
 description: >-
-  Hawaii has no employee-invention-assignment statute — the one California-style
-  carve-out bill (HB 2911, 2008) died without passage — so an assignment clause
-  is bounded by ordinary contract law and the federal inventor-first baseline,
-  and absent a written assignment the inventor owns unless hired to invent. A
-  post-employment holdover clause is unsettled, but unlike most no-statute
-  states Hawaii supplies a statutory restraint-of-trade framework in HRS §
-  480-4, plus a one-way prevailing-employee fee shift.
+  Hawaii has no employee-invention-assignment statute (the one California-style
+  carve-out bill, HB 2911 of 2008, died without passage), so an assignment
+  clause is bounded by ordinary contract law and the federal inventor-first
+  baseline, and absent a written assignment the inventor owns unless hired to
+  invent. A post-employment holdover clause is unsettled, but unlike most
+  no-statute states Hawaii supplies a statutory restraint-of-trade framework in
+  HRS § 480-4, plus a one-way prevailing-employee fee shift.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/hawaii'
 timestamp: '2026-07-03'
 tags:
@@ -18,7 +18,7 @@ tags:
 
 # Employee Invention Assignment in Hawaii[^about]
 
-Hawaii has no employee-invention-assignment statute — the one California-style carve-out bill (HB 2911, 2008) died without passage — so an assignment clause is bounded by ordinary contract law and the federal inventor-first baseline, and absent a written assignment the inventor owns unless hired to invent. A post-employment holdover clause is unsettled, but unlike most no-statute states Hawaii supplies a statutory restraint-of-trade framework in HRS § 480-4, plus a one-way prevailing-employee fee shift.
+Hawaii has no employee-invention-assignment statute (the one California-style carve-out bill, HB 2911 of 2008, died without passage), so an assignment clause is bounded by ordinary contract law and the federal inventor-first baseline, and absent a written assignment the inventor owns unless hired to invent. A post-employment holdover clause is unsettled, but unlike most no-statute states Hawaii supplies a statutory restraint-of-trade framework in HRS § 480-4, plus a one-way prevailing-employee fee shift.
 
 ## Can a Hawaii employer require assignment of every invention? {#statutory-carve-out}
 

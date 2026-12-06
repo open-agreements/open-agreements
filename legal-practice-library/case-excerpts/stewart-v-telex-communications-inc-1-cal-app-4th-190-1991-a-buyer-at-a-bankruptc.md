@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `stewart-telex-bankruptcy-sale-no-successor-liability`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2275409/stewart-v-telex-communications-inc/#:~:text=Because%20defendant%20was%20not%20a,the%20assets%20from%20the%20trustee.>
+
+[Directory index](index.md)

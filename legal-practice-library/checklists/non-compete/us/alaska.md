@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Alaska
+title: Alaska Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Alaska employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under the Data Management reasonable-necessity test and
-  Alaska's good-faith reasonable-alteration rule.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under the Data Management reasonable-necessity test and Alaska's good-faith
+  reasonable-alteration rule.
 resource: 'https://openagreements.org/checklists/non-compete/us/alaska'
 timestamp: '2026-06-12'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Alaska[^about]
+# Alaska Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Alaska employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Data Management reasonable-necessity test and Alaska's good-faith reasonable-alteration rule.
+A clause-by-clause reviewer checklist for Alaska employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Data Management reasonable-necessity test and Alaska's good-faith reasonable-alteration rule.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -153,7 +153,7 @@ The three items below exist only on this Alaska page: they implement the reasona
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Alaska (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Alaska*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/alaska.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Alaska (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Alaska Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/alaska.
 
 [^ak-decristofaro-strict-cover]: **DeCristofaro v. Security Nat. Bank** — "They are, therefore, strictly construed." *DeCristofaro v. Sec. Nat'l Bank, 664 P.2d 167, 168-69 (Alaska 1983).* <https://www.courtlistener.com/opinion/1234367/decristofaro-v-security-national-bank/#:~:text=They%20are%2C%20therefore%2C%20strictly%20construed.>
 
@@ -222,3 +222,5 @@ The three items below exist only on this Alaska page: they implement the reasona
 [^ak-wenzell-proof-gate]: **Dominic Wenzell, DMD PC v. Ingrim** — "In such a case, competition will not be presumed and must be proven." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 109 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=In%20such%20a%20case%2C%20competition,presumed%20and%20must%20be%20proven.>
 
 [^ak-wenzell-lowcost-gate]: **Dominic Wenzell, DMD PC v. Ingrim** — "It appears from the record that Ingrim is employed by an organization providing an important, low-cost service to a population in need of such care." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 111 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=It%20appears%20from%20the%20record,in%20need%20of%20such%20care.>
+
+[Directory index](index.md)

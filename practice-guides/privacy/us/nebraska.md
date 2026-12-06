@@ -4,10 +4,10 @@ title: Nebraska Consumer Privacy Law (Data Privacy Act)
 description: >-
   The Nebraska Data Privacy Act gives Nebraska consumers rights over their
   personal data and imposes notice, contracting, and consent duties on most
-  for-profit businesses — unusually, it uses no consumer-volume or revenue
-  threshold and instead exempts only federal small businesses, and it is
-  enforced exclusively by the Attorney General with a 30-day cure period and no
-  private right of action.
+  for-profit businesses. Unusually, it uses no consumer-volume or revenue
+  threshold and instead bases its size exemption on federal small-business
+  status. It is enforced exclusively by the Attorney General with a 30-day cure
+  period and no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/nebraska'
 timestamp: '2026-06-06'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Nebraska Consumer Privacy Law (Data Privacy Act)[^about]
 
-The Nebraska Data Privacy Act gives Nebraska consumers rights over their personal data and imposes notice, contracting, and consent duties on most for-profit businesses — unusually, it uses no consumer-volume or revenue threshold and instead exempts only federal small businesses, and it is enforced exclusively by the Attorney General with a 30-day cure period and no private right of action.
+The Nebraska Data Privacy Act gives Nebraska consumers rights over their personal data and imposes notice, contracting, and consent duties on most for-profit businesses. Unusually, it uses no consumer-volume or revenue threshold and instead bases its size exemption on federal small-business status. It is enforced exclusively by the Attorney General with a 30-day cure period and no private right of action.
 
 ## Does the Nebraska Data Privacy Act apply to your business? {#does-ndpa-apply}
 

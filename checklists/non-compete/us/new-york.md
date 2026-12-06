@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — New York
+title: New York Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for New York employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the common-law BDO Seidman reasonableness test and New
   York case law.
 resource: 'https://openagreements.org/checklists/non-compete/us/new-york'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — New York[^about]
+# New York Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for New York employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the common-law BDO Seidman reasonableness test and New York case law.
+A clause-by-clause reviewer checklist for New York employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the common-law BDO Seidman reasonableness test and New York case law.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -159,7 +159,7 @@ The six items below exist only on this New York page: they implement the common-
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New York (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — New York*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/new-york.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New York (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *New York Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/new-york.
 
 [^otg-time-area-cover]: **OTG Management, LLC v. Konstantinidis** — "In order to be enforceable, an anticompetitive covenant ancillary to an employment agreement must be reasonable in time and area, necessary to protect the employer’s legitimate interests, not harmful to the public, and not unreasonably burdensome to the employee." *OTG Mgt., LLC v. Konstantinidis, 40 Misc. 3d 617 (Sup. Ct. N.Y. County 2013).* <https://www.courtlistener.com/opinion/6314442/otg-management-llc-v-konstantinidis/#:~:text=In%20order%20to%20be%20enforceable%2C,unreasonably%20burdensome%20to%20the%20employee.>
 

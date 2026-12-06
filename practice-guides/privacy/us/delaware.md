@@ -4,7 +4,7 @@ title: Delaware Consumer Privacy Law (DPDPA)
 description: >-
   The Delaware Personal Data Privacy Act gives Delaware residents rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above unusually low thresholds — it reaches early-stage startups
+  controllers above unusually low thresholds. It reaches early-stage startups
   and most nonprofits, is enforced exclusively by the Delaware Department of
   Justice, and provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/delaware'
@@ -16,7 +16,7 @@ tags:
 
 # Delaware Consumer Privacy Law (DPDPA)[^about]
 
-The Delaware Personal Data Privacy Act gives Delaware residents rights over their personal data and imposes notice, contracting, and consent duties on controllers above unusually low thresholds — it reaches early-stage startups and most nonprofits, is enforced exclusively by the Delaware Department of Justice, and provides no private right of action.
+The Delaware Personal Data Privacy Act gives Delaware residents rights over their personal data and imposes notice, contracting, and consent duties on controllers above unusually low thresholds. It reaches early-stage startups and most nonprofits, is enforced exclusively by the Delaware Department of Justice, and provides no private right of action.
 
 ## Does the Delaware Personal Data Privacy Act apply to your business? {#does-dpdpa-apply}
 

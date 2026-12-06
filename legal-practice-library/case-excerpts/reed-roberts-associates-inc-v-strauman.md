@@ -41,7 +41,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `new-york-doctrine-gates`, `protectable-interests`
 - source_cards: `reed-roberts-gate`, `reed-roberts-general-knowledge`, `reed-roberts-routine-knowledge`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New York](../checklists/non-compete/us/new-york.md), [Non-Competes in New York](../non-compete/us/new-york.md)
+- cited_by: [New York Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-york.md), [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5682269/reed-roberts-associates-inc-v-strauman/#:~:text=Where%20the%20knowledge%20does%20not,by%20availing%20himself%20of%20opportunity.>
 
 ### reed-roberts-associates-inc-v-strauman-yet-the-formulation-of-reasonableness-3ab64547 {#reed-roberts-associates-inc-v-strauman-yet-the-formulation-of-reasonableness-3ab64547}
@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `reed-roberts-employee-stricter`
 - cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5682269/reed-roberts-associates-inc-v-strauman/#:~:text=Yet%20the%20formulation%20of%20reasonableness,of%20reasonableness%20will%20be%20appliedTj>
+
+[Directory index](index.md)

@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Montana
+title: Montana Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Montana employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under Mont. Code Ann. § 28-2-703, where absolute restraints
   are void and only reasonable partial restraints survive.
 resource: 'https://openagreements.org/checklists/non-compete/us/montana'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Montana[^about]
+# Montana Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Montana employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under Mont. Code Ann. § 28-2-703, where absolute restraints are void and only reasonable partial restraints survive.
+A clause-by-clause reviewer checklist for Montana employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under Mont. Code Ann. § 28-2-703, where absolute restraints are void and only reasonable partial restraints survive.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Montana page: they implement the restrai
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Montana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Montana*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/montana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Montana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Montana Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/montana.
 
 [^mt-hb620-cover]: **House Bill 620 (Ch. 698, L. 2025)** — "Applicability. [This act] applies to contracts made or renewed on or after January 1, 2026." *2025 Mont. Laws ch. 698 (HB 620), §§ 2-3.* <https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0698.pdf>
 
@@ -242,3 +242,5 @@ The five items below exist only on this Montana page: they implement the restrai
 [^mt-mungas-nosale-gate]: **Mungas v. Great Falls Clinic, LLP** — "Section 28-2-704(1), MCA, the sale of goodwill exception to the prohibition on contracts in restraint of trade, does not apply to the partnership agreements at issue in this case." *Mungas v. Great Falls Clinic, LLP, 2009 MT 426, 354 Mont. 50, 221 P.3d 1230.* <https://www.courtlistener.com/opinion/888694/mungas-v-great-falls-clinic-llp/#:~:text=Section%2028%2D2%2D704(1)%2C%20MCA%2C%20the%20sale,at%20issue%20in%20this%20case.>
 
 [^mt-705-gate]: **Mont. Code Ann. § 28-2-705** — "28-2-705. Exception -- dissolution of partnership. Partners may, upon dissolution of the partnership, agree that one or more of them may not carry on a similar business within the areas provided in 28-2-704(2)." *Mont. Code Ann. § 28-2-705.* <https://mca.legmt.gov/bills/mca/title_0280/chapter_0020/part_0070/section_0050/0280-0020-0070-0050.html>
+
+[Directory index](index.md)

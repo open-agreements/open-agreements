@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-grinzi`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2257724/grinzi-v-san-diego-hospice-corp/#:~:text=For%20these%20reasons%2C%20we%20conclude%20neither,away%20from%20the%20employer%E2%80%99s%20premises.>
+
+[Directory index](index.md)

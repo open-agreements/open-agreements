@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q4-cothron-invitation`
 - cited_by: [Illinois Consumer Privacy Law (BIPA)](../privacy/us/illinois.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9413971/cothron-v-white-castle-system-inc/#:~:text=We%20respectfully%20suggest%20that%20the,of%20damages%20under%20the%20Act.>
+
+[Directory index](index.md)

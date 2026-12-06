@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q8-maples-silent`
 - cited_by: [Drafting a U.S. Employment Offer Letter: Overtime Classification and Companion Documents](../employment-offer-letter/us/classification-and-companion-documents.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7309087/maples-v-solarwinds-inc/#:~:text=However%2C%20the%20Advisor%20Agreement%20is,from%20the%20Stock%20Option%20Agreement.>
+
+[Directory index](index.md)

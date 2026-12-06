@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `delaney-v-dickey-arbitration-disclosure-holding`
 - cited_by: [How attorney-fee dispute programs work when changing counsel](../outside-counsel/fee-dispute-on-transition.md)
 - link_to_source: <https://www.njcourts.gov/system/files/court-opinions/2020/a_30_19.pdf>
+
+[Directory index](index.md)

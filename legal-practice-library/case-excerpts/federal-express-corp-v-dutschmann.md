@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-dutschmann-facts`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1512970/federal-express-corp-v-dutschmann/#:~:text=Federal%20Express%E2%80%99s%20employee%20handbook%20stated,modify%20her%20at%2Dwill%20employment%20status.>
+
+[Directory index](index.md)

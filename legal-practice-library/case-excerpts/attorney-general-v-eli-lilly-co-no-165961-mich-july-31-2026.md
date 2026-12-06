@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mcpa-lilly-specific-conduct-test`
 - cited_by: [Michigan Consumer Privacy Law](../privacy/us/michigan.md)
 - link_to_source: <https://www.courts.michigan.gov/4a24e4/siteassets/case-documents/uploads/opinions/final/sct/165961_165_01.pdf>
+
+[Directory index](index.md)

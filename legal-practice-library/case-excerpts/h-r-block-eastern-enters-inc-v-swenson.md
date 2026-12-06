@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `extended-for-breach`, `tolling-during-breach`
 - source_cards: `q6-hrblock-void`, `wi-hrblock-void`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1912635/hr-block-eastern-enterprises-inc-v-swenson/#:~:text=Because%20this%20restraint%20in%20each,if%20each%20is%20otherwise%20reasonable.>
 
 ### h-r-block-eastern-enters-inc-v-swenson-the-effect-of-the-extension-provision-c205384b {#h-r-block-eastern-enters-inc-v-swenson-the-effect-of-the-extension-provision-c205384b}
@@ -41,5 +41,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `extended-for-breach`, `tolling-during-breach`
 - source_cards: `q6-hrblock-extension`, `wi-hrblock-definite-def`, `wi-hrblock-extension`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1912635/hr-block-eastern-enterprises-inc-v-swenson/#:~:text=The%20effect%20of%20the%20extension,outcomes%20the%20employee%20cannot%20predict.>
+
+[Directory index](index.md)

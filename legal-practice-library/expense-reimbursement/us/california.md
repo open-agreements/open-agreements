@@ -76,3 +76,5 @@ The federal rule is a floor, not a general duty to reimburse. It is breached onl
 [^fed-531-35-free-and-clear]: **29 C.F.R. § 531.35** — "Whether in cash or in facilities, ‘wages’ cannot be considered to have been paid by the employer and received by the employee unless they are paid finally and unconditionally or ‘free and clear.’" *29 C.F.R. § 531.35* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-531/subpart-C/subject-group-ECFRd42c2e4b995d7cd/section-531.35>
 
 [^fed-531-35-kickback]: **29 C.F.R. § 531.35** — "The wage requirements of the Act will not be met where the employee ‘kicks-back’ directly or indirectly to the employer or to another person for the employer's benefit the whole or part of the wage delivered to the employee." *29 C.F.R. § 531.35* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-531/subpart-C/subject-group-ECFRd42c2e4b995d7cd/section-531.35>
+
+[Directory index](index.md)

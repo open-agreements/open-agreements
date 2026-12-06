@@ -181,3 +181,5 @@ Making the repayment owed on any early departure, rather than only on joining a 
 [^ma-454-cmr-27-05-structure]: **454 CMR 27.05** — "(1) Deductions from Basic Minimum Wage. No deduction, other than those required or expressly allowed by law, and those allowed for lodging and meals listed in 454 CMR 27.05(2) and (3), shall be made from the basic minimum wage." *454 CMR 27.05(1)* <https://www.law.cornell.edu/regulations/massachusetts/454-CMR-27-05#:~:text=(1)%20Deductions%20from%20Basic%20Minimum,from%20the%20basic%20minimum%20wage.>
 
 [^ma-454-cmr-indirect-structure]: **454 CMR 27.05** — "(5) Indirect Deductions. An employer may not separately charge or bill an employee for fees or amounts not allowed as deductions." *454 CMR 27.05(5)* <https://www.law.cornell.edu/regulations/massachusetts/454-CMR-27-05#:~:text=(5)%20Indirect%20Deductions.%20An%20employer,amounts%20not%20allowed%20as%20deductions.>
+
+[Directory index](index.md)

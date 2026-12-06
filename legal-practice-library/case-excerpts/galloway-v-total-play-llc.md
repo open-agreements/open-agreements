@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `duration-limits`, `georgia-statutory-gates`
 - source_cards: `ga-galloway-profit-participation`, `galloway-profit-participation-seller`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Georgia](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
+- cited_by: [Georgia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10863427/william-brent-galloway-v-total-play-llc/#:~:text=Accordingly%2C%20we%20conclude%20that%20the,the%20trial%20court%20properly%20concluded.>
 
 ### galloway-v-total-play-llc-because-the-duration-of-the-non-compete-c2697e15 {#galloway-v-total-play-llc-because-the-duration-of-the-non-compete-c2697e15}
@@ -50,7 +50,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `duration-limits`, `georgia-statutory-gates`
 - source_cards: `ga-galloway-executive-employee-seller`, `galloway-executive-employee-seller`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Georgia](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
+- cited_by: [Georgia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/georgia.md), [Non-Competes in Georgia](../non-compete/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10863427/william-brent-galloway-v-total-play-llc/#:~:text=But%20the%20GRCA%20defines%20a,profit%20participation%20in%20Total%20Play.>
 
 ### galloway-v-total-play-llc-under-the-release-total-play-agreed-d0430bc4 {#galloway-v-total-play-llc-under-the-release-total-play-agreed-d0430bc4}
@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `galloway-release-payment`
 - cited_by: [Non-Competes in Georgia](../non-compete/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10863427/william-brent-galloway-v-total-play-llc/#:~:text=Under%20the%20Release%2C%20Total%20Play,claim%20to%20periodic%20%E2%80%9Cextraordinary%20payments.%E2%80%9D>
+
+[Directory index](index.md)

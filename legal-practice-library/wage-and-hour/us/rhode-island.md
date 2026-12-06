@@ -154,3 +154,5 @@ The Department of Labor and Training may investigate, hold hearings and order pa
 [^ri-dlt-enforcement-interest-penalty]: **R.I. Gen. Laws § 28-14-19** — "Interest at the rate of twelve percent (12%) per annum shall be awarded in the order from the date of the nonpayment to the date of payment. (d) The order shall also require payment of a further sum as a civil penalty in an amount up to two (2) times the total wages and/or benefits found to be due, exclusive of interest, which shall be shared equally between the department and the aggrieved party." *R.I. Gen. Laws § 28-14-19(c)–(d)* <https://webserver.rilegislature.gov/Statutes/TITLE28/28-14/28-14-19.htm>
 
 [^ri-dlt-no-agreement-defense]: **R.I. Gen. Laws § 28-14-19** — "(f) No agreement between the employee and employer to work for less than the applicable wage and/or benefit rate or to otherwise work under conditions in violation of applicable law is a defense to an action brought pursuant to this section." *R.I. Gen. Laws § 28-14-19(f)* <https://webserver.rilegislature.gov/Statutes/TITLE28/28-14/28-14-19.htm>
+
+[Directory index](index.md)

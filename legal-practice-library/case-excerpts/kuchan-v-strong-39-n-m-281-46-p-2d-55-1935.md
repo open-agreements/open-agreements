@@ -65,3 +65,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nm-sop-kuc-withhold-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in New Mexico](../stay-or-pay/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3592101/kuchan-v-strong/#:~:text=We%20think%20the%20trial%20court,and%20justified%20by%20the%20contract.>
+
+[Directory index](index.md)

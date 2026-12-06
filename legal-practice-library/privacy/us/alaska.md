@@ -135,3 +135,5 @@ Two further doors stay open. First, the UTPCPA separately allows any victim of a
 [^utpa-unlawful]: **AS 45.50.471** — "Unfair methods of competition and unfair or deceptive acts or practices in the conduct of trade or commerce are declared to be unlawful." *AS 45.50.471(a).* <https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.471&secEnd=45.50.471>
 
 [^utpa-injunction]: **AS 45.50.535** — "Subject to (b) of this section and in addition to any right to bring an action under AS 45.50.531 or other law, any person who was the victim of the unlawful act, whether or not the person suffered actual damages, may bring an action to obtain an injunction prohibiting a seller or lessor from continuing to engage in an act or practice declared unlawful under AS 45.50.471" *AS 45.50.535(a)-(b).* <https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45.50.531&secEnd=45.50.535>
+
+[Directory index](index.md)

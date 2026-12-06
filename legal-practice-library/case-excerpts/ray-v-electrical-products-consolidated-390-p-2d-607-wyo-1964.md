@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wy-sop-ray-reasonable-relationship-enf`, `wy-sop-ray-reasonable-relationship-enforcement`, `wy-sop-ray-reasonable-relationship-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Wyoming](../stay-or-pay/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1453703/ray-v-electrical-products-consolidated/#:~:text=We%20think%20there%20can%20be,the%20amount%20of%20actual%20damages.>
+
+[Directory index](index.md)

@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pum-assignment`, `pum-assignment-practice`
 - cited_by: [Employee Invention Assignment in Delaware](../invention-assignment/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2827946/personalized-user-model-llp-v-google-inc/#:~:text=Google%20asserted%20that%20Konig%20owed,therefore%20was%20a%20rightful%20co%2Downer.>
+
+[Directory index](index.md)

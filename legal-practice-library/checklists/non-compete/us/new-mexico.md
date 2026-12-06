@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — New Mexico
+title: New Mexico Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for New Mexico employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Lovelace reasonableness test, the Piano
   consideration rule, and the § 24A-4-2 health-care practitioner ban.
 resource: 'https://openagreements.org/checklists/non-compete/us/new-mexico'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — New Mexico[^about]
+# New Mexico Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for New Mexico employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Lovelace reasonableness test, the Piano consideration rule, and the § 24A-4-2 health-care practitioner ban.
+A clause-by-clause reviewer checklist for New Mexico employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Lovelace reasonableness test, the Piano consideration rule, and the § 24A-4-2 health-care practitioner ban.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this New Mexico page: the common-law reasonab
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Mexico (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — New Mexico*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/new-mexico.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Mexico (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *New Mexico Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/new-mexico.
 
 [^hc-owner-exemption-parties]: **NMSA 1978, § 24A-4-5** — "Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] does not apply to agreements between health care practitioners who are shareholders, owners, partners or directors of a health care practice." *NMSA 1978, § 24A-4-5(A).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
 
@@ -252,3 +252,5 @@ The four items below exist only on this New Mexico page: the common-law reasonab
 [^bowen-sale-deference-gate]: **Bowen v. Carlsbad Insurance & Real Estate, Inc.** — "Courts are more reluctant to disturb restrictive covenants in buy-sell agreements than those in employment contracts." *Bowen v. Carlsbad Ins. & Real Estate, Inc., 104 N.M. 514, 724 P.2d 223 (1986).* <https://www.courtlistener.com/opinion/1211410/bowen-v-carlsbad-insurance-real-estate-inc/#:~:text=Courts%20are%20more%20reluctant%20to,than%20those%20in%20employment%20contracts.>
 
 [^bowen-enforced-written-gate]: **Bowen v. Carlsbad Insurance & Real Estate, Inc.** — "The covenant should be enforced as written; it being entered into voluntarily and for consideration." *Bowen v. Carlsbad Ins. & Real Estate, Inc., 104 N.M. 514, 724 P.2d 223 (1986).* <https://www.courtlistener.com/opinion/1211410/bowen-v-carlsbad-insurance-real-estate-inc/#:~:text=The%20covenant%20should%20be%20enforced,into%20voluntarily%20and%20for%20consideration.>
+
+[Directory index](index.md)

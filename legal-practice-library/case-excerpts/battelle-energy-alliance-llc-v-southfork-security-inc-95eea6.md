@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `battelle-clause-scope`
 - cited_by: [Employee Invention Assignment in Idaho](../invention-assignment/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8729295/battelle-energy-alliance-llc-v-southfork-security-inc/#:~:text=He%20agreed%20that%20any%20such,right%2C%20title%2C%20and%20interest%20therein.%E2%80%9D>
+
+[Directory index](index.md)

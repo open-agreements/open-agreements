@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-knight-employee-conclusion`
 - cited_by: [Wage and Hour Law in Louisiana](../wage-and-hour/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5020064/knight-v-tucker/#:~:text=The%20only%20conclusion%20that%20can,so%20classified%20under%20Louisiana%20law.>
+
+[Directory index](index.md)

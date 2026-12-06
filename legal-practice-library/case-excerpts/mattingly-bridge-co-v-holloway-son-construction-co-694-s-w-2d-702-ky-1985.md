@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ky-sop-mattingly-reasonable-claw`, `ky-sop-mattingly-reasonable-enf`, `ky-sop-mattingly-reasonable-safe`, `ky-sop-mattingly-reasonable-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Kentucky](../stay-or-pay/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1574499/mattingly-bridge-co-v-holloway-son-construction-co/#:~:text=Damages%20for%20breach%20by%20either,difficulties%20of%20proof%20of%20loss.>
+
+[Directory index](index.md)

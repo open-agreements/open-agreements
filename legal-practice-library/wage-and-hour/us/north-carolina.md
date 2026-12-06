@@ -207,3 +207,5 @@ The private right of action lets one or more employees sue directly in state cou
 [^nc-stat-95-25-22-private]: **N.C. Gen. Stat. § 95-25.22** — "Action to recover such liability may be maintained in the General Court of Justice by any one or more employees." *N.C. Gen. Stat. § 95-25.22(b).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-25.22.html>
 
 [^nc-stat-95-25-22-fees]: **N.C. Gen. Stat. § 95-25.22** — "The court, in any action brought under this Article may, in addition to any judgment awarded plaintiff, order costs and fees of the action and reasonable attorneys' fees to be paid by the defendant." *N.C. Gen. Stat. § 95-25.22(d).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-25.22.html>
+
+[Directory index](index.md)

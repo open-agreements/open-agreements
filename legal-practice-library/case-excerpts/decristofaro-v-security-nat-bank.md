@@ -44,5 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `alaska-statutory-gates`, `employee-non-compete-enforceability`, `governing-law-venue-dispute-process`, `parties-and-cover-term-identification`, `reasonableness-test`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ak-decristofaro-strict-cov`, `ak-decristofaro-strict-cover`, `ak-decristofaro-strict-gate`, `ak-decristofaro-strict-law`, `decristofaro-disfavored-strictly-construed`, `decristofaro-strict-construction-practice`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
+- cited_by: [Alaska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1234367/decristofaro-v-security-national-bank/#:~:text=They%20are%2C%20therefore%2C%20strictly%20construed.>
+
+[Directory index](index.md)

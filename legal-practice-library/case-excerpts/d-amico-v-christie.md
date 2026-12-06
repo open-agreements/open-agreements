@@ -87,3 +87,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `damico-not-limited-to-taverns`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5689107/damico-v-christie/#:~:text=While%20not%20literally%20restricted%20to,Wray%2C%20114%20Misc%202d%20856).>
+
+[Directory index](index.md)

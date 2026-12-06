@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dyar-enforcement-test`
 - cited_by: [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4214807/dyar-sales-machinery-co-v-bleiler/#:~:text=Speaking%20generally%2C%20these%20cases%20hold,burden%20of%20proving%20such%20facts.>
+
+[Directory index](index.md)

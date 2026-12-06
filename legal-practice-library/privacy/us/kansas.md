@@ -134,3 +134,5 @@ Enforcement posture follows the statutes rather than a standalone privacy agency
 [^stat-636-daily]: **K.S.A. 50-636(d)** — "Any act or practice declared to be a violation of this act not identified to be in connection with a specific identifiable consumer transaction but which is continuing in nature shall be deemed a separate violation each day such act or practice exists." *K.S.A. 50-636(d).* <https://ksrevisor.gov/statutes/chapters/ch50/050_006_0036.html>
 
 [^stat-636-willful]: **K.S.A. 50-636(b)** — "Any supplier who willfully violates the terms of any court order issued pursuant to this act shall forfeit and pay a civil penalty of not more than $20,000 per violation, in addition to other penalties that may be imposed by the court, as the court shall deem necessary and proper." *K.S.A. 50-636(b).* <https://ksrevisor.gov/statutes/chapters/ch50/050_006_0036.html>
+
+[Directory index](index.md)

@@ -37,7 +37,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `tolling-during-breach`
 - source_cards: `sisters-duration-geography-interest`, `sisters-factors-defs`, `sisters-factors-tolling`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maine](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
+- cited_by: [Maine Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2444708/sisters-of-charity-health-system-inc-v-farrago/#:~:text=Although%20reasonableness%20is%20a%20question,the%20interest%20to%20be%20protected.>
 
 ### sisters-of-charity-health-system-inc-v-farrago-first-it-must-be-very-difficult-95d9ffbf {#sisters-of-charity-health-system-inc-v-farrago-first-it-must-be-very-difficult-95d9ffbf}
@@ -75,3 +75,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `me-sop-far-enforced-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Maine](../stay-or-pay/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2444708/sisters-of-charity-health-system-inc-v-farrago/#:~:text=We%20agree%20with%20the%20trial,have%20generated%20for%20Court%20Street.>
+
+[Directory index](index.md)

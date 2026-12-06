@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ind-naugle-employee-request-provision`
 - cited_by: [Wage and Hour Law in Indiana](../wage-and-hour/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/852582/naugle-v-beech-grove-city-schools/#:~:text=The%20current%20version%20of%20the,of%20payment%20by%20the%20employee.>
+
+[Directory index](index.md)

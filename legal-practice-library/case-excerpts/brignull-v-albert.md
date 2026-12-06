@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `brignull-as-applied-review`, `brignull-as-applied-sev`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maine](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
+- cited_by: [Maine Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maine.md), [Non-Competes in Maine](../non-compete/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2381411/brignull-v-albert/#:~:text=Finally%2C%20because%20the%20reasonableness%20of,been%20enforced%20on%20its%20terms.>
 
 ### brignull-v-albert-thus-albert-s-continued-employment-by-c5a8d33d {#brignull-v-albert-thus-albert-s-continued-employment-by-c5a8d33d}
@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `brignull-continued-employment-consideration`
 - cited_by: [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2381411/brignull-v-albert/#:~:text=Thus%20Albert%E2%80%99s%20continued%20employment%20by,to%20support%20the%20noncompetition%20agreement.>
+
+[Directory index](index.md)

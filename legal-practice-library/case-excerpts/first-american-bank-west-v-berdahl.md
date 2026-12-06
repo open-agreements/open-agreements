@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `berdahl-adopts-keller`, `berdahl-adopts-keller-q1`
 - cited_by: [Employee Invention Assignment in North Dakota](../invention-assignment/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/895707/first-american-bank-west-v-berdahl/#:~:text=Following%20the%20Keller%20interpretation%20of,Berdahl%20belonged%20to%20the%20Bank.>
+
+[Directory index](index.md)

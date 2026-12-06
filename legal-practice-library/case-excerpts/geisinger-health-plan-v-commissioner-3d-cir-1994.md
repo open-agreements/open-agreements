@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `geisinger-separate-entities-own-merits`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/675116/geisinger-health-plan-v-commissioner-of-internal-revenue-service/#:~:text=Generally%2C%20separately%20incorporated%20entities%20must,exemption%20on%20their%20own%20merits.>
+
+[Directory index](index.md)

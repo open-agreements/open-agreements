@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ca-gattuso-method`, `gattuso-enhanced-compensation-apportioned`
 - cited_by: [Employee Expense Reimbursement Across the United States: When an Employer Must Repay Business Expenses](../expense-reimbursement/us.md), [Employee Expense Reimbursement in California](../expense-reimbursement/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2625135/gattuso-v-harte-hanks-shoppers-inc/#:~:text=We%20conclude%20that%20an%20employer,is%20reimbursement%20for%20business%20expenses.>
+
+[Directory index](index.md)

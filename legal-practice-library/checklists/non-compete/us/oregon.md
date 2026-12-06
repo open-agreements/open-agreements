@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Oregon
+title: Oregon Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Oregon employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under ORS 653.295's notice rule, salary threshold, 12-month
-  cap, garden-leave path, and the 2025 medical-licensee ban.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under ORS 653.295's notice rule, salary threshold, 12-month cap, garden-leave
+  path, and the 2025 medical-licensee ban.
 resource: 'https://openagreements.org/checklists/non-compete/us/oregon'
 timestamp: '2026-11-28'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Oregon[^about]
+# Oregon Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Oregon employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under ORS 653.295's notice rule, salary threshold, 12-month cap, garden-leave path, and the 2025 medical-licensee ban.
+A clause-by-clause reviewer checklist for Oregon employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under ORS 653.295's notice rule, salary threshold, 12-month cap, garden-leave path, and the 2025 medical-licensee ban.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -163,7 +163,7 @@ The eight items below exist only on this Oregon page: they implement the statute
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Oregon (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Oregon*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/oregon.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Oregon (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Oregon Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/oregon.
 
 [^or-notice-gateway-cover]: **ORS 653.295** — "A noncompetition agreement entered into between an employer and employee is void and unenforceable unless: (a)(A) The employer informs the employee in a written employment offer received by the employee at least two weeks before the first day of the employee's employment that a noncompetition agreement is required as a condition of employment; or (B) The noncompetition agreement is entered into upon a subsequent bona fide advancement of the employee by the employer" *ORS 653.295(1)(a).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
 
@@ -268,3 +268,5 @@ The eight items below exist only on this Oregon page: they implement the statute
 [^or-gate-wfa]: **ORS 659A.370** — "it is an unlawful employment practice for an employer to enter into an agreement with a former, current or prospective employee, as a condition of employment, continued employment, promotion, compensation or the receipt of benefits, that contains a nondisclosure provision, a nondisparagement provision or any other provision that has the purpose or effect of preventing the employee from disclosing or discussing conduct: (a)(A) That constitutes discrimination prohibited by ORS 659A.030, including conduct that constitutes sexual assault; or (B) That constitutes discrimination prohibited by ORS 659A.082 or 659A.112; and (b)(A) That occurred between employees or between an employer and an employee in the workplace or at a work-related event that is off the employment premises and coordinated by or through the employer; or (B) That occurred between an employer and an employee off the employment premises." *ORS 659A.370(1).* <https://www.oregonlegislature.gov/bills_laws/ors/ors659A.html>
 
 [^or-gate-preserve]: **ORS 653.295** — "Nothing in this section restricts the right of any person to protect trade secrets or other proprietary information by injunction or any other lawful means under other applicable laws." *ORS 653.295(6).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
+
+[Directory index](index.md)

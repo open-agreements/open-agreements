@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `tx-re-runyon-not-religion`, `va-re-runyon-reserved`
 - cited_by: [School Policy Compliance in Texas: Discrimination Law and Religious Employers](../school-policy-compliance/us/texas-religious-employers.md), [School Policy Compliance in Virginia: Discrimination Law and Religious Employers](../school-policy-compliance/us/virginia-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/109509/runyon-v-mccrary/#:~:text=They%20do%20not%20present%20any%20question%20of%20the%20right%20of%20a%20private%20school,racial%20exclusion%20on%20religious%20grounds.>
+
+[Directory index](index.md)

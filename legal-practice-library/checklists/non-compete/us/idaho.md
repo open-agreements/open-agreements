@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Idaho
+title: Idaho Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Idaho employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under Idaho Code title 44, chapter 27's key-employee gate,
-  eighteen-month safe harbor, and mandatory judicial modification.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under Idaho Code title 44, chapter 27's key-employee gate, eighteen-month safe
+  harbor, and mandatory judicial modification.
 resource: 'https://openagreements.org/checklists/non-compete/us/idaho'
 timestamp: '2026-06-12'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Idaho[^about]
+# Idaho Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Idaho employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under Idaho Code title 44, chapter 27's key-employee gate, eighteen-month safe harbor, and mandatory judicial modification.
+A clause-by-clause reviewer checklist for Idaho employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under Idaho Code title 44, chapter 27's key-employee gate, eighteen-month safe harbor, and mandatory judicial modification.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Idaho page: they implement the chapter 4
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Idaho (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Idaho*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/idaho.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Idaho (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Idaho Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/idaho.
 
 [^idaho-top-five-cover]: **Idaho Code § 44-2704** — "(5) It shall be a rebuttable presumption that an employee or independent contractor who is among the highest paid five percent (5%) of the employer’s employees or independent contractors is a ‘key employee’ or a ‘key independent contractor.’" *Idaho Code § 44-2704.* <https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH27/SECT44-2704/>
 
@@ -248,3 +248,5 @@ The five items below exist only on this Idaho page: they implement the chapter 4
 [^idaho-preservation-gate]: **Idaho Code § 44-2704** — "Nothing in this chapter shall be construed to limit a party’s ability to otherwise protect trade secrets or other information deemed proprietary or confidential." *Idaho Code § 44-2704.* <https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH27/SECT44-2704/>
 
 [^idaho-itsa-injunction-gate]: **Idaho Code § 48-802** — "(1) Actual or threatened misappropriation may be enjoined." *Idaho Code § 48-802.* <https://legislature.idaho.gov/statutesrules/idstat/Title48/T48CH8/SECT48-802/>
+
+[Directory index](index.md)

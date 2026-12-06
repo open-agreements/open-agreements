@@ -4,8 +4,8 @@ title: 'The Federal FTC Non-Compete Rule: Where It Stands'
 description: >-
   There is no federal ban on non-compete agreements in effect. The FTC's 2024
   Non-Compete Rule was set aside before it took effect and later removed from
-  the Code of Federal Regulations, so non-competes remain governed by state law
-  — though the FTC still challenges specific non-competes case by case under
+  the Code of Federal Regulations, so non-competes remain governed by state law,
+  though the FTC still challenges specific non-competes case by case under
   Section 5 of the FTC Act.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/ftc-rule-status'
 timestamp: '2026-07-22'
@@ -16,7 +16,7 @@ tags:
 
 # The Federal FTC Non-Compete Rule: Where It Stands[^about]
 
-There is no federal ban on non-compete agreements in effect. The FTC's 2024 Non-Compete Rule was set aside before it took effect and later removed from the Code of Federal Regulations, so non-competes remain governed by state law — though the FTC still challenges specific non-competes case by case under Section 5 of the FTC Act.
+There is no federal ban on non-compete agreements in effect. The FTC's 2024 Non-Compete Rule was set aside before it took effect and later removed from the Code of Federal Regulations, so non-competes remain governed by state law, though the FTC still challenges specific non-competes case by case under Section 5 of the FTC Act.
 
 ## Is there a federal ban on non-competes in 2026? {#federal-ban-status}
 
@@ -95,3 +95,5 @@ Alongside the Rollins action the agency sent warning letters to 13 other pest-co
 [^ftc-rollins-final-order]: **FTC, FTC Approves Final Consent Order in Pest-Control Noncompete Matter** — "The Federal Trade Commission finalized a consent order that requires Rollins Inc.—one of the largest pest-control companies in the United States—to stop enforcing noncompete agreements against more than 18,000 employees nationwide." *FTC, FTC Approves Final Consent Order in Pest-Control Noncompete Matter (June 22, 2026).* <https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-approves-final-consent-order-pest-control-noncompete-matter>
 
 [^ftc-section5-rollins]: **FTC, FTC Takes Action Against Noncompete Agreements, Securing Protections for Workers** — "The Federal Trade Commission today ordered Rollins, Inc.—one of the largest pest-control companies in the United States—to stop enforcing noncompete agreements against more than 18,000 employees nationwide." *FTC, FTC Takes Action Against Noncompete Agreements, Securing Protections for Workers (Apr. 15, 2026).* <https://www.ftc.gov/news-events/news/press-releases/2026/04/ftc-takes-action-against-noncompete-agreements-securing-protections-workers>
+
+[Directory index](index.md)

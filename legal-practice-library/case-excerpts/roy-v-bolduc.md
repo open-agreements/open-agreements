@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `roy-general-skill-practice`, `roy-no-capture-general-skill`
 - cited_by: [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5122528/roy-v-bolduc/#:~:text=while%20an%20employer%2C%20under%20a,instructions%20while%20in%20the%20employment.>
+
+[Directory index](index.md)

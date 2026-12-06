@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dyer-assignment-enforced`, `dyer-assignment-enforced-practice`, `dyer-contract-duties`
 - cited_by: [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/520330/michael-earl-dyer-v-intera-corporation-intera-company-ltd-and-tennessee/#:~:text=The%20agreement%20provided%20that%20all,solely%20the%20property%20of%20Intera.>
+
+[Directory index](index.md)
