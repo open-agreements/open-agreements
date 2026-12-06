@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tyson-discretionary-income-reachable`, `tyson-discretionary-income-situs`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3325742/greenwich-trust-co-v-tyson/#:~:text=The%20public%20policy%20which%20subjects,use%20the%20income%20for%20others.>
+
+[Directory index](index.md)

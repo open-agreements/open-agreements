@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ks-er-excel-burglary-cov`, `ks-er-excel-burglary-waiver`, `ks-sop-excel-burglary-loss-not-authorized-final-pay`
 - cited_by: [Employee Expense Reimbursement in Kansas](../expense-reimbursement/us/kansas.md), [Stay-or-Pay and Employee Repayment in Kansas](../stay-or-pay/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7212109/excel-corp-v-kansas-department-of-human-resources/#:~:text=There%20was%20substantial%20evidence%20to%20support%20the%20hearing%20officer%E2%80%99s%20finding,K.S.A.%2044%2D319%20and%20K.A.R.%2049%2D20%2D1.>
+
+[Directory index](index.md)

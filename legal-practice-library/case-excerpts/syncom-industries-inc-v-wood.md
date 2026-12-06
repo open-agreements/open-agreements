@@ -40,5 +40,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`, `timing-and-execution-acknowledgements`
 - source_cards: `nh-syncom-bad-faith`, `nh-syncom-reformation-bad-faith`, `syncom-bad-faith-reformation`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New Hampshire](../checklists/non-compete/us/new-hampshire.md), [Non-Competes in New Hampshire](../non-compete/us/new-hampshire.md)
+- cited_by: [New Hampshire Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-hampshire.md), [Non-Competes in New Hampshire](../non-compete/us/new-hampshire.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1896769/syncom-industries-inc-v-wood/#:~:text=If%20the%20trial%20court%20were,to%20further%20address%20their%20enforceability.>
+
+[Directory index](index.md)

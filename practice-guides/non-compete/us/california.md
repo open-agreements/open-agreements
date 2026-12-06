@@ -5,7 +5,8 @@ description: >-
   California voids employee non-compete agreements by statute and treats
   customer non-solicitation clauses as the same kind of void restraint, and its
   2024 laws make entering or enforcing one a civil violation with a private
-  right of action — leaving only narrow sale-of-business exceptions.
+  right of action, subject to narrow statutory exceptions for business sales and
+  specified partnership or LLC dissolutions and ownership terminations.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/california'
 timestamp: '2026-06-03'
 tags:
@@ -15,7 +16,7 @@ tags:
 
 # Non-Competes in California[^about]
 
-California voids employee non-compete agreements by statute and treats customer non-solicitation clauses as the same kind of void restraint, and its 2024 laws make entering or enforcing one a civil violation with a private right of action — leaving only narrow sale-of-business exceptions.
+California voids employee non-compete agreements by statute and treats customer non-solicitation clauses as the same kind of void restraint, and its 2024 laws make entering or enforcing one a civil violation with a private right of action, subject to narrow statutory exceptions for business sales and specified partnership or LLC dissolutions and ownership terminations.
 
 ## Are employee non-compete agreements enforceable in California? {#employee-non-compete-enforceability}
 

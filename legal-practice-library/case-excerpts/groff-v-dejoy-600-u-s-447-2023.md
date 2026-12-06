@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `groff-v-dejoy-600-u-s-447-2023`, `groff-v-dejoy-600-u-s-447-2023-2`
 - cited_by: [Mandatory AI use and accommodation risk](../ai-policies/mandatory-ai-use-accommodation-risk.md)
 - link_to_source: <https://www.supremecourt.gov/opinions/22pdf/22-174_k536.pdf>
+
+[Directory index](index.md)

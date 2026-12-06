@@ -4,9 +4,9 @@ title: Texas Consumer Privacy Law (TDPSA)
 description: >-
   The Texas Data Privacy and Security Act gives Texas consumers rights over
   their personal data and imposes notice, consent, contracting, and security
-  duties on businesses that are not small businesses — with no revenue
-  threshold, exclusive Attorney General enforcement, and no private right of
-  action.
+  duties on businesses that are not small businesses. It has no revenue
+  threshold, is enforced exclusively by the Attorney General, and provides no
+  private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/texas'
 timestamp: '2026-11-28'
 tags:
@@ -16,7 +16,7 @@ tags:
 
 # Texas Consumer Privacy Law (TDPSA)[^about]
 
-The Texas Data Privacy and Security Act gives Texas consumers rights over their personal data and imposes notice, consent, contracting, and security duties on businesses that are not small businesses — with no revenue threshold, exclusive Attorney General enforcement, and no private right of action.
+The Texas Data Privacy and Security Act gives Texas consumers rights over their personal data and imposes notice, consent, contracting, and security duties on businesses that are not small businesses. It has no revenue threshold, is enforced exclusively by the Attorney General, and provides no private right of action.
 
 ## Does the Texas Data Privacy and Security Act apply to your business? {#does-tdpsa-apply}
 

@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tn-sop-guiliano-adopts-prospective`
 - cited_by: [Stay-or-Pay and Employee Repayment in Tennessee](../stay-or-pay/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2463878/guiliano-v-cleo-inc/#:~:text=We%2C%20therefore%2C%20adopt%20a%20prospective,the%20recovery%20of%20liquidated%20damages.>
+
+[Directory index](index.md)

@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `upjohn-co-v-united-states-449-u-s-383-1981`, `upjohn-co-v-united-states-449-u-s-383-1981-2`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.law.cornell.edu/supremecourt/text/449/383#:~:text=full%20and%20frank%20communication%20between%20attorneys%20and%20their%20clients>
+
+[Directory index](index.md)

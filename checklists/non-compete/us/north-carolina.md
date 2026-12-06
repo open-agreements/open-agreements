@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — North Carolina
+title: North Carolina Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for North Carolina employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Whittaker five-element test, the § 75-4
   signed-writing rule, and the strict blue-pencil doctrine.
 resource: 'https://openagreements.org/checklists/non-compete/us/north-carolina'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — North Carolina[^about]
+# North Carolina Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for North Carolina employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Whittaker five-element test, the § 75-4 signed-writing rule, and the strict blue-pencil doctrine.
+A clause-by-clause reviewer checklist for North Carolina employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Whittaker five-element test, the § 75-4 signed-writing rule, and the strict blue-pencil doctrine.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this North Carolina page: they implement the 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for North Carolina (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — North Carolina*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/north-carolina.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for North Carolina (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *North Carolina Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/north-carolina.
 
 [^nc-daniel-consideration-cover]: **Whittaker General Medical Corp. v. Daniel** — "When the relationship of employer and employee is established before the covenant not to compete is signed there must be consideration for the covenant such as a raise in pay or a new job assignment." *Whittaker Gen. Med. Corp. v. Daniel, 324 N.C. 523 (1989).* <https://www.courtlistener.com/opinion/1205500/whittaker-general-medical-corp-v-daniel/#:~:text=When%20the%20relationship%20of%20employer,or%20a%20new%20job%20assignment.>
 

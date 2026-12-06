@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mobil-oil-close-connection-insufficient`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2268711/mobil-oil-corporation-v-linear-films-inc/#:~:text=Mobil%20alleges%20that%20the%20Delaware,An%20additional%20element%20is%20required.>
+
+[Directory index](index.md)

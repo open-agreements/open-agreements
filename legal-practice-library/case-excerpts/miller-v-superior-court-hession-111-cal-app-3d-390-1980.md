@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `miller-v-superior-court-hession-111-cal-app-3d-3`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://law.justia.com/cases/california/court-of-appeal/3d/111/390.html#:~:text=We%20reaffirm%20our%20holding%20in,content%20of%20a%20confidential%20communication.>
+
+[Directory index](index.md)

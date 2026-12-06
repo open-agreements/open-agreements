@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gould-shop-right-definition`
 - cited_by: [Employee Invention Assignment in Virginia](../invention-assignment/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/536588/california-eastern-laboratories-inc-a-california-corporation-v-harry-j/#:~:text=A%20shop%20right%20is%20an,through%20materials%2C%20time%2C%20and%20equipment.>
+
+[Directory index](index.md)

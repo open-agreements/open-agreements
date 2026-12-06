@@ -60,7 +60,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `choice-of-law`, `governing-law-venue-dispute-process`
 - source_cards: `ca-draftkings`, `draftkings-stand`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — California](../checklists/non-compete/us/california.md), [Non-Competes in California](../non-compete/us/california.md)
+- cited_by: [California Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/california.md), [Non-Competes in California](../non-compete/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10125471/draftkings-inc-v-hermalyn/#:~:text=Having%20considered%20the%20matter%20on,let%20the%20challenged%20order%20stand.>
 
 ### draftkings-inc-v-hermalyn-hermalyn-s-facts-are-not-like-ec04dc8d {#draftkings-inc-v-hermalyn-hermalyn-s-facts-are-not-like-ec04dc8d}
@@ -98,3 +98,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `rd-draftkings-massachusetts-law`
 - cited_by: [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10125471/draftkings-inc-v-hermalyn/#:~:text=The%20short%20of%20it%20is,governs%20Hermalyn's%20noncompete%20with%20DraftKings.>
+
+[Directory index](index.md)

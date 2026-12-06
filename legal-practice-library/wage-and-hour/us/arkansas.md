@@ -175,3 +175,5 @@ The Minimum Wage Act rules also provide for a civil money penalty of $50 to $1,0
 [^ar-written-consent-to-join]: **Act 853 of 2019, amending Ark. Code § 11-4-218(e)** — "An employee shall not become a party plaintiff to an action under subdivision (e)(1) of this section unless he or she gives consent in writing to become a party to the action and files the consent in the court in which the action is brought." *Ark. Code § 11-4-218(e)(4)* <https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2019R/Public/ACT853.pdf>
 
 [^ar-civil-money-penalty-range]: **11 CAR § 11-1103** — "(b)(1) The amount of any civil money penalty shall be not less than fifty dollars ($50.00) and not more than one thousand dollars ($1,000) for each violation. (2) Each violation shall constitute a separate offense. (3) For purposes of subsection (a) of this section, each day the violation continues shall constitute a separate offense." *11 CAR § 11-1103(b)* <https://labor.arkansas.gov/wp-content/uploads/Min-Wage-11CARpt.11.pdf>
+
+[Directory index](index.md)

@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q6-boelter-retroactivity`
 - cited_by: [Michigan Consumer Privacy Law](../privacy/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7320807/boelter-v-hearst-communications-inc/#:~:text=The%20parties%20dispute%20whether%20the,finds%20that%20it%20does%20not.>
+
+[Directory index](index.md)

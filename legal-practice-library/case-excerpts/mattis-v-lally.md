@@ -27,7 +27,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `mattis-fair-protection`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2205253/mattis-v-lally/#:~:text=afford%20no%20more%20than%20a,interfering%20with%20the%20public%20interest.>
 
 ### mattis-v-lally-having-paid-for-good-will-the-db5cb14b {#mattis-v-lally-having-paid-for-good-will-the-db5cb14b}
@@ -36,7 +36,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `mattis-paid-for-goodwill`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2205253/mattis-v-lally/#:~:text=Having%20paid%20for%20%E2%80%9Cgood%20will%2C%E2%80%9D,defendant%20to%20protect%20his%20purchase.>
 
 ### mattis-v-lally-the-court-correctly-concluded-that-the-ad37a69a {#mattis-v-lally-the-court-correctly-concluded-that-the-ad37a69a}
@@ -45,5 +45,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `mattis-business-sold`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2205253/mattis-v-lally/#:~:text=The%20court%20correctly%20concluded%20that,that%20they%20were%20not%20unreasonable.>
+
+[Directory index](index.md)

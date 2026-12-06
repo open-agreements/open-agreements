@@ -153,3 +153,5 @@ The Tenth Circuit, whose decisions bind federal courts in Kansas, stated in a ba
 [^ks-er-parker-full-fed]: **Parker v. Battle Creek Pizza, Inc. (6th Cir. 2024)** — "Thus, if an employer requires a minimum-wage employee to provide his own ‘tools’ for work, the employer must reimburse him for 100% of the cost of doing so." *Parker v. Battle Creek Pizza, Inc., Nos. 22-2119/3561 (6th Cir. Mar. 12, 2024)* <https://www.opn.ca6.uscourts.gov/opinions.pdf/24a0050p-06.pdf>
 
 [^ks-er-regular-rate-fed]: **29 C.F.R. § 778.217** — "Payments made by the employer to cover such expenses are not included in the employee's regular rate (if the amount of the reimbursement reasonably approximates the expense incurred)." *29 C.F.R. § 778.217(a)* <https://www.ecfr.gov/current/title-29/section-778.217>
+
+[Directory index](index.md)

@@ -3,14 +3,14 @@ type: State Law Practice Guide
 title: Employee Invention Assignment in American Samoa
 description: >-
   American Samoa has no employee-invention-assignment statute and no local
-  invention case law found in our review — the only invention-ownership
+  invention case law found in our review. The only invention-ownership
   provisions anywhere in its law are government contract-specialist regulations.
   Its reception statute, A.S.C.A. § 1.0201, imports so much of the common law of
   England as is suitable to local conditions, which the High Court reads as
   U.S.-modified common law ordinarily taken from the Restatements, so the
   predicted framework is the common-law employee-inventor default
-  (hired-to-invent exception, employer shop right) — matching the federal patent
-  baseline that applies of its own force — and the treatment of a
+  (hired-to-invent exception, employer shop right), which matches the federal
+  patent baseline that applies of its own force. The treatment of a
   post-employment holdover clause is unsettled.
 resource: >-
   https://openagreements.org/practice-guides/invention-assignment/us/american-samoa
@@ -22,7 +22,7 @@ tags:
 
 # Employee Invention Assignment in American Samoa[^about]
 
-American Samoa has no employee-invention-assignment statute and no local invention case law found in our review — the only invention-ownership provisions anywhere in its law are government contract-specialist regulations. Its reception statute, A.S.C.A. § 1.0201, imports so much of the common law of England as is suitable to local conditions, which the High Court reads as U.S.-modified common law ordinarily taken from the Restatements, so the predicted framework is the common-law employee-inventor default (hired-to-invent exception, employer shop right) — matching the federal patent baseline that applies of its own force — and the treatment of a post-employment holdover clause is unsettled.
+American Samoa has no employee-invention-assignment statute and no local invention case law found in our review. The only invention-ownership provisions anywhere in its law are government contract-specialist regulations. Its reception statute, A.S.C.A. § 1.0201, imports so much of the common law of England as is suitable to local conditions, which the High Court reads as U.S.-modified common law ordinarily taken from the Restatements, so the predicted framework is the common-law employee-inventor default (hired-to-invent exception, employer shop right), which matches the federal patent baseline that applies of its own force. The treatment of a post-employment holdover clause is unsettled.
 
 ## Can an American Samoa employer require assignment of every invention? {#statutory-carve-out}
 

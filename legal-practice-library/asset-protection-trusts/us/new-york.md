@@ -258,3 +258,5 @@ Two complications remain. The survivor's own contributions to the same trust sta
 [^fordyce-retained-interest-will-gift]: **Fordyce v Fordyce** — "Even in the case of a self-settled trust, creditors can only reach the interest the settlor retained for himself." *Fordyce v Fordyce, 80 Misc 2d 909, 913 (Sup Ct 1974).* <https://www.courtlistener.com/opinion/6327618/fordyce-v-fordyce/#:~:text=Even%20in%20the%20case%20of,the%20settlor%20retained%20for%20himself.>
 
 [^eptl-10-10-6-revocation-power-will-gift]: **N.Y. Estates, Powers and Trusts Law § 10-10.6** — "Where a creator reserves an unqualified power of revocation, he remains the absolute owner of the property disposed of so far as the rights of his creditors or purchasers are concerned." *N.Y. Est. Powers & Trusts Law § 10-10.6.* <https://www.nysenate.gov/legislation/laws/EPT/10-10.6>
+
+[Directory index](index.md)

@@ -4,7 +4,7 @@ title: Employee Invention Assignment in Maine
 description: >-
   Maine has no employee-invention-assignment statute, so an assignment clause is
   bounded only by ordinary contract law, the federal inventor-first baseline,
-  and Maine's restrictive-covenant reasonableness line — not a California-style
+  and Maine's restrictive-covenant reasonableness line, not a California-style
   own-time carve-out or notice requirement. Maine's 2019 noncompete statute, 26
   M.R.S. § 599-A, imposes real notice and ban rules, but only on contracts that
   prohibit working, not on ownership-allocating assignment clauses. Absent a
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in Maine[^about]
 
-Maine has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the federal inventor-first baseline, and Maine's restrictive-covenant reasonableness line — not a California-style own-time carve-out or notice requirement. Maine's 2019 noncompete statute, 26 M.R.S. § 599-A, imposes real notice and ban rules, but only on contracts that prohibit working, not on ownership-allocating assignment clauses. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause would be judged under the covenant-reasonableness framework the Law Court has applied beyond noncompetes.
+Maine has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the federal inventor-first baseline, and Maine's restrictive-covenant reasonableness line, not a California-style own-time carve-out or notice requirement. Maine's 2019 noncompete statute, 26 M.R.S. § 599-A, imposes real notice and ban rules, but only on contracts that prohibit working, not on ownership-allocating assignment clauses. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause would be judged under the covenant-reasonableness framework the Law Court has applied beyond noncompetes.
 
 ## Can a Maine employer require assignment of every invention? {#statutory-carve-out}
 

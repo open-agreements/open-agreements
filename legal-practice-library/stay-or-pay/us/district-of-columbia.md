@@ -181,3 +181,5 @@ A departure trigger does not by itself avoid the non-compete ban. The statute de
 [^dc-sop-1305-structure-no-waiver]: **D.C. Code § 32-1305** — "Except as herein provided, no provision of this chapter shall in any way be contravened or set aside by private agreement." *D.C. Code § 32-1305(a)* <https://code.dccouncil.gov/us/dc/council/code/sections/32-1305>
 
 [^dc-sop-oag-structure-deduction]: **Office of the Attorney General for the District of Columbia, TRAP settlements announcement (2025)** — "OAG also alleged that the deductions from teachers’ final paychecks violated DC’s wage and hour laws." *Office of the Attorney General for the District of Columbia, press release on settlements with George Washington University Hospital and The Hill Preschool (2025)* <https://oag.dc.gov/release/attorney-general-schwalb-secures-100000-preschool>
+
+[Directory index](index.md)

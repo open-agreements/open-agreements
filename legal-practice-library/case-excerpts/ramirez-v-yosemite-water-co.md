@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q1-ramirez-burden`
 - cited_by: [Drafting a U.S. Employment Offer Letter: Overtime Classification and Companion Documents](../employment-offer-letter/us/classification-and-companion-documents.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1133701/ramirez-v-yosemite-water-company/#:~:text=Moreover%2C%20the%20assertion%20of%20an,proving%20the%20*795%20employee%E2%80%99s%20exemption.>
+
+[Directory index](index.md)

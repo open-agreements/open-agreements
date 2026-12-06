@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `bad-faith-termination`, `mississippi-statutory-gates`, `remedies`
 - source_cards: `empiregas-equity`, `ms-empiregas-equity-gate`, `ms-empiregas-remedies`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Mississippi](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md)
+- cited_by: [Mississippi Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1870077/empiregas-inc-of-kosciusko-v-bain/#:~:text=However%2C%20when%20the%20Chancellor%20finds,refusing%20to%20enforce%20the%20agreement.>
 
 ### empiregas-inc-of-kosciusko-v-bain-moreover-as-we-have-indicated-when-8a751938 {#empiregas-inc-of-kosciusko-v-bain-moreover-as-we-have-indicated-when-8a751938}
@@ -44,5 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `bad-faith-termination`, `definitions`, `mississippi-statutory-gates`, `safest-structure`, `training-repayment`
 - source_cards: `empiregas-bad-faith`, `ms-empiregas-gate`, `ms-empiregas-termination`, `ms-sop-noncompete-bad-faith-safest`, `ms-sop-noncompete-bad-faith-training`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Mississippi](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md), [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
+- cited_by: [Mississippi Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md), [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1870077/empiregas-inc-of-kosciusko-v-bain/#:~:text=Moreover%2C%20as%20we%20have%20indicated%2C,agreement%20will%20not%20be%20enforced.>
+
+[Directory index](index.md)

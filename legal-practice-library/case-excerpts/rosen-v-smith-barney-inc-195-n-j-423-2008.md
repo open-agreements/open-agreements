@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nj-sop-rosen-voluntary-claw`
 - cited_by: [Stay-or-Pay and Employee Repayment in New Jersey](../stay-or-pay/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2335680/rosen-v-smith-barney-inc/#:~:text=The%20CAP%2C%20the%20plan%20in,disclosed%20to%20each%20of%20them.>
+
+[Directory index](index.md)

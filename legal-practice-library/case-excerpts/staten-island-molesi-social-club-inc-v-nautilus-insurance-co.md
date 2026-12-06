@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `molesi-liquor-exclusion-disclaimer`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5868863/staten-island-molesi-social-club-inc-v-nautilus-insurance/#:~:text=The%20policy%20contained%20a%20liquor,beverages%20at%20the%20insured%20premises.>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pappas-v-holloway-114-wash-2d-198-787-p-2d-30-19`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://law.justia.com/cases/washington/supreme-court/1990/56061-7-1.html#:~:text=In%20this%20instance%2C%20the%20Holloways,the%20attorney%2Dclient%20privilege%20protects%20them.>
+
+[Directory index](index.md)

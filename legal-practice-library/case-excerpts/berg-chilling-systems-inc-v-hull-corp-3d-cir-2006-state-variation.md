@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `p2-berg-states-expand`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/793037/berg-chilling-systems-inc-v-hull-corporation-sp-industries-inc/#:~:text=Additionally%2C%20many%20states%20have%20adopted,liability%20in%20products%20liability%20cases.>
+
+[Directory index](index.md)

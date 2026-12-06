@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hms-indirect-pitch`
 - cited_by: [Employee Non-Solicitation Agreements in New York](../non-solicitation/us/new-york.md)
 - link_to_source: <https://www.nycourts.gov/reporter/3dseries/2015/2015_51034.htm>
+
+[Directory index](index.md)

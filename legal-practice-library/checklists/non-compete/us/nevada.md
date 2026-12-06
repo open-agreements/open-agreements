@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Nevada
+title: Nevada Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Nevada employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under NRS 613.195's four-part test, hourly-worker ban,
-  volunteer-customer carve-out, and mandatory judicial revision.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under NRS 613.195's four-part test, hourly-worker ban, volunteer-customer
+  carve-out, and mandatory judicial revision.
 resource: 'https://openagreements.org/checklists/non-compete/us/nevada'
 timestamp: '2026-06-11'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Nevada[^about]
+# Nevada Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Nevada employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under NRS 613.195's four-part test, hourly-worker ban, volunteer-customer carve-out, and mandatory judicial revision.
+A clause-by-clause reviewer checklist for Nevada employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under NRS 613.195's four-part test, hourly-worker ban, volunteer-customer carve-out, and mandatory judicial revision.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Nevada page: they implement the statute'
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Nevada (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Nevada*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/nevada.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Nevada (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Nevada Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/nevada.
 
 [^nv-benefit-employer]: **NRS 613.195** — "A noncompetition covenant is void and unenforceable unless the noncompetition covenant: (a) Is supported by valuable consideration; (b) Does not impose any restraint that is greater than is required for the protection of the employer for whose benefit the restraint is imposed; (c) Does not impose any undue hardship on the employee; and (d) Imposes restrictions that are appropriate in relation to the valuable consideration supporting the noncompetition covenant." *NRS 613.195(1)(b).* <https://www.leg.state.nv.us/nrs/NRS-613.html>
 
@@ -242,3 +242,5 @@ The five items below exist only on this Nevada page: they implement the statute'
 [^nv-gate-nda-safe-harbor]: **NRS 613.200** — "The provisions of this section do not prohibit a person, association, company, corporation, agent or officer from negotiating, executing and enforcing an agreement with an employee of the person, association, company or corporation which, upon termination of the employment, prohibits the employee from disclosing any trade secrets, business methods, lists of customers, secret formulas or processes or confidential information learned or obtained during the course of his or her employment with the person, association, company or corporation if the agreement is supported by valuable consideration and is otherwise reasonable in its scope and duration." *NRS 613.200(4).* <https://www.leg.state.nv.us/nrs/NRS-613.html>
 
 [^nv-gate-interference]: **NRS 613.200** — "Except as otherwise provided in this section and NRS 613.195 , any person, association, company or corporation within this State, or any agent or officer on behalf of the person, association, company or corporation, who willfully does anything intended to prevent any person who for any cause left or was discharged from his, her or its employ from obtaining employment elsewhere in this State is guilty of a gross misdemeanor and shall be punished by a fine of not more than $5,000." *NRS 613.200(1).* <https://www.leg.state.nv.us/nrs/NRS-613.html>
+
+[Directory index](index.md)

@@ -21,7 +21,7 @@ stale: false
 
 # District of Columbia Consumer Privacy Law[^about]
 
-The District of Columbia has no comprehensive consumer-privacy statute; privacy enforcement runs through the Consumer Protection Procedures Act — whose private right of action extends to testers, nonprofits, and public-interest organizations — and a 2020-strengthened breach and data-security law.
+The District of Columbia has no comprehensive consumer-privacy statute. Privacy enforcement runs through the Consumer Protection Procedures Act, whose private right of action extends to testers, nonprofits, and public-interest organizations, and through a 2020-strengthened breach and data-security law.
 
 
 ## At a glance

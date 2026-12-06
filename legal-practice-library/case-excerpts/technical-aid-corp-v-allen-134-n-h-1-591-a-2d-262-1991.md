@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nh-sop-ta-three-part-claw`, `nh-sop-ta-three-part-enf`, `nh-sop-ta-three-part-enforcement`, `nh-sop-ta-three-part-safest`, `nh-sop-ta-three-part-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in New Hampshire](../stay-or-pay/us/new-hampshire.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8090744/technical-aid-corp-v-allen/#:~:text=To%20be%20enforceable%20as%20liquidated,must%20be%20a%20reasonable%20one.>
+
+[Directory index](index.md)

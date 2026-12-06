@@ -2,11 +2,11 @@
 type: State Law Practice Guide
 title: Hawaii Consumer Privacy Law
 description: >-
-  Hawaii has no comprehensive consumer-privacy statute; the operative state
-  framework is sectoral — breach notification under HRS chapter 487N (which
+  Hawaii has no comprehensive consumer-privacy statute. The operative state
+  framework is sectoral: breach notification under HRS chapter 487N (which
   carries a private right of action), social security number protection under
   chapter 487J, records-destruction duties under chapter 487R, and the chapter
-  480 unfair-or-deceptive-practices law — plus the federal overlay (FTC Act § 5,
+  480 unfair-or-deceptive-practices law, plus the federal overlay (FTC Act § 5,
   GLBA, HIPAA, COPPA).
 resource: 'https://openagreements.org/practice-guides/privacy/us/hawaii'
 timestamp: '2026-11-28'
@@ -17,7 +17,7 @@ tags:
 
 # Hawaii Consumer Privacy Law[^about]
 
-Hawaii has no comprehensive consumer-privacy statute; the operative state framework is sectoral — breach notification under HRS chapter 487N (which carries a private right of action), social security number protection under chapter 487J, records-destruction duties under chapter 487R, and the chapter 480 unfair-or-deceptive-practices law — plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+Hawaii has no comprehensive consumer-privacy statute. The operative state framework is sectoral: breach notification under HRS chapter 487N (which carries a private right of action), social security number protection under chapter 487J, records-destruction duties under chapter 487R, and the chapter 480 unfair-or-deceptive-practices law, plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 
 ## Which privacy laws apply to your business in Hawaii? {#which-privacy-laws-apply}
 
@@ -152,3 +152,5 @@ The UDAP track has its own contours. Standing on the deceptive-practices side is
 [^suit-480-3-1-penalty]: **HRS § 480-3.1** — "Any person, firm, company, association, or corporation violating any of the provisions of section 480-2 shall be fined a sum of not less than $500 nor more than $10,000 for each violation, which sum shall be collected in a civil action brought by the attorney general or the director of the office of consumer protection on behalf of the State." *Haw. Rev. Stat. § 480-3.1.* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0003_0001.htm>
 
 [^suit-480-13-5-elder]: **HRS § 480-13.5** — "If a person commits a violation under section 480-2 which is directed toward, targets, or injures an elder, a court, in addition to any other civil penalty, may impose a civil penalty not to exceed $10,000 for each violation." *Haw. Rev. Stat. § 480-13.5(a).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0013_0005.htm>
+
+[Directory index](index.md)

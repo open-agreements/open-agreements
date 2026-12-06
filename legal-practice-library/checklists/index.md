@@ -13,3 +13,5 @@
 * [Privacy Policy](privacy-policy/)
 * [Safes](safes/)
 * [Venture Financing](venture-financing/)
+
+[Parent index](../index.md)

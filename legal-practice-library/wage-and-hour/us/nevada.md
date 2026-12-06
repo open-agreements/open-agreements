@@ -262,3 +262,5 @@ Nevada statute separately makes it unlawful for an employer to take any part of 
 [^nrs-608-195-2]: **NRS 608.195** — "In addition to any other remedy or penalty, the Labor Commissioner may impose against the person an administrative penalty of not more than $5,000 for each such violation." *NRS 608.195(2)* <https://www.leg.state.nv.us/nrs/NRS-608.html>
 
 [^nrs-608-195-1]: **NRS 608.195** — "Except as otherwise provided in NRS 608.0165 , any person who violates any provision of NRS 608.005 to 608.195 , inclusive, or 608.215 , or any regulation adopted pursuant thereto, is guilty of a misdemeanor." *NRS 608.195(1)* <https://www.leg.state.nv.us/nrs/NRS-608.html>
+
+[Directory index](index.md)

@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `stetson-realty-situs-dictum`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3351236/stetson-v-morgan-guaranty-trust-co/#:~:text=While%20in%20general%20the%20validity,opportunities%20for%20complications%20and%20variations.>
+
+[Directory index](index.md)

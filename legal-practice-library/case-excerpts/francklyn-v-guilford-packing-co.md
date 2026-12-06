@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `francklyn-shop-right-personal`
 - cited_by: [Employee Invention Assignment in Guam](../invention-assignment/us/guam.md)
 - link_to_source: <https://www.courtlistener.com/opinion/411928/francklyn-v-guilford-packing-company/#:~:text=It%20is%20a%20well%20established,contract%20to%20a%20third%20person.>
+
+[Directory index](index.md)

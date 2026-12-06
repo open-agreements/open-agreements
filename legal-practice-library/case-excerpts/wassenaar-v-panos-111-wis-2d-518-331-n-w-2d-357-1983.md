@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wi-sop-wass-test`
 - cited_by: [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1614194/wassenaar-v-panos/#:~:text=The%20reasonableness%20test%20strikes%20a,parties%E2%80%99%20bargain%20but%20prevents%20abuse.>
+
+[Directory index](index.md)

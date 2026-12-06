@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `compasscare-describes-slattery`
 - cited_by: [School Policy Compliance in New York: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-york-religious-employers.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-ca2-22-00951/pdf/USCOURTS-ca2-22-00951-0.pdf>
+
+[Directory index](index.md)

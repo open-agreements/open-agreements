@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ia-fed-cafc-promise`
 - cited_by: [Employee Invention-Assignment Agreements](../invention-assignment/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/207967/board-of-trustees-of-the-leland-stanford-junior-university-v-roche/#:~:text=We%20have%20held%20that%20the,immediate%20transfer%20of%20expectant%20interests.>
+
+[Directory index](index.md)

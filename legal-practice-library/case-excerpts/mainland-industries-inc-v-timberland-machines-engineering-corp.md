@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mainland-employee-default`, `mainland-employee-default-practice`, `mainland-general-default`
 - cited_by: [Employee Invention Assignment in Oregon](../invention-assignment/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1319588/mainland-industries-inc-v-timberland-machines-engineering-corp/#:~:text=When%20the%20employment%20relationship%20is,to%20the%20employer%E2%80%99s%20product%20line.>
+
+[Directory index](index.md)

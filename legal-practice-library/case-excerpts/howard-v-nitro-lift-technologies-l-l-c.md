@@ -39,5 +39,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `holdover-clause-limit`, `restrictive-covenants-each-independently-includable`
 - source_cards: `howard-noncompete-void`, `howard-restraints-void`, `howard-void-covenants`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Oklahoma](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
+- cited_by: [Oklahoma Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5327051/howard-v-nitro-lift-technologies-llc/#:~:text=The%20non%2Dcompetition%20contracts%20go%20well,the%20legislatively%20expressed%20public%20policy.>
+
+[Directory index](index.md)

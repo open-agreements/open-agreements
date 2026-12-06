@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gbar-not-slave`
 - cited_by: [Non-Compete Enforceability in Queensland](../non-compete/au/queensland.md)
 - link_to_source: <https://archive.sclqld.org.au/qjudgment/2020/QSC20-014.pdf>
+
+[Directory index](index.md)

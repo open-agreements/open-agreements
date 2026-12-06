@@ -163,3 +163,5 @@ Beyond Section 1194, California's Private Attorneys General Act lets an aggrieve
 [^california-labor-code-sec-351-property]: **California Labor Code Sec. 351** — "Every gratuity is hereby declared to be the sole property of the employee or employees to whom it was paid, given, or left for." *California Labor Code Sec. 351.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=351>
 
 [^california-labor-code-sec-1194]: **California Labor Code Sec. 1194** — "Notwithstanding any agreement to work for a lesser wage, any employee receiving less than the legal minimum wage or the legal overtime compensation applicable to the employee is entitled to recover in a civil action the unpaid balance of the full amount of this minimum wage or overtime compensation, including interest thereon, reasonable attorney’s fees, and costs of suit." *California Labor Code Sec. 1194.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1194>
+
+[Directory index](index.md)

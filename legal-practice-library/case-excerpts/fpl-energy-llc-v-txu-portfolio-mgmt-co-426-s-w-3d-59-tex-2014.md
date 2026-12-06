@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `fpl-energy-v-txu-2014`, `fpl-energy-v-txu-2014-drafting`, `fpl-energy-v-txu-2014-penalty`, `fpl-energy-v-txu-2014-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment: When a Worker Can Be Made to Pay an Employer Back Across the United States](../stay-or-pay/us.md), [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5286853/fpl-energy-llc-v-txu-portfolio-management-co/#:~:text=In%20Phillips%20v.%20Phillips%2C%20we,reasonable%20forecast%20of%20just%20compensation.%E2%80%9D>
+
+[Directory index](index.md)

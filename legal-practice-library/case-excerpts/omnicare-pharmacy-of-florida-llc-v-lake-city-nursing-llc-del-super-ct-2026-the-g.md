@@ -77,3 +77,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `p2-omnicare-no-assumption`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10963507/omnicare-pharmacy-of-florida-llc-v-lake-city-nursing-llc/#:~:text=Omnicare%20failed%20to%20establish%20that,the%20liabilities%20of%20Old%20Operators.>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tekni-plex-inc-v-meyner-landis-89-n-y-2d-123-199`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.law.cornell.edu/nyctap/089_0123.htm#:~:text=When%20ownership%20of%20a%20corporation,formalities%20of%20the%20particular%20transaction.>
+
+[Directory index](index.md)

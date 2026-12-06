@@ -3,10 +3,10 @@ type: Practice Guide
 title: Non-Competes in Australia
 description: >-
   Australia treats post-employment non-competes under the common-law
-  restraint-of-trade doctrine — presumptively void and enforceable only so far
-  as reasonable to protect a legitimate business interest. Enforceability turns
-  on the governing State or Territory, and NSW's Restraints of Trade Act 1976
-  lets a court read a restraint down.
+  restraint-of-trade doctrine: presumptively void and enforceable only so far as
+  reasonable to protect a legitimate business interest. Enforceability turns on
+  the governing State or Territory, and NSW's Restraints of Trade Act 1976 lets
+  a court read a restraint down.
 resource: 'https://openagreements.org/practice-guides/non-compete/au'
 timestamp: '2026-11-28'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Non-Competes in Australia[^about]
 
-Australia treats post-employment non-competes under the common-law restraint-of-trade doctrine — presumptively void and enforceable only so far as reasonable to protect a legitimate business interest. Enforceability turns on the governing State or Territory, and NSW's Restraints of Trade Act 1976 lets a court read a restraint down.
+Australia treats post-employment non-competes under the common-law restraint-of-trade doctrine: presumptively void and enforceable only so far as reasonable to protect a legitimate business interest. Enforceability turns on the governing State or Territory, and NSW's Restraints of Trade Act 1976 lets a court read a restraint down.
 
 ## Are non-competes enforceable in Australia? {#employee-non-compete-enforceability}
 
@@ -234,3 +234,5 @@ No commencement date is fixed. Schedule 2, which carries the non-compete ban, wo
 [^au-draft-schedule2-commencement]: **Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026, Exposure Draft Explanatory Materials** — "Schedule 2 to the Bill commences on the first 1 January, 1 April, 1 July or 1 October to occur after the day the Bill receives Royal Assent." *Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026 (Cth), Exposure Draft Explanatory Materials, para 2.129.* <https://storage.googleapis.com/files-au-treasury/treasury/p/prj3f00a298602dd09b72b97/page/fil3f010d335755068aab08b_c2026_801178_em.pdf>
 
 [^au-draft-existing-terms-continue]: **Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026, Exposure Draft Explanatory Materials** — "Existing post-employment restraint of trade terms in employment arrangements entered into before commencement will continue to apply unless the employment arrangement is varied." *Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026 (Cth), Exposure Draft Explanatory Materials, para 2.133.* <https://storage.googleapis.com/files-au-treasury/treasury/p/prj3f00a298602dd09b72b97/page/fil3f010d335755068aab08b_c2026_801178_em.pdf>
+
+[Directory index](index.md)

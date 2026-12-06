@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `schatz-v-allen-matkins-leck-gamble-mallory-llp-4`
 - cited_by: [How attorney-fee dispute programs work when changing counsel](../outside-counsel/fee-dispute-on-transition.md)
 - link_to_source: <https://scocal.stanford.edu/opinion/schatz-v-allen-matkins-etc-33089>
+
+[Directory index](index.md)

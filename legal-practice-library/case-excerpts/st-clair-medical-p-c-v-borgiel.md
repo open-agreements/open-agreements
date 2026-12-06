@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `holdover-clause-limit`, `michigan-statutory-gates`, `parties-and-cover-term-identification`, `protectable-interests`, `restrictive-covenants-each-independently-includable`
 - source_cards: `borgiel-general-skill`, `borgiel-unfair-advantage`, `mi-borgiel-covenants`, `mi-borgiel-cover`, `mi-borgiel-defs`, `mi-borgiel-gate`, `mi-borgiel-skill-gate`, `st-clair-reasonableness`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Michigan](../checklists/non-compete/us/michigan.md), [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2026165/st-clair-medical-pc-v-borgiel/#:~:text=To%20be%20reasonable%20in%20relation,using%20general%20knowledge%20or%20skill.>
 
 ### st-clair-medical-p-c-v-borgiel-we-conclude-that-the-covenant-protected-20179e57 {#st-clair-medical-p-c-v-borgiel-we-conclude-that-the-covenant-protected-20179e57}
@@ -44,7 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `physician-rules`, `physician-specific-notices-and-carve-outs`
 - source_cards: `borgiel-physician-upheld`, `mi-borgiel-physician`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Michigan](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2026165/st-clair-medical-pc-v-borgiel/#:~:text=We%20conclude%20that%20the%20covenant,as%20required%20by%20MCL%20445.774a(1).>
 
 ### st-clair-medical-p-c-v-borgiel-we-conclude-nevertheless-that-the-1a22a7ac {#st-clair-medical-p-c-v-borgiel-we-conclude-nevertheless-that-the-1a22a7ac}
@@ -55,3 +55,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `borgiel-patient-goodwill-interest`
 - cited_by: [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2026165/st-clair-medical-pc-v-borgiel/#:~:text=We%20conclude%2C%20nevertheless%2C%20that%20the,advantage%20in%20competition%20with%20plaintiff.>
+
+[Directory index](index.md)

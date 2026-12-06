@@ -181,3 +181,5 @@ Texas employees also retain the full federal remedy: a private FLSA action for u
 [^tex-lab-code-sec-61-051]: **Texas Labor Code Sec. 61.051** — "An employee who is not paid wages as prescribed by this chapter may file a wage claim with the commission in accordance with this subchapter." *Texas Labor Code Sec. 61.051.* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.61.htm>
 
 [^tex-lab-code-sec-62-201]: **Texas Labor Code Sec. 62.201** — "An employer who violates Section 62.051 , 62.052 , 62.053 , or 62.054 or Subchapter C is liable to an affected employee in the amount of the unpaid wages plus an additional equal amount as liquidated damages." *Texas Labor Code Sec. 62.201.* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm>
+
+[Directory index](index.md)

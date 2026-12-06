@@ -181,3 +181,5 @@ Collecting the balance by demand or suit on the written agreement avoids netting
 [^ga-sop-cfr-kickback-safe]: **29 C.F.R. § 531.35** — "The wage requirements of the Act will not be met where the employee ‘kicks-back’ directly or indirectly to the employer or to another person for the employer's benefit the whole or part of the wage delivered to the employee." *29 C.F.R. § 531.35.* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-531/subpart-C/subject-group-ECFRd42c2e4b995d7cd/section-531.35>
 
 [^ga-sop-dol-loan-safe]: **U.S. Department of Labor, Wage and Hour Division, Opinion Letter FLSA-834 (Oct. 11, 1984)** — "It has been our longstanding position that where an employer makes a loan or an advance of wages to an employee, the principal may be deducted from the employee's earnings even if such a deduction cuts into the minimum wage or overtime pay due the employee under FLSA." *U.S. Dep't of Labor, Wage & Hour Div., Op. Ltr. FLSA-834 (Oct. 11, 1984).* <https://www.dol.gov/sites/dolgov/files/WHD/opinion-letters/legacy/ol_1984-10-11_a.pdf>
+
+[Directory index](index.md)

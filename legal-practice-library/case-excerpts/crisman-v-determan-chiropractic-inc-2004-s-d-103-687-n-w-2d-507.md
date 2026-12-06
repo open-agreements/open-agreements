@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sd-sop-crisman-no-oppression-enforcement`, `sd-sop-crisman-no-oppression-final`
 - cited_by: [Stay-or-Pay and Employee Repayment in South Dakota](../stay-or-pay/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/901197/crisman-v-determan-chiropractic-inc/#:~:text=We%20agree%20that%20the%20delay,err%20by%20denying%20double%20damages.>
+
+[Directory index](index.md)

@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `limestone-mcnamara-right-to-control`
 - cited_by: [Wage and Hour Law in Texas](../wage-and-hour/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1662534/limestone-products-distribution-inc-v-mcnamara/#:~:text=The%20test%20to%20determine%20whether,of%20operations%20of%20the%20work.>
+
+[Directory index](index.md)

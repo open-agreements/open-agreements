@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ak-zerbetz-test-clawback`, `ak-zerbetz-test-structure`, `ak-zerbetz-test-training`, `ak-zerbetz-two-part-test`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alaska](../stay-or-pay/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1183483/zerbetz-v-alaska-energy-center/#:~:text=Liquidated%20damages%20clauses%20are%20proper%2C,in%20the%20event%20of%20breach.%E2%80%9D>
+
+[Directory index](index.md)

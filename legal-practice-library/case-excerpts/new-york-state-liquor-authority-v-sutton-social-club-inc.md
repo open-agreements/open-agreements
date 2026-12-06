@@ -70,3 +70,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sutton-door-charge-pays-for-drinks`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6330341/new-york-state-liquor-authority-v-sutton-social-club-inc/#:~:text=Whether%20the%20nightly%20fee%20is,club%20on%20any%20particular%20night.>
+
+[Directory index](index.md)

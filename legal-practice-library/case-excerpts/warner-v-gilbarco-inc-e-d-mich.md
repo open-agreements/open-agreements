@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `warner-v-gilbarco-tools-not-persons`
 - cited_by: [Token economics for legal teams](../ai-vendors/token-economics-for-legal-teams.md)
 - link_to_source: <https://storage.courtlistener.com/recap/gov.uscourts.mied.379552/gov.uscourts.mied.379552.94.0.pdf>
+
+[Directory index](index.md)

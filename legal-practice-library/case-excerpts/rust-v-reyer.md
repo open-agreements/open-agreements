@@ -56,3 +56,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `rust-facts-could-be-furnishing`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2085068/rust-v-reyer/#:~:text=We%20conclude%20that%20if%20proven,as%20used%20in%20the%20statute.>
+
+[Directory index](index.md)

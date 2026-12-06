@@ -1,5 +1,8 @@
 # Fund Formation Update Log
 
+## 2026-12-05
+* **Update**: Remove em dashes from titles, SEO titles and code-owned titles; add check:title-dashes (a34b7d7)
+
 ## 2026-09-30
 * **Update**: Fund formation: qualified-client carve-out reaches every unregistered manager; Rule 506(d) inquiry tied to the reasonable-care exception (013cb98)
 * **Update**: Fund formation: cite MFA's political-exposure passage on the questionnaire's sanctions item (21cdd3c)

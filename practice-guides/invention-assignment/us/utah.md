@@ -5,11 +5,11 @@ description: >-
   Utah's Employment Inventions Act (Utah Code sections 34-39-2 and 34-39-3)
   makes an assignment or license clause unenforceable only for an invention an
   employee created entirely on their own time that is not an employment
-  invention, but that term is defined so broadly — reaching anything related to
-  the employer's industry or anticipated research and development — that the
-  own-time carve-out is materially narrower than California's; the Act requires
-  no employee notice, and post-employment holdover clauses are enforceable only
-  so far as reasonable.
+  invention, but that term is defined so broadly (reaching anything related to
+  the employer's industry or its demonstrably anticipated research or
+  development) that the own-time carve-out is materially narrower than
+  California's; the Act requires no employee notice, and a post-employment
+  holdover clause would most likely be tested for reasonableness.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/utah'
 timestamp: '2026-06-30'
 tags:
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Utah[^about]
 
-Utah's Employment Inventions Act (Utah Code sections 34-39-2 and 34-39-3) makes an assignment or license clause unenforceable only for an invention an employee created entirely on their own time that is not an employment invention, but that term is defined so broadly — reaching anything related to the employer's industry or anticipated research and development — that the own-time carve-out is materially narrower than California's; the Act requires no employee notice, and post-employment holdover clauses are enforceable only so far as reasonable.
+Utah's Employment Inventions Act (Utah Code sections 34-39-2 and 34-39-3) makes an assignment or license clause unenforceable only for an invention an employee created entirely on their own time that is not an employment invention, but that term is defined so broadly (reaching anything related to the employer's industry or its demonstrably anticipated research or development) that the own-time carve-out is materially narrower than California's; the Act requires no employee notice, and a post-employment holdover clause would most likely be tested for reasonableness.
 
 ## Can a Utah employer require assignment of every invention? {#statutory-carve-out}
 

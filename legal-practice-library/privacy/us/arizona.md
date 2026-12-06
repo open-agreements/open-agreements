@@ -161,3 +161,5 @@ Private litigation is not entirely off the table, but the privacy-specific statu
 [^q7-cfa-costs]: **A.R.S. § 44-1534** — "In any action brought under the provisions of this article, the attorney general is entitled to recover costs, which in the discretion of the court may include a sum representing reasonable attorney's fees for the services rendered, for the use of the state." *A.R.S. § 44-1534.* <https://www.azleg.gov/ars/44/01534.htm>
 
 [^q7-cfa-unlawful]: **A.R.S. § 44-1522** — "The act, use or employment by any person of any deception, deceptive or unfair act or practice, fraud, false pretense, false promise, misrepresentation, or concealment, suppression or omission of any material fact with intent that others rely on such concealment, suppression or omission, in connection with the sale or advertisement of any merchandise whether or not any person has in fact been misled, deceived or damaged thereby, is declared to be an unlawful practice." *A.R.S. § 44-1522(A).* <https://www.azleg.gov/ars/44/01522.htm>
+
+[Directory index](index.md)

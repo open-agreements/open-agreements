@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `whites-holdover-dicta`
 - cited_by: [Employee Invention Assignment in Oregon](../invention-assignment/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1308336/whites-electronics-inc-v-teknetics-inc/#:~:text=Our%20response%20is%20that%20employers,period%20of%20time%20after%20termination.>
+
+[Directory index](index.md)

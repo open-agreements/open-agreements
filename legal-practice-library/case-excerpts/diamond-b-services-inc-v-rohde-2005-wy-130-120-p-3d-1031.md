@@ -71,3 +71,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `wy-er-diamondbvalid-duty`, `wy-sop-diamondb-rules-valid-final`
 - cited_by: [Employee Expense Reimbursement in Wyoming](../expense-reimbursement/us/wyoming.md), [Stay-or-Pay and Employee Repayment in Wyoming](../stay-or-pay/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2638938/diamond-b-services-inc-v-rohde/#:~:text=We%20conclude%2C%20therefore%2C%20that%20the,exceed%20the%20Department's%20statutory%20authority.>
+
+[Directory index](index.md)

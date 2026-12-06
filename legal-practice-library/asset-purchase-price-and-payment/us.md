@@ -287,3 +287,5 @@ Transfer taxes are a separate economic choice that the agreement can allocate: o
 [^p5-irs-8594-supplemental]: **Internal Revenue Service: Instructions for Form 8594, later increase or decrease** — "If the amount allocated to any asset is increased or decreased after the year in which the sale occurs, the seller and/or purchaser (whoever is affected) must complete Parts I and III of Form 8594 and attach the form to the income tax return for the year in which the increase or decrease is taken into account." *Internal Revenue Service, Instructions for Form 8594 (rev. Nov. 2021), General Instructions, When To File.* <https://www.irs.gov/instructions/i8594>
 
 [^d2-greenfield-transfer-taxes]: **Greenfield Online–Dohring asset purchase agreement (2004), transfer taxes** — "(a) All sales, value added, use, transfer, registration, stamp and similar Taxes imposed in connection with the sale of the Transferred Assets shall be borne by Buyer." *§5.3(a)* <https://www.sec.gov/Archives/edgar/data/1108906/000095012304012367/y67858exv2w1.htm#:~:text=(a)%20All%20sales%2C%20value%20added%2C,shall%20be%20borne%20by%20Buyer.>
+
+[Directory index](index.md)

@@ -78,3 +78,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `inchaustegui-out-of-pocket-limit-checklist`, `inchaustegui-recovery-limited-out-of-pocket`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2186008/inchaustegui-v-666-5th-avenue-ltd-partnership/#:~:text=We%20agree%20with%20the%20majority,caused%20by%20the%20tenant%E2%80%99s%20breach.>
+
+[Directory index](index.md)

@@ -3,8 +3,8 @@ type: State Law Practice Guide
 title: Employee Invention Assignment in South Carolina
 description: >-
   South Carolina has no employee-invention-assignment statute, but it is one of
-  the few states with a direct holding on trailing clauses — in Milliken & Co.
-  v. Morin the South Carolina Supreme Court held that invention-assignment and
+  the few states with a direct holding on trailing clauses. In Milliken & Co. v.
+  Morin the South Carolina Supreme Court held that invention-assignment and
   confidentiality clauses are not restraints of trade and are not strictly
   construed in favor of the employee, and it upheld a one-year post-employment
   holdover clause as eminently reasonable. Absent a written assignment the
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in South Carolina[^about]
 
-South Carolina has no employee-invention-assignment statute, but it is one of the few states with a direct holding on trailing clauses — in Milliken & Co. v. Morin the South Carolina Supreme Court held that invention-assignment and confidentiality clauses are not restraints of trade and are not strictly construed in favor of the employee, and it upheld a one-year post-employment holdover clause as eminently reasonable. Absent a written assignment the inventor owns unless hired to invent, and a clause broad enough to function as a noncompete falls back into the strict common-law covenant regime, where South Carolina courts refuse to blue-pencil.
+South Carolina has no employee-invention-assignment statute, but it is one of the few states with a direct holding on trailing clauses. In Milliken & Co. v. Morin the South Carolina Supreme Court held that invention-assignment and confidentiality clauses are not restraints of trade and are not strictly construed in favor of the employee, and it upheld a one-year post-employment holdover clause as eminently reasonable. Absent a written assignment the inventor owns unless hired to invent, and a clause broad enough to function as a noncompete falls back into the strict common-law covenant regime, where South Carolina courts refuse to blue-pencil.
 
 ## Can a South Carolina employer require assignment of every invention? {#statutory-carve-out}
 

@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fsw-indefinite-duration`
 - cited_by: [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1518444/federal-screw-works-v-interface-systems-inc/#:~:text=The%20agreements%20in%20question%20are,an%20indefinite%20period%20of%20time.>
+
+[Directory index](index.md)

@@ -29,5 +29,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `severability-and-reformation`, `void-vs-voidable`
 - source_cards: `or-bernard-superseded`, `q8-bernard-voidable`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Oregon](../checklists/non-compete/us/oregon.md), [Non-Competes in Oregon](../non-compete/us/oregon.md)
+- cited_by: [Oregon Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oregon.md), [Non-Competes in Oregon](../non-compete/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8166117/bernard-v-sb-inc/#:~:text=As%20explained%20below%2C%20we%20conclude,time%20that%20defendant%20invoked%20it.>
+
+[Directory index](index.md)

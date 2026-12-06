@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `novelaire-disclosure-contractual`
 - cited_by: [Employee Invention Assignment in Louisiana](../invention-assignment/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5047586/novelaire-technologies-llc-v-harrison/#:~:text=Summarizing%2C%20neither%20the%20requirement%20that,governed%20by%20La.%20R.S.%2023%3A921.>
+
+[Directory index](index.md)

@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `az-sop-dobson-bay-penalty-test`, `az-sop-dobson-bay-penalty-test-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Arizona](../stay-or-pay/us/arizona.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4385790/dobson-bay-club-ii-dd-llc-v-la-sonrisa-de-siena-llc/#:~:text=We%20adopt%20the%20Restatement%20Second,of%20a%20stipulated%20damages%20provision.>
+
+[Directory index](index.md)

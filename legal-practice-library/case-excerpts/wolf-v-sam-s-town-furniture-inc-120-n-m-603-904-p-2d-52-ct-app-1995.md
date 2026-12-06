@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `nm-wolf-vacation-fixed-definite`
 - cited_by: [Wage and Hour Law in New Mexico](../wage-and-hour/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6596828/wolf-v-sams-town-furniture-inc/#:~:text=Wages%20and%20accrued%20vacation%2C%20on,category%2C%20and%20commissions%20were%20not.>
+
+[Directory index](index.md)

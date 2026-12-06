@@ -2,11 +2,10 @@
 type: State Law Practice Guide
 title: Wisconsin Consumer Privacy Law
 description: >-
-  Wisconsin has no comprehensive consumer-privacy statute — the 2025–26
-  Wisconsin Data Privacy Act bills failed in March 2026. The operative state law
-  is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice clock
-  with no penalty provision), plus sectoral rules, the codified § 995.50 right
-  of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+  Wisconsin has no comprehensive consumer-privacy statute. The operative state
+  law is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice
+  clock with no penalty provision), plus sectoral rules, the codified § 995.50
+  right of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 resource: 'https://openagreements.org/practice-guides/privacy/us/wisconsin'
 timestamp: '2026-06-11'
 tags:
@@ -16,7 +15,7 @@ tags:
 
 # Wisconsin Consumer Privacy Law[^about]
 
-Wisconsin has no comprehensive consumer-privacy statute — the 2025–26 Wisconsin Data Privacy Act bills failed in March 2026. The operative state law is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice clock with no penalty provision), plus sectoral rules, the codified § 995.50 right of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+Wisconsin has no comprehensive consumer-privacy statute. The operative state law is the breach-notification statute, Wis. Stat. § 134.98 (a 45-day notice clock with no penalty provision), plus sectoral rules, the codified § 995.50 right of privacy, and the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 
 ## Which privacy laws apply to your business in Wisconsin? {#which-privacy-laws-apply}
 
@@ -136,3 +135,5 @@ Two sectoral private actions are stronger than anything general-purpose in Wisco
 [^q5-health-pra]: **Wis. Stat. § 146.84(1)(b)–(bm)** — "Any person, including the state or any political subdivision of the state, who violates s. 146.82 or 146.83 in a manner that is knowing and willful shall be liable to any person injured as a result of the violation for actual damages to that person, exemplary damages of not more than $25,000 and costs and reasonable actual attorney fees. (bm) Any person, including the state or any political subdivision of the state, who negligently violates s. 146.82 or 146.83 shall be liable to any person injured as a result of the violation for actual damages to that person, exemplary damages of not more than $1,000 and costs and reasonable actual attorney fees." *Wis. Stat. § 146.84(1)(b)–(bm).* <https://docs.legis.wisconsin.gov/statutes/statutes/146/84>
 
 [^q5-disposal-liability]: **Wis. Stat. § 134.97(3)(a)** — "A financial institution, medical business or tax preparation business is liable to a person whose personal information is disposed of in violation of sub. (2) for the amount of damages resulting from the violation." *Wis. Stat. § 134.97(3)(a).* <https://docs.legis.wisconsin.gov/statutes/statutes/134/97>
+
+[Directory index](index.md)

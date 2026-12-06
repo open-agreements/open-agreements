@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `emerick-partial`, `wa-emerick-partial-1`
-- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Non-Compete Agreement Reviewer Checklist — Washington](../checklists/non-compete/us/washington.md), [Non-Competes in Washington](../non-compete/us/washington.md)
+- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Washington Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/washington.md), [Non-Competes in Washington](../non-compete/us/washington.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2830060/robert-emerick-v-cardiac-study-center-incps/#:~:text=If%20the%20trial%20court%20determines,entire%20covenant%20does%20not%20fail.>
 
 ### emerick-v-cardiac-study-center-inc-under-washington-law-noncompete-3c073569 {#emerick-v-cardiac-study-center-inc-under-washington-law-noncompete-3c073569}
@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `emerick-enforceable-if-reasonable`
 - cited_by: [Non-Competes in Washington](../non-compete/us/washington.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2830060/robert-emerick-v-cardiac-study-center-incps/#:~:text=Under%20Washington%20law%2C%20noncompete%20covenants,they%20are%20reasonable%20and%20lawful.>
+
+[Directory index](index.md)

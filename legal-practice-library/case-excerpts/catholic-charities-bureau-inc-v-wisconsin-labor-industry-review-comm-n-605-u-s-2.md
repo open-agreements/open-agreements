@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-catholic-charities-bureau-2025`
 - cited_by: [School Policy Compliance in California: Employee Leave, Benefits and Tuition Remission](../school-policy-compliance/us/california-employee-leave-and-benefits.md)
 - link_to_source: <https://www.supremecourt.gov/opinions/24pdf/24-154_2b82.pdf>
+
+[Directory index](index.md)

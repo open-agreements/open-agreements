@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `holdover-clause-limit`, `kansas-statutory-gates`, `parties-and-cover-term-identification`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ks-weber-reasonable`, `weber-ancillary-cover`, `weber-governing-covenants`, `weber-governing-gate`, `weber-governing-standard`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Kansas](../checklists/non-compete/us/kansas.md), [Employee Invention Assignment in Kansas](../invention-assignment/us/kansas.md), [Non-Competes in Kansas](../non-compete/us/kansas.md)
+- cited_by: [Kansas Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/kansas.md), [Employee Invention Assignment in Kansas](../invention-assignment/us/kansas.md), [Non-Competes in Kansas](../non-compete/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7969238/weber-v-tillman/#:~:text=A%20noncompetition%20covenant%20ancillary%20to,adverse%20to%20the%20public%20welfare.>
 
 ### weber-v-tillman-plaintiff-employer-and-defendant-b6f62fdd {#weber-v-tillman-plaintiff-employer-and-defendant-b6f62fdd}
@@ -52,7 +52,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `kansas-statutory-gates`, `parties-and-cover-term-identification`, `reasonableness-test`
 - source_cards: `q2-weber-four-factor`, `weber-four-factor-cover`, `weber-four-factor-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Kansas](../checklists/non-compete/us/kansas.md), [Non-Competes in Kansas](../non-compete/us/kansas.md)
+- cited_by: [Kansas Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/kansas.md), [Non-Competes in Kansas](../non-compete/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7969238/weber-v-tillman/#:~:text=The%20analysis%20of%20whether%20the,contained%20in%20the%20covenant%20reasonable%3F>
 
 ### weber-v-tillman-we-are-required-to-enforce-the-345bc507 {#weber-v-tillman-we-are-required-to-enforce-the-345bc507}
@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `healthcare-weber-enforced`
 - cited_by: [Non-Competes in Kansas](../non-compete/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7969238/weber-v-tillman/#:~:text=We%20are%20required%20to%20enforce,court%E2%80%99s%20grant%20of%20an%20injunction.>
+
+[Directory index](index.md)

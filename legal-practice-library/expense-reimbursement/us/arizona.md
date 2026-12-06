@@ -122,3 +122,5 @@ Arizona has no general statute requiring private employers to reimburse business
 [^flagstaff-15-01-employee-coverage]: **Flagstaff City Code ch. 15-01** — "‘Employee’ is any individual who (1) works or is expected to work twenty-five (25) hours or more in any given calendar year within the geographic boundaries of the City for an employer and (2) is or was employed by an employer." *Flagstaff City Code § 15-01-001-0002(D)* <https://www.flagstaff.az.gov/DocumentCenter/View/50992/Title-15-01-Minumum-Wage>
 
 [^tucson-17-83-deduction-floor-federal]: **Tucson Code § 17-83** — "EXCEPT AS REQUIRED BY LAW OR COURT ORDER, AN EMPLOYER SHALL NOT DEDUCT FROM AN EMPLOYEE’S WAGES IF DOING SO WILL RESULT IN THE EMPLOYEE RECEIVING LESS THAN THE MINIMUM WAGE, INCLUDING BUT NOT LIMITED TO AMOUNTS DEDUCTED FOR EMPLOYER-PROVIDED MEALS AND DAMAGED, LOST, OR SPOILED GOODS." *Tucson Code § 17-83(d) (Proposition 206, 2021)* <https://www.tucsonaz.gov/files/sharedassets/public/v/2/bsd/documents/minimum-wage-materials/tucson-minimum-wage-act-proposition-206-nov-2-2021.pdf>
+
+[Directory index](index.md)

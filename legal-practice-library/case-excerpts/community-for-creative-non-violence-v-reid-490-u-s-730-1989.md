@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ccnv-v-reid-490us730`
 - cited_by: [IP and Software Ownership in Acquisition Due Diligence](../legal-due-diligence/us/ip-and-software-ownership.md)
 - link_to_source: <https://www.law.cornell.edu/supremecourt/text/490/730#:~:text=The%20structure%20of%20%C2%A7%20101,with%20reference%20to%20agency%20law.>
+
+[Directory index](index.md)

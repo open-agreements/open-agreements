@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `city-slickers-look-through`
 - cited_by: [Employee Invention Assignment in Arkansas](../invention-assignment/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2337400/city-slickers-inc-v-douglas/#:~:text=we%20agree%20that%20the%20nondisclosure,trade%20and%20are%20overly%20broad>
+
+[Directory index](index.md)

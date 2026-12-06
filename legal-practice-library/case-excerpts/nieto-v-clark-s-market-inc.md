@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `co-nieto-forfeiture-void`
 - cited_by: [Stay-or-Pay and Employee Repayment in Colorado](../stay-or-pay/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10018903/carmen-nieto-v-clarks-market-inc/#:~:text=We%20conclude%20that%2C%20although%20the,cannot%20be%20forfeited%20once%20earned.>
+
+[Directory index](index.md)

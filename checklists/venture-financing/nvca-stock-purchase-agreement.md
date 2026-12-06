@@ -3,7 +3,7 @@ type: Reviewer Checklist
 title: NVCA Stock Purchase Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for the NVCA Model Stock Purchase
-  Agreement, covering the full agreement — the Section 1 purchase-and-sale
+  Agreement, covering the full agreement: the Section 1 purchase-and-sale
   mechanics, the Section 2 company and Section 3 purchaser representations, the
   Section 4 and Section 5 closing conditions, the Section 6 miscellaneous
   provisions, and the exhibit-package completeness checks.
@@ -17,7 +17,7 @@ tags:
 
 # NVCA Stock Purchase Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for the NVCA Model Stock Purchase Agreement, covering the full agreement — the Section 1 purchase-and-sale mechanics, the Section 2 company and Section 3 purchaser representations, the Section 4 and Section 5 closing conditions, the Section 6 miscellaneous provisions, and the exhibit-package completeness checks.
+A clause-by-clause reviewer checklist for the NVCA Model Stock Purchase Agreement, covering the full agreement: the Section 1 purchase-and-sale mechanics, the Section 2 company and Section 3 purchaser representations, the Section 4 and Section 5 closing conditions, the Section 6 miscellaneous provisions, and the exhibit-package completeness checks.
 
 ## Purchase and Sale {#purchase-and-sale}
 

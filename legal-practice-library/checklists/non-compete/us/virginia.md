@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Virginia
+title: Virginia Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Virginia employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under Va. Code § 40.1-28.7:8's low-wage, overtime-eligible,
   health-care-professional, and severance rules plus Virginia's strict
   common-law reasonableness test.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Virginia[^about]
+# Virginia Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Virginia employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under Va. Code § 40.1-28.7:8's low-wage, overtime-eligible, health-care-professional, and severance rules plus Virginia's strict common-law reasonableness test.
+A clause-by-clause reviewer checklist for Virginia employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under Va. Code § 40.1-28.7:8's low-wage, overtime-eligible, health-care-professional, and severance rules plus Virginia's strict common-law reasonableness test.
 
 ## Virginia statutory gates (Va. Code § 40.1-28.7:8) {#virginia-statutory-gates}
 
@@ -164,7 +164,7 @@ Review every item below the way a Virginia court would: first ask whether Va. Co
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-03. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Virginia (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Virginia*, OpenAgreements (last updated July 3, 2026), https://openagreements.org/checklists/non-compete/us/virginia.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-03. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Virginia (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Virginia Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated July 3, 2026), https://openagreements.org/checklists/non-compete/us/virginia.
 
 [^va-gate-ban]: **Va. Code § 40.1-28.7:8** — "No employer shall enter into, enforce, or threaten to enforce a covenant not to compete with any low-wage employee or health care professional." *Va. Code Ann. § 40.1-28.7:8(B).* <https://law.lis.virginia.gov/vacode/40.1-28.7:8/>
 
@@ -281,3 +281,5 @@ Review every item below the way a Virginia court would: first ask whether Va. Co
 [^sb170-severance-condition]: **Virginia Acts of Assembly Ch. 883 (SB 170), Va. Code § 40.1-28.7:8(C)** — "No covenant not to compete between an employer and an employee is enforceable if such employer discharges such employee from employment without providing severance benefits or other monetary payment to such employee, unless such employer discharges such employee for cause. Such severance benefits or other monetary payment shall be disclosed upon execution of the covenant not to compete." *2026 Va. Acts ch. 883 (S.B. 170) (codified at Va. Code Ann. § 40.1-28.7:8(C), eff. July 1, 2026).* <https://lis.virginia.gov/bill-details/20261/SB170>
 
 [^sb170-renewal-trigger]: **Virginia Acts of Assembly Ch. 883 (SB 170), enactment clause 2** — "That nothing in this act shall invalidate, alter, or otherwise affect any contract, covenant, or agreement entered into, amended, or renewed prior to July 1, 2026." *2026 Va. Acts ch. 883 (S.B. 170), cl. 2.* <https://lis.virginia.gov/bill-details/20261/SB170>
+
+[Directory index](index.md)

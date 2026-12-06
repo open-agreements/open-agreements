@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q4-cain-external`
 - cited_by: [Michigan Consumer Privacy Law](../privacy/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7316121/cain-v-redbox-automated-retail-llc/#:~:text=Redbox%20clearly%20could%20not%2C%20for,unrelated%20to%20Redbox%E2%80%99s%20own%20business.>
+
+[Directory index](index.md)

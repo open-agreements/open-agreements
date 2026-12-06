@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `uz-reasonable-extent`
 - cited_by: [Non-Competes in Ohio](../non-compete/us/ohio.md)
 - link_to_source: <https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2001/2001-Ohio-8779.pdf>
+
+[Directory index](index.md)

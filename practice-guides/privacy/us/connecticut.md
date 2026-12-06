@@ -4,7 +4,7 @@ title: Connecticut Consumer Privacy Law (CTDPA)
 description: >-
   The Connecticut Data Privacy Act gives Connecticut consumers rights over their
   personal data and imposes notice, universal-opt-out, contracting, and consent
-  duties on controllers that meet its applicability tests — it is enforced
+  duties on controllers that meet its applicability tests. It is enforced
   exclusively by the Attorney General, its cure period sunset at the end of
   2024, and it provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/connecticut'
@@ -16,7 +16,7 @@ tags:
 
 # Connecticut Consumer Privacy Law (CTDPA)[^about]
 
-The Connecticut Data Privacy Act gives Connecticut consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers that meet its applicability tests — it is enforced exclusively by the Attorney General, its cure period sunset at the end of 2024, and it provides no private right of action.
+The Connecticut Data Privacy Act gives Connecticut consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers that meet its applicability tests. It is enforced exclusively by the Attorney General, its cure period sunset at the end of 2024, and it provides no private right of action.
 
 ## Does the Connecticut Data Privacy Act apply to your business? {#does-ctdpa-apply}
 

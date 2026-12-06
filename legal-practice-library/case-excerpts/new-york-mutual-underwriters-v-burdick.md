@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `burdick-allegations-arose-from-bar-business`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6100485/new-york-mutual-underwriters-v-burdick/#:~:text=It%20is%20apparent%20that%20all,as%20moot%2059%20NY2d%20983).>
+
+[Directory index](index.md)

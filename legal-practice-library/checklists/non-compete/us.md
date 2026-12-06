@@ -3,7 +3,7 @@ type: Reviewer Checklist
 title: Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
+  agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement.
 resource: 'https://openagreements.org/checklists/non-compete/us'
 timestamp: '2026-11-28'
@@ -14,7 +14,7 @@ tags:
 
 # Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement.
+A clause-by-clause reviewer checklist for employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -262,3 +262,5 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 [^acordia-successor]: **Acordia of Ohio, L.L.C. v. Fishel** — "We hold that the L.L.C. may enforce the noncompete agreements as if it had stepped into the shoes of the original contracting companies, provided that the noncompete agreements are reasonable under the circumstances of this case." *Acordia of Ohio, L.L.C. v. Fishel, 133 Ohio St. 3d 356, 2012-Ohio-4648, 978 N.E.2d 823.* <https://www.courtlistener.com/opinion/2690659/acordia-of-ohio-llc-v-fishel/#:~:text=We%20hold%20that%20the%20L.L.C.,the%20circumstances%20of%20this%20case.>
 
 [^choice-of-law-fundamental-policy-limit]: **Cardoni v. Prosperity Bank** — "Even when a reasonable basis exists for selecting a state as the source of law governing a transaction, the parties’ selection does not control if another state: (1) has a more significant relationship with the parties and the transaction at issue than the chosen state does under Restatement § 188; (2) has a materially greater interest than the chosen state does in the enforceability of a given provision; and (3) has a fundamental policy that would be contravened by the application of the chosen state’s law." *Cardoni v. Prosperity Bank, 805 F.3d 573 (5th Cir. 2015).* <https://www.courtlistener.com/opinion/3150844/chris-cardoni-v-prosperity-bank/#:~:text=Even%20when%20a%20reasonable%20basis,of%20the%20chosen%20state%E2%80%99s%20law.>
+
+[Directory index](index.md)

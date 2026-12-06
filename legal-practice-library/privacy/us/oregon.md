@@ -4,7 +4,7 @@ title: Oregon Consumer Privacy Law (OCPA)
 description: >-
   The Oregon Consumer Privacy Act gives Oregon consumers rights over their
   personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — it is enforced exclusively by the
+  controllers above defined thresholds. It is enforced exclusively by the
   Attorney General, carries civil penalties of up to $7,500 per violation,
   provides no private right of action, and as of January 1, 2026 no longer
   offers most businesses a mandatory right to cure.
@@ -17,7 +17,7 @@ tags:
 
 # Oregon Consumer Privacy Law (OCPA)[^about]
 
-The Oregon Consumer Privacy Act gives Oregon consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — it is enforced exclusively by the Attorney General, carries civil penalties of up to $7,500 per violation, provides no private right of action, and as of January 1, 2026 no longer offers most businesses a mandatory right to cure.
+The Oregon Consumer Privacy Act gives Oregon consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. It is enforced exclusively by the Attorney General, carries civil penalties of up to $7,500 per violation, provides no private right of action, and as of January 1, 2026 no longer offers most businesses a mandatory right to cure.
 
 ## Does the OCPA apply to your business? {#does-ocpa-apply}
 
@@ -90,3 +90,5 @@ There is also no longer a general right to cure. The OCPA's pre-suit notice-and-
 [^stat-589-cure]: **Or. Rev. Stat. § 646A.589** — "(a) Receives funding from the Corporation for Public Broadcasting or is a primary entry point, national primary or state primary, as defined in 47 C.F.R. 11.18, as in effect on the effective date of this 2025 Act; and (b) Distributes the noncommercial educational broadcast station’s journalism content without cost to recipients." *Or. Laws 2025, ch. 417, § 5(2).* <https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html>
 
 [^stat-589-cure-repeal]: **Or. Laws 2025, ch. 417, § 6** — "Section 5 of this 2025 Act is repealed on July 1, 2026." *Or. Laws 2025, ch. 417, § 6.* <https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html>
+
+[Directory index](index.md)

@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ma-nps-actual-damages-only`
 - cited_by: [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6579767/nps-llc-v-minihane/#:~:text=Where%20damages%20are%20easily%20ascertainable%2C,more%20than%20its%20actual%20damages.>
+
+[Directory index](index.md)

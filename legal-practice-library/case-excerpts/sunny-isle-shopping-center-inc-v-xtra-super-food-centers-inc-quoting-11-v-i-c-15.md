@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sunny-isle-antimonopoly-restraint`
 - cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2462807/sunny-isle-shopping-center-inc-v-xtra-super-food-centers-inc/#:~:text=Every%20person%20shall%20be%20deemed%20to%20have%20committed%20a%20violation%20of%20this%20chapter%20who%20shall%3A%20By,unreasonably%20restrain%20trade%20or%20commerce.>
+
+[Directory index](index.md)

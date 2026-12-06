@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Wisconsin
+title: Wisconsin Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Wisconsin employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under Wis. Stat. § 103.465, where an overbroad term voids
   the covenant in full and no court will narrow it.
 resource: 'https://openagreements.org/checklists/non-compete/us/wisconsin'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Wisconsin[^about]
+# Wisconsin Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Wisconsin employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under Wis. Stat. § 103.465, where an overbroad term voids the covenant in full and no court will narrow it.
+A clause-by-clause reviewer checklist for Wisconsin employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under Wis. Stat. § 103.465, where an overbroad term voids the covenant in full and no court will narrow it.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Wisconsin page: they implement the statu
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Wisconsin (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Wisconsin*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/wisconsin.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Wisconsin (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wisconsin Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/wisconsin.
 
 [^wi-103465-scope]: **Wis. Stat. § 103.465** — "A covenant by an assistant, servant or agent not to compete with his or her employer or principal during the term of the employment or agency, or after the termination of that employment or agency, within a specified territory and during a specified time is lawful and enforceable only if the restrictions imposed are reasonably necessary for the protection of the employer or principal." *Wis. Stat. § 103.465.* <https://docs.legis.wisconsin.gov/statutes/statutes/103/465>
 
@@ -254,3 +254,5 @@ The five items below exist only on this Wisconsin page: they implement the statu
 [^wi-steffes-gate]: **Steffes v. Fond du Lac Regional Clinic, S.C.** — "Because the restrictive covenant in this case falls squarely within the language of WIS. STAT. § 103.465, that statute applies, with Holsen nailing the coffin shut on that question." *Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).* <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
 
 [^wi-scr-gate]: **Wis. SCR 20:5.6** — "A lawyer shall not participate in offering or making: (a) a partnership, shareholders, operating, employment, or other similar type of agreement that restricts the right of a lawyer to practice after termination of the relationship, except an agreement concerning benefits upon retirement; or (b) an agreement in which a restriction on the lawyer's right to practice is part of the settlement of a client controversy." *Wis. SCR 20:5.6.* <https://www.wicourts.gov/sc/rules/chap20b.pdf>
+
+[Directory index](index.md)

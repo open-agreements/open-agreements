@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `morris-james-decisiveedge-v-vnu-group-pdf`
 - cited_by: [Contractor displacement on AI-efficiency grounds](../ai-layoffs/contractor-displacement-ai-efficiency.md)
 - link_to_source: <https://www.morrisjames.com/assets/htmldocuments/Decisivedge%20v%20VNU%20Group.pdf>
+
+[Directory index](index.md)

@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-re-domanic-no-religion`
 - cited_by: [School Policy Compliance in Texas: Discrimination Law and Religious Employers](../school-policy-compliance/us/texas-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10995811/domanic-v-christian-brothers/#:~:text=We%20decline%20to%20adopt%20this,does%20not%20reach%20religious%20discrimination.>
+
+[Directory index](index.md)

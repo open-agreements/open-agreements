@@ -56,3 +56,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `lane-son-procured-and-furnished`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6150699/lane-v-barker/#:~:text=The%20record%20makes%20plain%20that,judgment%20as%20to%20Todd%20Keehfus.>
+
+[Directory index](index.md)

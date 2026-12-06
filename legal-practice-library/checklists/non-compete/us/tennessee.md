@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Tennessee
+title: Tennessee Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Tennessee employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Hasty reasonableness test and the 2026 statute
   that bars non-competes below $70,000 and presumes long time restraints
   unreasonable.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Tennessee[^about]
+# Tennessee Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Tennessee employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Hasty reasonableness test and the 2026 statute that bars non-competes below $70,000 and presumes long time restraints unreasonable.
+A clause-by-clause reviewer checklist for Tennessee employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Hasty reasonableness test and the 2026 statute that bars non-competes below $70,000 and presumes long time restraints unreasonable.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -160,7 +160,7 @@ The six items below exist only on this Tennessee page: they implement the protec
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Tennessee (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Tennessee*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/tennessee.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Tennessee (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Tennessee Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/tennessee.
 
 [^tn-hasty-not-favored-overview]: **Hasty v. Rent-A-Driver, Inc.** — "Such covenants are not favored in Tennessee because they are in restraint of trade. Further, we note that the modern trend is to construe covenants favorably to the employee." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=Such%20covenants%20are%20not%20favored,covenants%20favorably%20to%20the%20employee.>
 
@@ -265,3 +265,5 @@ The six items below exist only on this Tennessee page: they implement the protec
 [^tn-gate-udom-void]: **Murfreesboro Medical Clinic, P.A. v. Udom** — "We hold that except for those specifically prescribed by statute, physicians' covenants not to compete are unenforceable and void." *Murfreesboro Medical Clinic, P.A. v. Udom, 166 S.W.3d 674, 684 (Tenn. 2005).* <https://www.courtlistener.com/opinion/1058272/murfreesboro-medical-clinic-pa-v-udom/#:~:text=We%20hold%20that%20except%20for,compete%20are%20unenforceable%20and%20void.>
 
 [^tn-gate-carveouts]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "This section does not prohibit an employer from enforcing: (1) A confidentiality or nondisclosure agreement; (2) A client or customer nonsolicitation agreement; or (3) An employee nonsolicitation agreement." *Tenn. Code Ann. § 50-1-210(c) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
+
+[Directory index](index.md)

@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `national-rejectors-mobility`
 - cited_by: [Employee Invention Assignment in Missouri](../invention-assignment/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1784282/national-rejectors-inc-v-trieman/#:~:text=We%20follow%20the%20rule%20that,gained%20in%20the%20former%20employment.>
+
+[Directory index](index.md)

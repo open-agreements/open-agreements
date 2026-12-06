@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-silo-holding`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2638670/silo-v-chw-medical-foundation/#:~:text=We%20therefore%20conclude%20there%20is,who%20engages%20in%20such%20speech.>
+
+[Directory index](index.md)

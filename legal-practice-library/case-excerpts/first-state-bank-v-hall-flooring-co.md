@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `firststatebank-present`
 - cited_by: [Employee Invention Assignment in Georgia](../invention-assignment/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1377308/first-state-bank-v-hall-flooring-co/#:~:text=The%20purported%20assignment%20in%20the,so%20holding%20was%20not%20error.>
+
+[Directory index](index.md)

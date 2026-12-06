@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `devoe-protectable-interest`
 - cited_by: [Employee Invention Assignment in Alabama](../invention-assignment/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1749682/devoe-v-cheatham/#:~:text=In%20order%20to%20have%20a,contemplated%20by%20%5Ba%5D%20noncompetition%20agreement.%22>
+
+[Directory index](index.md)

@@ -204,3 +204,5 @@ The fifth consequence is that unions and monitoring-heavy environments are diffe
 [^nlrb-board-adopts-new-standard-for-assessing-law]: **NLRB, Board Adopts New Standard for Assessing Lawfulness of Work Rules** — "the NLRB issued a decision in Stericycle Inc., adopting a new legal standard for evaluating employer work rules challenged as facially unlawful under Section 8(a)(1) of the National Labor Relations Act." *NLRB, Board Adopts New Standard for Assessing Lawfulness of Work Rules.* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
 
 [^nlrb-board-returns-to-clear-and-unmistakable-wai]: **NLRB, Board Returns to 'Clear and Unmistakable Waiver' Standard** — "restored the ‘clear and unmistakable’ waiver standard for evaluating employers’ contractual defenses to allegations that they have unlawfully changed the working conditions of union-represented employees" *NLRB, Board Returns to 'Clear and Unmistakable Waiver' Standard.* <https://www.nlrb.gov/news-outreach/news-story/board-returns-to-clear-and-unmistakable-waiver-standard>
+
+[Directory index](index.md)

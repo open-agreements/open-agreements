@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cda-no-local-law`
 - cited_by: [Employee Invention Assignment in the Northern Mariana Islands](../invention-assignment/us/cnmi.md)
 - link_to_source: <https://cnmilaw.org/pdf/supreme/2016-MP-04.pdf>
+
+[Directory index](index.md)

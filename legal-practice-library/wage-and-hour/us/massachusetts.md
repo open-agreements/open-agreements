@@ -186,3 +186,5 @@ For the Wage Act itself, the same remedy provision that governs late final pay i
 [^ma-c151-s1b-overtime]: **Mass. Gen. Laws ch. 151, § 1B** — "An employee so aggrieved who prevails in such an action shall be awarded treble damages, as liquidated damages, for lost overtime compensation and shall also be awarded the costs of the litigation and reasonable attorneys' fees." *Mass. Gen. Laws ch. 151, § 1B.* <https://malegislature.gov/Laws/GeneralLaws/Chapter151/Section1B>
 
 [^ma-c149-s150-enforce]: **Mass. Gen. Laws ch. 149, § 150** — "An employee so aggrieved who prevails in such an action shall be awarded treble damages, as liquidated damages, for any lost wages and other benefits and shall also be awarded the costs of the litigation and reasonable attorneys' fees." *Mass. Gen. Laws ch. 149, § 150.* <https://malegislature.gov/Laws/GeneralLaws/Chapter149/Section150>
+
+[Directory index](index.md)

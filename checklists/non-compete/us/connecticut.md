@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Connecticut
+title: Connecticut Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Connecticut employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the common-law five-factor reasonableness test and
   Connecticut's occupation-specific statutes.
 resource: 'https://openagreements.org/checklists/non-compete/us/connecticut'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Connecticut[^about]
+# Connecticut Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Connecticut employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the common-law five-factor reasonableness test and Connecticut's occupation-specific statutes.
+A clause-by-clause reviewer checklist for Connecticut employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the common-law five-factor reasonableness test and Connecticut's occupation-specific statutes.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -159,7 +159,7 @@ The six items below exist only on this Connecticut page: the five-factor reasona
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Connecticut (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Connecticut*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/connecticut.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Connecticut (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Connecticut Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/connecticut.
 
 [^ct-physician-cap-cover]: **Conn. Gen. Stat. § 20-14p** — "A covenant not to compete that is entered into, amended, extended or renewed on or after July 1, 2016, shall not: (A) Restrict the physician's competitive activities (i) for a period of more than one year, and (ii) in a geographic region of more than fifteen miles from the primary site where such physician practices; or (B) be enforceable against a physician if (i) such employment contract or agreement was not made in anticipation of, or as part of, a partnership or ownership agreement and such contract or agreement expires and is not renewed, unless, prior to such expiration, the employer makes a bona fide offer to renew the contract on the same or similar terms and conditions, or (ii) the employment or contractual relationship is terminated by the employer, unless such employment or contractual relationship is terminated for cause." *Conn. Gen. Stat. § 20-14p(b)(2).* <https://www.cga.ct.gov/current/pub/chap_370.htm#sec_20-14p>
 

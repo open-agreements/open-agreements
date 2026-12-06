@@ -346,3 +346,5 @@ Original explanation: CC BY 4.0. Quoted excerpts and linked NVCA materials retai
 [^nvca-voting-jury-waiver]: **NVCA Voting Agreement — operative model text, § 7.16(c), first sentence** — "(c) Waiver of Jury Trial: EACH PARTY HEREBY WAIVES ITS RIGHTS TO A JURY TRIAL OF ANY CLAIM OR CAUSE OF ACTION BASED UPON OR ARISING OUT OF THIS AGREEMENT, THE OTHER TRANSACTION AGREEMENTS, THE SECURITIES OR THE SUBJECT MATTER HEREOF OR THEREOF." *§ 7.16(c), first sentence* <https://nvca.org/wp-content/uploads/2026/06/Voting-Agreement-Updated-June-2026.docx>
 
 [^nvca-voting-enforcement-costs]: **NVCA Voting Agreement — operative model text, § 7.17, alternatives** — "Costs of Enforcement. [Each party will bear its own costs in respect of any disputes arising under this Agreement.] [The prevailing party shall be entitled to reasonable attorney’s fees, costs, and necessary disbursements in addition to any other relief to which such party may be entitled.]" *NVCA Model Voting Agreement (June 2026), § 7.17, alternatives.* <https://nvca.org/wp-content/uploads/2026/06/Voting-Agreement-Updated-June-2026.docx>
+
+[Directory index](index.md)

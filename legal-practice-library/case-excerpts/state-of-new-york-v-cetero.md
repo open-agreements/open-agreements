@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cetero-six-year-limitations`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6142380/state-v-cetero/#:~:text=Whether%20viewed%20as%20an%20attempt,six%2Dyear%20Statute%20of%20Limitations%20applies.>
+
+[Directory index](index.md)

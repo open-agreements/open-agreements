@@ -52,5 +52,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `illinois-statutory-gates`, `reasonableness`
 - source_cards: `il-reliable-fire-totality`, `reliable-fire-totality`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Illinois](../checklists/non-compete/us/illinois.md), [Non-Competes in Illinois](../non-compete/us/illinois.md)
+- cited_by: [Illinois Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/illinois.md), [Non-Competes in Illinois](../non-compete/us/illinois.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3135645/reliable-fire-equipment-co-v-arredondo/#:~:text=Rather%2C%20we%20adopt%20the%20position,circumstances%20of%20the%20individual%20case.>
+
+[Directory index](index.md)

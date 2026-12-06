@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hollinger-trophy-asset-no-vote`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2397413/hollinger-inc-v-hollinger-international-inc/#:~:text=Section%20271%20does%20not%20require,all%E2%80%9D%20of%20the%20corporation%E2%80%99s%20assets.>
+
+[Directory index](index.md)

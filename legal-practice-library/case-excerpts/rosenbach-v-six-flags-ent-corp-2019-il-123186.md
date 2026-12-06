@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `rosenbach-v-six-flags-ent-corp-2019-il-123186`, `rosenbach-v-six-flags-ent-corp-2019-il-123186-2`
 - cited_by: [State laws on employer AI monitoring](../ai-hiring/state-employer-ai-monitoring.md)
 - link_to_source: <https://www.illinoiscourts.gov/Resources/f71510f1-fb2a-43d8-ba14-292c8009dfd9/123186.pdf>
+
+[Directory index](index.md)

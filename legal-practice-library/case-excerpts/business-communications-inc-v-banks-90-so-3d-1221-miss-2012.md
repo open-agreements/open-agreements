@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ms-sop-banks-sct-nominal-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5104995/business-communications-inc-v-banks/#:~:text=This%20Court%20affirms%20the%20Court,Banks%E2%80%99s%20breach%20of%20the%20BPA.>
+
+[Directory index](index.md)

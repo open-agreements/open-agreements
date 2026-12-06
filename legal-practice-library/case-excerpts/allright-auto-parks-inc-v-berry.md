@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `holdover-clause-limit`, `reasonableness-test`, `tennessee-statutory-gates`
 - source_cards: `allright-factors`, `allright-reasonableness-factors`, `tn-gate-allright-factors`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Tennessee](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1784276/allright-auto-parks-inc-v-berry/#:~:text=Among%20these%20are%3A%20the%20consideration,be%20inimical%20to%20public%20interest.>
 
 ### allright-auto-parks-inc-v-berry-based-upon-the-foregoing-the-ultimate-8686cffb {#allright-auto-parks-inc-v-berry-based-upon-the-foregoing-the-ultimate-8686cffb}
@@ -44,5 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `duration-limits`, `reasonableness-test`
 - source_cards: `allright-territory`, `allright-ultimate-question`, `allright-ultimate-question-time`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Tennessee](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1784276/allright-auto-parks-inc-v-berry/#:~:text=Based%20upon%20the%20foregoing%2C%20the,business%20interest%20of%20the%20complainant.>
+
+[Directory index](index.md)

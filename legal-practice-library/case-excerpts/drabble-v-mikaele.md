@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `drabble-standard`
 - cited_by: [Non-Competes in American Samoa](../non-compete/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/drabble-v-mikaele/>
+
+[Directory index](index.md)

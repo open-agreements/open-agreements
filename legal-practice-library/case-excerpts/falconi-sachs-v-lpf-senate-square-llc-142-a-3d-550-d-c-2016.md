@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dc-sop-falconi-factual-question`
 - cited_by: [Stay-or-Pay and Employee Repayment in the District of Columbia](../stay-or-pay/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4236405/maia-falconi-sachs-v-lpf-senate-square-llc/#:~:text=Whether%20appellant%E2%80%99s%20late%20fee%20was%2C,the%20motion%20to%20dismiss%20stage.>
+
+[Directory index](index.md)

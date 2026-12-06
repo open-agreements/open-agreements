@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hardy-private-clubs-licensed-if-selling`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5683539/people-v-hardy/#:~:text=We%20reverse%20the%20lqwer%20courts,decided%20by%20the%20fact%20finder.>
+
+[Directory index](index.md)

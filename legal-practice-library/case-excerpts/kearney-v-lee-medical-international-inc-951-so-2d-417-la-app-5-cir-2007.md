@@ -64,3 +64,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-kearney-wages`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7844374/kearney-v-lee-medical-international-inc/#:~:text=Thus%2C%20the%20bonus%20falls%20within,provisions%20of%20the%20wages%20statutes.>
+
+[Directory index](index.md)

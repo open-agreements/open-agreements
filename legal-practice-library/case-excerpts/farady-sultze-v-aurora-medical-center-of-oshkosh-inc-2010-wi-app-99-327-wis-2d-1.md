@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wi-sop-farady-not-bound`, `wi-sop-farady-not-bound-fp`, `wi-sop-farady-not-bound-tr`
 - cited_by: [Stay-or-Pay and Employee Repayment in Wisconsin](../stay-or-pay/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2121980/farady-sultze-v-aurora-medical-center-of-oshkosh-inc/#:~:text=We%20are%20not%20bound%20by,attempt%20to%20construe%20state%20law.>
+
+[Directory index](index.md)

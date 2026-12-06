@@ -21,7 +21,7 @@ stale: false
 
 # Non-Competes in Massachusetts[^about]
 
-Massachusetts enforces employee non-competes only when they meet the Noncompetition Agreement Act — a garden-leave or other agreed consideration, a 12-month cap, and strict notice rules — and voids them entirely for physicians, nurses, psychologists, social workers, and most of the broadcasting industry.
+Massachusetts enforces employee non-competes signed on or after October 1, 2018 only when they meet the Noncompetition Agreement Act (a garden-leave or other agreed consideration, a 12-month limit that can extend to two years for a breach of fiduciary duty or an unlawful taking of employer property, and strict notice rules) and voids them entirely for physicians, nurses, psychologists, social workers, and most of the broadcasting industry.
 
 
 ## At a glance

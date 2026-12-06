@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hopper-separate-consideration-practice`
 - cited_by: [Employee Invention Assignment in Wyoming](../invention-assignment/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1158134/hopper-v-all-pet-animal-clinic-inc/#:~:text=We%20believe%20strong%20public%20policy,the%20term%20of%20the%20employment.>
+
+[Directory index](index.md)

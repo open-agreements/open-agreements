@@ -83,3 +83,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fl-sop-lef-actual-enf`, `fl-sop-lef-actual-enf2`
 - cited_by: [Stay-or-Pay and Employee Repayment in Florida](../stay-or-pay/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1116386/lefemine-v-baron/#:~:text=We%20quash%20the%20decision%20below,of%20the%20breach%20of%20contract.>
+
+[Directory index](index.md)

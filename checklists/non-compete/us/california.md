@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — California
+title: California Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for California employee restrictive
-  covenant agreements — Bus. & Prof. Code § 16600 voids non-competes and
-  customer non-solicits by default, so the review screens for void clauses that
-  create employer liability and checks the surviving confidentiality suite.
+  covenant agreements. California's Bus. & Prof. Code § 16600 voids non-competes
+  and customer non-solicits by default, so the review screens for void clauses
+  that create employer liability and checks the surviving confidentiality suite.
 resource: 'https://openagreements.org/checklists/non-compete/us/california'
 timestamp: '2026-06-11'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — California[^about]
+# California Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for California employee restrictive covenant agreements — Bus. & Prof. Code § 16600 voids non-competes and customer non-solicits by default, so the review screens for void clauses that create employer liability and checks the surviving confidentiality suite.
+A clause-by-clause reviewer checklist for California employee restrictive covenant agreements. California's Bus. & Prof. Code § 16600 voids non-competes and customer non-solicits by default, so the review screens for void clauses that create employer liability and checks the surviving confidentiality suite.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -145,7 +145,7 @@ The five items below exist only on this California page: they implement the clea
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for California (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — California*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/california.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for California (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *California Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/california.
 
 [^ca-16600-5-when-signed]: **Cal. Bus. & Prof. Code § 16600.5** — "Any contract that is void under this chapter is unenforceable regardless of where and when the contract was signed." *Cal. Bus. & Prof. Code § 16600.5(a).* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=16600.5>
 

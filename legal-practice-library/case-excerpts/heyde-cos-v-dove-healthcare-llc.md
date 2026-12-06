@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `heyde-label-irrelevant`
 - cited_by: [Employee Invention Assignment in Wisconsin](../invention-assignment/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1996506/heyde-companies-v-dove-healthcare-llc/#:~:text=This%20court%20has%20recognized%20that,a%20%E2%80%9Ccovenant%20not%20to%20compete.%E2%80%9D>
+
+[Directory index](index.md)

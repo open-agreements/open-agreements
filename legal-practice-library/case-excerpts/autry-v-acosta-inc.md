@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `customer-nonsolicitation`, `holdover-clause-limit`, `restrictive-covenants-each-independently-includable`
 - source_cards: `autry-void`, `autry-void-covenants`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Oklahoma](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
+- cited_by: [Oklahoma Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4520541/autry-v-acosta-inc/#:~:text=Examined%20under%20the%20lens%20of,Legislature's%20enactment%20of%20that%20section.>
 
 ### autry-v-acosta-inc-we-find-that-the-remedy-for-b69261de {#autry-v-acosta-inc-we-find-that-the-remedy-for-b69261de}
@@ -53,5 +53,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `customer-nonsolicitation`, `definitions`, `severability-and-reformation`
 - source_cards: `autry-no-sever`, `autry-no-sever-defs`, `autry-no-sever-severability`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Oklahoma](../checklists/non-compete/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
+- cited_by: [Oklahoma Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4520541/autry-v-acosta-inc/#:~:text=We%20find%20that%20the%20remedy,merely%20deleting%20the%20word%20%E2%80%9Cindirectly.%E2%80%9D>
+
+[Directory index](index.md)

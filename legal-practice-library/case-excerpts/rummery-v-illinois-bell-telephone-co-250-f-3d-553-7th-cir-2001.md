@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `rummery-v-illinois-bell-telephone-co-250-f-3d-55`
 - cited_by: [Business rationale documentation for AI-driven layoffs](../ai-layoffs/business-rationale-documentation.md)
 - link_to_source: <https://www.courtlistener.com/opinion/773294/michael-rummery-v-illinois-bell-telephone-company#:~:text=not%20required%20to%20keep%20every,may%20lead%20up%20to%20it.>
+
+[Directory index](index.md)

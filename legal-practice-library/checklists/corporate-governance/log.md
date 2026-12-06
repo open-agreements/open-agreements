@@ -1,5 +1,8 @@
 # Corporate Governance Update Log
 
+## 2026-12-05
+* **Update**: content(checklists): reword 57 checklist descriptions without em dashes (3f983bf)
+
 ## 2026-07-06
 * **Update**: Rename review checklists to reviewer checklists (#1631) (d88b1a2)
 

@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ga-sop-cain-touch-enf`, `ga-sop-cain-touch-safe`
 - cited_by: [Stay-or-Pay and Employee Repayment in Georgia](../stay-or-pay/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1300485/caincare-inc-v-ellison/#:~:text=The%20following%20review%20of%20a,loss%20of%20the%20defaulting%20party.>
+
+[Directory index](index.md)

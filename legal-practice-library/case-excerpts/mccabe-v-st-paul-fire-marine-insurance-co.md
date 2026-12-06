@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mccabe-3420-a4-applies-claims-made`
 - cited_by: [Directors and Officers Insurance for Affiliates in New York](../directors-and-officers-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5953242/mccabe-v-st-paul-fire-marine-insurance/#:~:text=We%20further%20conclude%20that%20plaintiffs,exceptions%20for%20claims%2Dmade%20insurance%20policies.>
+
+[Directory index](index.md)

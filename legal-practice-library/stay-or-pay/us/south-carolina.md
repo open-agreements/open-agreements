@@ -166,3 +166,5 @@ Treble damages are discretionary, and in *Rice v. Multimedia, Inc.* the South Ca
 [^sc-sop-dispute-safest]: **S.C. Code Ann. § 41-10-60** — "In case of a dispute over wages, the employer shall give written notice to the employee of the amount of wages which he concedes to be due and shall pay the amount without condition within the time set by this chapter. Acceptance by the employee of the payment does not constitute a release as to the balance of his claim." *S.C. Code Ann. § 41-10-60* <https://www.scstatehouse.gov/code/t41c010.php>
 
 [^sc-sop-treble-safest]: **S.C. Code Ann. § 41-10-80** — "(C) In case of any failure to pay wages due to an employee as required by Section 41-10-40 or 41-10-50 the employee may recover in a civil action an amount equal to three times the full amount of the unpaid wages, plus costs and reasonable attorney's fees as the court may allow. Any civil action for the recovery of wages must be commenced within three years after the wages become due." *S.C. Code Ann. § 41-10-80(C)* <https://www.scstatehouse.gov/code/t41c010.php>
+
+[Directory index](index.md)

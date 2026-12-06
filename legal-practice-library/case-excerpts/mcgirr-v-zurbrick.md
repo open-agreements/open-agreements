@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mcgirr-dram-shop-gift-not-sale`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9410984/mcgirr-v-zurbrick/#:~:text=We%20therefore%20conclude%20that%2C%20for,572%2C%20572%20%5B2d%20Dept%201991%5D).>
+
+[Directory index](index.md)

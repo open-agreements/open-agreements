@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `case-gregg-retroactive`
 - cited_by: [Illinois Consumer Privacy Law (BIPA)](../privacy/us/illinois.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10831566/john-gregg-v-central-transport-llc/#:~:text=We%20hold%20that%20this%20amendment%20applies,BIPA%E2%80%99s%20substantive%20standards%20of%20liability.>
+
+[Directory index](index.md)

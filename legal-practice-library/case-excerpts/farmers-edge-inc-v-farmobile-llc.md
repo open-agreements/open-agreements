@@ -71,3 +71,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `farmers-edge-secrecy-practice`
 - cited_by: [Employee Invention Assignment in Nebraska](../invention-assignment/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4775779/farmers-edge-inc-v-farmobile-llc/#:~:text=Without%20such%20reasonable%20efforts%20or,under%20the%20NTSA%20or%20DTSA.>
+
+[Directory index](index.md)

@@ -4,11 +4,11 @@ title: Employee Invention Assignment in Maryland
 description: >-
   Maryland has no employee-invention-assignment statute, so an assignment clause
   is bounded only by ordinary contract law, the common-law default rules, and
-  the federal patent and copyright overlay — not a California-style own-time
+  the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
-  unless hired to invent — the leading authorities are Maryland-forum federal
-  decisions (Houghton, Crown Cork) rather than state appellate holdings — and a
-  post-employment holdover clause would most likely be tested under Maryland's
+  unless hired to invent (the leading authorities are Maryland-forum federal
+  decisions, Houghton and Crown Cork, rather than state appellate holdings), and
+  a post-employment holdover clause would most likely be tested under Maryland's
   restrictive-covenant reasonableness rule by analogy, with no on-point decision
   found in our review.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/maryland'
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Maryland[^about]
 
-Maryland has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent — the leading authorities are Maryland-forum federal decisions (Houghton, Crown Cork) rather than state appellate holdings — and a post-employment holdover clause would most likely be tested under Maryland's restrictive-covenant reasonableness rule by analogy, with no on-point decision found in our review.
+Maryland has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent (the leading authorities are Maryland-forum federal decisions, Houghton and Crown Cork, rather than state appellate holdings), and a post-employment holdover clause would most likely be tested under Maryland's restrictive-covenant reasonableness rule by analogy, with no on-point decision found in our review.
 
 ## Can a Maryland employer require assignment of every invention? {#statutory-carve-out}
 

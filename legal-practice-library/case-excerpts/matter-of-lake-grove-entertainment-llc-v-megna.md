@@ -62,3 +62,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `exorg-lake-grove-separate-statement`, `lake-grove-separate-statement-rule`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5955560/lake-grove-entertainment-llc-v-megna/#:~:text=Under%20these%20circumstances%E2%80%94i.e.%2C%20when%20items,91%20AD2d%20784%2C%20785%20%5B1982%5D).>
+
+[Directory index](index.md)

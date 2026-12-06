@@ -62,3 +62,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `keller-kept-ownership`, `keller-kept-ownership-q1`
 - cited_by: [Employee Invention Assignment in North Dakota](../invention-assignment/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/423972/louis-j-keller-and-cyril-n-keller-v-clark-equipment-company-and-clark/#:~:text=The%20district%20court%2C%20however%2C%20found,and%20never%20claimed%20sole%20ownership.>
+
+[Directory index](index.md)

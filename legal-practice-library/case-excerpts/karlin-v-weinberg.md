@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `karlin-not-per-se`
 - cited_by: [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2332163/karlin-v-weinberg/#:~:text=In%20sum%2C%20we%20do%20not,public%20interest%20will%20be%20protected.>
+
+[Directory index](index.md)

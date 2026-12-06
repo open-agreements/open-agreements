@@ -42,5 +42,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `legitimate-interests`
 - source_cards: `allstainless-ordinary`, `allstainless-ordinary-competition`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2151844/all-stainless-inc-v-colby/#:~:text=A%20former%20employer%20is%20not,contract%20to%20restrain%20ordinary%20competition.>
+
+[Directory index](index.md)

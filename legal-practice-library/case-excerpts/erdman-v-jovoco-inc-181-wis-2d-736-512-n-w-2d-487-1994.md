@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `wi-er-erdman-timing-cov`, `wi-er-erdman-timing-duty`, `wi-er-erdman-timing-waiver`
 - cited_by: [Employee Expense Reimbursement in Wisconsin](../expense-reimbursement/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1244616/erdman-v-jovoco-inc/#:~:text=Such%20a%20blanket%20authorization%20at,before%20the%20deduction%20is%20made.>
+
+[Directory index](index.md)

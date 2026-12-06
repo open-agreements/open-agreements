@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Colorado
+title: Colorado Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Colorado employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under C.R.S. § 8-2-113's earnings thresholds, notice rule,
   and health-care provider ban.
 resource: 'https://openagreements.org/checklists/non-compete/us/colorado'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Colorado[^about]
+# Colorado Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Colorado employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under C.R.S. § 8-2-113's earnings thresholds, notice rule, and health-care provider ban.
+A clause-by-clause reviewer checklist for Colorado employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under C.R.S. § 8-2-113's earnings thresholds, notice rule, and health-care provider ban.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -161,7 +161,7 @@ The seven items below exist only on this Colorado page: they implement the statu
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Colorado (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Colorado*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/colorado.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Colorado (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Colorado Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/colorado.
 
 [^crs-threshold-execution-year]: **C.R.S. § 8-2-113** — "‘Threshold amount for highly compensated workers’ means the greater of the threshold amount for highly compensated workers as determined by the division of labor standards and statistics in the department of labor and employment: (A) As of August 10, 2022; or (B) At the time the covenant not to compete is executed by the parties." *C.R.S. § 8-2-113(2)(c)(II).* <https://olls.info/crs/crs2025-title-08.pdf>
 
@@ -260,3 +260,5 @@ The seven items below exist only on this Colorado page: they implement the statu
 [^crs-trap-treble]: **C.R.S. § 8-2-113** — "The attorney general may recover three times the amount of any recovery or attempted recovery by an employer in violation of subsection (3)(a) of this section." *C.R.S. § 8-2-113(8)(b).* <https://olls.info/crs/crs2025-title-08.pdf>
 
 [^crs-confidentiality-carveout-gate]: **C.R.S. § 8-2-113** — "A reasonable confidentiality provision or trade secret provision relevant to the employer's business that does not prohibit disclosure of information that arises from the worker's general training, knowledge, skill, or experience, whether gained on the job or otherwise, information that is readily ascertainable to the public, or information that a worker otherwise has a right to disclose as legally protected conduct" *C.R.S. § 8-2-113(3)(b).* <https://olls.info/crs/crs2025-title-08.pdf>
+
+[Directory index](index.md)

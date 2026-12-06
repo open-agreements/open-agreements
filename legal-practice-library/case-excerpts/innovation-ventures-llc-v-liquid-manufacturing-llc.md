@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `business-to-business`, `michigan-statutory-gates`
 - source_cards: `innovation-rule-of-reason`, `mi-innovation-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Michigan](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4239128/innovation-ventures-v-liquid-manufacturing/#:~:text=Commercial%20noncompete%20agreements%20between%20businesses,should%20be%20given%20due%20deference.>
+
+[Directory index](index.md)

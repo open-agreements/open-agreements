@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-bankers-life-networking`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://www.illinoiscourts.gov/Resources/b7c46dde-43d9-4e39-a034-3b88063eaa19/1160687.pdf>
+
+[Directory index](index.md)

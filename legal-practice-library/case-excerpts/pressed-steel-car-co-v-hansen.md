@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pressed-steel-no-express-contract`
 - cited_by: [Employee Invention Assignment in the U.S. Virgin Islands](../invention-assignment/us/virgin-islands.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8773922/pressed-steel-car-co-v-hansen/#:~:text=We%20do%20not%20think%20that,in%20the%20inventions%20in%20question.>
+
+[Directory index](index.md)

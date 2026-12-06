@@ -57,3 +57,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `warner-v-gilbarco-ai-tool-discovery-denied`
 - cited_by: [Privilege risk when legal teams use external AI vendors](../ai-vendors/external-ai-vendor-privilege-risk.md)
 - link_to_source: <https://www.damiencharlotin.com/documents/1977/Warner_v._Gilbarco_USA_10_February_2026.pdf>
+
+[Directory index](index.md)

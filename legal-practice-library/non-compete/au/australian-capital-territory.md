@@ -5,7 +5,7 @@ description: >-
   In the Australian Capital Territory a post-employment non-compete is
   enforceable only so far as it is reasonable to protect a legitimate business
   interest; the Territory has no statutory read-down power, so a court cannot
-  rewrite an overbroad clause — in the Territory's leading case a 24-month
+  rewrite an overbroad clause. In the Territory's leading case a 24-month
   restraint on a general manager was upheld while a parallel restraint failed
   entirely because an overbroad defined term could not be severed or read down.
 resource: >-
@@ -19,7 +19,7 @@ tags:
 
 # Non-Compete Enforceability in the Australian Capital Territory[^about]
 
-In the Australian Capital Territory a post-employment non-compete is enforceable only so far as it is reasonable to protect a legitimate business interest; the Territory has no statutory read-down power, so a court cannot rewrite an overbroad clause — in the Territory's leading case a 24-month restraint on a general manager was upheld while a parallel restraint failed entirely because an overbroad defined term could not be severed or read down.
+In the Australian Capital Territory a post-employment non-compete is enforceable only so far as it is reasonable to protect a legitimate business interest; the Territory has no statutory read-down power, so a court cannot rewrite an overbroad clause. In the Territory's leading case a 24-month restraint on a general manager was upheld while a parallel restraint failed entirely because an overbroad defined term could not be severed or read down.
 
 ## Are employee non-competes enforceable in the Australian Capital Territory? {#enforceability}
 
@@ -256,3 +256,5 @@ Because this is a future legislative matter, employers should treat the timeline
 [^au-draft-existing-terms-continue]: **Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026, Exposure Draft Explanatory Materials** — "Existing post-employment restraint of trade terms in employment arrangements entered into before commencement will continue to apply unless the employment arrangement is varied." *Competition and Fair Work Legislation Amendment (Banning Unfair Non-Competes) Bill 2026 (Cth), Exposure Draft Explanatory Materials, para 2.133.* <https://storage.googleapis.com/files-au-treasury/treasury/p/prj3f00a298602dd09b72b97/page/fil3f010d335755068aab08b_c2026_801178_em.pdf>
 
 [^steadfast-upheld-reform]: **Steadfast ICT Security Pty Ltd v Peak** — "In my view the 24-month restraint period is reasonable having regard to the limited restraint area, the role of Mr Peak in relation to clients to the extent to which it is disclosed by the evidence, and the limitation within the restraint to client or customers of the company with whom he has had direct dealings in the 12 months prior to the termination of his employment." *Steadfast ICT Security Pty Ltd v Peak [2021] ACTSC 199 (Mossop J).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/act/ACTSC/2021/199.html>
+
+[Directory index](index.md)

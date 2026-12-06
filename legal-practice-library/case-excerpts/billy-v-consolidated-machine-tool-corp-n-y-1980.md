@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `billy-ownership-never-enough`, `billy-ownership-never-enough-separateness`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5684463/billy-v-consolidated-machine-tool-corp/#:~:text=But%2C%20such%20liability%20can%20never,the%20shares%20of%20its%20subsidiary.>
+
+[Directory index](index.md)

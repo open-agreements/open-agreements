@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Kentucky
+title: Kentucky Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Kentucky employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the common-law fair-protection standard, the Creech
   new-consideration rule for existing employees, and the temporary health-care
   staffing ban.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Kentucky[^about]
+# Kentucky Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Kentucky employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the common-law fair-protection standard, the Creech new-consideration rule for existing employees, and the temporary health-care staffing ban.
+A clause-by-clause reviewer checklist for Kentucky employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the common-law fair-protection standard, the Creech new-consideration rule for existing employees, and the temporary health-care staffing ban.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -156,7 +156,7 @@ The four items below exist only on this Kentucky page: the common-law fair-prote
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Kentucky (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Kentucky*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/kentucky.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Kentucky (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Kentucky Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/kentucky.
 
 [^ky-creech-incumbent-cover]: **Charles T. Creech, Inc. v. Brown** — "In short, Brown received no consideration from Creech in exchange for signing the Agreement or after he signed the Agreement." *Charles T. Creech, Inc. v. Brown, 433 S.W.3d 345 (Ky. 2014).* <https://www.courtlistener.com/opinion/5444327/charles-t-creech-inc-v-brown/#:~:text=In%20short%2C%20Brown%20received%20no,after%20he%20signed%20the%20Agreement.>
 
@@ -213,3 +213,5 @@ The four items below exist only on this Kentucky page: the common-law fair-prote
 [^ky-krs216724-ban-gate]: **Ky. Rev. Stat. § 216.724** — "Restrict in any manner the employment opportunities of any temporary direct care staff that is contracted with or employed by the agency, including but not limited to contract buy-out provisions or contract non-compete clauses;" *Ky. Rev. Stat. § 216.724(1)(a).* <https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53778>
 
 [^ky-krs216724-void-gate]: **Ky. Rev. Stat. § 216.724** — "Any contract between a health care services agency and temporary direct care staff that does not comply with subsection (1) of this section shall be considered an unfair trade practice and be void pursuant to KRS 365.060." *Ky. Rev. Stat. § 216.724(2).* <https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53778>
+
+[Directory index](index.md)

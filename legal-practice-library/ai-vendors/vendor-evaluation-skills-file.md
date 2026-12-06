@@ -151,3 +151,5 @@ And there is a structural uncertainty in publishing the file itself. Once a publ
 [^morgan-lewis-what-s-new-and-what-s-next-navigati-3]: **Morgan Lewis commentary** — "training data rights remain critical" *Morgan Lewis, What's New and What's Next: Navigating AI in Technology Transactions.* <https://www.morganlewis.com/blogs/sourcingatmorganlewis/2026/01/whats-new-and-whats-next-navigating-ai-in-technology-transactions>
 
 [^nist-ai-rmf-playbook-3]: **NIST AI RMF Playbook** — "neither a checklist nor set of steps to be followed in its entirety" *NIST AI RMF Playbook.* <https://airc.nist.gov/airmf-resources/playbook/>
+
+[Directory index](index.md)

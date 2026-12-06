@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `meacham-v-knolls-atomic-power-laboratory-554-u-s`
 - cited_by: [Disparate impact from AI-skill requirements](../ai-hiring/disparate-impact-ai-skill-requirements.md)
 - link_to_source: <https://www.courtlistener.com/opinion/145789/meacham-v-knolls-atomic-power-laboratory#:~:text=The%20question%20is%20whether%20an,the%20employer%20must%20do%20both.>
+
+[Directory index](index.md)

@@ -744,3 +744,5 @@ This checklist states drafting expectations, not a guarantee of enforceability. 
 [^github-removed-keeps-clones]: **Removing an outside collaborator from an organization repository (GitHub Docs)** — "You are responsible for ensuring that people who have lost access to a repository delete any confidential information or intellectual property. While forks of private repositories are deleted when a collaborator is removed, the person will still retain any local clones of your repository." *Warning; accessed October 3, 2026* <https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/removing-an-outside-collaborator-from-an-organization-repository>
 
 [^p6-aws-iam-role-remains]: **Removing a member account, IAM access roles (AWS Organizations User Guide)** — "When you remove a member account from the organization, any IAM role that was created to enable access by the organization's management account isn't automatically deleted." *Considerations; accessed September 29, 2026* <https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts_remove.html>
+
+[Directory index](index.md)

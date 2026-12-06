@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `adequate-consideration`, `illinois-statutory-gates`
 - source_cards: `fifield-2yr`, `il-fifield-two-years`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Illinois](../checklists/non-compete/us/illinois.md), [Non-Competes in Illinois](../non-compete/us/illinois.md)
+- cited_by: [Illinois Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/illinois.md), [Non-Competes in Illinois](../non-compete/us/illinois.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3148347/fifield-v-premier-dealer-services-inc/#:~:text=Generally%2C%20Illinois%20courts%20have%20held,or%20more%20constitutes%20adequate%20consideration.>
+
+[Directory index](index.md)

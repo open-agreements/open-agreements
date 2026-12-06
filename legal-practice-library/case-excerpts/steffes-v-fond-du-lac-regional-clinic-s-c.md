@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`, `wisconsin-statutory-gates`
 - source_cards: `steffes-selmer-limit-lacks-supreme-court-support`, `steffes-selmer-limit-lacks-supreme-court-support-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
 
 ### steffes-v-fond-du-lac-regional-clinic-s-c-because-the-restrictive-covenant-in-this-405bc447 {#steffes-v-fond-du-lac-regional-clinic-s-c-because-the-restrictive-covenant-in-this-405bc447}
@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`, `wisconsin-statutory-gates`
 - source_cards: `steffes-retirement-plan-statute-applies`, `wi-steffes-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
 
 ### steffes-v-fond-du-lac-regional-clinic-s-c-he-asserts-the-court-erred-in-311dff1d {#steffes-v-fond-du-lac-regional-clinic-s-c-he-asserts-the-court-erred-in-311dff1d}
@@ -52,7 +52,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`, `wisconsin-statutory-gates`
 - source_cards: `steffes-supplemental-retirement-plan-covenant`, `steffes-supplemental-retirement-plan-covenant-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
 
 ### steffes-v-fond-du-lac-regional-clinic-s-c-in-selmer-employees-were-afforded-an-e583a608 {#steffes-v-fond-du-lac-regional-clinic-s-c-in-selmer-employees-were-afforded-an-e583a608}
@@ -61,7 +61,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`, `wisconsin-statutory-gates`
 - source_cards: `steffes-describes-selmer-stock-purchase`, `steffes-describes-selmer-stock-purchase-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
 
 ### steffes-v-fond-du-lac-regional-clinic-s-c-thus-we-limited-the-application-of-a419e714 {#steffes-v-fond-du-lac-regional-clinic-s-c-thus-we-limited-the-application-of-a419e714}
@@ -72,3 +72,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `steffes-selmer-condition-of-employment-limit`
 - cited_by: [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745>
+
+[Directory index](index.md)

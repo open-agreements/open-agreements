@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `connecticut-v-teal-457-u-s-440-1982`
 - cited_by: [Disparate impact from AI-driven performance review](../ai-hiring/disparate-impact-ai-performance-review.md), [Disparate impact from AI-skill requirements](../ai-hiring/disparate-impact-ai-skill-requirements.md)
 - link_to_source: <https://www.courtlistener.com/opinion/110751/connecticut-v-teal#:~:text=We%20hold%20that%20the%20%E2%80%9Cbottom,defense%20to%20such%20a%20case.>
+
+[Directory index](index.md)

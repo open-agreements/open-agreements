@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ga-sop-row-adopt-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Georgia](../stay-or-pay/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7920305/southwest-georgia-area-health-education-center-inc-v-rowell/#:~:text=We%20conclude%20that%20the%20trial,addressed%20in%20Case%20No.%20A01A0504.>
+
+[Directory index](index.md)

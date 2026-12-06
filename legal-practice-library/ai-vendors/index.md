@@ -11,3 +11,5 @@
 * [AI vendor evaluation as an executable skills file](vendor-evaluation-skills-file.md) - Key AI vendor diligence questions for legal teams, including training data, output rights, privacy promises, contract terms, and risk tiers.
 * [Vendor lock-in risk in AI service agreements](vendor-lock-in-risk.md) - Legal and technical AI vendor lock-in risks, including prompts, fine-tunes, embeddings, audit logs, residency terms, and portability rights.
 * [Cross-provider zero-data-retention commitments](zdr-cross-provider-comparison.md) - How zero data retention works in AI provider contracts, what ZDR covers, and which gaps legal teams should check before using AI tools.
+
+[Parent index](../index.md)

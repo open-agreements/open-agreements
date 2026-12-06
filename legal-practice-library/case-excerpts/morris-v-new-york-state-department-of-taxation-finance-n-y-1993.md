@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `morris-domination-plus-wrong`, `morris-domination-plus-wrong-separateness`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2135928/morris-v-new-york-state-department-of-taxation-finance/#:~:text=Generally%2C%20however%2C%20piercing%20the%20corporate,%5B3%5D%2C%20at%202%2D304%20%E2%80%94%202%2D313).>
+
+[Directory index](index.md)

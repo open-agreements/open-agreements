@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mccarthy-t-trault-moffatt-v-air-canada-a-misrepr`, `mccarthy-t-trault-moffatt-v-air-canada-a-misrepr-2`
 - cited_by: [Hallucination indemnification in AI vendor contracts](../ai-vendors/hallucination-indemnification.md)
 - link_to_source: <https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot>
+
+[Directory index](index.md)

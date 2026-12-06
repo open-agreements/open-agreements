@@ -245,3 +245,5 @@ The program does impose entry conditions. Under the ordinary approval route for 
 [^tx-re-ed-22a-052-transfer]: **Tex. Educ. Code § 22A.052 (history note)** — "Added by Acts 2019, 86th Leg., R.S., Ch. 943 (H.B. 3), Sec. 2A.016, eff. September 1, 2019. Transferred, redesignated and amended from Education Code, Section 22.093 by Acts 2025, 89th Leg., R.S., Ch. 1138 (S.B. 571), Sec. 1.08, eff. June 20, 2025." *Tex. Educ. Code § 22A.052 (history note), transferred from § 22.093 by Acts 2025, 89th Leg., R.S., ch. 1138 (S.B. 571), § 1.08.* <https://tcss.legis.texas.gov/resources/ED/htm/ED.22A.htm>
 
 [^tx-re-ed-29-367-notice]: **Tex. Educ. Code § 29.367(b)** — "(b) A private school in which a child with a disability who is a participating child enrolls shall provide to the participating parent a copy of the notice required under Subsection (a)." *Tex. Educ. Code § 29.367(b), added by Acts 2025, 89th Leg., R.S., ch. 2 (S.B. 2), § 2.* <https://tcss.legis.texas.gov/resources/ED/htm/ED.29.htm>
+
+[Directory index](index.md)

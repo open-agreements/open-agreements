@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `snyder-v-beam-technologies-inc-no-24-1136-10th-c`, `snyder-v-beam-technologies-inc-no-24-1136-10th-c-2`
 - cited_by: [Trade-secret leakage into public AI models](../ai-vendors/trade-secret-leakage-containment.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10648006/snyder-v-beam-technologies#:~:text=The%20district%20court%20granted%20summary,trade%20secret%2C%20a%20customer%20list.>
+
+[Directory index](index.md)

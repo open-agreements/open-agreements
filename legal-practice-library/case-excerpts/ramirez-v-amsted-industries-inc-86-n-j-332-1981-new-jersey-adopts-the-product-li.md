@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ramirez-nj-adopts-product-line`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md)
 - link_to_source: <https://static.case.law/nj/86/html/0332-01.html>
+
+[Directory index](index.md)

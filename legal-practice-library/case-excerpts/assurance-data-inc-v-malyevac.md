@@ -44,5 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `remedies`
 - source_cards: `assurance-data-evidence`, `assurance-data-factual-vacuum`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Virginia](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
+- cited_by: [Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1057728/assurance-data-inc-v-malyevac/#:~:text=The%20premise%20running%20through%20Simmons%2C,unenforceable%20in%20a%20factual%20vacuum.>
+
+[Directory index](index.md)

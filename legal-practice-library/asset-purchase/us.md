@@ -79,3 +79,5 @@ The [Online Business Asset Purchase Agreement](/templates/openagreements-online-
 [^p1-i8594-allocation-basis-gain]: **Instructions for Form 8594, allocation of consideration (Internal Revenue Service)** — "An allocation of the purchase price must be made to determine the purchaser's basis in each acquired asset and the seller's gain or loss on the transfer of each asset." *Internal Revenue Service, Instructions for Form 8594 (rev. Nov. 2021), Allocation of consideration (accessed Sept. 29, 2026).* <https://www.irs.gov/instructions/i8594>
 
 [^p1-sba-permit-levels]: **Plan your business, federal, state and local permits (U.S. Small Business Administration)** — "Find out which federal, state, and local permits and licenses you’ll need to run your business." *U.S. Small Business Administration, Plan your business, Buy an existing business or franchise, Licenses and permits (accessed Sept. 29, 2026).* <https://www.sba.gov/counseling/plan-your-business/>
+
+[Directory index](index.md)

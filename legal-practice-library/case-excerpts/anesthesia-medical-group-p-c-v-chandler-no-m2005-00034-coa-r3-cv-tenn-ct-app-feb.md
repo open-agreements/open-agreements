@@ -117,3 +117,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tn-sop-chandler-notice-fact-question`
 - cited_by: [Stay-or-Pay and Employee Repayment in Tennessee](../stay-or-pay/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1052640/anesthesia-medical-group-pc-v-pamela-greer-chandle/#:~:text=While%20they%20may%20show%20that,work%20for%20them%20as%20anticipated.>
+
+[Directory index](index.md)

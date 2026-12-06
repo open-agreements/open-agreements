@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `victor-stanley-inc-v-creative-pipe-inc-250-f-r-d`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://app.midpage.ai/document/victor-stanley-inc-v-creative-8752108>
+
+[Directory index](index.md)

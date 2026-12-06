@@ -8,3 +8,5 @@
 * [Disclose Rights Catalog](disclose-rights-catalog/)
 * [Disclose Sale And Targeted Ad Opt Out](disclose-sale-and-targeted-ad-opt-out/)
 * [Identify Business](identify-business/)
+
+[Parent index](../index.md)

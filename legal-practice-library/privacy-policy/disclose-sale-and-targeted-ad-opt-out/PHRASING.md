@@ -197,3 +197,5 @@ Phrasing library for [REQ-privacy-law.privacy-policy.disclose-sale-and-targeted-
 - detected_by: A only; no action
 - captured: 2026-06-26T18:10:32.587Z
 - link_to_source: <https://www.ice.com/privacy-security-center>
+
+[Directory index](index.md)

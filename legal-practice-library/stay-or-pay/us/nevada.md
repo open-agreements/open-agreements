@@ -166,3 +166,5 @@ Collecting the balance by separate demand or action is safer than withholding pa
 [^nv-sop-608-020-discharge-safe]: **NRS 608.020** — "1. Whenever an employer discharges an employee, the wages and compensation earned and unpaid at the time of such discharge shall become due and payable immediately." *Nev. Rev. Stat. § 608.020(1).* <https://www.leg.state.nv.us/nrs/NRS-608.html>
 
 [^nv-sop-608-030-quit-safe]: **NRS 608.030** — "Whenever an employee resigns or quits his or her employment, the wages and compensation earned and unpaid at the time of the employee’s resignation or quitting must be paid no later than: 1. The day on which the employee would have regularly been paid the wages or compensation; or 2. Seven days after the employee resigns or quits, whichever is earlier." *Nev. Rev. Stat. § 608.030.* <https://www.leg.state.nv.us/nrs/NRS-608.html>
+
+[Directory index](index.md)

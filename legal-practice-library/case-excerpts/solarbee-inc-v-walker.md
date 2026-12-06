@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `solarbee-piia-enforced`
 - cited_by: [Employee Invention Assignment in North Dakota](../invention-assignment/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/931224/solarbee-inc-v-walker/#:~:text=violated%20the%20Proprietary%20Information%20Agreement,or%20services%20offered%20by%20SolarBee.>
+
+[Directory index](index.md)

@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hdv-cabaret-public-performance`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4449370/matter-of-hdv-manhattan-llc-v-tax-appeals-trib-of-the-state-of-new-york/#:~:text=Accordingly%2C%20the%20Tribunal%20rationally%20concluded,Trib.%2C%2085%20AD3d%20at%201346).>
+
+[Directory index](index.md)

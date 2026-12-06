@@ -44,5 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `deringer-limit-of-validity`, `deringer-vt-prediction`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/732308/an-deringer-inc-v-john-m-strough-and-fritz-companies-inc/#:~:text=we%20conclude%20that%20Vermont%20would,the%20limit%20of%20its%20validity.>
+
+[Directory index](index.md)

@@ -173,3 +173,5 @@ For an app business, the seller's steps for each asset are in [Selling an App Bu
 [^d3-github-permanent-loss]: **Recovering your account if you lose your 2FA credentials, no recovery method (GitHub Docs)** — "If you cannot use any recovery methods, you have permanently lost access to your account." *Introduction; accessed September 29, 2026* <https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials>
 
 [^p6-github-original-owner-collaborator]: **Transferring a repository, original owner access (GitHub Docs)** — "The original owner of the repository is added as a collaborator on the transferred repository. Other collaborators to the transferred repository remain intact." *Prerequisites for repository transfers; accessed September 29, 2026* <https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository>
+
+[Directory index](index.md)

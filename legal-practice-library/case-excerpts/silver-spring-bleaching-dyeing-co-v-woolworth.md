@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `silver-spring-directed-discovery`
 - cited_by: [Employee Invention Assignment in Rhode Island](../invention-assignment/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4106016/silver-spring-bleaching-dyeing-co-v-woolworth/#:~:text=under%20its%20direction%2C%20for%20the,formula%20of%20a%20secret%20process%2C>
+
+[Directory index](index.md)

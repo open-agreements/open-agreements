@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Louisiana
+title: Louisiana Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Louisiana employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under La. R.S. 23:921's void-unless-excepted rule,
   parish-naming requirement, two-year cap, and occupation carve-outs.
 resource: 'https://openagreements.org/checklists/non-compete/us/louisiana'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Louisiana[^about]
+# Louisiana Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Louisiana employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under La. R.S. 23:921's void-unless-excepted rule, parish-naming requirement, two-year cap, and occupation carve-outs.
+A clause-by-clause reviewer checklist for Louisiana employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under La. R.S. 23:921's void-unless-excepted rule, parish-naming requirement, two-year cap, and occupation carve-outs.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -163,7 +163,7 @@ The eight items below exist only on this Louisiana page: they implement the stat
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Louisiana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Louisiana*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/louisiana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Louisiana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Louisiana Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/louisiana.
 
 [^la-c-cover]: **La. R.S. 23:921** — "Any person, including a corporation and the individual shareholders of such corporation, who is employed as an agent, servant, or employee may agree with his employer to refrain from carrying on or engaging in a business similar to that of the employer and/or from soliciting customers of the employer within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment." *La. R.S. 23:921(C).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
@@ -252,3 +252,5 @@ The eight items below exist only on this Louisiana page: they implement the stat
 [^la-farris-no-duration-gate]: **Brown & Root Industrial Services, LLC v. Farris** — "In fact, the entire Agreement is devoid of any language, wording, or indication as to the duration of the terms of the contract." *Brown & Root Indus. Servs., LLC v. Farris, 392 So. 3d 424 (La. Ct. App. 2024).* <https://caselaw.findlaw.com/court/la-court-of-appeal/116318576.html>
 
 [^la-b-gate]: **La. R.S. 23:921** — "Any person, including a corporation and the individual shareholders of such corporation, who sells the goodwill of a business may agree with the buyer that the seller or other interested party in the transaction, will refrain from carrying on or engaging in a business similar to the business being sold or from soliciting customers of the business being sold within a specified parish or parishes, or municipality or municipalities, or parts thereof, so long as the buyer, or any person deriving title to the goodwill from him, carries on a like business therein, not to exceed a period of two years from the date of sale." *La. R.S. 23:921(B).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
+
+[Directory index](index.md)

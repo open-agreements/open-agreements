@@ -132,3 +132,5 @@ The ethics layer is not itself privilege law, but it will likely influence what 
 [^forrester-what-you-can-learn-from-shopify-s-ceo]: **Forrester, What You Can Learn From Shopify's CEO's Memo On Workforce AI** — "Executive leadership is crucial to workforce AI efforts: Demystifying myths (such as ‘AI will steal my job if I use it’), establishing the benefits to both the organization and to employees, and painting a picture of the future state are all crucial to driving adoption success." *Forrester, What You Can Learn From Shopify's CEO's Memo On Workforce AI.* <https://www.forrester.com/blogs/what-you-can-learn-from-shopifys-ceos-memo-on-workforce-ai/>
 
 [^digital-commerce-360-internal-memo-shopify-ceo-d]: **Digital Commerce 360, Internal Memo: Shopify CEO Declares AI Non-Optional** — "Artificial intelligence is no longer optional at the ecommerce technology company." *Digital Commerce 360, Internal Memo: Shopify CEO Declares AI Non-Optional.* <https://www.digitalcommerce360.com/2025/04/08/internal-memo-shopify-ceo-declares-ai-non-optional/>
+
+[Directory index](index.md)

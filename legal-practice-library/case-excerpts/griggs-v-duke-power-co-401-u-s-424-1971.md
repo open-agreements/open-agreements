@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `griggs-v-duke-power-co-401-u-s-424-1971`
 - cited_by: [Disparate impact from AI-driven performance review](../ai-hiring/disparate-impact-ai-performance-review.md), [Disparate impact from AI-skill requirements](../ai-hiring/disparate-impact-ai-skill-requirements.md)
 - link_to_source: <https://www.courtlistener.com/opinion/108284/griggs-v-duke-power-co#:~:text=The%20Act%20proscribes%20not%20only,The%20touchstone%20is%20business%20necessity.>
+
+[Directory index](index.md)

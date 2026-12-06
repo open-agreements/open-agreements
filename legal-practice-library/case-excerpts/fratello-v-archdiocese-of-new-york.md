@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fratello-claims-title-vii-and-296`
 - cited_by: [School Policy Compliance in New York: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-york-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8443382/fratello-v-archdiocese-of-new-york/#:~:text=She%20claims%20employment%20discrimination%20by,State%20Executive%20Law%20%C2%A7%20296.>
+
+[Directory index](index.md)

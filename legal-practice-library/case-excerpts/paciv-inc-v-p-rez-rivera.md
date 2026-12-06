@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `paciv-nullity`
 - cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
 - link_to_source: <https://www.lexjuris.com/LEXJURIS/tspr2003/lexj2003084.htm>
+
+[Directory index](index.md)

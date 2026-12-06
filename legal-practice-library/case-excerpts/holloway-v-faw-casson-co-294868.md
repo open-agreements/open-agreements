@@ -33,7 +33,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `holloway-mechanical-rule`, `md-holloway-mechanical-rule`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maryland](../checklists/non-compete/us/maryland.md), [Non-Competes in Maryland](../non-compete/us/maryland.md)
+- cited_by: [Maryland Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maryland.md), [Non-Competes in Maryland](../non-compete/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1991703/holloway-v-faw-casson-co/#:~:text=By%20this%20rule%2C%20the%20divisibility,%E2%80%9Cblue%20penciled%E2%80%9D%20will%20be%20enforced.>
 
 ### holloway-v-faw-casson-co-294868-the-typical-response-in-the-reported-822d91a8 {#holloway-v-faw-casson-co-294868-the-typical-response-in-the-reported-822d91a8}
@@ -42,5 +42,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `holloway-blue-pencil`, `md-holloway-blue-pencil`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Maryland](../checklists/non-compete/us/maryland.md), [Non-Competes in Maryland](../non-compete/us/maryland.md)
+- cited_by: [Maryland Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/maryland.md), [Non-Competes in Maryland](../non-compete/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1991703/holloway-v-faw-casson-co/#:~:text=The%20typical%20response%20in%20the,the%20entire%20agreement%20is%20void.>
+
+[Directory index](index.md)

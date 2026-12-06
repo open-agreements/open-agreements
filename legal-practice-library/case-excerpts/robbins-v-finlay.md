@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `definitions`, `employee-non-compete-enforceability`, `reasonableness-test`, `restrictive-covenants-each-independently-includable`, `severability-and-reformation`
 - source_cards: `narrow-careful-drafting`, `reason-legitimate-interests`, `robbins-legitimate-interests`, `ut-careful-drafting-sev`, `ut-robbins-cov`, `ut-robbins-defs`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Utah](../checklists/non-compete/us/utah.md), [Non-Competes in Utah](../non-compete/us/utah.md)
+- cited_by: [Utah Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/utah.md), [Non-Competes in Utah](../non-compete/us/utah.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1231169/robbins-v-finlay/#:~:text=Covenants%20not%20to%20compete%20are,legitimate%20interests%20of%20the%20employer.>
 
 ### robbins-v-finlay-covenants-not-to-compete-are-enforceable-81d8f402 {#robbins-v-finlay-covenants-not-to-compete-are-enforceable-81d8f402}
@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `robbins-reasonable`
 - cited_by: [Employee Invention Assignment in Utah](../invention-assignment/us/utah.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1231169/robbins-v-finlay/#:~:text=Covenants%20not%20to%20compete%20are,or%20education%20of%20the%20employee.>
+
+[Directory index](index.md)

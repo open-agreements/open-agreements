@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `bollinger-no-rigid-requirements`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/112028/commissioner-v-bollinger/#:~:text=We%20see%20no%20basis%2C%20however%2C,fee)%20that%20the%20Commissioner%20suggests.>
+
+[Directory index](index.md)

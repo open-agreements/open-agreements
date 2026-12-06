@@ -68,3 +68,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hewett-consideration-carveout`
 - cited_by: [Employee Invention Assignment in Colorado](../invention-assignment/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1153604/hewett-v-samsonite-corporation/#:~:text=we%20find%20none%20to%20bolster,of%20invention%20or%20patent%20rights.>
+
+[Directory index](index.md)

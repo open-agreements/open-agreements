@@ -169,3 +169,5 @@ Florida has no general statute requiring private employers to reimburse business
 [^fl-const-wage-definition-federal]: **Fla. Const. art. X, § 24** — "As used in this amendment, the terms ‘Employer,’ ‘Employee’ and ‘Wage’ shall have the meanings established under the federal Fair Labor Standards Act (FLSA) and its implementing regulations." *Fla. Const. art. X, § 24(b)* <https://www.flsenate.gov/Laws/Constitution>
 
 [^fl-const-flsa-construction-federal]: **Fla. Const. art. X, § 24** — "It is intended that case law, administrative interpretations, and other guiding standards developed under the federal FLSA shall guide the construction of this amendment and any implementing statutes or regulations." *Fla. Const. art. X, § 24(f)* <https://www.flsenate.gov/Laws/Constitution>
+
+[Directory index](index.md)

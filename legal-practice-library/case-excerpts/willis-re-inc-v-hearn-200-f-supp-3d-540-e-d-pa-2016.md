@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pa-sop-willis-earned-claw`
 - cited_by: [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7321478/willis-re-inc-v-hearn/#:~:text=Similarly%2C%20under%20Pennsylvania%E2%80%99s%20Wage%20Payment,under%20the%20terms%20of%20employment.%E2%80%9D>
+
+[Directory index](index.md)

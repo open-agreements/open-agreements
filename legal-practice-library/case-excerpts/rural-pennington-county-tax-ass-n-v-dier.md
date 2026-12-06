@@ -69,3 +69,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dier-recitations`
 - cited_by: [Employee Invention Assignment in South Dakota](../invention-assignment/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2135639/rural-pennington-county-tax-assn-v-dier/#:~:text=Various%20recitations%20of%20the%20rules,his%20employee%20can%20be%20found.>
+
+[Directory index](index.md)

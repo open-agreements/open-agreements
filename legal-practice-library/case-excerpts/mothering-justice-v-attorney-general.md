@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mothering-justice-adopt-and-amend`
 - cited_by: [Wage and Hour Law in Michigan](../wage-and-hour/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10094334/mothering-justice-v-attorney-general/#:~:text=We%20hold%20that%20this%20decision,set%20forth%20in%20this%20opinion.>
+
+[Directory index](index.md)

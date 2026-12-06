@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ky-sop-waters-contract-enf`, `ky-sop-waters-contract-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Kentucky](../stay-or-pay/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1871666/waters-v-city-of-pioneer-village/#:~:text=Waters%20further%20agreed%20that%20if,it%20is%20explained%20to%E2%80%9D%20Waters.>
+
+[Directory index](index.md)

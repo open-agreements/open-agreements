@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `nea-intentional-harm`
 - cited_by: [NVCA Voting Agreement Reviewer Checklist](../checklists/venture-financing/nvca-voting-agreement.md), [Reviewing the NVCA Voting Agreement](../startup-financing/nvca-voting-agreement.md)
 - link_to_source: <https://courts.delaware.gov/Opinions/Download.aspx?id=347110>
+
+[Directory index](index.md)

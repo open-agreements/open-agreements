@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `harper-equitable-showing-required`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2593777/harper-v-delaware-valley-broadcasters-inc/#:~:text=On%20the%20contrary%2C%20the%20case,equitable%20considerations%20require%20such%20action.>
+
+[Directory index](index.md)

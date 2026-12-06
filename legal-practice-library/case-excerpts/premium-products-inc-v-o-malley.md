@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `premium-partial-enforcement-record`
 - cited_by: [Employee Non-Solicitation Agreements in New York](../non-solicitation/us/new-york.md)
 - link_to_source: <https://www.nycourts.gov/REPORTER/3dseries/2026/2026_00918.htm>
+
+[Directory index](index.md)

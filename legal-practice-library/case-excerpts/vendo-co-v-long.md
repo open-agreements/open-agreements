@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vendo-general-skill`
 - cited_by: [Employee Invention Assignment in Georgia](../invention-assignment/us/georgia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1207690/vendo-company-v-long/#:~:text=all%20the%20skill%20he%20has,the%20property%20of%20the%20employer.>
+
+[Directory index](index.md)

@@ -79,3 +79,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `emeco-rewrite-restraints`
 - cited_by: [Non-Competes in Australia](../non-compete/au.md), [Non-Compete Enforceability in Western Australia](../non-compete/au/western-australia.md)
 - link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/wa/WASC/2012/348.html>
+
+[Directory index](index.md)

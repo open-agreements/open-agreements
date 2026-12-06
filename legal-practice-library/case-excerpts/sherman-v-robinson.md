@@ -56,3 +56,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sherman-dram-shop-knowledge-inferred`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5690932/sherman-v-robinson/#:~:text=While%20section%2011%2D101%20does%20not,Jacket%2C%20L%201983%2C%20ch%20641).>
+
+[Directory index](index.md)

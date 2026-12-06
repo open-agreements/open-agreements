@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cytogel-erie-guess`
 - cited_by: [Employee Invention Assignment in Louisiana](../invention-assignment/us/louisiana.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-laed-2_16-cv-13987/pdf/USCOURTS-laed-2_16-cv-13987-6.pdf>
+
+[Directory index](index.md)

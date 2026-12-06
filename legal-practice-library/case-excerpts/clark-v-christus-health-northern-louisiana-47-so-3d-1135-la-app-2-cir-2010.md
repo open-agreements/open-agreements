@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-clark-no-term`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2538290/clark-v-christus-health-northern-louisiana/#:~:text=No%20term%20was%20attached%20to,the%20offer%20of%20the%20employment.>
+
+[Directory index](index.md)

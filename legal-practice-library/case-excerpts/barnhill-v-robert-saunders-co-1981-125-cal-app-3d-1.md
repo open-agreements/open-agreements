@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-barnhill-no-setoff`
 - cited_by: [Stay-or-Pay and Employee Repayment in California](../stay-or-pay/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2113705/barnhill-v-robert-saunders-co/#:~:text=We%20conclude%20that%20an%20employer,any%20wages%20due%20that%20employee.>
+
+[Directory index](index.md)

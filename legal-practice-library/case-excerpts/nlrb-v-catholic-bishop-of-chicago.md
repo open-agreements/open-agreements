@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 - source_cards: `catholic-bishop-facts`
 - cited_by: [School Policy Compliance in New Jersey: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/new-jersey-employee-handbooks.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USREPORTS-440/pdf/USREPORTS-440-490.pdf>
+
+[Directory index](index.md)

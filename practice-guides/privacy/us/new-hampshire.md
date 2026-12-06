@@ -4,7 +4,7 @@ title: New Hampshire Consumer Privacy Law (NHPA)
 description: >-
   The New Hampshire Privacy Act gives New Hampshire consumers rights over their
   personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — a member of the Virginia/Connecticut
+  controllers above defined thresholds. A member of the Virginia/Connecticut
   family of state privacy laws, it is enforced exclusively by the Attorney
   General with no private right of action and a cure period that became
   discretionary after 2025.
@@ -17,7 +17,7 @@ tags:
 
 # New Hampshire Consumer Privacy Law (NHPA)[^about]
 
-The New Hampshire Privacy Act gives New Hampshire consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — a member of the Virginia/Connecticut family of state privacy laws, it is enforced exclusively by the Attorney General with no private right of action and a cure period that became discretionary after 2025.
+The New Hampshire Privacy Act gives New Hampshire consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. A member of the Virginia/Connecticut family of state privacy laws, it is enforced exclusively by the Attorney General with no private right of action and a cure period that became discretionary after 2025.
 
 ## Does the New Hampshire Privacy Act apply to your business? {#does-nhpa-apply}
 

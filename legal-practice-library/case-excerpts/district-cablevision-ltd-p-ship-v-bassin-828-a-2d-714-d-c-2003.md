@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dc-sop-cablevision-profitable-default`
 - cited_by: [Stay-or-Pay and Employee Repayment in the District of Columbia](../stay-or-pay/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1962755/district-cablevision-limited-partnership-v-bassin/#:~:text=Where%20the%20liquidated%20damages%20provision,be%20void%20as%20a%20penalty.%E2%80%9D>
+
+[Directory index](index.md)

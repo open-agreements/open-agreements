@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ma-weems-contingent-bonus`
 - cited_by: [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6579911/weems-v-citigroup-inc/#:~:text=In%20other%20words%2C%20this%20part,defined%20period%20after%20the%20award.>
+
+[Directory index](index.md)

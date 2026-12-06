@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `witmer-knowledge`
 - cited_by: [Employee Invention Assignment in Arkansas](../invention-assignment/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3273288/witmer-v-arkansas-dailies-inc/#:~:text=For%20example%20where%20the%20particular,the%20property%20of%20his%20employer.>
+
+[Directory index](index.md)

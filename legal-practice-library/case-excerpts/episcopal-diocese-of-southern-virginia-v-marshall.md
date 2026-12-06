@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `va-re-marshall-holding`
 - cited_by: [School Policy Compliance in Virginia: Discrimination Law and Religious Employers](../school-policy-compliance/us/virginia-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10004269/the-episcopal-diocese-of-southern-virginia-v-robert-k-marshall/#:~:text=Accordingly%2C%20we%20hold%20that%20the,16%20of%20the%20Virginia%20Constitution.>
+
+[Directory index](index.md)

@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `assignment-and-successors`, `california-statutory-gates`, `customer-nonsolicitation`, `sale-of-business`
 - source_cards: `ca-fillpoint-assignment`, `ca-fillpoint-gate`, `fillpoint-void`, `q6-fillpoint-void`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — California](../checklists/non-compete/us/california.md), [Non-Competes in California](../non-compete/us/california.md)
+- cited_by: [California Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/california.md), [Non-Competes in California](../non-compete/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5811287/fillpoint-llc-v-maas/#:~:text=In%20this%20case%2C%20when%20we,and%20unenforceable%20under%20California%20law.>
 
 ### fillpoint-llc-v-maas-to-review-at-this-point-in-23e9cca6 {#fillpoint-llc-v-maas-to-review-at-this-point-in-23e9cca6}
@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `closing-confidentiality-covenant-signing`
 - cited_by: [Small-Business Asset Purchase Agreements: After Closing](../asset-purchase-after-closing/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5811287/fillpoint-llc-v-maas/#:~:text=We%20agree%20with%20Fillpoint%20that,and%20must%20be%20read%20together.>
+
+[Directory index](index.md)

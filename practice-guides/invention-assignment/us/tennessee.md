@@ -4,13 +4,12 @@ title: Employee Invention Assignment in Tennessee
 description: >-
   Tennessee has no employee-invention-assignment statute, so an assignment
   clause is bounded only by ordinary contract law, the common-law default rules,
-  and the federal patent and copyright overlay — not a California-style own-time
+  and the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the inventor owns
-  unless hired to invent; the closest Tennessee-linked authority shows Tennessee
-  courts enforcing broad written assignment clauses as contracts, and a
-  post-employment holdover clause would most likely be tested under Tennessee's
-  restrictive-covenant reasonableness doctrine — now reinforced, for
-  noncompetes, by the 2026 statute at T.C.A. §§ 50-1-210 and 50-1-211.
+  unless hired to invent; the closest Tennessee-linked authority involves a
+  broad written assignment clause, and a post-employment holdover clause would
+  most likely be tested under Tennessee's restrictive-covenant reasonableness
+  doctrine.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/tennessee'
 timestamp: '2026-07-02'
 tags:
@@ -20,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Tennessee[^about]
 
-Tennessee has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the closest Tennessee-linked authority shows Tennessee courts enforcing broad written assignment clauses as contracts, and a post-employment holdover clause would most likely be tested under Tennessee's restrictive-covenant reasonableness doctrine — now reinforced, for noncompetes, by the 2026 statute at T.C.A. §§ 50-1-210 and 50-1-211.
+Tennessee has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent; the closest Tennessee-linked authority involves a broad written assignment clause, and a post-employment holdover clause would most likely be tested under Tennessee's restrictive-covenant reasonableness doctrine.
 
 ## Can a Tennessee employer require assignment of every invention? {#statutory-carve-out}
 

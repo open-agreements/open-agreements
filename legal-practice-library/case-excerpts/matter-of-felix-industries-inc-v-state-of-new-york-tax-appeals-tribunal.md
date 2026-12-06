@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `felix-register-despite-no-liability`, `felix-reporting-duty`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6084758/felix-industries-inc-v-state-of-new-york-tax-appeals-tribunal/#:~:text=Contrary%20to%20petitioner%E2%80%99s%20assertions%2C%20the,of%20Tax%20Law%20article%2028.>
+
+[Directory index](index.md)

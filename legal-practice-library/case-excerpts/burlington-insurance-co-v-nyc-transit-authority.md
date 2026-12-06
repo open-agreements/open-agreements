@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `burlington-caused-in-whole-or-part-proximate`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4397337/the-burlington-insurance-company-v-nyc-transit-authority/#:~:text=We%20conclude%20that%20where%20an,fault%20for%20the%20underlying%20harm.>
+
+[Directory index](index.md)

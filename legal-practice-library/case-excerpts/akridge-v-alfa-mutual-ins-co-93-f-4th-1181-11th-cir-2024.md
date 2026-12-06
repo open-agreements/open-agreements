@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `akridge-v-alfa-mutual-ins-co-11th-cir`
 - cited_by: [AI-driven layoffs: without cause or redundancy in U.S. employment law](../ai-layoffs/ai-layoff-without-cause-vs-redundancy-us.md)
 - link_to_source: <https://law.justia.com/cases/federal/appellate-courts/ca11/22-12045/22-12045-2024-02-16.html#:~:text=They%20ultimately%20decided%20to%20terminate,were%20absorbed%20by%20other%20employees.>
+
+[Directory index](index.md)

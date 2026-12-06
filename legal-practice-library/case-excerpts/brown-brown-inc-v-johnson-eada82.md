@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `brown-remand-signing-timing`
 - cited_by: [Employee Non-Solicitation Agreements in New York](../non-solicitation/us/new-york.md)
 - link_to_source: <https://www.nycourts.gov/reporter/3dseries/2018/2018_00728.htm>
+
+[Directory index](index.md)

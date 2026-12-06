@@ -4,9 +4,9 @@ title: >-
   Privacy Policies: What U.S. State Privacy Laws Require a Business to Post,
   Say, and Honor
 description: >-
-  The cross-state framework for consumer privacy policies — who must post one,
+  The cross-state framework for consumer privacy policies (who must post one,
   what it must disclose, which consumer rights and consent duties attach, and
-  who enforces it — with links to every state's practice note and the 50-state
+  who enforces it), with links to every state's practice note and the 50-state
   survey.
 resource: 'https://openagreements.org/practice-guides/privacy/us'
 timestamp: '2026-11-28'
@@ -16,7 +16,7 @@ tags:
 
 # Privacy Policies: What U.S. State Privacy Laws Require a Business to Post, Say, and Honor[^about]
 
-The cross-state framework for consumer privacy policies — who must post one, what it must disclose, which consumer rights and consent duties attach, and who enforces it — with links to every state's practice note and the 50-state survey.
+The cross-state framework for consumer privacy policies (who must post one, what it must disclose, which consumer rights and consent duties attach, and who enforces it), with links to every state's practice note and the 50-state survey.
 
 ## Which businesses are required to post a privacy policy? {#who-must-post-a-privacy-policy}
 
@@ -143,3 +143,5 @@ In the baseline states, enforcement runs through general consumer-protection and
 [^q5-ftc5-deceptive]: **FTC Act § 5** — "Unfair methods of competition in or affecting commerce, and unfair or deceptive acts or practices in or affecting commerce, are hereby declared unlawful." *15 U.S.C. § 45(a)(1).* <https://www.law.cornell.edu/uscode/text/15/45#:~:text=Unfair%20methods%20of%20competition%20in,commerce%2C%20are%20hereby%20declared%20unlawful.>
 
 [^ga-fbpa-private-suit]: **O.C.G.A. § 10-1-399** — "any person who suffers injury or damages as a result of a violation of Chapter 5B of this title, as a result of consumer acts or practices in violation of this part, as a result of office supply transactions in violation of this part or whose business or property has been injured or damaged as a result of such violations may bring an action individually, but not in a representative capacity" *O.C.G.A. § 10-1-399(a).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A6FX3-0RK3-RWYN-91FC-00008-00>
+
+[Directory index](index.md)

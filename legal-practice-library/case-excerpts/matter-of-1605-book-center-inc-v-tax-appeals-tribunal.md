@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `book-center-expansive-terms`
 - cited_by: [Sales Tax on Ticketed Events Under New York Law](../ticketed-event-sales-tax/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1982325/1605-book-center-inc-v-tax-appeals-tribunal/#:~:text=These%20terms%20are%20expansively%20defined,in%20the%20way%20appellant%20urges.>
+
+[Directory index](index.md)

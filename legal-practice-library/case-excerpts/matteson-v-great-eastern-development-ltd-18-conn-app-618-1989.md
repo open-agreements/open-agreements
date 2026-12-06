@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ct-matteson-expenses-contract-remedies`
 - cited_by: [Employee Expense Reimbursement in Connecticut](../expense-reimbursement/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7904757/matteson-v-great-eastern-development-ltd/#:~:text=Although%20it%20appears%20from%20the,of%20expenses%20under%20the%20contract.>
+
+[Directory index](index.md)

@@ -71,3 +71,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `fletcher-separateness-facts-checklist`, `fletcher-separateness-facts-credited`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7034227/fletcher-v-atex-inc/#:~:text=Significantly%2C%20the%20plaintiffs%20have%20not,for%20the%20corporation%E2%80%99s%20day%2Dto%2Dday%20business.>
+
+[Directory index](index.md)

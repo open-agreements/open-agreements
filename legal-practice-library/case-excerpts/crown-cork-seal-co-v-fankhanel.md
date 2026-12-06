@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `crown-cork-contract-basis`, `crown-cork-contract-controls`, `crown-cork-contract-controls-practice`
 - cited_by: [Employee Invention Assignment in Maryland](../invention-assignment/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1465945/crown-cork-seal-co-v-fankhanel/#:~:text=an%20invention%20made%20incidentally%20by,transfer%20ownership%20to%20his%20employer>
+
+[Directory index](index.md)

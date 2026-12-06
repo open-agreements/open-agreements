@@ -3,10 +3,10 @@ type: State Law Practice Guide
 title: Michigan Consumer Privacy Law
 description: >-
   Michigan has no comprehensive consumer-privacy act. The operative state laws
-  are sectoral — the Preservation of Personal Privacy Act (a
+  are sectoral: the Preservation of Personal Privacy Act (a
   reading-and-viewing-records law with a private right of action and an active
   class-action docket), the Identity Theft Protection Act's breach-notice duty,
-  and the Michigan Consumer Protection Act — plus the federal overlay (FTC Act §
+  and the Michigan Consumer Protection Act, plus the federal overlay (FTC Act §
   5, GLBA, HIPAA, COPPA).
 resource: 'https://openagreements.org/practice-guides/privacy/us/michigan'
 timestamp: '2026-11-28'
@@ -17,7 +17,7 @@ tags:
 
 # Michigan Consumer Privacy Law[^about]
 
-Michigan has no comprehensive consumer-privacy act. The operative state laws are sectoral — the Preservation of Personal Privacy Act (a reading-and-viewing-records law with a private right of action and an active class-action docket), the Identity Theft Protection Act's breach-notice duty, and the Michigan Consumer Protection Act — plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+Michigan has no comprehensive consumer-privacy act. The operative state laws are sectoral: the Preservation of Personal Privacy Act (a reading-and-viewing-records law with a private right of action and an active class-action docket), the Identity Theft Protection Act's breach-notice duty, and the Michigan Consumer Protection Act, plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 
 ## Which privacy laws apply to your business in Michigan? {#which-privacy-laws-apply}
 

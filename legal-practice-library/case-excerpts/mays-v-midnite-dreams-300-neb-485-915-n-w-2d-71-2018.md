@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ne-er-mays-waiver`, `ne-mays-no-waiver-wage-hour-act`
 - cited_by: [Employee Expense Reimbursement in Nebraska](../expense-reimbursement/us/nebraska.md), [Wage and Hour Law in Nebraska](../wage-and-hour/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4541306/mays-v-midnite-dreams/#:~:text=The%20appellants%20fail%20to%20cite,for%20such%20in%20the%20WHA.>
+
+[Directory index](index.md)

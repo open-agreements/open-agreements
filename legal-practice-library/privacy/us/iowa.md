@@ -4,10 +4,10 @@ title: Iowa Consumer Privacy Law (ICDPA)
 description: >-
   The Iowa Consumer Data Protection Act gives Iowa consumers rights over their
   personal data and imposes notice, contracting, and sensitive-data duties on
-  controllers above defined thresholds — one of the most business-favorable
-  state privacy laws, it is enforced exclusively by the Attorney General with a
-  90-day cure period, treats sensitive data on a notice-and-opt-out basis, and
-  provides no private right of action.
+  controllers above defined thresholds. One of the most business-favorable state
+  privacy laws, it is enforced exclusively by the Attorney General with a 90-day
+  cure period, treats sensitive data on a notice-and-opt-out basis, and provides
+  no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/iowa'
 timestamp: '2026-06-05'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Iowa Consumer Privacy Law (ICDPA)[^about]
 
-The Iowa Consumer Data Protection Act gives Iowa consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on controllers above defined thresholds — one of the most business-favorable state privacy laws, it is enforced exclusively by the Attorney General with a 90-day cure period, treats sensitive data on a notice-and-opt-out basis, and provides no private right of action.
+The Iowa Consumer Data Protection Act gives Iowa consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on controllers above defined thresholds. One of the most business-favorable state privacy laws, it is enforced exclusively by the Attorney General with a 90-day cure period, treats sensitive data on a notice-and-opt-out basis, and provides no private right of action.
 
 ## Does the Iowa Consumer Data Protection Act apply to your business? {#does-icdpa-apply}
 
@@ -80,3 +80,5 @@ A controller that cures within the 90-day window and certifies the cure in writi
 [^stat-715d8-cure]: **Iowa Code § 715D.8** — "Prior to initiating any action under this chapter, the attorney general shall provide a controller or processor ninety days’ written notice identifying the specific provisions of this chapter the attorney general alleges have been or are being violated. If within the ninety-day period, the controller or processor cures the noticed violation and provides the attorney general an express written statement that the alleged violations have been cured and that no further such violations shall occur, no action shall be initiated against the controller or processor." *Iowa Code § 715D.8(2).* <https://www.legis.iowa.gov/docs/code/2025/715D.8.pdf>
 
 [^stat-715d8-penalty]: **Iowa Code § 715D.8** — "If a controller or processor continues to violate this chapter following the cure period in subsection 2 or breaches an express written statement provided to the attorney general under that subsection, the attorney general may initiate an action in the name of the state and may seek an injunction to restrain any violations of this chapter and civil penalties of up to seven thousand five hundred dollars for each violation under this chapter." *Iowa Code § 715D.8(3).* <https://www.legis.iowa.gov/docs/code/2025/715D.8.pdf>
+
+[Directory index](index.md)

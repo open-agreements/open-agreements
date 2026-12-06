@@ -181,3 +181,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `steadfast-tested-at-contract`, `steadfast-tested-at-contract-gl`, `steadfast-tested-at-contract-tolling`
 - cited_by: [Non-Compete Enforceability in the Australian Capital Territory](../non-compete/au/australian-capital-territory.md)
 - link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/act/ACTSC/2021/199.html>
+
+[Directory index](index.md)

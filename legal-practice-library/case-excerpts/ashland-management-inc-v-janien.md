@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ashland-secrecy-first`
 - cited_by: [Trade-Secret Confidentiality Duration in the United States](../trade-secrets/us/confidentiality-duration.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2065301/ashland-management-inc-v-janien/#:~:text=As%20these%20considerations%20demonstrate%2C%20a,2%2D32%2C%202%2D48%20%E2%80%94%202%2D49%20%5B1993%5D).>
+
+[Directory index](index.md)

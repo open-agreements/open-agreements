@@ -31,7 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`, `south-dakota-statutory-gates`
 - source_cards: `franklin-overbroad-goodwill`, `sd-franklin-similar-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Dakota](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
+- cited_by: [South Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/901375/franklin-v-forever-venture-inc/#:~:text=Therefore%2C%20to%20the%20extent%20that,void%20as%20against%20public%20policy.>
 
 ### franklin-v-forever-venture-inc-we-conclude-that-a-determination-of-ebcbf27a {#franklin-v-forever-venture-inc-we-conclude-that-a-determination-of-ebcbf27a}
@@ -49,5 +49,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `overbroad-covenants`, `severability-and-reformation`
 - source_cards: `franklin-partial-enforcement`, `sd-franklin-partial-sev`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Dakota](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
+- cited_by: [South Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/901375/franklin-v-forever-venture-inc/#:~:text=Yet%2C%20despite%20the%20covenant%20being,not%20invalidate%20the%20entire%20provision.>
+
+[Directory index](index.md)

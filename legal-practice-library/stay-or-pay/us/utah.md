@@ -190,3 +190,5 @@ Where the employer separated the employee, if final wages are not paid within 24
 [^ut-sop-final-pay-resignation-safest]: **Utah Code 34-28-5** — "If an employee does not have a written contract for a definite period and resigns the employee's employment, the wages earned and unpaid together with any deposit held by the employer and properly belonging to the resigned employee for the performance of the employee's employment duties become due and payable on the next regular payday." *Utah Code § 34-28-5(2)* <https://le.utah.gov/xcode/Title34/Chapter28/34-28-S5.html>
 
 [^ut-sop-final-pay-continuing-wages-safest]: **Utah Code 34-28-5** — "In case of failure to pay wages due an employee within 24 hours of written demand, the wages of the employee shall continue from the date of demand until paid, but in no event to exceed 60 days, at the same rate that the employee received at the time of separation." *Utah Code § 34-28-5(1)(c)(i)* <https://le.utah.gov/xcode/Title34/Chapter28/34-28-S5.html>
+
+[Directory index](index.md)

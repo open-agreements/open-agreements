@@ -181,3 +181,5 @@ Perhaps yes when the tool's voice, reading, summarization, or keyboard features 
 [^google-accessibility-help-google-workspace-admin]: **Google Accessibility Help, Google Workspace admin guide to accessibility** — "To make it easier for companies, educational institutions, and government agencies to comply with accessibility standards, we provide transparent information about how our products currently work for people with disabilities." *Google Accessibility Help, Google Workspace admin guide to accessibility.* <https://support.google.com/accessibility/answer/2821355?hl=en>
 
 [^new-jersey-division-on-civil-rights-guidance-on-3]: **New Jersey Division on Civil Rights, Guidance on Algorithmic Discrimination and the New Jersey Law Against Discrimination** — "precludes or impedes" *New Jersey Division on Civil Rights, Guidance on Algorithmic Discrimination and the New Jersey Law Against Discrimination.* <https://www.nj.gov/oag/newsreleases25/2025-0108_DCR-Guidance-on-Algorithmic-Discrimination.pdf>
+
+[Directory index](index.md)

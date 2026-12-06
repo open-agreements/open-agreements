@@ -84,3 +84,5 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `guth-limitless`, `guth-limitless-public-policy`
 - cited_by: [Employee Invention Assignment in Indiana](../invention-assignment/us/indiana.md), [Employee Invention Assignment in Wisconsin](../invention-assignment/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1549623/guth-v-minnesota-mining-mfg-co/#:~:text=Upon%20the%20facts%20peculiar%20to,were%20contrary%20to%20public%20policy.>
+
+[Directory index](index.md)

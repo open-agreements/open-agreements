@@ -36,7 +36,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `common-law-reasonableness`, `definitions`, `remedies`, `rhode-island-statutory-gates`
 - source_cards: `durapin-elements-defs`, `durapin-elements-gates`, `durapin-elements-rem`, `durapin-enforcement-elements`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Rhode Island](../checklists/non-compete/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
+- cited_by: [Rhode Island Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=Before%20a%20court%20reaches%20this,of%20a%20business%2C%20Restatement%20(Second)>
 
 ### durapin-inc-v-american-products-inc-even-under-this-approach-a-court-ac4bc09e {#durapin-inc-v-american-products-inc-even-under-this-approach-a-court-ac4bc09e}
@@ -45,7 +45,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `durapin-no-further-sev`, `durapin-no-further-than-necessary`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Rhode Island](../checklists/non-compete/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
+- cited_by: [Rhode Island Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=Even%20under%20this%20approach%20a,protect%20a%20promisee%E2%80%99s%20legitimate%20interests.>
 
 ### durapin-inc-v-american-products-inc-however-since-such-provisions-are-not-07e9f397 {#durapin-inc-v-american-products-inc-however-since-such-provisions-are-not-07e9f397}
@@ -54,7 +54,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `restrictive-covenants-each-independently-includable`
 - source_cards: `durapin-baseline-cov`, `durapin-reasonableness-baseline`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Rhode Island](../checklists/non-compete/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
+- cited_by: [Rhode Island Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=However%2C%20since%20such%20provisions%20are,in%20whose%20favor%20it%20runs.>
 
 ### durapin-inc-v-american-products-inc-we-believe-this-is-the-appropriate-59c4d814 {#durapin-inc-v-american-products-inc-we-believe-this-is-the-appropriate-59c4d814}
@@ -63,7 +63,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `holdover-clause-limit`, `severability-and-reformation`
 - source_cards: `durapin-partial-enforcement`, `durapin-partial-enforcement-practice`, `durapin-partial-sev`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Rhode Island](../checklists/non-compete/us/rhode-island.md), [Employee Invention Assignment in Rhode Island](../invention-assignment/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
+- cited_by: [Rhode Island Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/rhode-island.md), [Employee Invention Assignment in Rhode Island](../invention-assignment/us/rhode-island.md), [Non-Competes in Rhode Island](../non-compete/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=We%20believe%20this%20is%20the,the%20part%20of%20the%20promisee.>
 
 ### durapin-inc-v-american-products-inc-when-considering-the-validity-of-a-66a2b293 {#durapin-inc-v-american-products-inc-when-considering-the-validity-of-a-66a2b293}
@@ -74,3 +74,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `durapin-reasonableness-crucial`
 - cited_by: [Employee Invention Assignment in Rhode Island](../invention-assignment/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=When%20considering%20the%20validity%20of,particular%20circumstances%20surrounding%20the%20agreement.>
+
+[Directory index](index.md)

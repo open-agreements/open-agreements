@@ -4,10 +4,10 @@ title: Rhode Island Consumer Privacy Law (RIDTPPA)
 description: >-
   The Rhode Island Data Transparency and Privacy Protection Act, effective
   January 1, 2026, sets information-sharing-practices disclosure duties for
-  commercial websites and broader controller obligations — sensitive-data
-  consent and processor contracts — on for-profit entities above defined
-  customer thresholds, enforced exclusively by the Attorney General with no
-  private right of action.
+  commercial websites and broader controller obligations (sensitive-data consent
+  and processor contracts) on for-profit entities above defined customer
+  thresholds, enforced exclusively by the Attorney General with no private right
+  of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/rhode-island'
 timestamp: '2026-06-06'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Rhode Island Consumer Privacy Law (RIDTPPA)[^about]
 
-The Rhode Island Data Transparency and Privacy Protection Act, effective January 1, 2026, sets information-sharing-practices disclosure duties for commercial websites and broader controller obligations — sensitive-data consent and processor contracts — on for-profit entities above defined customer thresholds, enforced exclusively by the Attorney General with no private right of action.
+The Rhode Island Data Transparency and Privacy Protection Act, effective January 1, 2026, sets information-sharing-practices disclosure duties for commercial websites and broader controller obligations (sensitive-data consent and processor contracts) on for-profit entities above defined customer thresholds, enforced exclusively by the Attorney General with no private right of action.
 
 ## Does the Rhode Island privacy law apply to your business? {#does-ridtppa-apply}
 
@@ -74,3 +74,5 @@ A violation of the chapter is treated as a violation of the general regulatory p
 [^stat-8-ag]: **R.I. Gen. Laws § 6-48.1-8** — "The attorney general shall have sole enforcement authority of the provisions of this chapter and may enforce a violation of this chapter pursuant to:" *R.I. Gen. Laws § 6-48.1-8(b).* <https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/6-48.1-8.htm>
 
 [^stat-8-fine]: **R.I. Gen. Laws § 6-48.1-8** — "A violation of this chapter constitutes a violation of the general regulatory provisions of commercial law in this title and shall constitute a deceptive trade practice in violation of chapter 13.1 of this title" *R.I. Gen. Laws § 6-48.1-8(a).* <https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/6-48.1-8.htm>
+
+[Directory index](index.md)

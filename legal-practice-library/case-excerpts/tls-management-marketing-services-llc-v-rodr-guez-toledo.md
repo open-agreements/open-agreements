@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `tls-rodriguez`
 - cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Trade-Secret Confidentiality Duration in the United States](../trade-secrets/us/confidentiality-duration.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4769672/tls-mgmt-and-mktg-ser-llc-v-rodriguez-toledo/#:~:text=We%20reverse%20because%20TLS%20failed,broad%20as%20to%20be%20unenforceable.>
+
+[Directory index](index.md)

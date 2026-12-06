@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `idaho-hill-actual-indicia-over-labels`
 - cited_by: [Wage and Hour Law in Idaho](../wage-and-hour/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1262749/state-ex-rel-dept-of-labor-indus-serv-v-hill/#:~:text=When%20determining%20whether%20there%20exists,indicia%20of%20such%20a%20relationship.>
+
+[Directory index](index.md)

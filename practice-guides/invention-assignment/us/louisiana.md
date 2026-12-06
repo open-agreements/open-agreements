@@ -2,7 +2,7 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Louisiana
 description: >-
-  Louisiana — a civil-law jurisdiction — has no employee-invention-assignment
+  Louisiana, a civil-law jurisdiction, has no employee-invention-assignment
   statute, so an assignment clause is an ordinary Civil Code contract bounded by
   the federal patent overlay, not by a California-style own-time carve-out or
   notice requirement. Absent a written assignment the federal inventor-first
@@ -18,7 +18,7 @@ tags:
 
 # Employee Invention Assignment in Louisiana[^about]
 
-Louisiana — a civil-law jurisdiction — has no employee-invention-assignment statute, so an assignment clause is an ordinary Civil Code contract bounded by the federal patent overlay, not by a California-style own-time carve-out or notice requirement. Absent a written assignment the federal inventor-first default leaves ownership with the employee, and whether a post-employment holdover clause survives Louisiana's strictly construed restraint-of-trade statute is unsettled.
+Louisiana, a civil-law jurisdiction, has no employee-invention-assignment statute, so an assignment clause is an ordinary Civil Code contract bounded by the federal patent overlay, not by a California-style own-time carve-out or notice requirement. Absent a written assignment the federal inventor-first default leaves ownership with the employee, and whether a post-employment holdover clause survives Louisiana's strictly construed restraint-of-trade statute is unsettled.
 
 ## Can a Louisiana employer require assignment of every invention? {#statutory-carve-out}
 

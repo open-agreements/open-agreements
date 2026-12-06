@@ -4,7 +4,7 @@ title: Employee Invention Assignment in Oregon
 description: >-
   Oregon has no employee-invention-assignment statute, so an assignment clause
   is bounded only by ordinary contract law, the common-law default rules, and
-  the federal patent overlay — not a California-style own-time carve-out or
+  the federal patent overlay, not a California-style own-time carve-out or
   notice requirement. Absent a written assignment the inventor owns unless hired
   to invent, subject to the employer's shop right; Oregon's noncompete statute
   does not reach assignment clauses, and the Oregon Court of Appeals has said in
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Oregon[^about]
 
-Oregon has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, subject to the employer's shop right; Oregon's noncompete statute does not reach assignment clauses, and the Oregon Court of Appeals has said in dicta that an employer may capture inventions conceived during employment and for a reasonable period after termination, so a holdover clause would be judged under Oregon's common-law reasonableness rule for partial restraints.
+Oregon has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor owns unless hired to invent, subject to the employer's shop right; Oregon's noncompete statute does not reach assignment clauses, and the Oregon Court of Appeals has said in dicta that an employer may capture inventions conceived during employment and for a reasonable period after termination, so a holdover clause would be judged under Oregon's common-law reasonableness rule for partial restraints.
 
 ## Can an Oregon employer require assignment of every invention? {#statutory-carve-out}
 

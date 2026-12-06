@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pr-act-41-signed`
 - cited_by: [Wage and Hour Law in Puerto Rico](../wage-and-hour/us/puerto-rico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9419590/fomb-v-pierluisi-urrutia/#:~:text=In%20June%202022%2C%20the%20Governor,loosened%20about%20five%20years%20earlier.>
+
+[Directory index](index.md)

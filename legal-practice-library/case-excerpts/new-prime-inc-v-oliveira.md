@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `new-prime-contracts-of-employment`
 - cited_by: [Drafting a U.S. Employment Offer Letter: Overtime Classification and Companion Documents](../employment-offer-letter/us/classification-and-companion-documents.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4581525/new-prime-inc-v-oliveira/#:~:text=As%20a%20result%2C%20most%20people,independent%20contractors%20to%20perform%20work.>
+
+[Directory index](index.md)

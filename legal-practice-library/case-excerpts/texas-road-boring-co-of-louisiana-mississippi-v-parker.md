@@ -35,5 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `extended-for-breach`, `mississippi-statutory-gates`, `restrictive-covenants-each-independently-includable`, `training-repayment`
 - source_cards: `ms-sop-noncompete-three-aspects-training`, `ms-texas-road-boring-covenants`, `ms-texas-road-boring-gate`, `q7-texas-road-boring`, `texas-road-boring-three-aspects`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Mississippi](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md), [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
+- cited_by: [Mississippi Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md), [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1880375/texas-road-boring-co-of-louisiana-miss-v-parker/#:~:text=Non%2Dcompetition%20agreements%20are%20not%20favored,the%20rights%20of%20the%20public.>
+
+[Directory index](index.md)

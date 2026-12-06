@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-kelly-entirety`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1195336/kelly-v-methodist-hospital-of-southern-cal/#:~:text=The%20exemption%20renders%20qualified%20religious,him%20or%20her%20is%20determinative.>
+
+[Directory index](index.md)

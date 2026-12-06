@@ -118,3 +118,5 @@ Connecticut has no general statute requiring private employers to reimburse busi
 [^ct-31-62-d11-mercantile-uniforms-federal]: **Regs. Conn. State Agencies § 31-62-D11** — "The cost of uniforms or other facilities required by the employer as a condition of employment, and the reasonable cost of their maintenance, may not be charged to the employee if such expense would result in the payment of a wage less than the minimum prescribed in this order." *Regs. Conn. State Agencies § 31-62-D11* <https://eregulations.ct.gov/eRegsPortal/Browse/getDocument?guid=%7B10A3C174-0100-C720-A393-CA5C1750169F%7D>
 
 [^osha-1910-132-ppe-connecticut-federal]: **29 C.F.R. § 1910.132** — "Except as provided by paragraphs (h)(2) through (h)(6) of this section, the protective equipment, including personal protective equipment (PPE), used to comply with this part, shall be provided by the employer at no cost to employees." *29 C.F.R. § 1910.132(h)(1)* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-I/section-1910.132>
+
+[Directory index](index.md)

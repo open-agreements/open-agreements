@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `nh-ives-willfully-financial-ability`, `nh-sop-ives-willful-final`
 - cited_by: [Stay-or-Pay and Employee Repayment in New Hampshire](../stay-or-pay/us/new-hampshire.md), [Wage and Hour Law in New Hampshire](../wage-and-hour/us/new-hampshire.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8089864/ives-v-manchester-subaru-inc/#:~:text=Therefore%2C%20in%20the%20present%20context,financial%20ability%20to%20pay%20it.>
+
+[Directory index](index.md)

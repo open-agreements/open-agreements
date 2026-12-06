@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ceresia-reasonableness`, `ceresia-reasonableness-test`
 - cited_by: [Employee Invention Assignment in Kentucky](../invention-assignment/us/kentucky.md), [Non-Competes in Kentucky](../non-compete/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2406606/ceresia-v-mitchell/#:~:text=In%20the%20case%20at%20bar,hardship%20on%20the%20party%20restricted.%E2%80%9D>
+
+[Directory index](index.md)

@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `new-york-doctrine-gates`
 - source_cards: `gallagher-interest-gate`, `gallagher-protectable-categories`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New York](../checklists/non-compete/us/new-york.md)
+- cited_by: [New York Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5999301/arthur-j-gallagher-co-v-marchese/#:~:text=An%20employer%E2%80%99s%20interests%20justifying%20a,services%20are%20unique%20or%20extraordinary%E2%80%9D>
 
 ### arthur-j-gallagher-co-v-marchese-an-employer-s-interests-justifying-a-63ea9cd8 {#arthur-j-gallagher-co-v-marchese-an-employer-s-interests-justifying-a-63ea9cd8}
@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `gallagher-limited-interests`
 - cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5999301/arthur-j-gallagher-co-v-marchese/#:~:text=An%20employer%E2%80%99s%20interests%20justifying%20a,to%20the%20employer%E2%80%99s%20competitive%20detriment%E2%80%9D>
+
+[Directory index](index.md)

@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `md-marshall-safeway-deduction-action-remedies`, `md-sop-marshall-deduction-enforce`, `md-sop-marshall-deduction-final`
 - cited_by: [Employee Expense Reimbursement in Maryland](../expense-reimbursement/us/maryland.md), [Stay-or-Pay and Employee Repayment in Maryland](../stay-or-pay/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2681017/marshall-v-safeway-inc/#:~:text=When%20an%20employer%20makes%20an,%C2%A7%203%2D502%20or%20%C2%A7%203%2D505.>
+
+[Directory index](index.md)

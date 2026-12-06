@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `p2-teed-federal-standard`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-ca7-12-02440/pdf/USCOURTS-ca7-12-02440-0.pdf>
+
+[Directory index](index.md)

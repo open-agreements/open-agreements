@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `great-northern-insurance-allocation-indemnity`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2007989/great-northern-insurance-v-interior-construction-corp/#:~:text=Where%2C%20as%20here%2C%20a%20lessor,5%2D321%20does%20not%20prohibit%20indemnity.>
+
+[Directory index](index.md)

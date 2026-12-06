@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `redhair-treble-not-penalty`
 - cited_by: [Wage and Hour Law in Arizona](../wage-and-hour/us/arizona.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2581150/redhair-v-kinerk-beal-schmidt-dyer-sethi-pc/#:~:text=For%20the%20above%20reasons%2C%20we,set%20forth%20in%20%C2%A7%2012%2D541(5).>
+
+[Directory index](index.md)

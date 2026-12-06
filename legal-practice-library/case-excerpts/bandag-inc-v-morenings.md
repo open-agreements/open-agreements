@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `bandag-no-title`
 - cited_by: [Employee Invention Assignment in Iowa](../invention-assignment/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2224289/bandag-incorporated-v-morenings/#:~:text=We%20have%20considered%20each%20assignment,the%20term%20of%20his%20employment.>
+
+[Directory index](index.md)

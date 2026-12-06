@@ -204,3 +204,5 @@ The third consequence is that the public record on company playbooks is thin. Th
 [^holland-knight-thoughts-on-law-firm-engagement-l-2]: **Holland & Knight commentary** — "The first step in avoiding unintended clients is to declare who is and who is not a client at the outset." *Holland & Knight, Thoughts on Law Firm Engagement Letters.* <https://www.hklaw.com/-/media/files/insights/publications/2022/01/insight_thoughtsonlawfirmengagementletters_20220106.pdf?la=en>
 
 [^north-carolina-rule-of-professional-conduct-1-5-2]: **North Carolina Rule of Professional Conduct 1.5(f)** — "participate in good faith" *North Carolina Rule of Professional Conduct 1.5(f).* <https://www.ncbar.gov/for-lawyers/ethics/rules-of-professional-conduct/rule-15-fees/>
+
+[Directory index](index.md)

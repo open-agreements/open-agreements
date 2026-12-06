@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Georgia
+title: Georgia Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Georgia employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Georgia Restrictive Covenants Act's reasonableness
   standard, employee-category gate, and durational presumptions.
 resource: 'https://openagreements.org/checklists/non-compete/us/georgia'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Georgia[^about]
+# Georgia Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Georgia employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Georgia Restrictive Covenants Act's reasonableness standard, employee-category gate, and durational presumptions.
+A clause-by-clause reviewer checklist for Georgia employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Georgia Restrictive Covenants Act's reasonableness standard, employee-category gate, and durational presumptions.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Georgia page: they implement the Act's c
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Georgia (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Georgia*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/georgia.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Georgia (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Georgia Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/georgia.
 
 [^ga-13-8-52-relationships]: **O.C.G.A. § 13-8-52** — "The provisions of this article shall be applicable only to contracts and agreements between or among: (1) Employers and employees; (2) Distributors and manufacturers; (3) Lessors and lessees; (4) Partnerships and partners; (5) Franchisors and franchisees; (6) Sellers and purchasers of a business or commercial enterprise; and (7) Two or more employers." *O.C.G.A. § 13-8-52(a).* <https://www.legis.ga.gov/api/legislation/document/20112012/116863>
 
@@ -250,3 +250,5 @@ The five items below exist only on this Georgia page: they implement the Act's c
 [^ga-beltpower-gate]: **Belt Power, LLC v. Reed** — "Upon a close reading of the entire statute, we conclude that the restrictive covenants at issue do fall within the ambit of the Act." *Belt Power, LLC v. Reed, 354 Ga. App. 289 (2020).* <https://www.courtlistener.com/opinion/4735721/belt-power-llc-v-steve-reed/#:~:text=Upon%20a%20close%20reading%20of,the%20ambit%20of%20the%20Act.>
 
 [^ga-wimmer-gate]: **North American Senior Benefits, LLC v. Wimmer** — "In light of the statutory text and context of the GRCA, we conclude that the Court of Appeals erred, so we reverse and remand this case for further proceedings." *North American Senior Benefits, LLC v. Wimmer, 319 Ga. 641 (2024).* <https://www.courtlistener.com/opinion/10680273/north-american-senior-benefits-llc-v-wimmer/#:~:text=In%20light%20of%20the%20statutory,this%20case%20for%20further%20proceedings.>
+
+[Directory index](index.md)

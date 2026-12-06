@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wv-er-mcd-deadlines-and-remedies`
 - cited_by: [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1418654/mcdaniel-v-west-virginia-division-of-labor/#:~:text=Following%20the%20Division%E2%80%99s%20preliminary%20investigation%2C,for%20this%20same%20time%20period.>
+
+[Directory index](index.md)

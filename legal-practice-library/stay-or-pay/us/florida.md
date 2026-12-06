@@ -216,3 +216,5 @@ Collecting the balance by demand or suit on the written agreement avoids netting
 [^fl-sop-dol-loan-safe]: **U.S. Department of Labor, Wage and Hour Division, Opinion Letter FLSA-834 (Oct. 11, 1984)** — "It has been our longstanding position that where an employer makes a loan or an advance of wages to an employee, the principal may be deducted from the employee's earnings even if such a deduction cuts into the minimum wage or overtime pay due the employee under FLSA." *U.S. Dep't of Labor, Wage & Hour Div., Op. Ltr. FLSA-834 (Oct. 11, 1984).* <https://www.dol.gov/sites/dolgov/files/WHD/opinion-letters/legacy/ol_1984-10-11_a.pdf>
 
 [^fl-sop-s542-writing-safe]: **Fla. Stat. § 542.335** — "A court shall not enforce a restrictive covenant unless it is set forth in a writing signed by the person against whom enforcement is sought." *Fla. Stat. § 542.335(1)(a).* <https://www.flsenate.gov/Laws/Statutes/2025/542.335>
+
+[Directory index](index.md)

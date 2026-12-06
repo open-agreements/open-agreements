@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sd-sop-prentice-question-of-law-enf`, `sd-sop-prentice-question-of-law-enforcement`
 - cited_by: [Stay-or-Pay and Employee Repayment in South Dakota](../stay-or-pay/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1707302/prentice-v-classen/#:~:text=Whether%20a%20stipulated%20sum%20is,its%20execution%2C%20and%20other%20factors.>
+
+[Directory index](index.md)

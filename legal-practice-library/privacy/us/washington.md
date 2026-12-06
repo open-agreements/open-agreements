@@ -3,9 +3,10 @@ type: State Law Practice Guide
 title: Washington Consumer Privacy Law (My Health My Data Act)
 description: >-
   Washington State has no comprehensive consumer-privacy statute, but the My
-  Health My Data Act (ch. 19.373 RCW) reaches biometrics, precise location, and
-  health inferences across most consumer businesses — and a violation is a per
-  se Consumer Protection Act violation that consumers can sue over.
+  Health My Data Act (ch. 19.373 RCW) reaches biometrics, location information
+  indicating an attempt to obtain health services or supplies, and health
+  inferences across most consumer businesses. A violation is a per se Consumer
+  Protection Act violation that consumers can sue over.
 resource: 'https://openagreements.org/practice-guides/privacy/us/washington'
 timestamp: '2026-06-11'
 tags:
@@ -15,7 +16,7 @@ tags:
 
 # Washington Consumer Privacy Law (My Health My Data Act)[^about]
 
-Washington State has no comprehensive consumer-privacy statute, but the My Health My Data Act (ch. 19.373 RCW) reaches biometrics, precise location, and health inferences across most consumer businesses — and a violation is a per se Consumer Protection Act violation that consumers can sue over.
+Washington State has no comprehensive consumer-privacy statute, but the My Health My Data Act (ch. 19.373 RCW) reaches biometrics, location information indicating an attempt to obtain health services or supplies, and health inferences across most consumer businesses. A violation is a per se Consumer Protection Act violation that consumers can sue over.
 
 ## Which privacy laws apply to your business in Washington? {#which-privacy-laws-apply}
 
@@ -226,3 +227,5 @@ The breach statute carries its own, separate consumer remedy: an action to enfor
 [^q8-cpa-penalties]: **RCW 19.86.140** — "Every person who violates RCW 19.86.020 shall forfeit and pay a civil penalty of not more than $7,500 for each violation: PROVIDED, That nothing in this paragraph shall apply to any radio or television broadcasting station which broadcasts, or to any publisher, printer or distributor of any newspaper, magazine, billboard or other advertising medium who publishes, prints or distributes, advertising in good faith without knowledge of its false, deceptive or misleading character. For unlawful acts or practices that target or impact specific individuals or communities based on demographic characteristics including, but not limited to, age, race, national origin, citizenship or immigration status, sex, sexual orientation, presence of any sensory, mental, or physical disability, religion, veteran status, or status as a member of the armed forces, as that term is defined in 10 U.S.C. Sec. 101, an enhanced penalty of $5,000 shall apply. For the purpose of this section the superior court issuing any injunction shall retain jurisdiction, and the cause shall be continued, and in such cases the attorney general acting in the name of the state may petition for the recovery of civil penalties." *Wash. Rev. Code § 19.86.140.* <https://app.leg.wa.gov/RCW/default.aspx?cite=19.86.140>
 
 [^q8-breach-pra]: **RCW 19.255.040** — "An action to enforce this chapter may not be brought under RCW 19.86.090 . (3)(a) Any consumer injured by a violation of this chapter may institute a civil action to recover damages." *Wash. Rev. Code § 19.255.040(2)-(3).* <https://app.leg.wa.gov/RCW/default.aspx?cite=19.255.040>
+
+[Directory index](index.md)

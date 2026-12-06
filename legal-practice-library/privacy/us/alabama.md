@@ -189,3 +189,5 @@ The breach act has real penalty teeth despite the no-private-action rule: knowin
 [^adtpa-class-bar]: **Ala. Code § 8-19-10(f) (statutory class-action bar)** — "A consumer or other person bringing an action under this chapter may not bring an action on behalf of a class. The limitation in this subsection is a substantive limitation and allowing a consumer or other person to bring a class action or other representative action for a violation of this chapter would abridge, enlarge, or modify the substantive rights created by this chapter." *Ala. Code § 8-19-10(f).* <https://alison.legislature.state.al.us/code-of-alabama/8-19-10>
 
 [^adtpa-demand]: **Ala. Code § 8-19-10(e) (15-day pre-suit demand)** — "(e) At least 15 days prior to the filing of any action under this section, a written demand for relief, identifying the claimant and reasonably describing the unfair or deceptive act or practice relied upon and the injury suffered, shall be communicated to any prospective respondent by placing in the United States mail or otherwise." *Ala. Code § 8-19-10(e).* <https://alison.legislature.state.al.us/code-of-alabama/8-19-10>
+
+[Directory index](index.md)

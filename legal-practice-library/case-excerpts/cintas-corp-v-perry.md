@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `remedies`
 - source_cards: `cintas-fee-shift`, `oh-cintas-fee-shift`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Ohio](../checklists/non-compete/us/ohio.md), [Non-Competes in Ohio](../non-compete/us/ohio.md)
+- cited_by: [Ohio Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/ohio.md), [Non-Competes in Ohio](../non-compete/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1462207/cintas-corporation-v-perry/#:~:text=The%20district%20court%20correctly%20concluded,costs%20under%20the%20employment%20agreement.>
+
+[Directory index](index.md)

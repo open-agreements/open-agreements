@@ -57,5 +57,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `holdover-clause-limit`, `severability-and-reformation`
 - source_cards: `dc-steiner-sev`, `steiner-equitable-reformation-adopted`, `steiner-reformation`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — District of Columbia](../checklists/non-compete/us/district-of-columbia.md), [Employee Invention Assignment in the District of Columbia](../invention-assignment/us/district-of-columbia.md), [Non-Competes in the District of Columbia](../non-compete/us/district-of-columbia.md)
+- cited_by: [District of Columbia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/district-of-columbia.md), [Employee Invention Assignment in the District of Columbia](../invention-assignment/us/district-of-columbia.md), [Non-Competes in the District of Columbia](../non-compete/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4464037/yehuda-steiner-v-american-friends-of-lubavitch-chaabad/#:~:text=We%20also%20formally%20adopt%20the,contained%20in%20the%20noncompete%20clause.>
+
+[Directory index](index.md)

@@ -120,3 +120,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `netter-self-settled-trusts-violate-public-policy`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10706801/netter-v-netter/#:~:text=We%20also%20agree%20with%20the,marital%20property%20under%20%C2%A7%2046b%2D81.>
+
+[Directory index](index.md)

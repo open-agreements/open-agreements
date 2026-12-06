@@ -4,10 +4,10 @@ title: Montana Consumer Privacy Law (MCDPA)
 description: >-
   The Montana Consumer Data Privacy Act gives Montana consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above notably low thresholds — it requires opt-in consent for
-  sensitive data, recognition of a universal opt-out preference signal, and is
-  enforced exclusively by the Attorney General with no private right of action
-  and, after a 2025 amendment, no general cure period.
+  controllers above notably low thresholds. It requires opt-in consent for
+  sensitive data and recognition of a universal opt-out preference signal, and
+  is enforced exclusively by the Attorney General with no private right of
+  action and, after a 2025 amendment, no general cure period.
 resource: 'https://openagreements.org/practice-guides/privacy/us/montana'
 timestamp: '2026-06-05'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Montana Consumer Privacy Law (MCDPA)[^about]
 
-The Montana Consumer Data Privacy Act gives Montana consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above notably low thresholds — it requires opt-in consent for sensitive data, recognition of a universal opt-out preference signal, and is enforced exclusively by the Attorney General with no private right of action and, after a 2025 amendment, no general cure period.
+The Montana Consumer Data Privacy Act gives Montana consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above notably low thresholds. It requires opt-in consent for sensitive data and recognition of a universal opt-out preference signal, and is enforced exclusively by the Attorney General with no private right of action and, after a 2025 amendment, no general cure period.
 
 ## Does the MCDPA apply to your business? {#does-mcdpa-apply}
 
@@ -86,3 +86,5 @@ The statute is explicit that nothing in it provides a basis for a private right 
 [^stat-2820-penalty]: **Mont. Code Ann. § 30-14-2820** — "A person who violates the provisions of this part following the 30-day period described in 30-14-2817(3) is liable for a civil penalty in an amount not to exceed $7,500 for each violation." *Mont. Code Ann. § 30-14-2820(2).* <https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0200/0300-0140-0280-0200.html>
 
 [^stat-2817-nopra]: **Mont. Code Ann. § 30-14-2817** — "Nothing in this part may be construed as providing the basis for or be subject to a private right of action for violations of this part or any other law." *Mont. Code Ann. § 30-14-2817(5).* <https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0170/0300-0140-0280-0170.html>
+
+[Directory index](index.md)

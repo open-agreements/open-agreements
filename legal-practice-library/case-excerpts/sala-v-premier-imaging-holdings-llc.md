@@ -30,7 +30,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `sala-llc-agreement-sale-condition`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=Execution%20of%20the%20LLC%20Agreement,willingness%20to%20close%20the%20Transaction.>
 
 ### sala-v-premier-imaging-holdings-llc-the-territory-is-defined-as-saint-2fbb194f {#sala-v-premier-imaging-holdings-llc-the-territory-is-defined-as-saint-2fbb194f}
@@ -39,7 +39,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `sala-territory-radius`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20%E2%80%9CTerritory%E2%80%9D%20is%20defined%20as,radius%20from%20all%20such%20facilities.>
 
 ### sala-v-premier-imaging-holdings-llc-the-award-thus-sanctions-a-restraint-c6d43543 {#sala-v-premier-imaging-holdings-llc-the-award-thus-sanctions-a-restraint-c6d43543}
@@ -48,7 +48,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `sala-practice-sale-physician-cap`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20award%2C%20thus%2C%20sanctions%20a,a%20matter%20of%20public%20policy.>
 
 ### sala-v-premier-imaging-holdings-llc-the-judgment-is-affirmed-35cd2b66 {#sala-v-premier-imaging-holdings-llc-the-judgment-is-affirmed-35cd2b66}
@@ -57,7 +57,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `sala-judgment-affirmed`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20judgment%20is%20affirmed.>
 
 ### sala-v-premier-imaging-holdings-llc-the-llc-agreement-includes-a-restrictive-f249c679 {#sala-v-premier-imaging-holdings-llc-the-llc-agreement-includes-a-restrictive-f249c679}
@@ -66,5 +66,7 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 - supports: `sale-of-business`
 - source_cards: `sala-two-year-covenant`
-- cited_by: [Non-Competes in Connecticut (CT) — Agreement Enforceability](../non-compete/us/connecticut.md)
+- cited_by: [Non-Competes in Connecticut (CT): Agreement Enforceability](../non-compete/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10938435/sala-v-premier-imaging-holdings-llc/#:~:text=The%20LLC%20Agreement%20includes%20a,no%20less%20than%20two%20years.>
+
+[Directory index](index.md)

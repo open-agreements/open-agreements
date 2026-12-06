@@ -21,7 +21,7 @@ stale: false
 
 # Non-Competes in Australia[^about]
 
-Australia treats post-employment non-competes under the common-law restraint-of-trade doctrine — presumptively void and enforceable only so far as reasonable to protect a legitimate business interest. Enforceability turns on the governing State or Territory, and NSW's Restraints of Trade Act 1976 lets a court read a restraint down.
+Australia treats post-employment non-competes under the common-law restraint-of-trade doctrine: presumptively void and enforceable only so far as reasonable to protect a legitimate business interest. Enforceability turns on the governing State or Territory, and NSW's Restraints of Trade Act 1976 lets a court read a restraint down.
 
 
 ## At a glance

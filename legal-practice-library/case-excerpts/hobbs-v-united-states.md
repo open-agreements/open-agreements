@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hobbs-shop-right-definition`
 - cited_by: [Employee Invention Assignment in Louisiana](../invention-assignment/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/275633/james-c-hobbs-v-united-states-of-america-atomic-energy-commission/#:~:text=The%20classic%20shop%20rights%20doctrine,an%20implied%2C%20nonexclusive%2C%20royalty%2Dfree%20license.>
+
+[Directory index](index.md)

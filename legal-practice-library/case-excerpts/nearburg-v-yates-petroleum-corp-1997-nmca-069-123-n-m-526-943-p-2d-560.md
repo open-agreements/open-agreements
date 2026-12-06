@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `nm-er-nea-waiver`, `nm-sop-nea-penalty-enf`, `nm-sop-nea-penalty-safest`
 - cited_by: [Employee Expense Reimbursement in New Mexico](../expense-reimbursement/us/new-mexico.md), [Stay-or-Pay and Employee Repayment in New Mexico](../stay-or-pay/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1179415/nearburg-v-yates-petroleum-corp/#:~:text=A%20penalty%20is%20a%20term,goes%20beyond%20compensation%20into%20punishment.>
+
+[Directory index](index.md)

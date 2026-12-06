@@ -4,10 +4,10 @@ title: Iowa Consumer Privacy Law (ICDPA)
 description: >-
   The Iowa Consumer Data Protection Act gives Iowa consumers rights over their
   personal data and imposes notice, contracting, and sensitive-data duties on
-  controllers above defined thresholds — one of the most business-favorable
-  state privacy laws, it is enforced exclusively by the Attorney General with a
-  90-day cure period, treats sensitive data on a notice-and-opt-out basis, and
-  provides no private right of action.
+  controllers above defined thresholds. One of the most business-favorable state
+  privacy laws, it is enforced exclusively by the Attorney General with a 90-day
+  cure period, treats sensitive data on a notice-and-opt-out basis, and provides
+  no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/iowa'
 timestamp: '2026-06-05'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Iowa Consumer Privacy Law (ICDPA)[^about]
 
-The Iowa Consumer Data Protection Act gives Iowa consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on controllers above defined thresholds — one of the most business-favorable state privacy laws, it is enforced exclusively by the Attorney General with a 90-day cure period, treats sensitive data on a notice-and-opt-out basis, and provides no private right of action.
+The Iowa Consumer Data Protection Act gives Iowa consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on controllers above defined thresholds. One of the most business-favorable state privacy laws, it is enforced exclusively by the Attorney General with a 90-day cure period, treats sensitive data on a notice-and-opt-out basis, and provides no private right of action.
 
 ## Does the Iowa Consumer Data Protection Act apply to your business? {#does-icdpa-apply}
 

@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `co-303-beauty-business-costs`, `co-303-beauty-business-costs-covered`, `co-303-beauty-business-costs-waiver`
 - cited_by: [Employee Expense Reimbursement in Colorado](../expense-reimbursement/us/colorado.md), [Stay-or-Pay and Employee Repayment in Colorado](../stay-or-pay/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10337514/303-beauty-v-division-of-labor/#:~:text=We%20conclude%20that%20the%20wage,8%2D4%2D%20105(1)(b).%20Accordingly%2C%20we%20affirm.>
+
+[Directory index](index.md)

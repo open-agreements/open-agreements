@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `al-sop-kline-notice-term-no-restraint`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alabama](../stay-or-pay/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1863759/anniston-urologic-associates-v-kline/#:~:text=This%20covenant%20did%20not%20restrain,within%20a%20specified%20geographical%20area.>
+
+[Directory index](index.md)

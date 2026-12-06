@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-dam-snell-servicing`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://www.illinoiscourts.gov/Resources/24e49b70-f538-472c-9e9a-caaab092a5d8/2010315.htm>
+
+[Directory index](index.md)

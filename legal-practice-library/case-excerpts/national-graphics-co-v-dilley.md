@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `national-graphics-reasonableness`
 - cited_by: [Employee Invention Assignment in Colorado](../invention-assignment/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1397044/national-graphics-company-v-dilley/#:~:text=We%20conclude%20that%20even%20if,both%20duration%20and%20geographic%20scope.>
+
+[Directory index](index.md)

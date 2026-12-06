@@ -2,7 +2,7 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in North Dakota
 description: >-
-  North Dakota has no California-style own-time carve-out — instead, N.D.C.C. §
+  North Dakota has no California-style own-time carve-out. Instead, N.D.C.C. §
   34-02-11 makes what an employee acquires by virtue of the employment belong to
   the employer, a default the Eighth Circuit construed for patent ownership
   through the hired-to-invent lens in Keller v. Clark Equipment Co. and the
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in North Dakota[^about]
 
-North Dakota has no California-style own-time carve-out — instead, N.D.C.C. § 34-02-11 makes what an employee acquires by virtue of the employment belong to the employer, a default the Eighth Circuit construed for patent ownership through the hired-to-invent lens in Keller v. Clark Equipment Co. and the North Dakota Supreme Court adopted in First American Bank West v. Berdahl. There is no notice requirement, a written present-assignment clause is still needed for clean federal patent title, and a post-employment holdover clause that functions as a restraint faces outright voidness under N.D.C.C. § 9-08-06 rather than reasonableness balancing.
+North Dakota has no California-style own-time carve-out. Instead, N.D.C.C. § 34-02-11 makes what an employee acquires by virtue of the employment belong to the employer, a default the Eighth Circuit construed for patent ownership through the hired-to-invent lens in Keller v. Clark Equipment Co. and the North Dakota Supreme Court adopted in First American Bank West v. Berdahl. There is no notice requirement, a written present-assignment clause is still needed for clean federal patent title, and a post-employment holdover clause that functions as a restraint faces outright voidness under N.D.C.C. § 9-08-06 rather than reasonableness balancing.
 
 ## Can a North Dakota employer require assignment of every invention? {#statutory-carve-out}
 
@@ -198,3 +198,5 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[Directory index](index.md)

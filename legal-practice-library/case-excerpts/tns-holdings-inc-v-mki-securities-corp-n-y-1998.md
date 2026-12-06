@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tns-domination-without-wrong`, `tns-domination-without-wrong-separateness`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2213664/tns-holdings-inc-v-mki-securities-corp/#:~:text=Applying%20the%20%E2%80%9Calter%20ego%E2%80%9D%20test,corporate%20form%20in%20this%20case.>
+
+[Directory index](index.md)

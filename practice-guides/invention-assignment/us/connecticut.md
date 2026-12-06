@@ -2,9 +2,9 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Connecticut
 description: >-
-  Connecticut has no employee-invention-assignment statute — its only
+  Connecticut has no employee-invention-assignment statute (its only
   invention-ownership statutes govern state employees and public-university
-  employees — so a private-sector assignment clause is bounded by ordinary
+  employees), so a private-sector assignment clause is bounded by ordinary
   contract law, the common-law inventor-first default, and restrictive-covenant
   reasonableness, not a California-style own-time carve-out or notice
   requirement. The Connecticut Supreme Court has said an employer cannot claim
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Connecticut[^about]
 
-Connecticut has no employee-invention-assignment statute — its only invention-ownership statutes govern state employees and public-university employees — so a private-sector assignment clause is bounded by ordinary contract law, the common-law inventor-first default, and restrictive-covenant reasonableness, not a California-style own-time carve-out or notice requirement. The Connecticut Supreme Court has said an employer cannot claim an employee's patented invention absent a contract unless a recognized exception applies, and a trial-level Connecticut decision upheld a two-year trailing-assignment clause under the general reasonableness framework.
+Connecticut has no employee-invention-assignment statute (its only invention-ownership statutes govern state employees and public-university employees), so a private-sector assignment clause is bounded by ordinary contract law, the common-law inventor-first default, and restrictive-covenant reasonableness, not a California-style own-time carve-out or notice requirement. The Connecticut Supreme Court has said an employer cannot claim an employee's patented invention absent a contract unless a recognized exception applies, and a trial-level Connecticut decision upheld a two-year trailing-assignment clause under the general reasonableness framework.
 
 ## Can a Connecticut employer require assignment of every invention? {#statutory-carve-out}
 

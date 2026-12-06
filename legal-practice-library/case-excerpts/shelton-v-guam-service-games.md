@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `shelton-void`
 - cited_by: [Employee Invention Assignment in Guam](../invention-assignment/us/guam.md), [Non-Competes in Guam](../non-compete/us/guam.md)
 - link_to_source: <https://www.courtlistener.com/opinion/241093/austin-j-shelton-v-guam-service-games-a-copartnership/#:~:text=Since%20this%20agreement%20attempted%20to,is%20to%20that%20extent%20void.>
+
+[Directory index](index.md)

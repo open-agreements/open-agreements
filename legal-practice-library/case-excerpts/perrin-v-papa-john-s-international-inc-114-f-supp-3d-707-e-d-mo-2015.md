@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mo-er-perrin-approx-remote-work-costs`
 - cited_by: [Employee Expense Reimbursement in Missouri](../expense-reimbursement/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7314348/perrin-v-papa-johns-international-inc/#:~:text=As%20this%20Court%20has%20previously,a%20result%20of%20the%20under%2Dreimbursement.>
+
+[Directory index](index.md)

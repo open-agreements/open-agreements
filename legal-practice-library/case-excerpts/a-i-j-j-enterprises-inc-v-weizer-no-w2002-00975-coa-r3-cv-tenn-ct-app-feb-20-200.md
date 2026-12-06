@@ -62,3 +62,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tn-sop-weizer-not-analogous-noncompete-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Tennessee](../stay-or-pay/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1067860/aijj-inc-v-norman-weizer/#:~:text=We%20first%20note%20that%20we,leave%20AIJJ%20within%20two%20years.>
+
+[Directory index](index.md)

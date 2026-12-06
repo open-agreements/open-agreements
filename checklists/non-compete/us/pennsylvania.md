@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Pennsylvania
+title: Pennsylvania Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Pennsylvania employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Socko four-part test, the new-consideration rule
   for mid-employment covenants, and Act 74's health care restrictions.
 resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Pennsylvania[^about]
+# Pennsylvania Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Pennsylvania employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Socko four-part test, the new-consideration rule for mid-employment covenants, and Act 74's health care restrictions.
+A clause-by-clause reviewer checklist for Pennsylvania employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Socko four-part test, the new-consideration rule for mid-employment covenants, and Act 74's health care restrictions.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this Pennsylvania page: the four-part enforce
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Pennsylvania (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Pennsylvania*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/pennsylvania.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Pennsylvania (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Pennsylvania Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/pennsylvania.
 
 [^pa-act74-applicability-cover]: **Fair Contracting for Health Care Practitioners Act § 4(a)** — "(a) Applicability.--Except as provided under subsection (b), a noncompete covenant entered into after the effective date of this subsection is deemed contrary to the public policy and is void and unenforceable by an employer." *Fair Contracting for Health Care Practitioners Act, Act of July 17, 2024, P.L. 846, No. 74, § 4(a) (Pa.).* <https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2024/0/0074..HTM>
 

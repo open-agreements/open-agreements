@@ -127,3 +127,5 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 - source_cards: `richmond-no-termination`
 - cited_by: [Non-Compete Enforceability in South Australia](../non-compete/au/south-australia.md)
 - link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/sa/SASCFC/2015/147.html>
+
+[Directory index](index.md)

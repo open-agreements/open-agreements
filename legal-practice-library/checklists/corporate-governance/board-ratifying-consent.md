@@ -3,7 +3,7 @@ type: Reviewer Checklist
 title: Board Ratifying Consent Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for a Delaware board written consent
-  that ratifies a defective corporate act under DGCL § 204 — the act-specific
+  that ratifies a defective corporate act under DGCL § 204: the act-specific
   recitals (§ 204(b)(1)(A)–(E)), valid adoption of the ratifying consent itself,
   and the downstream steps it must set in motion (the § 204(c) stockholder
   branch, the § 204(e) certificate of validation, and the § 204(g) notice), with
@@ -18,7 +18,7 @@ tags:
 
 # Board Ratifying Consent Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for a Delaware board written consent that ratifies a defective corporate act under DGCL § 204 — the act-specific recitals (§ 204(b)(1)(A)–(E)), valid adoption of the ratifying consent itself, and the downstream steps it must set in motion (the § 204(c) stockholder branch, the § 204(e) certificate of validation, and the § 204(g) notice), with the § 205 fallback for acts § 204 cannot reach.
+A clause-by-clause reviewer checklist for a Delaware board written consent that ratifies a defective corporate act under DGCL § 204: the act-specific recitals (§ 204(b)(1)(A)–(E)), valid adoption of the ratifying consent itself, and the downstream steps it must set in motion (the § 204(c) stockholder branch, the § 204(e) certificate of validation, and the § 204(g) notice), with the § 205 fallback for acts § 204 cannot reach.
 
 Every item below reads a draft board ratifying consent against DGCL § 204, the statutory self-help remedy for a *defective corporate act* — an act void or voidable *solely* because it was never properly authorized (shares issued without board approval, an option pool that overran the authorized reserve, a charter amendment never filed). This is the document a company reaches for when diligence on a financing or acquisition surfaces a governance gap — the situation the Delaware Supreme Court confronted in *KT4 Partners LLC v. Palantir Technologies*, where the absence of clean board records let a stockholder reach the company's emails in a books-and-records demand. Most of § 204's mandatory content sits on the board side, so this checklist is the substantive half; the companion [Stockholder Ratifying Consent checklist](/checklists/corporate-governance/stockholder-ratifying-consent) covers the § 204(c) approval where a stockholder vote is required. For the background and the sequencing of the two consents, see the [Delaware corporate-governance records practice guide](/practice-guides/corporate-governance/us). Use this checklist to confirm each element is present and internally consistent; whether § 204 is the right tool for a particular act remains a judgment for counsel.
 
@@ -69,3 +69,5 @@ Every item below reads a draft board ratifying consent against DGCL § 204, the 
 [^q3-204g-120]: **8 Del. C. § 204(g) (120-day challenge window)** — "must be brought within 120 days from the later of the validation effective time or the time at which the notice required by this subsection is given" *8 Del. C. § 204(g).* <https://delcode.delaware.gov/title8/c001/sc06/index.html>
 
 [^q3-204a]: **8 Del. C. § 204(a)** — "no defective corporate act or putative stock shall be void or voidable solely as a result of a failure of authorization if ratified as provided in this section" *8 Del. C. § 204(a).* <https://delcode.delaware.gov/title8/c001/sc06/index.html>
+
+[Directory index](index.md)

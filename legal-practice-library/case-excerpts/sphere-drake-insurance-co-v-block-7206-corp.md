@@ -54,3 +54,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `sphere-drake-assault-battery-broker-table`, `sphere-drake-assault-battery-disclaimer-upheld`, `sphere-drake-exclusion-caterer-checklist`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md), [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6174643/sphere-drake-insurance-v-block-7206-corp/#:~:text=We%20grant%20such%20relief%20on,an%20alleged%20assault%20and%20battery.>
+
+[Directory index](index.md)

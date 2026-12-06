@@ -213,3 +213,5 @@ Supporting case-law excerpt. Quoted across 53 document(s) in the OpenAgreements 
 - source_cards: `dubilier-shop-right`
 - cited_by: [Employee Invention Assignment in Guam](../invention-assignment/us/guam.md), [Employee Invention Assignment in Montana](../invention-assignment/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1087847/united-states-v-dubilier-condenser-corp/#:~:text=where%20a%20servant%2C%20during%20his,right%20to%20practice%20the%20invention.>
+
+[Directory index](index.md)

@@ -2,8 +2,8 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Colorado
 description: >-
-  Colorado has no employee-invention-assignment statute — no California-style
-  own-time carve-out and no notice requirement — so an assignment clause is
+  Colorado has no employee-invention-assignment statute (no California-style
+  own-time carve-out and no notice requirement), so an assignment clause is
   bounded by ordinary contract law, the common-law inventor-owns default, and
   the federal patent overlay. Absent a written assignment the inventor owns
   unless hired to invent, and a post-employment holdover clause would most
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Colorado[^about]
 
-Colorado has no employee-invention-assignment statute — no California-style own-time carve-out and no notice requirement — so an assignment clause is bounded by ordinary contract law, the common-law inventor-owns default, and the federal patent overlay. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause would most likely be tested under Colorado's reasonableness rule for covenants not to compete, now layered with C.R.S. § 8-2-113's void-unless-excepted regime, though no Colorado decision found in our review has applied § 8-2-113 to a holdover invention assignment.
+Colorado has no employee-invention-assignment statute (no California-style own-time carve-out and no notice requirement), so an assignment clause is bounded by ordinary contract law, the common-law inventor-owns default, and the federal patent overlay. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause would most likely be tested under Colorado's reasonableness rule for covenants not to compete, now layered with C.R.S. § 8-2-113's void-unless-excepted regime, though no Colorado decision found in our review has applied § 8-2-113 to a holdover invention assignment.
 
 ## Can a Colorado employer require assignment of every invention? {#statutory-carve-out}
 

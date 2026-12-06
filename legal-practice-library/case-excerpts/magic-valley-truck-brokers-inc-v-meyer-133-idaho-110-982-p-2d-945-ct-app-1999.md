@@ -84,3 +84,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `id-sop-mv-actual-enf`, `id-sop-mv-actual-enforce`
 - cited_by: [Stay-or-Pay and Employee Repayment in Idaho](../stay-or-pay/us/idaho.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1253064/magic-valley-truck-brokers-inc-v-meyer/#:~:text=When%20a%20liquidated%20damages%20clause,damages%2C%20if%20proven%2C%20are%20recoverable.>
+
+[Directory index](index.md)

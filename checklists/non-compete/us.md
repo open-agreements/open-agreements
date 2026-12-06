@@ -3,7 +3,7 @@ type: Reviewer Checklist
 title: Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
+  agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement.
 resource: 'https://openagreements.org/checklists/non-compete/us'
 timestamp: '2026-11-28'
@@ -14,7 +14,7 @@ tags:
 
 # Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement.
+A clause-by-clause reviewer checklist for employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 

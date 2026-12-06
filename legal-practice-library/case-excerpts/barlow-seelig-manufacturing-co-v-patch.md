@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `barlow-shop-rights`
 - cited_by: [Employee Invention Assignment in Wisconsin](../invention-assignment/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4233552/barlow-seelig-manufacturing-co-v-patch/#:~:text=When%20there%20is%20no%20employment,and%20benefits%20of%20shop%20rights.>
+
+[Directory index](index.md)

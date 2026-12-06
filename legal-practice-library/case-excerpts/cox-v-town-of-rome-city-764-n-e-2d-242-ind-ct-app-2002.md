@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `in-sop-cox-signed-assignment`
 - cited_by: [Stay-or-Pay and Employee Repayment in Indiana](../stay-or-pay/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2056668/cox-v-town-of-rome-city/#:~:text=While%20Rome%20City%20seems%20to,not%20deducted%20from%20his%20paycheck.>
+
+[Directory index](index.md)

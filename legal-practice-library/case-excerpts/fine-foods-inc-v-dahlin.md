@@ -31,5 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `alternatives`, `sale-of-business`, `vermont-statutory-gates`
 - source_cards: `alternatives-fine-foods-sale-covenant`, `fine-foods-five-year-twenty-five-mile`, `fine-foods-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1927334/fine-foods-inc-v-dahlin/#:~:text=In%20addition%2C%20a%20sum%20of,reasonable%20to%20time%20and%20place.>
+
+[Directory index](index.md)

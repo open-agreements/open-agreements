@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — District of Columbia
+title: District of Columbia Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for District of Columbia employee
-  restrictive covenant agreements — the District bans non-competes for employees
+  restrictive covenant agreements. The District bans non-competes for employees
   below an annually adjusted pay threshold and enforces a covenant against a
   highly compensated employee only if it clears strict scope, duration, and
   14-day notice gates.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — District of Columbia[^about]
+# District of Columbia Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for District of Columbia employee restrictive covenant agreements — the District bans non-competes for employees below an annually adjusted pay threshold and enforces a covenant against a highly compensated employee only if it clears strict scope, duration, and 14-day notice gates.
+A clause-by-clause reviewer checklist for District of Columbia employee restrictive covenant agreements. The District bans non-competes for employees below an annually adjusted pay threshold and enforces a covenant against a highly compensated employee only if it clears strict scope, duration, and 14-day notice gates.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -166,7 +166,7 @@ The nine items below exist only on this District of Columbia page: they implemen
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for District of Columbia (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — District of Columbia*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/district-of-columbia.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for District of Columbia (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *District of Columbia Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/district-of-columbia.
 
 [^dc-covered-def-parties]: **D.C. Code § 32-581.01** — "an employee who is not a highly compensated employee and: (A) If the employee has commenced work for the employer: (i) Spends more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer is based in the District and the employee regularly spends a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction" *D.C. Code § 32-581.01(6)(A).* <https://code.dccouncil.gov/us/dc/council/code/sections/32-581.01>
 

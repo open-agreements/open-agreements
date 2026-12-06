@@ -67,3 +67,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `in-sop-press-a-dent-training-held-penalty`, `in-sop-press-a-dent-training-held-penalty-tr`
 - cited_by: [Stay-or-Pay and Employee Repayment in Indiana](../stay-or-pay/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2026573/press-a-dent-inc-v-weigel/#:~:text=Simply%20put%2C%20the%20trial%20court,nothing%20more%20than%20a%20penalty.>
+
+[Directory index](index.md)

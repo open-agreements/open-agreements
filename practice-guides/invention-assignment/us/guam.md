@@ -3,7 +3,7 @@ type: State Law Practice Guide
 title: Employee Invention Assignment in Guam
 description: >-
   Guam has no California-style own-time carve-out and no notice requirement, but
-  it is not a blank slate either — its 1970 Civil Code was copied from
+  it is not a blank slate either. Its 1970 Civil Code was copied from
   California's, so 18 GCA § 55311 makes everything an employee acquires by
   virtue of employment belong to the employer while 19 GCA § 31301 gives the
   author of any product of the mind, expressly including an invention, exclusive
@@ -23,7 +23,7 @@ tags:
 
 # Employee Invention Assignment in Guam[^about]
 
-Guam has no California-style own-time carve-out and no notice requirement, but it is not a blank slate either — its 1970 Civil Code was copied from California's, so 18 GCA § 55311 makes everything an employee acquires by virtue of employment belong to the employer while 19 GCA § 31301 gives the author of any product of the mind, expressly including an invention, exclusive ownership, and no Guam decision found in our review construes either provision for inventions. Guam courts read California-derived statutes through California case law, which points to the employee owning by default, and a post-employment holdover clause that operates as a restraint faces outright voidness under 18 GCA § 88105, the verbatim twin of California's section 16600 that the Supreme Court of Guam enforced per se in Island Eye Center v. Lombard.
+Guam has no California-style own-time carve-out and no notice requirement, but it is not a blank slate either. Its 1970 Civil Code was copied from California's, so 18 GCA § 55311 makes everything an employee acquires by virtue of employment belong to the employer while 19 GCA § 31301 gives the author of any product of the mind, expressly including an invention, exclusive ownership, and no Guam decision found in our review construes either provision for inventions. Guam courts read California-derived statutes through California case law, which points to the employee owning by default, and a post-employment holdover clause that operates as a restraint faces outright voidness under 18 GCA § 88105, the verbatim twin of California's section 16600 that the Supreme Court of Guam enforced per se in Island Eye Center v. Lombard.
 
 ## Can a Guam employer require assignment of every invention? {#statutory-carve-out}
 

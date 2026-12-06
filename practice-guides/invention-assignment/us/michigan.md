@@ -4,11 +4,11 @@ title: Employee Invention Assignment in Michigan
 description: >-
   Michigan has no employee-invention-assignment statute, so an assignment clause
   is bounded only by ordinary contract law, the common-law default rules, and
-  the federal patent and copyright overlay — not a California-style own-time
+  the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Absent a written assignment the
   inventor-employee owns unless hired to invent, with the employer holding at
   most a shop right, and a post-employment holdover clause is tested for
-  reasonableness — a federal court applying Michigan law held an indefinite
+  reasonableness. A federal court applying Michigan law held an indefinite
   trailing-assignment clause invalid as an unreasonable restraint of trade.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/michigan'
 timestamp: '2026-07-02'
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Michigan[^about]
 
-Michigan has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor-employee owns unless hired to invent, with the employer holding at most a shop right, and a post-employment holdover clause is tested for reasonableness — a federal court applying Michigan law held an indefinite trailing-assignment clause invalid as an unreasonable restraint of trade.
+Michigan has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Absent a written assignment the inventor-employee owns unless hired to invent, with the employer holding at most a shop right, and a post-employment holdover clause is tested for reasonableness. A federal court applying Michigan law held an indefinite trailing-assignment clause invalid as an unreasonable restraint of trade.
 
 ## Can a Michigan employer require assignment of every invention? {#statutory-carve-out}
 

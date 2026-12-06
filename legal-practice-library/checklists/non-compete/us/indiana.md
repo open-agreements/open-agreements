@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Indiana
+title: Indiana Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Indiana employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the common-law reasonableness test, the strict eraser
   blue pencil, and the layered physician statutes.
 resource: 'https://openagreements.org/checklists/non-compete/us/indiana'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Indiana[^about]
+# Indiana Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Indiana employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the common-law reasonableness test, the strict eraser blue pencil, and the layered physician statutes.
+A clause-by-clause reviewer checklist for Indiana employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the common-law reasonableness test, the strict eraser blue pencil, and the layered physician statutes.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Indiana page: the common-law reasonablen
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Indiana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Indiana*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/indiana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Indiana (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Indiana Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/indiana.
 
 [^sea475-date-cover]: **Senate Enrolled Act 475 (2025), Ind. Code § 25-22.5-5.5-2.3** — "Any agreement in violation of this section is void and unenforceable." *Ind. Code § 25-22.5-5.5-2.3(c) (Senate Enrolled Act 475, P.L. 207-2025).* <https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0475/SB0475.04.ENRH.pdf>
 
@@ -242,3 +242,5 @@ The five items below exist only on this Indiana page: the common-law reasonablen
 [^amconsulting-penalty-gate]: **American Consulting, Inc. v. Hannum Wagle & Cline Engineering, Inc.** — "When liquidated damages are grossly disproportionate to the loss that results from the breach or are unconscionably in excess of the loss sought to be asserted, appellate courts will treat the sum as an unenforceable penalty rather than as liquidated damages." *American Consulting, Inc. v. Hannum Wagle & Cline Eng'g, Inc., 136 N.E.3d 208 (Ind. 2019).* <https://www.courtlistener.com/opinion/4688172/american-consulting-inc-dba-american-structurepoint-inc-v-hannum/#:~:text=When%20liquidated%20damages%20are%20grossly,rather%20than%20as%20liquidated%20damages.>
 
 [^amconsulting-holding-gate]: **American Consulting, Inc. v. Hannum Wagle & Cline Engineering, Inc.** — "In sum, we find that all of the liquidated damages provisions at issue are unenforceable penalties." *American Consulting, Inc. v. Hannum Wagle & Cline Eng'g, Inc., 136 N.E.3d 208 (Ind. 2019).* <https://www.courtlistener.com/opinion/4688172/american-consulting-inc-dba-american-structurepoint-inc-v-hannum/#:~:text=In%20sum%2C%20we%20find%20that,at%20issue%20are%20unenforceable%20penalties.>
+
+[Directory index](index.md)

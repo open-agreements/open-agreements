@@ -34,5 +34,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `no-hire-third-party`, `restrictive-covenants-each-independently-includable`, `south-dakota-statutory-gates`
 - source_cards: `densmore-third-party-restraint`, `sd-densmore-cov`, `sd-densmore-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Dakota](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
+- cited_by: [South Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1882124/communication-technical-systems-inc-v-densmore/#:~:text=Instead%2C%20CTS%20sought%20to%20bind,this%20it%20may%20not%20do.>
+
+[Directory index](index.md)

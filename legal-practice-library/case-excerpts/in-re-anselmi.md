@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `anselmi-situs-law-beneficial-interest-in-land`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1944813/in-re-anselmi/#:~:text=Where%20the%20res%20of%20the,the%20situs%20of%20the%20land.>
+
+[Directory index](index.md)

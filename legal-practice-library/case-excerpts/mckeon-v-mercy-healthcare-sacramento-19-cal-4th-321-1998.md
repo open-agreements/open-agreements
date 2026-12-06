@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-mckeon-religious-character`
 - cited_by: [School Policy Compliance in California: Employee Leave, Benefits and Tuition Remission](../school-policy-compliance/us/california-employee-leave-and-benefits.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1135057/mckeon-v-mercy-healthcare-sacramento/#:~:text=Rather%2C%20the%20exemption%20(Gov.%20Code%2C,itself%20in%20a%20different%20fashion.>
+
+[Directory index](index.md)

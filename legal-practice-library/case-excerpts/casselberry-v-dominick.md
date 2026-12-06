@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `casselberry-direct-sales-for-profit-test`
 - cited_by: [Liquor Liability and Alcohol Permits for Events in New York](../alcohol-at-events/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6044105/casselberry-v-dominick/#:~:text=The%20Dram%20Shop%20Act%20applies,Christie%2C%2071%20NY2d%2076%2C%2083%2D84).>
+
+[Directory index](index.md)

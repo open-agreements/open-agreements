@@ -93,3 +93,5 @@ Some rights an investor may expect are deliberately absent from this file and li
 [^safe-mfn-variant]: **Y Combinator, Post-Money Safe User Guide, Appendix I (MFN variant)** — "This is a safe with no Post-Money Valuation Cap and no Discount Rate." *Y Combinator, Post-Money Safe User Guide, available at https://www.ycombinator.com/documents.* <https://www.ycombinator.com/documents>
 
 [^safe-variants-appendix-mfn]: **Y Combinator, Post-Money Safe User Guide, Appendix I** — "This User Guide describes a safe with a Post-Money Valuation Cap. Other versions of the safe are described in Appendix I." *Y Combinator, Post-Money Safe User Guide, available at https://www.ycombinator.com/documents.* <https://www.ycombinator.com/documents>
+
+[Directory index](index.md)

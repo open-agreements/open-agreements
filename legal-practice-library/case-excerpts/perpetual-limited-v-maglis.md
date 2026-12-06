@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `maglis-cannot-be-severed`, `maglis-sever-definition`
 - cited_by: [Non-Compete Enforceability in Queensland](../non-compete/au/queensland.md)
 - link_to_source: <https://archive.sclqld.org.au/qjudgment/2025/QSC25-071.pdf>
+
+[Directory index](index.md)

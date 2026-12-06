@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — New Hampshire
+title: New Hampshire Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for New Hampshire employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under RSA 275:70's pre-acceptance notice rule, the RSA
   275:70-a low-wage ban, and the three-part reasonableness test.
 resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — New Hampshire[^about]
+# New Hampshire Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for New Hampshire employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under RSA 275:70's pre-acceptance notice rule, the RSA 275:70-a low-wage ban, and the three-part reasonableness test.
+A clause-by-clause reviewer checklist for New Hampshire employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under RSA 275:70's pre-acceptance notice rule, the RSA 275:70-a low-wage ban, and the three-part reasonableness test.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this New Hampshire page: they implement the p
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Hampshire (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — New Hampshire*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/new-hampshire.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for New Hampshire (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *New Hampshire Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/new-hampshire.
 
 [^nh-275-70-offer-timing]: **RSA 275:70** — "Any employer who requires an employee who has not previously been employed by the employer to execute a noncompete agreement as a condition of employment shall provide a copy of such agreement to the potential employee prior to the employee's acceptance of an offer of employment. A noncompete agreement that has not been disclosed to an employee as required by this section shall not be enforceable against the employee, but all other provisions of any employment, confidentiality, nondisclosure, trade secret, intellectual property assignment, or any other type of employment agreement or provision shall remain in full force and effect." *RSA 275:70.* <https://gc.nh.gov/rsa/html/XXIII/275/275-70.htm>
 

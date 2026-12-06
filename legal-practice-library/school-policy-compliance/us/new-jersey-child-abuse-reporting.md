@@ -188,3 +188,5 @@ A pending bill, S4467, titled the Jack Reid Law: Protect All Students Act, would
 [^nj-s4467-committee-status]: **S4467 [First Reprint] (2026)** — "As reported by the Senate Education Committee on October 1, 2026, with amendments." *S4467 [1R] (N.J. 2026).* <https://pub.njleg.gov/bills/2026/S4500/4467_R1.HTM>
 
 [^nj-s4467-religious-school-coverage]: **S4467 [First Reprint] (2026), § 4(b)** — "b. A nonpublic school shall not be exempt from the requirements of this act solely because the school is operated or maintained by a bona fide religious or sectarian institution." *S4467 [1R] (N.J. 2026), § 4(b).* <https://pub.njleg.gov/bills/2026/S4500/4467_R1.HTM>
+
+[Directory index](index.md)

@@ -85,3 +85,5 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 - source_cards: `hosanna-tabor-affirmative-defense-dc`
 - cited_by: [School Policy Compliance in the District of Columbia: Discrimination Law and Religious Employers](../school-policy-compliance/us/district-of-columbia-religious-employers.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USREPORTS-565/pdf/USREPORTS-565-171.pdf>
+
+[Directory index](index.md)

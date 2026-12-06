@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `oh-samson-tripartite-test-enforceable`, `oh-samson-tripartite-test-structure`, `oh-samson-tripartite-test-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Ohio](../stay-or-pay/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6874859/lake-ridge-academy-v-carney/#:~:text=Where%20the%20parties%20have%20agreed,should%20follow%20the%20breach%20thereof.>
+
+[Directory index](index.md)

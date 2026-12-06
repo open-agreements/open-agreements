@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `morris-vested`
 - cited_by: [Employee Invention Assignment in North Carolina](../invention-assignment/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3212119/morris-v-scenera-research-llc/#:~:text=If%20an%20employee%20is%20hired,parties%20reached%20their%20original%20bargain.>
+
+[Directory index](index.md)

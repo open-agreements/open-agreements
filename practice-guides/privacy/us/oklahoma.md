@@ -4,8 +4,8 @@ title: Oklahoma Consumer Privacy Law (OKCDPA)
 description: >-
   The Oklahoma Consumer Data Privacy Act (SB 546) takes effect January 1, 2027,
   bringing consumer rights, notice, consent, and contracting duties with
-  exclusive Attorney General enforcement — while the state's overhauled Security
-  Breach Notification Act has already applied since January 1, 2026.
+  exclusive Attorney General enforcement. The state's overhauled Security Breach
+  Notification Act has already applied since January 1, 2026.
 resource: 'https://openagreements.org/practice-guides/privacy/us/oklahoma'
 timestamp: '2026-06-11'
 tags:
@@ -15,7 +15,7 @@ tags:
 
 # Oklahoma Consumer Privacy Law (OKCDPA)[^about]
 
-The Oklahoma Consumer Data Privacy Act (SB 546) takes effect January 1, 2027, bringing consumer rights, notice, consent, and contracting duties with exclusive Attorney General enforcement — while the state's overhauled Security Breach Notification Act has already applied since January 1, 2026.
+The Oklahoma Consumer Data Privacy Act (SB 546) takes effect January 1, 2027, bringing consumer rights, notice, consent, and contracting duties with exclusive Attorney General enforcement. The state's overhauled Security Breach Notification Act has already applied since January 1, 2026.
 
 ## Which privacy laws apply to your business in Oklahoma — and when? {#which-privacy-laws-apply}
 

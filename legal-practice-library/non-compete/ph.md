@@ -3,8 +3,8 @@ type: Practice Guide
 title: Non-Competes in the Philippines
 description: >-
   The Philippines has no non-compete statute; a post-employment restraint is
-  enforceable only if it is reasonable — limited as to time, trade, and place,
-  tied to a legitimate business interest, and not contrary to public policy —
+  enforceable only if it is reasonable (limited as to time, trade, and place,
+  tied to a legitimate business interest, and not contrary to public policy),
   and a suit to enforce one is a civil case for the regular courts, not the
   labor tribunals.
 resource: 'https://openagreements.org/practice-guides/non-compete/ph'
@@ -17,7 +17,7 @@ tags:
 
 # Non-Competes in the Philippines[^about]
 
-The Philippines has no non-compete statute; a post-employment restraint is enforceable only if it is reasonable — limited as to time, trade, and place, tied to a legitimate business interest, and not contrary to public policy — and a suit to enforce one is a civil case for the regular courts, not the labor tribunals.
+The Philippines has no non-compete statute; a post-employment restraint is enforceable only if it is reasonable (limited as to time, trade, and place, tied to a legitimate business interest, and not contrary to public policy), and a suit to enforce one is a civil case for the regular courts, not the labor tribunals.
 
 ## Are non-competes enforceable in the Philippines? {#employee-non-compete-enforceability}
 
@@ -219,3 +219,5 @@ Reform of employee non-competes has been a topic of legislative and practitioner
 [^q11-rivera-certainty]: **Rivera v. Solidbank Corp.** — "A provision on territorial limitation is necessary to guide an employee of what constitutes as violation of a restrictive covenant and whether the geographic scope is co-extensive with that in which the employer is doing business." *Rivera v. Solidbank Corp., G.R. No. 163269, Apr. 19, 2006.* <https://lawphil.net/judjuris/juri2006/apr2006/gr_163269_2006.html>
 
 [^consti-art12]: **1987 Constitution, Article XII, Section 19** — "No combinations in restraint of trade or unfair competition shall be allowed." *1987 Constitution, Art. XII, Sec. 19.* <https://lawphil.net/consti/cons1987.html>
+
+[Directory index](index.md)

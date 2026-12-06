@@ -4,7 +4,7 @@ title: Employee Invention Assignment in Idaho
 description: >-
   Idaho has no employee-invention-assignment statute, so an assignment clause is
   bounded only by ordinary contract law, the common-law default rules, and the
-  federal patent and copyright overlay — not a California-style own-time
+  federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. Idaho's own Supreme Court has applied the
   inventor-first default, holding that absent express terms an employee keeps
   the fruits of his own ingenuity, and the enforceability of a post-employment
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Idaho[^about]
 
-Idaho has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. Idaho's own Supreme Court has applied the inventor-first default, holding that absent express terms an employee keeps the fruits of his own ingenuity, and the enforceability of a post-employment holdover clause is unsettled because the ch. 44-27 covenant statute is textually scoped to restraints on direct competition.
+Idaho has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. Idaho's own Supreme Court has applied the inventor-first default, holding that absent express terms an employee keeps the fruits of his own ingenuity, and the enforceability of a post-employment holdover clause is unsettled because the ch. 44-27 covenant statute is textually scoped to restraints on direct competition.
 
 ## Can an Idaho employer require assignment of every invention? {#statutory-carve-out}
 

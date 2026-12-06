@@ -32,7 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `alabama-statutory-gates`, `signature-requirement`
 - source_cards: `howard-thing-signed`, `howard-thing-signed-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alabama](../checklists/non-compete/us/alabama.md), [Non-Competes in Alabama](../non-compete/us/alabama.md)
+- cited_by: [Alabama Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alabama.md), [Non-Competes in Alabama](../non-compete/us/alabama.md)
 - link_to_source: <https://www.cunninghambounds.com/documents/appellate-blog-category-/Howard-Real-Estate-LLC-v-Lee-and-JRHBW-Realty-Inc..pdf>
 
 ### amanda-howard-real-estate-llc-v-lee-we-affirm-the-judgment-because-none-3e7c534f {#amanda-howard-real-estate-llc-v-lee-we-affirm-the-judgment-because-none-3e7c534f}
@@ -41,5 +41,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `alabama-statutory-gates`, `signature-requirement`
 - source_cards: `howard-affirm`, `howard-affirm-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alabama](../checklists/non-compete/us/alabama.md), [Non-Competes in Alabama](../non-compete/us/alabama.md)
+- cited_by: [Alabama Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alabama.md), [Non-Competes in Alabama](../non-compete/us/alabama.md)
 - link_to_source: <https://www.cunninghambounds.com/documents/appellate-blog-category-/Howard-Real-Estate-LLC-v-Lee-and-JRHBW-Realty-Inc..pdf>
+
+[Directory index](index.md)

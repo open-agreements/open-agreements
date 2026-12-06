@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `manichaean-no-single-factor`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4886220/manichaean-capital-llc-v-exela-technologies-inc/#:~:text=While%20these%20factors%20are%20useful%2C,of%20them%20is%20not%20determinative.>
+
+[Directory index](index.md)

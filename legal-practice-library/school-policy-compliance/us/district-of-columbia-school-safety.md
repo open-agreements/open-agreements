@@ -229,3 +229,5 @@ Federal law separately makes it unlawful to knowingly possess a firearm that has
 [^usc-18-921-dc-school-zone-definitions]: **18 U.S.C. § 921(a)(2), (a)(26)** — "(26) The term ‘school zone’ means— (A) in, or on the grounds of, a public, parochial or private school; or (B) within a distance of 1,000 feet from the grounds of a public, parochial or private school." *18 U.S.C. § 921(a)(26).* <https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap44-sec921.htm>
 
 [^usc-18-921-dc-state-definition]: **18 U.S.C. § 921(a)(2)** — "The term ‘State’ includes the District of Columbia, the Commonwealth of Puerto Rico, and the possessions of the United States (not including the Canal Zone)." *18 U.S.C. § 921(a)(2).* <https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap44-sec921.htm>
+
+[Directory index](index.md)

@@ -39,7 +39,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `duration-limits`, `holdover-clause-limit`, `restrictive-covenants-each-independently-includable`
 - source_cards: `nc-daniel-overbroad`, `q3-daniel-overbroad`, `whittaker-too-broad`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Employee Invention Assignment in North Carolina](../invention-assignment/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Employee Invention Assignment in North Carolina](../invention-assignment/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1205500/whittaker-general-medical-corp-v-daniel/#:~:text=If%20a%20contract%20by%20an,it%20will%20not%20be%20enforced.>
 
 ### whittaker-general-medical-corp-v-daniel-if-the-contract-is-separable-however-d895585d {#whittaker-general-medical-corp-v-daniel-if-the-contract-is-separable-however-d895585d}
@@ -57,7 +57,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `north-carolina-statutory-gates`, `repayment-enforceability`
 - source_cards: `nc-daniel-five-factor`, `nc-sop-whittaker-covenant-elements`, `q1-daniel-five-factor`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md), [Stay-or-Pay and Employee Repayment in North Carolina](../stay-or-pay/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md), [Stay-or-Pay and Employee Repayment in North Carolina](../stay-or-pay/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1205500/whittaker-general-medical-corp-v-daniel/#:~:text=Such%20covenants%20are%20enforceable%20in,(5)%20not%20against%20public%20policy.>
 
 ### whittaker-general-medical-corp-v-daniel-the-courts-will-not-rewrite-a-9c8344c0 {#whittaker-general-medical-corp-v-daniel-the-courts-will-not-rewrite-a-9c8344c0}
@@ -75,5 +75,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `consideration`, `parties-and-cover-term-identification`, `timing-and-execution-acknowledgements`
 - source_cards: `nc-daniel-consideration`, `nc-daniel-consideration-cover`, `q2-daniel-consideration`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1205500/whittaker-general-medical-corp-v-daniel/#:~:text=When%20the%20relationship%20of%20employer,or%20a%20new%20job%20assignment.>
+
+[Directory index](index.md)

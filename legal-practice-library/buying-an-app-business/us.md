@@ -390,3 +390,5 @@ A project can also move through its provider's own transfer route, which carries
 [^github-transfer-keeps-secrets]: **Transferring a repository, what's transferred (GitHub Docs)** — "When you transfer a repository, its issues, pull requests, wiki, stars, and watchers are also transferred. If the transferred repository contains webhooks, services, secrets, or deploy keys, they will remain associated after the transfer is complete." *What's transferred with a repository?; accessed October 3, 2026* <https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository>
 
 [^gcp-migration-not-data-transfer]: **Project migration overview, how migration works (Google Cloud Resource Manager)** — "A project migration is not a data transfer. Your services, databases, and virtual machine (VM) instances remain active and don't experience downtime." *How migration works; accessed October 3, 2026* <https://docs.cloud.google.com/resource-manager/docs/project-migration>
+
+[Directory index](index.md)

@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `clawback-earned-comp`, `drafting-checklist`, `nebraska-statutory-gates`
 - source_cards: `ne-polly-personal-gate`, `ne-sop-polly-unenforceable-clawback`, `q12-polly-customer-check`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md), [Stay-or-Pay and Employee Repayment in Nebraska](../stay-or-pay/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md), [Stay-or-Pay and Employee Repayment in Nebraska](../stay-or-pay/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1235956/polly-v-ray-d-hilderman-co/#:~:text=Because%20the%20covenant%20not%20to,is%20thus%20unreasonable%20and%20unenforceable.>
 
 ### polly-v-ray-d-hilderman-co-in-the-event-of-employee-s-breach-4fb35f00 {#polly-v-ray-d-hilderman-co-in-the-event-of-employee-s-breach-4fb35f00}
@@ -61,7 +61,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `customer-specific-rule`, `definitions`, `parties-and-cover-term-identification`, `repayment-enforceability`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ne-polly-personal-cov`, `ne-polly-personal-cover`, `ne-polly-personal-def`, `ne-sop-polly-actual-contact`, `q3-polly-customer-rule`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md), [Stay-or-Pay and Employee Repayment in Nebraska](../stay-or-pay/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md), [Stay-or-Pay and Employee Repayment in Nebraska](../stay-or-pay/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1235956/polly-v-ray-d-hilderman-co/#:~:text=Such%20a%20covenant%20may%20be,business%20and%20has%20personal%20contact.>
 
 ### polly-v-ray-d-hilderman-co-that-covenant-must-also-be-no-4ee8f0fc {#polly-v-ray-d-hilderman-co-that-covenant-must-also-be-no-4ee8f0fc}
@@ -90,3 +90,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `ne-sop-polly-bonus-judgment-clawback`
 - cited_by: [Stay-or-Pay and Employee Repayment in Nebraska](../stay-or-pay/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1235956/polly-v-ray-d-hilderman-co/#:~:text=We%20therefore%20affirm%20the%20judgment,appeal%2C%20pursuant%20to%20%C2%A7%2048%2D1231.>
+
+[Directory index](index.md)

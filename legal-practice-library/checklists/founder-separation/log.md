@@ -1,5 +1,8 @@
 # Founder Separation Update Log
 
+## 2026-12-05
+* **Update**: content(checklists): reword 57 checklist descriptions without em dashes (3f983bf)
+
 ## 2026-07-07
 * **Update**: feat(checklists): founder-separation US reviewer checklist + one-hop redirect reconciliation (#1644) (6e2fbcd)
 

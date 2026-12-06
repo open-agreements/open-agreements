@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ryan-v-ftc-vacatur`
 - cited_by: [Restrictive Covenants: How Non-Competes, Non-Solicits, and Confidentiality Clauses Work Across the United States](../non-compete/us.md)
 - link_to_source: <https://law.justia.com/cases/federal/district-courts/texas/txndce/3:2024cv00986/389064/211/#:~:text=The%20Rule%20shall%20not%20be,September%204%2C%202024%20or%20thereafter.>
+
+[Directory index](index.md)

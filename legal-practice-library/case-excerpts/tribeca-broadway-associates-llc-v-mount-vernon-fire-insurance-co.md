@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tribeca-certificate-confers-no-coverage`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5816857/tribeca-broadway-associates-llc-v-mount-vernon-fire-insurance/#:~:text=Nor%20does%20the%20certificate%20of,Assoc.%2C%20250%20AD2d%20466%20%5B1998%5D).>
+
+[Directory index](index.md)

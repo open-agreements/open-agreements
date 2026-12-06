@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `choice-of-law`, `governing-law-venue-dispute-process`, `holdover-clause-limit`, `parties-and-cover-term-identification`
 - source_cards: `eakle-choice-of-law-practice`, `eakle-public-policy`, `eakle-public-policy-cover`, `eakle-public-policy-gov`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Oklahoma](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
+- cited_by: [Oklahoma Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/oklahoma.md), [Employee Invention Assignment in Oklahoma](../invention-assignment/us/oklahoma.md), [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2296282/eakle-v-grinnell-corp/#:~:text=As%20this%20general%20rule%20recognizes%2C,policy%20of%20the%20forum%20state.>
 
 ### eakle-v-grinnell-corp-the-oklahoma-supreme-court-has-held-8e2f9efe {#eakle-v-grinnell-corp-the-oklahoma-supreme-court-has-held-8e2f9efe}
@@ -46,3 +46,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `eakle-218-reform`
 - cited_by: [Non-Competes in Oklahoma](../non-compete/us/oklahoma.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2296282/eakle-v-grinnell-corp/#:~:text=The%20Oklahoma%20Supreme%20Court%20has,restrictions%20found%20in%20section%20218.>
+
+[Directory index](index.md)

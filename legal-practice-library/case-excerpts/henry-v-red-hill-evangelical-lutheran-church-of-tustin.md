@@ -119,3 +119,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ca-re-henry-holding-conduct`, `ca-re-henry-holding-minister`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5810754/henry-v-red-hill-evangelical-lutheran-church-of-tustin/#:~:text=We%20affirm%20and%20hold%20(1),barred%20by%20the%20ministerial%20exception.>
+
+[Directory index](index.md)

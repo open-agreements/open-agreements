@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `siegel-indemnification-claim-granted`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4414725/siegel-v-albertus-magnus-high-school/#:~:text=The%20Supreme%20Court%20erred%20in,on%20that%20cause%20of%20action.>
+
+[Directory index](index.md)

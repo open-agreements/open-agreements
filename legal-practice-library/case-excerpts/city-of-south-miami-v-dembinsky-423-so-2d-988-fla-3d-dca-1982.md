@@ -67,3 +67,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fl-sop-dem-agree-enf`, `fl-sop-dem-agree-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Florida](../stay-or-pay/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1150859/city-of-south-miami-v-dembinsky/#:~:text=While%20he%20was%20there%2C%20on,two%20years%20of%20his%20employment.>
+
+[Directory index](index.md)

@@ -98,3 +98,5 @@ Supporting case-law excerpt. Quoted across 12 document(s) in the OpenAgreements 
 - source_cards: `mi-parker-facts-remote-work-costs`, `or-er-p-facts-remote`, `ut-er-pfacts-remote`
 - cited_by: [Employee Expense Reimbursement in Michigan](../expense-reimbursement/us/michigan.md), [Employee Expense Reimbursement in Oregon](../expense-reimbursement/us/oregon.md), [Employee Expense Reimbursement in Utah](../expense-reimbursement/us/utah.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9483775/robert-parker-v-battle-creek-pizza-inc/#:~:text=These%20are%20two%20consolidated%20appeals%E2%80%94one,providing%20their%20vehicles%20for%20work.>
+
+[Directory index](index.md)

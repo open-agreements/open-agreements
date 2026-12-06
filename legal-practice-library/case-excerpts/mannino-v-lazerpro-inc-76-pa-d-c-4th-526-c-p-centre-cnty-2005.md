@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pa-sop-mannino-forecast-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6515422/mannino-v-lazerpro-inc/#:~:text=These%20are%20costs%20that%20are,be%20caused%20by%20the%20breach.>
+
+[Directory index](index.md)

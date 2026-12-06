@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-brown-definite-intent`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1722522/montgomery-county-hospital-district-v-brown/#:~:text=For%20such%20a%20contract%20to,on%20what%20those%20terms%20encompass.>
+
+[Directory index](index.md)

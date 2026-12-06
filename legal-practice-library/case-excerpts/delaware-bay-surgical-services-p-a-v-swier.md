@@ -68,3 +68,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `de-swier-forecast-clawback`, `de-swier-forecast-structure`, `de-swier-forecast-training`, `de-swier-reasonable-forecast`
 - cited_by: [Stay-or-Pay and Employee Repayment in Delaware](../stay-or-pay/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2402207/delaware-bay-surgical-services-pa-v-swier/#:~:text=The%20evidence%20showed%20that%20%2425%2C000,result%20of%20hiring%20Dr.%20Swier.>
+
+[Directory index](index.md)

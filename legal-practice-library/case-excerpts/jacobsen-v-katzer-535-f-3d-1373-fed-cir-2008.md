@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `jacobsen-conditions-covenants`
 - cited_by: [IP and Software Ownership in Acquisition Due Diligence](../legal-due-diligence/us/ip-and-software-ownership.md)
 - link_to_source: <https://www.cafc.uscourts.gov/opinions-orders/08-1001.pdf>
+
+[Directory index](index.md)

@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ia-miller-instruction-approved`
 - cited_by: [Wage and Hour Law in Iowa](../wage-and-hour/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2102404/miller-v-component-homes-inc/#:~:text=We%20conclude%20the%20trial%20court,the%20jury%20on%20this%20issue.>
+
+[Directory index](index.md)

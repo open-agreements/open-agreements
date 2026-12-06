@@ -99,3 +99,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ks-sop-dewerff-ascertainable-damages-penalty`, `ks-sop-dewerff-ascertainable-damages-penalty-safest`, `ks-sop-dewerff-ascertainable-damages-penalty-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Kansas](../stay-or-pay/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2613720/unified-school-district-no-315-v-dewerff/#:~:text=Where%20actual%20damages%20are%20readily,those%20damages%20established%20by%20proof.>
+
+[Directory index](index.md)

@@ -139,3 +139,5 @@ Missouri has no general statute requiring private employers to reimburse busines
 [^mo-er-mw-rate-federal-floor]: **Mo. Rev. Stat. § 290.502** — "Thereafter, the minimum wage established by this subsection shall be increased by $1.25 per hour, to $15.00 per hour, effective January 1, 2026." *Mo. Rev. Stat. § 290.502.3* <https://revisor.mo.gov/main/OneSection.aspx?section=290.502>
 
 [^mo-er-mw-federal-federal-floor]: **Mo. Rev. Stat. § 290.502** — "If at any time the federal minimum wage rate is above or is thereafter increased above the minimum wage then in effect under this subsection, the higher federal rate shall immediately become the minimum wage required by this subsection." *Mo. Rev. Stat. § 290.502.3* <https://revisor.mo.gov/main/OneSection.aspx?section=290.502>
+
+[Directory index](index.md)

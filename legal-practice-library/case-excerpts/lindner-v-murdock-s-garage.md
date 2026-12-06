@@ -104,3 +104,5 @@ Supporting case-law excerpt. Quoted across 9 document(s) in the OpenAgreements l
 - source_cards: `lindner-more-easily`, `lindner-sale-more-easily`
 - cited_by: [Non-Compete Enforceability in the Australian Capital Territory](../non-compete/au/australian-capital-territory.md), [Non-Compete Enforceability in New South Wales](../non-compete/au/new-south-wales.md), [Non-Compete Enforceability in the Northern Territory](../non-compete/au/northern-territory.md), [Non-Compete Enforceability in Queensland](../non-compete/au/queensland.md), [Non-Compete Enforceability in South Australia](../non-compete/au/south-australia.md), [Non-Compete Enforceability in Tasmania](../non-compete/au/tasmania.md), [Non-Compete Enforceability in Victoria](../non-compete/au/victoria.md), [Non-Compete Enforceability in Western Australia](../non-compete/au/western-australia.md)
 - link_to_source: <https://www.hcourt.gov.au/sites/default/files/eresources/1950/HCA/48.pdf>
+
+[Directory index](index.md)

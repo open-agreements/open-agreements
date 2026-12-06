@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pa-edelman-expense-wpcl-claim-covered`
 - cited_by: [Employee Expense Reimbursement in Pennsylvania](../expense-reimbursement/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7326632/edelman-v-source-healthcare-analytics-llc/#:~:text=As%20Plaintiff%20has%20pleaded%20sufficient,for%20relief%20under%20the%20WPCL.>
+
+[Directory index](index.md)

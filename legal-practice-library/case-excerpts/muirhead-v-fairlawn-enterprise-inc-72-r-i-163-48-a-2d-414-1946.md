@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ri-sop-muirhead-fix-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Rhode Island](../stay-or-pay/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4108740/muirhead-v-fairlawn-enterprise-inc/#:~:text=It%20is%20generally%20held%20that,for%20breach%20of%20the%20agreement.>
+
+[Directory index](index.md)

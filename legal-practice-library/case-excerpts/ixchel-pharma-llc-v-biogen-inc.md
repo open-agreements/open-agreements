@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `california-void-pole-ixchel`
 - cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4772471/ixchel-pharma-llc-v-biogen-inc/#:~:text=We%20do%20not%20disturb%20the,of%20interest%20in%20a%20business.>
+
+[Directory index](index.md)

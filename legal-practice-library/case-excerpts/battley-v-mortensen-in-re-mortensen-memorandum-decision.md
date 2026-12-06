@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mortensen-federal-loophole-reasoning`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.akb.uscourts.gov/sites/akb/files/05-26-11%2009-90036.pdf>
+
+[Directory index](index.md)

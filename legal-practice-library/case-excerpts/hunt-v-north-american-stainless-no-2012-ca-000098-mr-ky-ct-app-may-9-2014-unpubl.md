@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ky-sop-hunt-2014-scope-final`
 - cited_by: [Stay-or-Pay and Employee Repayment in Kentucky](../stay-or-pay/us/kentucky.md)
 - link_to_source: <http://opinions.kycourts.net/coa/2012-CA-000098.PDF>
+
+[Directory index](index.md)

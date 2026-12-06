@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-arpac-workforce-stability`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://openjurist.org/226/illapp3d/65/arpac-corp-v-murray-2239867>
+
+[Directory index](index.md)

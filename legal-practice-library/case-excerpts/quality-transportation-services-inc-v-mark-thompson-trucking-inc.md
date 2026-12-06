@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-quality-transportation-unsolicited`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://www.illinoiscourts.gov/Resources/8bfb730f-8dfa-48b9-9e72-98dc1e835ef8/3160761.pdf>
+
+[Directory index](index.md)

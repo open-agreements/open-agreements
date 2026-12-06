@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mo-sop-pepsi-substantial-compliance-required`
 - cited_by: [Stay-or-Pay and Employee Repayment in Missouri](../stay-or-pay/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1685992/pepsi-midamerica-v-harris/#:~:text=With%20that%20being%20said%2C%20in,the%20terms%20of%20the%20contract.>
+
+[Directory index](index.md)

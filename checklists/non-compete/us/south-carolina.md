@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — South Carolina
+title: South Carolina Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for South Carolina employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the five-factor common-law reasonableness test, where
   an overbroad covenant fails whole and no court will narrow or reform it.
 resource: 'https://openagreements.org/checklists/non-compete/us/south-carolina'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — South Carolina[^about]
+# South Carolina Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for South Carolina employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the five-factor common-law reasonableness test, where an overbroad covenant fails whole and no court will narrow or reform it.
+A clause-by-clause reviewer checklist for South Carolina employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the five-factor common-law reasonableness test, where an overbroad covenant fails whole and no court will narrow or reform it.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this South Carolina page: they implement the 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Carolina (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — South Carolina*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/south-carolina.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Carolina (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *South Carolina Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/south-carolina.
 
 [^sc-kerrigan-customers-cover]: **Standard Register Co. v. Kerrigan** — "A restrictive covenant, therefore, is reasonable if it is designed to protect the employer against loss of his customers." *Standard Register Co. v. Kerrigan, 238 S.C. 54, 119 S.E.2d 533 (1961).* <https://www.courtlistener.com/opinion/1356432/standard-register-co-v-kerrigan/#:~:text=A%20restrictive%20covenant%2C%20therefore%2C%20is,against%20loss%20of%20his%20customers.>
 

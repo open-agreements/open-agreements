@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `coulter-owens-pppa-not-retroactive`
 - cited_by: [Michigan Consumer Privacy Law](../privacy/us/michigan.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-ca6-16-01321/pdf/USCOURTS-ca6-16-01321-0.pdf>
+
+[Directory index](index.md)

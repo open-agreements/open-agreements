@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `aguas-two-prongs`
 - cited_by: [School Policy Compliance in New Jersey: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/new-jersey-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2778493/ilda-aguas-v-state-of-new-jersey-072467/#:~:text=Under%20the%20Ellerth%2FFa%2Cragher%20analysis%2C%20the,action%20against%20the%20plaintiff%20employee.>
+
+[Directory index](index.md)

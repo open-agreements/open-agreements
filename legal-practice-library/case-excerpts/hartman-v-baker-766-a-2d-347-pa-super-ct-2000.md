@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `pa-hartman-wpcl-contract-right-covered`, `pa-hartman-wpcl-contract-right-duty`, `pa-hartman-wpcl-contract-right-remote`, `pa-hartman-wpcl-contract-right-waiver`, `pa-sop-hartman-contract-claw`
 - cited_by: [Employee Expense Reimbursement in Pennsylvania](../expense-reimbursement/us/pennsylvania.md), [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2156125/hartman-v-baker/#:~:text=The%20WPCL%20%E2%80%9Cdoes%20not%20create,the%20terms%20of%20an%20agreement.%E2%80%9D>
+
+[Directory index](index.md)

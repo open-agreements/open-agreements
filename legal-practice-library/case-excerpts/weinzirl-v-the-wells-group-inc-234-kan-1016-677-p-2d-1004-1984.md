@@ -52,3 +52,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ks-er-weinzirl-waiver`, `ks-sop-weinzirl-liquidated-damages-void-clawback`, `ks-sop-weinzirl-liquidated-damages-void-safest`
 - cited_by: [Employee Expense Reimbursement in Kansas](../expense-reimbursement/us/kansas.md), [Stay-or-Pay and Employee Repayment in Kansas](../stay-or-pay/us/kansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1308270/weinzirl-v-wells-group-inc/#:~:text=Thus%2C%20the%20employment%20contract%20provision,and%20could%20not%20be%20upheld.>
+
+[Directory index](index.md)

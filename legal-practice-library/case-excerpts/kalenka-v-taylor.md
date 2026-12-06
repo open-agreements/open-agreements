@@ -29,3 +29,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ak-kalenka-caution`, `ak-kalenka-no-calculation`, `ak-kalenka-structure`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alaska](../stay-or-pay/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1288250/kalenka-v-taylor/#:~:text=Quantified%20contractual%20damages%20are%20illegitimate,minor%20or%20major%20contract%20provisions.>
+
+[Directory index](index.md)

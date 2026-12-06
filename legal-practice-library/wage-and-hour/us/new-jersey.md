@@ -175,3 +175,5 @@ The regulation spells out exactly what the employee must be told before the cred
 [^nj-tip-rate]: **NJDOL Minimum Wage Announcement (Oct. 1, 2025)** — "The minimum cash wage rate for tipped workers will rise to $6.05 an hour from $5.62, with the maximum tip credit employers are able to claim remaining at $9.87." *N.J. Dep't of Labor & Workforce Dev., Minimum Wage Announcement (Oct. 1, 2025).* <https://www.nj.gov/labor/lwdhome/press/2025/20251001_Minimum_Wage.shtml>
 
 [^nj-tip-rate-2027]: **NJDOL Minimum Wage Announcement (Sept. 29, 2026)** — "The minimum cash wage rate for tipped workers will rise to $6.61 an hour from $6.05, with the maximum tip credit employers are able to claim remaining at $9.87. If the minimum cash wage plus an employee’s tips do not equal at least the state minimum wage, then the employer must pay the employee the difference." *N.J. Dep't of Labor & Workforce Dev., Minimum Wage Announcement (Sept. 29, 2026).* <https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml>
+
+[Directory index](index.md)

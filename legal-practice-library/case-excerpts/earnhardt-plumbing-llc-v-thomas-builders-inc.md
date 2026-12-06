@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `governing-law-venue-dispute-process`
 - source_cards: `nc-earnhardt-interstate-commerce-findings`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/#:~:text=We%20concluded%20we%20could%20not,the%20Contract%20involves%20interstate%20commerce.>
 
 ### earnhardt-plumbing-llc-v-thomas-builders-inc-we-have-previously-resolved-the-conflict-80e41862 {#earnhardt-plumbing-llc-v-thomas-builders-inc-we-have-previously-resolved-the-conflict-80e41862}
@@ -43,5 +43,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `governing-law-venue-dispute-process`, `out-of-state-employers`, `parties-and-cover-term-identification`
 - source_cards: `nc-earnhardt-faa-preemption`, `nc-earnhardt-faa-preemption-cover`, `nc-earnhardt-faa-preempts-22b-3`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/#:~:text=We%20have%20previously%20resolved%20the,public%20policy%20of%20North%20Carolina.>
+
+[Directory index](index.md)

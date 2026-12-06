@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dc-cua-primary-functions`
 - cited_by: [School Policy Compliance in the District of Columbia: Discrimination Law and Religious Employers](../school-policy-compliance/us/district-of-columbia-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/718187/equal-employment-opportunity-commission-and-elizabeth-mcdonough-v-the/#:~:text=We%20find%20their%20logic%20persuasive,its%20spiritual%20and%20pastoral%20mission.>
+
+[Directory index](index.md)

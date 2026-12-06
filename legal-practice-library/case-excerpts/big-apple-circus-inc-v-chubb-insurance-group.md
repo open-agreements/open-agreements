@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `big-apple-circus-alcohol-conditioned-on-coverage`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6228759/big-apple-circus-inc-v-chubb-insurance-group/#:~:text=Under%20paragraph%2010a%2C%20Bloomberg%20was,Circus%20as%20an%20additional%20insured.%E2%80%9D>
+
+[Directory index](index.md)

@@ -115,3 +115,5 @@ New York has no general statute requiring employers to reimburse business expens
 [^fed-531-35-tools]: **29 C.F.R. § 531.35** — "For example, if it is a requirement of the employer that the employee must provide tools of the trade which will be used in or are specifically required for the performance of the employer's particular work, there would be a violation of the Act in any workweek when the cost of such tools purchased by the employee cuts into the minimum or overtime wages required to be paid him under the Act." *29 C.F.R. § 531.35* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-531/subpart-C/subject-group-ECFRd42c2e4b995d7cd/section-531.35>
 
 [^ny-142-2-10-federal]: **12 NYCRR § 142-2.10** — "(b) The minimum wage shall not be reduced by expenses incurred by an employee in carrying out duties assigned by an employer." *12 NYCRR § 142-2.10(b)* <https://www.law.cornell.edu/regulations/new-york/12-NYCRR-142-2.10#:~:text=(b)%20The%20minimum%20wage%20shall,duties%20assigned%20by%20an%20employer.>
+
+[Directory index](index.md)

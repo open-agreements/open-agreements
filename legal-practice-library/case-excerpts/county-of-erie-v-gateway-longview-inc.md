@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `county-of-erie-estoppel-issue-of-fact`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4879340/county-of-erie-v-gateway-longview-inc/#:~:text=Here%2C%20we%20conclude%20that%20there,1751%2C%201753%20%5B4th%20Dept%202010%5D).>
+
+[Directory index](index.md)

@@ -67,3 +67,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wy-sop-pittard-not-unreasonable-enf`, `wy-sop-pittard-not-unreasonable-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Wyoming](../stay-or-pay/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2586134/pittard-v-great-lakes-aviation/#:~:text=To%20the%20contrary%2C%20given%20that,of%20the%20trained%20pilot's%20service.>
+
+[Directory index](index.md)

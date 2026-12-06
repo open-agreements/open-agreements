@@ -181,3 +181,5 @@ We think the better reading is mostly the forum. The Office of Legal Counsel's n
 [^ecfr-uniform-guidelines-part-1607-current]: **29 C.F.R. Part 1607** — "These guidelines incorporate a single set of principles which are designed to assist employers, labor organizations, employment agencies, and licensing and certification boards to comply with requirements of Federal law prohibiting employment practices which discriminate on grounds of race, color, religion, sex, and national origin." *29 C.F.R. § 1607.1(B).* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1607>
 
 [^holland-knight-federal-court-allows-collective-a-2]: **Holland & Knight commentary** — "The court, by denying Workday's motion to dismiss, recognized Mobley's claim as plausible under the Age Discrimination in Employment Act (ADEA), based on a disparate impact theory." *Holland & Knight, Federal Court Allows Collective Action Lawsuit Over Alleged AI Hiring Bias.* <https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged>
+
+[Directory index](index.md)

@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `lamb-reasonableness-test`
 - cited_by: [Employee Invention Assignment in Arkansas](../invention-assignment/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10606914/lamb-associates-packaging-inc-v-troy-w-best-james-best-and/#:~:text=The%20test%20of%20reasonableness%20of,to%20injure%20the%20public%20interest.>
+
+[Directory index](index.md)

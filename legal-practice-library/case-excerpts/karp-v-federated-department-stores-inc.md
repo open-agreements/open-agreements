@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `karp-license-agreement-5-321-inapplicable`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6225372/karp-v-federated-department-stores-inc/#:~:text=Contrary%20to%20Flowerama%E2%80%99s%20contention%2C%20General,dominion%20over%20a%20defined%20space.>
+
+[Directory index](index.md)

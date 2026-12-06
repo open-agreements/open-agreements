@@ -47,7 +47,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `consideration-termination`, `timing-and-execution-acknowledgements`
 - source_cards: `sd-zakinski-nofault-timing`, `zakinski-fired-no-fault`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Dakota](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
+- cited_by: [South Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/899991/central-monitoring-service-inc-v-zakinski/#:~:text=However%2C%20if%20an%20employee%20is,whether%20the%20agreement%20is%20reasonable.>
 
 ### central-monitoring-service-inc-v-zakinski-such-exceptions-must-be-construed-f6c79c23 {#central-monitoring-service-inc-v-zakinski-such-exceptions-must-be-construed-f6c79c23}
@@ -65,5 +65,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `consideration-termination`, `timing-and-execution-acknowledgements`
 - source_cards: `sd-zakinski-consid-timing`, `zakinski-continued-employment`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Dakota](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
+- cited_by: [South Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/899991/central-monitoring-service-inc-v-zakinski/#:~:text=That%20the%20Non%2DCompete%20and%20Confidentiality,to%20be%20binding%20and%20enforceable.>
+
+[Directory index](index.md)

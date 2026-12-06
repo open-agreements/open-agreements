@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fourth-estate-586us296`
 - cited_by: [IP and Software Ownership in Acquisition Due Diligence](../legal-due-diligence/us/ip-and-software-ownership.md)
 - link_to_source: <https://www.law.cornell.edu/supremecourt/text/17-571#:~:text=We%20hold%2C%20in%20accord%20with,Copyright%20Office%20registers%20a%20copyright.>
+
+[Directory index](index.md)

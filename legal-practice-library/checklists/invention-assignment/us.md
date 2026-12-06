@@ -124,3 +124,5 @@ For each draft, the review identifies the employee's work jurisdiction and locat
 [^guth-holdover]: **Guth v. Minnesota Mining & Mfg. Co.** — "those provisions of the contract which were limitless in extent of time and in subject matter of invention were contrary to public policy." *Guth v. Minnesota Mining & Mfg. Co., 72 F.2d 385 (7th Cir. 1934).* <https://www.courtlistener.com/opinion/1549623/guth-v-minnesota-mining-mfg-co/#:~:text=those%20provisions%20of%20the%20contract,were%20contrary%20to%20public%20policy.>
 
 [^guth-holdover-disclosure]: **Guth v. Minnesota Mining & Mfg. Co.** — "those provisions of the contract which were limitless in extent of time and in subject matter of invention were contrary to public policy." *Guth v. Minnesota Mining & Mfg. Co., 72 F.2d 385 (7th Cir. 1934).* <https://www.courtlistener.com/opinion/1549623/guth-v-minnesota-mining-mfg-co/#:~:text=those%20provisions%20of%20the%20contract,were%20contrary%20to%20public%20policy.>
+
+[Directory index](index.md)

@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sd-sop-dttrak-training-agreement-enf`, `sd-sop-dttrak-training-agreement-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in South Dakota](../stay-or-pay/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9508027/dt-trak-consulting-inc-v-kolda/#:~:text=In%20exchange%20for%20DT%2DTrak%20paying,of%20her%20training%20and%20certification.>
+
+[Directory index](index.md)

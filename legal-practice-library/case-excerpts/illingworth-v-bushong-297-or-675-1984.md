@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `or-sop-illingworth-liquidated`, `or-sop-illingworth-liquidated-enforcement`, `or-sop-illingworth-liquidated-safest`, `or-sop-illingworth-liquidated-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Oregon](../stay-or-pay/us/oregon.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1132377/illingworth-v-bushong/#:~:text=ORS%2072.7180(1)%20provides%3A%20%E2%80%9CDamages%20for,damages%20in%20contracts%20in%20general.>
+
+[Directory index](index.md)

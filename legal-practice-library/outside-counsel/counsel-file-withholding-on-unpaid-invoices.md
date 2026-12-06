@@ -150,3 +150,5 @@ The fourth consequence is contractual rather than doctrinal. Engagement letters 
 [^stinson-dear-ethics-lawyer-july-15-2024-issue-2]: **Stinson commentary** — "upon termination of a representation" *Stinson, Dear Ethics Lawyer, July 15, 2024 Issue.* <https://www.stinson.com/assets/htmldocuments/Dear%20Ethics%20Lawyer%207.15.24%20Issue.pdf>
 
 [^mcguirewoods-who-owns-the-files-a-lawyer-generat-3]: **McGuireWoods commentary** — "Determining ownership of a lawyer’s files requires both an ethics and a property law assessment." *McGuireWoods, Who Owns the Files a Lawyer Generates While Representing a Client?.* <https://www.mcguirewoods.com/client-resources/privilege-ethics/privilege-points/2002/12/who-owns-the-files-a-lawyer-generates-while-representing-a-client/>
+
+[Directory index](index.md)

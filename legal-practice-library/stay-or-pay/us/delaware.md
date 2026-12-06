@@ -176,3 +176,5 @@ If the employer plans to collect through payroll, the deduction needs the employ
 [^de-902-floor-structure]: **19 Del. C. § 902(a)(5)** — "(5) Not less than $15.00 per hour effective January 1, 2025. Upon the establishment of a federal minimum wage in excess of the state minimum wage, the minimum wage in this State shall be equal in amount to the federal minimum wage, except as may otherwise be provided under this chapter." *19 Del. C. § 902(a)(5)* <https://delcode.delaware.gov/title19/c009/index.html>
 
 [^de-1103-compliance-structure]: **19 Del. C. § 1103(b)(1)** — "(b) (1) Wages paid under subsection (a) of this section must be paid in compliance with the requirements under §§ 1104 and 1107 of this title." *19 Del. C. § 1103(b)(1)* <https://delcode.delaware.gov/title19/c011/index.html>
+
+[Directory index](index.md)

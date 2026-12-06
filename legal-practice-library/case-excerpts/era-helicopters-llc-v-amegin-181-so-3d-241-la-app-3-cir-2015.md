@@ -78,3 +78,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-era-terms`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5011878/era-helicopters-llc-v-amegin/#:~:text=Under%20the%20terms%20of%20the,years%20of%20completing%20the%20training.>
+
+[Directory index](index.md)

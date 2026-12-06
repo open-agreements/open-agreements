@@ -38,7 +38,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `confidentiality-ndas`, `definitions`, `south-carolina-statutory-gates`
 - source_cards: `fay-functional-noncompete`, `sc-fay-functional-def`, `sc-fay-functional-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Carolina](../checklists/non-compete/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md)
+- cited_by: [South Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8328279/fay-v-total-quality-logistics-llc/#:~:text=Because%20the%20nondisclosure%20provisions%20had,like%20any%20other%20noncompete%20agreement.>
 
 ### fay-v-total-quality-logistics-llc-the-nondisclosure-provisions-in-62ee5d45 {#fay-v-total-quality-logistics-llc-the-nondisclosure-provisions-in-62ee5d45}
@@ -47,7 +47,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `confidentiality-and-trade-secret-treatment`, `confidentiality-ndas`, `definitions`, `south-carolina-statutory-gates`
 - source_cards: `fay-no-time-limit`, `sc-fay-no-time-conf`, `sc-fay-no-time-def`, `sc-fay-no-time-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Carolina](../checklists/non-compete/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md)
+- cited_by: [South Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-carolina.md), [Non-Competes in South Carolina](../non-compete/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8328279/fay-v-total-quality-logistics-llc/#:~:text=The%20nondisclosure%20provisions%20in%20paragraphs,public%20policy%20of%20South%20Carolina.>
 
 ### fay-v-total-quality-logistics-llc-we-agree-with-fay-and-reverse-58a32647 {#fay-v-total-quality-logistics-llc-we-agree-with-fay-and-reverse-58a32647}
@@ -58,3 +58,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `fay-functional-noncompete`
 - cited_by: [Employee Invention Assignment in South Carolina](../invention-assignment/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8328279/fay-v-total-quality-logistics-llc/#:~:text=We%20agree%20with%20Fay%20and,public%20policy%20of%20South%20Carolina.>
+
+[Directory index](index.md)

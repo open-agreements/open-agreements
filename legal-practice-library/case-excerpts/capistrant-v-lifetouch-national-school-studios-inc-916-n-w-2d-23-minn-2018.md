@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mn-sop-cap-disfavor-claw`, `mn-sop-cap-disfavor-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Minnesota](../stay-or-pay/us/minnesota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8284733/capistrant-v-lifetouch-natl-sch-studios-inc/#:~:text=We%20agree%20with%20the%20court,of%20law%20on%20this%20record.>
+
+[Directory index](index.md)

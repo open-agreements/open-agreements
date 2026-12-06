@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-05
+* **Update**: content(privacy): reword 30 guide descriptions without em dashes (2060e46)
+* **Update**: content(privacy): narrow five descriptions per peer review round 2 (9b8f6da)
+* **Update**: content(privacy): correct the Nebraska exemption wording per peer review (c4888ff)
+* **Update**: content(privacy): keep the Nebraska description to what its card quotes (peer review round 3) (efffe86)
+
 ## 2026-11-28
 * **Update**: content(privacy/la): restore the 'A controller shall not' lead-in on ldpa-sensitive-consent (00a00d2)
 * **Update**: content(privacy/NJ): P.L.2026, c.25 ban on selling sensitive data (0511cee)

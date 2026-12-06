@@ -184,3 +184,5 @@ Pending proposals could change that, but no comprehensive consumer-privacy law h
 [^enforce-7565-ag-report]: **N.C. Gen. Stat. § 75-65** — "In the event a business provides notice to an affected person pursuant to this section, the business shall notify without unreasonable delay the Consumer Protection Division of the Attorney General's Office of the nature of the breach, the number of consumers affected by the breach, steps taken to investigate the breach, steps taken to prevent a similar breach in the future, and information regarding the timing, distribution, and content of the notice." *N.C. Gen. Stat. § 75-65(e1).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-65.html>
 
 [^enforce-115c-ag]: **N.C. Gen. Stat. § 115C-401.2** — "The Attorney General, upon ascertaining that an operator has violated this section, may bring a civil action seeking injunctive and other equitable relief." *N.C. Gen. Stat. § 115C-401.2(g).* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-401.2.html>
+
+[Directory index](index.md)

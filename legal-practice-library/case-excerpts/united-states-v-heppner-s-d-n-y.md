@@ -74,3 +74,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `us-v-heppner-public-ai-platform-question`
 - cited_by: [Privilege risk when legal teams use external AI vendors](../ai-vendors/external-ai-vendor-privilege-risk.md)
 - link_to_source: <https://storage.courtlistener.com/recap/gov.uscourts.nysd.652138/gov.uscourts.nysd.652138.27.0.pdf>
+
+[Directory index](index.md)

@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `precision-strip-present-transfer`
 - cited_by: [Employee Invention Assignment in Ohio](../invention-assignment/us/ohio.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4838860/precision-strip-inc-v-dircksen/#:~:text=Employee%E2%80%99s%20rights%20and%20interests%20therein%20shall%20pass%20to%20the%20Company%20at%20the%20time%20of%20conception%20of%20%5Bsic%5D%20acquisition%20thereof%20by%20Employee.>
+
+[Directory index](index.md)

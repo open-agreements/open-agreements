@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `delaney-v-dickey-242-a-3d-257-n-j-2020`
 - cited_by: [How attorney-fee dispute programs work when changing counsel](../outside-counsel/fee-dispute-on-transition.md)
 - link_to_source: <https://law.justia.com/cases/new-jersey/supreme-court/2020/a-30-19.html#:~:text=For%20an%20arbitration%20provision%20in,between%20the%20attorney%20and%20client.>
+
+[Directory index](index.md)

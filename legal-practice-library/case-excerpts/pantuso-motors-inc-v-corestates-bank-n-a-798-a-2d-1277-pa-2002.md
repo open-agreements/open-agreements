@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pa-sop-pantuso-difficult-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2051866/pantuso-motors-inc-v-corestates-bank/#:~:text=Thus%2C%20contracting%20parties%20may%20provide,prove%20after%20a%20breach%20occurs.>
+
+[Directory index](index.md)

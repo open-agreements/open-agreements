@@ -3,8 +3,8 @@ type: State Law Practice Guide
 title: Employee Invention Assignment in South Carolina
 description: >-
   South Carolina has no employee-invention-assignment statute, but it is one of
-  the few states with a direct holding on trailing clauses — in Milliken & Co.
-  v. Morin the South Carolina Supreme Court held that invention-assignment and
+  the few states with a direct holding on trailing clauses. In Milliken & Co. v.
+  Morin the South Carolina Supreme Court held that invention-assignment and
   confidentiality clauses are not restraints of trade and are not strictly
   construed in favor of the employee, and it upheld a one-year post-employment
   holdover clause as eminently reasonable. Absent a written assignment the
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in South Carolina[^about]
 
-South Carolina has no employee-invention-assignment statute, but it is one of the few states with a direct holding on trailing clauses — in Milliken & Co. v. Morin the South Carolina Supreme Court held that invention-assignment and confidentiality clauses are not restraints of trade and are not strictly construed in favor of the employee, and it upheld a one-year post-employment holdover clause as eminently reasonable. Absent a written assignment the inventor owns unless hired to invent, and a clause broad enough to function as a noncompete falls back into the strict common-law covenant regime, where South Carolina courts refuse to blue-pencil.
+South Carolina has no employee-invention-assignment statute, but it is one of the few states with a direct holding on trailing clauses. In Milliken & Co. v. Morin the South Carolina Supreme Court held that invention-assignment and confidentiality clauses are not restraints of trade and are not strictly construed in favor of the employee, and it upheld a one-year post-employment holdover clause as eminently reasonable. Absent a written assignment the inventor owns unless hired to invent, and a clause broad enough to function as a noncompete falls back into the strict common-law covenant regime, where South Carolina courts refuse to blue-pencil.
 
 ## Can a South Carolina employer require assignment of every invention? {#statutory-carve-out}
 
@@ -167,3 +167,5 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[Directory index](index.md)

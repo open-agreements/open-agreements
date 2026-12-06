@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `reasonableness-test`, `restrictive-covenants-each-independently-includable`
 - source_cards: `modern-environments-burden`, `modern-environments-burden-covenants`, `modern-environments-employer-burden`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Virginia](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
+- cited_by: [Virginia Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/virginia.md), [Non-Competes in Virginia](../non-compete/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1059338/modern-environments-inc-v-stinnett/#:~:text=Second%2C%20the%20employer%20bears%20the,light%20of%20sound%20public%20policy.>
+
+[Directory index](index.md)

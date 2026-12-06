@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `contract-quaker-oats`
 - cited_by: [School Policy Compliance in Florida: Employee Handbooks](../school-policy-compliance/us/florida-employee-handbooks.md)
 - link_to_source: <https://flcourts-media.flcourts.gov/content/download/470811/opinion/Opinion_00-3393.pdf>
+
+[Directory index](index.md)

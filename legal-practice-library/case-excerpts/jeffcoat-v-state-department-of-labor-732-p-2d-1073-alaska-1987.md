@@ -77,3 +77,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ak-jeffcoat-six-part-inquiry`
 - cited_by: [Wage and Hour Law in Alaska](../wage-and-hour/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1154421/jeffcoat-v-state-department-of-labor/#:~:text=To%20aid%20analysis%20the%20courts,of%20the%20alleged%20employer%E2%80%99s%20business.>
+
+[Directory index](index.md)

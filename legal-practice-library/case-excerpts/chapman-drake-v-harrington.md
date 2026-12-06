@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `chapman-as-applied-practice`
 - cited_by: [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1525107/chapman-drake-v-harrington/#:~:text=we%20assess%20that%20agreement%20only,enforced%20on%20its%20plain%20terms.>
+
+[Directory index](index.md)

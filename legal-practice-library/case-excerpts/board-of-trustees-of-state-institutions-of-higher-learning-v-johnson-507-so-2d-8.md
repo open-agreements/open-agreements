@@ -72,3 +72,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ms-sop-johnson-error-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Mississippi](../stay-or-pay/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7626357/board-of-trustees-of-state-institutions-of-higher-learning-v-johnson/#:~:text=The%20refusal%20then%20to%20award%20liquidated%20damages%20was%20error.>
+
+[Directory index](index.md)

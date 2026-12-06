@@ -31,7 +31,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `nebraska-statutory-gates`, `sale-of-business`
 - source_cards: `ne-chambers-pool-gate`, `q6-chambers-reasonable-customer-pool`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2189174/chambers-dobson-inc-v-squier/#:~:text=A%20noncompetition%20covenant%20is%20a,the%20property%20acquired%20by%20Chambers%2DDobson.>
 
 ### chambers-dobson-inc-v-squier-cjourts-have-generally-been-more-willing-a7d159b2 {#chambers-dobson-inc-v-squier-cjourts-have-generally-been-more-willing-a7d159b2}
@@ -49,5 +49,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `nebraska-statutory-gates`, `sale-of-business`
 - source_cards: `ne-chambers-goodwill-gate`, `q6-chambers-goodwill-sale`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2189174/chambers-dobson-inc-v-squier/#:~:text=Thus%2C%20a%20covenant%20not%20to,full%20value%20of%20acquired%20goodwill.>
+
+[Directory index](index.md)

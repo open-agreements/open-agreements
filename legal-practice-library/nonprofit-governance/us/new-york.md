@@ -139,3 +139,5 @@ Site-authored text: CC BY 4.0. Statutory quotations are government legal text.
 [^npc-residential-change-notice]: **N.Y. Not-for-Profit Corp. Law § 602(g).** — "In the case of residential not-for-profit corporations, changes including the adoption, amendment or repeal of the by-laws by the board of directors shall be provided to the members, stockholders, and delegates of such corporation in writing, by physical or electronic means, within ten days of such adoption." *N.Y. Not-for-Profit Corp. Law § 602(g).* <https://www.nysenate.gov/legislation/laws/NPC/602>
 
 [^npc-regulatory-powers]: **N.Y. Not-for-Profit Corp. Law § 602(d).** — "In the case of a corporation which is subject, under any other law of this state, to regulation or control by a governmental body or officer, such body or officer may, to the extent provided in such other law, in furtherance of its or his authority to regulate or control: (1) Adopt, amend or repeal by-laws. (2) Amend or repeal any by-law adopted by the members or the board." *N.Y. Not-for-Profit Corp. Law § 602(d).* <https://www.nysenate.gov/legislation/laws/NPC/602>
+
+[Directory index](index.md)

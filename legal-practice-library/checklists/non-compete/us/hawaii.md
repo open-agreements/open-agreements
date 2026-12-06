@@ -1,10 +1,10 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Hawaii
+title: Hawaii Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Hawaii employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under HRS chapter 480's restraint-of-trade framework and the
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under HRS chapter 480's restraint-of-trade framework and the
   technology-business employee ban.
 resource: 'https://openagreements.org/checklists/non-compete/us/hawaii'
 timestamp: '2026-11-28'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Hawaii[^about]
+# Hawaii Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Hawaii employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under HRS chapter 480's restraint-of-trade framework and the technology-business employee ban.
+A clause-by-clause reviewer checklist for Hawaii employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under HRS chapter 480's restraint-of-trade framework and the technology-business employee ban.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -155,7 +155,7 @@ The four items below exist only on this Hawaii page: the legitimate-purpose scre
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Hawaii (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Hawaii*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/hawaii.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Hawaii (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Hawaii Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/hawaii.
 
 [^hi-tech-business-definition]: **HRS 480-4** — "‘Technology business’ means a trade or business that derives the majority of its gross income from the sale or license of products or services resulting from its software development or information technology development, or both. A ‘technology business’ excludes any trade or business that is considered by standard practice as part of the broadcast industry or any telecommunications carrier, as defined in section 269-1, that holds a franchise or charter enacted or granted by the legislative or executive authority of the State or its predecessor governments." *Haw. Rev. Stat. 480-4(d).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0004.htm>
 
@@ -242,3 +242,5 @@ The four items below exist only on this Hawaii page: the legitimate-purpose scre
 [^hi-gate-sale]: **HRS 480-4** — "Notwithstanding subsection (b) and without limiting the application of subsection (a), it shall be lawful for a person to enter into any of the following restrictive covenants or agreements ancillary to a legitimate purpose not violative of this chapter, unless the effect thereof may be substantially to lessen competition or to tend to create a monopoly in any line of commerce in any section of the State: (1) A covenant or agreement by the transferor of a business not to compete within a reasonable area and within a reasonable period of time in connection with the sale of the business; (2) A covenant or agreement between partners not to compete with the partnership within a reasonable area and for a reasonable period of time upon the withdrawal of a partner from the partnership; (3) A covenant or agreement of the lessee to be restricted in the use of the leased premises to certain business or agricultural uses, or covenant or agreement of the lessee to be restricted in the use of the leased premises to certain business uses and of the lessor to be restricted in the use of premises reasonably proximate to any such leased premises to certain business uses; (4) A covenant or agreement by an employee or agent not to use the trade secrets of the employer or principal in competition with the employee's or agent's employer or principal, during the term of the agency or thereafter, or after the termination of employment, within such time as may be reasonably necessary for the protection of the employer or principal, without imposing undue hardship on the employee or agent." *Haw. Rev. Stat. 480-4(c)(1).* <https://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0480/HRS_0480-0004.htm>
 
 [^hi-gate-reasonableness]: **7's Enterprises, Inc. v. Del Rosario** — "As observed in Traeger, courts will find a non-competition provision unreasonable if ‘ ‘(i) it is greater than required for the protection of the person for whose benefit it is imposed; (ii) it imposes undue hardship on the person restricted; or (iii) its benefit to the covenantee is outweighed by injury to the public.’ ’" *7's Enterprises, Inc. v. Del Rosario, 111 Haw. 484, 143 P.3d 23 (2006).* <https://www.courtlistener.com/opinion/2626419/7s-enterprises-inc-v-del-rosario/#:~:text=As%20observed%20in%20Traeger%2C%20courts,injury%20to%20the%20public.%E2%80%99%20%E2%80%9D>
+
+[Directory index](index.md)

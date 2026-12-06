@@ -32,5 +32,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `continued-employment-consideration`, `timing-and-execution-acknowledgements`
 - source_cards: `luchts-consideration`, `luchts-continued-employment`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Colorado](../checklists/non-compete/us/colorado.md), [Non-Competes in Colorado](../non-compete/us/colorado.md)
+- cited_by: [Colorado Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/colorado.md), [Non-Competes in Colorado](../non-compete/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2454091/luchts-concrete-pumping-inc-v-horner/#:~:text=We%20hold%20that%20an%20employer,consideration%20for%20a%20noncompetition%20agreement>
+
+[Directory index](index.md)

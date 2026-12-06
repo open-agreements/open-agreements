@@ -36,7 +36,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-solicitation`, `extended-for-breach`, `franchise-reformation`, `nebraska-statutory-gates`, `restrictive-covenants-each-independently-includable`, `tolling-during-breach`
 - source_cards: `ne-ens-waadah`, `ne-waadah-no-reform-cov`, `ne-waadah-no-reform-def`, `ne-waadah-no-reform-toll`, `ne-waadah-noreform-gate`, `q11-waadah-no-reform`, `q8-waadah-no-general-reform`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2792825/unlimited-opportunity-v-waadah/#:~:text=It%20is%20not%20the%20function,order%20to%20make%20it%20enforceable.>
 
 ### unlimited-opportunity-inc-v-waadah-the-district-court-was-correct-to-60e44bb9 {#unlimited-opportunity-inc-v-waadah-the-district-court-was-correct-to-60e44bb9}
@@ -45,7 +45,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`, `survival`
 - source_cards: `ne-waadah-entire-sev`, `ne-waadah-entire-surv`, `q5-waadah-entire-covenant`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2792825/unlimited-opportunity-v-waadah/#:~:text=The%20district%20court%20was%20correct,if%20one%20portion%20is%20invalid.>
 
 ### unlimited-opportunity-inc-v-waadah-this-court-has-long-held-that-6bb1278b {#unlimited-opportunity-inc-v-waadah-this-court-has-long-held-that-6bb1278b}
@@ -63,5 +63,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `ne-waadah-bluepencil-sev`, `q5-waadah-blue-pencil`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2792825/unlimited-opportunity-v-waadah/#:~:text=We%20decline%20Jani%2DKing%E2%80%99s%20invitation%20to,of%20the%20blue%20pencil%20rule.>
+
+[Directory index](index.md)

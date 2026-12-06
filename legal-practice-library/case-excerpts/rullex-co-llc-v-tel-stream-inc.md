@@ -36,5 +36,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `consideration`, `holdover-clause-limit`, `timing-and-execution-acknowledgements`
 - source_cards: `pa-rullex-essential`, `rullex-essential-provisions`, `rullex-essential-terms`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Pennsylvania](../checklists/non-compete/us/pennsylvania.md), [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
+- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4761300/rullex-co-llc-aplt-v-tel-stream-inc/#:~:text=From%20the%20foregoing%20it%20should,beginning%20of%20the%20employment%20relationship.>
+
+[Directory index](index.md)

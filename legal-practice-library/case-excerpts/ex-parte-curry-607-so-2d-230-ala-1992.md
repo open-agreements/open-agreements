@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ex-parte-curry-context`
 - cited_by: [Wage and Hour Law in Alabama](../wage-and-hour/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1142731/ex-parte-curry/#:~:text=We%20granted%20the%20petition%20for,compensation%20benefits%20in%20this%20case.>
+
+[Directory index](index.md)

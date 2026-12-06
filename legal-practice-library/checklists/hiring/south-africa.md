@@ -1,6 +1,6 @@
 ---
 type: Reviewer Checklist
-title: Hiring Reviewer Checklist — South Africa
+title: South Africa Hiring Reviewer Checklist
 description: >-
   Review a first South African employee hire for the employing entity, written
   particulars, minimum wage, hours, leave, payroll registrations, fixed terms,
@@ -13,7 +13,7 @@ tags:
   - checklist
 ---
 
-# Hiring Reviewer Checklist — South Africa[^about]
+# South Africa Hiring Reviewer Checklist[^about]
 
 Review a first South African employee hire for the employing entity, written particulars, minimum wage, hours, leave, payroll registrations, fixed terms, probation, notice, restraints, IP, employee data, employment equity and work authorisation.
 
@@ -79,7 +79,7 @@ This checklist reviews a first South African hire against the Basic Conditions o
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-13. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Africa — first-employee hiring, written terms, payroll and onboarding coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Hiring Reviewer Checklist — South Africa*, OpenAgreements (last updated October 13, 2026), https://openagreements.org/checklists/hiring/south-africa.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-13. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for South Africa: first-employee hiring, written terms, payroll and onboarding coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *South Africa Hiring Reviewer Checklist*, OpenAgreements (last updated October 13, 2026), https://openagreements.org/checklists/hiring/south-africa.
 
 [^za-checklist-external-company-conducting-business]: **Companies Amendment Act 3 of 2011** — "‘(2) For the purposes of subsection (1), and the definition of ’external company‘ as set out in section I, a foreign company [is not to] must be regarded as ’conducting business. or non-profit activities, as the case may be, within the Republic‘[, unless] if that foreign company- [is engaged in, or has engaged in, one or mOre of the following activities within the Republic:] (a) is a party to one or more employment contracts within the Republic; or (b) subject to subsection (2A), is engaging in a course of conduct, or has engaged in a course or pattern of activities within the Republic over a period of at least six months, such as would lead a person to reasonably conclude that the company intended to continually engage in business or non-profit activities within the Republic." *Companies Amendment Act 3 of 2011, s. 15(b), substituting Companies Act 71 of 2008, s. 23(2); Government Gazette 34243; retrieved 13 October 2026. Words in square brackets are deletions shown in the amending Act.* <https://www.gov.za/sites/default/files/gcis_document/201409/34243gon370.pdf>
 
@@ -274,3 +274,5 @@ This checklist reviews a first South African hire against the Basic Conditions o
 [^za-checklist-equity-turnover-limb-deleted]: **Employment Equity Amendment Act 4 of 2022** — "1. Section 1 of the Employment Equity Act, 1998 (Act No. 55 of 1998) (hereinafter referred to as the principal Act), is hereby amended— (a) by the deletion of paragraph (b) of the deﬁnition of ‘‘designated employer’’; (b) by the insertion, after the deﬁnition of ‘‘Minister’’, of the following deﬁnition: ‘‘ ‘National Minimum Wage Commission’ means the Commission 10 established in terms of section 8 of the National Minimum Wage Act, 2018 (Act No. 9 of 2018);’’; (c) by the substitution for the deﬁnition of ‘‘people with disabilities’’ of the following deﬁnition: ‘‘ ‘people with disabilities’ [means] includes people who have a 15 long-term or recurring physical [or], mental, intellectual or sensory impairment which, in interaction with various barriers, may substantially [limits] limit their prospects of entry into, or advancement in, employment, and ‘persons with disabilities’ has a corresponding meaning;’’;" *Employment Equity Amendment Act 4 of 2022, s. 1(a); Government Gazette 48418, 14 April 2023; retrieved 13 October 2026.* <https://www.gov.za/sites/default/files/gcis_document/202304/48418employment-equity-amendment-act42022.pdf>
 
 [^za-checklist-immigration-employment-prohibition]: **Immigration Act 13 of 2002** — "38. ( 1 ) No person shall employ(a) an illegal foreigner; ( b ) ajoreigner whose status does not authorise him or herto be employed by such 20 person; or ( c ) aforeigner on terms.conditions or in a capacitydifferentfromthose contemplated in suchforeigner’s status. ( 2 ) An employer shall makea good faith efforto ascertain thatno illegal foreigner is employed by him or her or to ascertain the status or citizenship of those whom he or she 25 employs." *Immigration Act 13 of 2002, s. 38(1)–(2), original Gazette text; retrieved 13 October 2026. The text layer runs some words together; the quote preserves that rendering.* <https://www.gov.za/sites/default/files/gcis_document/201409/a13-020.pdf>
+
+[Directory index](index.md)

@@ -222,3 +222,5 @@ Review the offer letter against federal wage-and-hour law and the state wage-not
 [^q11-zura-bonus]: **Zura Bio Limited, Chief Executive Officer Offer Letter (Jan. 21, 2026)** — "You will also be eligible to earn an annual discretionary bonus, with a target bonus amount of 55% of your annual base salary (the ‘Annual Bonus’)." *Zura Bio Ltd., Chief Executive Officer Offer Letter (Jan. 21, 2026), filed as Exhibit 10.2.* <https://www.sec.gov/Archives/edgar/data/1855644/000110465926006326/tm263758d1_ex10-2.htm#:~:text=You%20will%20also%20be%20eligible,base%20salary%20(the%20%E2%80%9CAnnual%20Bonus%E2%80%9D).>
 
 [^q11-zura-signature]: **Zura Bio Limited, Chief Executive Officer Offer Letter (Jan. 21, 2026)** — "If the terms of this contingent offer are acceptable to you, please sign in the space provided below indicating your agreement to the provisions herein." *Zura Bio Ltd., Chief Executive Officer Offer Letter (Jan. 21, 2026), filed as Exhibit 10.2.* <https://www.sec.gov/Archives/edgar/data/1855644/000110465926006326/tm263758d1_ex10-2.htm#:~:text=If%20the%20terms%20of%20this,agreement%20to%20the%20provisions%20herein.>
+
+[Directory index](index.md)

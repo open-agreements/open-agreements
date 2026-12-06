@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `sc-er-rice-rem`, `sc-rice-treble-not-mandatory`
 - cited_by: [Employee Expense Reimbursement in South Carolina](../expense-reimbursement/us/south-carolina.md), [Wage and Hour Law in South Carolina](../wage-and-hour/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1253135/rice-v-multimedia-inc/#:~:text=We%20hold%20that%20the%20treble,refused%20to%20award%20treble%20damages.>
+
+[Directory index](index.md)

@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `q6-perlin-effective`
 - cited_by: [Michigan Consumer Privacy Law](../privacy/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7324387/perlin-v-time-inc/#:~:text=Senate%20Bill%20490%20became%20effective%20on%20July%2031%2C%202016.>
+
+[Directory index](index.md)

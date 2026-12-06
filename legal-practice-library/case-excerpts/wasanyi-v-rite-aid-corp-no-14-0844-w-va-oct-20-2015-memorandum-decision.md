@@ -90,3 +90,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wv-sop-wa-no-error-claw`, `wv-sop-wa-no-error-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in West Virginia](../stay-or-pay/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3132972/david-m-wasanyi-v-rite-aid-corporation/#:~:text=Upon%20our%20review%2C%20the%20Court,genuine%20issue%20of%20material%20fact.>
+
+[Directory index](index.md)

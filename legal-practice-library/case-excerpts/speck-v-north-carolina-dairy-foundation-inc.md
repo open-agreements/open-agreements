@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `speck-hired`
 - cited_by: [Employee Invention Assignment in North Carolina](../invention-assignment/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1350180/speck-v-north-carolina-dairy-foundation-inc/#:~:text=The%20fruit%20of%20the%20labor,a%20written%20contract%20to%20assign.>
+
+[Directory index](index.md)

@@ -119,3 +119,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `mcg-contractor-relationship`
 - cited_by: [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
 - link_to_source: <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
+[Directory index](index.md)

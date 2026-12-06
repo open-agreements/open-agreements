@@ -229,3 +229,5 @@ The wage-payment chapter states what happens when those deadlines pass.
 [^idaho-minimum-wage-summary-posting]: **Idaho Code § 44-1507** — "Every employer subject to this act shall keep a summary of this act, furnished by the director of the department of labor, without charge, posted in a conspicuous place, in or about the premises wherein any person subject to the act is employed, or in a place accessible to his employees." *Idaho Code § 44-1507* <https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH15/SECT44-1507/>
 
 [^idaho-untimely-wage-claim-barred]: **Idaho Code § 45-614** — "In the event an action is not commenced as herein provided, any remedy on the cause of action shall be forever barred." *Idaho Code § 45-614* <https://legislature.idaho.gov/statutesrules/idstat/Title45/T45CH6/SECT45-614/>
+
+[Directory index](index.md)

@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `macintosh-reasonableness`
 - cited_by: [Employee Invention Assignment in Maryland](../invention-assignment/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2093884/macintosh-v-brunswick-corp/#:~:text=The%20general%20rule%20in%20Maryland,the%20interests%20of%20the%20public.%E2%80%9D>
+
+[Directory index](index.md)

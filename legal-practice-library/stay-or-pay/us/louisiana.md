@@ -271,3 +271,5 @@ For a signing bonus, a written agreement to repay a prorated share if employment
 [^la-sop-avila-conditions-safest]: **Avila v. Sanofi-Aventis U.S., 90 So. 3d 1132 (La. App. 5 Cir. 2012)** — "Ms. Avila did not meet the required qualifications for eligibility at the time of her termination, including continued employment and good standing." *Avila v. Sanofi-Aventis U.S., 11-661 (La. App. 5 Cir. 3/13/12), 90 So. 3d 1132.* <https://www.courtlistener.com/opinion/5059363/avila-v-sanofi-aventis-us/#:~:text=Ms.%20Avila%20did%20not%20meet,continued%20employment%20and%20good%20standing.>
 
 [^la-sop-bonus-earned-safest]: **La. R.S. 23:631** — "For purposes of this Section and R.S. 23:634, compensation available in the form of commission, incentive pay, or bonus shall be considered an amount then due only if, at the time of separation, the compensation has been earned and not modified in accordance with a written policy addressing the commission, incentive pay, or bonus." *La. R.S. 23:631(E)(1)* <https://legis.la.gov/Legis/Law.aspx?d=83945>
+
+[Directory index](index.md)

@@ -2,9 +2,9 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Puerto Rico
 description: >-
-  Puerto Rico — a civil-law jurisdiction governed by the Civil Code of 2020 —
-  has no private-sector employee-invention statute, so an assignment clause is
-  an ordinary Civil Code contract bounded by the federal patent overlay, not a
+  Puerto Rico, a civil-law jurisdiction governed by the Civil Code of 2020, has
+  no private-sector employee-invention statute, so an assignment clause is an
+  ordinary Civil Code contract bounded by the federal patent overlay, not a
   California-style own-time carve-out or notice requirement. The only Puerto
   Rico employee-invention statute, 3 L.P.R.A. § 694a, covers Commonwealth
   research personnel only. Absent a written assignment the federal
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Puerto Rico[^about]
 
-Puerto Rico — a civil-law jurisdiction governed by the Civil Code of 2020 — has no private-sector employee-invention statute, so an assignment clause is an ordinary Civil Code contract bounded by the federal patent overlay, not a California-style own-time carve-out or notice requirement. The only Puerto Rico employee-invention statute, 3 L.P.R.A. § 694a, covers Commonwealth research personnel only. Absent a written assignment the federal inventor-first default leaves ownership with the employee, and whether a post-employment holdover clause would face the strict Arthur Young non-compete doctrine or be treated as an ordinary title-allocation clause is unsettled.
+Puerto Rico, a civil-law jurisdiction governed by the Civil Code of 2020, has no private-sector employee-invention statute, so an assignment clause is an ordinary Civil Code contract bounded by the federal patent overlay, not a California-style own-time carve-out or notice requirement. The only Puerto Rico employee-invention statute, 3 L.P.R.A. § 694a, covers Commonwealth research personnel only. Absent a written assignment the federal inventor-first default leaves ownership with the employee, and whether a post-employment holdover clause would face the strict Arthur Young non-compete doctrine or be treated as an ordinary title-allocation clause is unsettled.
 
 ## Can a Puerto Rico employer require assignment of every invention? {#statutory-carve-out}
 

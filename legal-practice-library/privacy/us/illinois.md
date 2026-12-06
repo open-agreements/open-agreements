@@ -4,7 +4,7 @@ title: Illinois Consumer Privacy Law (BIPA)
 description: >-
   Illinois has no comprehensive consumer-privacy act, but the Biometric
   Information Privacy Act (740 ILCS 14) is the most litigated state privacy
-  statute in the country — written consent and a public retention policy are
+  statute in the country. Written consent and a public retention policy are
   required, and private plaintiffs can sue for liquidated damages without
   proving actual harm.
 resource: 'https://openagreements.org/practice-guides/privacy/us/illinois'
@@ -16,7 +16,7 @@ tags:
 
 # Illinois Consumer Privacy Law (BIPA)[^about]
 
-Illinois has no comprehensive consumer-privacy act, but the Biometric Information Privacy Act (740 ILCS 14) is the most litigated state privacy statute in the country — written consent and a public retention policy are required, and private plaintiffs can sue for liquidated damages without proving actual harm.
+Illinois has no comprehensive consumer-privacy act, but the Biometric Information Privacy Act (740 ILCS 14) is the most litigated state privacy statute in the country. Written consent and a public retention policy are required, and private plaintiffs can sue for liquidated damages without proving actual harm.
 
 ## Which privacy laws apply to your business in Illinois? {#which-privacy-laws-apply}
 
@@ -222,3 +222,5 @@ Where a federal sectoral regime applies, it supplies the contract terms directly
 [^fed-glba-safeguards]: **GLBA Safeguards Rule** — "Requiring your service providers by contract to implement and maintain such safeguards" *16 C.F.R. § 314.4(f)(2).* <https://www.law.cornell.edu/cfr/text/16/314.4#:~:text=Requiring%20your%20service%20providers%20by,implement%20and%20maintain%20such%20safeguards>
 
 [^fed-hipaa-baa]: **HIPAA Business Associate Contracts** — "A contract between the covered entity and a business associate must: (i) Establish the permitted and required uses and disclosures of protected health information by the business associate. The contract may not authorize the business associate to use or further disclose the information in a manner that would violate the requirements of this subpart, if done by the covered entity, except that: (A) The contract may permit the business associate to use and disclose protected health information for the proper management and administration of the business associate, as provided in paragraph (e)(4) of this section; and (B) The contract may permit the business associate to provide data aggregation services relating to the health care operations of the covered entity. (ii) Provide that the business associate will: (A) Not use or further disclose the information other than as permitted or required by the contract or as required by law; (B) Use appropriate safeguards and comply, where applicable, with subpart C of this part with respect to electronic protected health information, to prevent use or disclosure of the information other than as provided for by its contract;" *45 C.F.R. § 164.504(e)(2).* <https://www.law.cornell.edu/cfr/text/45/164.504#:~:text=A%20contract%20between%20the%20covered,provided%20for%20by%20its%20contract%3B>
+
+[Directory index](index.md)

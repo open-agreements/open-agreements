@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `silver-reasonableness`
 - cited_by: [Employee Invention Assignment in Maryland](../invention-assignment/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2317739/silver-v-goldberger/#:~:text=While%20a%20person%20may%20not,the%20interests%20of%20the%20public.>
+
+[Directory index](index.md)

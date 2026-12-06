@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hinckley-allen-ai-platforms-and-the-risk-of-priv`, `hinckley-allen-ai-platforms-and-the-risk-of-priv-2`, `hinckley-allen-ai-platforms-and-the-risk-of-priv-3`
 - cited_by: [Privilege risk when legal teams use external AI vendors](../ai-vendors/external-ai-vendor-privilege-risk.md)
 - link_to_source: <https://www.hinckleyallen.com/publications/ai-platforms-and-the-risk-of-privilege-waiver-critical-lessons-from-united-states-v-heppner/>
+
+[Directory index](index.md)

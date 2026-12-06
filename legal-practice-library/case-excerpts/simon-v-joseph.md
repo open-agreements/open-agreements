@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `simon-three-factors`
 - cited_by: [Employee Invention Assignment in the U.S. Virgin Islands](../invention-assignment/us/virgin-islands.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8676440/simon-v-joseph/#:~:text=In%20doing%20so%2C%20this%20Court,rule%20for%20the%20Virgin%20Islands.>
+
+[Directory index](index.md)

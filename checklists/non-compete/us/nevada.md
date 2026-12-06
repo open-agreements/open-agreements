@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Nevada
+title: Nevada Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Nevada employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under NRS 613.195's four-part test, hourly-worker ban,
-  volunteer-customer carve-out, and mandatory judicial revision.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under NRS 613.195's four-part test, hourly-worker ban, volunteer-customer
+  carve-out, and mandatory judicial revision.
 resource: 'https://openagreements.org/checklists/non-compete/us/nevada'
 timestamp: '2026-06-11'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Nevada[^about]
+# Nevada Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Nevada employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under NRS 613.195's four-part test, hourly-worker ban, volunteer-customer carve-out, and mandatory judicial revision.
+A clause-by-clause reviewer checklist for Nevada employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under NRS 613.195's four-part test, hourly-worker ban, volunteer-customer carve-out, and mandatory judicial revision.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Nevada page: they implement the statute'
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Nevada (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Nevada*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/nevada.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Nevada (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Nevada Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/nevada.
 
 [^nv-benefit-employer]: **NRS 613.195** — "A noncompetition covenant is void and unenforceable unless the noncompetition covenant: (a) Is supported by valuable consideration; (b) Does not impose any restraint that is greater than is required for the protection of the employer for whose benefit the restraint is imposed; (c) Does not impose any undue hardship on the employee; and (d) Imposes restrictions that are appropriate in relation to the valuable consideration supporting the noncompetition covenant." *NRS 613.195(1)(b).* <https://www.leg.state.nv.us/nrs/NRS-613.html>
 

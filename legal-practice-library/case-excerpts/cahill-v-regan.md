@@ -39,3 +39,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `cahill-shop-right`
 - cited_by: [Employee Invention Assignment in New York](../invention-assignment/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5670270/cahill-v-regan/#:~:text=Since%20the%20servant%20uses%20his,which%20embodies%20his%20own%20property>
+
+[Directory index](index.md)

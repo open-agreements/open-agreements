@@ -3,8 +3,8 @@ type: Practice Guide
 title: Non-Competes in the Philippines
 description: >-
   The Philippines has no non-compete statute; a post-employment restraint is
-  enforceable only if it is reasonable — limited as to time, trade, and place,
-  tied to a legitimate business interest, and not contrary to public policy —
+  enforceable only if it is reasonable (limited as to time, trade, and place,
+  tied to a legitimate business interest, and not contrary to public policy),
   and a suit to enforce one is a civil case for the regular courts, not the
   labor tribunals.
 resource: 'https://openagreements.org/practice-guides/non-compete/ph'
@@ -17,7 +17,7 @@ tags:
 
 # Non-Competes in the Philippines[^about]
 
-The Philippines has no non-compete statute; a post-employment restraint is enforceable only if it is reasonable — limited as to time, trade, and place, tied to a legitimate business interest, and not contrary to public policy — and a suit to enforce one is a civil case for the regular courts, not the labor tribunals.
+The Philippines has no non-compete statute; a post-employment restraint is enforceable only if it is reasonable (limited as to time, trade, and place, tied to a legitimate business interest, and not contrary to public policy), and a suit to enforce one is a civil case for the regular courts, not the labor tribunals.
 
 ## Are non-competes enforceable in the Philippines? {#employee-non-compete-enforceability}
 

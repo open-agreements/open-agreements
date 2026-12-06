@@ -26,3 +26,5 @@ Preferred phrasing for [REQ-privacy-law.privacy-policy.disclose-rights-catalog](
 - gate: `include-when="show_rights_machinery"`
 - template_clause: `openagreements-privacy-policy/your-privacy-rights`
 - fields: none (fixed prose)
+
+[Directory index](index.md)

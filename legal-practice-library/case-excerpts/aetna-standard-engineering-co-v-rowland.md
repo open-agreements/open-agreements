@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `aetna-no-implied-assignment`, `aetna-no-implied-duty-notice`
 - cited_by: [Employee Invention Assignment in Pennsylvania](../invention-assignment/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2053206/aetna-standard-engineering-co-v-rowland/#:~:text=On%20these%20facts%2C%20we%20cannot,assign%20his%20invention%20to%20appellant.>
+
+[Directory index](index.md)

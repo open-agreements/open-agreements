@@ -38,7 +38,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `drafting-checklist`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ne-sisk-modern-cov`, `ne-sisk-modern-def`, `q12-sisk-modern-warning`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
 
 ### sisk-v-scripps-media-inc-instead-it-not-only-restricts-sisk-430cdc5c {#sisk-v-scripps-media-inc-instead-it-not-only-restricts-sisk-430cdc5c}
@@ -47,7 +47,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `customer-specific-rule`, `definitions`, `nebraska-statutory-gates`
 - source_cards: `ne-sisk-prospective-def`, `ne-sisk-prospective-gate`, `q3-sisk-prospective-clients`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md), [Non-Competes in Nebraska](../non-compete/us/nebraska.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
 
 ### sisk-v-scripps-media-inc-it-prohibits-sisk-from-accepting-16522eb5 {#sisk-v-scripps-media-inc-it-prohibits-sisk-from-accepting-16522eb5}
@@ -56,5 +56,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ne-sisk-competitive-definition-cov`, `ne-sisk-competitive-definition-def`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Nebraska](../checklists/non-compete/us/nebraska.md)
+- cited_by: [Nebraska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/nebraska.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-ned-8_24-cv-00086>
+
+[Directory index](index.md)

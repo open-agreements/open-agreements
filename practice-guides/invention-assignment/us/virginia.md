@@ -2,16 +2,17 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Virginia
 description: >-
-  Virginia has no employee-invention-assignment statute — no California-style
-  own-time carve-out and no notice requirement — so an assignment clause is
+  Virginia has no employee-invention-assignment statute (no California-style
+  own-time carve-out and no notice requirement), so an assignment clause is
   bounded by ordinary contract law, the common-law inventor-owns default, and
   the federal patent and copyright overlay. Absent a written assignment the
-  inventor owns unless hired to invent — the leading authorities are
-  Virginia-forum federal decisions (Avtec, Houghton) rather than state holdings
-  — and a post-employment holdover clause would most likely be tested under
-  Virginia's covenant-reasonableness framework, now layered with Va. Code §
-  40.1-28.7:8's prohibition regime for covered employees, though no Virginia
-  decision found in our review has addressed a holdover invention assignment.
+  inventor owns unless hired to invent (the leading authorities are federal
+  decisions, the Virginia-forum Avtec litigation and the Fourth Circuit's
+  Maryland-origin Houghton decision, rather than state holdings), and a
+  post-employment holdover clause would most likely be tested under Virginia's
+  covenant-reasonableness framework, now layered with Va. Code § 40.1-28.7:8's
+  prohibition regime for covered employees, though no Virginia decision found in
+  our review has addressed a holdover invention assignment.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/virginia'
 timestamp: '2026-07-02'
 tags:
@@ -21,7 +22,7 @@ tags:
 
 # Employee Invention Assignment in Virginia[^about]
 
-Virginia has no employee-invention-assignment statute — no California-style own-time carve-out and no notice requirement — so an assignment clause is bounded by ordinary contract law, the common-law inventor-owns default, and the federal patent and copyright overlay. Absent a written assignment the inventor owns unless hired to invent — the leading authorities are Virginia-forum federal decisions (Avtec, Houghton) rather than state holdings — and a post-employment holdover clause would most likely be tested under Virginia's covenant-reasonableness framework, now layered with Va. Code § 40.1-28.7:8's prohibition regime for covered employees, though no Virginia decision found in our review has addressed a holdover invention assignment.
+Virginia has no employee-invention-assignment statute (no California-style own-time carve-out and no notice requirement), so an assignment clause is bounded by ordinary contract law, the common-law inventor-owns default, and the federal patent and copyright overlay. Absent a written assignment the inventor owns unless hired to invent (the leading authorities are federal decisions, the Virginia-forum Avtec litigation and the Fourth Circuit's Maryland-origin Houghton decision, rather than state holdings), and a post-employment holdover clause would most likely be tested under Virginia's covenant-reasonableness framework, now layered with Va. Code § 40.1-28.7:8's prohibition regime for covered employees, though no Virginia decision found in our review has addressed a holdover invention assignment.
 
 ## Can a Virginia employer require assignment of every invention? {#statutory-carve-out}
 

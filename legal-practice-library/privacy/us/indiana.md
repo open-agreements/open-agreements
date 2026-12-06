@@ -4,8 +4,8 @@ title: Indiana Consumer Privacy Law (INCDPA)
 description: >-
   The Indiana Consumer Data Protection Act, effective January 1, 2026, gives
   Indiana consumers rights over their personal data and imposes notice,
-  contracting, and consent duties on controllers above defined thresholds — it
-  is enforced exclusively by the Attorney General with a permanent 30-day cure
+  contracting, and consent duties on controllers above defined thresholds. It is
+  enforced exclusively by the Attorney General with a permanent 30-day cure
   period and provides no private right of action, and its entity-level
   exemptions are unusually broad.
 resource: 'https://openagreements.org/practice-guides/privacy/us/indiana'
@@ -17,7 +17,7 @@ tags:
 
 # Indiana Consumer Privacy Law (INCDPA)[^about]
 
-The Indiana Consumer Data Protection Act, effective January 1, 2026, gives Indiana consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action, and its entity-level exemptions are unusually broad.
+The Indiana Consumer Data Protection Act, effective January 1, 2026, gives Indiana consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. It is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action, and its entity-level exemptions are unusually broad.
 
 ## Does the Indiana Consumer Data Protection Act apply to your business? {#does-incdpa-apply}
 
@@ -74,3 +74,5 @@ Indiana's 30-day cure period has no sunset date — it remains a permanent, buil
 [^stat-10-4-no-pra]: **Ind. Code § 24-15-10-4** — "Nothing in this article shall be construed as providing the basis for a private right of action for violations of this article or any other law." *Ind. Code § 24-15-10-4.* <https://iga.in.gov/ic/2024/Title_24/Article_15.pdf>
 
 [^stat-10-3-cure]: **Ind. Code § 24-15-10-3** — "Before initiating an action under section 2 of this chapter, the attorney general shall provide a controller or processor thirty (30) days written notice identifying the specific provisions of this article that the attorney general alleges have been or are being violated." *Ind. Code § 24-15-10-3(a).* <https://iga.in.gov/ic/2024/Title_24/Article_15.pdf>
+
+[Directory index](index.md)

@@ -85,3 +85,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `fl-sop-diaz-not-entitled-claw`
 - cited_by: [Stay-or-Pay and Employee Repayment in Florida](../stay-or-pay/us/florida.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7669050/diaz-v-dr-bertram-p-shapiro-pa/#:~:text=We%20agree%20with%20the%20employee,for%20the%20first%20year%E2%80%99s%20work.>
+
+[Directory index](index.md)

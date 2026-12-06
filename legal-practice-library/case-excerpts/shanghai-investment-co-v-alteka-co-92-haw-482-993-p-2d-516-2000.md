@@ -77,3 +77,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hi-sop-shanghai-abhors-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Hawaii](../stay-or-pay/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1161585/shanghai-inv-co-inc-v-alteka-co-ltd/#:~:text=This%20court%20has%20long%20adhered,forfeiture%20against%20the%20offending%20party.%E2%80%9D>
+
+[Directory index](index.md)

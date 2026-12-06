@@ -4,7 +4,7 @@ title: Employee Invention Assignment in Indiana
 description: >-
   Indiana has no employee-invention-assignment statute, so an assignment clause
   is bounded only by ordinary contract law, the common-law default rules, and
-  the federal patent overlay — not a California-style own-time carve-out or
+  the federal patent overlay, not a California-style own-time carve-out or
   notice requirement. Absent an express assignment the inventor owns and the
   employer holds at most a shop right under Michels v. Dyna-Kote, and no Indiana
   decision found in our review addresses a post-employment holdover clause,
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Indiana[^about]
 
-Indiana has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent overlay — not a California-style own-time carve-out or notice requirement. Absent an express assignment the inventor owns and the employer holds at most a shop right under Michels v. Dyna-Kote, and no Indiana decision found in our review addresses a post-employment holdover clause, which would most likely be judged under the reasonableness limits Indiana applies to employment restraints of trade.
+Indiana has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent overlay, not a California-style own-time carve-out or notice requirement. Absent an express assignment the inventor owns and the employer holds at most a shop right under Michels v. Dyna-Kote, and no Indiana decision found in our review addresses a post-employment holdover clause, which would most likely be judged under the reasonableness limits Indiana applies to employment restraints of trade.
 
 ## Can an Indiana employer require assignment of every invention? {#statutory-carve-out}
 

@@ -93,3 +93,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `hi-sop-arimizu-setoff-final`, `hi-sop-arimizu-setoff-safest`
 - cited_by: [Stay-or-Pay and Employee Repayment in Hawaii](../stay-or-pay/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1254444/arimizu-v-financial-sec-ins-co-inc/#:~:text=We%20hold%20that%20Arimizu%20was,as%20a%20matter%20of%20law.>
+
+[Directory index](index.md)

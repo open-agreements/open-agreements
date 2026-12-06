@@ -4,7 +4,7 @@ title: New Hampshire Consumer Privacy Law (NHPA)
 description: >-
   The New Hampshire Privacy Act gives New Hampshire consumers rights over their
   personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — a member of the Virginia/Connecticut
+  controllers above defined thresholds. A member of the Virginia/Connecticut
   family of state privacy laws, it is enforced exclusively by the Attorney
   General with no private right of action and a cure period that became
   discretionary after 2025.
@@ -17,7 +17,7 @@ tags:
 
 # New Hampshire Consumer Privacy Law (NHPA)[^about]
 
-The New Hampshire Privacy Act gives New Hampshire consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — a member of the Virginia/Connecticut family of state privacy laws, it is enforced exclusively by the Attorney General with no private right of action and a cure period that became discretionary after 2025.
+The New Hampshire Privacy Act gives New Hampshire consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. A member of the Virginia/Connecticut family of state privacy laws, it is enforced exclusively by the Attorney General with no private right of action and a cure period that became discretionary after 2025.
 
 ## Does the New Hampshire Privacy Act apply to your business? {#does-nhpa-apply}
 
@@ -78,3 +78,5 @@ The cure period worked differently before and after 2025. Through December 31, 2
 [^stat-507h11-no-pra]: **N.H. Rev. Stat. Ann. § 507-H:11** — "Nothing in this chapter shall be construed as providing the basis for, or be subject to, a private right of action for violations under this chapter or any other law." *N.H. Rev. Stat. Ann. § 507-H:11, IV.* <https://gc.nh.gov/rsa/html/LII/507-H/507-H-11.htm>
 
 [^stat-507h11-cure]: **N.H. Rev. Stat. Ann. § 507-H:11** — "During the period beginning January 1, 2025 and ending December 31, 2025, the attorney general shall, and following said period the attorney general may, prior to initiating any action for a violation under this chapter, issue a notice of violation to the controller if the attorney general determines that a cure is possible. If the controller fails to cure such violation within 60 days of receipt of the notice of violation, the attorney general may bring an action pursuant to this section." *N.H. Rev. Stat. Ann. § 507-H:11, II.* <https://gc.nh.gov/rsa/html/LII/507-H/507-H-11.htm>
+
+[Directory index](index.md)

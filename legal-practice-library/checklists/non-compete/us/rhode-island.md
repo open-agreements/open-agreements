@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Rhode Island
+title: Rhode Island Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Rhode Island employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the ch. 28-59 worker-category bans, the physician and
   APRN practice-restriction statutes, and strict common-law reasonableness.
 resource: 'https://openagreements.org/checklists/non-compete/us/rhode-island'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Rhode Island[^about]
+# Rhode Island Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Rhode Island employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the ch. 28-59 worker-category bans, the physician and APRN practice-restriction statutes, and strict common-law reasonableness.
+A clause-by-clause reviewer checklist for Rhode Island employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the ch. 28-59 worker-category bans, the physician and APRN practice-restriction statutes, and strict common-law reasonableness.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Rhode Island page: they implement the wo
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Rhode Island (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Rhode Island*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/rhode-island.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Rhode Island (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Rhode Island Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/rhode-island.
 
 [^rinaa-employee-definition-cover]: **R.I. Gen. Laws § 28-59-2** — "‘Employee’ means an individual who works for hire, including an individual employed in a supervisory, managerial, or confidential position, but shall not include an independent contractor." *R.I. Gen. Laws § 28-59-2(3).* <https://webserver.rilegislature.gov/Statutes/TITLE28/28-59/28-59-2.htm>
 
@@ -256,3 +256,5 @@ The five items below exist only on this Rhode Island page: they implement the wo
 [^riutsa-injunction-gates]: **R.I. Gen. Laws § 6-41-2** — "Actual or threatened misappropriation may be enjoined." *R.I. Gen. Laws § 6-41-2(a).* <https://webserver.rilegislature.gov/Statutes/TITLE6/6-41/6-41-2.htm>
 
 [^riutsa-remedies-gates]: **R.I. Gen. Laws § 6-41-7** — "This chapter does not affect:" *R.I. Gen. Laws § 6-41-7(b).* <https://webserver.rilegislature.gov/Statutes/TITLE6/6-41/6-41-7.htm>
+
+[Directory index](index.md)

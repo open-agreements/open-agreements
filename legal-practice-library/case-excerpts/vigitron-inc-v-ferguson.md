@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vigitron-hired-to-invent`
 - cited_by: [Employee Invention Assignment in New Hampshire](../invention-assignment/us/new-hampshire.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2338988/vigitron-inc-v-ferguson/#:~:text=The%20product%20of%20one%20who,a%20written%20contract%20to%20assign.>
+
+[Directory index](index.md)

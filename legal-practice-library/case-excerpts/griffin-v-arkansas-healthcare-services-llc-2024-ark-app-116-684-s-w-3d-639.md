@@ -54,3 +54,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ar-sop-griffin-bonus-claw`
 - cited_by: [Stay-or-Pay and Employee Repayment in Arkansas](../stay-or-pay/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9476969/griffin-v-ark-healthcare-services-llc/#:~:text=The%20parties%20entered%20a%20Physician,ended%20before%20the%20contract%20term.>
+
+[Directory index](index.md)

@@ -4,7 +4,7 @@ title: Connecticut Consumer Privacy Law (CTDPA)
 description: >-
   The Connecticut Data Privacy Act gives Connecticut consumers rights over their
   personal data and imposes notice, universal-opt-out, contracting, and consent
-  duties on controllers that meet its applicability tests — it is enforced
+  duties on controllers that meet its applicability tests. It is enforced
   exclusively by the Attorney General, its cure period sunset at the end of
   2024, and it provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/connecticut'
@@ -16,7 +16,7 @@ tags:
 
 # Connecticut Consumer Privacy Law (CTDPA)[^about]
 
-The Connecticut Data Privacy Act gives Connecticut consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers that meet its applicability tests — it is enforced exclusively by the Attorney General, its cure period sunset at the end of 2024, and it provides no private right of action.
+The Connecticut Data Privacy Act gives Connecticut consumers rights over their personal data and imposes notice, universal-opt-out, contracting, and consent duties on controllers that meet its applicability tests. It is enforced exclusively by the Attorney General, its cure period sunset at the end of 2024, and it provides no private right of action.
 
 ## Does the Connecticut Data Privacy Act apply to your business? {#does-ctdpa-apply}
 
@@ -95,3 +95,5 @@ There is an important timing wrinkle: the CTDPA's mandatory right-to-cure ran on
 [^stat-525-nopra]: **Conn. Gen. Stat. § 42-525** — "Nothing in sections 42-515 to 42-524 , inclusive, or section 42-526 , shall be construed as providing the basis for, or be subject to, a private right of action for violations of said sections or any other law." *Conn. Gen. Stat. § 42-525(d).* <https://www.cga.ct.gov/current/pub/chap_743jj.htm#sec_42-525>
 
 [^stat-525-cure]: **Conn. Gen. Stat. § 42-525** — "During the period beginning on July 1, 2023, and ending on December 31, 2024, the Attorney General shall, prior to initiating any action for a violation of any provision of sections 42-515 to 42-524 , inclusive, issue a notice of violation to the controller if the Attorney General determines that a cure is possible." *Conn. Gen. Stat. § 42-525(b).* <https://www.cga.ct.gov/current/pub/chap_743jj.htm#sec_42-525>
+
+[Directory index](index.md)

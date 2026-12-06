@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `outokumpu-dominion-alone-insufficient`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2304720/outokumpu-engineering-enterprises-inc-v-kvaerner-enviropower-inc/#:~:text=Mere%20dominion%20and%20control%20of,not%20support%20alter%20ego%20liability.>
+
+[Directory index](index.md)

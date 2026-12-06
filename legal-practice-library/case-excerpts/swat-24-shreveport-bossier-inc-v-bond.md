@@ -38,7 +38,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `holdover-clause-limit`, `louisiana-statutory-gates`, `restrictive-covenants-each-independently-includable`
 - source_cards: `la-swat24-cov`, `la-swat24-defs`, `la-swat24-gate`, `swat24-strict-construction`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Louisiana](../checklists/non-compete/us/louisiana.md), [Employee Invention Assignment in Louisiana](../invention-assignment/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
+- cited_by: [Louisiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/louisiana.md), [Employee Invention Assignment in Louisiana](../invention-assignment/us/louisiana.md), [Non-Competes in Louisiana](../non-compete/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1860745/swat-24-shreveport-bossier-inc-v-bond/#:~:text=Because%20such%20covenants%20are%20in,the%20party%20seeking%20their%20enforcement.>
 
 ### swat-24-shreveport-bossier-inc-v-bond-louisiana-has-long-had-a-strong-f74383ca {#swat-24-shreveport-bossier-inc-v-bond-louisiana-has-long-had-a-strong-f74383ca}
@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `swat24-public-policy`
 - cited_by: [Employee Invention Assignment in Louisiana](../invention-assignment/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1860745/swat-24-shreveport-bossier-inc-v-bond/#:~:text=Louisiana%20has%20long%20had%20a,agreements%20between%20employers%20and%20employees.>
+
+[Directory index](index.md)

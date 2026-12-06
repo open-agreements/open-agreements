@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hoffman-handbook-specific-offer`
 - cited_by: [Employee Expense Reimbursement in Alabama](../expense-reimbursement/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1111699/hoffman-la-roche-inc-v-campbell/#:~:text=The%20existence%20of%20such%20a,enough%20to%20constitute%20an%20offer.>
+
+[Directory index](index.md)

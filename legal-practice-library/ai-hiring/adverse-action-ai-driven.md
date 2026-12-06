@@ -158,3 +158,5 @@ On the discrimination side, the employer bar is unusually aligned. Perkins Coie 
 [^perkins-coie-new-eeoc-guidance-clarifies-employe]: **Perkins Coie commentary** — "employers are generally liable for the outcomes of using selection tools to make employment decisions." *Perkins Coie, New EEOC Guidance Clarifies Employer Responsibility for Discrimination in AI Employment Tools.* <https://perkinscoie.com/insights/update/new-eeoc-guidance-clarifies-employer-responsibility-discrimination-ai-employment>
 
 [^seyfarth-shaw-eeoc-issues-technical-assistance-g]: **Seyfarth Shaw commentary** — "The EEOC did not unveil new policies in the TA but reiterated that its long existing policies and practices continue to apply to the technologies (such as artificial intelligence and machine learning tools) that are grabbing the public’s attention today." *Seyfarth Shaw, EEOC Issues Technical Assistance Guidance On The Use Of Advanced Technology Tools, Including Artificial Intelligence.* <https://www.seyfarth.com/news-insights/eeoc-issues-technical-assistance-guidance-on-the-use-of-advanced-technology-tools-including-artificial-intelligence.html>
+
+[Directory index](index.md)

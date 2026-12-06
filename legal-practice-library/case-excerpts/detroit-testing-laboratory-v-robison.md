@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `detroit-testing-employee-owns`
 - cited_by: [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7998246/detroit-testing-laboratory-v-robison/#:~:text=He%20was%20not%20hired%20to,of%20patentable%20ideas%20for%20plaintiff.>
+
+[Directory index](index.md)

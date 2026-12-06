@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 
 - supports: `extended-for-breach`, `tolling-during-breach`
 - source_cards: `emc-contract`, `emc-contract-for-tolling`, `emc-no-extension`, `emc-tolling`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md), [Non-Competes in the Northern Mariana Islands](../non-compete/us/cnmi.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md), [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in the Northern Mariana Islands](../non-compete/us/cnmi.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md), [Non-Competes in Puerto Rico](../non-compete/us/puerto-rico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/612666/emc-corp-v-arturi/#:~:text=Being%20forewarned%2C%20EMC%20could%20have,upon%20preliminary%20finding%20of%20breach.>
 
 ### emc-corp-v-arturi-being-forewarned-emc-could-have-e749bf77 {#emc-corp-v-arturi-being-forewarned-emc-could-have-e749bf77}
@@ -53,5 +53,7 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 
 - supports: `extended-for-breach`, `remedies`
 - source_cards: `emc-expired`, `emc-expired-restraint`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Massachusetts](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
+- cited_by: [Massachusetts Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/massachusetts.md), [Non-Competes in Massachusetts](../non-compete/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/612666/emc-corp-v-arturi/#:~:text=We%20explained%20that%20%22when%20the,left%20to%20his%20damages%20remedy.>
+
+[Directory index](index.md)

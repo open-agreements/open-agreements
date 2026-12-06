@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ma-fraelick-no-cost-shifting-duty`, `ma-fraelick-no-cost-shifting-remedy`, `ma-fraelick-no-cost-shifting-waiver`, `ma-fraelick-no-wage-reduction`
 - cited_by: [Employee Expense Reimbursement in Massachusetts](../expense-reimbursement/us/massachusetts.md), [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6589938/fraelick-v-perkettpr-inc/#:~:text=The%20relevant%20precedent%20makes%20it,on%20behalf%20of%20the%20employer.>
+
+[Directory index](index.md)

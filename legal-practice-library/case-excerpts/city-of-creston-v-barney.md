@@ -67,3 +67,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ia-barney-ratified`
 - cited_by: [Stay-or-Pay and Employee Repayment in Iowa](../stay-or-pay/us/iowa.md)
 - link_to_source: <https://www.iowacourts.gov/moduledocuments/embed/21264/1951_3CACA4C88B977.pdf>
+
+[Directory index](index.md)

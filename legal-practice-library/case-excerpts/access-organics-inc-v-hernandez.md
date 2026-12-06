@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `consideration-after-hire`, `timing-and-execution-acknowledgements`
 - source_cards: `access-continued-employment`, `mt-access-continued`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Montana](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
+- cited_by: [Montana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/888657/access-organics-inc-v-hernandez/#:~:text=In%20such%20circumstances%2C%20the%20simple,not%20serve%20as%20sufficient%20consideration.>
 
 ### access-organics-inc-v-hernandez-non-compete-agreements-entered-into-by-a4b369f3 {#access-organics-inc-v-hernandez-non-compete-agreements-entered-into-by-a4b369f3}
@@ -52,7 +52,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `consideration-after-hire`, `timing-and-execution-acknowledgements`
 - source_cards: `access-independent-consideration`, `mt-access-independent`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Montana](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
+- cited_by: [Montana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/montana.md), [Non-Competes in Montana](../non-compete/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/888657/access-organics-inc-v-hernandez/#:~:text=Non%2Dcompete%20agreements%20entered%20into%20by,be%20supported%20by%20independent%20consideration.>
 
 ### access-organics-inc-v-hernandez-since-montana-s-public-policy-strongly-66710417 {#access-organics-inc-v-hernandez-since-montana-s-public-policy-strongly-66710417}
@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `access-organics-strict-construction`
 - cited_by: [Employee Invention Assignment in Montana](../invention-assignment/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/888657/access-organics-inc-v-hernandez/#:~:text=Since%20Montana%E2%80%99s%20public%20policy%20strongly,favorably%20regarded%20by%20the%20courts.>
+
+[Directory index](index.md)

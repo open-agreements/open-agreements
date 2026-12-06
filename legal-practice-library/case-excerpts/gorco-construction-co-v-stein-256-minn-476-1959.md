@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mn-sop-gorco-penalty-enf`, `mn-sop-gorco-penalty-enforce`, `mn-sop-gorco-penalty-safe`, `mn-sop-gorco-penalty-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Minnesota](../stay-or-pay/us/minnesota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2156249/gorco-construction-co-v-stein/#:~:text=On%20the%20other%20hand%2C%20when,disproportionate%20to%20be%20a%20penalty.>
+
+[Directory index](index.md)

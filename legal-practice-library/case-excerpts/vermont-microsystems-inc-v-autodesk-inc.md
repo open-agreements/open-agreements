@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `vermont-microsystems-california-law`, `vermont-microsystems-california-law-notice`, `vermont-microsystems-california-law-practice`
 - cited_by: [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/721314/vermont-microsystems-inc-v-autodesk-inc/#:~:text=With%20the%20parties%20in%20agreement%2C,law%20of%20trade%20secret%20misappropriation.>
+
+[Directory index](index.md)

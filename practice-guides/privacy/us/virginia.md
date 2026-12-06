@@ -4,7 +4,7 @@ title: Virginia Consumer Privacy Law (VCDPA)
 description: >-
   The Virginia Consumer Data Protection Act gives Virginia consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — the model for many state privacy laws,
+  controllers above defined thresholds. The model for many state privacy laws,
   it is enforced exclusively by the Attorney General with a permanent 30-day
   cure period and provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/virginia'
@@ -16,7 +16,7 @@ tags:
 
 # Virginia Consumer Privacy Law (VCDPA)[^about]
 
-The Virginia Consumer Data Protection Act gives Virginia consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — the model for many state privacy laws, it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action.
+The Virginia Consumer Data Protection Act gives Virginia consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. The model for many state privacy laws, it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action.
 
 ## Does the Virginia Consumer Data Protection Act apply to your business? {#does-vcdpa-apply}
 

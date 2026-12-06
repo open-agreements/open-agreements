@@ -3,7 +3,7 @@ type: Reviewer Checklist
 title: Founder Separation Board Consent Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for a Delaware board written consent
-  documenting a founder separation — unanimous adoption and minute-book filing
+  documenting a founder separation: unanimous adoption and minute-book filing
   under DGCL § 141(f), acceptance of the resignation, officer-title removal, the
   § 141(k) director-removal guardrail, the vacated board seat, and the
   repurchase authorization with the board's § 243 share-disposition election.
@@ -16,7 +16,7 @@ tags:
 
 # Founder Separation Board Consent Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for a Delaware board written consent documenting a founder separation — unanimous adoption and minute-book filing under DGCL § 141(f), acceptance of the resignation, officer-title removal, the § 141(k) director-removal guardrail, the vacated board seat, and the repurchase authorization with the board's § 243 share-disposition election.
+A clause-by-clause reviewer checklist for a Delaware board written consent documenting a founder separation: unanimous adoption and minute-book filing under DGCL § 141(f), acceptance of the resignation, officer-title removal, the § 141(k) director-removal guardrail, the vacated board seat, and the repurchase authorization with the board's § 243 share-disposition election.
 
 Every item below reads a draft board written consent against the requirements of the Delaware General Corporation Law for documenting an uncontested founder separation. The consent is the central instrument of the separation pack: it accepts the resignation, ends residual officer titles, addresses the vacated seat, authorizes the share repurchase, and makes the board-level election on what happens to the repurchased shares. For the legal background and the sequencing of the companion instruments, see the [Founder Separation Records Pack practice guide](/practice-guides/founder-separation/us). Use this checklist to confirm each element is present and internally consistent; whether the separation itself is well-advised remains a judgment for counsel.
 
@@ -63,3 +63,5 @@ Every item below reads a draft board written consent against the requirements of
 [^bc3-dgcl-160a]: **8 Del. C. § 160(a)** — "Every corporation may purchase, redeem, receive, take or otherwise acquire, own and hold, sell, lend, exchange, transfer or otherwise dispose of, pledge, use and otherwise deal in and with its own shares" *8 Del. C. § 160(a).* <https://delcode.delaware.gov/title8/c001/sc05>
 
 [^bc3-dgcl-160b]: **8 Del. C. § 160(b)** — "any of its shares theretofore purchased or redeemed out of surplus and which have not been, or are not required by the certificate of incorporation to be, retired" *8 Del. C. § 160(b).* <https://delcode.delaware.gov/title8/c001/sc05>
+
+[Directory index](index.md)

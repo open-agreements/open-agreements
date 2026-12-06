@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `md-sop-whiting-gratuity-claw`
 - cited_by: [Stay-or-Pay and Employee Repayment in Maryland](../stay-or-pay/us/maryland.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1461850/whiting-turner-contracting-co-v-fitzpatrick/#:~:text=Where%20such%20remuneration%20is%20not,at%20any%20time%20before%20delivery.>
+
+[Directory index](index.md)

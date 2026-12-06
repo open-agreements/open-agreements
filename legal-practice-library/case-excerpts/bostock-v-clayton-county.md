@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-re-bostock-holding`
 - cited_by: [School Policy Compliance in Texas: Discrimination Law and Religious Employers](../school-policy-compliance/us/texas-religious-employers.md)
 - link_to_source: <https://www.supremecourt.gov/opinions/19pdf/17-1618_hfci.pdf>
+
+[Directory index](index.md)

@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `texas-v-blanche-relief-tx`, `tx-re-texas-v-blanche-relief`
 - cited_by: [School Policy Compliance in Texas: Employee Leave, Benefits and Tuition Remission](../school-policy-compliance/us/texas-employee-leave-and-benefits.md), [School Policy Compliance in Texas: Discrimination Law and Religious Employers](../school-policy-compliance/us/texas-religious-employers.md)
 - link_to_source: <https://www.ca5.uscourts.gov/opinions/pub/24/24-10386-CV1.pdf>
+
+[Directory index](index.md)

@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `reasonableness-test`, `vermont-statutory-gates`
 - source_cards: `roys-82-no-findings-on-place`, `roys-82-place-defs`, `roys-82-place-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2367186/roys-orthopedic-inc-v-lavigne/#:~:text=the%20trial%20court%20concluded%20that%20the,was%20covered%20by%20the%20agreement.>
 
 ### roy-s-orthopedic-inc-v-lavigne-when-this-court-is-asked-to-0857d52c {#roy-s-orthopedic-inc-v-lavigne-when-this-court-is-asked-to-0857d52c}
@@ -54,3 +54,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `roys-proceed-with-caution`
 - cited_by: [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2367186/roys-orthopedic-inc-v-lavigne/#:~:text=When%20this%20Court%20is%20asked,engage%20in%20desirable%20commercial%20activity.%E2%80%9D>
+
+[Directory index](index.md)

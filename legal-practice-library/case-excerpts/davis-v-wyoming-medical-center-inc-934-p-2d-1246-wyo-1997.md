@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wy-sop-davis-no-implied-contract-claw`
 - cited_by: [Stay-or-Pay and Employee Repayment in Wyoming](../stay-or-pay/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1448618/davis-v-wyoming-medical-center-inc/#:~:text=We%20hold%20that%20the%20job,an%20implied%20in%20fact%20contract.>
+
+[Directory index](index.md)

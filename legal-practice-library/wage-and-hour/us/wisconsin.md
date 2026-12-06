@@ -322,3 +322,5 @@ Wisconsin's fair employment law protection against discharge applies to discharg
 [^wi-wage-payment-retaliation]: **Wis. Stat. § 109.03 (protection of employees)** — "Section 111.322 (2m) applies to discharge and other discriminatory acts arising in connection with any proceeding under this section." *Wis. Stat. § 109.03(7)* <https://docs.legis.wisconsin.gov/statutes/statutes/109/03>
 
 [^wi-witness-intimidation-fine]: **Wis. Stat. § 104.10 (penalty for intimidating witness)** — "Any employer who discharges or threatens to discharge, or who in any way discriminates or threatens to discriminate against, any employee because the employee has testified or is about to testify, or because the employer believes that the employee may testify, in any investigation or proceeding relative to the enforcement of this chapter, may be fined $25 for each offense." *Wis. Stat. § 104.10* <https://docs.legis.wisconsin.gov/statutes/statutes/104/10>
+
+[Directory index](index.md)

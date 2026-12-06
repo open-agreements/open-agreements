@@ -42,3 +42,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `kinkade-inventor-owns`
 - cited_by: [Employee Invention Assignment in New Jersey](../invention-assignment/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2333623/kinkade-v-new-york-shipbuilding-corp/#:~:text=the%20mere%20fact%20that%20an,or%20title%20to%20the%20invention.>
+
+[Directory index](index.md)

@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `passalacqua-capitalization-factor`, `passalacqua-domination-factors`, `passalacqua-staffing-checklist`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8998218/wm-passalacqua-builders-inc-v-resnick-developers-south-inc/#:~:text=To%20determine%20whether%20these%20assertions,if%20it%20were%20its%20own.>
+
+[Directory index](index.md)

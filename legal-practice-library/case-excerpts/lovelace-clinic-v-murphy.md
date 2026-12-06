@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `federal-ftc-overlay`, `holdover-clause-limit`, `new-mexico-statutory-gates`
 - source_cards: `lovelace-reasonable`, `lovelace-reasonableness-defs`, `lovelace-reasonableness-gate`, `lovelace-reasonableness-test`, `q9-lovelace-state-law`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New Mexico](../checklists/non-compete/us/new-mexico.md), [Employee Invention Assignment in New Mexico](../invention-assignment/us/new-mexico.md), [Non-Competes in New Mexico](../non-compete/us/new-mexico.md)
+- cited_by: [New Mexico Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-mexico.md), [Employee Invention Assignment in New Mexico](../invention-assignment/us/new-mexico.md), [Non-Competes in New Mexico](../non-compete/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/#:~:text=All%20of%20the%20physician%20and,or%20the%20associate%20are%20reasonable.>
 
 ### lovelace-clinic-v-murphy-at-the-conclusion-of-the-trial-4f4373ba {#lovelace-clinic-v-murphy-at-the-conclusion-of-the-trial-4f4373ba}
@@ -62,5 +62,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `choice-of-law`, `employee-non-compete-enforceability`, `restrictive-covenants-each-independently-includable`
 - source_cards: `lovelace-public-interest`, `lovelace-public-interest-balance`, `q8-lovelace-public-policy`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New Mexico](../checklists/non-compete/us/new-mexico.md), [Non-Competes in New Mexico](../non-compete/us/new-mexico.md)
+- cited_by: [New Mexico Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-mexico.md), [Non-Competes in New Mexico](../non-compete/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/#:~:text=The%20public%20has%20an%20interest,enforcing%20contractual%20rights%20and%20obligations.>
+
+[Directory index](index.md)

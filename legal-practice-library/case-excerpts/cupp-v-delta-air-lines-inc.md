@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `va-car-cupp-not-liable`
 - cited_by: [School Policy Compliance in Virginia: Child Abuse Reporting and Prevention](../school-policy-compliance/us/virginia-child-abuse-reporting.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10831815/cupp-v-delta-air-lines-inc/#:~:text=Our%20determination%20that%20Code%20%C2%A7,process%20of%20adjudicating%20alleged%20torts.>
+
+[Directory index](index.md)

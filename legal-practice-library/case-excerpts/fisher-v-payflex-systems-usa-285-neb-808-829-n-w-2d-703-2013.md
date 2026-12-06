@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ne-fisher-pto-treated-as-vacation`
 - cited_by: [Wage and Hour Law in Nebraska](../wage-and-hour/us/nebraska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/906375/fisher-v-payflex-systems-usa/#:~:text=Because%20the%20appellees%20had%20an,earned%20but%20unused%20vacation%20hours.>
+
+[Directory index](index.md)

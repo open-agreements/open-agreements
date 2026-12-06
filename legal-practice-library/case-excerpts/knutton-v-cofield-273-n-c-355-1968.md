@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nc-sop-knutton-liquidated-not-penalty`
 - cited_by: [Stay-or-Pay and Employee Repayment in North Carolina](../stay-or-pay/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1333964/knutton-v-cofield/#:~:text=%5BA%5D%20stipulated%20sum%20which%20is,than%20a%20penalty%20is%20enforceable.>
+
+[Directory index](index.md)

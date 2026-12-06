@@ -43,3 +43,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `singarayar-bifurcated`
 - cited_by: [Employee Invention Assignment in Mississippi](../invention-assignment/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1679004/american-elec-v-singarayar/#:~:text=Thereafter%2C%20on%20March%2025%2C%201988%2C,of%20which%20he%20had%20custody.>
+
+[Directory index](index.md)

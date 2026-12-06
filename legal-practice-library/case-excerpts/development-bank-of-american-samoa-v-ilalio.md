@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `as-sop-ilalio-enf`, `ilalio-common-law`, `ilalio-common-law-contracts`
 - cited_by: [Employee Invention Assignment in American Samoa](../invention-assignment/us/american-samoa.md), [Non-Competes in American Samoa](../non-compete/us/american-samoa.md), [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/development-bank-v-ilalio/>
+
+[Directory index](index.md)

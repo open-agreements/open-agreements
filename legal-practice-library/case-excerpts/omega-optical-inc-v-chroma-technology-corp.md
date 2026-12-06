@@ -34,3 +34,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `omega-optical-notice`, `omega-optical-notice-practice`
 - cited_by: [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1473838/omega-optical-inc-v-chroma-technology-corp/#:~:text=In%20light%20of%20this%20and,was%20to%20be%20kept%20confidential.>
+
+[Directory index](index.md)

@@ -291,3 +291,5 @@ Child-labor rules have a separate enforcement scheme, distinct from the wage-pay
 [^la-child-labor-enforce-rulings-court]: **La. R.S. 23:231** — "The secretary may institute civil proceedings in the Nineteenth Judicial District Court to enforce his rulings." *La. R.S. 23:231(E)* <https://legis.la.gov/Legis/Law.aspx?d=83846>
 
 [^la-child-labor-injunctive-relief]: **La. R.S. 23:231** — "The secretary may institute civil proceedings in the Nineteenth Judicial District Court seeking injunctive relief to restrain and prevent violations of the provisions of this Part or of the rules and regulations adopted under the provisions of this Part." *La. R.S. 23:231(F)* <https://legis.la.gov/Legis/Law.aspx?d=83846>
+
+[Directory index](index.md)

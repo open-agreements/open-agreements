@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `va-sop-brooks-applied`
 - cited_by: [Stay-or-Pay and Employee Repayment in Virginia](../stay-or-pay/us/virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1310993/brooks-v-bankson/#:~:text=We%20hold%20that%20the%20damages,Buyers%20occurring%20in%20June%201992.>
+
+[Directory index](index.md)

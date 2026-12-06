@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Massachusetts
+title: Massachusetts Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Massachusetts employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under the Noncompetition Agreement Act, G.L. c. 149, § 24L,
   and Massachusetts case law.
 resource: 'https://openagreements.org/checklists/non-compete/us/massachusetts'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Massachusetts[^about]
+# Massachusetts Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Massachusetts employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the Noncompetition Agreement Act, G.L. c. 149, § 24L, and Massachusetts case law.
+A clause-by-clause reviewer checklist for Massachusetts employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the Noncompetition Agreement Act, G.L. c. 149, § 24L, and Massachusetts case law.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -163,7 +163,7 @@ The seven items below exist only on this Massachusetts page: they implement the 
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-04. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Massachusetts (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Massachusetts*, OpenAgreements (last updated December 4, 2026), https://openagreements.org/checklists/non-compete/us/massachusetts.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-04. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Massachusetts (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Massachusetts Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated December 4, 2026), https://openagreements.org/checklists/non-compete/us/massachusetts.
 
 [^anaplan-wrong-entity]: **Anaplan Parent, LP v. Brennan** — "For the foregoing reasons, we conclude that the noncompetition covenants are unenforceable for failing to comply with the act's minimum requirement that the agreement be in writing and signed by both the employee and the employer." *Anaplan Parent, LP v. Brennan, SJC-13917, slip op. at 27 (Mass. Nov. 17, 2026).* <https://www.mass.gov/doc/anaplan-parent-lp-v-brennan-sjc-l13917/download>
 

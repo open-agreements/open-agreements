@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sunstates-subsidiary-act-not-parent-act`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2077928/in-re-sunstates-corp-shareholder-litigation/#:~:text=For%20the%20purposes%20of%20the,enterprise%20for%20some%20other%20purpose.>
+
+[Directory index](index.md)

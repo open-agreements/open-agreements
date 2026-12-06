@@ -34,7 +34,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `health-care-providers`, `mid-employment-consideration`, `reasonableness-test`, `timing-and-execution-acknowledgements`, `vermont-statutory-gates`
 - source_cards: `summits7-burden-defs`, `summits7-burden-gate`, `summits7-burden-timing`, `summits7-employer-burden`, `summits7-employer-burden-drafting`, `summits7-employer-burden-physician`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8209851/summits-7-inc-v-kelly/#:~:text=%5Bt%5Dhe%20employer%20has%20the%20burden,necessity%20of%20the%20restrictive%20covenant.>
 
 ### summits-7-inc-v-kelly-lasker-does-argue-that-the-superior-b65988f8 {#summits-7-inc-v-kelly-lasker-does-argue-that-the-superior-b65988f8}
@@ -52,7 +52,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `reasonableness-test`, `severability-and-reformation`
 - source_cards: `summits7-extent-reasonable`, `summits7-extent-reasonable-reasonableness`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8209851/summits-7-inc-v-kelly/#:~:text=Most%20modem%20courts%20agree%20that,extent%20that%20they%20are%20reasonable.>
 
 ### summits-7-inc-v-kelly-the-court-may-enforce-the-agreement-aae8af14 {#summits-7-inc-v-kelly-the-court-may-enforce-the-agreement-aae8af14}
@@ -70,5 +70,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `holdover-clause-limit`, `mid-employment-consideration`, `timing-and-execution-acknowledgements`
 - source_cards: `summits7-consideration`, `summits7-continued-employment`, `summits7-continued-employment-sufficient`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8209851/summits-7-inc-v-kelly/#:~:text=we%20agree%20with%20the%20superior%20court%2C,during%20an%20at%2Dwill%20employment%20relationship.>
+
+[Directory index](index.md)

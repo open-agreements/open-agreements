@@ -176,3 +176,5 @@ Where the repayment agreement fixes the amount owed, the employer must show at l
 [^mo-sop-final-pay-commission-exception-safest]: **Mo. Rev. Stat. § 290.110** — "This section shall not apply in the case of an employee whose remuneration for work is based primarily on commissions and whose duties include collection of accounts, care of a stock or merchandise and similar activities and where an audit is necessary or customary in order to determine the net amount due." *Mo. Rev. Stat. § 290.110.* <https://revisor.mo.gov/main/OneSection.aspx?section=290.110>
 
 [^mo-sop-flsa-free-and-clear-safest]: **29 C.F.R. § 531.35** — "Whether in cash or in facilities, ‘wages’ cannot be considered to have been paid by the employer and received by the employee unless they are paid finally and unconditionally or ‘free and clear.’" *29 C.F.R. § 531.35.* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-531/subpart-C/subject-group-ECFRd42c2e4b995d7cd/section-531.35>
+
+[Directory index](index.md)

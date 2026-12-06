@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ri-sop-psaty-coercive-claw`, `ri-sop-psaty-coercive-enf`, `ri-sop-psaty-coercive-safest`, `ri-sop-psaty-coercive-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Rhode Island](../stay-or-pay/us/rhode-island.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4108575/psaty-fuhrman-inc-v-housing-authority/#:~:text=Viewed%20in%20such%20a%20light,the%20contractor%E2%80%99s%20delay%20in%20landscaping.>
+
+[Directory index](index.md)

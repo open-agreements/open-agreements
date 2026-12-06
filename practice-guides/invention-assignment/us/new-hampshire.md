@@ -4,7 +4,7 @@ title: Employee Invention Assignment in New Hampshire
 description: >-
   New Hampshire has no employee-invention-assignment statute, so an assignment
   clause is bounded only by ordinary contract law, the common-law default rules,
-  and the federal patent and copyright overlay — not a California-style own-time
+  and the federal patent and copyright overlay, not a California-style own-time
   carve-out or notice requirement. RSA 275:70 requires pre-hire disclosure of
   noncompete agreements while expressly preserving
   intellectual-property-assignment provisions. Absent a written assignment the
@@ -22,7 +22,7 @@ tags:
 
 # Employee Invention Assignment in New Hampshire[^about]
 
-New Hampshire has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay — not a California-style own-time carve-out or notice requirement. RSA 275:70 requires pre-hire disclosure of noncompete agreements while expressly preserving intellectual-property-assignment provisions. Absent a written assignment the inventor owns unless hired to invent under Vigitron, Inc. v. Ferguson, and a post-employment holdover clause would most likely be judged under New Hampshire's general three-prong reasonableness test for restraints on employment.
+New Hampshire has no employee-invention-assignment statute, so an assignment clause is bounded only by ordinary contract law, the common-law default rules, and the federal patent and copyright overlay, not a California-style own-time carve-out or notice requirement. RSA 275:70 requires pre-hire disclosure of noncompete agreements while expressly preserving intellectual-property-assignment provisions. Absent a written assignment the inventor owns unless hired to invent under Vigitron, Inc. v. Ferguson, and a post-employment holdover clause would most likely be judged under New Hampshire's general three-prong reasonableness test for restraints on employment.
 
 ## Can a New Hampshire employer require assignment of every invention? {#statutory-carve-out}
 

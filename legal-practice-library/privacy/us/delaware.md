@@ -4,7 +4,7 @@ title: Delaware Consumer Privacy Law (DPDPA)
 description: >-
   The Delaware Personal Data Privacy Act gives Delaware residents rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above unusually low thresholds — it reaches early-stage startups
+  controllers above unusually low thresholds. It reaches early-stage startups
   and most nonprofits, is enforced exclusively by the Delaware Department of
   Justice, and provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/delaware'
@@ -16,7 +16,7 @@ tags:
 
 # Delaware Consumer Privacy Law (DPDPA)[^about]
 
-The Delaware Personal Data Privacy Act gives Delaware residents rights over their personal data and imposes notice, contracting, and consent duties on controllers above unusually low thresholds — it reaches early-stage startups and most nonprofits, is enforced exclusively by the Delaware Department of Justice, and provides no private right of action.
+The Delaware Personal Data Privacy Act gives Delaware residents rights over their personal data and imposes notice, contracting, and consent duties on controllers above unusually low thresholds. It reaches early-stage startups and most nonprofits, is enforced exclusively by the Delaware Department of Justice, and provides no private right of action.
 
 ## Does the Delaware Personal Data Privacy Act apply to your business? {#does-dpdpa-apply}
 
@@ -115,3 +115,5 @@ Unlike Virginia's permanent cure period, Delaware's sunset on January 1, 2026. S
 [^stat-111-enforce]: **Del. Code tit. 6 § 12D-111** — "Nothing in this chapter shall be construed as providing the basis for, or be subject to, a private right of action for violations of said sections or any other law." *Del. Code tit. 6 § 12D-111(d).* <https://delcode.delaware.gov/title6/c012d/index.html>
 
 [^stat-111-cure]: **Del. Code tit. 6 § 12D-111** — "During the period beginning on January 1, 2025, and ending on December 31, 2025, the Department of Justice shall, prior to initiating any action for a violation of any provision of this chapter, issue a notice of violation to the controller if the Department of Justice determines that a cure is possible. If the controller fails to cure such violation within 60 days of receipt of the notice of violation, the Department of Justice may bring an enforcement proceeding pursuant to subsection (a) of this section." *Del. Code tit. 6 § 12D-111(b).* <https://delcode.delaware.gov/title6/c012d/index.html>
+
+[Directory index](index.md)

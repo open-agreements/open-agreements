@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `atalig-summary-judgment-order`
 - cited_by: [Employee Invention Assignment in the Northern Mariana Islands](../invention-assignment/us/cnmi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8669524/atalig-v-mic-corp/#:~:text=ORDER%20GRANTING%20SUMMARY%20JUDGMENT%20This,defendant's%20motion%20for%20summary%20judgment.>
+
+[Directory index](index.md)

@@ -148,3 +148,5 @@ Delaware has no general statute requiring private employers to reimburse busines
 [^de-902-minimum-wage-federal]: **19 Del. C. § 902** — "(5) Not less than $15.00 per hour effective January 1, 2025. Upon the establishment of a federal minimum wage in excess of the state minimum wage, the minimum wage in this State shall be equal in amount to the federal minimum wage, except as may otherwise be provided under this chapter." *19 Del. C. § 902(a)(5)* <https://delcode.delaware.gov/title19/c009/index.html>
 
 [^de-901-wage-federal]: **19 Del. C. § 901** — "(7) ‘Wage’ means compensation due to an employee by reason of the employee’s employment, payable in legal tender of the United States or check or bank convertible into cash on demand at full face value, subject to such deductions, charges or allowances as may be permitted by the regulations of the Department under this chapter." *19 Del. C. § 901(7)* <https://delcode.delaware.gov/title19/c009/index.html>
+
+[Directory index](index.md)

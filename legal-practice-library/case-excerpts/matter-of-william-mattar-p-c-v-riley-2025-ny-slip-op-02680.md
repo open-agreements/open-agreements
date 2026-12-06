@@ -2,9 +2,11 @@
 type: Case Excerpt
 title: 'Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680'
 description: >-
-  Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680. — quoted in 3
-  document(s).
-citation: 'Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680.'
+  Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680 (4th Dep't
+  2025). — quoted in 3 document(s).
+citation: >-
+  Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680 (4th Dep't
+  2025).
 resource: >-
   https://www.courtlistener.com/opinion/10579969/matter-of-william-mattar-pc-v-riley
 timestamp: '2026-11-28'
@@ -24,7 +26,7 @@ tags:
 
 # Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680
 
-*Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680.*
+*Matter of William Mattar, P.C. v. Riley, 2025 NY Slip Op 02680 (4th Dep't 2025).*
 
 Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
@@ -34,8 +36,8 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > In addition, we conclude that petitioner's failure to pay respondent that compensation constituted a deduction from wages in violation of Labor Law § 193 (1) ( cf. Perella Weinberg Partners LLC v Kramer , 153 AD3d 443, 449-450 [1st Dept 2017]; Miles A. Kletter , D.M.D. & Andrew S. Levine , D.D.S. , P.C. v Fleming , 32 AD3d 566, 567 [3d Dept 2006]; see generally Doolittle , 126 AD3d at 1522 ). To the extent that the provisions of the relevant “Bonus Eligibility” agreement restricted payments of bonuses to current employees, such provisions are void as against public policy ( see Kolchins v Evolution Mkts. , Inc. , 31 NY3d 100, 110 [2018]).
 
-- supports: `clawback-earned-comp`, `drafting-spine`, `earned-vs-forfeitable`, `three-regimes`
-- source_cards: `mattar-withheld-bonus-deduction-clawback`, `mattar-withheld-bonus-deduction-drafting`, `mattar-withheld-bonus-deduction-pillar`, `mattar-withheld-bonus-deduction-regimes`
+- supports: `clawback-earned-comp`, `drafting-spine`, `earned-vs-forfeitable`, `repayment-enforceability`, `three-regimes`
+- source_cards: `mattar-withheld-bonus-deduction-clawback`, `mattar-withheld-bonus-deduction-drafting`, `mattar-withheld-bonus-deduction-enforceability`, `mattar-withheld-bonus-deduction-pillar`, `mattar-withheld-bonus-deduction-regimes`
 - cited_by: [Stay-or-Pay and Employee Repayment: When a Worker Can Be Made to Pay an Employer Back Across the United States](../stay-or-pay/us.md), [Stay-or-Pay and Employee Repayment in New York](../stay-or-pay/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10579969/matter-of-william-mattar-pc-v-riley#:~:text=In%20addition%2C%20we%20conclude%20that,31%20NY3d%20100%2C%20110%20%5B2018%5D).>
 
@@ -65,3 +67,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `matter-of-william-mattar-p-c-v-riley-2025-ny-sli-2`
 - cited_by: [Retention bonuses under competitor AI pressure](../ai-layoffs/retention-bonus-competitor-ai-pressure.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10579969/matter-of-william-mattar-pc-v-riley#:~:text=vested%20and%20mandatory%20as%20opposed%20to%20discretionary%20and%20forfeitable>
+
+[Directory index](index.md)

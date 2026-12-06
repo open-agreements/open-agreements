@@ -1,5 +1,14 @@
 # Non Compete Update Log
 
+## 2026-12-05
+* **Update**: content(non-compete): narrow the migration to the Q&A-only changes (29cc3e4)
+* **Update**: Leave the five Q&A-only-frozen guides for their migration (3b5e850)
+* **Update**: content(non-compete): reword 13 guide descriptions without em dashes (3bab47b)
+* **Update**: content(non-compete): name India's partnership exceptions (peer review round 3) (877f0ec)
+* **Update**: content(non-compete): migrate the U.S. restrictive-covenant pillar to Q&A-only (88d6c3e)
+* **Update**: content(non-compete): keep the reasonableness and federal-ban answers as main has them (aaf23d5)
+* **Update**: content: reword template, pillar and remaining guide descriptions without em dashes (e9c06e2)
+
 ## 2026-12-04
 * **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)
 * **Update**: search: keep reader synonyms in content/search-synonyms.json, not guide frontmatter (aa6ed1d)

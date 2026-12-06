@@ -38,3 +38,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `ss-staar-void-stock`, `staar-stock-issued-without-authority-void`
 - cited_by: [Entity Existence, Authority, Ownership, and Successor Liability in Acquisition Due Diligence](../legal-due-diligence/us/existence-authority-ownership-and-successor-liability.md), [Preparing a Small Business for Sale in the United States: Data Room Index and Pre-Sale Fixes](../sell-side-transaction-readiness/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2177391/staar-surgical-co-v-waggoner/#:~:text=Stock%20issued%20without%20authority%20of,is%20void%20and%20a%20nullity.>
+
+[Directory index](index.md)

@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sc-shatto-four-factors`
 - cited_by: [Wage and Hour Law in South Carolina](../wage-and-hour/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8327601/shatto-v-mcleod-regional-medical-center/#:~:text=Under%20*476%20the%20controlling%20common,payment%3B%20(4)%20right%20to%20fire.%E2%80%9D>
+
+[Directory index](index.md)

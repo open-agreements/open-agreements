@@ -53,3 +53,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-bohnert-categories`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7310576/bohnert-v-roman-catholic-archbishop/#:~:text=Nonprofit%20religious%20corporations%20are%20not,are%20otherwise%20subject%20to%20FEHA.>
+
+[Directory index](index.md)

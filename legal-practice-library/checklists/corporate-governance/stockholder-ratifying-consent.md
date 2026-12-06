@@ -4,7 +4,7 @@ title: Stockholder Ratifying Consent Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for a Delaware stockholder written
   consent that approves a board's DGCL § 204 ratification of a defective
-  corporate act — approving the specifically identified act, applying the §
+  corporate act: approving the specifically identified act, applying the §
   204(d) current-law quorum and voting standard, excluding the putative shares
   being cured from the vote (§ 204(d)(5)), and satisfying the § 204(d)/§ 228
   notice requirement.
@@ -18,7 +18,7 @@ tags:
 
 # Stockholder Ratifying Consent Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for a Delaware stockholder written consent that approves a board's DGCL § 204 ratification of a defective corporate act — approving the specifically identified act, applying the § 204(d) current-law quorum and voting standard, excluding the putative shares being cured from the vote (§ 204(d)(5)), and satisfying the § 204(d)/§ 228 notice requirement.
+A clause-by-clause reviewer checklist for a Delaware stockholder written consent that approves a board's DGCL § 204 ratification of a defective corporate act: approving the specifically identified act, applying the § 204(d) current-law quorum and voting standard, excluding the putative shares being cured from the vote (§ 204(d)(5)), and satisfying the § 204(d)/§ 228 notice requirement.
 
 Every item below reads a draft stockholder ratifying consent against DGCL § 204(c)–(d). This is the stockholder-side half of a § 204 cure: where the defective corporate act being ratified would itself have required a stockholder vote — or resulted from a § 203 failure — the board's ratification must be submitted to stockholders, ordinarily by written consent under § 228 for a closely held company. The document is deliberately narrow; the substantive recitals (which acts, which dates, which failure of authorization) live in the [Board Ratifying Consent](/checklists/corporate-governance/board-ratifying-consent) this document approves. But two of its rules are easy to get wrong and each independently sinks the cure: the voting denominator is *current* law, not the original cap table, and the very putative shares being cured do not vote on their own ratification. For the background and the sequencing of the two consents, see the [Delaware corporate-governance records practice guide](/practice-guides/corporate-governance/us). Whether stockholder approval is required at all for a given act remains a judgment for counsel.
 
@@ -57,3 +57,5 @@ Every item below reads a draft stockholder ratifying consent against DGCL § 204
 [^q3-228e]: **8 Del. C. § 228(e)** — "prompt notice of the taking of the action by consent shall be given to those stockholders or members as of the record date for the action by consent who have not consented" *8 Del. C. § 228(e).* <https://delcode.delaware.gov/title8/c001/sc07/index.html>
 
 [^q3-204e]: **8 Del. C. § 204(e)** — "in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act" *8 Del. C. § 204(e)(1).* <https://delcode.delaware.gov/title8/c001/sc06/index.html>
+
+[Directory index](index.md)

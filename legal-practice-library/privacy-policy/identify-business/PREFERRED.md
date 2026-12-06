@@ -25,3 +25,5 @@ Preferred phrasing for [REQ-privacy-law.privacy-policy.identify-business](https:
 - gate: `always`
 - template_clause: `openagreements-privacy-policy/who-we-are`
 - fields: `business_legal_name`, `business_contact_email`, `business_postal_address`
+
+[Directory index](index.md)

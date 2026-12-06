@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `elite-nopoach`
 - cited_by: [Non-Competes in Illinois](../non-compete/us/illinois.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9467526/state-ex-rel-raoul-v-elite-staffing-inc/#:~:text=We%20hold%20that%20the%20Illinois,employment%20opportunities%20for%20their%20employees.>
+
+[Directory index](index.md)

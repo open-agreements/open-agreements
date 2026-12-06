@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hickman-v-taylor-329-u-s-495-1947`, `hickman-v-taylor-329-u-s-495-1947-2`
 - cited_by: [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.law.cornell.edu/supremecourt/text/329/495#:~:text=the%20protective%20cloak%20of%20this,client%20in%20anticipation%20of%20litigation.>
+
+[Directory index](index.md)

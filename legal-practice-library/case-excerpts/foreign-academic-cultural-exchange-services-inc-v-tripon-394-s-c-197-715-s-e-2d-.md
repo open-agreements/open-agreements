@@ -108,3 +108,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sc-sop-tripon-held-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in South Carolina](../stay-or-pay/us/south-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2509830/foreign-academic-cultural-exchange-services-inc-v-tripon/#:~:text=We%20find%20the%20circuit%20court%20properly,respondent%E2%80%99s%20failure%20to%20return%20home.>
+
+[Directory index](index.md)

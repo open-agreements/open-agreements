@@ -2,7 +2,7 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Oklahoma
 description: >-
-  Oklahoma has no employee-invention-assignment statute in either direction — no
+  Oklahoma has no employee-invention-assignment statute in either direction: no
   California-style own-time carve-out or notice duty, and no
   employer-acquisition default. Under Amoco Production Co. v. Lindley an
   employee's invention remains the employee's absent an express or implied
@@ -20,7 +20,7 @@ tags:
 
 # Employee Invention Assignment in Oklahoma[^about]
 
-Oklahoma has no employee-invention-assignment statute in either direction — no California-style own-time carve-out or notice duty, and no employer-acquisition default. Under Amoco Production Co. v. Lindley an employee's invention remains the employee's absent an express or implied agreement, and an undefined contractual invention captures only patentable subject matter; the hired-to-invent exception operates as Oklahoma implied-in-fact contract law under Skycam, LLC v. Bennett, and a post-employment holdover clause that functions as a restraint faces outright voidness under 15 O.S. § 217 rather than reasonableness balancing.
+Oklahoma has no employee-invention-assignment statute in either direction: no California-style own-time carve-out or notice duty, and no employer-acquisition default. Under Amoco Production Co. v. Lindley an employee's invention remains the employee's absent an express or implied agreement, and an undefined contractual invention captures only patentable subject matter; the hired-to-invent exception operates as Oklahoma implied-in-fact contract law under Skycam, LLC v. Bennett, and a post-employment holdover clause that functions as a restraint faces outright voidness under 15 O.S. § 217 rather than reasonableness balancing.
 
 ## Can an Oklahoma employer require assignment of every invention? {#statutory-carve-out}
 
@@ -199,3 +199,5 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[Directory index](index.md)

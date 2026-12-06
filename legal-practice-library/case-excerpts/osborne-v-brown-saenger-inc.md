@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `choice-of-law-forum`, `governing-law-venue-dispute-process`, `parties-and-cover-term-identification`
 - source_cards: `nd-osborne-cover`, `nd-osborne-gl`, `osborne-choice-forum-unenforceable`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Dakota](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md)
+- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4449595/osborne-v-brown-saenger-inc/#:~:text=Simply%20put%2C%20one%20may%20not,public%20policy%20against%20non%2Dcompete%20agreements.>
 
 ### osborne-v-brown-saenger-inc-the-forum-selection-clause-in-the-a21ab7f7 {#osborne-v-brown-saenger-inc-the-forum-selection-clause-in-the-a21ab7f7}
@@ -55,3 +55,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `osborne-strong-public-policy`
 - cited_by: [Employee Invention Assignment in North Dakota](../invention-assignment/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4449595/osborne-v-brown-saenger-inc/#:~:text=Thus%2C%20we%20conclude%20that%20North,public%20policy%20against%20non%2Dcompete%20agreements.>
+
+[Directory index](index.md)

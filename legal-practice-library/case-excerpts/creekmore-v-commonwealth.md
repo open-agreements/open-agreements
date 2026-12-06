@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `va-car-creekmore-holding`
 - cited_by: [School Policy Compliance in Virginia: Child Abuse Reporting and Prevention](../school-policy-compliance/us/virginia-child-abuse-reporting.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9453330/anne-filosa-creekmore-v-commonwealth-of-virginia/#:~:text=For%20the%20reasons%20stated%20above%2C,she%20violated%20Code%20%C2%A7%2018.2%2D371.>
+
+[Directory index](index.md)

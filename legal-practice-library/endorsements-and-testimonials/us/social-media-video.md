@@ -608,3 +608,5 @@ Meta also tells creators that its tool does not replace legally required disclos
 [^meta-legal-disclosures-still-required]: **Meta Business Help Center — Branded Content Policies** — "You must also comply with all applicable laws and regulations, including by ensuring that you provide all necessary disclosures to people using Facebook or Instagram, such as any disclosures needed to indicate the commercial nature of content posted by you." *Meta, Branded Content Policies (retrieved Nov. 24, 2026).* <https://www.facebook.com/business/help/221149188908254>
 
 [^instagram-paid-partnership-required]: **Instagram Help Center — How to use the paid partnership label** — "When you create organic branded content on Instagram, our branded content policies require that you use the paid partnership label to tag the brand you are working with." *Instagram, How to use the paid partnership label (retrieved Nov. 24, 2026).* <https://help.instagram.com/1109894795810258>
+
+[Directory index](index.md)

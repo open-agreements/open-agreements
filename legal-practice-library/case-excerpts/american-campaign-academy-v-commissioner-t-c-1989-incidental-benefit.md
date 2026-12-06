@@ -45,3 +45,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `american-campaign-private-benefit-separate`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4706862/american-campaign-academy-v-commissioner/#:~:text=The%20absence%20of%20private%20inurement,operated%20exclusively%20for%20exempt%20purposes.>
+
+[Directory index](index.md)

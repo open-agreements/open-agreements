@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ct-dunn-sum-of-money-waiver`
 - cited_by: [Employee Expense Reimbursement in Connecticut](../expense-reimbursement/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9388330/dunn-v-northeast-helicopters-flight-services-llc/#:~:text=On%20the%20basis%20of%20the,related%20to%20the%20employment%20relationship.>
+
+[Directory index](index.md)

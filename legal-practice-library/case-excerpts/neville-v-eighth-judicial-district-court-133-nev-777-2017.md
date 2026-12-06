@@ -47,3 +47,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `neville-2017`, `nv-neville-private-action-remedies`
 - cited_by: [Employee Expense Reimbursement in Nevada](../expense-reimbursement/us/nevada.md), [Wage and Hour Law in Nevada](../wage-and-hour/us/nevada.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4550286/neville-jr-vs-dist-ct-terrible-herbst-inc/#:~:text=In%20this%20opinion%2C%20we%20clarify,the%20petition%20for%20extraordinary%20relief.>
+
+[Directory index](index.md)

@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mt-sop-llo-agreement-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Montana](../stay-or-pay/us/montana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/887607/city-of-lewistown-v-lloyd/#:~:text=The%20agreement%20required%20that%20if,training%20as%20a%20peace%20officer.>
+
+[Directory index](index.md)

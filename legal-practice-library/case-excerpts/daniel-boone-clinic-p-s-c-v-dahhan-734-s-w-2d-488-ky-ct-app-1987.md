@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ky-sop-dahhan-enforced-enf`
 - cited_by: [Stay-or-Pay and Employee Repayment in Kentucky](../stay-or-pay/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2431524/daniel-boone-clinic-psc-v-dahhan/#:~:text=We%20find%20that%20this%20case,provision%20under%20the%20above%20standards.>
+
+[Directory index](index.md)

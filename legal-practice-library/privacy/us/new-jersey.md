@@ -4,7 +4,7 @@ title: New Jersey Consumer Privacy Law (NJDPA)
 description: >-
   The New Jersey Data Privacy Act gives New Jersey consumers rights over their
   personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — it is enforced exclusively by the
+  controllers above defined thresholds. It is enforced exclusively by the
   Attorney General as an unlawful practice under the Consumer Fraud Act, with no
   private right of action and, since July 1, 2026, no mandatory right to cure.
 resource: 'https://openagreements.org/practice-guides/privacy/us/new-jersey'
@@ -16,7 +16,7 @@ tags:
 
 # New Jersey Consumer Privacy Law (NJDPA)[^about]
 
-The New Jersey Data Privacy Act gives New Jersey consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — it is enforced exclusively by the Attorney General as an unlawful practice under the Consumer Fraud Act, with no private right of action and, since July 1, 2026, no mandatory right to cure.
+The New Jersey Data Privacy Act gives New Jersey consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. It is enforced exclusively by the Attorney General as an unlawful practice under the Consumer Fraud Act, with no private right of action and, since July 1, 2026, no mandatory right to cure.
 
 ## Does the New Jersey Data Privacy Act apply to your business? {#does-njdpa-apply}
 
@@ -81,3 +81,5 @@ What makes New Jersey distinctive is the enforcement channel: rather than a free
 [^stat-166-effective]: **P.L.2023, c.266, § 17** — "This act shall take effect on the 365th day following the date of enactment, except that the Director of the Division of Consumer Affairs may take any anticipatory administrative action in advance as shall be necessary for the implementation of this act. Approved January 16, 2024." *P.L.2023, c.266, § 17.* <https://pub.njleg.gov/bills/2022/PL23/266_.PDF>
 
 [^stat-166-18-rules]: **N.J.S.A. 56:8-166.18** — "The Director of the Division of Consumer Affairs in the Department of Law and Public Safety shall promulgate rules and regulations, pursuant to the ‘Administrative Procedure Act,’ P.L.1968, c.410 (C.52:14B-1 et seq.), necessary to effectuate the purposes of P.L.2023, c.266 (C.56:8-166.4 et seq.)." *N.J.S.A. 56:8-166.18.* <https://pub.njleg.gov/bills/2022/PL23/266_.PDF>
+
+[Directory index](index.md)

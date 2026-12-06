@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Michigan
+title: Michigan Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Michigan employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under MCL § 445.774a's
   reasonable-competitive-business-interest test and scope limits.
 resource: 'https://openagreements.org/checklists/non-compete/us/michigan'
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Michigan[^about]
+# Michigan Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Michigan employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under MCL § 445.774a's reasonable-competitive-business-interest test and scope limits.
+A clause-by-clause reviewer checklist for Michigan employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under MCL § 445.774a's reasonable-competitive-business-interest test and scope limits.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Michigan page: they implement the statut
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Michigan (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Michigan*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/michigan.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-12. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Michigan (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Michigan Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 12, 2026), https://openagreements.org/checklists/non-compete/us/michigan.
 
 [^mi-774a-cover]: **MCL § 445.774a** — "An employer may obtain from an employee an agreement or covenant which protects an employer's reasonable competitive business interests and expressly prohibits an employee from engaging in employment or a line of business after termination of employment if the agreement or covenant is reasonable as to its duration, geographical area, and the type of employment or line of business." *MCL § 445.774a(1).* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-774a>
 
@@ -238,3 +238,5 @@ The five items below exist only on this Michigan page: they implement the statut
 [^mi-mcl772-gate]: **MCL § 445.772** — "A contract, combination, or conspiracy between 2 or more persons in restraint of, or to monopolize, trade or commerce in a relevant market is unlawful." *MCL § 445.772.* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-772>
 
 [^mi-mcl784-gate]: **MCL § 445.784** — "It is the intent of the legislature that in construing all sections of this act, the courts shall give due deference to interpretations given by the federal courts to comparable antitrust statutes, including, without limitation, the doctrine of per se violations and the rule of reason." *MCL § 445.784(2).* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-445-784>
+
+[Directory index](index.md)

@@ -4,11 +4,10 @@ title: Minnesota Consumer Privacy Law (MCDPA)
 description: >-
   The Minnesota Consumer Data Privacy Act gives Minnesota consumers rights over
   their personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds. Built on the Virginia model but
-  distinctively stricter — it lets consumers demand a list of the specific third
-  parties their data was disclosed to, grants profiling-reevaluation rights, has
-  no general nonprofit exemption, and its right to cure has already sunset.
-  Enforced exclusively by the Attorney General with no private right of action.
+  controllers above defined thresholds. Built on the Virginia model but stricter
+  in places, it has no general nonprofit exemption, and its right to cure has
+  already sunset. Enforced exclusively by the Attorney General with no private
+  right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/minnesota'
 timestamp: '2026-06-06'
 tags:
@@ -18,7 +17,7 @@ tags:
 
 # Minnesota Consumer Privacy Law (MCDPA)[^about]
 
-The Minnesota Consumer Data Privacy Act gives Minnesota consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. Built on the Virginia model but distinctively stricter — it lets consumers demand a list of the specific third parties their data was disclosed to, grants profiling-reevaluation rights, has no general nonprofit exemption, and its right to cure has already sunset. Enforced exclusively by the Attorney General with no private right of action.
+The Minnesota Consumer Data Privacy Act gives Minnesota consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. Built on the Virginia model but stricter in places, it has no general nonprofit exemption, and its right to cure has already sunset. Enforced exclusively by the Attorney General with no private right of action.
 
 ## Does the Minnesota Consumer Data Privacy Act apply to your business? {#does-mcdpa-apply}
 
@@ -75,3 +74,5 @@ This makes Minnesota's posture stricter than the states whose cure periods are p
 [^stat-20-no-pra]: **Minn. Stat. § 325M.20** — "Nothing in sections 325M.10 to 325M.21 establishes a private right of action, including under section 8.31, subdivision 3a , for a violation of sections 325M.10 to 325M.21 or any other law." *Minn. Stat. § 325M.20(d).* <https://www.revisor.mn.gov/statutes/cite/325M.20>
 
 [^stat-20-cure]: **Minn. Stat. § 325M.20** — "If, after 30 days of issuance of the warning letter, the attorney general believes the controller or processor has failed to cure any alleged violation, the attorney general may bring an enforcement action under paragraph (b). This paragraph expires January 31, 2026." *Minn. Stat. § 325M.20(a).* <https://www.revisor.mn.gov/statutes/cite/325M.20>
+
+[Directory index](index.md)

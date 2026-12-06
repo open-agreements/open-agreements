@@ -37,7 +37,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `restrictive-covenants-each-independently-includable`, `template-updates`
 - source_cards: `hassler-baseline`, `hassler-draft-narrow`, `hassler-narrow-incentive`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wyoming](../checklists/non-compete/us/wyoming.md), [Non-Competes in Wyoming](../non-compete/us/wyoming.md)
+- cited_by: [Wyoming Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wyoming.md), [Non-Competes in Wyoming](../non-compete/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9998701/charlene-hassler-v-circle-c-resources/#:~:text=By%20rejecting%20the%20liberal%20blue,restraints%20into%20their%20employment%20contracts>
 
 ### hassler-v-circle-c-resources-the-entire-agreement-is-void-in-ae6caf2b {#hassler-v-circle-c-resources-the-entire-agreement-is-void-in-ae6caf2b}
@@ -64,5 +64,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `hassler-no-blue-pencil`
-- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Non-Compete Agreement Reviewer Checklist — Wyoming](../checklists/non-compete/us/wyoming.md), [Non-Competes in Wyoming](../non-compete/us/wyoming.md)
+- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Wyoming Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wyoming.md), [Non-Competes in Wyoming](../non-compete/us/wyoming.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9998701/charlene-hassler-v-circle-c-resources/#:~:text=Wyoming%20courts%20will%20no%20longer,within%20the%20bounds%20of%20reason.>
+
+[Directory index](index.md)

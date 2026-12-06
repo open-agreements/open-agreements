@@ -2,9 +2,9 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Wyoming
 description: >-
-  Wyoming has no employee-invention-assignment statute — the only appearance of
+  Wyoming has no employee-invention-assignment statute (the only appearance of
   the word invention in the Wyoming Statutes sits inside the criminal-code
-  trade-secret definition — so an assignment clause is bounded by ordinary
+  trade-secret definition), so an assignment clause is bounded by ordinary
   contract law, the common-law defaults the Wyoming Supreme Court adopted in
   Preston v. Marathon Oil Co. (inventor owns unless hired to invent, plus an
   employer shop right), and restraint-of-trade limits. Continued at-will
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in Wyoming[^about]
 
-Wyoming has no employee-invention-assignment statute — the only appearance of the word invention in the Wyoming Statutes sits inside the criminal-code trade-secret definition — so an assignment clause is bounded by ordinary contract law, the common-law defaults the Wyoming Supreme Court adopted in Preston v. Marathon Oil Co. (inventor owns unless hired to invent, plus an employer shop right), and restraint-of-trade limits. Continued at-will employment is sufficient consideration for an assignment agreement, and for contracts entered into on or after July 1, 2025 a holdover clause that operates as a covenant not to compete risks voidness under Wyo. Stat. § 1-23-108 unless a statutory exception applies.
+Wyoming has no employee-invention-assignment statute (the only appearance of the word invention in the Wyoming Statutes sits inside the criminal-code trade-secret definition), so an assignment clause is bounded by ordinary contract law, the common-law defaults the Wyoming Supreme Court adopted in Preston v. Marathon Oil Co. (inventor owns unless hired to invent, plus an employer shop right), and restraint-of-trade limits. Continued at-will employment is sufficient consideration for an assignment agreement, and for contracts entered into on or after July 1, 2025 a holdover clause that operates as a covenant not to compete risks voidness under Wyo. Stat. § 1-23-108 unless a statutory exception applies.
 
 ## Can a Wyoming employer require assignment of every invention? {#statutory-carve-out}
 
@@ -216,3 +216,5 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[Directory index](index.md)

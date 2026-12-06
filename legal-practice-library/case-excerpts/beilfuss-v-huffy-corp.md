@@ -29,5 +29,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 - supports: `choice-of-law`, `governing-law-venue-dispute-process`, `parties-and-cover-term-identification`
 - source_cards: `q9-beilfuss`, `wi-beilfuss-choice`, `wi-beilfuss-cover`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Wisconsin](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
+- cited_by: [Wisconsin Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/wisconsin.md), [Non-Competes in Wisconsin](../non-compete/us/wisconsin.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2084488/beilfuss-v-huffy-corp/#:~:text=We%20hold%20the%20choice%20of%20law%20provision%20is,public%20policy%2C%20while%20Ohio%20does.>
+
+[Directory index](index.md)

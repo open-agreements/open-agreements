@@ -61,3 +61,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `sandrey-clients-choice`
 - cited_by: [Non-Compete Enforceability in the Northern Territory](../non-compete/au/northern-territory.md)
 - link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/nt/NTSC/2025/57.html>
+
+[Directory index](index.md)

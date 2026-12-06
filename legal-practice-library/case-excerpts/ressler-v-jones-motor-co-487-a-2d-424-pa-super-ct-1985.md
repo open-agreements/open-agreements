@@ -40,3 +40,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pa-sop-ressler-holding-final`, `pa-sop-ressler-holding-safe`
 - cited_by: [Stay-or-Pay and Employee Repayment in Pennsylvania](../stay-or-pay/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2359779/ressler-v-jones-motor-co-inc/#:~:text=We%20therefore%20hold%20that%20a,and%20written%20authorizations%20by%20employees.>
+
+[Directory index](index.md)

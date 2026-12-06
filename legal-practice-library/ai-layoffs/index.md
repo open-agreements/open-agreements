@@ -8,3 +8,5 @@
 * [Proving redundancy for AI-replaced roles across the EU, UK, Canada, and Australia](proving-redundancy-ai-roles-cross-border.md) - How employers prove AI-related redundancy across the EU, UK, Canada, and Australia, including consultation, redeployment, and selection risk.
 * [Retention bonuses under competitor AI pressure](retention-bonus-competitor-ai-pressure.md) - How to structure retention bonuses for AI talent pressure, including Section 409A timing, stay-or-pay limits, mobility law, M&A, and equity.
 * [WARN Act exposure in AI-driven workforce reductions](warn-act-ai-reductions.md) - WARN Act issues in AI-driven workforce reductions, including remote-worker counting, mini-WARN laws, exceptions, acquisitions, and notice duties.
+
+[Parent index](../index.md)

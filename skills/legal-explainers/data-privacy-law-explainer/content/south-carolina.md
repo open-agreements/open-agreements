@@ -21,7 +21,7 @@ stale: false
 
 # South Carolina Consumer Privacy Law[^about]
 
-South Carolina has no comprehensive consumer-privacy statute. The operative state laws are Act No. 96 of 2026 — an age-appropriate design code for minors, effective at signing on February 5, 2026 — the breach-notification statute (S.C. Code § 39-1-90) with its embedded private right of action, and the Unfair Trade Practices Act; the privacy-policy load rides the federal overlay.
+South Carolina has no comprehensive consumer-privacy statute. The operative state laws are Act No. 96 of 2026 (an age-appropriate design code for minors, effective at signing on February 5, 2026), the breach-notification statute (S.C. Code § 39-1-90) with its embedded private right of action, and the Unfair Trade Practices Act. The privacy-policy load rides the federal overlay.
 
 
 ## At a glance

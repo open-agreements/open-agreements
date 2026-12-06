@@ -42,5 +42,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `customer-nonsolicitation`, `employee-non-compete-enforceability`, `employee-nonsolicitation`, `restrictive-covenants-each-independently-includable`
 - source_cards: `ca-edwards-covenants`, `edwards-reject-narrow`, `nonsolicit-edwards-reject-narrow`, `q2-edwards-reject-narrow`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — California](../checklists/non-compete/us/california.md), [Non-Competes in California](../non-compete/us/california.md)
+- cited_by: [California Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/california.md), [Non-Competes in California](../non-compete/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5608069/edwards-v-arthur-andersen-llp/#:~:text=We%20reject%20Andersen's%20contention%20that,prohibition%2Dagainst%2Drestraint%20rule%20under%20section%2016600.>
+
+[Directory index](index.md)

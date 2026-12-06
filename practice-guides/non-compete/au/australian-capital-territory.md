@@ -5,7 +5,7 @@ description: >-
   In the Australian Capital Territory a post-employment non-compete is
   enforceable only so far as it is reasonable to protect a legitimate business
   interest; the Territory has no statutory read-down power, so a court cannot
-  rewrite an overbroad clause — in the Territory's leading case a 24-month
+  rewrite an overbroad clause. In the Territory's leading case a 24-month
   restraint on a general manager was upheld while a parallel restraint failed
   entirely because an overbroad defined term could not be severed or read down.
 resource: >-
@@ -19,7 +19,7 @@ tags:
 
 # Non-Compete Enforceability in the Australian Capital Territory[^about]
 
-In the Australian Capital Territory a post-employment non-compete is enforceable only so far as it is reasonable to protect a legitimate business interest; the Territory has no statutory read-down power, so a court cannot rewrite an overbroad clause — in the Territory's leading case a 24-month restraint on a general manager was upheld while a parallel restraint failed entirely because an overbroad defined term could not be severed or read down.
+In the Australian Capital Territory a post-employment non-compete is enforceable only so far as it is reasonable to protect a legitimate business interest; the Territory has no statutory read-down power, so a court cannot rewrite an overbroad clause. In the Territory's leading case a 24-month restraint on a general manager was upheld while a parallel restraint failed entirely because an overbroad defined term could not be severed or read down.
 
 ## Are employee non-competes enforceable in the Australian Capital Territory? {#enforceability}
 

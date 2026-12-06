@@ -2,9 +2,9 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Wyoming
 description: >-
-  Wyoming has no employee-invention-assignment statute — the only appearance of
+  Wyoming has no employee-invention-assignment statute (the only appearance of
   the word invention in the Wyoming Statutes sits inside the criminal-code
-  trade-secret definition — so an assignment clause is bounded by ordinary
+  trade-secret definition), so an assignment clause is bounded by ordinary
   contract law, the common-law defaults the Wyoming Supreme Court adopted in
   Preston v. Marathon Oil Co. (inventor owns unless hired to invent, plus an
   employer shop right), and restraint-of-trade limits. Continued at-will
@@ -21,7 +21,7 @@ tags:
 
 # Employee Invention Assignment in Wyoming[^about]
 
-Wyoming has no employee-invention-assignment statute — the only appearance of the word invention in the Wyoming Statutes sits inside the criminal-code trade-secret definition — so an assignment clause is bounded by ordinary contract law, the common-law defaults the Wyoming Supreme Court adopted in Preston v. Marathon Oil Co. (inventor owns unless hired to invent, plus an employer shop right), and restraint-of-trade limits. Continued at-will employment is sufficient consideration for an assignment agreement, and for contracts entered into on or after July 1, 2025 a holdover clause that operates as a covenant not to compete risks voidness under Wyo. Stat. § 1-23-108 unless a statutory exception applies.
+Wyoming has no employee-invention-assignment statute (the only appearance of the word invention in the Wyoming Statutes sits inside the criminal-code trade-secret definition), so an assignment clause is bounded by ordinary contract law, the common-law defaults the Wyoming Supreme Court adopted in Preston v. Marathon Oil Co. (inventor owns unless hired to invent, plus an employer shop right), and restraint-of-trade limits. Continued at-will employment is sufficient consideration for an assignment agreement, and for contracts entered into on or after July 1, 2025 a holdover clause that operates as a covenant not to compete risks voidness under Wyo. Stat. § 1-23-108 unless a statutory exception applies.
 
 ## Can a Wyoming employer require assignment of every invention? {#statutory-carve-out}
 

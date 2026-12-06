@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `coyle-revocable-or-irrevocable`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6070681/state-v-coyle/#:~:text=EPTL%207%2D3.1%20(a)%20is%20applicable,Manhattan%20Bank%2C%20100%20AD2d%20544).>
+
+[Directory index](index.md)

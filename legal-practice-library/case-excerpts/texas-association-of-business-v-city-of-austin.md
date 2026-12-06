@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-tab-v-austin-holding`
 - cited_by: [School Policy Compliance in Texas: Employee Leave, Benefits and Tuition Remission](../school-policy-compliance/us/texas-employee-leave-and-benefits.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4565114/texas-association-of-business-national-federation-of-independent-business/#:~:text=We%20hold%20that%20the%20Texas,thus%20making%20the%20Ordinance%20unconstitutional.>
+
+[Directory index](index.md)

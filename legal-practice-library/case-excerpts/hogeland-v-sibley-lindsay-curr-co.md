@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hogeland-parties-allocate-risk-through-insurance`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5682525/hogeland-v-sibley/#:~:text=Rather%2C%20the%20parties%20are%20allocating,through%20the%20employment%20of%20insurance.>
+
+[Directory index](index.md)

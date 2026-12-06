@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `nye-1113-remedy-for-1109-supplements`
 - cited_by: [Employee Expense Reimbursement in Delaware](../expense-reimbursement/us/delaware.md)
 - link_to_source: <https://courts.delaware.gov/opinions/download.aspx?id=11290>
+
+[Directory index](index.md)

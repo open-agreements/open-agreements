@@ -4,7 +4,7 @@ title: Oregon Consumer Privacy Law (OCPA)
 description: >-
   The Oregon Consumer Privacy Act gives Oregon consumers rights over their
   personal data and imposes notice, contracting, and consent duties on
-  controllers above defined thresholds — it is enforced exclusively by the
+  controllers above defined thresholds. It is enforced exclusively by the
   Attorney General, carries civil penalties of up to $7,500 per violation,
   provides no private right of action, and as of January 1, 2026 no longer
   offers most businesses a mandatory right to cure.
@@ -17,7 +17,7 @@ tags:
 
 # Oregon Consumer Privacy Law (OCPA)[^about]
 
-The Oregon Consumer Privacy Act gives Oregon consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds — it is enforced exclusively by the Attorney General, carries civil penalties of up to $7,500 per violation, provides no private right of action, and as of January 1, 2026 no longer offers most businesses a mandatory right to cure.
+The Oregon Consumer Privacy Act gives Oregon consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. It is enforced exclusively by the Attorney General, carries civil penalties of up to $7,500 per violation, provides no private right of action, and as of January 1, 2026 no longer offers most businesses a mandatory right to cure.
 
 ## Does the OCPA apply to your business? {#does-ocpa-apply}
 

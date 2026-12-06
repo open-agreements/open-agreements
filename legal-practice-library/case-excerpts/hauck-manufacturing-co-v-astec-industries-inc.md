@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hauck-same-proof`
 - cited_by: [Employee Invention Assignment in Hawaii](../invention-assignment/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2513131/hauck-manufacturing-co-v-astec-industries-inc/#:~:text=Stated%20another%20way%2C%20if%20proof,were%20necessary%20to%20establish%20it.>
+
+[Directory index](index.md)

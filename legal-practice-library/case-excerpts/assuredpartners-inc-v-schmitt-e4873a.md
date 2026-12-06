@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `il-refused-rewrite`
 - cited_by: [Employee Non-Solicitation in Illinois](../non-solicitation/us/illinois.md)
 - link_to_source: <https://www.illinoiscourts.gov/Resources/58e38f8d-79bd-4238-9375-9f16aa63c2ea/1141863.pdf>
+
+[Directory index](index.md)

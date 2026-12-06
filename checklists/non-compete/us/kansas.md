@@ -1,11 +1,11 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Kansas
+title: Kansas Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Kansas employee restrictive covenant
-  agreements — confidentiality, non-solicits, non-competes, and
-  non-disparagement under the four-factor Weber v. Tillman reasonableness test
-  and the K.S.A. 50-163 non-solicitation safe harbors.
+  agreements: confidentiality, non-solicits, non-competes, and non-disparagement
+  under the four-factor Weber v. Tillman reasonableness test and the K.S.A.
+  50-163 non-solicitation safe harbors.
 resource: 'https://openagreements.org/checklists/non-compete/us/kansas'
 timestamp: '2026-11-28'
 tags:
@@ -13,9 +13,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Kansas[^about]
+# Kansas Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Kansas employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under the four-factor Weber v. Tillman reasonableness test and the K.S.A. 50-163 non-solicitation safe harbors.
+A clause-by-clause reviewer checklist for Kansas employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under the four-factor Weber v. Tillman reasonableness test and the K.S.A. 50-163 non-solicitation safe harbors.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -157,7 +157,7 @@ The five items below exist only on this Kansas page: they implement the four-fac
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Kansas (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Kansas*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/kansas.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Kansas (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Kansas Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/kansas.
 
 [^weber-ancillary-cover]: **Weber v. Tillman** — "A noncompetition covenant ancillary to an employment contract is valid and enforceable if the restraint is reasonable under the circumstances and not adverse to the public welfare." *Weber v. Tillman, 259 Kan. 457, 913 P.2d 84 (1996).* <https://www.courtlistener.com/opinion/7969238/weber-v-tillman/#:~:text=A%20noncompetition%20covenant%20ancillary%20to,adverse%20to%20the%20public%20welfare.>
 

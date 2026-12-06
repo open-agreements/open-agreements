@@ -31,3 +31,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `scott-shop-right-maine-soil`
 - cited_by: [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6757491/scott-v-madison-woolen-co/#:~:text=the%20facts%20stated%20amply%20warrant,inequitable%20to%20grant%20an%20injunction.>
+
+[Directory index](index.md)

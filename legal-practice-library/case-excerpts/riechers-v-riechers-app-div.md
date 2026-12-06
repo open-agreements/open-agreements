@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `riechers-appellate-affirms-half-value`
 - cited_by: [New York Asset Protection Trusts: The Self-Settled Trust Rule, Out-of-State Trusts and Spouses](../asset-protection-trusts/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/6177637/riechers-v-riechers/#:~:text=Moreover%2C%20the%20court%20properly%20awarded,by%20the%20sum%20of%20%24178%2C865.>
+
+[Directory index](index.md)

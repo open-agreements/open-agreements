@@ -30,3 +30,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `matthew-three-factors`
 - cited_by: [Employee Invention Assignment in the U.S. Virgin Islands](../invention-assignment/us/virgin-islands.md)
 - link_to_source: <https://www.courtlistener.com/opinion/8676310/matthew-v-herman/#:~:text=With%20that%20in%20mind%2C%20we,should%20adopt%20the%20Restatement%20approach.>
+
+[Directory index](index.md)

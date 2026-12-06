@@ -71,3 +71,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `dc-pardue-dchra-holding`, `dc-pardue-dchra-holding-conduct`, `dc-pardue-dchra-holding-preference`, `dc-pardue-dchra-holding-reproductive`
 - cited_by: [School Policy Compliance in the District of Columbia: Discrimination Law and Religious Employers](../school-policy-compliance/us/district-of-columbia-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1475296/pardue-v-center-city-consortium-schools-of-the-archdiocese-of-washington/#:~:text=Making%20explicit%20what%20is%20implicit,alleging%20discrimination%20under%20the%20DCHRA.>
+
+[Directory index](index.md)

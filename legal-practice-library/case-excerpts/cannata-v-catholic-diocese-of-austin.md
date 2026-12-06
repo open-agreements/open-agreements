@@ -59,3 +59,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-re-cannata-affirm`
 - cited_by: [School Policy Compliance in Texas: Discrimination Law and Religious Employers](../school-policy-compliance/us/texas-religious-employers.md)
 - link_to_source: <https://www.ca5.uscourts.gov/opinions/pub/11/11-51151-CV0.wpd.pdf>
+
+[Directory index](index.md)

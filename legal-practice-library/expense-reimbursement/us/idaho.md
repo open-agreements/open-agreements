@@ -139,3 +139,5 @@ Idaho has no general statute requiring private employers to reimburse business e
 [^id-er-preempt-federal-floor]: **Idaho Code § 44-1502** — "No political subdivision of this state, as defined by section 6-902, Idaho Code, shall establish by ordinance or other action minimum wages higher than the minimum wages provided in this section." *Idaho Code § 44-1502(4)* <https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH15/SECT44-1502/>
 
 [^id-er-heder-federal-floor]: **Heder v. City of Two Rivers, 295 F.3d 777 (7th Cir. 2002)** — "That means, in particular, that Heder was entitled to at least the statutory minimum wage for his final two pay periods (leaving the City to collect any residue as an ordinary creditor), see 29 U.S.C. § 206 (a)(1), and that Heder is entitled to time and a half for any overtime hours for which the flsa requires that premium." *Heder v. City of Two Rivers, 295 F.3d 777, 779 (7th Cir. 2002).* <https://www.courtlistener.com/opinion/778234/christopher-j-heder-v-city-of-two-rivers-wisconsin/#:~:text=That%20means%2C%20in%20particular%2C%20that,the%20flsa%20requires%20that%20premium.>
+
+[Directory index](index.md)

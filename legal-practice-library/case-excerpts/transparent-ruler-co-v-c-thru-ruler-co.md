@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `transparent-ruler-contract-required`, `transparent-ruler-default-ownership`, `transparent-ruler-notice`
 - cited_by: [Employee Invention Assignment in Connecticut](../invention-assignment/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3327523/transparent-ruler-co-v-c-thru-ruler-co/#:~:text=The%20rule%20seems%20to%20be,and%20confidence%20to%20the%20employer.>
+
+[Directory index](index.md)

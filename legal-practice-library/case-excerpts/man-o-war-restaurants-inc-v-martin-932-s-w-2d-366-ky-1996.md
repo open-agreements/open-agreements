@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ky-sop-man-o-war-excessive-enf`, `ky-sop-man-o-war-excessive-safe`
 - cited_by: [Stay-or-Pay and Employee Repayment in Kentucky](../stay-or-pay/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2385341/man-o-war-restaurants-inc-v-martin/#:~:text=Terms%20of%20the%20Agreement%20which,of%20unreasonably%20excessive%20liquidated%20damages.>
+
+[Directory index](index.md)

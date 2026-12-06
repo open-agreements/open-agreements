@@ -48,7 +48,7 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `protectable-interests`
 - source_cards: `ingersoll-protectable-interests`, `nj-ingersoll-interests`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — New Jersey](../checklists/non-compete/us/new-jersey.md), [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
+- cited_by: [New Jersey Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-jersey.md), [Non-Competes in New Jersey](../non-compete/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1916343/ingersoll-rand-co-v-ciavatta/#:~:text=Employers%2C%20therefore%2C%20have%20the%20right,confidential%20information%2C%20and%20customer%20relations.>
 
 ### ingersoll-rand-co-v-ciavatta-in-sum-we-conclude-that-holdover-89e824c6 {#ingersoll-rand-co-v-ciavatta-in-sum-we-conclude-that-holdover-89e824c6}
@@ -68,3 +68,5 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 - source_cards: `ciavatta-strict`
 - cited_by: [Employee Invention Assignment in New Jersey](../invention-assignment/us/new-jersey.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1916343/ingersoll-rand-co-v-ciavatta/#:~:text=Moreover%2C%20courts%20strictly%20construe%20contractual,be%20fair%2C%20reasonable%2C%20and%20just.>
+
+[Directory index](index.md)

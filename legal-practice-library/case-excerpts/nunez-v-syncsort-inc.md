@@ -39,3 +39,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ma-nunez-retention-not-wages`
 - cited_by: [Stay-or-Pay and Employee Repayment in Massachusetts](../stay-or-pay/us/massachusetts.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10708784/carlos-nunez-v-syncsort-incorporated-another/#:~:text=The%20plaintiff%20entered%20into%20an,ambit%20of%20the%20Wage%20Act.>
+
+[Directory index](index.md)

@@ -49,3 +49,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ky-sop-hunt-no-contract-final`, `ky-sop-hunt-no-contract-train`
 - cited_by: [Stay-or-Pay and Employee Repayment in Kentucky](../stay-or-pay/us/kentucky.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5446404/hunt-v-stainless/#:~:text=On%20NAS%E2%80%99s%20claim%2C%20the%20jury,to%20repay%20the%20educational%20expenses.>
+
+[Directory index](index.md)

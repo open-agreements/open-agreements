@@ -44,7 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `alternatives`, `definitions`, `employee-non-compete-enforceability`, `health-care-providers`, `mid-employment-consideration`, `pending-legislation`, `physician-specific-notices-and-carve-outs`, `vermont-statutory-gates`
 - source_cards: `alternatives-andrus-reasonableness-test`, `andrus-health-framework`, `andrus-nda-scrutiny`, `andrus-reasonableness-test`, `andrus-reasonableness-test-drafting`, `andrus-reasonableness-test-pending`, `andrus-reasonableness-test-physician`, `andrus-test-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1972913/vermont-electric-supply-company-inc-v-andrus/#:~:text=enforcement%20will%20be%20ordered%20unless,it%20is%20to%20be%20performed.>
 
 ### vermont-electric-supply-co-v-andrus-enforcement-will-be-ordered-unless-the-ef7ef1bf {#vermont-electric-supply-co-v-andrus-enforcement-will-be-ordered-unless-the-ef7ef1bf}
@@ -62,7 +62,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `reasonableness-test`, `survival`
 - source_cards: `andrus-expiry-survival`, `andrus-five-year-county`, `andrus-five-year-defs`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Vermont](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
+- cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1972913/vermont-electric-supply-company-inc-v-andrus/#:~:text=The%20area%20involved%20was%20Rutland,restrictions%20were%20at%20an%20end.>
 
 ### vermont-electric-supply-co-v-andrus-the-judgment-awarding-injunctive-relief-c13f6973 {#vermont-electric-supply-co-v-andrus-the-judgment-awarding-injunctive-relief-c13f6973}
@@ -73,3 +73,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `andrus-injunction-affirmed`
 - cited_by: [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1972913/vermont-electric-supply-company-inc-v-andrus/#:~:text=The%20judgment%20awarding%20injunctive%20relief,for%20the%20computation%20of%20damages.>
+
+[Directory index](index.md)

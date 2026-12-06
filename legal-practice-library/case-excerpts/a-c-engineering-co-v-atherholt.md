@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ac-engineering-shop-right`
 - cited_by: [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1241036/a-c-engineering-co-v-atherholt/#:~:text=There%20is%20authority%20in%20Michigan,time%20and%20at%20its%20expense.>
+
+[Directory index](index.md)

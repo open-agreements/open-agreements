@@ -2,8 +2,8 @@
 type: State Law Practice Guide
 title: Employee Invention Assignment in Florida
 description: >-
-  Florida has no employee-invention-assignment statute — no California-style
-  own-time carve-out and no notice requirement — so an assignment clause is
+  Florida has no employee-invention-assignment statute (no California-style
+  own-time carve-out and no notice requirement), so an assignment clause is
   bounded by ordinary contract law, the common-law inventor-owns default, and
   the federal patent overlay. Absent a written assignment the inventor owns
   unless hired to invent, and a post-employment holdover clause would most
@@ -19,7 +19,7 @@ tags:
 
 # Employee Invention Assignment in Florida[^about]
 
-Florida has no employee-invention-assignment statute — no California-style own-time carve-out and no notice requirement — so an assignment clause is bounded by ordinary contract law, the common-law inventor-owns default, and the federal patent overlay. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause would most likely be tested under Fla. Stat. § 542.335's statutory reasonableness framework for restrictive covenants, though no Florida decision found in our review has applied it to a holdover invention assignment.
+Florida has no employee-invention-assignment statute (no California-style own-time carve-out and no notice requirement), so an assignment clause is bounded by ordinary contract law, the common-law inventor-owns default, and the federal patent overlay. Absent a written assignment the inventor owns unless hired to invent, and a post-employment holdover clause would most likely be tested under Fla. Stat. § 542.335's statutory reasonableness framework for restrictive covenants, though no Florida decision found in our review has applied it to a holdover invention assignment.
 
 ## Can a Florida employer require assignment of every invention? {#statutory-carve-out}
 

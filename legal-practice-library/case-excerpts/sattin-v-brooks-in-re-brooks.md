@@ -93,3 +93,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `brooks-discretionary-principal-rule-land`, `brooks-discretionary-principal-rule-nonqualifying`
 - cited_by: [Connecticut Asset Protection Trusts: Qualified Dispositions, Creditors, Divorce and Land](../asset-protection-trusts/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1884924/sattin-v-brooks-in-re-brooks/#:~:text=Where%20by%20the%20terms%20of,or%20apply%20for%20his%20benefit.>
+
+[Directory index](index.md)

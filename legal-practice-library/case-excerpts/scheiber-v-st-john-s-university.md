@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `scheiber-296-11-narrow`
 - cited_by: [School Policy Compliance in New York: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-york-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2123757/scheiber-v-st-johns-university/#:~:text=Discrimination%20is%20unlawful%2C%20whether%20committed,to%20effectuate%20its%20religious%20mission.>
+
+[Directory index](index.md)

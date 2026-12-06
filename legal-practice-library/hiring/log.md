@@ -1,5 +1,8 @@
 # Hiring Update Log
 
+## 2026-12-05
+* **Update**: Remove em dashes from titles, SEO titles and code-owned titles; add check:title-dashes (a34b7d7)
+
 ## 2026-10-14
 * **Update**: State public-works hours as general limits with the task-rated exception in South Africa guide (0b089f7)
 * **Update**: End South Africa skills-levy leviable-amount quote at section 3(4) (451a2a9)

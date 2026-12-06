@@ -40,7 +40,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `nc-beverage-contract`, `q5-beverage-contract`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=However%2C%20parties%20cannot%20contract%20to,that%20it%20does%20not%20have.>
 
 ### beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-north-carolina-has-adopted-the-strict-2b9f9233 {#beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-north-carolina-has-adopted-the-strict-2b9f9233}
@@ -49,7 +49,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `court-narrowing`, `severability-and-reformation`
 - source_cards: `nc-beverage-strict`, `q5-beverage-strict`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — North Carolina](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=North%20Carolina%20has%20adopted%20the,while%20striking%20the%20unenforceable%20portions.>
 
 ### beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-the-courts-will-not-rewrite-a-9c8344c0 {#beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-the-courts-will-not-rewrite-a-9c8344c0}
@@ -60,3 +60,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `nc-no-reformation`
 - cited_by: [Employee Invention Assignment in North Carolina](../invention-assignment/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=The%20courts%20will%20not%20rewrite,will%20simply%20not%20enforce%20it.>
+
+[Directory index](index.md)

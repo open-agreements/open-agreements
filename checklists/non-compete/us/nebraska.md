@@ -1,9 +1,9 @@
 ---
 type: Reviewer Checklist
-title: Non-Compete Agreement Reviewer Checklist — Nebraska
+title: Nebraska Non-Compete Agreement Reviewer Checklist
 description: >-
   A clause-by-clause reviewer checklist for Nebraska employee restrictive
-  covenant agreements — confidentiality, non-solicits, non-competes, and
+  covenant agreements: confidentiality, non-solicits, non-competes, and
   non-disparagement under Nebraska's three-part reasonableness test, where a
   customer covenant survives only when limited to customers the employee
   personally served and no court will rewrite an overbroad restraint.
@@ -14,9 +14,9 @@ tags:
   - checklist
 ---
 
-# Non-Compete Agreement Reviewer Checklist — Nebraska[^about]
+# Nebraska Non-Compete Agreement Reviewer Checklist[^about]
 
-A clause-by-clause reviewer checklist for Nebraska employee restrictive covenant agreements — confidentiality, non-solicits, non-competes, and non-disparagement under Nebraska's three-part reasonableness test, where a customer covenant survives only when limited to customers the employee personally served and no court will rewrite an overbroad restraint.
+A clause-by-clause reviewer checklist for Nebraska employee restrictive covenant agreements: confidentiality, non-solicits, non-competes, and non-disparagement under Nebraska's three-part reasonableness test, where a customer covenant survives only when limited to customers the employee personally served and no court will rewrite an overbroad restraint.
 
 ## Parties and cover-term identification {#parties-and-cover-term-identification}
 
@@ -158,7 +158,7 @@ The five items below exist only on this Nebraska page: they implement the three-
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Nebraska (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Compete Agreement Reviewer Checklist — Nebraska*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/nebraska.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Nebraska (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Nebraska Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/checklists/non-compete/us/nebraska.
 
 [^ne-polly-personal-cover]: **Polly v. Ray D. Hilderman & Co.** — "Such a covenant may be valid only if it restricts the former employee from working for or soliciting the former employer’s clients or accounts with whom the former employee actually did business and has personal contact." *Polly v. Ray D. Hilderman & Co., 225 Neb. 662, 668, 407 N.W.2d 751 (1987).* <https://www.courtlistener.com/opinion/1235956/polly-v-ray-d-hilderman-co/#:~:text=Such%20a%20covenant%20may%20be,business%20and%20has%20personal%20contact.>
 

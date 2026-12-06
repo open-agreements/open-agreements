@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `slattery-203-e-expressive-association`
 - cited_by: [School Policy Compliance in New York: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-york-religious-employers.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USCOURTS-ca2-21-00911/pdf/USCOURTS-ca2-21-00911-0.pdf>
+
+[Directory index](index.md)

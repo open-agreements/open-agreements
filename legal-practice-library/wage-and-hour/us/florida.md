@@ -172,3 +172,5 @@ Florida employees also retain the full federal remedy: a private FLSA action for
 [^fl-stat-448-110-remedy]: **Fla. Stat. § 448.110** — "Upon prevailing in an action brought pursuant to this section, aggrieved persons shall recover the full amount of any unpaid back wages unlawfully withheld plus the same amount as liquidated damages and shall be awarded reasonable attorney’s fees and costs." *Fla. Stat. § 448.110(6)(c)1.* <https://www.flsenate.gov/Laws/Statutes/2025/448.110>
 
 [^fl-stat-448-08-enforcement]: **Fla. Stat. § 448.08** — "The court may award to the prevailing party in an action for unpaid wages costs of the action and a reasonable attorney’s fee." *Fla. Stat. § 448.08.* <https://www.flsenate.gov/Laws/Statutes/2025/448.08>
+
+[Directory index](index.md)

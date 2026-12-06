@@ -59,3 +59,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `wv-er-jtravel-waiver`
 - cited_by: [Employee Expense Reimbursement in West Virginia](../expense-reimbursement/us/west-virginia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1272027/jones-v-tri-county-growers-inc/#:~:text=In%20addition%2C%20five%20dollars%20per,Virginia%2C%20pursuant%20to%20Clause%206(b).>
+
+[Directory index](index.md)

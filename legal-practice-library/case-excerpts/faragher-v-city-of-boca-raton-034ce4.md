@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `faragher-policy-first-element-txh`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/118245/faragher-v-city-of-boca-raton/#:~:text=While%20proof%20that%20an%20employer,first%20element%20of%20the%20defense.>
+
+[Directory index](index.md)

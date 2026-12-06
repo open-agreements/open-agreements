@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hyman-appdiv-conceded-minister`
 - cited_by: [School Policy Compliance in New Jersey: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-jersey-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/11038419/shlomo-hyman-v-rosenbaum-yeshiva/#:~:text=In%20this%20case%2C%20there%20is,RYNJ's%20decision%20to%20terminate%20him.>
+
+[Directory index](index.md)

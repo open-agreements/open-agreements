@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `hyman-nj-mckelvey-readopted`
 - cited_by: [School Policy Compliance in New Jersey: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-jersey-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10012922/shlomo-hyman-v-rosenbaum-yeshiva-of-north-jersey/#:~:text=The%20six%20members%20of%20the%20Court%20who%20participated%20in%20this%20appeal%20unanimously%20agree%20that%20the%20standard%20set%20forth%20in%20in%20McKelvey%20v.,judgment%20without%20discovery%2C%20is%20affirmed.>
+
+[Directory index](index.md)

@@ -5,9 +5,9 @@ description: >-
   Idaho has no comprehensive consumer-privacy statute. The operative state
   framework is the data-breach notification provisions of Idaho Code §§
   28-51-104 to 28-51-107 plus the Idaho Consumer Protection Act as the deception
-  hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA) —
-  with two narrow new laws, a social-media minors act in force since July 1,
-  2026 and a conversational-AI act taking effect July 1, 2027.
+  hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA). Two
+  narrow new laws sit alongside it: a social-media minors act in force since
+  July 1, 2026 and a conversational-AI act taking effect July 1, 2027.
 resource: 'https://openagreements.org/practice-guides/privacy/us/idaho'
 timestamp: '2026-11-28'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Idaho Consumer Privacy Law[^about]
 
-Idaho has no comprehensive consumer-privacy statute. The operative state framework is the data-breach notification provisions of Idaho Code §§ 28-51-104 to 28-51-107 plus the Idaho Consumer Protection Act as the deception hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA) — with two narrow new laws, a social-media minors act in force since July 1, 2026 and a conversational-AI act taking effect July 1, 2027.
+Idaho has no comprehensive consumer-privacy statute. The operative state framework is the data-breach notification provisions of Idaho Code §§ 28-51-104 to 28-51-107 plus the Idaho Consumer Protection Act as the deception hook, layered under the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA). Two narrow new laws sit alongside it: a social-media minors act in force since July 1, 2026 and a conversational-AI act taking effect July 1, 2027.
 
 ## Which privacy laws apply to your business in Idaho? {#which-privacy-laws-apply}
 

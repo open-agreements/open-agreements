@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mata-v-avianca-inc-678-f-supp-3d-443-s-d-n-y-202`, `mata-v-avianca-inc-678-f-supp-3d-443-s-d-n-y-202-2`
 - cited_by: [Hallucination indemnification in AI vendor contracts](../ai-vendors/hallucination-indemnification.md)
 - link_to_source: <https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2022cv01461/575368/54/#:~:text=existing%20rules%20impose%20a%20gatekeeping%20role%20on%20attorneys>
+
+[Directory index](index.md)

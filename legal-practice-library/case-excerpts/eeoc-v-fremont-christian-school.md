@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-fremont-facts`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/463541/equal-employment-opportunity-commission-v-fremont-christian-school/#:~:text=Fremont%20Christian%20School%20is%20a,Church%2C%20located%20in%20Fremont%2C%20California.>
+
+[Directory index](index.md)

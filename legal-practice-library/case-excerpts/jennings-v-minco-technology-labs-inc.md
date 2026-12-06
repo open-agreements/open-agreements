@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-jennings-consent`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1779048/jennings-v-minco-technology-labs-inc/#:~:text=Jennings%20may%20consent%20or%20not,that%20basis%20against%20its%20will.>
+
+[Directory index](index.md)

@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `murray-two-year-upheld`
 - cited_by: [Employee Invention Assignment in Connecticut](../invention-assignment/us/connecticut.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3369374/murray-v-a-f-holden-co/#:~:text=The%20enforcement%20of%20a%20restrictive,processes%20used%20by%20the%20employer.>
+
+[Directory index](index.md)

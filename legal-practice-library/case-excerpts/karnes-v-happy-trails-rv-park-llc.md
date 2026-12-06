@@ -50,3 +50,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `mo-karnes-six-economic-factors`
 - cited_by: [Wage and Hour Law in Missouri](../wage-and-hour/us/missouri.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7334365/karnes-v-happy-trails-rv-park-llc/#:~:text=They%20are%3A%20(1)%20the%20degree,integral%20to%20the%20employer's%20business.>
+
+[Directory index](index.md)

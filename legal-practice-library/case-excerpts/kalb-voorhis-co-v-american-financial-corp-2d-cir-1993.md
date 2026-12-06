@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `kalb-voorhis-state-of-incorporation`
 - cited_by: [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under Delaware Law](../nonprofit-for-profit-subsidiaries/us/delaware.md), [For-Profit Subsidiaries of 501(c)(3) Nonprofits Under New York Law](../nonprofit-for-profit-subsidiaries/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/656109/bankr-l-rep-p-75517-kalb-voorhis-co-v-american-financial/#:~:text=The%20law%20of%20the%20state,is%20to%20be%20stripped%20away.%E2%80%9D>
+
+[Directory index](index.md)

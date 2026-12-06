@@ -32,3 +32,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ia-van-hosen-forfeiture`
 - cited_by: [Stay-or-Pay and Employee Repayment in Iowa](../stay-or-pay/us/iowa.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1618417/van-hosen-v-bankers-trust-company/#:~:text=It%20therefore%20follows%2C%20the%20infinite,public%20policy%2C%20is%20accordingly%20unenforceable.>
+
+[Directory index](index.md)

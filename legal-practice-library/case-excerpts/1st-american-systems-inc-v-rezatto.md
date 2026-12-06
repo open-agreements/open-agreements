@@ -48,7 +48,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `confidentiality-and-trade-secret-treatment`, `definitions`, `trade-secrets-ndas`
 - source_cards: `rezatto-confidentiality-public-policy`, `sd-rezatto-conf`, `sd-rezatto-defs`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Dakota](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
+- cited_by: [South Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2193337/1st-american-systems-inc-v-rezatto/#:~:text=Because%20this%20dialectic%20exists%2C%20covenants%2C,employer%E2%80%99s%20interest%20in%20confidential%20information.>
 
 ### 1st-american-systems-inc-v-rezatto-finally-sdcl-53-9-8-provides-that-the-bb06576a {#1st-american-systems-inc-v-rezatto-finally-sdcl-53-9-8-provides-that-the-bb06576a}
@@ -66,5 +66,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `overbroad-covenants`, `severability-and-reformation`
 - source_cards: `rezatto-divisible-nda`, `sd-rezatto-div-sev`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — South Dakota](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
+- cited_by: [South Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/south-dakota.md), [Non-Competes in South Dakota](../non-compete/us/south-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2193337/1st-american-systems-inc-v-rezatto/#:~:text=The%20trial%20court%20erred%20in,a%20general%20restraint%20on%20trade.>
+
+[Directory index](index.md)

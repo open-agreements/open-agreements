@@ -6,7 +6,7 @@ description: >-
   state laws are the breach-notification act (SDCL §§ 22-40-19 to 22-40-26), a
   knowledge-gated deceptive-practices chapter, the new Genetic Data Privacy Act
   effective July 1, 2026, and a social-media data-portability law arriving July
-  1, 2027 — with the federal overlay carrying the rest.
+  1, 2027. The federal overlay carries the rest.
 resource: 'https://openagreements.org/practice-guides/privacy/us/south-dakota'
 timestamp: '2026-06-11'
 tags:
@@ -16,7 +16,7 @@ tags:
 
 # South Dakota Consumer Privacy Law[^about]
 
-South Dakota has no comprehensive consumer-privacy statute. The operative state laws are the breach-notification act (SDCL §§ 22-40-19 to 22-40-26), a knowledge-gated deceptive-practices chapter, the new Genetic Data Privacy Act effective July 1, 2026, and a social-media data-portability law arriving July 1, 2027 — with the federal overlay carrying the rest.
+South Dakota has no comprehensive consumer-privacy statute. The operative state laws are the breach-notification act (SDCL §§ 22-40-19 to 22-40-26), a knowledge-gated deceptive-practices chapter, the new Genetic Data Privacy Act effective July 1, 2026, and a social-media data-portability law arriving July 1, 2027. The federal overlay carries the rest.
 
 ## Which privacy laws apply to your business in South Dakota? {#which-privacy-laws-apply}
 
@@ -156,3 +156,5 @@ The law, codified at S.D. Codified Laws §§ 53-12-51 to 53-12-55, goes beyond a
 [^q7-graph-export]: **S.D. Codified Laws § 53-12-53** — "(2) A social media service shall make the export available in a machine readable format; (3) A social media service shall make the export using a publicly available technical standard that is free from: (a) Licensing fees; and (b) Patent restrictions that any social media service can freely use; (4) The social media service shall allow a user to choose between a single export or continuous, ongoing exports, which must occur at least every twenty-four hours;" *S.D. Codified Laws § 53-12-53(4) (effective July 1, 2027).* <https://sdlegislature.gov/Statutes/53-12-53>
 
 [^q7-security]: **S.D. Codified Laws § 53-12-54** — "A social media company operating a social media service with more than one hundred million active monthly users and whose primary focus is not charity or religion shall secure all personal data obtained through an interoperability interface and safeguard the privacy and security of a user's personal data obtained from other social media services through the interoperability interface, in accordance with the social media company's privacy notice and administrative, technical, and physical data security practices." *S.D. Codified Laws § 53-12-54 (effective July 1, 2027).* <https://sdlegislature.gov/Statutes/53-12-54>
+
+[Directory index](index.md)

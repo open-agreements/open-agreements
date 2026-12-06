@@ -48,7 +48,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `alaska-statutory-gates`, `sale-healthcare-covenants`
 - source_cards: `ak-wenzell-proof-gate`, `wenzell-low-cost-competition-proof`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
+- cited_by: [Alaska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=In%20such%20a%20case%2C%20competition,presumed%20and%20must%20be%20proven.>
 
 ### dominic-wenzell-dmd-pc-v-ingrim-indeed-wenzell-stated-that-the-250-000-305ded78 {#dominic-wenzell-dmd-pc-v-ingrim-indeed-wenzell-stated-that-the-250-000-305ded78}
@@ -66,7 +66,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `alaska-statutory-gates`, `physician-specific-notices-and-carve-outs`, `sale-healthcare-covenants`
 - source_cards: `ak-wenzell-lowcost-gate`, `ak-wenzell-public-interest-phys`, `wenzell-public-interest-low-cost`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
+- cited_by: [Alaska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=It%20appears%20from%20the%20record,in%20need%20of%20such%20care.>
 
 ### dominic-wenzell-dmd-pc-v-ingrim-section-18-also-includes-the-following-478b839e {#dominic-wenzell-dmd-pc-v-ingrim-section-18-also-includes-the-following-478b839e}
@@ -93,7 +93,7 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 - supports: `alaska-statutory-gates`, `sale-healthcare-covenants`
 - source_cards: `ak-wenzell-balance-gate`, `wenzell-sale-business-test`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Alaska](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
+- cited_by: [Alaska Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/alaska.md), [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=Under%20the%20second%20prong%2C%20the,likely%20injury%20to%20the%20public.>
 
 ### dominic-wenzell-dmd-pc-v-ingrim-unlike-covenants-not-to-compete-6407d797 {#dominic-wenzell-dmd-pc-v-ingrim-unlike-covenants-not-to-compete-6407d797}
@@ -104,3 +104,5 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `wenzell-sale-less-scrutiny`
 - cited_by: [Non-Competes in Alaska](../non-compete/us/alaska.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=Unlike%20covenants%20not%20to%20compete,be%20of%20equal%20bargaining%20power.>
+
+[Directory index](index.md)

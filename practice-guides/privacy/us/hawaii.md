@@ -2,11 +2,11 @@
 type: State Law Practice Guide
 title: Hawaii Consumer Privacy Law
 description: >-
-  Hawaii has no comprehensive consumer-privacy statute; the operative state
-  framework is sectoral — breach notification under HRS chapter 487N (which
+  Hawaii has no comprehensive consumer-privacy statute. The operative state
+  framework is sectoral: breach notification under HRS chapter 487N (which
   carries a private right of action), social security number protection under
   chapter 487J, records-destruction duties under chapter 487R, and the chapter
-  480 unfair-or-deceptive-practices law — plus the federal overlay (FTC Act § 5,
+  480 unfair-or-deceptive-practices law, plus the federal overlay (FTC Act § 5,
   GLBA, HIPAA, COPPA).
 resource: 'https://openagreements.org/practice-guides/privacy/us/hawaii'
 timestamp: '2026-11-28'
@@ -17,7 +17,7 @@ tags:
 
 # Hawaii Consumer Privacy Law[^about]
 
-Hawaii has no comprehensive consumer-privacy statute; the operative state framework is sectoral — breach notification under HRS chapter 487N (which carries a private right of action), social security number protection under chapter 487J, records-destruction duties under chapter 487R, and the chapter 480 unfair-or-deceptive-practices law — plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
+Hawaii has no comprehensive consumer-privacy statute. The operative state framework is sectoral: breach notification under HRS chapter 487N (which carries a private right of action), social security number protection under chapter 487J, records-destruction duties under chapter 487R, and the chapter 480 unfair-or-deceptive-practices law, plus the federal overlay (FTC Act § 5, GLBA, HIPAA, COPPA).
 
 ## Which privacy laws apply to your business in Hawaii? {#which-privacy-laws-apply}
 

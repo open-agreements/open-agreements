@@ -36,3 +36,5 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `cavallaro-v-united-states-284-f-3d-236-1st-cir-2`
 - cited_by: [Privilege risk when legal teams use external AI vendors](../ai-vendors/external-ai-vendor-privilege-risk.md), [Privilege across a counsel transition](../outside-counsel/privilege-across-counsel-transition.md)
 - link_to_source: <https://www.courtlistener.com/opinion/199903/carvallaro-v-united-states#:~:text=Kovel%20requires%20that%20to%20sustain,privilege%20is%20designed%20to%20permit.%22>
+
+[Directory index](index.md)

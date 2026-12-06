@@ -51,3 +51,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca-re-doe-clhs-holding`
 - cited_by: [School Policy Compliance in California: Discrimination Law and Religious Employers](../school-policy-compliance/us/california-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2305203/doe-v-california-lutheran-high-school-assn/#:~:text=The%20trial%20court%20entered%20summary,we%20will%20affirm%20this%20ruling.>
+
+[Directory index](index.md)

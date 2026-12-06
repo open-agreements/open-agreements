@@ -35,7 +35,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `holdover-clause-limit`, `reasonableness-test`
 - source_cards: `hasty-no-ordinary-competition`, `hasty-ordinary-competition`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Tennessee](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=An%20employer%2C%20however%2C%20cannot%20by%20contract%20restrain%20ordinary%20competition.>
 
 ### hasty-v-rent-a-driver-inc-in-order-for-an-employer-to-17b29ca2 {#hasty-v-rent-a-driver-inc-in-order-for-an-employer-to-17b29ca2}
@@ -44,7 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `employee-non-compete-enforceability`, `holdover-clause-limit`, `parties-and-cover-term-identification`, `reasonableness-test`, `tennessee-statutory-gates`
 - source_cards: `hasty-protectable-facts`, `hasty-special-facts`, `hasty-special-facts-overview`, `tn-gate-special-facts`, `tn-hasty-special-facts-overview`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Tennessee](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Employee Invention Assignment in Tennessee](../invention-assignment/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=In%20order%20for%20an%20employer,over%20and%20above%20ordinary%20competition.>
 
 ### hasty-v-rent-a-driver-inc-such-covenants-are-not-favored-in-020eaee7 {#hasty-v-rent-a-driver-inc-such-covenants-are-not-favored-in-020eaee7}
@@ -53,7 +53,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `parties-and-cover-term-identification`
 - source_cards: `hasty-not-favored-overview`, `tn-hasty-not-favored-overview`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Tennessee](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=Such%20covenants%20are%20not%20favored,covenants%20favorably%20to%20the%20employee.>
 
 ### hasty-v-rent-a-driver-inc-they-are-not-however-invalid-per-7764029f {#hasty-v-rent-a-driver-inc-they-are-not-however-invalid-per-7764029f}
@@ -62,5 +62,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `parties-and-cover-term-identification`, `restrictive-covenants-each-independently-includable`
 - source_cards: `hasty-disfavored`, `hasty-disfavored-enforceable`, `tn-hasty-reasonable-overview`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Tennessee](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
+- cited_by: [Tennessee Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/tennessee.md), [Non-Competes in Tennessee](../non-compete/us/tennessee.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=They%20are%20not%2C%20however%2C%20invalid,reasonable%20under%20the%20particular%20circumstances.>
+
+[Directory index](index.md)

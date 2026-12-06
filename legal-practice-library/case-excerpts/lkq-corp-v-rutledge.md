@@ -44,7 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `delaware-statutory-gates`, `forfeiture-for-competition`, `recent-developments`
 - source_cards: `de-lkq-gate`, `lkq-not-limited-to-lp`, `lkq-recent-track`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Delaware](../checklists/non-compete/us/delaware.md), [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- cited_by: [Delaware Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/delaware.md), [Non-Competes in Delaware](../non-compete/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=Cantor%20Fitzgerald%20is%20not%20restricted,to%20the%20limited%20partnership%20context.>
 
 ### lkq-corp-v-rutledge-instead-we-endorsed-the-employee-choice-d25ae227 {#lkq-corp-v-rutledge-instead-we-endorsed-the-employee-choice-d25ae227}
@@ -91,3 +91,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `de-lkq-not-limited-partnership`
 - cited_by: [Stay-or-Pay and Employee Repayment in Delaware](../stay-or-pay/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=We%20answer%20the%20first%20certified,to%20the%20limited%20partnership%20context.>
+
+[Directory index](index.md)

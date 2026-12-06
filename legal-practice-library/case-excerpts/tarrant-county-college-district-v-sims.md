@@ -35,3 +35,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `tx-re-sims-follow-bostock`
 - cited_by: [School Policy Compliance in Texas: Discrimination Law and Religious Employers](../school-policy-compliance/us/texas-religious-employers.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4864775/tarrant-county-college-district-v-amanda-sims/#:~:text=In%20order%20to%20reconcile%20and,a%20homosexual%20or%20transgender%20person.>
+
+[Directory index](index.md)

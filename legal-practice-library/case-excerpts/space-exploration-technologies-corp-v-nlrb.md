@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `spacex-removal-likely-success`
 - cited_by: [School Policy Compliance in Texas: Employee Handbook Notices and Workplace Rules](../school-policy-compliance/us/texas-employee-handbooks.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10656726/space-exploration-v-nlrb/#:~:text=We%20therefore%20conclude%20that%20the,the%20Board%20Members%E2%80%99%20removal%20protections.>
+
+[Directory index](index.md)

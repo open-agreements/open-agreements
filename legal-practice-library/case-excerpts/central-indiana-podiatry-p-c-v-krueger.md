@@ -44,7 +44,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `indiana-statutory-gates`, `non-solicitation`, `protectable-interests`, `restrictive-covenants-each-independently-includable`
 - source_cards: `krueger-interest-covenants`, `krueger-interest-defs`, `krueger-interest-gate`, `krueger-legitimate-interest`, `q6-krueger-interest`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Indiana](../checklists/non-compete/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
+- cited_by: [Indiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/852486/central-indiana-podiatry-pc-v-krueger/#:~:text=In%20arguing%20the%20reasonableness%20of,be%20protected%20by%20the%20agreement.>
 
 ### central-indiana-podiatry-p-c-v-krueger-the-employer-also-bears-the-burden-591f8156 {#central-indiana-podiatry-p-c-v-krueger-the-employer-also-bears-the-burden-591f8156}
@@ -53,7 +53,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `definitions`, `duration-limits`, `extended-for-breach`, `indiana-statutory-gates`, `restrictive-covenants-each-independently-includable`, `tolling-during-breach`
 - source_cards: `krueger-scope-burden`, `krueger-scope-covenants`, `krueger-scope-defs`, `krueger-scope-gate`, `krueger-scope-tolling`, `q8-krueger-reasonableness`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Indiana](../checklists/non-compete/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
+- cited_by: [Indiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/852486/central-indiana-podiatry-pc-v-krueger/#:~:text=The%20employer%20also%20bears%20the,activity%2C%20and%20geographic%20area%20restricted.>
 
 ### central-indiana-podiatry-p-c-v-krueger-we-construe-these-covenants-strictly-d0d5d361 {#central-indiana-podiatry-p-c-v-krueger-we-construe-these-covenants-strictly-d0d5d361}
@@ -62,5 +62,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `employee-non-compete-enforceability`, `holdover-clause-limit`, `remedies`, `restrictive-covenants-each-independently-includable`
 - source_cards: `krueger-strict`, `krueger-strict-construction`, `krueger-strict-covenants`, `krueger-unreasonable-remedies`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Indiana](../checklists/non-compete/us/indiana.md), [Employee Invention Assignment in Indiana](../invention-assignment/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
+- cited_by: [Indiana Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/indiana.md), [Employee Invention Assignment in Indiana](../invention-assignment/us/indiana.md), [Non-Competes in Indiana](../non-compete/us/indiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/852486/central-indiana-podiatry-pc-v-krueger/#:~:text=We%20construe%20these%20covenants%20strictly,not%20enforce%20an%20unreasonable%20restriction.>
+
+[Directory index](index.md)

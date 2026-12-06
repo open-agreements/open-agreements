@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `al-sop-courington-not-proscribed`
 - cited_by: [Stay-or-Pay and Employee Repayment in Alabama](../stay-or-pay/us/alabama.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1703382/courington-v-birmingham-tr-nat-bank/#:~:text=Thus%2C%20we%20find%20that%20the,provisions%20of%20our%20Title%209.>
+
+[Directory index](index.md)

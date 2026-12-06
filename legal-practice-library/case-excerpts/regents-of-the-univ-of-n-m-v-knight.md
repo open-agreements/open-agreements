@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `regents-governs`, `regents-governs-practice`, `regents-obligation`
 - cited_by: [Employee Invention Assignment in New Mexico](../invention-assignment/us/new-mexico.md)
 - link_to_source: <https://www.courtlistener.com/opinion/781129/the-regents-of-the-university-of-new-mexico-v-galen-d-knight-and-pg/#:~:text=State%20law%20governs%20contractual%20obligations,including%20those%20relating%20to%20patents.>
+
+[Directory index](index.md)

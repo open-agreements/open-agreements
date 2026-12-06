@@ -37,3 +37,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `gilbane-additional-insured-contract-privity`, `gilbane-additional-insured-contract-privity-venue-proof`, `gilbane-written-contract-with-additional-insured`
 - cited_by: [Event Liability Insurance and Certificates of Insurance in New York](../event-liability-insurance/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/7173252/gilbane-bldg-co-v-st-paul-fire-marine-ins-co/#:~:text=We%20now%20affirm%2C%20because%20the,extended%20to%20an%20additional%20insured.>
+
+[Directory index](index.md)

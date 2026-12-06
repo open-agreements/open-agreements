@@ -33,3 +33,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `la-sop-scully-unreasonable`
 - cited_by: [Stay-or-Pay and Employee Repayment in Louisiana](../stay-or-pay/us/louisiana.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1647867/service-investors-ltd-v-scully/#:~:text=We%20find%20it%20evident%20that,five%2Dyear%20contract%20is%20unequivocally%20unreasonable.>
+
+[Directory index](index.md)

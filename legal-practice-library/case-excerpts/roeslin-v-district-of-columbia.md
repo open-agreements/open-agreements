@@ -41,3 +41,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `roeslin-scope-of-employment`
 - cited_by: [Employee Invention Assignment in the District of Columbia](../invention-assignment/us/district-of-columbia.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1987917/roeslin-v-district-of-columbia/#:~:text=The%20program%20was%20not%20the,incidental%20to%20his%20job%20duties.>
+
+[Directory index](index.md)

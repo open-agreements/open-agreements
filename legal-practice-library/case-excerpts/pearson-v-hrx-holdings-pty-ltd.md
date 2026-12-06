@@ -48,3 +48,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `pearson-hrx-salary-during-restraint`
 - cited_by: [Non-Compete Enforceability in New South Wales](../non-compete/au/new-south-wales.md)
 - link_to_source: <https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2012/2012fcafc0111>
+
+[Directory index](index.md)

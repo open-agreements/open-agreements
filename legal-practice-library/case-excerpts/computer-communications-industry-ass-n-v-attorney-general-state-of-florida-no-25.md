@@ -44,3 +44,5 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - source_cards: `ca11-ccia-hb3-injunction-reversed`
 - cited_by: [Florida Consumer Privacy Law (FDBR & FIPA)](../privacy/us/florida.md)
 - link_to_source: <https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf>
+
+[Directory index](index.md)

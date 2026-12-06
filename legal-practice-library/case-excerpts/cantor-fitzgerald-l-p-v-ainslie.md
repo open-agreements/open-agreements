@@ -43,7 +43,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `delaware-statutory-gates`, `forfeiture-for-competition`, `recent-developments`
 - source_cards: `ainslie-employee-choice-distinction`, `ainslie-recent-track`, `de-ainslie-distinction-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Delaware](../checklists/non-compete/us/delaware.md), [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- cited_by: [Delaware Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/delaware.md), [Non-Competes in Delaware](../non-compete/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=Thus%2C%20the%20Competitive%20Activity%20Condition,does%20competition%20support%20injunctive%20relief.>
 
 ### cantor-fitzgerald-l-p-v-ainslie-to-sum-up-we-disagree-with-318a515c {#cantor-fitzgerald-l-p-v-ainslie-to-sum-up-we-disagree-with-318a515c}
@@ -52,7 +52,7 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 - supports: `delaware-statutory-gates`, `forfeiture-for-competition`
 - source_cards: `ainslie-summary-rule`, `de-ainslie-summary-gate`
-- cited_by: [Non-Compete Agreement Reviewer Checklist — Delaware](../checklists/non-compete/us/delaware.md), [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- cited_by: [Delaware Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/delaware.md), [Non-Competes in Delaware](../non-compete/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=To%20sum%20up%2C%20we%20disagree,subject%20to%20review%20for%20reasonableness.>
 
 ### cantor-fitzgerald-l-p-v-ainslie-unlike-in-halpen-and-wark-the-ff533335 {#cantor-fitzgerald-l-p-v-ainslie-unlike-in-halpen-and-wark-the-ff533335}
@@ -63,3 +63,5 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `de-cantor-condition-not-penalty`
 - cited_by: [Stay-or-Pay and Employee Repayment in Delaware](../stay-or-pay/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=Unlike%20in%20Halpen%20and%20Wark%2C,receive%20a%20deferred%20financial%20benefit.>
+
+[Directory index](index.md)
