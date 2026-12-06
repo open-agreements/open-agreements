@@ -2,7 +2,7 @@
 jurisdiction: "Florida"
 slug: florida
 countryCode: US
-content_packaged_at: "2026-12-05"
+content_packaged_at: "2026-12-06"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/florida · **Snapshot as of:** 2026-12-05 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/florida · **Snapshot as of:** 2026-12-06 · License: CC BY 4.0 · © openagreements.org
 
 # Florida Consumer Privacy Law (FDBR & FIPA)[^about]
 
@@ -119,7 +119,7 @@ Section 501.1735 also restricts profiling of children, bars collecting, selling,
 
 HB 3 layers account-termination duties onto its age rules — terminating under-14 accounts with a 90-day dispute window, honoring termination requests from minors and parents on 5- and 10-business-day clocks, and permanently deleting the terminated minor's personal information [^q7-1736-termination]. Unusually for Florida privacy law, it also gives the minor a direct remedy: a platform that knowingly or recklessly violates the age provisions is liable to the minor account holder for up to $10,000 in damages plus fees [^q7-1736-damages].
 
-One status note matters for compliance planning. Two trade associations challenged § 501.1736 under the First Amendment. A federal district court preliminarily enjoined Florida from enforcing the challenged provisions, and the Eleventh Circuit stayed that injunction pending appeal [^ca11-ccia-hb3-injunction-stayed]. On October 14, 2026, the Eleventh Circuit held that HB 3 is likely a content-neutral speech restriction that satisfies intermediate scrutiny; it reversed the injunction as to the challenge to the law as applied to the associations' members, vacated it as to the facial challenge, and sent the case back to the district court [^ca11-ccia-hb3-injunction-reversed]. That decision removed the preliminary injunction; unless the district court grants new relief on remand, platforms should treat HB 3's account provisions as operative law. The challenge targets § 501.1736 only; § 501.1735's platform duties are not the subject of that litigation.
+One status note matters for compliance planning. Two trade associations challenged § 501.1736 under the First Amendment. A federal district court [preliminarily enjoined enforcement of the challenged provisions on June 3, 2025](https://www.govinfo.gov/app/details/USCOURTS-flnd-4_24-cv-00438/USCOURTS-flnd-4_24-cv-00438-0). The Eleventh Circuit [stayed that injunction pending appeal on November 25, 2025](https://netchoice.org/wp-content/uploads/2025/11/11th-Circuit_CCIA-NetChoice-v.-Uthmeier_HB-3_Ruling_Nov-25-2025.pdf) [^ca11-ccia-hb3-injunction-stayed]. On October 14, 2026, the Eleventh Circuit held that HB 3 is likely a content-neutral speech restriction that satisfies intermediate scrutiny; it reversed the injunction as to the challenge to the law as applied to the associations' members, vacated it as to the facial challenge, and sent the case back to the district court [^ca11-ccia-hb3-injunction-reversed]. The [district court's record for the June 3 injunction](https://www.govinfo.gov/app/details/USCOURTS-flnd-4_24-cv-00438/USCOURTS-flnd-4_24-cv-00438-0) marks it vacated under ECF No. 199. Unless the district court grants new relief on remand, platforms should treat HB 3's account provisions as operative law. The challenge targets § 501.1736 only; § 501.1735's platform duties are not the subject of that litigation.
 
 ## Who enforces Florida privacy law, and can a consumer sue your business? {#consumer-lawsuit}
 

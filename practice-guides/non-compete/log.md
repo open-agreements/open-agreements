@@ -1,13 +1,23 @@
 # Non Compete Update Log
 
 ## 2026-12-05
+* **Update**: content(non-compete): trim the reasonableness opener under 50 words (26f929b)
 * **Update**: content(non-compete): narrow the migration to the Q&A-only changes (29cc3e4)
+* **Update**: content(non-compete): peer review round 8 (391e457)
 * **Update**: Leave the five Q&A-only-frozen guides for their migration (3b5e850)
 * **Update**: content(non-compete): reword 13 guide descriptions without em dashes (3bab47b)
+* **Update**: content(non-compete): peer review round 2 (4d9de64)
+* **Update**: content(non-compete): clarify that other states supply the tolling and consideration split (7a45d43)
+* **Update**: content(non-compete): peer review round 3 (84189fb)
 * **Update**: content(non-compete): name India's partnership exceptions (peer review round 3) (877f0ec)
 * **Update**: content(non-compete): migrate the U.S. restrictive-covenant pillar to Q&A-only (88d6c3e)
+* **Update**: content(non-compete): peer review round 1 (8d80ad2)
 * **Update**: content(non-compete): keep the reasonableness and federal-ban answers as main has them (aaf23d5)
+* **Update**: content(non-compete): state the tolling/reformation/consideration split in the opener (b0059f7)
+* **Update**: content(non-compete): prose pass on the U.S. restrictive-covenant pillar (b9401be)
+* **Update**: content(non-compete): lead the split opener with a concrete rule (ce7de1c)
 * **Update**: content: reword template, pillar and remaining guide descriptions without em dashes (e9c06e2)
+* **Update**: content(non-compete): peer review round 5 (f2be792)
 
 ## 2026-12-04
 * **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)

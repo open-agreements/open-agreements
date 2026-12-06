@@ -2,6 +2,7 @@
 
 ## 2026-12-05
 * **Update**: content(privacy): reword 30 guide descriptions without em dashes (2060e46)
+* **Update**: Link the Florida HB 3 injunction and stay orders (71eca6b)
 * **Update**: content(privacy): narrow five descriptions per peer review round 2 (9b8f6da)
 * **Update**: content(privacy): correct the Nebraska exemption wording per peer review (c4888ff)
 * **Update**: content(privacy): keep the Nebraska description to what its card quotes (peer review round 3) (efffe86)

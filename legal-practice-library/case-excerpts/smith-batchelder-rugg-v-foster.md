@@ -2,26 +2,30 @@
 type: Case Excerpt
 title: 'Smith, Batchelder & Rugg v. Foster'
 description: >-
-  Smith, Batchelder & Rugg v. Foster, 119 N.H. 679 (1979). — quoted in 2
+  Smith, Batchelder & Rugg v. Foster, 119 N.H. 679 (1979). — quoted in 3
   document(s).
 citation: 'Smith, Batchelder & Rugg v. Foster, 119 N.H. 679 (1979).'
 resource: 'https://www.courtlistener.com/opinion/2375592/smith-batchelder-rugg-v-foster/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/new-hampshire'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/new-hampshire'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/new-hampshire
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Smith, Batchelder & Rugg v. Foster
 
 *Smith, Batchelder & Rugg v. Foster, 119 N.H. 679 (1979).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -29,9 +33,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Continued employment after signing an employment contract constitutes consideration for a covenant not to compete contained therein.
 
-- supports: `consideration-after-hire`, `entire-agreement-amendment-waiver-e-signatures`, `new-hampshire-statutory-gates`, `timing-and-execution-acknowledgements`
+- supports: `consideration-after-hire`, `covered-workers`, `entire-agreement-amendment-waiver-e-signatures`, `new-hampshire-statutory-gates`, `timing-and-execution-acknowledgements`
 - source_cards: `foster-continued-employment`, `nh-foster-consideration-gate`, `nh-foster-continued-employment`, `nh-foster-midstream-consideration`
-- cited_by: [New Hampshire Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-hampshire.md), [Non-Competes in New Hampshire](../non-compete/us/new-hampshire.md)
+- cited_by: [New Hampshire Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-hampshire.md), [Non-Competes in New Hampshire](../non-compete/us/new-hampshire.md), [Employee Non-Solicitation Agreements in New Hampshire](../non-solicitation/us/new-hampshire.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2375592/smith-batchelder-rugg-v-foster/#:~:text=Continued%20employment%20after%20signing%20an,not%20to%20compete%20contained%20therein.>
 
 ### smith-batchelder-rugg-v-foster-in-scrutinizing-restrictive-covenants-c1615c02 {#smith-batchelder-rugg-v-foster-in-scrutinizing-restrictive-covenants-c1615c02}

@@ -3,11 +3,11 @@ type: Case Excerpt
 title: '7''s Enterprises, Inc. v. Del Rosario'
 description: >-
   7's Enterprises, Inc. v. Del Rosario, 111 Haw. 484, 143 P.3d 23 (2006). —
-  quoted in 4 document(s).
+  quoted in 5 document(s).
 citation: '7''s Enterprises, Inc. v. Del Rosario, 111 Haw. 484, 143 P.3d 23 (2006).'
 resource: >-
   https://www.courtlistener.com/opinion/2626419/7s-enterprises-inc-v-del-rosario/
-timestamp: '2026-11-29'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/hawaii'
@@ -16,11 +16,14 @@ document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/hawaii'
   - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/hawaii'
+  - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/hawaii'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
   - stay-or-pay
 ---
 
@@ -28,7 +31,7 @@ tags:
 
 *7's Enterprises, Inc. v. Del Rosario, 111 Haw. 484, 143 P.3d 23 (2006).*
 
-Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -63,9 +66,9 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > The case is remanded to the court to amend its judgment to reflect that the injunction involved herein is limited to the County of Honolulu.
 
-- supports: `court-narrowing`, `definitions`, `severability-and-reformation`
-- source_cards: `hi-del-rosario-honolulu`, `hi-narrowing-honolulu`, `narrowing-del-rosario-honolulu-limit`
-- cited_by: [Hawaii Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/hawaii.md), [Non-Competes in Hawaii](../non-compete/us/hawaii.md)
+- supports: `court-narrowing`, `definitions`, `overbroad-covenants`, `severability-and-reformation`
+- source_cards: `hi-del-rosario-honolulu`, `hi-del-rosario-limit`, `hi-narrowing-honolulu`, `narrowing-del-rosario-honolulu-limit`
+- cited_by: [Hawaii Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/hawaii.md), [Non-Competes in Hawaii](../non-compete/us/hawaii.md), [Employee Non-Solicitation in Hawaii](../non-solicitation/us/hawaii.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2626419/7s-enterprises-inc-v-del-rosario/#:~:text=The%20case%20is%20remanded%20to,to%20the%20County%20of%20Honolulu.>
 
 [Directory index](index.md)

@@ -3,10 +3,10 @@ type: Case Excerpt
 title: 'Hess v. Gebhard & Co., Inc.'
 description: >-
   Hess v. Gebhard & Co., Inc., 570 Pa. 148, 808 A.2d 912 (Pa. 2002). — quoted in
-  5 document(s).
+  6 document(s).
 citation: 'Hess v. Gebhard & Co., Inc., 570 Pa. 148, 808 A.2d 912 (Pa. 2002).'
 resource: 'https://www.courtlistener.com/opinion/1931597/hess-v-gebhard-co-inc/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'
@@ -18,11 +18,15 @@ document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/pennsylvania'
   - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/pennsylvania
+  - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/pennsylvania'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
   - stay-or-pay
 ---
 
@@ -30,7 +34,7 @@ tags:
 
 *Hess v. Gebhard & Co., Inc., 570 Pa. 148, 808 A.2d 912 (Pa. 2002).*
 
-Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -69,5 +73,14 @@ Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements l
 - source_cards: `hess-not-assignable`, `pa-hess-not-assignable`
 - cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1931597/hess-v-gebhard-co-inc/#:~:text=Therefore%2C%20we%20hold%20that%20a,in%20a%20sale%20of%20assets.>
+
+### hess-v-gebhard-co-inc-when-however-the-covenant-imposes-5ca76001 {#hess-v-gebhard-co-inc-when-however-the-covenant-imposes-5ca76001}
+
+> When, however, the covenant imposes restrictions broader than necessary to protect the employer, we have repeatedly held that a court of equity may grant enforcement limited to those portions of the restrictions that are reasonably necessary for the protection of the employer.
+
+- supports: `overbroad-covenant`
+- source_cards: `hess-partial-enforcement`
+- cited_by: [Employee Non-Solicitation in Pennsylvania](../non-solicitation/us/pennsylvania.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1931597/hess-v-gebhard-co-inc/#:~:text=When%2C%20however%2C%20the%20covenant%20imposes,the%20protection%20of%20the%20employer.>
 
 [Directory index](index.md)

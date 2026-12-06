@@ -66,6 +66,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - cited_by: [Non-Competes in the Northern Mariana Islands](../non-compete/us/cnmi.md)
 - link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
 
+### august-healthcare-group-llc-v-manglona-at-this-stage-of-the-proceedings-a31a2137 {#august-healthcare-group-llc-v-manglona-at-this-stage-of-the-proceedings-a31a2137}
+
+> At this stage of the proceedings, this Court finds that the application of Section 188 of the Restatement is sufficient to address St. Michael’s request for a preliminary injunction and saves the issue of consideration for another day.
+
+- supports: `reasonableness-standard`
+- source_cards: `manglona-applies-section-188`
+- cited_by: [Restrictive Covenants: How Non-Competes, Non-Solicits, and Confidentiality Clauses Work Across the United States](../non-compete/us.md)
+- link_to_source: <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
+
 ### august-healthcare-group-llc-v-manglona-in-determining-whether-to-grant-a-50d96366 {#august-healthcare-group-llc-v-manglona-in-determining-whether-to-grant-a-50d96366}
 
 > In determining whether to grant a preliminary injunction, the district court applies a four-pronged test.

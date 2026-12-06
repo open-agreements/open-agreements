@@ -2,22 +2,25 @@
 type: Case Excerpt
 title: 'Sunder Energy, LLC v. Jackson'
 description: >-
-  Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024). — quoted in 3
+  Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024). — quoted in 4
   document(s).
 citation: 'Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024).'
 resource: >-
   https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/
-timestamp: '2026-11-19'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/delaware'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/delaware'
   - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/delaware'
+  - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/delaware'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
   - stay-or-pay
 ---
 
@@ -25,9 +28,27 @@ tags:
 
 *Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
+
+### sunder-energy-llc-v-jackson-additionally-jackson-received-minimal-to-88a3e29a {#sunder-energy-llc-v-jackson-additionally-jackson-received-minimal-to-88a3e29a}
+
+> Additionally, Jackson received minimal-to-no separate compensation in exchange for his agreement to be bound by the Covenants.
+
+- supports: `covered-workers-and-agreements`
+- source_cards: `de-sunder-formation`
+- cited_by: [Employee Non-Solicitation Agreements in Delaware](../non-solicitation/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=Additionally%2C%20Jackson%20received%20minimal%2Dto%2Dno%20separate,be%20bound%20by%20the%20Covenants.>
+
+### sunder-energy-llc-v-jackson-delaware-courts-review-non-compete-and-586c549b {#sunder-energy-llc-v-jackson-delaware-courts-review-non-compete-and-586c549b}
+
+> Delaware courts review non-compete and non-solicit agreements “subject to Delaware law to ensure that they are that they are (i) reasonable in geographic scope and temporal duration, (ii) advance legitimate economic interests of the party seeking enforcement, and (iii) survive a balancing of the equities.”
+
+- supports: `customer-non-solicitation`
+- source_cards: `de-sunder-reasonableness`
+- cited_by: [Employee Non-Solicitation Agreements in Delaware](../non-solicitation/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=Delaware%20courts%20review%20non%2Dcompete%20and,a%20balancing%20of%20the%20equities.%E2%80%9D>
 
 ### sunder-energy-llc-v-jackson-the-2019-llc-agreement-further-c2eb1fec {#sunder-energy-llc-v-jackson-the-2019-llc-agreement-further-c2eb1fec}
 
@@ -55,6 +76,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `de-ns-sunder-refuse`, `sunder-recent-track`
 - cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%20Court%20of%20Chancery%20was,to%20blue%20pencil%20the%20covenants.>
+
+### sunder-energy-llc-v-jackson-the-court-of-chancery-s-decision-to-b85a0aee {#sunder-energy-llc-v-jackson-the-court-of-chancery-s-decision-to-b85a0aee}
+
+> The Court of Chancery’s decision to refuse to employ this discretionary power therefore fell well within the bounds of reason.
+
+- supports: `court-narrowing`
+- source_cards: `de-sunder-reformation`
+- cited_by: [Employee Non-Solicitation Agreements in Delaware](../non-solicitation/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%20Court%20of%20Chancery%E2%80%99s%20decision%20to%20refuse%20to,within%20the%20bounds%20of%20reason.>
 
 ### sunder-energy-llc-v-jackson-the-personnel-restriction-is-similarly-0a96a339 {#sunder-energy-llc-v-jackson-the-personnel-restriction-is-similarly-0a96a339}
 

@@ -3,12 +3,14 @@ type: Case Excerpt
 title: 'Whitewater West Industries, Ltd. v. Alleshouse'
 description: >-
   Whitewater W. Indus., Ltd. v. Alleshouse, 981 F.3d 1045 (Fed. Cir. 2020). —
-  quoted in 4 document(s).
+  quoted in 5 document(s).
 citation: 'Whitewater W. Indus., Ltd. v. Alleshouse, 981 F.3d 1045 (Fed. Cir. 2020).'
 resource: >-
   https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/
 timestamp: '2026-11-28'
 document_references:
+  - type: Law Topic
+    resource: 'https://openagreements.org/practice-guides/founder-separation/us'
   - type: Law Topic
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us'
   - type: State Law Practice Guide
@@ -21,6 +23,7 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/washington
 tags:
   - case-law
+  - founder-separation
   - invention-assignment
 ---
 
@@ -28,7 +31,7 @@ tags:
 
 *Whitewater W. Indus., Ltd. v. Alleshouse, 981 F.3d 1045 (Fed. Cir. 2020).*
 
-Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -45,9 +48,9 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > In particular, we reverse the judgment of breach of contract because we hold that the assignment provision is void under California law.
 
-- supports: `holdover-clause-limit`, `holdover-limits`
-- source_cards: `ia-whitewater-void`, `whitewater-void`
-- cited_by: [Employee Invention-Assignment Agreements](../invention-assignment/us.md), [Employee Invention Assignment in California](../invention-assignment/us/california.md), [Employee Invention Assignment in Washington](../invention-assignment/us/washington.md)
+- supports: `holdover-clause-limit`, `holdover-limits`, `ip-survival`
+- source_cards: `ia-whitewater-void`, `ip-whitewater-assignment-provision-void`, `whitewater-void`
+- cited_by: [Founder Separation and Stock Repurchase: How to Cleanly Document a Founder's Departure from a Delaware Startup](../founder-separation/us.md), [Employee Invention-Assignment Agreements](../invention-assignment/us.md), [Employee Invention Assignment in California](../invention-assignment/us/california.md), [Employee Invention Assignment in Washington](../invention-assignment/us/washington.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/#:~:text=In%20particular%2C%20we%20reverse%20the,is%20void%20under%20California%20law.>
 
 ### whitewater-west-industries-ltd-v-alleshouse-it-applies-when-mr-alleshouse-s-b66c4c1a {#whitewater-west-industries-ltd-v-alleshouse-it-applies-when-mr-alleshouse-s-b66c4c1a}
@@ -67,6 +70,15 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `whitewater-notrade`
 - cited_by: [Employee Invention Assignment in California](../invention-assignment/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/#:~:text=No%20trade%2Dsecret%20or%20other%20confidential,the%20assignment%20provision%20to%20apply.>
+
+### whitewater-west-industries-ltd-v-alleshouse-on-appeal-the-parties-accept-two-1bfe442d {#whitewater-west-industries-ltd-v-alleshouse-on-appeal-the-parties-accept-two-1bfe442d}
+
+> On appeal, the parties accept two important factual premises: first, the inventions at issue were not conceived until after Mr. Alleshouse left his job at Wave Loch; second, Mr. Alleshouse did not use any trade- secret or other confidential information belonging to Wave Loch (now Whitewater) in arriving at the patented inven- tions. The defendants, who do not appeal the determina- tion of breach, also now accept that the assignment provision applies to post-employment inventions.
+
+- supports: `ip-survival`
+- source_cards: `ip-whitewater-post-employment-premises`
+- cited_by: [Founder Separation and Stock Repurchase: How to Cleanly Document a Founder's Departure from a Delaware Startup](../founder-separation/us.md)
+- link_to_source: <https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/#:~:text=On%20appeal%2C%20the%20parties%20accept,provision%20applies%20to%20post%2Demployment%20inventions.>
 
 ### whitewater-west-industries-ltd-v-alleshouse-relying-on-those-now-undisputed-premises-f301f755 {#whitewater-west-industries-ltd-v-alleshouse-relying-on-those-now-undisputed-premises-f301f755}
 

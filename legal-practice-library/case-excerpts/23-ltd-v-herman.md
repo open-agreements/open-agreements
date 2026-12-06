@@ -1,10 +1,10 @@
 ---
 type: Case Excerpt
 title: 23 LTD v. Herman
-description: '23 LTD v. Herman, 2019 COA 113. — quoted in 3 document(s).'
+description: '23 LTD v. Herman, 2019 COA 113. — quoted in 4 document(s).'
 citation: '23 LTD v. Herman, 2019 COA 113.'
 resource: 'https://www.courtlistener.com/opinion/4644233/23-ltd-v-herman/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us'
@@ -12,16 +12,19 @@ document_references:
     resource: 'https://openagreements.org/checklists/non-compete/us/colorado'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/colorado'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/colorado'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # 23 LTD v. Herman
 
 *23 LTD v. Herman, 2019 COA 113.*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -47,9 +50,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > Thus, parties to an employment or noncompete agreement cannot contractually obligate a court to blue pencil noncompete provisions that it determines are unreasonable.
 
-- supports: `court-narrowing`, `severability-and-reformation`
-- source_cards: `twentythree-ltd-no-contractual-compulsion`, `twentythree-no-compulsion`
-- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Colorado Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/colorado.md), [Non-Competes in Colorado](../non-compete/us/colorado.md)
+- supports: `court-narrowing`, `overbreadth`, `severability-and-reformation`
+- source_cards: `co-herman-narrowing`, `twentythree-ltd-no-contractual-compulsion`, `twentythree-no-compulsion`
+- cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [Colorado Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/colorado.md), [Non-Competes in Colorado](../non-compete/us/colorado.md), [Employee Non-Solicitation Agreements in Colorado](../non-solicitation/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4644233/23-ltd-v-herman/#:~:text=Thus%2C%20parties%20to%20an%20employment,that%20it%20determines%20are%20unreasonable.>
 
 [Directory index](index.md)

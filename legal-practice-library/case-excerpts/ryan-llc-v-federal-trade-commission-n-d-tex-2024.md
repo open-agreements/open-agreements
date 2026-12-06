@@ -26,6 +26,15 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 ## Quoted passages
 
+### ryan-llc-v-federal-trade-commission-n-d-tex-2024-having-concluded-that-the-ftc-dfb1e837 {#ryan-llc-v-federal-trade-commission-n-d-tex-2024-having-concluded-that-the-ftc-dfb1e837}
+
+> Having concluded that the FTC promulgated the Non-Compete Rule in excess of its statutory authority, and the Rule is arbitrary and capricious, the Court must hold unlawful and set aside the FTC's Rule as required under Section 706(2). Thus, the Court hereby holds unlawful and sets aside the Rule.
+
+- supports: `federal-ftc-rule`
+- source_cards: `ryan-v-ftc-statutory-authority-holding`
+- cited_by: [Restrictive Covenants: How Non-Competes, Non-Solicits, and Confidentiality Clauses Work Across the United States](../non-compete/us.md)
+- link_to_source: <https://law.justia.com/cases/federal/district-courts/texas/txndce/3:2024cv00986/389064/211/#:~:text=Having%20concluded%20that%20the%20FTC,and%20sets%20aside%20the%20Rule.>
+
 ### ryan-llc-v-federal-trade-commission-n-d-tex-2024-the-rule-shall-not-be-enforced-81751a22 {#ryan-llc-v-federal-trade-commission-n-d-tex-2024-the-rule-shall-not-be-enforced-81751a22}
 
 > The Rule shall not be enforced or otherwise take effect on its effective date of September 4, 2024 or thereafter.

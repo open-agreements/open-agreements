@@ -1,10 +1,10 @@
 ---
 type: Case Excerpt
 title: Brignull v. Albert
-description: 'Brignull v. Albert, 666 A.2d 82 (Me. 1995). — quoted in 3 document(s).'
+description: 'Brignull v. Albert, 666 A.2d 82 (Me. 1995). — quoted in 4 document(s).'
 citation: 'Brignull v. Albert, 666 A.2d 82 (Me. 1995).'
 resource: 'https://www.courtlistener.com/opinion/2381411/brignull-v-albert/'
-timestamp: '2026-11-28'
+timestamp: '2026-12-05'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/maine'
@@ -12,17 +12,20 @@ document_references:
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/maine'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/maine'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/maine'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Brignull v. Albert
 
 *Brignull v. Albert, 666 A.2d 82 (Me. 1995).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,9 +42,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > Thus Albert’s continued employment by Brignull during a three-year period constitutes consideration to support the noncompetition agreement.
 
-- supports: `holdover-clause-limit`
-- source_cards: `brignull-continued-employment-consideration`
-- cited_by: [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md)
+- supports: `covered-workers-and-agreements`, `holdover-clause-limit`
+- source_cards: `brignull-continued-employment-consideration`, `me-brignull-consideration`
+- cited_by: [Employee Invention Assignment in Maine](../invention-assignment/us/maine.md), [Employee Non-Solicitation Agreements in Maine](../non-solicitation/us/maine.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2381411/brignull-v-albert/#:~:text=Thus%20Albert%E2%80%99s%20continued%20employment%20by,to%20support%20the%20noncompetition%20agreement.>
 
 [Directory index](index.md)

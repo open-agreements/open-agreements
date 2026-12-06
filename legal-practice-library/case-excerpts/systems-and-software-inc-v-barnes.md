@@ -3,11 +3,11 @@ type: Case Excerpt
 title: 'Systems and Software, Inc. v. Barnes'
 description: >-
   Systems & Software, Inc. v. Barnes, 2005 VT 95, 178 Vt. 389, 886 A.2d 762. —
-  quoted in 4 document(s).
+  quoted in 5 document(s).
 citation: 'Systems & Software, Inc. v. Barnes, 2005 VT 95, 178 Vt. 389, 886 A.2d 762.'
 resource: >-
   https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/vermont'
@@ -16,11 +16,14 @@ document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/vermont'
   - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/vermont'
+  - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/vermont'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
   - stay-or-pay
 ---
 
@@ -28,7 +31,7 @@ tags:
 
 *Systems & Software, Inc. v. Barnes, 2005 VT 95, 178 Vt. 389, 886 A.2d 762.*
 
-Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -41,6 +44,15 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - cited_by: [Employee Invention Assignment in Vermont](../invention-assignment/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=is%20unreasonably%20in%20restraint%20of,likely%20injury%20to%20the%20public.>
 
+### systems-and-software-inc-v-barnes-it-is-not-necessary-in-this-028a50c4 {#systems-and-software-inc-v-barnes-it-is-not-necessary-in-this-028a50c4}
+
+> It is not necessary in this case to establish the range of employer interests, beyond trade secrets and confidential customer information, that may be protected through noncompetition agreements. Here, the trial court found that plaintiff had a legitimate protectable interest, and the evidence supports the court's finding.
+
+- supports: `customer-non-solicitation`
+- source_cards: `vt-barnes-interest`
+- cited_by: [Employee Non-Solicitation Agreements in Vermont](../non-solicitation/us/vermont.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=It%20is%20not%20necessary%20in,evidence%20supports%20the%20court's%20finding.>
+
 ### systems-and-software-inc-v-barnes-like-many-other-courts-this-court-1f034adc {#systems-and-software-inc-v-barnes-like-many-other-courts-this-court-1f034adc}
 
 > Like many other courts, this Court has adopted a position with respect to enforcement of noncompetition agreements similar to that set forth in § 188(1) of the Restatement (Second) of Contracts (1981) , which provides that a restrictive covenant “is unreasonably in restraint of trade if (a) the restraint is greater than is needed to protect the promisee’s legitimate interest, or (b) the promisee’s need is outweighed by the hardship to the promisor and the likely injury to the public.”
@@ -49,6 +61,15 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `alternatives-barnes-restatement-framing`, `barnes-reasonableness-public-policy`, `barnes-restatement-confidentiality`, `barnes-restatement-covenants`, `barnes-restatement-defs`, `barnes-restatement-gate`
 - cited_by: [Vermont Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/vermont.md), [Non-Competes in Vermont](../non-compete/us/vermont.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=Like%20many%20other%20courts%2C%20this,likely%20injury%20to%20the%20public.%E2%80%9D>
+
+### systems-and-software-inc-v-barnes-like-many-other-courts-this-court-bb4672b1 {#systems-and-software-inc-v-barnes-like-many-other-courts-this-court-bb4672b1}
+
+> Like many other courts, this Court has adopted a position with respect to enforcement of noncompetition agreements similar to that set forth in § 188(1) of the Restatement (Second) of Contracts (1981), which provides that a restrictive covenant "is unreasonably in restraint of trade if (a) the restraint is greater than is needed to protect the promisee's legitimate interest, or (b) the promisee's need is outweighed by the hardship to the promisor and the likely injury to the public."
+
+- supports: `customer-non-solicitation`
+- source_cards: `vt-barnes-test`
+- cited_by: [Employee Non-Solicitation Agreements in Vermont](../non-solicitation/us/vermont.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2264199/systems-and-software-inc-v-barnes/#:~:text=Like%20many%20other%20courts%2C%20this,likely%20injury%20to%20the%20public.%22>
 
 ### systems-and-software-inc-v-barnes-noncompetition-agreements-may-protect-76eea322 {#systems-and-software-inc-v-barnes-noncompetition-agreements-may-protect-76eea322}
 

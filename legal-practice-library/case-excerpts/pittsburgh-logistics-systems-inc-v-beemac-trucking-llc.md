@@ -3,28 +3,32 @@ type: Case Excerpt
 title: 'Pittsburgh Logistics Systems, Inc. v. Beemac Trucking, LLC'
 description: >-
   Pittsburgh Logistics Systems, Inc. v. Beemac Trucking, LLC, 249 A.3d 918 (Pa.
-  2021). — quoted in 2 document(s).
+  2021). — quoted in 3 document(s).
 citation: >-
   Pittsburgh Logistics Systems, Inc. v. Beemac Trucking, LLC, 249 A.3d 918 (Pa.
   2021).
 resource: >-
   https://www.courtlistener.com/opinion/4878381/pgh-logistics-aplt-v-beemac-trucking/
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/pennsylvania'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/pennsylvania
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Pittsburgh Logistics Systems, Inc. v. Beemac Trucking, LLC
 
 *Pittsburgh Logistics Systems, Inc. v. Beemac Trucking, LLC, 249 A.3d 918 (Pa. 2021).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -41,9 +45,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Balancing PLS’s interest against the overbreadth of the no-hire provision and the likelihood of harm to the public, we conclude that the no-hire provision is unreasonably in restraint of trade and therefore unenforceable.
 
-- supports: `b2b-no-hire`, `pennsylvania-statutory-gates`
-- source_cards: `beemac-unenforceable`, `pa-beemac-unenforceable-gate`
-- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
+- supports: `b2b-no-hire`, `employee-non-recruitment`, `pennsylvania-statutory-gates`
+- source_cards: `beemac-no-hire`, `beemac-unenforceable`, `pa-beemac-unenforceable-gate`
+- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md), [Employee Non-Solicitation in Pennsylvania](../non-solicitation/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4878381/pgh-logistics-aplt-v-beemac-trucking/#:~:text=Balancing%20PLS%E2%80%99s%20interest%20against%20the,of%20trade%20and%20therefore%20unenforceable.>
 
 ### pittsburgh-logistics-systems-inc-v-beemac-trucking-llc-however-the-no-hire-provision-is-both-124c9b13 {#pittsburgh-logistics-systems-inc-v-beemac-trucking-llc-however-the-no-hire-provision-is-both-124c9b13}

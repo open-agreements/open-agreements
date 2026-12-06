@@ -3,11 +3,11 @@ type: Case Excerpt
 title: Redd Pest Control Co. v. Heatherly
 description: >-
   Redd Pest Control Co. v. Heatherly, 248 Miss. 34, 157 So. 2d 133 (Miss. 1963).
-  — quoted in 3 document(s).
+  — quoted in 4 document(s).
 citation: 'Redd Pest Control Co. v. Heatherly, 248 Miss. 34, 157 So. 2d 133 (Miss. 1963).'
 resource: >-
   https://www.courtlistener.com/opinion/1851641/redd-pest-control-co-v-heatherly/
-timestamp: '2026-07-03'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/mississippi'
@@ -16,19 +16,31 @@ document_references:
       https://openagreements.org/practice-guides/invention-assignment/us/mississippi
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/mississippi'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/mississippi'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
 ---
 
 # Redd Pest Control Co. v. Heatherly
 
 *Redd Pest Control Co. v. Heatherly, 248 Miss. 34, 157 So. 2d 133 (Miss. 1963).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
+
+### redd-pest-control-co-v-heatherly-in-the-case-at-bar-the-b66fa04b {#redd-pest-control-co-v-heatherly-in-the-case-at-bar-the-b66fa04b}
+
+> In the case at bar the record shows, and the chancellor found, that the sole contact between Redd and many of its customers was through Heatherly.
+
+- supports: `customer-non-solicitation`
+- source_cards: `ms-heatherly-goodwill`
+- cited_by: [Employee Non-Solicitation in Mississippi](../non-solicitation/us/mississippi.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1851641/redd-pest-control-co-v-heatherly/#:~:text=In%20the%20case%20at%20bar,its%20customers%20was%20through%20Heatherly.>
 
 ### redd-pest-control-co-v-heatherly-the-second-question-raised-by-appellant-4e7ff3ea {#redd-pest-control-co-v-heatherly-the-second-question-raised-by-appellant-4e7ff3ea}
 
@@ -52,9 +64,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > There is no sound reason why the contract should not be enforced to the extent that it is reasonable since it protects a legitimate business interest.
 
-- supports: `court-narrowing`, `holdover-clause-limit`, `severability-and-reformation`
-- source_cards: `heatherly-enforce-reasonable-part`, `ms-heatherly-reasonable-part`, `redd-enforce-to-extent-reasonable`
-- cited_by: [Mississippi Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/mississippi.md), [Employee Invention Assignment in Mississippi](../invention-assignment/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md)
+- supports: `court-narrowing`, `holdover-clause-limit`, `overbreadth-and-reformation`, `severability-and-reformation`
+- source_cards: `heatherly-enforce-reasonable-part`, `ms-heatherly-narrow`, `ms-heatherly-reasonable-part`, `redd-enforce-to-extent-reasonable`
+- cited_by: [Mississippi Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/mississippi.md), [Employee Invention Assignment in Mississippi](../invention-assignment/us/mississippi.md), [Non-Competes in Mississippi](../non-compete/us/mississippi.md), [Employee Non-Solicitation in Mississippi](../non-solicitation/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1851641/redd-pest-control-co-v-heatherly/#:~:text=There%20is%20no%20sound%20reason,protects%20a%20legitimate%20business%20interest.>
 
 ### redd-pest-control-co-v-heatherly-we-are-of-the-opinion-that-ab2cd8de {#redd-pest-control-co-v-heatherly-we-are-of-the-opinion-that-ab2cd8de}

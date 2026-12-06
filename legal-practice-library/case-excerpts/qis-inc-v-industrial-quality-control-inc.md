@@ -3,26 +3,29 @@ type: Case Excerpt
 title: 'QIS, Inc. v. Industrial Quality Control, Inc.'
 description: >-
   QIS, Inc. v. Indus. Quality Control, Inc., 262 Mich. App. 592 (2004). — quoted
-  in 2 document(s).
+  in 3 document(s).
 citation: 'QIS, Inc. v. Indus. Quality Control, Inc., 262 Mich. App. 592 (2004).'
 resource: >-
   https://www.courtlistener.com/opinion/1591214/qis-inc-v-industrial-quality-control-inc/
-timestamp: '2026-06-12'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/michigan'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/michigan'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/michigan'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # QIS, Inc. v. Industrial Quality Control, Inc.
 
 *QIS, Inc. v. Indus. Quality Control, Inc., 262 Mich. App. 592 (2004).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,9 +42,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Mere continuation of employment is sufficient consideration to support a noncompete agreement in an at-will employment setting.
 
-- supports: `continued-employment-consideration`, `michigan-statutory-gates`, `timing-and-execution-acknowledgements`
-- source_cards: `mi-qis-rule-gate`, `mi-qis-rule-timing`, `qis-continued-employment`
-- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- supports: `continued-employment-consideration`, `covered-workers-and-agreements`, `michigan-statutory-gates`, `timing-and-execution-acknowledgements`
+- source_cards: `mi-qis-rule-gate`, `mi-qis-rule-timing`, `qis-at-will-consideration`, `qis-continued-employment`
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md), [Employee Non-Solicitation in Michigan](../non-solicitation/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1591214/qis-inc-v-industrial-quality-control-inc/#:~:text=Mere%20continuation%20of%20employment%20is,in%20an%20at%2Dwill%20employment%20setting.>
 
 [Directory index](index.md)

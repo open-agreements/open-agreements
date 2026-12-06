@@ -3,26 +3,29 @@ type: Case Excerpt
 title: Bendinger v. Marshalltown Trowel Co.
 description: >-
   Bendinger v. Marshalltown Trowel Co., 338 Ark. 410, 994 S.W.2d 468 (1999). —
-  quoted in 2 document(s).
+  quoted in 3 document(s).
 citation: 'Bendinger v. Marshalltown Trowel Co., 338 Ark. 410, 994 S.W.2d 468 (1999).'
 resource: >-
   https://www.courtlistener.com/opinion/2454655/bendinger-v-marshalltown-trowell-co/
-timestamp: '2026-06-12'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/arkansas'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/arkansas'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/arkansas'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Bendinger v. Marshalltown Trowel Co.
 
 *Bendinger v. Marshalltown Trowel Co., 338 Ark. 410, 994 S.W.2d 468 (1999).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -39,9 +42,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > The court has held that the contract must be valid as written, and the court will not apportion or enforce a contract to the extent that it might be considered reasonable.
 
-- supports: `court-narrowing`, `severability-and-reformation`
-- source_cards: `bendinger-valid-as-written`, `q5-bendinger-no-rewrite`
-- cited_by: [Arkansas Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/arkansas.md), [Non-Competes in Arkansas](../non-compete/us/arkansas.md)
+- supports: `court-narrowing`, `overbreadth`, `severability-and-reformation`
+- source_cards: `ar-bendinger-no-rewrite`, `bendinger-valid-as-written`, `q5-bendinger-no-rewrite`
+- cited_by: [Arkansas Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/arkansas.md), [Non-Competes in Arkansas](../non-compete/us/arkansas.md), [Employee Non-Solicitation in Arkansas](../non-solicitation/us/arkansas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2454655/bendinger-v-marshalltown-trowell-co/#:~:text=The%20court%20has%20held%20that,it%20might%20be%20considered%20reasonable.>
 
 ### bendinger-v-marshalltown-trowel-co-we-hold-that-the-failure-of-eb69a922 {#bendinger-v-marshalltown-trowel-co-we-hold-that-the-failure-of-eb69a922}

@@ -3,7 +3,7 @@ type: Case Excerpt
 title: 'St. Clair Medical, P.C. v. Borgiel'
 description: >-
   St. Clair Medical, P.C. v. Borgiel, 270 Mich. App. 260, 715 N.W.2d 914 (2006).
-  — quoted in 3 document(s).
+  — quoted in 4 document(s).
 citation: 'St. Clair Medical, P.C. v. Borgiel, 270 Mich. App. 260, 715 N.W.2d 914 (2006).'
 resource: 'https://www.courtlistener.com/opinion/2026165/st-clair-medical-pc-v-borgiel/'
 timestamp: '2026-07-02'
@@ -13,6 +13,8 @@ document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/invention-assignment/us/michigan
+  - type: Law Topic
+    resource: 'https://openagreements.org/practice-guides/non-compete/us'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/michigan'
 tags:
@@ -25,7 +27,7 @@ tags:
 
 *St. Clair Medical, P.C. v. Borgiel, 270 Mich. App. 260, 715 N.W.2d 914 (2006).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -33,9 +35,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > To be reasonable in relation to an employer's competitive business interest, a restrictive covenant must protect against the employee's gaining some unfair advantage in competition with the employer, but not prohibit the employee from using general knowledge or skill.
 
-- supports: `definitions`, `employee-non-compete-enforceability`, `holdover-clause-limit`, `michigan-statutory-gates`, `parties-and-cover-term-identification`, `protectable-interests`, `restrictive-covenants-each-independently-includable`
-- source_cards: `borgiel-general-skill`, `borgiel-unfair-advantage`, `mi-borgiel-covenants`, `mi-borgiel-cover`, `mi-borgiel-defs`, `mi-borgiel-gate`, `mi-borgiel-skill-gate`, `st-clair-reasonableness`
-- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
+- supports: `definitions`, `employee-non-compete-enforceability`, `holdover-clause-limit`, `michigan-statutory-gates`, `parties-and-cover-term-identification`, `protectable-interests`, `protected-interests`, `restrictive-covenants-each-independently-includable`
+- source_cards: `borgiel-general-knowledge-skill`, `borgiel-general-skill`, `borgiel-unfair-advantage`, `mi-borgiel-covenants`, `mi-borgiel-cover`, `mi-borgiel-defs`, `mi-borgiel-gate`, `mi-borgiel-skill-gate`, `st-clair-reasonableness`
+- cited_by: [Michigan Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/michigan.md), [Employee Invention Assignment in Michigan](../invention-assignment/us/michigan.md), [Restrictive Covenants: How Non-Competes, Non-Solicits, and Confidentiality Clauses Work Across the United States](../non-compete/us.md), [Non-Competes in Michigan](../non-compete/us/michigan.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2026165/st-clair-medical-pc-v-borgiel/#:~:text=To%20be%20reasonable%20in%20relation,using%20general%20knowledge%20or%20skill.>
 
 ### st-clair-medical-p-c-v-borgiel-we-conclude-that-the-covenant-protected-20179e57 {#st-clair-medical-p-c-v-borgiel-we-conclude-that-the-covenant-protected-20179e57}

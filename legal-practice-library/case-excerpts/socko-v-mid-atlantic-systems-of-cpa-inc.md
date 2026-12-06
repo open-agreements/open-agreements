@@ -3,27 +3,33 @@ type: Case Excerpt
 title: 'Socko v. Mid-Atlantic Systems of CPA, Inc.'
 description: >-
   Socko v. Mid-Atlantic Systems of CPA, Inc., 633 Pa. 555, 126 A.3d 1266 (Pa.
-  2015). — quoted in 4 document(s).
+  2015). — quoted in 6 document(s).
 citation: >-
   Socko v. Mid-Atlantic Systems of CPA, Inc., 633 Pa. 555, 126 A.3d 1266 (Pa.
   2015).
 resource: >-
   https://www.courtlistener.com/opinion/3155889/socko-d-v-mid-atantic-systems-of-cpa-inc-aplt/
-timestamp: '2026-11-28'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/pennsylvania'
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/invention-assignment/us/pennsylvania
+  - type: Law Topic
+    resource: 'https://openagreements.org/practice-guides/non-compete/us'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/pennsylvania'
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/non-solicitation/us/pennsylvania
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/pennsylvania'
 tags:
   - case-law
   - invention-assignment
   - non-compete
+  - non-solicitation
   - stay-or-pay
 ---
 
@@ -31,7 +37,7 @@ tags:
 
 *Socko v. Mid-Atlantic Systems of CPA, Inc., 633 Pa. 555, 126 A.3d 1266 (Pa. 2015).*
 
-Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -48,9 +54,9 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > In the context of requiring an employee to agree to a restrictive covenant mid-employment, however, such a restraint on trade will be enforceable only if new and valuable consideration, beyond mere continued employment, is provided and is sufficient to support the restrictive clause.
 
-- supports: `consideration`, `timing-and-execution-acknowledgements`
-- source_cards: `pa-socko-mid-employment`, `socko-mid-employment`
-- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md)
+- supports: `consideration`, `coverage`, `timing-and-execution-acknowledgements`, `tolling-reformation-consideration`
+- source_cards: `pa-socko-mid-employment`, `socko-mid-employment`, `socko-midemployment-consideration`, `socko-new-consideration`
+- cited_by: [Pennsylvania Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/pennsylvania.md), [Restrictive Covenants: How Non-Competes, Non-Solicits, and Confidentiality Clauses Work Across the United States](../non-compete/us.md), [Non-Competes in Pennsylvania](../non-compete/us/pennsylvania.md), [Employee Non-Solicitation in Pennsylvania](../non-solicitation/us/pennsylvania.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3155889/socko-d-v-mid-atantic-systems-of-cpa-inc-aplt/#:~:text=In%20the%20context%20of%20requiring,to%20support%20the%20restrictive%20clause.>
 
 ### socko-v-mid-atlantic-systems-of-cpa-inc-more-specifically-the-mere-continuation-974571c3 {#socko-v-mid-atlantic-systems-of-cpa-inc-more-specifically-the-mere-continuation-974571c3}

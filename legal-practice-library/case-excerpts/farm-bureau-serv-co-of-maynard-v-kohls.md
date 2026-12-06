@@ -3,28 +3,40 @@ type: Case Excerpt
 title: Farm Bureau Serv. Co. of Maynard v. Kohls
 description: >-
   Farm Bureau Serv. Co. of Maynard v. Kohls, 203 N.W.2d 209 (Iowa 1972). —
-  quoted in 2 document(s).
+  quoted in 3 document(s).
 citation: 'Farm Bureau Serv. Co. of Maynard v. Kohls, 203 N.W.2d 209 (Iowa 1972).'
 resource: >-
   https://www.courtlistener.com/opinion/1935888/farm-bureau-service-co-of-maynard-v-kohls/
-timestamp: '2026-06-12'
+timestamp: '2026-12-04'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/iowa'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/non-compete/us/iowa'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/non-solicitation/us/iowa'
 tags:
   - case-law
   - non-compete
+  - non-solicitation
 ---
 
 # Farm Bureau Serv. Co. of Maynard v. Kohls
 
 *Farm Bureau Serv. Co. of Maynard v. Kohls, 203 N.W.2d 209 (Iowa 1972).*
 
-Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
+
+### farm-bureau-serv-co-of-maynard-v-kohls-ehlers-is-however-authority-for-the-44ef2056 {#farm-bureau-serv-co-of-maynard-v-kohls-ehlers-is-however-authority-for-the-44ef2056}
+
+> Ehlers is however authority for the proposition continuing employment for an indefinite period is sufficient consideration to support a covenant not to compete.
+
+- supports: `covered-workers-and-agreements`
+- source_cards: `kohls-continued-employment-consideration`
+- cited_by: [Employee Non-Solicitation Agreements in Iowa](../non-solicitation/us/iowa.md)
+- link_to_source: <https://www.courtlistener.com/opinion/1935888/farm-bureau-service-co-of-maynard-v-kohls/#:~:text=Ehlers%20is%20however%20authority%20for,a%20covenant%20not%20to%20compete.>
 
 ### farm-bureau-serv-co-of-maynard-v-kohls-in-ehlers-the-contract-was-not-f6f850b5 {#farm-bureau-serv-co-of-maynard-v-kohls-in-ehlers-the-contract-was-not-f6f850b5}
 

@@ -1,0 +1,111 @@
+---
+type: State Law Practice Guide
+title: Employee Non-Solicitation Agreements in West Virginia
+description: >-
+  West Virginia applies common-law reasonableness to customer restraints. A
+  federal trial ruling illustrates the risk of extending a recruitment covenant
+  to every employee of an employer and its affiliates.
+resource: 'https://openagreements.org/practice-guides/non-solicitation/us/west-virginia'
+timestamp: '2026-12-04'
+tags:
+  - non-solicitation
+  - West Virginia
+---
+
+# Employee Non-Solicitation Agreements in West Virginia[^about]
+
+West Virginia applies common-law reasonableness to customer restraints. A federal trial ruling illustrates the risk of extending a recruitment covenant to every employee of an employer and its affiliates.
+
+## When is a customer non-solicitation covenant enforceable in West Virginia? {#customer-non-solicitation}
+
+**Short answer.** Under West Virginia common law, the employer must identify a protectable interest in relation to the employee and show that the customer covenant reasonably and fairly protects it. The employee bears the burden of showing an unjust restriction on the business activity the employee seeks to pursue [^wood-nonpiracy-test].
+
+In *Wood*, the Supreme Court of Appeals affirmed summary judgment that a two-year insurance covenant covering Acordia's customers and prospects the employee had contacted at work was valid and enforceable. Acordia proved an interest in those accounts and confidential information about insurance needs, histories and policy expirations [^wood-protected-insurance-information]. The employees could immediately continue working in insurance. The absence of a territorial limit supported validity in that setting [^wood-insurance-accounts][^wood-geographic-scope].
+
+A targeted restriction can protect customer relationships while leaving the employee free to compete. Account limits tied to the employee's work or access to relationship-specific information help show why the employer needs the restraint. Under *Wood*’s reasonable-fit factor, the employer must justify the duration by reference to the interest it protects. The two-year term upheld there reflects the insurance record before the court [^wood-nonpiracy-test][^wood-insurance-accounts]. A 2023 practitioner survey reads *Wood* as supporting targeted customer and confidential-information restraints that leave the employee free to compete in the same market [^fox-customer-scope].
+
+## When is an employee non-recruitment covenant enforceable in West Virginia? {#employee-non-recruitment}
+
+**Short answer.** A federal district court applying West Virginia law rejected a one-year covenant covering direct or indirect recruitment of any employee of the employer or its affiliates, where the proven interests were limited to the executive's own division [^elgin-personnel-scope].
+
+The district court applied *Wood*’s customer and confidential-information framework to the personnel clause at summary judgment. Our review found no reported West Virginia appellate decision deciding the enforceability of a covenant limited to employee recruiting. A restriction tied to workers the departing employee supervised or worked with gives the employer a narrower basis for showing how targeted recruitment could harm a concrete interest [^elgin-personnel-scope].
+
+The [Fourth Circuit heard argument in the appeal](https://www.ca4.uscourts.gov/cal/oanotice20260507.pdf) on May 6, 2026 (No. 25-1834). No published disposition was located as of December 5, 2026. Any Fourth Circuit prediction of West Virginia law would carry persuasive weight in West Virginia state courts.
+
+An agreement between businesses to refrain from recruiting or hiring each other's workers raises a separate antitrust question. Interstate arrangements can implicate federal antitrust law, and W. Va. Code § 47-18-3(a) addresses agreements in restraint of trade or commerce in the state. Analyze the businesses' agreement under those rules independently of any covenant between a worker and an employer [^wv-antitrust-restraint][^doj-intercompany-no-poach].
+
+## What counts as solicitation under a West Virginia employee covenant? {#solicitation-conduct}
+
+**Short answer.** For a West Virginia clause limited to solicitation, targeted efforts to win a covered account or induce a covered worker to leave provide a stronger basis for a breach claim, and broader wording raises a separate enforceability question [^wood-covered-solicitation][^elgin-indirect-conduct].
+
+A former employee asking a covered customer to move its account presents a stronger argument for breach than a general advertisement or a response to an unsolicited inquiry. Relevant facts include who initiated the contact, whom the message targeted and whether it sought a transfer of business. A clause expressly barring acceptance or servicing of unsolicited business restrains additional conduct. *Wood* upheld a customer solicitation restraint on its facts and supplies no categorical rule for inbound work or general advertising [^wood-covered-solicitation].
+
+In *Elgin*, the federal court treated the reach of the clause into a general job posting and assistance to a former colleague as evidence of overbreadth. A clause covering indirect solicitation can specify deliberate outreach through an intermediary. Express exceptions for untargeted advertisements and unsolicited applications clarify what conduct the parties agreed to restrict [^elgin-indirect-conduct].
+
+## Which workers and agreements are covered by West Virginia non-solicitation law? {#covered-workers-agreements}
+
+**Short answer.** West Virginia's Physicians Freedom of Practice Act leaves patient and employee non-solicitation provisions subject to ordinary enforceability review unless the contract provides otherwise [^physician-nonsolicitation-exception].
+
+For physician non-competes subject to § 47-11E-2, the statute sets a one-year limit and a 30-road-mile limit measured from the physician’s primary place of practice with the employer, and voids the covenant when the employer terminates the physician’s employment. Section 47-11E-3(4) leaves genuine non-solicits subject to ordinary enforceability review. The Act applies to physician employment contracts entered into, modified, renewed or extended on or after July 1, 2017. A contract in effect on or before June 30, 2017 stays outside the Act unless one of those triggering events applies [^physician-noncompete-caps][^physician-nonsolicitation-exception][^physician-contract-applicability].
+
+Unless the contract provides otherwise, the Act’s limits do not apply when the physician sold the business or practice to the employer or when the agreement is between physicians who hold one of the ownership or governance roles listed in § 47-11E-4 [^physician-noncompete-exemptions].
+
+For ordinary private-sector employee covenants, West Virginia uses common-law review. The 2024–2025 practitioner reference identifies no general wage threshold or notice requirement for restrictive covenants in West Virginia [^wood-common-law-test][^seyfarth-wv-coverage][^seyfarth-wv-notice].
+
+*Environmental Products* requires new consideration for a non-compete added after employment commenced without the restriction. By analogy, a new benefit documented in the agreement, such as a payment tied to signing, reduces the formation risk for a standalone non-solicit added during employment [^environmental-products-new-consideration].
+
+## Can a West Virginia court narrow an overbroad employee non-solicit? {#reformation}
+
+**Short answer.** An overbroad West Virginia non-solicit risks rejection in full. The state's high court treats facially unreasonable non-competes as void, and a federal district court rejected overbroad customer, supplier and personnel restrictions as written [^reddy-facial-invalidity][^elgin-nonsolicits-unenforceable].
+
+In the non-compete setting, *Reddy* permits narrowing after the covenant clears the facial-reasonableness screen and the employer establishes the interest that needs protection. *Wood* upheld the customer clause as written. The extent to which a West Virginia state court would use *Reddy* to narrow a standalone non-solicit remains unsettled. A severability or reformation clause provides limited assurance where customer, personnel or confidentiality obligations sweep beyond the interest the record supports [^reddy-limited-enforcement][^wood-covenant-upheld][^elgin-nonsolicits-unenforceable]. See the [West Virginia non-compete guide](/practice-guides/non-compete/us/west-virginia) for the facial screen and narrowing sequence.
+
+
+
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-04. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not West Virginia. This article synthesizes West Virginia primary law and is not legal advice from a West Virginia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Employee Non-Solicitation Agreements in West Virginia*, OpenAgreements (last updated December 4, 2026), https://openagreements.org/practice-guides/non-solicitation/us/west-virginia.
+
+[^wood-nonpiracy-test]: **Wood v. Acordia of West Virginia, Inc.** — "Whereas the burden is on the employer with regard to factors (1) and (2) above concerning the showing of a protectable business interest and the reasonableness of the non-piracy provision, the burden in on the employee with regard to factor (3) concerning whether the provision constitutes an unjust restriction." *Wood v. Acordia of W. Va., Inc., 217 W. Va. 406, 618 S.E.2d 415, 422, syl. pt. 6 (2005).* <https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/#:~:text=Whereas%20the%20burden%20is%20on,provision%20constitutes%20an%20unjust%20restriction.>
+
+[^wood-protected-insurance-information]: **Wood v. Acordia of West Virginia, Inc.** — "In this case, Acordia established that it had a protectable business interest in its customer and contacted prospective customer accounts and its ‘confidential information related to customer accounts, insurance needs and histories, information relating to policy expirations, insurance programs and the like,’ and that such interest was reasonably protected by the restrictive covenant." *Wood, 618 S.E.2d at 422 (slip op. at 14).* <https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/#:~:text=In%20this%20case%2C%20Acordia%20established,protected%20by%20the%20restrictive%20covenant.>
+
+[^wood-insurance-accounts]: **Wood v. Acordia of West Virginia, Inc.** — "The covenant provided that, upon termination of employment, such an employee shall not solicit Acordia’s customers, nor solicit the prospective customers the employee contacted while working for Acordia, for a period of two years." *Wood, 618 S.E.2d at 416 (slip op. at 1).* <https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/#:~:text=The%20covenant%20provided%20that%2C%20upon,a%20period%20of%20two%20years.>
+
+[^wood-geographic-scope]: **Wood v. Acordia of West Virginia, Inc.** — "In that regard, the absence of a geographic or territorial limitation in the covenant a fortiori supports its validity." *Wood, 618 S.E.2d at 422 (slip op. at 14).* <https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/#:~:text=In%20that%20regard%2C%20the%20absence,a%20fortiori%20supports%20its%20validity.>
+
+[^fox-customer-scope]: **National Survey on Restrictive Covenants** — "Non-solicitation provisions that are less restrictive and designed to prevent the solicitation of any employer’s customers or use of employer’s confidential information while competing in the same market will be enforced." *Fox Rothschild LLP, Securities Industry and Labor & Employment Practice Groups, National Survey on Restrictive Covenants, West Virginia row, Non-Solicitation column & n.472 (June 2023).* <https://foxrothschild.gjassets.com/content/uploads/2024/07/REVNationalSurveyRestrictiveCovenants_June2023.pdf>
+
+[^elgin-personnel-scope]: **Elgin Separation Solutions, LLC v. Dillon** — "Its restriction on direct or indirect solicitation, recruitment, or encouragement of ‘any employee of the Company or its affiliates’ goes beyond safeguarding the Plaintiffs’ protectable business interests in relation to Dillon, which, based on the evidentiary record, are limited to Elgin’s Poca, West Virginia, Division." *Elgin Separation Sols., LLC v. Dillon, No. 2:23-cv-00440, ECF No. 219, at 22, 29–31 (S.D.W. Va. July 25, 2024), appeal No. 25-1834 (4th Cir.).* <https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/2:2023cv00440/237048/219/#:~:text=Its%20restriction%20on%20direct%20or,Elgin%E2%80%99s%20Poca%2C%20West%20Virginia%2C%20Division.>
+
+[^wv-antitrust-restraint]: **West Virginia Antitrust Act — Contracts and combinations in restraint of trade** — "Every contract, combination in the form of trust or otherwise, or conspiracy in restraint of trade or commerce in this state shall be unlawful." *W. Va. Code § 47-18-3(a).* <https://code.wvlegislature.gov/47-18-3/>
+
+[^doj-intercompany-no-poach]: **Antitrust Guidelines for Business Activities Affecting Workers** — "Even if criminal charges are not pursued, these agreements may also be subject to civil liability. 9 Such agreements can violate the antitrust laws whether they are informal or formal, written or unwritten, or spoken or unspoken.10 Examples include: • agreements between businesses, or between individuals at different businesses, about workers’ salaries or other terms of compensation, such as bonuses, benefits, or other terms of employment, either at a specific level or within a range (sometimes called ‘wage-fixing agreements’); and • agreements between businesses, or between individuals at different businesses, not to hire, solicit, and/or otherwise compete for current, former, or potential workers (sometimes called ‘no-poach’ agreements, which may also be referred to as ‘no-hire’ or ‘no-solicit’ 11 or ‘market allocation’ agreements)." *U.S. Dep't of Justice & Fed. Trade Comm'n, Antitrust Guidelines for Business Activities Affecting Workers § 1 (Jan. 16, 2025).* <https://www.justice.gov/atr/media/1384596/dl>
+
+[^wood-covered-solicitation]: **Wood v. Acordia of West Virginia, Inc.** — "The covenant provided that, upon termination of employment, such an employee shall not solicit Acordia’s customers, nor solicit the prospective customers the employee contacted while working for Acordia, for a period of two years." *Wood, 618 S.E.2d at 416 (slip op. at 1).* <https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/#:~:text=The%20covenant%20provided%20that%2C%20upon,a%20period%20of%20two%20years.>
+
+[^elgin-indirect-conduct]: **Elgin Separation Solutions, LLC v. Dillon** — "Moreover, the limit on indirect conduct is so broad as to encompass even the innocuous posting of a job opening on a third-party platform or the provision of assistance to a former colleague who wishes to seek employment elsewhere—both hotly contested issues in this case." *Elgin, No. 2:23-cv-00440, ECF No. 219, at 31.* <https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/2:2023cv00440/237048/219/#:~:text=Moreover%2C%20the%20limit%20on%20indirect,contested%20issues%20in%20this%20case.>
+
+[^physician-nonsolicitation-exception]: **Physicians Freedom of Practice Act — Enforceability of other provisions** — "Provided that the contract does not state otherwise, nothing in this article limits the enforceability of: (1) Provisions prohibiting a physician from taking any property, patient lists or records of the employer with him or her upon the termination or expiration of the contract; (2) Provisions requiring a physician to repay an employer all or a portion of: (A) A loan; (B) Relocation expenses; (C) A signing bonus; (D) Remuneration to induce the physician to relocate or establish a physician practice in a specific geographic area; or (E) Recruiting, education and training expenses; (3) A nondisclosure provision relating to confidential information and trade secrets; (4) A nonsolicitation provision with respect to patients and employees of the employer;" *W. Va. Code § 47-11E-3, introductory language & (4).* <https://code.wvlegislature.gov/47-11E-3/>
+
+[^physician-noncompete-caps]: **Physicians Freedom of Practice Act — Limitation on contractual provisions** — "(a) A covenant not to compete contained in a contract between a physician and an employer shall be limited to not more than: (1) One year in duration; and (2) Thirty road miles from the physician’s primary place of practice with the employer. (b) A covenant not to compete shall be void and unenforceable upon the termination of the physician’s employment by the employer." *W. Va. Code § 47-11E-2(a)–(b).* <https://code.wvlegislature.gov/47-11E-2/>
+
+[^physician-contract-applicability]: **Physicians Freedom of Practice Act — Applicability** — "This article applies to any contract between a physician and his or her employer entered into, modified, renewed or extended on or after July 1, 2017: Provided, That the provisions of this article do not otherwise apply to or abrogate any contract in effect on or before June 30, 2017." *W. Va. Code § 47-11E-5.* <https://code.wvlegislature.gov/47-11E-5/>
+
+[^physician-noncompete-exemptions]: **Physicians Freedom of Practice Act — Exemptions to limitations** — "The limitations set forth in this article do not apply to any of the following unless the contract terms provide otherwise: (1) In the case where the physician has sold his or her business or practice in the form of a sale of assets, stock, membership interests or otherwise to his or her employer; or (2) To contracts between physicians who are shareholders, owners, partners, members or directors of a health care practice." *W. Va. Code § 47-11E-4.* <https://code.wvlegislature.gov/47-11E-4/>
+
+[^wood-common-law-test]: **Wood v. Acordia of West Virginia, Inc.** — "Whereas the burden is on the employer with regard to factors (1) and (2) above concerning the showing of a protectable business interest and the reasonableness of the non-piracy provision, the burden in on the employee with regard to factor (3) concerning whether the provision constitutes an unjust restriction." *Wood v. Acordia of W. Va., Inc., 217 W. Va. 406, 618 S.E.2d 415, 422, syl. pt. 6 (2005).* <https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/#:~:text=Whereas%20the%20burden%20is%20on,provision%20constitutes%20an%20unjust%20restriction.>
+
+[^seyfarth-wv-coverage]: **50-State Non-Compete Desktop Reference, 2024–2025 Edition** — "No Wage thresholds for restrictive covenants? No Notice requirements for use of restrictive covenant?" *Seyfarth Shaw LLP, Trade Secrets, Computer Fraud, and Non-Competes Practice Group, 50-State Non-Compete Desktop Reference 59 (2024–2025 ed.), West Virginia entry.* <https://www.seyfarth.com/dir_docs/documents/brochures/50-State-Non-Compete-Desktop-Reference-2024-2025-Edition.pdf>
+
+[^seyfarth-wv-notice]: **50-State Non-Compete Desktop Reference, 2024–2025 Edition** — "No Notice requirements for use of restrictive covenant? No Prohibitions on foreign venue / choice-of-law provision?" *Seyfarth Shaw LLP, Trade Secrets, Computer Fraud, and Non-Competes Practice Group, 50-State Non-Compete Desktop Reference 59 (2024–2025 ed.), West Virginia entry.* <https://www.seyfarth.com/dir_docs/documents/brochures/50-State-Non-Compete-Desktop-Reference-2024-2025-Edition.pdf>
+
+[^environmental-products-new-consideration]: **Environmental Products Co. v. Duncan** — "If a covenant not to compete is contracted after employment has been commenced without restriction, there must be new consideration to support it." *Env't Prods. Co. v. Duncan, 168 W. Va. 349, 285 S.E.2d 889, 890 (1981).* <https://www.courtlistener.com/opinion/8217635/environmental-products-co-v-duncan/#:~:text=If%20a%20covenant%20not%20to,new%20consideration%20to%20support%20it.>
+
+[^reddy-facial-invalidity]: **Reddy v. Community Health Foundation of Man** — "If the covenant is unreasonable on its face, then it is utterly void and unenforceable." *Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906, 915 (1982).* <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=If%20the%20covenant%20is%20unreasonable,is%20utterly%20void%20and%20unenforceable.>
+
+[^elgin-nonsolicits-unenforceable]: **Elgin Separation Solutions, LLC v. Dillon** — "The Court finds that the ‘NonSolicitation’ provisions are also unreasonable and unenforceable. Thus, no genuine issue of material fact remains as to Count V, and summary judgment is appropriate." *Elgin, No. 2:23-cv-00440, ECF No. 219, at 31.* <https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/2:2023cv00440/237048/219/#:~:text=The%20Court%20finds%20that%20the%20%E2%80%9CNonSolicitation%E2%80%9D,and%20summary%20judgment%20is%20appropriate.>
+
+[^reddy-limited-enforcement]: **Reddy v. Community Health Foundation of Man** — "Pursuant to that analysis, the court may narrow the covenant so that it conforms to the actual requirements of the parties." *Reddy, 298 S.E.2d at 916.* <https://www.courtlistener.com/opinion/1309110/reddy-v-community-health-foundation-of-man/#:~:text=Pursuant%20to%20that%20analysis%2C%20the,actual%20requirements%20of%20the%20parties.>
+
+[^wood-covenant-upheld]: **Wood v. Acordia of West Virginia, Inc.** — "Upon all of the above, this Court is of the opinion that the circuit court was correct in its conclusion that the restrictive covenant contained within the Employment Agreement executed by the appellants constituted a valid and enforceable non-piracy agreement." *Wood, 618 S.E.2d at 422 (slip op. at 14–15, validity ruling at 14).* <https://www.courtlistener.com/opinion/1289040/wood-v-acordia-of-west-virginia-inc/#:~:text=Upon%20all%20of%20the%20above%2C,valid%20and%20enforceable%20non%2Dpiracy%20agreement.>
+
+[Directory index](index.md)
