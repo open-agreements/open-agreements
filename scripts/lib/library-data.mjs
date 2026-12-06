@@ -10,10 +10,10 @@ export const REPO_ROOT = resolve(__dirname, "../..");
 
 // The Legal Practice Library is a one-way OKF projection synced from
 // UseJunior/legal-explainer (see legal-practice-library/index.md + NOTICE). We
-// only READ it here. `index.md` (section navigation) and `log.md` (provenance)
-// are reserved scaffolding, never counted as content documents.
+// only READ it here. Directory navigation and provenance files are scaffolding,
+// never counted as content documents.
 export const LIBRARY_DIR = "legal-practice-library";
-const RESERVED_FILES = new Set(["index.md", "log.md"]);
+const RESERVED_FILES = new Set(["README.md", "index.md", "log.md"]);
 
 // Curated section metadata. Labels, blurbs, and the live topic-landing URL are
 // authored here; document COUNTS are always computed from the committed tree so
