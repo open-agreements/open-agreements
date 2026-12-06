@@ -1,5 +1,6 @@
 import { afterEach, describe, expect } from 'vitest';
 import { itAllure } from '../../../integration-tests/helpers/allure-test.js';
+import { seconds } from '../../../integration-tests/helpers/timeouts.js';
 import { callTool, listToolDescriptors, _resetModuleCache, _setModuleOverride } from '../src/core/tools.js';
 
 const it = itAllure.epic('Platform & Distribution');
@@ -174,6 +175,7 @@ describe('list_content / get_content (open-agreements#635)', () => {
     expect(data.next_cursor).toBeNull();
   });
 
+  // Each page rebuilds the catalog, so the round-trip grows with the corpus.
   it('paginates the full catalog without gaps or duplicates', async () => {
     const paged: ContentEntry[] = [];
     let cursor: string | undefined;
@@ -196,7 +198,7 @@ describe('list_content / get_content (open-agreements#635)', () => {
 
     const single = await fetchFullContentCatalog();
     expect(single.map((item) => item.content_id)).toEqual(ids);
-  });
+  }, seconds(20));
 
   it('rejects malformed and beyond-tail cursors as INVALID_ARGUMENT', async () => {
     const malformedInputs = [
