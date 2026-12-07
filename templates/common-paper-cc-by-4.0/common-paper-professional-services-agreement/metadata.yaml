@@ -87,9 +87,17 @@ fields:
     type: string
     description: Numeric duration for the SOW term (e.g. "6", "12")
     section: Terms
+  - name: rejection_period_unit
+    type: string
+    description: Time unit for the deliverable rejection period (for example, business days)
+    section: Deliverables
   - name: rejection_period_value
     type: string
     description: Number of time units for the deliverable rejection period
+    section: Deliverables
+  - name: resubmission_period_unit
+    type: string
+    description: Time unit for the deliverable resubmission period (for example, business days)
     section: Deliverables
   - name: resubmission_period_value
     type: string

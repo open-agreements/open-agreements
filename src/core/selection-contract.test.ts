@@ -15,7 +15,6 @@ const baaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-busines
 const dpaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-data-processing-agreement');
 const icaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-independent-contractor-agreement');
 const psaSource = resolve('templates/bonterms-cc0-1.0/bonterms-professional-services-agreement');
-const slaOrderFormSource = resolve('templates/common-paper-cc-by-4.0/common-paper-order-form-with-sla');
 const designPartnerSource = resolve('templates/common-paper-cc-by-4.0/common-paper-design-partner-agreement');
 const evidence = resolve('.cache/common-paper-declarative');
 const temporaryDirectories: string[] = [];
@@ -150,19 +149,21 @@ describe('Common Paper source-generated selection contract pilot', () => {
     writeFileSync(recipe, readFileSync(recipe, 'utf8').replace('psa-cover-page.docx', 'changed-cover-page.docx'));
     await expect(fillSelectionContract(dir, contract, {}, join(dir, 'output.docx'))).rejects.toThrow('Contract/source mismatch');
   });
-  it('rejects ambiguous literal replacements instead of preserving legacy SLA corruption', async () => {
-    await expect(compileSelectionContract(slaOrderFormSource)).rejects.toThrow('Literal replacement must match exactly one authored paragraph');
+  it('rejects the ambiguous literal replacement in the Design Partner Agreement', async () => {
     await expect(compileSelectionContract(designPartnerSource)).rejects.toThrow('Literal replacement must match exactly one authored paragraph');
   });
-  it('rejects two literal replacement occurrences in one authored paragraph', async () => {
-    const dir = temporaryDirectory('oa-same-paragraph-replacement-');
+  it.each([
+    ['one paragraph', '<w:p><w:r><w:t>SAME_TOKEN SAME_TOKEN</w:t></w:r></w:p>'],
+    ['two paragraphs', '<w:p><w:r><w:t>SAME_TOKEN</w:t></w:r></w:p>'.repeat(2)],
+  ])('rejects two literal replacement occurrences in %s', async (_label, paragraphs) => {
+    const dir = temporaryDirectory('oa-ambiguous-replacement-');
     cpSync(source, dir, { recursive: true });
     writeFileSync(join(dir, 'replacements.json'), JSON.stringify({ SAME_TOKEN: '{effective_date}' }));
     const template = join(dir, 'template.docx');
     const zip = new AdmZip(template);
     const document = zip.getEntry('word/document.xml')!;
     const xml = document.getData().toString('utf8').replace(
-      '</w:body>', '<w:p><w:r><w:t>SAME_TOKEN SAME_TOKEN</w:t></w:r></w:p></w:body>',
+      '</w:body>', `${paragraphs}</w:body>`,
     );
     zip.updateFile('word/document.xml', Buffer.from(xml));
     zip.writeZip(template);

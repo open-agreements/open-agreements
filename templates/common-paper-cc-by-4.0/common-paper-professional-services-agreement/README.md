@@ -22,6 +22,10 @@ A professional services agreement based on [Common Paper's](https://commonpaper.
 | `term_duration_unit` | string | no | Duration unit for term |
 | `custom_end_date` | string | no | Custom end date |
 | `payment_terms` | string | yes | Payment terms |
+| `rejection_period_value` | string | no | Length of the deliverable rejection period |
+| `rejection_period_unit` | string | no | Time unit for the deliverable rejection period |
+| `resubmission_period_value` | string | no | Length of the deliverable resubmission period |
+| `resubmission_period_unit` | string | no | Time unit for the deliverable resubmission period |
 | `invoice_frequency_unit` | string | no | Invoice frequency unit |
 | `fill_in_value` | string | no | General fill-in value |
 | `fill_in_detail` | string | no | Additional detail |

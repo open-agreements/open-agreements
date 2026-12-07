@@ -19,6 +19,8 @@ A cloud service agreement with AI provisions based on [Common Paper's](https://c
 | `cloud_service` | string | yes | Description of the cloud service |
 | `custom_start_date` | string | no | Custom start date |
 | `subscription_period` | string | yes | Length of access to the service |
+| `pilot_modifications_detail` | string | no | Agreed changes that apply only during the Pilot Period. Printed when `pilot_modifications` is true. |
+| `pilot_fee_amount` | string | no | Fee for a paid Pilot Period, separate from the subscription fee |
 | `pilot_period` | string | no | Length of pilot/trial period |
 | `fees` | string | no | Subscription fee amount |
 | `fee_unit` | string | no | Fee billing unit |

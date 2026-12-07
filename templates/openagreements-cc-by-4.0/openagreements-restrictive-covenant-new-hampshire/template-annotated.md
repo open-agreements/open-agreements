@@ -224,7 +224,7 @@ The RSA 275:70-a exclusion turns on the worker's hourly rate against 200 percent
 
 ### Clinician practice restrictions
 
-A geographic practice ban directed at a covered New Hampshire clinician is void as to that restriction. Separate statutes reach physicians, nurses, advanced practice registered nurses, and podiatrists — the advanced-practice-registered-nurse statute effective August 23, 2025 — and each voids the geographic restriction while preserving the remaining provisions of the contract; licensure, not job title, is the test, so the covered class is wider than any single worker-category label. Where the real concern is information protection rather than practice location, a separate confidentiality and trade-secret provision reaches that concern, and these statutes leave it intact.
+An agreement that classifies a covered clinician solely by job title can retain a void geographic practice restriction despite the clinician's qualifying license, including in a physician associate's agreement made or renewed on or after July 7, 2026. Where the real concern is information protection rather than practice location, a separate confidentiality and trade-secret provision reaches that concern, and these statutes leave it intact.
 
 ### Conveyance of the covenant on an asset sale
 
