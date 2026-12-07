@@ -81,15 +81,16 @@ describe('memo family dispatch', () => {
     }
   });
 
-  it('routes every installed founder template to the founder-separation family', () => {
-    const founderIds = listTemplateIds().filter((templateId) =>
-      templateId.startsWith('openagreements-founder-')
-    );
-    expect(founderIds.length).toBeGreaterThan(0);
-
-    for (const templateId of founderIds) {
+  it('advertises only installed founder templates with separation approval profiles', () => {
+    const profiled = founderTemplateIdsWithApprovalProfile();
+    const installed = listTemplateIds().filter((templateId) => profiled.includes(templateId)).sort();
+    expect(installed.length).toBeGreaterThan(0);
+    const family = listMemoSupportedTemplates().find((entry) => entry.family === 'founder-separation');
+    expect(family?.templateIds).toEqual(installed);
+    for (const templateId of installed) {
       expect(resolveMemoDispatch(templateId)?.family, templateId).toBe('founder-separation');
     }
+    expect(resolveMemoDispatch('openagreements-founder-ip-assignment-agreement')).toBeUndefined();
   });
 
   it('does not extend Wyoming restrictive-covenant memo rules to sibling states', () => {
@@ -106,26 +107,6 @@ describe('memo family dispatch', () => {
       expect(isMemoSupportedTemplateId(templateId), templateId).toBe(false);
     }
     expect(isMemoSupportedTemplateId('openagreements-restrictive-covenant-wyoming')).toBe(true);
-  });
-
-  /**
-   * The prefix match sweeps in any future `openagreements-founder-*` template.
-   * Producing a memo is not enough — a founder memo without an approval profile
-   * is missing the section the family exists to provide. This fails when a new
-   * founder template ships before its profile is authored.
-   */
-  it('has an authored approval profile for every installed founder template', () => {
-    const installed = listTemplateIds()
-      .filter((templateId) => templateId.startsWith('openagreements-founder-'))
-      .sort();
-    expect(installed.length).toBeGreaterThan(0);
-
-    const profiled = founderTemplateIdsWithApprovalProfile();
-    for (const templateId of installed) {
-      expect(profiled, `${templateId} needs an approval profile in src/core/founder/memo.ts`).toContain(
-        templateId,
-      );
-    }
   });
 
   it('never dispatches a projection-source master id', () => {

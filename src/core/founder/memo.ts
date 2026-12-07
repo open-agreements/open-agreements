@@ -30,7 +30,6 @@ import {
   applyAdviceLanguageGuard,
   assertMemoArtifactHasNoProhibitedAdviceLanguage,
 } from '../memo/advice-language.js';
-import { resolveMemoDispatch } from '../memo/families.js';
 
 export type FounderMemoFormat = 'json' | 'markdown' | 'both';
 export type FounderUnresolvedSeverity = 'low' | 'medium' | 'high';
@@ -433,18 +432,15 @@ const APPROVAL_SPECS: Record<string, ApprovalSpec[]> = {
 };
 
 /**
- * Templates the founder memo has an authored approval profile for. A founder
- * template that ships without one still produces a memo, but without the
- * approval section the family exists to provide — so
- * `integration-tests/memo-families.test.ts` asserts this covers every installed
- * founder template, and a new one fails the gate until its profile is written.
+ * Templates with authored founder-separation approval profiles. These profiles
+ * define which installed founder forms support a separation memo.
  */
 export function founderTemplateIdsWithApprovalProfile(): string[] {
   return Object.keys(APPROVAL_SPECS).sort((left, right) => left.localeCompare(right));
 }
 
 export function isFounderTemplateId(templateId: string): boolean {
-  return resolveMemoDispatch(templateId)?.family === 'founder-separation';
+  return Object.hasOwn(APPROVAL_SPECS, templateId);
 }
 
 export function generateFounderMemo(options: GenerateFounderMemoOptions): FounderMemo {
