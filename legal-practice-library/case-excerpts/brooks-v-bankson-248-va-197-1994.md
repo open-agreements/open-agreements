@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Brooks v. Bankson, 248 Va. 197, 445 S.E.2d 473 (1994).'
 resource: 'https://www.courtlistener.com/opinion/1310993/brooks-v-bankson/'
-timestamp: '2026-11-24'
+timestamp: '2026-12-06'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/virginia'

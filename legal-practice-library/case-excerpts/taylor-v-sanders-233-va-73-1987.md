@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Taylor v. Sanders, 233 Va. 73, 353 S.E.2d 745 (1987).'
 resource: 'https://www.courtlistener.com/opinion/1393764/taylor-v-sanders/'
-timestamp: '2026-11-24'
+timestamp: '2026-12-06'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/virginia'

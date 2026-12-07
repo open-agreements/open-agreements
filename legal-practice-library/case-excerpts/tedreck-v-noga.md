@@ -1,16 +1,20 @@
 ---
 type: Case Excerpt
 title: Tedreck v. Noga
-description: 'Tedreck v. Noga, 6 A.S.R.3d 13 (Trial Div. 2002). — quoted in 1 document(s).'
+description: 'Tedreck v. Noga, 6 A.S.R.3d 13 (Trial Div. 2002). — quoted in 2 document(s).'
 citation: 'Tedreck v. Noga, 6 A.S.R.3d 13 (Trial Div. 2002).'
 resource: >-
   https://asbar.org/case-law/bill-tedreckvpoufa-noga-and-niko-nogaaka-falaniko-noga/
-timestamp: '2026-11-29'
+timestamp: '2026-12-05'
 document_references:
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/american-samoa
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/american-samoa'
 tags:
   - case-law
+  - expense-reimbursement
   - stay-or-pay
 ---
 
@@ -18,7 +22,7 @@ tags:
 
 *Tedreck v. Noga, 6 A.S.R.3d 13 (Trial Div. 2002).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -53,18 +57,18 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > The loan was certainly part of the employment package.
 
-- supports: `enforcement`, `repayment-enforceability`
-- source_cards: `as-sop-tedreck-package-enf`, `as-sop-tedreck-package-enforce`
-- cited_by: [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
+- supports: `enforcement`, `repayment-enforceability`, `waiver`
+- source_cards: `as-er-tedreck-package-waiver`, `as-sop-tedreck-package-enf`, `as-sop-tedreck-package-enforce`
+- cited_by: [Employee Expense Reimbursement in American Samoa](../expense-reimbursement/us/american-samoa.md), [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/bill-tedreckvpoufa-noga-and-niko-nogaaka-falaniko-noga/>
 
 ### tedreck-v-noga-therefore-in-addition-to-the-employment-a82d97d0 {#tedreck-v-noga-therefore-in-addition-to-the-employment-a82d97d0}
 
 > Therefore, in addition to the employment contract being at-will, and in addition to that contract being terminated with reasonable notice, this new agreement, requiring them to repay $5,975.00 at a rate of at least $100.00 a week, created an obligation for repayment.
 
-- supports: `clawback-earned-comp`, `repayment-enforceability`, `safest-structure`
-- source_cards: `as-sop-tedreck-new-agreement-claw`, `as-sop-tedreck-new-agreement-enf`, `as-sop-tedreck-new-agreement-safest`
-- cited_by: [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
+- supports: `clawback-earned-comp`, `repayment-enforceability`, `safest-structure`, `waiver`
+- source_cards: `as-er-tedreck-agreement-waiver`, `as-sop-tedreck-new-agreement-claw`, `as-sop-tedreck-new-agreement-enf`, `as-sop-tedreck-new-agreement-safest`
+- cited_by: [Employee Expense Reimbursement in American Samoa](../expense-reimbursement/us/american-samoa.md), [Stay-or-Pay and Employee Repayment in American Samoa](../stay-or-pay/us/american-samoa.md)
 - link_to_source: <https://asbar.org/case-law/bill-tedreckvpoufa-noga-and-niko-nogaaka-falaniko-noga/>
 
 [Directory index](index.md)

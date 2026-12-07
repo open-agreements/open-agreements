@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Mays v. Midnite Dreams, 300 Neb. 485, 915 N.W.2d 71 (2018)'
 resource: 'https://www.courtlistener.com/opinion/4541306/mays-v-midnite-dreams/'
-timestamp: '2026-11-29'
+timestamp: '2026-12-06'
 document_references:
   - type: State Law Practice Guide
     resource: >-

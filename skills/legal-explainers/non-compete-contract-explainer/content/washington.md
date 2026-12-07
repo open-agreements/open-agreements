@@ -2,10 +2,10 @@
 jurisdiction: "Washington"
 slug: washington
 countryCode: US
-content_packaged_at: "2026-12-06"
-law_checked_through: "2026-09-30"
+content_packaged_at: "2026-12-07"
+law_checked_through: "2026-12-06"
 human_reviewed_at: null
-next_review_due: "2027-03-29"
+next_review_due: "2027-06-04"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/washington
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/washington · **Snapshot as of:** 2026-12-06 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/washington · **Snapshot as of:** 2026-12-07 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Washington[^about]
 
@@ -29,7 +29,7 @@ Washington State enforces employee non-competes today only above high, inflation
 | Question | Washington |
 | --- | --- |
 | **Are non-competes enforceable?** | Employee non-competes limited by an income threshold |
-| **Bottom line** | Employee non-competes are void unless earnings exceed an inflation-adjusted threshold ($126,858.83 in 2026); a near-total ban takes effect June 30, 2027. |
+| **Bottom line** | Employee non-competes are void unless earnings exceed an inflation-adjusted threshold ($126,858.83 in 2026; $131,326.59 from Jan. 1 to June 29, 2027); a near-total ban takes effect June 30, 2027. |
 | **Main law or case** | RCW 49.62.020(1)(b). |
 | **Main exceptions** | Confidentiality, trade-secret, qualifying sale-of-business and franchise covenants; narrow non-solicits |
 | **When the ban took effect** | Near-total ban effective June 30, 2027 (ESHB 1155) |
@@ -42,9 +42,9 @@ Washington State enforces employee non-competes today only above high, inflation
 
 ## Are employee non-compete agreements enforceable in Washington? {#employee-non-compete-enforceability}
 
-**Short answer.** Today, only narrowly — and not for long. Washington's Noncompetition Covenants Act, chapter 49.62 RCW, makes an employee non-compete void unless the employer clears every statutory condition, including an earnings threshold that exceeds $126,858.83 for 2026 [^rcw-020-void-conditions][^lni-thresholds-enforceability]. A near-total ban on all non-competition covenants then takes effect on June 30, 2027 [^eshb1155-intent-enforceability][^eshb1155-effective-date-enforceability].
+**Short answer.** Today, only narrowly — and not for long. Washington's Noncompetition Covenants Act, chapter 49.62 RCW, makes an employee non-compete void unless the employer clears every statutory condition, including earnings above an inflation-adjusted threshold: more than $126,858.83 for 2026, and more than $131,326.59 from January 1 through June 29, 2027 [^rcw-020-void-conditions][^lni-thresholds-enforceability][^lni-2027-thresholds-enforceability]. A near-total ban on all non-competition covenants then takes effect on June 30, 2027 [^eshb1155-intent-enforceability][^eshb1155-effective-date-enforceability].
 
-The governing statute is RCW 49.62.020. It does not balance reasonableness the way the common law does; it lists conditions, and a covenant that misses any one of them is void and unenforceable as a matter of law. The conditions include a timely written disclosure, independent consideration for any post-hire covenant, an earnings threshold, and layoff compensation, with a separate eighteen-month outer limit on duration [^rcw-020-all-conditions].
+The governing statute is RCW 49.62.020. It does not balance reasonableness the way the common law does; it lists conditions, and a covenant that misses any one of them is void and unenforceable as a matter of law. The conditions include a timely written disclosure, independent consideration for any post-hire covenant, an earnings threshold, and layoff compensation [^rcw-020-all-conditions]. Separately, under the version in force until June 30, 2027, a court or arbitrator must presume a duration longer than eighteen months after termination unreasonable, a presumption the party seeking enforcement can rebut [^rcw-020-duration-enforceability].
 
 Two dates frame everything below. Covenants entered into now are governed by chapter 49.62 RCW as amended by Substitute Senate Bill 5935, effective June 6, 2024 [^ssb5935-amendments]. On June 30, 2027, Engrossed Substitute House Bill 1155 replaces that conditional regime with a near-total ban that voids non-competes regardless of income and adds an employer notice duty [^eshb1155-intent-enforceability][^eshb1155-effective-date-enforceability].
 
@@ -52,20 +52,20 @@ Two dates frame everything below. Covenants entered into now are governed by cha
 
 ## When does a Washington employee earn enough to be bound by a non-compete? {#earnings-threshold}
 
-**Short answer.** Only when annualized earnings exceed the inflation-adjusted threshold, which is $126,858.83 for 2026. The statutory floor is $100,000, but RCW 49.62.040 requires the Department of Labor & Industries to raise it each year for inflation [^rcw-020-threshold][^rcw-040-adjustment][^lni-thresholds-earnings-threshold].
+**Short answer.** Only when annualized earnings exceed the inflation-adjusted threshold, which is $126,858.83 for 2026 and $131,326.59 from January 1, 2027 until the ban takes effect on June 30, 2027. The statutory floor is $100,000, but RCW 49.62.040 requires the Department of Labor & Industries to adjust it annually for inflation [^rcw-020-threshold][^rcw-040-adjustment][^lni-thresholds-earnings-threshold][^lni-2027-thresholds-earnings-threshold][^eshb1155-effective-date-earnings-threshold].
 
 Earnings are measured from the party seeking enforcement and annualized as of the earlier of the date enforcement is sought or the date of separation [^rcw-010-earnings]. Because the figure is reset annually, the controlling number is the one in effect when the covenant is tested, not the $100,000 base written into the statute [^rcw-040-adjustment][^lni-thresholds-earnings-threshold].
 
 > [!NOTE]
 > **Practice note.**
 >
-> The threshold is a floor, not a safe harbor. Clearing $126,858.83 only removes one of several independent grounds for voiding a covenant — the disclosure, consideration, layoff-pay, and duration rules below still apply, and after June 30, 2027 the threshold disappears entirely under the new ban [^rcw-020-threshold][^eshb1155-effective-date-earnings-threshold].
+> The threshold is a floor, not a safe harbor. Clearing it ($126,858.83 for 2026, $131,326.59 from January 1 through June 29, 2027) only removes one of several independent grounds for voiding a covenant — the disclosure, consideration, layoff-pay, and duration rules below still apply [^rcw-020-threshold][^lni-thresholds-earnings-threshold][^lni-2027-thresholds-earnings-threshold]. Beginning June 30, 2027, earnings no longer make a covered noncompetition covenant enforceable under the new law. Proceedings commenced before June 30, 2027 remain governed by the prior law [^eshb1155-effective-date-earnings-threshold][^rcw-020-effective-2027-earnings-threshold][^eshb1155-prior-law-proceedings-earnings-threshold].
 
 ## Can a Washington independent contractor be bound by a non-compete? {#independent-contractors}
 
-**Short answer.** Only at a much higher earnings level — over $317,147.09 for 2026, against a $250,000 statutory base — and a performer's non-compete is capped at three calendar days [^rcw-030-ic-threshold][^rcw-030-performer][^lni-thresholds-independent-contractors].
+**Short answer.** Until the ban, only at a much higher earnings level — over $317,147.09 for 2026 and over $328,316.49 from January 1 through June 29, 2027, against a $250,000 statutory base — and through June 29, 2027 a performer's non-compete with a performance space, or with a third party scheduling the performer for one, is capped at three calendar days [^rcw-030-ic-threshold][^rcw-030-performer][^lni-thresholds-independent-contractors][^lni-2027-thresholds-independent-contractors]. In proceedings commenced on or after June 30, 2027, covered noncompetition covenants are void regardless of earnings. Proceedings commenced before that date remain governed by prior law [^rcw-020-effective-2027-independent-contractors][^eshb1155-repeals-ic][^eshb1155-effective-date-independent-contractors][^eshb1155-new-law-proceedings-independent-contractors][^eshb1155-prior-law-proceedings-independent-contractors].
 
-RCW 49.62.030 sets a separate, higher threshold for independent contractors, adjusted annually under RCW 49.62.040 just like the employee figure [^rcw-030-ic-threshold][^lni-thresholds-independent-contractors]. It also includes an unusual rule for live entertainment: a covenant between a performer and a performance space cannot exceed three calendar days [^rcw-030-performer].
+RCW 49.62.030 sets a separate, higher threshold for independent contractors, adjusted annually under RCW 49.62.040 just like the employee figure [^rcw-030-ic-threshold][^lni-thresholds-independent-contractors][^lni-2027-thresholds-independent-contractors]. Until June 30, 2027, it also includes an unusual rule for live entertainment: a covenant between a performer and a performance space, or a third party scheduling the performer for one, cannot exceed three calendar days [^rcw-030-performer].
 
 Both of these rules are temporary. ESHB 1155 repeals RCW 49.62.030 outright effective June 30, 2027, after which an independent contractor's non-compete is void regardless of earnings — the same near-total ban that applies to employees [^eshb1155-repeals-ic].
 
@@ -224,17 +224,21 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-09-30. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Washington. This article synthesizes Washington primary law and is not legal advice from a Washington-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Washington*, OpenAgreements (last updated September 30, 2026), https://openagreements.org/practice-guides/non-compete/us/washington.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-06. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Washington. This article synthesizes Washington primary law and is not legal advice from a Washington-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Washington*, OpenAgreements (last updated December 6, 2026), https://openagreements.org/practice-guides/non-compete/us/washington.
 
 [^rcw-020-void-conditions]: **RCW 49.62.020** — "Unless the employee's earnings from the party seeking enforcement, when annualized, exceed one hundred thousand dollars per year." *RCW 49.62.020(1)(b).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.020>
 
 [^lni-thresholds-enforceability]: **Washington State Department of Labor & Industries — Non-Compete Agreements** — "Employees $116,593.18 $120,559.99 $123,394.17 $126,858.83 Independent Contractors $291,482.95 $301,399.98 $308,485.43 $317,147.09" *Wash. Dep't of Labor & Indus., Non-Compete Agreements (earnings thresholds, 2026).* <https://www.lni.wa.gov/workers-rights/workplace-policies/non-compete-agreements>
+
+[^lni-2027-thresholds-enforceability]: **Washington State Department of Labor & Industries — News Release 26-17 (2027 thresholds)** — "Between January and June 2027, the annual salary threshold for employees will be $131,326.59. For independent contractors, the annual salary threshold for the six months will be $328,316.49." *Wash. Dep't of Labor & Indus., News Release 26-17, Washington's Minimum Wage Rises to $17.73 an Hour in 2027 (Sept. 30, 2026).* <https://www.lni.wa.gov/news-events/article/26-17>
 
 [^eshb1155-intent-enforceability]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "The legislature hereby intends to ban noncompetition covenants for all Washington-based workers and businesses." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 1(3).* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
 
 [^eshb1155-effective-date-enforceability]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "This act takes effect June 30, 2027." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 9.* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
 
 [^rcw-020-all-conditions]: **RCW 49.62.020** — "(1) A noncompetition covenant is void and unenforceable: (a)(i) Unless the employer discloses the terms of the covenant in writing to the prospective employee no later than the time of the initial oral or written acceptance of the offer of employment and, if the agreement becomes enforceable only at a later date due to changes in the employee's compensation, the employer specifically discloses that the agreement may be enforceable against the employee in the future; or (ii) If the covenant is entered into after the commencement of employment, unless the employer provides independent consideration for the covenant; (b) Unless the employee's earnings from the party seeking enforcement, when annualized, exceed one hundred thousand dollars per year. This dollar amount must be adjusted annually in accordance with RCW 49.62.040 ; (c) If the employee is terminated as the result of a layoff, unless enforcement of the noncompetition covenant includes compensation equivalent to the employee's base salary at the time of termination for the period of enforcement minus compensation earned through subsequent employment during the period of enforcement." *RCW 49.62.020(1).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.020>
+
+[^rcw-020-duration-enforceability]: **RCW 49.62.020** — "A court or arbitrator must presume that any noncompetition covenant with a duration exceeding eighteen months after termination of employment is unreasonable and unenforceable. A party seeking enforcement may rebut the presumption by proving by clear and convincing evidence that a duration longer than eighteen months is necessary to protect the party's business or goodwill." *RCW 49.62.020(2).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.020>
 
 [^ssb5935-amendments]: **Substitute Senate Bill 5935, ch. 36, Laws of 2024** — "AN ACT Relating to noncompetition covenants" *Substitute Senate Bill 5935, ch. 36, Laws of 2024.* <https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/5935-S.SL.htm>
 
@@ -244,9 +248,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^lni-thresholds-earnings-threshold]: **Washington State Department of Labor & Industries — Non-Compete Agreements** — "Employees $116,593.18 $120,559.99 $123,394.17 $126,858.83 Independent Contractors $291,482.95 $301,399.98 $308,485.43 $317,147.09" *Wash. Dep't of Labor & Indus., Non-Compete Agreements (earnings thresholds, 2026).* <https://www.lni.wa.gov/workers-rights/workplace-policies/non-compete-agreements>
 
-[^rcw-010-earnings]: **RCW 49.62.010** — "annualized and calculated as of the earlier of the date enforcement of the noncompetition covenant is sought or the date of separation from employment" *RCW 49.62.010(1).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.010>
+[^lni-2027-thresholds-earnings-threshold]: **Washington State Department of Labor & Industries — News Release 26-17 (2027 thresholds)** — "Between January and June 2027, the annual salary threshold for employees will be $131,326.59. For independent contractors, the annual salary threshold for the six months will be $328,316.49." *Wash. Dep't of Labor & Indus., News Release 26-17, Washington's Minimum Wage Rises to $17.73 an Hour in 2027 (Sept. 30, 2026).* <https://www.lni.wa.gov/news-events/article/26-17>
 
 [^eshb1155-effective-date-earnings-threshold]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "This act takes effect June 30, 2027." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 9.* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
+
+[^rcw-010-earnings]: **RCW 49.62.010** — "annualized and calculated as of the earlier of the date enforcement of the noncompetition covenant is sought or the date of separation from employment" *RCW 49.62.010(1).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.010>
+
+[^rcw-020-effective-2027-earnings-threshold]: **RCW 49.62.020 (effective June 30, 2027)** — "Beginning on June 30, 2027, all noncompetition covenants are void and unenforceable regardless of when the parties entered into the noncompetition covenant." *RCW 49.62.020(1) (effective June 30, 2027) (as amended by Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.020>
+
+[^eshb1155-prior-law-proceedings-earnings-threshold]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "Legal proceedings commenced before the effective date of this section will be governed by this chapter as amended prior to the effective date of this section." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 7(2) (amending RCW 49.62.100).* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
 
 [^rcw-030-ic-threshold]: **RCW 49.62.030** — "A noncompetition covenant is void and unenforceable against an independent contractor unless the independent contractor's earnings from the party seeking enforcement exceed two hundred fifty thousand dollars per year." *RCW 49.62.030(1).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.030>
 
@@ -254,7 +264,17 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^lni-thresholds-independent-contractors]: **Washington State Department of Labor & Industries — Non-Compete Agreements** — "Employees $116,593.18 $120,559.99 $123,394.17 $126,858.83 Independent Contractors $291,482.95 $301,399.98 $308,485.43 $317,147.09" *Wash. Dep't of Labor & Indus., Non-Compete Agreements (earnings thresholds, 2026).* <https://www.lni.wa.gov/workers-rights/workplace-policies/non-compete-agreements>
 
+[^lni-2027-thresholds-independent-contractors]: **Washington State Department of Labor & Industries — News Release 26-17 (2027 thresholds)** — "Between January and June 2027, the annual salary threshold for employees will be $131,326.59. For independent contractors, the annual salary threshold for the six months will be $328,316.49." *Wash. Dep't of Labor & Indus., News Release 26-17, Washington's Minimum Wage Rises to $17.73 an Hour in 2027 (Sept. 30, 2026).* <https://www.lni.wa.gov/news-events/article/26-17>
+
+[^rcw-020-effective-2027-independent-contractors]: **RCW 49.62.020 (effective June 30, 2027)** — "Beginning on June 30, 2027, all noncompetition covenants are void and unenforceable regardless of when the parties entered into the noncompetition covenant." *RCW 49.62.020(1) (effective June 30, 2027) (as amended by Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.020>
+
 [^eshb1155-repeals-ic]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "The following acts or parts of acts are each repealed: (1) RCW 49.62.030 (When void and unenforceable against independent contractors)" *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 8.* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
+
+[^eshb1155-effective-date-independent-contractors]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "This act takes effect June 30, 2027." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 9.* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
+
+[^eshb1155-new-law-proceedings-independent-contractors]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "RCW 49.62.010, 49.62.020, 49.62.080, and 49.62.090 apply to all proceedings commenced on or after the effective date of this section, regardless of when the cause of action arose." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 7(1) (amending RCW 49.62.100).* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
+
+[^eshb1155-prior-law-proceedings-independent-contractors]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "Legal proceedings commenced before the effective date of this section will be governed by this chapter as amended prior to the effective date of this section." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 7(2) (amending RCW 49.62.100).* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
 
 [^rcw-020-disclosure]: **RCW 49.62.020** — "Unless the employer discloses the terms of the covenant in writing to the prospective employee no later than the time of the initial oral or written acceptance of the offer of employment" *RCW 49.62.020(1)(a)(i).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.020>
 

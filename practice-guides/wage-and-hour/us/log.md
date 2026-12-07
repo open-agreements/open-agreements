@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-06
+* **Update**: Nebraska wage-and-hour guide: state the January 1, 2027 minimum wage as $15.26 (#4257) (d587433)
+
 ## 2026-12-05
 * **Update**: content(wage-and-hour): state Va. Code 2.2-3909's employer-coverage duration; cited openings for four Illinois answers and Virginia enforcement (1069d1f)
 * **Update**: Fix six source quotations blocking corpus publication (146935d)

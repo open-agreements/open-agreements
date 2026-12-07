@@ -2,15 +2,18 @@
 type: Case Excerpt
 title: Faragher v. City of Boca Raton
 description: >-
-  Faragher v. City of Boca Raton, 524 U.S. 775 (1998). — quoted in 1
+  Faragher v. City of Boca Raton, 524 U.S. 775 (1998). — quoted in 2
   document(s).
 citation: 'Faragher v. City of Boca Raton, 524 U.S. 775 (1998).'
 resource: 'https://www.courtlistener.com/opinion/118245/faragher-v-boca-raton/'
-timestamp: '2026-11-23'
+timestamp: '2026-12-05'
 document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/school-policy-compliance/us/district-of-columbia-employee-handbooks
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/school-policy-compliance/us/north-carolina-employee-handbooks
 tags:
   - case-law
   - school-policy-compliance
@@ -20,9 +23,27 @@ tags:
 
 *Faragher v. City of Boca Raton, 524 U.S. 775 (1998).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
+
+### faragher-v-city-of-boca-raton-the-record-also-makes-clear-that-a8777790 {#faragher-v-city-of-boca-raton-the-record-also-makes-clear-that-a8777790}
+
+> The record also makes clear that the City’s policy did not include any assurance that the harassing supervisors could be bypassed in registering complaints.
+
+- supports: `harassment`
+- source_cards: `faragher-complaint-bypass`
+- cited_by: [School Policy Compliance in North Carolina: Independent-School Employee Handbooks](../school-policy-compliance/us/north-carolina-employee-handbooks.md)
+- link_to_source: <https://www.courtlistener.com/opinion/118245/faragher-v-boca-raton/#:~:text=The%20record%20also%20makes%20clear,be%20bypassed%20in%20registering%20complaints.>
+
+### faragher-v-city-of-boca-raton-under-such-circumstances-we-hold-as-f13b276c {#faragher-v-city-of-boca-raton-under-such-circumstances-we-hold-as-f13b276c}
+
+> Under such circumstances, we hold as a matter of law that the City could not be found to have exercised reasonable care to prevent the supervisors’ harassing conduct.
+
+- supports: `harassment`
+- source_cards: `faragher-reasonable-care-holding`
+- cited_by: [School Policy Compliance in North Carolina: Independent-School Employee Handbooks](../school-policy-compliance/us/north-carolina-employee-handbooks.md)
+- link_to_source: <https://www.courtlistener.com/opinion/118245/faragher-v-boca-raton/#:~:text=Under%20such%20circumstances%2C%20we%20hold,prevent%20the%20supervisors%E2%80%99%20harassing%20conduct.>
 
 ### faragher-v-city-of-boca-raton-we-hold-that-an-employer-is-229ad484 {#faragher-v-city-of-boca-raton-we-hold-that-an-employer-is-229ad484}
 

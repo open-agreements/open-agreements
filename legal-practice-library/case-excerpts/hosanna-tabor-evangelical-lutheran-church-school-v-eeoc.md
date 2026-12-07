@@ -3,12 +3,12 @@ type: Case Excerpt
 title: Hosanna-Tabor Evangelical Lutheran Church & School v. EEOC
 description: >-
   Hosanna-Tabor Evangelical Lutheran Church & School v. EEOC, 565 U.S. 171
-  (2012) (decided Jan. 11, 2012). — quoted in 6 document(s).
+  (2012) (decided Jan. 11, 2012). — quoted in 7 document(s).
 citation: >-
   Hosanna-Tabor Evangelical Lutheran Church & School v. EEOC, 565 U.S. 171
   (2012) (decided Jan. 11, 2012).
 resource: 'https://www.govinfo.gov/content/pkg/USREPORTS-565/pdf/USREPORTS-565-171.pdf'
-timestamp: '2026-11-23'
+timestamp: '2026-12-06'
 document_references:
   - type: State Law Practice Guide
     resource: >-
@@ -16,6 +16,9 @@ document_references:
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/school-policy-compliance/us/district-of-columbia-religious-employers
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/school-policy-compliance/us/michigan-employee-handbooks
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/school-policy-compliance/us/new-jersey-religious-employers
@@ -37,7 +40,7 @@ tags:
 
 *Hosanna-Tabor Evangelical Lutheran Church & School v. EEOC, 565 U.S. 171 (2012) (decided Jan. 11, 2012).*
 
-Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 7 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -48,6 +51,15 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 - supports: `ministerial-exception-teachers`
 - source_cards: `hosanna-tabor-facts-termination`
 - cited_by: [School Policy Compliance in New Jersey: Discrimination Law and Religious Employers](../school-policy-compliance/us/new-jersey-religious-employers.md)
+- link_to_source: <https://www.govinfo.gov/content/pkg/USREPORTS-565/pdf/USREPORTS-565-171.pdf>
+
+### hosanna-tabor-evangelical-lutheran-church-school-v-eeoc-because-perich-was-a-minister-within-21b33ae8 {#hosanna-tabor-evangelical-lutheran-church-school-v-eeoc-because-perich-was-a-minister-within-21b33ae8}
+
+> Because Perich was a minister within the meaning of the exception, the First Amendment requires dismissal of this employment discrimination suit against her religious employer.
+
+- supports: `harassment`
+- source_cards: `mi-religious-school-ministerial-exception`
+- cited_by: [School Policy Compliance in Michigan: Independent-school Employee Handbooks](../school-policy-compliance/us/michigan-employee-handbooks.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USREPORTS-565/pdf/USREPORTS-565-171.pdf>
 
 ### hosanna-tabor-evangelical-lutheran-church-school-v-eeoc-she-also-taught-a-religion-class-5166e7cb {#hosanna-tabor-evangelical-lutheran-church-school-v-eeoc-she-also-taught-a-religion-class-5166e7cb}

@@ -2,13 +2,14 @@
 type: State Law Practice Guide
 title: Wage and Hour Law in Nebraska
 description: >-
-  How Nebraska sets a $15.00 minimum wage that rises 1.75 percent a year from
-  2027, leaves overtime to federal law, requires a lunch period only in
-  assembling plants, workshops and mechanical establishments, allows a $2.13
-  cash wage for tipped employees, and sets final-pay, payday, pay-statement,
-  deduction, worker-classification, paid sick time and wage-claim rules.
+  How Nebraska sets a $15.00 minimum wage for 2026 that rises to $15.26 on
+  January 1, 2027 and by 1.75 percent each January 1 after that, leaves overtime
+  to federal law, requires a lunch period only in assembling plants, workshops
+  and mechanical establishments, allows a $2.13 cash wage for tipped employees,
+  and sets final-pay, payday, pay-statement, deduction, worker-classification,
+  paid sick time and wage-claim rules.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/nebraska'
-timestamp: '2026-11-23'
+timestamp: '2026-12-06'
 tags:
   - wage-and-hour
   - Nebraska
@@ -16,11 +17,11 @@ tags:
 
 # Wage and Hour Law in Nebraska[^about]
 
-How Nebraska sets a $15.00 minimum wage that rises 1.75 percent a year from 2027, leaves overtime to federal law, requires a lunch period only in assembling plants, workshops and mechanical establishments, allows a $2.13 cash wage for tipped employees, and sets final-pay, payday, pay-statement, deduction, worker-classification, paid sick time and wage-claim rules.
+How Nebraska sets a $15.00 minimum wage for 2026 that rises to $15.26 on January 1, 2027 and by 1.75 percent each January 1 after that, leaves overtime to federal law, requires a lunch period only in assembling plants, workshops and mechanical establishments, allows a $2.13 cash wage for tipped employees, and sets final-pay, payday, pay-statement, deduction, worker-classification, paid sick time and wage-claim rules.
 
 ## What is Nebraska's minimum wage, and how does it compare with the federal rate? {#minimum-wage}
 
-**Short answer.** Nebraska's minimum wage is $15.00 an hour from January 1 through December 31, 2026. [^ne-minimum-wage-fifteen-dollars-schedule] That rate is the last step of a statutory schedule that raised the wage from $9.00 in 2022 through $10.50, $12.00 and $13.50 to $15.00. [^ne-minimum-wage-fifteen-dollars-schedule] Starting January 1, 2027, the rate rises by 1.75 percent each January 1, and the Nebraska Department of Labor must publish the coming rate by October 15 of each year. [^ne-minimum-wage-annual-increase] A 1.75 percent increase on $15.00 is about $15.26 an hour. The federal minimum wage, which binds employers covered by the federal Fair Labor Standards Act, is $7.25 an hour. [^ne-federal-minimum-wage-rate]
+**Short answer.** Nebraska's minimum wage is $15.00 an hour from January 1 through December 31, 2026. [^ne-minimum-wage-fifteen-dollars-schedule] That rate is the last step of a statutory schedule that raised the wage from $9.00 in 2022 through $10.50, $12.00 and $13.50 to $15.00. [^ne-minimum-wage-fifteen-dollars-schedule] Starting January 1, 2027, the rate rises by 1.75 percent each January 1, and the Nebraska Department of Labor must publish the coming rate by October 15 of each year. [^ne-minimum-wage-annual-increase] The department's minimum wage poster lists $15.26 an hour effective January 1, 2027. [^ne-dol-minimum-wage-2027] The federal minimum wage, which binds employers covered by the federal Fair Labor Standards Act, is $7.25 an hour. [^ne-federal-minimum-wage-rate]
 Federal minimum wage law is discussed in the [federal wage and hour guide](/practice-guides/wage-and-hour/us).
 
 The state minimum wage binds only an employer with four or more employees at any one time, and it excludes seasonal employment of not more than 20 weeks in a calendar year and all public employers. [^ne-employer-four-or-more-employees] The definition of employee leaves out, among others, agricultural workers, babysitters in private homes, and employees in a bona fide executive, administrative or professional capacity or working as a superintendent or supervisor. [^ne-employee-exclusions-agriculture-executive]
@@ -88,11 +89,13 @@ Since October 1, 2025, a private employer with 11 or more employees must provide
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-23. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Nebraska. This article synthesizes Nebraska primary law and is not legal advice from a Nebraska-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Nebraska*, OpenAgreements (last updated November 23, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/nebraska.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-06. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Nebraska. This article synthesizes Nebraska primary law and is not legal advice from a Nebraska-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Nebraska*, OpenAgreements (last updated December 6, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/nebraska.
 
 [^ne-minimum-wage-fifteen-dollars-schedule]: **Neb. Rev. Stat. § 48-1203** — "(1) Except as otherwise provided in this section and section 48-1203.01, every employer shall pay to each of his or her employees a minimum wage of: (a) Nine dollars per hour through December 31, 2022; (b) Ten dollars and fifty cents per hour on and after January 1, 2023, through December 31, 2023; (c) Twelve dollars per hour on and after January 1, 2024, through December 31, 2024; (d) Thirteen dollars and fifty cents per hour on and after January 1, 2025, through December 31, 2025; and (e) Fifteen dollars per hour on and after January 1, 2026, through December 31, 2026." *Neb. Rev. Stat. § 48-1203(1)* <https://nebraskalegislature.gov/laws/statutes.php?statute=48-1203>
 
 [^ne-minimum-wage-annual-increase]: **Neb. Rev. Stat. § 48-1203** — "The minimum wage established in subdivision (1)(e) of this section shall be increased on January 1, 2027, and on January 1 of successive years, by one and three-quarters percent. No later than October 15 of each year, commencing October 15, 2026, the Nebraska Department of Labor shall calculate and publish the minimum wage rate that will take effect the following January 1." *Neb. Rev. Stat. § 48-1203(2)* <https://nebraskalegislature.gov/laws/statutes.php?statute=48-1203>
+
+[^ne-dol-minimum-wage-2027]: **Nebraska Department of Labor, State of Nebraska Minimum Wage (poster updated July 31, 2026)** — "State of Nebraska Minimum Wage Effective Date Minimum Hourly Wage Rate Youth Minimum Hourly Wage Rate 14-15 years of age $15.00* $15.26 $15.53 $15.80 $16.08 $13.50 $13.50 $13.50 $13.50 $13.70 July 18, 2026 January 1, 2027 January 1, 2028 January 1, 2029 January 1, 2030 *Unchanged from January 1, 2026. Beginning July 18, 2026, an employer may pay a youth minimum wage of $13.50 per hour to employees who are 14 or 15 years of age. The youth minimum wage will increase to $13.70 per hour effective January 1, 2030, and will increase 1.5% every fifth year thereafter. Except as provided below, every employer of four or more persons at any one time shall pay its employees a minimum wage per hour as listed above." *Neb. Dep't of Labor, State of Nebraska Minimum Wage (updated July 31, 2026)* <https://dol.nebraska.gov/webdocs/getfile/1de74298-7be2-43be-afab-0428b079e287>
 
 [^ne-federal-minimum-wage-rate]: **29 U.S.C. § 206** — "Every employer shall pay to each of his employees who in any workweek is engaged in commerce or in the production of goods for commerce, or is employed in an enterprise engaged in commerce or in the production of goods for commerce, wages at the following rates: (1) except as otherwise provided in this section, not less than- (A) $5.85 an hour, beginning on the 60th day after May 25, 2007; (B) $6.55 an hour, beginning 12 months after that 60th day; and (C) $7.25 an hour, beginning 24 months after that 60th day;" *29 U.S.C. § 206(a)(1)* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section206&edition=prelim>
 

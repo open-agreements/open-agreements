@@ -50,7 +50,7 @@
       "eyebrow": "Reviewer Checklist",
       "jurisdiction": "Washington",
       "coverage": "Washington (US)",
-      "lastReviewed": "2026-06-11",
+      "lastReviewed": "2026-12-06",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -1388,7 +1388,7 @@
         "sectionId": "washington-statutory-gates",
         "itemNumber": "19.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/washington#gate-non-compete-by-earnings-threshold",
-        "requirementGuidance": "Verify the worker's annualized earnings from the enforcing party clear the inflation-adjusted threshold — $126,858.83 for employees and $317,147.09 for independent contractors in 2026, reset annually by the Department of Labor & Industries. Below the line the covenant is void as a matter of law, and a performer's covenant with a performance space cannot exceed three calendar days regardless of pay.",
+        "requirementGuidance": "Verify that the employee's annualized earnings, or the independent contractor's earnings per year, from the party seeking enforcement exceed the applicable inflation-adjusted threshold, which the Department of Labor & Industries adjusts each year: $126,858.83 for employees and $317,147.09 for independent contractors in 2026, and $131,326.59 for employees and $328,316.49 for independent contractors from January 1 through June 29, 2027. At or below the applicable threshold, the covenant is void under the pre-ban law. Through June 29, 2027, a performer's covenant with a performance space, or with a third party scheduling the performer for one, cannot exceed three calendar days regardless of pay.",
         "variants": [],
         "sources": [
           {
@@ -1404,6 +1404,18 @@
             "anchor": "https://openagreements.org/checklists/non-compete/us/washington#src-wa-rcw-020-threshold-g"
           },
           {
+            "sourceId": "wa-rcw-030-ic-g",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "RCW 49.62.030",
+            "citation": "RCW 49.62.030(1).",
+            "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.030",
+            "proposition": "RCW 49.62.030 voids a non-compete against an independent contractor unless earnings exceed the higher statutory threshold.",
+            "verbatimQuote": "A noncompetition covenant is void and unenforceable against an independent contractor unless the independent contractor's earnings from the party seeking enforcement exceed two hundred fifty thousand dollars per year.",
+            "date": "2020-01-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/washington#src-wa-rcw-030-ic-g"
+          },
+          {
             "sourceId": "wa-lni-thresholds-g",
             "authorityType": "agency-guidance",
             "tier": "official-source-backed",
@@ -1414,6 +1426,30 @@
             "verbatimQuote": "Employees $116,593.18 $120,559.99 $123,394.17 $126,858.83 Independent Contractors $291,482.95 $301,399.98 $308,485.43 $317,147.09",
             "date": "2026-01-01",
             "anchor": "https://openagreements.org/checklists/non-compete/us/washington#src-wa-lni-thresholds-g"
+          },
+          {
+            "sourceId": "wa-lni-2027-thresholds-g",
+            "authorityType": "agency-guidance",
+            "tier": "official-source-backed",
+            "title": "Washington State Department of Labor & Industries — News Release 26-17 (2027 thresholds)",
+            "citation": "Wash. Dep't of Labor & Indus., News Release 26-17, Washington's Minimum Wage Rises to $17.73 an Hour in 2027 (Sept. 30, 2026).",
+            "url": "https://www.lni.wa.gov/news-events/article/26-17",
+            "proposition": "The Department of Labor & Industries announced the 2027 annual earnings thresholds, which it applies for January through June 2027: $131,326.59 for employees and $328,316.49 for independent contractors.",
+            "verbatimQuote": "Between January and June 2027, the annual salary threshold for employees will be $131,326.59. For independent contractors, the annual salary threshold for the six months will be $328,316.49.",
+            "date": "2026-09-30",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/washington#src-wa-lni-2027-thresholds-g"
+          },
+          {
+            "sourceId": "wa-eshb1155-effective-g",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026",
+            "citation": "Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 9.",
+            "url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm",
+            "proposition": "ESHB 1155 takes effect June 30, 2027.",
+            "verbatimQuote": "This act takes effect June 30, 2027.",
+            "date": "2026-03-23",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/washington#src-wa-eshb1155-effective-g"
           },
           {
             "sourceId": "wa-rcw-030-g",

@@ -1,36 +1,34 @@
 ---
 type: Case Excerpt
 title: 'Nieto v. Clark''s Market, Inc.'
-description: >-
-  Nieto v. Clark's Mkt., Inc., 2021 CO 48, ¶ 3, 488 P.3d 1140 — quoted in 1
-  document(s).
-citation: 'Nieto v. Clark''s Mkt., Inc., 2021 CO 48, ¶ 3, 488 P.3d 1140'
-resource: >-
-  https://www.courtlistener.com/opinion/10018903/carmen-nieto-v-clarks-market-inc/
-timestamp: '2026-11-19'
+description: 'Nieto v. Clark''s Market, Inc., 2021 CO 48, ¶ 3 — quoted in 1 document(s).'
+citation: 'Nieto v. Clark''s Market, Inc., 2021 CO 48, ¶ 3'
+resource: 'https://www.coloradojudicial.gov/sites/default/files/2024-05/19SC553.pdf'
+timestamp: '2026-12-05'
 document_references:
   - type: State Law Practice Guide
-    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/colorado'
+    resource: >-
+      https://openagreements.org/practice-guides/school-policy-compliance/us/colorado-employee-handbooks
 tags:
   - case-law
-  - stay-or-pay
+  - school-policy-compliance
 ---
 
 # Nieto v. Clark's Market, Inc.
 
-*Nieto v. Clark's Mkt., Inc., 2021 CO 48, ¶ 3, 488 P.3d 1140*
+*Nieto v. Clark's Market, Inc., 2021 CO 48, ¶ 3*
 
 Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
-### nieto-v-clark-s-market-inc-we-conclude-that-although-the-cwca-4d4c1858 {#nieto-v-clark-s-market-inc-we-conclude-that-although-the-cwca-4d4c1858}
+### nieto-v-clark-s-market-inc-we-conclude-that-although-the-cwca-aafb7a0d {#nieto-v-clark-s-market-inc-we-conclude-that-although-the-cwca-aafb7a0d}
 
-> We conclude that, although the CWCA does not entitle an employee to vacation pay, when an employer chooses to provide it, such pay is no less protected than other wages or compensation and, thus, cannot be forfeited once earned.
+> We conclude that, although the CWCA does not entitle an employee to vacation pay, when an employer chooses to provide it, such pay is no less protected than other wages or compensation and, thus, cannot be forfeited once earned. Accordingly, under the CWCA, all vacation pay that is earned and determinable must be paid at the end of the employment relationship, see §§ 8-4-101(14)(a)(III), -109(1)(a), C.R.S. (2020), and any term of an agreement that purports to forfeit earned vacation pay is void, see § 8-4-121, C.R.S. (2020).
 
-- supports: `clawback-earned-comp`
-- source_cards: `co-nieto-forfeiture-void`
-- cited_by: [Stay-or-Pay and Employee Repayment in Colorado](../stay-or-pay/us/colorado.md)
-- link_to_source: <https://www.courtlistener.com/opinion/10018903/carmen-nieto-v-clarks-market-inc/#:~:text=We%20conclude%20that%2C%20although%20the,cannot%20be%20forfeited%20once%20earned.>
+- supports: `pay-and-final-pay`
+- source_cards: `pay-nieto-vacation-forfeiture`
+- cited_by: [School Policy Compliance in Colorado: Independent-School Employee Handbooks](../school-policy-compliance/us/colorado-employee-handbooks.md)
+- link_to_source: <https://www.coloradojudicial.gov/sites/default/files/2024-05/19SC553.pdf>
 
 [Directory index](index.md)
