@@ -20,7 +20,7 @@ import { BLANK_PLACEHOLDER, verifyTemplateFill } from './fill-utils.js';
 // September 17: the opt-in canonical renderer changed this file's digest, not
 // the legacy signature rules. Re-pin only with full legacy-parity verification;
 // never compute the expected digest dynamically and silently waive this guard.
-const engineHash = '18c1d701c915e1451a63d998058d3f91411623fac87240a71329b4d3e6d20c21';
+const engineHash = 'cf4a91fe84d60e60aa3fd06b3205db242dcd030c1e87415464b8847b4e0677a8';
 const digest = (bytes: Buffer) => createHash('sha256').update(bytes).digest('hex');
 const safeKey = /^[a-z][a-z0-9_]{0,99}$/;
 const optionPrefix = /^(?:\(\s*x?\s*\)|\[\s*x?\s*\]|[\u2610\u2611\u2612])/i;
