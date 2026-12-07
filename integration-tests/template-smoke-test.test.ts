@@ -75,6 +75,8 @@ describe('E2E smoke test — fill all templates with complete field data', () =>
       // Fill template through the full pipeline (clean → patch → selections → fill)
       const result = await fillTemplate({ templateDir, values: fixtureData, outputPath });
 
+      expect(result.warnings.filter((warning) => warning.startsWith('unknown field(s) not in metadata:'))).toEqual([]);
+
       // 0. Fill-truthfulness guardrail (issues #579/#580): token-less
       // manual-fill documents must say so; token-bearing templates must
       // actually consume fields and carry no zero-command warning.
