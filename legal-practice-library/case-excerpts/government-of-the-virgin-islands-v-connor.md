@@ -2,13 +2,16 @@
 type: Case Excerpt
 title: Government of the Virgin Islands v. Connor
 description: >-
-  Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014). — quoted in 3
+  Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014). — quoted in 4
   document(s).
 citation: 'Gov''t of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014).'
 resource: >-
   https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_12810860/File/Opinions/Published/2014/File16.pdf
-timestamp: '2026-11-29'
+timestamp: '2026-12-05'
 document_references:
+  - type: State Law Practice Guide
+    resource: >-
+      https://openagreements.org/practice-guides/expense-reimbursement/us/virgin-islands
   - type: State Law Practice Guide
     resource: >-
       https://openagreements.org/practice-guides/invention-assignment/us/virgin-islands
@@ -18,6 +21,7 @@ document_references:
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/virgin-islands'
 tags:
   - case-law
+  - expense-reimbursement
   - invention-assignment
   - non-compete
   - stay-or-pay
@@ -27,7 +31,7 @@ tags:
 
 *Gov't of the V.I. v. Connor, 60 V.I. 597 (V.I. 2014).*
 
-Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -44,9 +48,9 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > Rather, this Court has instructed that, instead of mechanistically following the Restatements, courts should consider "three non-dispositive factors" to determine Virgin Islands common law: "(1) whether any Virgin Islands courts have previously adopted a particular rule; (2) the position taken by a majority of courts from other jurisdictions; and (3) most importantly, which approach represents the soundest rule for the Virgin Islands."
 
-- supports: `common-law-source`, `enforcement`, `repayment-enforceability`, `safest-structure`, `training-repayment`
-- source_cards: `connor-factors`, `vi-sop-banks-safest`, `vi-sop-connor-enforcement`, `vi-sop-connor-factors-enf`, `vi-sop-connor-factors-training`
-- cited_by: [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md), [Stay-or-Pay and Employee Repayment in the U.S. Virgin Islands](../stay-or-pay/us/virgin-islands.md)
+- supports: `common-law-source`, `enforcement`, `repayment-enforceability`, `safest-structure`, `training-repayment`, `waiver`
+- source_cards: `connor-factors`, `vi-er-connor-factors-waiver`, `vi-sop-banks-safest`, `vi-sop-connor-enforcement`, `vi-sop-connor-factors-enf`, `vi-sop-connor-factors-training`
+- cited_by: [Employee Expense Reimbursement in the U.S. Virgin Islands](../expense-reimbursement/us/virgin-islands.md), [Non-Competes in the U.S. Virgin Islands](../non-compete/us/virgin-islands.md), [Stay-or-Pay and Employee Repayment in the U.S. Virgin Islands](../stay-or-pay/us/virgin-islands.md)
 - link_to_source: <https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_12810860/File/Opinions/Published/2014/File16.pdf>
 
 ### government-of-the-virgin-islands-v-connor-since-the-superior-court-erroneously-e9092cd4 {#government-of-the-virgin-islands-v-connor-since-the-superior-court-erroneously-e9092cd4}

@@ -6,7 +6,7 @@ description: >-
   restrictive covenant agreements: earnings thresholds, disclosure and
   consideration timing, layoff pay, and the 2027 ban under chapter 49.62 RCW.
 resource: 'https://openagreements.org/checklists/non-compete/us/washington'
-timestamp: '2026-06-11'
+timestamp: '2026-12-06'
 tags:
   - non-compete
   - checklist
@@ -144,7 +144,7 @@ Every item below reads the agreement the way chapter 49.62 RCW does — as a lis
 
 The nine items below exist only on this Washington page: they implement the void-unless conditions of RCW 49.62.020, the anti-evasion and moonlighting rules, and the June 30, 2027 ban horizon — none of which has an analogue in the jurisdiction-neutral checklist.
 
-- [ ] **Earnings above the statutory threshold** (Required) — Verify the worker's annualized earnings from the enforcing party clear the inflation-adjusted threshold — $126,858.83 for employees and $317,147.09 for independent contractors in 2026, reset annually by the Department of Labor & Industries. Below the line the covenant is void as a matter of law, and a performer's covenant with a performance space cannot exceed three calendar days regardless of pay. [^wa-rcw-020-threshold-g][^wa-lni-thresholds-g][^wa-rcw-030-g] [#gate-non-compete-by-earnings-threshold]
+- [ ] **Earnings above the statutory threshold** (Required) — Verify that the employee's annualized earnings, or the independent contractor's earnings per year, from the party seeking enforcement exceed the applicable inflation-adjusted threshold, which the Department of Labor & Industries adjusts each year: $126,858.83 for employees and $317,147.09 for independent contractors in 2026, and $131,326.59 for employees and $328,316.49 for independent contractors from January 1 through June 29, 2027. At or below the applicable threshold, the covenant is void under the pre-ban law. [^wa-rcw-020-threshold-g][^wa-rcw-030-ic-g][^wa-lni-thresholds-g][^wa-lni-2027-thresholds-g][^wa-eshb1155-effective-g] Through June 29, 2027, a performer's covenant with a performance space, or with a third party scheduling the performer for one, cannot exceed three calendar days regardless of pay. [^wa-rcw-030-g][^wa-eshb1155-effective-g] [#gate-non-compete-by-earnings-threshold]
 
 - [ ] **Terms disclosed by offer acceptance** (Required) — For an at-hire covenant, confirm the terms were disclosed in writing no later than the worker's initial oral or written acceptance of the offer — an onboarding-packet covenant is too late and void. Where the worker is below the earnings threshold at signing, also confirm the specific disclosure that the agreement may become enforceable later as compensation rises. [^wa-rcw-020-disclosure-g] [#disclose-covenant-terms-by-offer-acceptance]
 
@@ -164,7 +164,7 @@ The nine items below exist only on this Washington page: they implement the void
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Washington (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Washington Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/checklists/non-compete/us/washington.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-06. License: CC BY 4.0. Steven Obiajulu, J.D. edits this reviewer checklist for Washington (US) coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Washington Non-Compete Agreement Reviewer Checklist*, OpenAgreements (last updated December 6, 2026), https://openagreements.org/checklists/non-compete/us/washington.
 
 [^wa-earnings-measure-1]: **RCW 49.62.010** — "annualized and calculated as of the earlier of the date enforcement of the noncompetition covenant is sought or the date of separation from employment" *RCW 49.62.010(1).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.010>
 
@@ -266,7 +266,13 @@ The nine items below exist only on this Washington page: they implement the void
 
 [^wa-rcw-020-threshold-g]: **RCW 49.62.020** — "Unless the employee's earnings from the party seeking enforcement, when annualized, exceed one hundred thousand dollars per year. This dollar amount must be adjusted annually in accordance with RCW 49.62.040" *RCW 49.62.020(1)(b).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.020>
 
+[^wa-rcw-030-ic-g]: **RCW 49.62.030** — "A noncompetition covenant is void and unenforceable against an independent contractor unless the independent contractor's earnings from the party seeking enforcement exceed two hundred fifty thousand dollars per year." *RCW 49.62.030(1).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.030>
+
 [^wa-lni-thresholds-g]: **Washington State Department of Labor & Industries — Non-Compete Agreements** — "Employees $116,593.18 $120,559.99 $123,394.17 $126,858.83 Independent Contractors $291,482.95 $301,399.98 $308,485.43 $317,147.09" *Wash. Dep't of Labor & Indus., Non-Compete Agreements (earnings thresholds, 2026).* <https://www.lni.wa.gov/workers-rights/workplace-policies/non-compete-agreements>
+
+[^wa-lni-2027-thresholds-g]: **Washington State Department of Labor & Industries — News Release 26-17 (2027 thresholds)** — "Between January and June 2027, the annual salary threshold for employees will be $131,326.59. For independent contractors, the annual salary threshold for the six months will be $328,316.49." *Wash. Dep't of Labor & Indus., News Release 26-17, Washington's Minimum Wage Rises to $17.73 an Hour in 2027 (Sept. 30, 2026).* <https://www.lni.wa.gov/news-events/article/26-17>
+
+[^wa-eshb1155-effective-g]: **Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026** — "This act takes effect June 30, 2027." *Engrossed Substitute House Bill 1155, ch. 149, Laws of 2026, § 9.* <https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/1155-S.SL.htm>
 
 [^wa-rcw-030-g]: **RCW 49.62.030** — "The duration of a noncompetition covenant between a performer and a performance space, or a third party scheduling the performer for a performance space, must not exceed three calendar days." *RCW 49.62.030(2).* <https://app.leg.wa.gov/RCW/default.aspx?cite=49.62.030>
 

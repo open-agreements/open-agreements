@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-06
+* **Update**: Washington non-compete guide: add the Jan. 1, 2027 earnings thresholds before the June 30 ban (#4258) (98fb3b5)
+
 ## 2026-12-05
 * **Update**: content(non-compete): qualify the Massachusetts description per peer review (00f011d)
 * **Update**: content(non-compete): reword 13 guide descriptions without em dashes (3bab47b)

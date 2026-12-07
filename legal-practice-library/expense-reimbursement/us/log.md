@@ -1,5 +1,20 @@
 # Us Update Log
 
+## 2026-12-06
+* **Update**: content(expense-reimbursement): American Samoa peer review round 6 (1a4e26f)
+* **Update**: content(expense-reimbursement): American Samoa peer review round 3 (413fb40)
+* **Update**: content(expense-reimbursement): American Samoa peer review round 2 (52ce3ac)
+* **Update**: content(expense-reimbursement): American Samoa peer review round 1 (692731d)
+* **Update**: content(expense-reimbursement): American Samoa peer review round 5 (6b16052)
+* **Update**: content(expense-reimbursement): American Samoa peer review round 4 (a15cd1a)
+* **Update**: content(expense-reimbursement): American Samoa absence declaration (ea8b123)
+
+## 2026-12-05
+* **Update**: content(expense-reimbursement): American Samoa guide (3e6a43f)
+* **Update**: content(expense-reimbursement): USVI peer review round 2 (618e052)
+* **Update**: content(expense-reimbursement): USVI peer review round 1 (78de07c)
+* **Update**: content(expense-reimbursement): U.S. Virgin Islands guide (9ac5907)
+
 ## 2026-11-30
 * **Update**: content(expense-reimbursement): Hawaii escape quotes in drug-test definition card (03fd117)
 * **Update**: content(expense-reimbursement): CNMI peer review round 2 (0a73f21)

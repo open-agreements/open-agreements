@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-06
+* **Update**: Add Virginia's 2027 minimum wage to the stay-or-pay guide (#4253) (5ce2e9b)
+* **Update**: Washington non-compete guide: add the Jan. 1, 2027 earnings thresholds before the June 30 ban (#4258) (98fb3b5)
+
 ## 2026-12-05
 * **Update**: Stay-or-pay: write the limited/generally-enforceable test and apply it to all 56 guides (#4114) (0de8db7)
 * **Update**: content(stay-or-pay): classify U.S. Virgin Islands repayment enforceability as unsettled (13b8642)

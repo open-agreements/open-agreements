@@ -6,7 +6,7 @@ description: >-
   1 document(s).
 citation: 'Fisher v. PayFlex Systems USA, 285 Neb. 808, 829 N.W.2d 703 (2013)'
 resource: 'https://www.courtlistener.com/opinion/906375/fisher-v-payflex-systems-usa/'
-timestamp: '2026-11-23'
+timestamp: '2026-12-06'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/nebraska'
