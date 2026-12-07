@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cli_version": "0.10.2",
+  "cli_version": "0.10.3",
   "items": [
     {
       "name": "bonterms-mutual-nda",
