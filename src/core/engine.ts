@@ -341,6 +341,7 @@ export async function fillTemplate(options: FillOptions): Promise<FillResult> {
     priorityFieldNames: metadata.priority_fields,
     cleanPatch,
     selectionsConfig,
+    selectionBlankPlaceholderIsBlank: true,
     coerceBooleans: true,
     computeDisplayFields: (d) => computeDisplayFields(d, fieldNames),
     fixSmartQuotes: true,

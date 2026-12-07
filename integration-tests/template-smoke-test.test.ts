@@ -122,3 +122,20 @@ describe('E2E smoke test — fill all templates with complete field data', () =>
     seconds(30)
   );
 });
+
+describe('optional inputs in template elections', () => {
+  it('uses the signature date when no custom Order Form start date is supplied', async () => {
+    const templateId = 'common-paper-order-form';
+    const values = JSON.parse(
+      readFileSync(join(FIXTURES_DIR, `${templateId}.json`), 'utf-8')
+    ) as Record<string, unknown>;
+    delete values.custom_start_date;
+
+    const tempDir = mkdtempSync(join(tmpdir(), 'smoke-order-start-date-'));
+    tempDirs.push(tempDir);
+    const outputPath = join(tempDir, 'filled.docx');
+    await fillTemplate({ templateDir: resolveTemplateDir(templateId), values, outputPath });
+
+    expect(extractDocxText(outputPath)).toContain('Date of last signature on this Order Form');
+  });
+});
