@@ -69,6 +69,10 @@ fields:
     type: string
     description: Payment frequency (e.g. "monthly", "quarterly", "annually")
     section: Payment
+  - name: non_renewal_notice_days
+    type: string
+    description: Days before the end of the Subscription Period to give notice of non-renewal
+    section: Terms
   - name: payment_terms_days
     type: string
     description: Number of days to pay after invoice
@@ -108,6 +112,42 @@ fields:
   - name: support_request_process
     type: string
     description: How customers request support or file incident tickets (e.g. email address, helpdesk URL)
+    section: Service
+  - name: downtime_notice_value
+    type: string
+    description: Minimum advance notice for scheduled downtime
+    section: Service
+  - name: target_response_time_value
+    type: string
+    description: Number of time units for the target response time
+    section: Service
+  - name: uptime_threshold_1_percent
+    type: string
+    description: Uptime threshold 1 (highest to lowest), without the percent sign
+    section: Service
+  - name: uptime_threshold_2_percent
+    type: string
+    description: Uptime threshold 2 (highest to lowest), without the percent sign
+    section: Service
+  - name: uptime_threshold_3_percent
+    type: string
+    description: Uptime threshold 3 (highest to lowest), without the percent sign
+    section: Service
+  - name: uptime_credit_1_percent
+    type: string
+    description: Uptime credit for tier 1 (highest to lowest uptime), without the percent sign
+    section: Service
+  - name: uptime_credit_2_percent
+    type: string
+    description: Uptime credit for tier 2 (highest to lowest uptime), without the percent sign
+    section: Service
+  - name: uptime_credit_3_percent
+    type: string
+    description: Uptime credit for tier 3 (highest to lowest uptime), without the percent sign
+    section: Service
+  - name: uptime_credit_4_percent
+    type: string
+    description: Uptime credit for tier 4 (highest to lowest uptime), without the percent sign
     section: Service
   - name: response_time_unit
     type: string
@@ -170,6 +210,10 @@ fields:
       Set to true when this Order Form does not automatically renew,
       modifying Section 5.1 of the Standard Terms.
     section: Terms
+  - name: response_time_credit_percent
+    type: string
+    description: Response time credit as a percentage of the monthly fee, without the percent sign (for example, 5)
+    section: Service
   - name: has_target_uptime
     type: boolean
     description: >-

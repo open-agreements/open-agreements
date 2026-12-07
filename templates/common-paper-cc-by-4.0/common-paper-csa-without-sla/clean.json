@@ -1,0 +1,11 @@
+{
+  "removeParagraphPatterns": [
+    "^\\[Drafting note: Some companies want to modify parts of the Standard Terms during a trial or pilot\\."
+  ],
+  "removeRanges": [
+    {
+      "start": "^\\[For example: - Sections 6\\.3",
+      "end": "^- Either party may immediately terminate the Agreement during the Pilot Period for any or no reason by giving notice to the other party\\.\\]$"
+    }
+  ]
+}

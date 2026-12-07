@@ -234,7 +234,7 @@ A flat multi-year sale-of-business term reused for a minority owner who took equ
 
 ### The training-repayment carve-out limits
 
-A training-repayment provision reaches only the reasonable cost of training that is distinct from normal on-the-job training and that satisfies the attorney general's transferability rules, with the recoverable amount decreasing over the two years after the training; ordinary onboarding, routine skills training, and a flat amount untethered from documented cost fall outside the carve-out. The exposure for overreaching runs to the attorney general, who may recover three times the amount of any recovery or attempted recovery made in violation of the carve-out.
+A training-repayment provision reaches only the reasonable cost of training that is distinct from normal on-the-job training and that satisfies the attorney general's transferability rule, with the recoverable amount decreasing over the two years after the training; ordinary onboarding, routine skills training, and a flat amount untethered from documented cost fall outside the carve-out. A repayment clause that reaches mandatory training, or training that does not directly result in a degree, certification, license, or recognized training or credential that 4 CCR 904-4 lists, falls outside the carve-out. The exposure for overreaching runs to the attorney general, who may recover three times the amount of any recovery or attempted recovery made in violation of the carve-out.
 
 ### Confidentiality scope vs. disguised non-compete
 
