@@ -1482,3 +1482,31 @@ describe('selections zero-match reporting (#720)', () => {
     expect(anomalies.selectedZeroMatch).toHaveLength(0);
   });
 });
+
+describe('overlapping option markers', () => {
+  it.each([false, true])('keeps only the chosen scope when customer-only is %s', async (customerOnly) => {
+    const common = 'Train the models';
+    const limited = `${common} solely for the customer’s benefit`;
+    const input = buildTestDocx(table(tableRow(tableCell(
+      para(`[    ]${limited}`),
+      para(`[    ]${common}`),
+    ))));
+    const config: SelectionsConfig = {
+      groups: [{
+        id: 'training_scope',
+        type: 'radio',
+        options: [
+          { marker: limited, trigger: { field: 'customer_only', equals: true } },
+          { marker: common, trigger: 'default' },
+        ],
+      }],
+    };
+    const output = join(makeTempDir(), 'out.docx');
+    const result = await applySelections(input, output, config, { customer_only: customerOnly });
+
+    expect(result.options.map((option) => option.matchCount)).toEqual([1, 1]);
+    const text = extractText(output);
+    expect(text.match(/Train the models/g)).toHaveLength(1);
+    expect(text.includes(limited)).toBe(customerOnly);
+  });
+});

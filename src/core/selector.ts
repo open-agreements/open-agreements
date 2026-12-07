@@ -814,18 +814,25 @@ function processGroup(
     return processStandaloneGroup(doc, group, data, stats);
   }
 
-  // Step 1: Find ALL candidate paragraphs for each option's marker
+  // Find every candidate paragraph. A longer matching marker takes
+  // precedence over a marker it contains, so a shorter option cannot claim
+  // a sibling paragraph that starts with the same wording.
   const allParagraphs = doc.getElementsByTagNameNS(W_NS, 'p');
   const candidatesPerOption: OptionMatch[][] = group.options.map(() => []);
+  const markers = group.options.map((option) => normalizeQuotes(option.marker));
 
-  for (let oi = 0; oi < group.options.length; oi++) {
-    const option = group.options[oi];
-    for (let pi = 0; pi < allParagraphs.length; pi++) {
-      const para = allParagraphs[pi];
-      const text = extractParagraphText(para);
-      if (text && hasOptionPrefix(text) && hasOptionMarker(text, option.marker)) {
-        candidatesPerOption[oi].push({ para, optionIndex: oi });
-      }
+  for (let pi = 0; pi < allParagraphs.length; pi++) {
+    const para = allParagraphs[pi];
+    const text = extractParagraphText(para);
+    if (!text || !hasOptionPrefix(text)) continue;
+
+    const matches = markers.map((marker) => hasOptionMarker(text, marker));
+    for (const [optionIndex, marker] of markers.entries()) {
+      if (!matches[optionIndex]) continue;
+      const isContained = markers.some((other, index) =>
+        matches[index] && other.length > marker.length && other.includes(marker),
+      );
+      if (!isContained) candidatesPerOption[optionIndex].push({ para, optionIndex });
     }
   }
 
