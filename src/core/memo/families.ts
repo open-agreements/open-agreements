@@ -18,6 +18,7 @@
  */
 
 import { listTemplateIds } from '../../utils/paths.js';
+import { isFounderTemplateId } from '../founder/memo.js';
 
 export type MemoFamily = 'employment' | 'founder-separation';
 
@@ -54,9 +55,6 @@ const EMPLOYMENT_VARIANT_PROFILE_IDS = [
  */
 const EMPLOYMENT_EXACT_PROFILE_IDS = ['openagreements-restrictive-covenant-wyoming'] as const;
 
-/** Every founder-separation template is its own profile: the nine documents in the family share no field set. */
-const FOUNDER_PREFIX = 'openagreements-founder-';
-
 /**
  * Ids that look like a family member by prefix but are not fillable published
  * templates. `-master` is a projection source, never published to OA.
@@ -84,7 +82,7 @@ export function resolveMemoDispatch(templateId: string): MemoDispatch | undefine
     }
   }
 
-  if (templateId.startsWith(FOUNDER_PREFIX)) {
+  if (isFounderTemplateId(templateId)) {
     return { family: 'founder-separation', templateId, profileId: templateId };
   }
 
