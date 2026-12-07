@@ -213,7 +213,7 @@ Drafting and enforceability considerations for this template, from the related p
 
 ### Restricted territory geography
 
-Do not define the restricted territory by a mileage radius or a generic catch-all such as _any parish where the employer does business_. Louisiana requires named parishes or municipalities, and a radius was struck down as overly broad in _AMCOM_.
+A restricted territory defined by a mileage radius or a generic catch-all such as _any parish where the employer does business_ does not name parishes or municipalities, so it puts the covenant's territory at risk of unenforceability; a severability clause may preserve separately named parishes, as it did when the radius clause was struck in _AMCOM_.
 
 ### Tolling during breach
 

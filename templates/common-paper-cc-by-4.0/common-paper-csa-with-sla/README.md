@@ -19,6 +19,8 @@ A cloud service agreement with SLA provisions based on [Common Paper's](https://
 | `cloud_service` | string | yes | Description of the cloud service |
 | `custom_start_date` | string | no | Custom start date |
 | `subscription_period` | string | yes | Length of access to the service |
+| `pilot_modifications_detail` | string | no | Agreed changes that apply only during the Pilot Period. Printed when `pilot_modifications` is true. |
+| `pilot_fee_amount` | string | no | Fee for a paid Pilot Period, separate from the subscription fee |
 | `pilot_period` | string | no | Length of pilot/trial period |
 | `fees` | string | no | Subscription fee amount |
 | `fee_unit` | string | no | Fee billing unit |
@@ -44,8 +46,19 @@ A cloud service agreement with SLA provisions based on [Common Paper's](https://
 | `support_end_time` | string | no | End time for support |
 | `support_days` | string | no | Days of the week for support |
 | `support_timezone` | string | no | Support timezone |
+| `target_uptime_percent` | string | no | SLA uptime percentage, without the percent sign |
+| `response_time_credit_percent` | string | no | Response time credit as a percentage of the monthly fee, without the percent sign |
+| `downtime_notice_value` | string | no | Minimum advance notice for scheduled downtime |
+| `target_response_time_value` | string | no | Number of time units for the target response time |
+| `uptime_threshold_1_percent` | string | no | Uptime threshold 1 (highest to lowest), without the percent sign |
+| `uptime_threshold_2_percent` | string | no | Uptime threshold 2 (highest to lowest), without the percent sign |
+| `uptime_threshold_3_percent` | string | no | Uptime threshold 3 (highest to lowest), without the percent sign |
+| `uptime_credit_1_percent` | string | no | Uptime credit for tier 1 (highest to lowest uptime), without the percent sign |
+| `uptime_credit_2_percent` | string | no | Uptime credit for tier 2 (highest to lowest uptime), without the percent sign |
+| `uptime_credit_3_percent` | string | no | Uptime credit for tier 3 (highest to lowest uptime), without the percent sign |
+| `uptime_credit_4_percent` | string | no | Uptime credit for tier 4 (highest to lowest uptime), without the percent sign |
 | `response_time_unit` | string | no | Response time unit |
-| `resolution_time_unit` | string | no | Resolution time unit |
+| `resolution_time_unit` | string | no | Time unit for the scheduled downtime notice period |
 
 
 ### Signature Block

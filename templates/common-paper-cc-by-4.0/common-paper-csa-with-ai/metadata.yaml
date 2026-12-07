@@ -163,12 +163,20 @@ fields:
     type: string
     description: DPA reference
     section: Privacy
+  - name: pilot_fee_amount
+    type: string
+    description: Fee for a paid Pilot Period, separate from the subscription fee
+    section: Payment
   - name: pilot_has_fee
     type: boolean
     description: >-
       Set to true when the Pilot Period has an associated fee
       (not a free trial).
     section: Payment
+  - name: pilot_modifications_detail
+    type: string
+    description: Agreed changes that apply only during the Pilot Period. Printed when pilot_modifications is true.
+    section: Service
   - name: pilot_modifications
     type: boolean
     description: >-

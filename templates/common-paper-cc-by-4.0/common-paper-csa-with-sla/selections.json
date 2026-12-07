@@ -11,6 +11,7 @@
     {
       "id": "pilot_fee",
       "type": "radio",
+      "standalone": true,
       "options": [
         { "marker": "Fee for Pilot Period:", "trigger": { "field": "pilot_has_fee", "equals": true } },
         { "marker": "Free trial", "trigger": "default" }
@@ -21,7 +22,7 @@
       "type": "checkbox",
       "standalone": true,
       "options": [
-        { "label": "Pilot-period modifications", "marker": "Modifications to the Agreement that apply only to the Pilot Period", "trigger": { "field": "pilot_modifications" } }
+        { "label": "Pilot-period modifications", "marker": "Modifications to the Agreement that apply only during the Pilot Period:", "trigger": { "field": "pilot_modifications" } }
       ]
     },
     {
@@ -72,7 +73,7 @@
       "id": "effective_date",
       "type": "radio",
       "options": [
-        { "marker": "Date of last signature on this Cover Page", "trigger": "default" },
+        { "marker": "Date of last Cover Page signature", "trigger": "default" },
         { "marker": "{custom_effective_date}", "trigger": { "field": "custom_effective_date" } }
       ]
     },

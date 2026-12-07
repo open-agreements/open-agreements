@@ -159,12 +159,20 @@ fields:
     type: string
     description: DPA reference
     section: Privacy
+  - name: pilot_fee_amount
+    type: string
+    description: Fee for a paid Pilot Period, separate from the subscription fee
+    section: Payment
   - name: pilot_has_fee
     type: boolean
     description: >-
       Set to true when the Pilot Period has an associated fee
       (not a free trial).
     section: Payment
+  - name: pilot_modifications_detail
+    type: string
+    description: Agreed changes that apply only during the Pilot Period. Printed when pilot_modifications is true.
+    section: Service
   - name: pilot_modifications
     type: boolean
     description: >-
@@ -210,6 +218,14 @@ fields:
       Set to true when this Order Form does not automatically renew,
       modifying Section 5.1 of the Standard Terms.
     section: Terms
+  - name: target_uptime_percent
+    type: string
+    description: Target uptime percentage, without the percent sign (for example, 99.9)
+    section: Service
+  - name: response_time_credit_percent
+    type: string
+    description: Response time credit as a percentage of the monthly fee, without the percent sign (for example, 5)
+    section: Service
   - name: has_target_uptime
     type: boolean
     description: >-
@@ -476,13 +492,49 @@ fields:
     type: string
     description: Support timezone
     section: Service
+  - name: downtime_notice_value
+    type: string
+    description: Minimum advance notice for scheduled downtime
+    section: Service
+  - name: target_response_time_value
+    type: string
+    description: Number of time units for the target response time
+    section: Service
+  - name: uptime_threshold_1_percent
+    type: string
+    description: Uptime threshold 1 (highest to lowest), without the percent sign
+    section: Service
+  - name: uptime_threshold_2_percent
+    type: string
+    description: Uptime threshold 2 (highest to lowest), without the percent sign
+    section: Service
+  - name: uptime_threshold_3_percent
+    type: string
+    description: Uptime threshold 3 (highest to lowest), without the percent sign
+    section: Service
+  - name: uptime_credit_1_percent
+    type: string
+    description: Uptime credit for tier 1 (highest to lowest uptime), without the percent sign
+    section: Service
+  - name: uptime_credit_2_percent
+    type: string
+    description: Uptime credit for tier 2 (highest to lowest uptime), without the percent sign
+    section: Service
+  - name: uptime_credit_3_percent
+    type: string
+    description: Uptime credit for tier 3 (highest to lowest uptime), without the percent sign
+    section: Service
+  - name: uptime_credit_4_percent
+    type: string
+    description: Uptime credit for tier 4 (highest to lowest uptime), without the percent sign
+    section: Service
   - name: response_time_unit
     type: string
     description: Response time unit
     section: Service
   - name: resolution_time_unit
     type: string
-    description: Resolution time unit
+    description: Time unit for the scheduled downtime notice period
     section: Service
   - name: provider_signatory_type
     type: enum

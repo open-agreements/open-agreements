@@ -1,9 +1,15 @@
 {
   "{payment_terms_days} days before the end": "{non_renewal_notice_days} days before the end",
   "{non_renewal_notice_days}x the Fees": "{cap_multiplier}x the Fees",
-  "[ # ]": "{payment_terms_days}",
+  "within [ # ] days from {payment_due_from}": "within {payment_terms_days} days from {payment_due_from}",
   "[Describe Use Limitations, such as geographic restrictions, system requirements, etc.]": "{use_limitations}",
   "[describe how services fees will be billed, for example \"Invoices for these services will be sent monthly.\"]": "{professional_services_billing}",
   "up to [    ]% per renewal": "up to {fee_increase_max_percent}% per renewal",
-  "will increase [    ]% per renewal": "will increase {fee_increase_percent}% per renewal"
+  "will increase [    ]% per renewal": "will increase {fee_increase_percent}% per renewal",
+  "Target Uptime: [__]%": "Target Uptime: {target_uptime_percent}%",
+  "The Response Time Credit will be [__]%": "The Response Time Credit will be {response_time_credit_percent}%",
+  "given at least {payment_terms_days} {resolution_time_unit} before the period of unavailability": "given at least {downtime_notice_value} {resolution_time_unit} before the period of unavailability",
+  "Target Response Time: {payment_terms_days} {response_time_unit}": "Target Response Time: {target_response_time_value} {response_time_unit}",
+  "Modifications to the Agreement that apply only to the Pilot Period:": "Modifications to the Agreement that apply only during the Pilot Period: {pilot_modifications_detail}",
+  "Fee for Pilot Period: {fees}": "Fee for Pilot Period: {pilot_fee_amount}"
 }
