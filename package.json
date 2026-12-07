@@ -1,6 +1,6 @@
 {
   "name": "open-agreements",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "workspaces": [
     "packages/allure-test-factory",
     "packages/contract-templates-mcp",
