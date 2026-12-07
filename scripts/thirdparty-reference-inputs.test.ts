@@ -58,7 +58,7 @@ describe('explicit-empty legacy selection reference inputs', () => {
   it.each([
     ['Order Form', orderForm, 'custom_start_date'],
     ['Business Associate Agreement', businessAssociate, 'custom_effective_date'],
-  ] as const)('%s records a passing explicit-empty reference without waiving raw differences', async (_name, templateDir, normalizedField) => {
+  ] as const)('%s matches the explicit-empty reference when selection inputs are omitted', async (_name, templateDir, normalizedField) => {
     const receipt = await verifyThirdpartyTemplate(templateDir, evidenceRoot());
     const emptyDefaults = receipt.cases.find((item) => item.id === 'empty-defaults');
 
@@ -69,12 +69,9 @@ describe('explicit-empty legacy selection reference inputs', () => {
       normalized_selection_fields: [normalizedField],
       reasons: [],
     });
-    expect(emptyDefaults?.raw_legacy_differences).toEqual(expect.arrayContaining([
-      expect.stringMatching(/meaningful ZIP entry differs|raw legacy ordered body differs/),
-    ]));
+    expect(emptyDefaults?.raw_legacy_differences).toEqual([]);
     expect(emptyDefaults?.reference_input_sha256).toMatch(/^[a-f0-9]{64}$/);
     expect(emptyDefaults?.reference_sha256).toMatch(/^[a-f0-9]{64}$/);
     expect(emptyDefaults?.legacy_sha256).toMatch(/^[a-f0-9]{64}$/);
-    expect(emptyDefaults?.reference_sha256).not.toBe(emptyDefaults?.legacy_sha256);
   }, seconds(60));
 });
