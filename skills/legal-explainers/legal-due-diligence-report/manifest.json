@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "skill": "legal-due-diligence-report",
-  "snapshotAsOf": "2026-12-07",
-  "sourceCommit": "0e4b39bddc1affc082c10e6d066d8dc1463b3070",
+  "snapshotAsOf": "2026-12-08",
+  "sourceCommit": "5cf4369ef1ae29ca02d949309b823f25a540c64b",
   "canonicalUrl": "https://openagreements.org/practice-guides/legal-due-diligence/us",
   "sourcePath": "content/pillars/legal-due-diligence.mdoc",
   "content": "content/practice-guide.md"

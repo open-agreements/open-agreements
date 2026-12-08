@@ -9,7 +9,7 @@ citation: >-
   P.3d 544 (App. 2008).
 resource: >-
   https://www.courtlistener.com/opinion/2581150/redhair-v-kinerk-beal-schmidt-dyer-sethi-pc/
-timestamp: '2026-08-15'
+timestamp: '2026-12-07'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/arizona'
