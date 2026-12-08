@@ -50,6 +50,10 @@ npx skills add open-agreements/open-agreements --skill nda
 Browse maintained skill names in the [catalog](reference/catalog.md#install-an-agent-skill).
 Review a skill before installing it; skill instructions can invoke local tools.
 
+## Connect Cursor
+
+See [Cursor setup](supported-tools.md#cursor) for the plugin manifest and MCP configuration.
+
 ## Connect Gemini CLI
 
 For local processing, register the servers you use:
