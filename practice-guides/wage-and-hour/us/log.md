@@ -1,5 +1,13 @@
 # Us Update Log
 
+## 2026-12-08
+* **Update**: content(wage-hour): update New York 2027 wage and hospitality tip rates (098cb7d)
+* **Update**: content(wage-hour): align New York hospitality citations and PDF pages (2c83a99)
+* **Update**: content(wage-hour): cite New York rates at the point of each claim (b9efed9)
+
+## 2026-12-07
+* **Update**: content(wage-hour): Arizona review date 2026-12-07; ica-2027-rate source published (#3315) (9657119)
+
 ## 2026-12-06
 * **Update**: Nebraska wage-and-hour guide: state the January 1, 2027 minimum wage as $15.26 (#4257) (d587433)
 
@@ -15,6 +23,9 @@
 * **Update**: content(wage-and-hour): pregnancy accommodation is an example, not the only break duty; list all three Illinois meal-period exclusions in one cited sentence (aaf42dd)
 * **Update**: content(wage-and-hour): Virginia breaks answer names the pregnancy-accommodation break duty; neutral Illinois cross-reference (d97dda0)
 * **Update**: content: reword template, pillar and remaining guide descriptions without em dashes (e9c06e2)
+
+## 2026-12-04
+* **Update**: content(wage-hour): Arizona 2027 minimum wage, $15.65 from January 1, 2027 (#3315) (931e36e)
 
 ## 2026-11-28
 * **Update**: content(wage-and-hour): Georgia FLSA civil penalty is $2,515 as adjusted; New Jersey 2027 minimum and tipped wages (06b8497)

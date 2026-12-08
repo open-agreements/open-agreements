@@ -1,5 +1,21 @@
 # Us Update Log
 
+## 2026-12-07
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 13 (pullQuoteLocator) (09a3674)
+* **Update**: content(expense-reimbursement): Utah offset timing under Utley v. Mill Man Steel; restore R610-3-19(C) (0ad8b3f)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 9 (1a4fde6)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 4 (1e863d3)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 14 (pullQuoteLocator) (63a1d38)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 2 (65c09d5)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 11 (65df9cc)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 7 (7626e49)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 8 (805439f)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 12 (pullQuoteLocator) (9ca2a53)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 3 (bb35dca)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 5 (dfff6d7)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 6 (ec0765a)
+* **Update**: content(expense-reimbursement): Utah Utley peer review round 10 (fd502c4)
+
 ## 2026-12-06
 * **Update**: content(expense-reimbursement): American Samoa peer review round 6 (1a4e26f)
 * **Update**: content(expense-reimbursement): American Samoa peer review round 3 (413fb40)

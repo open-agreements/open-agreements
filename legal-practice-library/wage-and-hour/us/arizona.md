@@ -9,7 +9,7 @@ description: >-
   classification test, the partial tip credit, and the administrative and civil
   routes for enforcement.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/arizona'
-timestamp: '2026-08-15'
+timestamp: '2026-12-07'
 tags:
   - wage-and-hour
   - Arizona
@@ -21,7 +21,7 @@ A practice note on Arizona wage and hour law covering the state minimum wage and
 
 ## What is the minimum wage? {#minimum-wage}
 
-**Short answer.** Arizona's minimum wage is $15.15 an hour, a rate that took effect on January 1, 2026 [^ica-2026-rate]. That number comes from the Industrial Commission of Arizona, which announces the adjusted rate; the statute itself supplies the adjustment mechanism rather than the current figure [^ars-23-363-b-indexation].
+**Short answer.** Arizona's minimum wage is $15.15 an hour, a rate that took effect on January 1, 2026 [^ica-2026-rate]. That number comes from the Industrial Commission of Arizona, which announces the adjusted rate; the statute itself supplies the adjustment mechanism rather than the current figure [^ars-23-363-b-indexation]. The rate rises to $15.65 an hour on January 1, 2027, the figure the Industrial Commission of Arizona lists on its 2027 minimum wage poster [^ica-2027-rate].
 The wage floor applies to all hours worked no matter how pay is structured, so an hourly worker, a salaried worker, a commissioned worker, and a piece-rate worker are all measured against the same floor [^aac-1206-a-all-hours]. The Payment of Wages article defines minimum wage as the nondiscretionary minimum compensation due an employee by reason of employment, including the employee's commissions but excluding tips or gratuities [^ars-23-350-5-mw-definition].
 Not every worker is covered. The Act does not reach a person employed by a parent or a sibling, a person doing casual in-home babysitting, a person employed by the State of Arizona or the federal government, or a person employed by a small business grossing under $500,000 a year that is exempt from the federal minimum wage [^ica-2026-exemptions]. A person employed by the State of Arizona is therefore outside this rate [^ica-2026-exemptions].
 The measuring period is the workweek, and an employer has to tell a worker at hire which workweek applies to them [^aac-1206-c-workweek-basis]. If combined wages for a workweek come in under the floor, the employer owes the compensation already earned plus the shortfall [^aac-1206-b-shortfall].
@@ -162,11 +162,13 @@ There is one defense worth knowing. An employer is not liable for failing to pay
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-08-15. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Arizona. This article synthesizes Arizona primary law and is not legal advice from an Arizona-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Arizona*, OpenAgreements (last updated August 15, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/arizona.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-07. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Arizona. This article synthesizes Arizona primary law and is not legal advice from an Arizona-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Arizona*, OpenAgreements (last updated December 7, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/arizona.
 
 [^ica-2026-rate]: **Industrial Commission of Arizona, 2026 Minimum Wage Increase** — "In accordance with A.R.S. § 23-363(B), Arizona's minimum wage will increase from $14.70 to $15.15, effective January 1, 2026." *Industrial Commission of Arizona, 2026 Minimum Wage Increase (Sept. 29, 2025)* <https://www.azica.gov/sites/default/files/2025-10/2026%20Minimum%20Wage.pdf>
 
 [^ars-23-363-b-indexation]: **A.R.S. § 23-363(B)** — "The minimum wage shall be increased on January 1, 2021 and on January 1 of successive years, by the increase in the cost of living." *A.R.S. § 23-363(B)* <https://www.azleg.gov/ars/23/00363.htm>
+
+[^ica-2027-rate]: **Industrial Commission of Arizona, 2027 Minimum Wage Poster** — "Effective January 1, 2027, Arizona's Minimum Wage Is: $15.65 per hour EXEMPTIONS: The Fair Wages and Healthy Families Act (the ‘Act’) does not apply to any person who is employed by a parent or a sibling; any person who is employed performing babysitting services in the employer’s home on a casual basis; any person employed by the State of Arizona or the United States government; or any person employed in a small business that grosses less than $500,000 in annual revenue, if that small business is exempt from having to pay a minimum wage under section 206(a) of title 29 of the United States Code." *Industrial Commission of Arizona, 2027 Minimum Wage Poster (The Fair Wages and Healthy Families Act)* <https://www.azica.gov/sites/default/files/2026-09/2027%20THE%20FAIR%20WAGES%20AND%20HEALTHY%20FAMILIES%20ACT_1.pdf>
 
 [^aac-1206-a-all-hours]: **A.A.C. R20-5-1206(A)** — "Subject to the requirements of the Act and this Article, no less than the minimum wage shall be paid for all hours worked, regardless of the frequency of payment and regardless of whether the wage is paid on an hourly, salaried, commissioned, piece rate, or any other basis." *A.A.C. R20-5-1206(A)* <https://apps.azsos.gov/public_services/Title_20/20-05.pdf>
 

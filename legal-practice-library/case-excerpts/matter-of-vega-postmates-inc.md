@@ -7,7 +7,7 @@ description: >-
 citation: 'Matter of Vega (Postmates Inc.), 35 N.Y.3d 131 (2020).'
 resource: >-
   https://www.courtlistener.com/opinion/4739289/the-matter-of-the-claim-of-luis-a-vega-v-postmates-inc/
-timestamp: '2026-06-30'
+timestamp: '2026-12-08'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/new-york'

@@ -10,7 +10,7 @@ description: >-
   limits and tip protection, the common-law control test for worker status, and
   100% liquidated-damages exposure.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/new-york'
-timestamp: '2026-06-30'
+timestamp: '2026-12-08'
 tags:
   - wage-and-hour
   - New York
@@ -20,17 +20,13 @@ tags:
 
 A question-by-question summary of New York wage and hour law, covering the region-tiered minimum wage well above the federal floor, the weekly-40 overtime rule set by the minimum wage orders, statutory meal periods, the signature weekly pay rule for manual workers, next-payday final pay, the Wage Theft Prevention Act wage notice and itemized statement, narrow deduction limits and tip protection, the common-law control test for worker status, and 100% liquidated-damages exposure.
 
-New York layers a dense set of wage-and-hour protections on top of the federal Fair Labor Standards Act, and for most rules the state floor is the one that binds. This note walks through the rules an in-house team has to get right for a New York workforce: the region-tiered minimum wage, the weekly overtime rule, statutory meal periods, the signature weekly pay rule for manual workers, the timing of final pay, the Wage Theft Prevention Act wage notice and itemized statement, deduction limits and tip protection, the test for employee status, and how the law is enforced with liquidated damages. For the cross-state framework, see the [wage and hour practice guide](/practice-guides/wage-and-hour).
+## What is the New York minimum wage? {#minimum-wage}
 
-## What is the minimum wage? {#minimum-wage}
+**Short answer.** New York's general minimum wage remains $17.00 per hour in New York City, Long Island (Nassau and Suffolk counties), and Westchester County, and $16.00 per hour elsewhere in the state on January 1, 2027 [^ny-dol-minimum-wage-2027]. The New York State Department of Labor says one of the statutory conditions for pausing the inflation adjustment was met for 2027 [^ny-dol-minimum-wage-2027]. Both rates exceed the federal minimum wage of $7.25/hr per hour.
 
-**Short answer.** New York sets a minimum wage well above the federal floor of $7.25 per hour, and the rate is tiered by region. As of January 1, 2026 the floor is $17.00 per hour in the higher-cost downstate region — New York City, Long Island (Nassau and Suffolk counties), and Westchester — and $16.00 per hour in the remainder of the state. Those figures are the last of a series of fixed statutory step-ups; beginning in 2027 the rate is adjusted annually by the commissioner against a regional price index rather than by a fresh vote of the Legislature [^ny-lab-law-sec-652].
+Covered home care aides have a separate floor. On January 1, 2027 it rises to $20.00 per hour in New York City, Long Island, and Westchester County, and $19.00 per hour elsewhere in the state [^ny-dol-home-care-2027].
 
-Section 652 carries the statutory wage schedule and, for years after 2026, hands the annual adjustment to the commissioner. The indexing mechanism ties each year’s increase to the change in the Northeast-region CPI-W, so the downstate and upstate floors keep their gap but rise together.
-
-"On and after January first, two thousand twenty-seven, every employer regardless of size shall pay to each of its employees for each hour worked in the city of New York, a wage of not less than the adjusted minimum wage rate established annually by the commissioner."[^ny-lab-law-sec-652]
-
-Because the adjustment is formula-driven, the statewide rates are predictable a year out, and the dollar figures change each January 1 without further legislation — subject to narrow economic off-ramps that can pause an increase.
+Section 652 provides for annual adjustments starting in 2027 based on the Northeast-region CPI-W [^ny-lab-law-sec-652]. The statute lists conditions that can pause an increase and limits a pause to two consecutive years [^ny-minimum-wage-off-ramps].
 
 ## When is overtime owed? {#overtime}
 
@@ -92,7 +88,7 @@ The requirements are exacting because the remedy is real: failing to provide a c
 
 ## Can the employer make deductions or keep tips? {#deductions-and-tips}
 
-**Short answer.** Barely, and no. Section 193 bars any deduction from wages except a short list of legally required or employee-authorized items, and it forbids the employer from making offsetting charges to route around that limit [^ny-lab-law-sec-193]. Section 196-d separately bars an employer or its agents from demanding, accepting, or retaining any part of an employee’s gratuities [^ny-lab-law-sec-196-d]. New York does allow a capped tip credit for tipped workers under its wage orders — so a tipped worker can be paid a lower cash wage — but only within limits fixed by the minimum wage order [^ny-lab-law-sec-652-tip-credit].
+**Short answer.** New York limits payroll deductions to specified categories and forbids employers from keeping employees’ tips [^ny-lab-law-sec-193][^ny-lab-law-sec-196-d]. Hospitality employers may count a limited amount of tips toward the minimum wage for qualifying tipped service employees and food service workers [^ny-hospitality-tip-credit].
 
 Section 193 makes clear that the deduction limit cannot be defeated by recharacterizing a deduction as a separate charge against the worker.
 
@@ -102,11 +98,11 @@ Section 196-d is the tip-protection rule, and it is broad: neither the employer 
 
 "No employer or his agent or an officer or agent of any corporation, or any other person shall demand or accept, directly or indirectly, any part of the gratuities, received by an employee, or retain any part of a gratuity or of any charge purported to be a gratuity for an employee."[^ny-lab-law-sec-196-d]
 
-The tip credit New York does permit is a statutory carve-out for food-service workers, who may be paid a reduced cash wage so long as their tips make up the difference to the full minimum wage.
+Under the hospitality wage order, employers may claim a tip credit for qualifying tipped service employees and food service workers who receive the required notice and sufficient tips. Service employees must also satisfy the applicable weekly average tip threshold [^ny-hospitality-service-tip-threshold]. Section 652(4) sets a cash-wage rule for tipped food service workers when no other cash wage has been established under section 653 [^ny-lab-law-sec-652-tip-credit].
 
 "Notwithstanding subdivisions one, one-a, one-b, and two of this section, the wage for an employee who is a food service worker receiving tips shall be a cash wage of at least two-thirds of the minimum wage rates set forth in subdivision one of this section, rounded to the nearest five cents or seven dollars and fifty cents, whichever is higher, provided that the tips of such an employee, when added to such cash wage, are equal to or exceed the minimum wage in effect pursuant to subdivisions one, one-a, and one-b of this section and provided further that no other cash wage is established pursuant to section six hundred fifty-three of this article."[^ny-lab-law-sec-652-tip-credit]
 
-The wage orders set precise cash-wage and tip-credit ceilings that vary by occupation and region, and some industries — such as building services and car washes — are barred from taking any tip credit at all.
+NYSDOL’s January 2027 table lists the same hospitality cash wages as the wage order’s January 2026 schedule [^ny-hospitality-cash-wages-2027]. For tipped service employees, the minimum cash wage and maximum tip credit are $14.15 and $2.85 in New York City, Long Island, and Westchester County, and $13.30 and $2.70 elsewhere [^ny-service-tip-rates-downstate][^ny-service-tip-rates-rest]. For tipped food service workers, the figures are $11.35 and $5.65 downstate, and $10.70 and $5.30 elsewhere [^ny-food-service-tip-rates-downstate][^ny-food-service-tip-rates-rest].
 
 ## Employee or independent contractor? {#worker-classification}
 
@@ -137,9 +133,15 @@ Section 663 confirms the private civil action and carries the same 100% liquidat
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-30. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York. This article synthesizes New York primary law and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in New York*, OpenAgreements (last updated June 30, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/new-york.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-08. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York. This article synthesizes New York primary law and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in New York*, OpenAgreements (last updated December 8, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/new-york.
 
-[^ny-lab-law-sec-652]: **N.Y. Labor Law § 652** — "On and after January first, two thousand twenty-seven, every employer regardless of size shall pay to each of its employees for each hour worked in the city of New York, a wage of not less than the adjusted minimum wage rate established annually by the commissioner." *N.Y. Lab. Law § 652.* <https://www.nysenate.gov/legislation/laws/LAB/652>
+[^ny-dol-minimum-wage-2027]: **NYSDOL minimum wage rates and 2027 update** — "On January 1, 2027, New York’s minimum wage will stay the same. The minimum wage rates will be: - $17.00 per hour in New York City, Long Island, and Westchester County - $16.00 per hour in the rest of New York State Explanation: Under New York Law, minimum wage rates can increase each year based on inflation. However, the law also includes certain conditions—known as ‘off-ramps’—that can prevent an automatic increase. For 2027, the conditions for one of the off-ramps has been met. As a result, the minimum wage will not receive an inflation-based increase on January 1, 2027." *N.Y. State Dep’t of Labor, Your New York State Minimum Wage.* <https://dol.ny.gov/minimum-wage>
+
+[^ny-dol-home-care-2027]: **NYSDOL minimum wage for home care aides** — "Effective 1/1/2027, Home Care Aides have a minimum wage of $20.00/hour for work performed in New York City, Long Island, and Westchester County and $19.00/hour in the remainder of New York State." *N.Y. State Dep’t of Labor, Minimum Wage for Home Care Aides.* <https://dol.ny.gov/minimum-wage-home-care-aides-fare-grant>
+
+[^ny-lab-law-sec-652]: **N.Y. Labor Law § 652** — "Such adjusted minimum wage rate shall be determined by increasing the then current year's minimum wage rate by the rate of change in the average of the three most recent consecutive twelve-month periods between the first of August and the thirty-first of July, each over their preceding twelve-month periods published by the United States department of labor non-seasonally adjusted consumer price index for northeast region urban wage earners and clerical workers (CPI-W) or any successor index as calculated by the United States department of labor, with the result rounded to the nearest five cents." *N.Y. Lab. Law § 652.* <https://www.nysenate.gov/legislation/laws/LAB/652>
+
+[^ny-minimum-wage-off-ramps]: **N.Y. Labor Law § 652(1-b)(d)** — "(d) Exceptions. Effective January first, two thousand twenty-seven and thereafter, notwithstanding paragraphs (a), (b) and (c) of this subdivision, there shall be no increase in the minimum wage in the state for the following year if any of the following conditions are met, provided, however, that such exception shall be limited to no more than two consecutive years: (i) the rate of change in the average of the most recent period of the first of August to the thirty-first of July over the preceding period of the first of August to the thirty-first of July published by the United States department of labor non-seasonally adjusted consumer price index for the northeast region urban wage earners and clerical workers (CPI-W), or any successor index as calculated by the United States department of labor, is negative;" *N.Y. Lab. Law § 652(1-b)(d).* <https://www.nysenate.gov/legislation/laws/LAB/652>
 
 [^ny-lab-law-sec-652-wage-orders]: **N.Y. Labor Law § 652** — "The minimum wage orders in effect on the effective date of this act shall remain in full force and effect, except as modified in accordance with the provisions of this article; provided, however, that the minimum wage order for farm workers codified at part one hundred ninety of title twelve of the New York code of rules and regulations in effect on January first, two thousand twenty shall be deemed to be a wage order established and adopted under this article and shall remain in full force and effect except as modified in accordance with the provisions of this article or article nineteen-A of this chapter." *N.Y. Lab. Law § 652.* <https://www.nysenate.gov/legislation/laws/LAB/652>
 
@@ -159,7 +161,21 @@ Section 663 confirms the private civil action and carries the same 100% liquidat
 
 [^ny-lab-law-sec-196-d]: **N.Y. Labor Law § 196-d** — "No employer or his agent or an officer or agent of any corporation, or any other person shall demand or accept, directly or indirectly, any part of the gratuities, received by an employee, or retain any part of a gratuity or of any charge purported to be a gratuity for an employee." *N.Y. Lab. Law § 196-d.* <https://www.nysenate.gov/legislation/laws/LAB/196-D>
 
+[^ny-hospitality-tip-credit]: **12 NYCRR § 146-1.3, Hospitality Industry Wage Order** — "An employer may take a credit towards the basic minimum hourly rate if a service employee or food service worker receives enough tips and if the employee has been notified of the tip credit as required in section 146-2.2 of this Part." *12 NYCRR §§ 146-1.3, 146-2.2.* <https://forms.labor.ny.gov/WP/CR146.pdf#page=4>
+
+[^ny-hospitality-service-tip-threshold]: **Hospitality Industry Wage Order, service-employee tip threshold** — "A service employee shall receive a wage of at least the hourly Cash Wage rate listed below, and credit for tips shall not exceed the hourly Credit rate listed below, provided that the weekly average of tips is at least the hourly Tip Threshold rate listed below and the total of tips received plus wages equals or exceeds the basic minimum hourly rate pursuant to section 146-1.2 of this Subpart." *12 NYCRR § 146-1.3(a).* <https://forms.labor.ny.gov/WP/CR146.pdf#page=4>
+
 [^ny-lab-law-sec-652-tip-credit]: **N.Y. Labor Law § 652** — "Notwithstanding subdivisions one, one-a, one-b, and two of this section, the wage for an employee who is a food service worker receiving tips shall be a cash wage of at least two-thirds of the minimum wage rates set forth in subdivision one of this section, rounded to the nearest five cents or seven dollars and fifty cents, whichever is higher, provided that the tips of such an employee, when added to such cash wage, are equal to or exceed the minimum wage in effect pursuant to subdivisions one, one-a, and one-b of this section and provided further that no other cash wage is established pursuant to section six hundred fifty-three of this article." *N.Y. Lab. Law § 652.* <https://www.nysenate.gov/legislation/laws/LAB/652>
+
+[^ny-hospitality-cash-wages-2027]: **NYSDOL 2027 hospitality cash-wage table** — "Location | Minimum Wage as of 01/01/2027** | Tipped Service Employees as of 01/01/2027* | Tipped Food Service Workers as of 01/01/2027* | |---|---|---|---| New York City | $17.00 | $14.15 Cash Wage | $11.35 Cash Wage | Long Island & Westchester | $17.00 | $14.15 Cash Wage | $11.35 Cash Wage | Remainder of New York State | $16.00 | $13.30 Cash Wage | $10.70 Cash Wage | *Only hospitality employers are allowed to take credit from minimum wage." *N.Y. State Dep’t of Labor, Your New York State Minimum Wage.* <https://dol.ny.gov/minimum-wage>
+
+[^ny-service-tip-rates-downstate]: **Hospitality Industry Wage Order, NYC and remainder of downstate** — "$14.15 Cash Wage, $2.85 Credit, $3.65 Tip Threshold on and after January 1, 2026." *12 NYCRR § 146-1.3(a).* <https://forms.labor.ny.gov/WP/CR146.pdf#page=5>
+
+[^ny-service-tip-rates-rest]: **Hospitality Industry Wage Order, remainder of state** — "$13.30 Cash Wage, $2.70 Credit, $3.40 Tip Threshold on and after January 1, 2026." *12 NYCRR § 146-1.3(a).* <https://forms.labor.ny.gov/WP/CR146.pdf#page=5>
+
+[^ny-food-service-tip-rates-downstate]: **Hospitality Industry Wage Order, NYC and remainder of downstate** — "$11.35 Cash Wage, $5.65 Credit, $17.00 Total on and after January 1, 2026." *12 NYCRR § 146-1.3(b).* <https://forms.labor.ny.gov/WP/CR146.pdf#page=6>
+
+[^ny-food-service-tip-rates-rest]: **Hospitality Industry Wage Order, remainder of state** — "$10.70 Cash Wage, $5.30 Credit, $16.00 Total on and after January 1, 2026." *12 NYCRR § 146-1.3(b).* <https://forms.labor.ny.gov/WP/CR146.pdf#page=7>
 
 [^ny-vega-postmates]: **Matter of Vega (Postmates Inc.)** — "But the touchstone of the analysis is whether the employer exercised control over the results produced by the worker or the means used to achieve the results (see Concourse Ophthalmology, 60 NY2d at 736)." *Matter of Vega (Postmates Inc.), 35 N.Y.3d 131 (2020).* <https://www.courtlistener.com/opinion/4739289/the-matter-of-the-claim-of-luis-a-vega-v-postmates-inc/#:~:text=But%20the%20touchstone%20of%20the,Ophthalmology%2C%2060%20NY2d%20at%20736).>
 
