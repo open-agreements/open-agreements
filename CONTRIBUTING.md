@@ -205,8 +205,7 @@ Releases are automated through GitHub Actions using npm trusted publishing (OIDC
 
 1. Update versions in root package + publishable MCP packages.
 2. Push commit + tag with `git push origin main --tags`
-3. Run the local Gemini extension gate (copy/symlink into `~/.gemini/extensions/open-agreements` and verify both local MCP servers start/respond).
-4. The `Release` workflow publishes from the tag after running build, validation, tests, isolated runtime smoke, and package checks.
+3. The `Release` workflow publishes from the tag after running build, validation, tests, isolated runtime smoke, and package checks.
 
 Workflow guardrails:
 

@@ -27,11 +27,7 @@ OpenAgreements uses an agent-agnostic `ToolCommandAdapter` interface for generat
 
 ### Gemini CLI
 
-- **Extension manifest**: `gemini-extension.json`
-- **Context file**: `AGENTS.md`
-- **How it works**: Gemini loads two local stdio MCP servers:
-  - `@open-agreements/contracts-workspace-mcp` for workspace/catalog/status operations
-  - `@open-agreements/contract-templates-mcp` for template discovery and fill workflows
+See [Gemini CLI setup](using-with-ai-agents.md#connect-gemini-cli) for local and hosted MCP.
 
 ## Adding Support for New Agents
 

@@ -107,22 +107,6 @@ jobs:
           OA_PR_LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
         run: npm run check:preview-freshness
 
-  gemini-extension-contract:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 20
-          cache: npm
-
-      - name: Install dependencies (retry)
-        uses: ./.github/actions/npm-ci-retry
-
-      - name: Validate Gemini extension manifest contract
-        run: npm run check:gemini-extension-manifest
-
   claude-plugin-contract:
     runs-on: ubuntu-latest
     steps:

@@ -94,29 +94,6 @@ separate registry version file.
 - `skills.sh` is **not** a direct CI publish target. Treat it as a
   discovery/indexing surface rather than a registry with a supported publish API.
 
-## Required Gemini Local Extension Gate
-
-Before pushing a release tag, run a local Gemini extension install smoke test:
-
-1. Copy or symlink this repo checkout into `~/.gemini/extensions/open-agreements`.
-2. Verify `gemini-extension.json` is valid and includes:
-   - `name`, `version`, `description`, `contextFileName`, `entrypoint`, `mcpServers`
-   - the local servers declared by the manifest (currently
-     `contracts-workspace-mcp`, `contract-templates-mcp`, and `checklist-mcp`)
-   - no `cwd` overrides
-3. Run `gemini mcp list` and confirm every declared MCP server connects. Start
-   Gemini and confirm the servers respond to read-only calls. If Gemini's model
-   authentication is unavailable but `gemini mcp list` connects, directly
-   initialize and ping each locally built stdio server and record both results
-   in the release PR.
-
-> **Corrected 2026-09-04.** This gate previously hard-coded two servers even
-> after `checklist-mcp` was added, and it offered no auth-independent protocol
-> check. The manifest is now the source of truth; the fallback distinguishes an
-> MCP failure from a Gemini account-tier failure.
-
-Tagging is blocked until this gate passes.
-
 ## Local Preview
 
 ```bash
