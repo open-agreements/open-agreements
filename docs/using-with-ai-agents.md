@@ -50,14 +50,29 @@ npx skills add open-agreements/open-agreements --skill nda
 Browse maintained skill names in the [catalog](reference/catalog.md#install-an-agent-skill).
 Review a skill before installing it; skill instructions can invoke local tools.
 
-## Install the Gemini CLI extension
+## Connect Cursor
+
+See [Cursor setup](supported-tools.md#cursor) for the plugin manifest and MCP configuration.
+
+## Connect Gemini CLI
+
+For local processing, register the servers you use:
 
 ```bash
-gemini extensions install https://github.com/open-agreements/open-agreements
+gemini mcp add --scope user contract-templates-mcp npx -- -y @open-agreements/contract-templates-mcp
+gemini mcp add --scope user contracts-workspace-mcp npx -- -y @open-agreements/contracts-workspace-mcp
+gemini mcp add --scope user checklist-mcp npx -- -y @open-agreements/checklist-mcp
 ```
 
-The repository also includes a Cursor plugin manifest at
-`.cursor-plugin/plugin.json`.
+For hosted template filling:
+
+```bash
+gemini mcp add --scope user --transport http open-agreements https://openagreements.org/api/mcp
+```
+
+Run `gemini mcp list` to check your connections. If you installed the earlier
+OpenAgreements extension, remove it with `gemini extensions uninstall open-agreements`
+after checking your new connections.
 
 ## Ask for an outcome
 

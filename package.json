@@ -48,7 +48,6 @@
     "SECURITY.md",
     "server.json",
     "runtime-capabilities.json",
-    "gemini-extension.json",
     "AGENTS.md",
     "llms.txt",
     "llms-full.txt"
@@ -70,7 +69,6 @@
     "check:source-drift": "npm run build && node scripts/source_drift_canary.mjs",
     "check:allure-labels": "node scripts/validate_allure_test_labels.mjs",
     "check:libreoffice": "node scripts/check_libreoffice_headless.mjs",
-    "check:gemini-extension-manifest": "node scripts/check_gemini_extension_manifest.mjs",
     "check:isolated-runtime": "node scripts/check_isolated_package_runtime.mjs",
     "generate:concerto": "node scripts/generate_concerto_types.mjs",
     "validate:concerto": "node scripts/validate_concerto_metadata_parity.mjs",
@@ -108,7 +106,7 @@
     "check:llms": "npm run generate:llms && git diff --exit-code -- llms.txt llms-full.txt",
     "generate:derived": "node scripts/derived_artifacts.mjs --generate",
     "check:derived": "node scripts/derived_artifacts.mjs --check",
-    "preflight:ci": "npm run lint && npm run validate && npm run check:derived && npm run check:quality-cards && npm run check:template-previews && npm run check:preview-freshness && npm run check:gemini-extension-manifest && npm run check:docs && npm run check:allure-labels && npm run test:run"
+    "preflight:ci": "npm run lint && npm run validate && npm run check:derived && npm run check:quality-cards && npm run check:template-previews && npm run check:preview-freshness && npm run check:docs && npm run check:allure-labels && npm run test:run"
   },
   "keywords": [
     "legal",

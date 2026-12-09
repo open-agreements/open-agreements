@@ -12,7 +12,6 @@
  *   - packages/contracts-workspace-mcp/package.json
  *   - packages/contract-templates-mcp/package.json
  *   - packages/checklist-mcp/package.json
- *   - gemini-extension.json
  *   - .cursor-plugin/plugin.json
  *   - server.json (top-level version AND packages[].version)
  *   - package-lock.json (root version, via `npm install --package-lock-only`)
@@ -39,7 +38,6 @@ export const VERSION_FILES = [
   "packages/contracts-workspace-mcp/package.json",
   "packages/contract-templates-mcp/package.json",
   "packages/checklist-mcp/package.json",
-  "gemini-extension.json",
   ".cursor-plugin/plugin.json",
 ];
 

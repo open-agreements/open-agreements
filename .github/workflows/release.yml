@@ -51,12 +51,6 @@ jobs:
             fi
           done
 
-          GEMINI_VERSION="$(node -p "require('./gemini-extension.json').version")"
-          if [ "$TAG_VERSION" != "$GEMINI_VERSION" ]; then
-            echo "Tag version ($TAG_VERSION) must match gemini-extension.json version ($GEMINI_VERSION)."
-            exit 1
-          fi
-
           CURSOR_VERSION="$(node -p "require('./.cursor-plugin/plugin.json').version")"
           if [ "$TAG_VERSION" != "$CURSOR_VERSION" ]; then
             echo "Tag version ($TAG_VERSION) must match .cursor-plugin/plugin.json version ($CURSOR_VERSION)."
@@ -99,9 +93,6 @@ jobs:
       - name: Validate templates
         run: npm run validate
 
-      - name: Validate Gemini extension manifest contract
-        run: npm run check:gemini-extension-manifest
-
       - name: Run tests
         run: npm run test:run
 
@@ -121,13 +112,11 @@ jobs:
           # `echo` takes EPIPE on the ~900 lines it has not written yet and
           # returns nonzero, and pipefail hands that failure to the `if !`.
           # A required file that appears EARLY in the listing therefore reports
-          # as missing precisely because it was found. That is what blocked the
-          # v0.9.0 release at 1,771 files, with `npm notice 690B
-          # gemini-extension.json` visible in the very output the guard greps.
+          # as missing precisely because it was found.
           npm pack --dry-run --json | node -e '
             const data = JSON.parse(require("fs").readFileSync(0, "utf8"));
             const files = new Set((data[0].files || []).map((f) => f.path));
-            const required = ["gemini-extension.json", "AGENTS.md", "server.json"];
+            const required = ["AGENTS.md", "server.json"];
             const missing = required.filter((f) => !files.has(f));
             if (missing.length) {
               console.error(
