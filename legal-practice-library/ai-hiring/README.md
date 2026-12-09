@@ -2,7 +2,7 @@
 type: Navigation
 ---
 
-# Ai Hiring
+# AI Hiring
 
 ## Documents
 

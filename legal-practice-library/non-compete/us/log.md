@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-08
+* **Update**: content(non-compete): clarify Guam employee non-solicit holding (69223b5)
+* **Update**: content(non-compete): correct Guam Shelton reporter citation (6fe6956)
+* **Update**: content(non-compete): cite Guam holdings and reserved questions (9f02828)
+* **Update**: content(non-compete): use semantic identifiers for Guam case cards (afd2fac)
+
 ## 2026-12-06
 * **Update**: Washington non-compete guide: add the Jan. 1, 2027 earnings thresholds before the June 30 ban (#4258) (98fb3b5)
 

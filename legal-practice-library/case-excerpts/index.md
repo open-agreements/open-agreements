@@ -284,6 +284,7 @@
 * [Commissioner v. Bollinger (U.S. 1988), ownership and agency](commissioner-v-bollinger-u-s-1988-ownership-and-agency.md) - Commissioner v. Bollinger, 485 U.S. 340, 348 (1988). — quoted in 2 document(s).
 * [Commodity Futures Trading Comm'n v. Weintraub, 471 U.S. 343 (1985)](commodity-futures-trading-comm-n-v-weintraub-471-u-s-343-1985.md) - Commodity Futures Trading Comm'n v. Weintraub, 471 U.S. 343 (1985). — quoted in 1 document(s).
 * [Communication Technical Sys., Inc. v. Densmore](communication-technical-sys-inc-v-densmore.md) - Communication Technical Sys., Inc. v. Densmore, 1998 S.D. 87, ¶ 27, 583 N.W.2d 125. — quoted in 3 document(s).
+* [Communications Workers of America v. Beck, 487 U.S. 735 (1988)](communications-workers-of-america-v-beck-487-u-s-735-1988.md) - Communications Workers of America v. Beck, 487 U.S. 735 (1988) — quoted in 1 document(s).
 * [Community for Creative Non-Violence v. Reid, 490 U.S. 730 (1989)](community-for-creative-non-violence-v-reid-490-u-s-730-1989.md) - Cmty. for Creative Non-Violence v. Reid, 490 U.S. 730, 742-43 (1989). — quoted in 1 document(s).
 * [Community for Creative Non-Violence v. Reid](community-for-creative-non-violence-v-reid.md) - Cmty. for Creative Non-Violence v. Reid, 490 U.S. 730, 751 (1989). — quoted in 1 document(s).
 * [Community Foundation of Northwest Indiana v. Miranda, Ind. Ct. App. (2019)](community-foundation-of-northwest-indiana-v-miranda-ind-ct-app-2019.md) - Community Foundation of Northwest Indiana v. Miranda, Ind. Ct. App. (2019) — quoted in 1 document(s).
@@ -671,7 +672,8 @@
 * [Iron Vine Security, LLC v. Cygnacom Solutions, Inc.](iron-vine-security-llc-v-cygnacom-solutions-inc.md) - Iron Vine Sec., LLC v. Cygnacom Sols., Inc., Nos. 18-CV-462, 18-CV-493 & 18-CV-697, slip op. at 22–26 (D.C. May 12, 2022). — quoted in 1 document(s).
 * [ISCO Industries, Inc. v. Shugart](isco-industries-inc-v-shugart.md) - ISCO Industries, Inc. v. Shugart, No. 3:14-CV-00249-TBR, slip op. at 5–9 (W.D. Ky. filed May 28, 2014). — quoted in 1 document(s).
 * [Isidore Steiner, DPM, PC v. Bonanni](isidore-steiner-dpm-pc-v-bonanni.md) - Isidore Steiner, DPM, PC v. Bonanni, 292 Mich. App. 265 (2011). — quoted in 2 document(s).
-* [Island Eye Ctr., Inc. v. Lombard](island-eye-ctr-inc-v-lombard.md) - Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32. — quoted in 2 document(s).
+* [Island Eye Center, Inc. v. Lombard](island-eye-center-inc-v-lombard.md) - Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32. — quoted in 1 document(s).
+* [Island Eye Ctr., Inc. v. Lombard](island-eye-ctr-inc-v-lombard.md) - Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32. — quoted in 1 document(s).
 * [Isosceles Holdings, LLC v. Alliance Environmental Group LLC](isosceles-holdings-llc-v-alliance-environmental-group-llc.md) - Isosceles Holdings, LLC v. Alliance Environmental Group LLC, No. 3:23-cv-01004-AN, ECF No. 90, at 19–21 (D. Or. Jan. 25, 2024). — quoted in 1 document(s).
 * [Ives v. Manchester Subaru, Inc., 126 N.H. 796 (1985)](ives-v-manchester-subaru-inc-126-n-h-796-1985.md) - Ives v. Manchester Subaru, Inc., 126 N.H. 796, 801 (1985) — quoted in 2 document(s).
 * [Ixchel Pharma, LLC v. Biogen, Inc.](ixchel-pharma-llc-v-biogen-inc.md) - Ixchel Pharma, LLC v. Biogen, Inc., 9 Cal. 5th 1130 (2020). — quoted in 3 document(s).
@@ -680,6 +682,7 @@
 * [Jacob v. Norris, McLaughlin & Marcus](jacob-v-norris-mclaughlin-marcus.md) - Jacob v. Norris, McLaughlin & Marcus, 128 N.J. 10 (1992). — quoted in 3 document(s).
 * [Jacobsen v. Katzer, 535 F.3d 1373 (Fed. Cir. 2008)](jacobsen-v-katzer-535-f-3d-1373-fed-cir-2008.md) - Jacobsen v. Katzer, 535 F.3d 1373, 1380-81 (Fed. Cir. 2008). — quoted in 1 document(s).
 * [Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004)](jameson-realty-group-v-kostiner-351-ill-app-3d-416-2004.md) - Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004) — quoted in 1 document(s).
+* [Janus v. AFSCME, 585 U.S. 878 (2018)](janus-v-afscme-585-u-s-878-2018.md) - Janus v. AFSCME, 585 U.S. 878 (2018) — quoted in 1 document(s).
 * [Jeffcoat v. State, Department of Labor, 732 P.2d 1073 (Alaska 1987)](jeffcoat-v-state-department-of-labor-732-p-2d-1073-alaska-1987.md) - Jeffcoat v. State, Dep't of Labor, 732 P.2d 1073, 1075 (Alaska 1987) — quoted in 1 document(s).
 * [Jeffrey R. Kennedy, D.D.S., P.A. v. Kennedy](jeffrey-r-kennedy-d-d-s-p-a-v-kennedy.md) - Jeffrey R. Kennedy, D.D.S., P.A. v. Kennedy, 160 N.C. App. 1, 11–12 (2003) — quoted in 1 document(s).
 * [Jennings-Dill, Inc. v. Israel](jennings-dill-inc-v-israel.md) - Jennings-Dill, Inc. v. Israel, 442 S.C. 98, 897 S.E.2d 201 (Ct. App. 2024), slip op. at 2, 7–9. — quoted in 1 document(s).

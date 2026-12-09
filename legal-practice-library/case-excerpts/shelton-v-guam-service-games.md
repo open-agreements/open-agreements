@@ -7,7 +7,7 @@ description: >-
 citation: 'Shelton v. Guam Service Games, 239 F.2d 902 (9th Cir. 1956).'
 resource: >-
   https://www.courtlistener.com/opinion/241093/austin-j-shelton-v-guam-service-games-a-copartnership/
-timestamp: '2026-07-03'
+timestamp: '2026-12-08'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/invention-assignment/us/guam'
@@ -44,5 +44,14 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `shelton-void`
 - cited_by: [Employee Invention Assignment in Guam](../invention-assignment/us/guam.md), [Non-Competes in Guam](../non-compete/us/guam.md)
 - link_to_source: <https://www.courtlistener.com/opinion/241093/austin-j-shelton-v-guam-service-games-a-copartnership/#:~:text=Since%20this%20agreement%20attempted%20to,is%20to%20that%20extent%20void.>
+
+### shelton-v-guam-service-games-this-court-holds-that-the-trial-b5681b76 {#shelton-v-guam-service-games-this-court-holds-that-the-trial-b5681b76}
+
+> This Court holds that the trial court was bound to construe the exception containing the words “specified district, city, or part thereof” in a reasonable manner and in accordance with the precedents of the California decisions, upon which it is purported to rely.
+
+- supports: `employee-non-compete-enforceability`
+- source_cards: `shelton-goodwill-geography`
+- cited_by: [Non-Competes in Guam](../non-compete/us/guam.md)
+- link_to_source: <https://www.courtlistener.com/opinion/241093/austin-j-shelton-v-guam-service-games-a-copartnership/#:~:text=This%20Court%20holds%20that%20the,it%20is%20purported%20to%20rely.>
 
 [Directory index](index.md)
