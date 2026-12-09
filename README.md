@@ -12,7 +12,7 @@
 [![codecov](https://img.shields.io/codecov/c/github/open-agreements/open-agreements/main)](https://app.codecov.io/gh/open-agreements/open-agreements)
 
 OpenAgreements publishes U.S. practice guides grounded in primary law. Browse by
-topic and jurisdiction, compare rules across states in law surveys, and use
+topic and jurisdiction, compare rules across jurisdictions in law surveys, and use
 checklists to review agreements. Standard templates from Common Paper, Bonterms,
 NVCA, and the Y Combinator SAFE are available to download or fill with the CLI or
 MCP.
