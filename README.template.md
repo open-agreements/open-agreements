@@ -9,9 +9,11 @@
 [![CI](https://github.com/open-agreements/open-agreements/actions/workflows/ci.yml/badge.svg)](https://github.com/open-agreements/open-agreements/actions/workflows/ci.yml)
 [![codecov](https://img.shields.io/codecov/c/github/open-agreements/open-agreements/main)](https://app.codecov.io/gh/open-agreements/open-agreements)
 
-OpenAgreements helps people and software agents find primary-source-backed U.S.
-legal guidance and produce reviewable DOCX files from standard agreement
-templates.
+OpenAgreements publishes U.S. practice guides grounded in primary law. Browse by
+topic and jurisdiction, compare rules across states in law surveys, and use
+checklists to review agreements. Standard templates from Common Paper, Bonterms,
+NVCA, and the Y Combinator SAFE are available to download or fill with the CLI or
+MCP.
 
 ## What OpenAgreements does
 
@@ -29,6 +31,13 @@ The project’s longer-term goal is a citable conformance layer for legal AI:
 primary law becomes inspectable requirements, an AI can check a document against
 them, and a lawyer owns the final call. Read [Why OpenAgreements Exists](https://openagreements.org/manifesto.md)
 for the rationale; this README stays focused on using the project.
+
+## Find legal guidance
+
+- [Practice guides](https://github.com/open-agreements/open-agreements/tree/main/practice-guides) — start here when you want to understand a legal topic, such as non-competes or an asset purchase, with every point cited to statutes, regulations, or cases.
+- [Law surveys](https://github.com/open-agreements/open-agreements/tree/main/surveys) — use these when you need to compare how one rule differs across states or countries, in a table you can read or download.
+- [Checklists](https://github.com/open-agreements/open-agreements/tree/main/checklists) — use these when you are reviewing a specific agreement and want to work through the requirements one item at a time.
+- [Use legal guidance and checklists](https://github.com/open-agreements/open-agreements/blob/main/docs/workflows/use-legal-content.md) — read this when you are not sure which of the three fits your question, or you want the machine-readable versions for an AI agent.
 
 ## Fill your first agreement
 
