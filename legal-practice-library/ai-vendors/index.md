@@ -1,4 +1,4 @@
-# Ai Vendors
+# AI Vendors
 
 ## Documents
 

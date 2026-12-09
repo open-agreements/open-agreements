@@ -1,4 +1,4 @@
-# Ai Policies Update Log
+# AI Policies Update Log
 
 ## 2026-11-28
 * **Update**: company-aup-essentials: EU omnibus Reg. 2026/1744 moved the Annex III date, NLRB GC 23-02 rescinded, IDHR rules withdrawn (02b4481)

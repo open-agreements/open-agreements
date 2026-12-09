@@ -2,7 +2,7 @@
 type: Navigation
 ---
 
-# Ai Policies
+# AI Policies
 
 ## Documents
 

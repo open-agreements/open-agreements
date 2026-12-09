@@ -1,4 +1,4 @@
-# Ai Vendors Update Log
+# AI Vendors Update Log
 
 ## 2026-11-28
 * **Update**: content(topics): peer-review round 7 — BAA card proposition matches its quote (006da5d)

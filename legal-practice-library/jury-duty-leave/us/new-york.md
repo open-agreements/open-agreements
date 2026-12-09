@@ -1,0 +1,68 @@
+---
+type: State Law Practice Guide
+title: Jury duty and pay in New York
+description: >-
+  A summons protects time away from work. Employer size, daily earnings and the
+  day of service determine who pays a New York state juror.
+resource: 'https://openagreements.org/practice-guides/jury-duty-leave/us/new-york'
+timestamp: '2026-12-07'
+tags:
+  - jury-duty-leave
+  - New York
+---
+
+# Jury duty and pay in New York[^about]
+
+A summons protects time away from work. Employer size, daily earnings and the day of service determine who pays a New York state juror.
+
+## Can my employer make me work or penalize me for jury service? {#time-away-for-service}
+
+**Short answer.** A New York employer cannot fire or penalize an employee for missing work for state jury service if the employee notifies the employer before service starts [^new-york-notice-and-job-protection].
+
+The protection applies even at a small business. A manager cannot force an employee to spend vacation or sick days to cover the absence. An employee may choose paid time off if they would otherwise lose wages. [^new-york-jury-leave-and-pto] The state courts also say a full day of jury service excuses a juror from a full evening or night shift. [^new-york-jury-evening-shift] [State court jury handbook](https://www.nycourts.gov/media/24781) [New York courts, employer questions](https://www.nycourts.gov/node/55211)
+
+For service in a federal court, federal law protects permanent employees from discharge, intimidation or coercion because of service or scheduled attendance. The federal court can award lost wages or other relief. [^federal-jury-protection]
+
+## Who pays me for jury duty, and for how many days? {#employer-and-court-pay}
+
+**Short answer.** For the first three days of New York state jury service, an employer with more than ten employees must continue up to $72 of the juror's usual daily wages. [^new-york-first-three-days]
+
+The $72 daily state fee took effect June 8, 2025. [^new-york-jury-fee-increase] If the employer has ten or fewer employees and withholds wages, the state ordinarily pays the daily fee from day one. Starting on day four, the state ordinarily pays the fee when the employer withholds wages. A juror whose regular wages continue on a scheduled workday does not also receive the state fee for that day. [^new-york-no-duplicate-fee] [New York court fee information](https://www.nycourts.gov/juror/juror-questions-answers-faqs)
+
+For a salaried employee covered by the federal salary-basis exemption, an employer generally must maintain the salary for a week in which the employee performs some work, even if jury duty takes up the rest of that week. The employer can offset jury fees received. [^federal-juror-salary-offset] [29 CFR § 541.602(a), (b)(3)](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec541-602.pdf)
+
+A federal summons has its own fee schedule. [Federal juror pay under 28 USC § 1871](https://www.govinfo.gov/link/uscode/28/1871)
+
+## What if my wages are lower than the jury fee or my employer objects? {#partial-wages-and-complaints}
+
+**Short answer.** A New York state juror who earns less than $72 a day and is owed employer pay under the first-three-days rule can receive the difference under section 521(a). [^new-york-low-wage-supplement]
+
+For example, a juror earning $50 a day at a business with 12 employees has a $50 employer obligation for the first three days. The difference between $72 and $50 is a $22 jury allowance, subject to the scheduled-workday rule. [^court-low-wage-allowance] [^new-york-low-wage-supplement] Section 521(b) separately excludes regularly scheduled workdays when wages have not been withheld because of jury service. The Commissioner of Jurors can resolve how those provisions apply to the juror’s pay record. [Court fee guidance for employers](https://www.nycourts.gov/media/24781) If an employer threatens dismissal or demands vacation days, the juror can contact the county Commissioner of Jurors. A violation of the state job protection is punishable as criminal contempt. [^new-york-jury-contempt] [Court assistance](https://www.nycourts.gov/node/55211)
+
+
+
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-07. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York. This article synthesizes New York primary law and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Jury duty and pay in New York*, OpenAgreements (last updated December 7, 2026), https://openagreements.org/practice-guides/jury-duty-leave/us/new-york.
+
+[^new-york-notice-and-job-protection]: **N.Y. Judiciary Law § 519** — "Any person who is summoned to serve as a juror under the provisions of this article and who notifies their employer to that effect prior to the commencement of a term of service shall not, on account of absence from employment by reason of such jury service, be subject to discharge or penalty. An employer may, however, withhold wages of any such employee serving as a juror during the period of such service; provided that an employer who employs more than ten employees shall not withhold the first seventy-two dollars of such juror's daily wages during the first three days of jury service. Withholding of wages in accordance with this section shall not be deemed a penalty. Violation of this section shall constitute a criminal contempt of court punishable pursuant to section seven hundred fifty of this chapter." *N.Y. Judiciary Law § 519* <https://www.nysenate.gov/legislation/laws/JUD/519>
+
+[^new-york-jury-leave-and-pto]: **New York State Unified Court System, Jury Information for Employers** — "It is an illegal penalty to force an employee to charge jury duty absence against vacation, personal or sick time. However, an employee may choose paid leave over losing wages." *New York State Unified Court System, Jury Information for Employers* <https://www.nycourts.gov/media/24781>
+
+[^new-york-jury-evening-shift]: **New York State Unified Court System, Jury Information for Employers** — "An employer may not require an employee who has reported or served for a full day of jury service to then work a full evening or night shift. It is an illegal penalty to force an employee to work a full shift while the employee is serving full days on jury service." *New York State Unified Court System, Jury Information for Employers* <https://www.nycourts.gov/media/24781>
+
+[^federal-jury-protection]: **28 USC § 1875** — "(a) No employer shall discharge, threaten to discharge, intimidate, or coerce any permanent employee by reason of such employee's jury service, or the attendance or scheduled attendance in connection with such service, in any court of the United States. (b) Any employer who violates the provisions of this section— (1) shall be liable for damages for any loss of wages or other benefits suffered by an employee by reason of such violation; (2) may be enjoined from further violations of this section and ordered to provide other appropriate relief, including but not limited to the reinstatement of any employee discharged by reason of his jury service; and (3) shall be subject to a civil penalty of not more than $5,000 for each violation as to each employee, and may be ordered to perform community service." *28 USC § 1875* <https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-partV-chap121-sec1875.htm>
+
+[^new-york-first-three-days]: **N.Y. Judiciary Law § 519** — "Any person who is summoned to serve as a juror under the provisions of this article and who notifies their employer to that effect prior to the commencement of a term of service shall not, on account of absence from employment by reason of such jury service, be subject to discharge or penalty. An employer may, however, withhold wages of any such employee serving as a juror during the period of such service; provided that an employer who employs more than ten employees shall not withhold the first seventy-two dollars of such juror's daily wages during the first three days of jury service. Withholding of wages in accordance with this section shall not be deemed a penalty. Violation of this section shall constitute a criminal contempt of court punishable pursuant to section seven hundred fifty of this chapter." *N.Y. Judiciary Law § 519* <https://www.nysenate.gov/legislation/laws/JUD/519>
+
+[^new-york-jury-fee-increase]: **New York State Unified Court System, DFM Bulletin 2503** — "Pursuant to the provisions of Section 521 of Judiciary Law, as amended by Chapter 55, Laws of 2025, e{fective June 8, 2025, the allowance for trial and grand jurors is increased from $40.00 to $72.00 for each day ofphysical attendance in which the court convenes. A juror who is employed shall not be entitled to the per diem allowance for the first three days ofattendance if, as provided in Section 519 ofthe Judiciary Law, their employer is prohibited from withholding the first $72.00 ofthe juror's daily wages for each ofthe first three days ofjury service. However, if the juror's daily wages are less than the $72.00 per diem allowance, such person is entitled to an allowance equal to the difference between their daily wage, and the $72.00." *New York State Unified Court System, DFM Bulletin 2503* <https://www.nycourts.gov/LegacyPDFS/admin/financialops/FPCM-PDFs/DFMPDF/DFM2503.pdf>
+
+[^new-york-no-duplicate-fee]: **N.Y. Judiciary Law § 521** — "No employee shall be entitled to receive the per diem allowance authorized by subdivision (a) of this section for any regularly scheduled workday on which jury service is rendered if, on such day, his or her wages are not withheld on account of such service." *N.Y. Judiciary Law § 521* <https://www.nysenate.gov/legislation/laws/JUD/521>
+
+[^federal-juror-salary-offset]: **29 CFR § 541.602(b)(3)** — "While an employer cannot make deductions from pay for absences of an exempt employee occasioned by jury duty, attendance as a witness or temporary military leave, the employer can offset any amounts received by an employee as jury fees, witness fees or military pay for a particular week against the salary due for that particular week without loss of the exemption." *29 CFR § 541.602(b)(3)* <https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec541-602.pdf>
+
+[^new-york-low-wage-supplement]: **N.Y. Judiciary Law § 521** — "(a) Except as provided in subdivision (b) of this section, trial and grand jurors in each court of the unified court system shall be entitled to an allowance equal to the sum of seventy-two dollars per day for each and every day of physical attendance wherein the court convenes, except that no person who is employed shall be entitled to receive such allowance if, pursuant to section five hundred nineteen of this article, their employer is prohibited from withholding the first seventy-two dollars of wages of such person during such period and such person's daily wages equal or exceed seventy-two dollars. If such person's daily wages are less than seventy-two dollars, such person shall be entitled to receive an allowance hereunder equal to the difference between seventy-two dollars and the amount of their daily wages. Such fees and those expenses actually and necessarily incurred in providing food and lodging for jurors shall be a state charge payable out of funds appropriated to the office of court administration for that purpose. (b) No employee shall be entitled to receive the per diem allowance authorized by subdivision (a) of this section for any regularly scheduled workday on which jury service is rendered if, on such day, his or her wages are not withheld on account of such service." *N.Y. Judiciary Law § 521* <https://www.nysenate.gov/legislation/laws/JUD/521>
+
+[^court-low-wage-allowance]: **New York Unified Court System, DFM Bulletin 2503** — "A juror who is employed shall not be entitled to the per diem allowance for the first three days ofattendance if, as provided in Section 519 ofthe Judiciary Law, their employer is prohibited from withholding the first $72.00 ofthe juror's daily wages for each ofthe first three days ofjury service. However, if the juror's daily wages are less than the $72.00 per diem allowance, such person is entitled to an allowance equal to the difference between their daily wage, and the $72.00." *New York Unified Court System, DFM Bulletin 2503* <https://www.nycourts.gov/LegacyPDFS/admin/financialops/FPCM-PDFs/DFMPDF/DFM2503.pdf>
+
+[^new-york-jury-contempt]: **N.Y. Judiciary Law § 519** — "Any person who is summoned to serve as a juror under the provisions of this article and who notifies their employer to that effect prior to the commencement of a term of service shall not, on account of absence from employment by reason of such jury service, be subject to discharge or penalty. An employer may, however, withhold wages of any such employee serving as a juror during the period of such service; provided that an employer who employs more than ten employees shall not withhold the first seventy-two dollars of such juror's daily wages during the first three days of jury service. Withholding of wages in accordance with this section shall not be deemed a penalty. Violation of this section shall constitute a criminal contempt of court punishable pursuant to section seven hundred fifty of this chapter." *N.Y. Judiciary Law § 519* <https://www.nysenate.gov/legislation/laws/JUD/519>
+
+[Directory index](index.md)

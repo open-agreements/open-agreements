@@ -1,4 +1,4 @@
-# Ai Hiring
+# AI Hiring
 
 ## Documents
 

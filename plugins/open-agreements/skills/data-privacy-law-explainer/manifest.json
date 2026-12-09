@@ -1,7 +1,7 @@
 {
   "topic": "privacy",
-  "content_packaged_at": "2026-12-08",
-  "sourceCommit": "5cf4369ef1ae29ca02d949309b823f25a540c64b",
+  "content_packaged_at": "2026-12-09",
+  "sourceCommit": "0e6c051c6915d3edc5b37e68a576867a3eafd7d0",
   "canonicalBase": "https://openagreements.org/practice-guides/privacy",
   "license": "CC BY 4.0",
   "jurisdictions": [
@@ -14,8 +14,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Alaska",
@@ -26,8 +26,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Arizona",
@@ -38,7 +38,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -50,7 +50,7 @@
       "law_checked_through": "2026-06-12",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-09",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -62,7 +62,7 @@
       "law_checked_through": "2026-10-01",
       "human_reviewed_at": null,
       "next_review_due": "2027-03-30",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -74,7 +74,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -86,7 +86,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -98,7 +98,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -122,7 +122,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -134,7 +134,7 @@
       "law_checked_through": "2026-06-12",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-09",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -146,7 +146,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -158,7 +158,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -170,7 +170,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "law_checked_through": "2026-06-06",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-03",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": true
     },
     {
@@ -194,7 +194,7 @@
       "law_checked_through": "2026-06-05",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-02",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": true
     },
     {
@@ -206,8 +206,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Kentucky",
@@ -218,7 +218,7 @@
       "law_checked_through": "2026-10-15",
       "human_reviewed_at": null,
       "next_review_due": "2027-04-13",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -230,7 +230,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -242,8 +242,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Maryland",
@@ -254,7 +254,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -266,7 +266,7 @@
       "law_checked_through": "2026-06-12",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-09",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -278,7 +278,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -290,7 +290,7 @@
       "law_checked_through": "2026-06-06",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-03",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": true
     },
     {
@@ -302,7 +302,7 @@
       "law_checked_through": "2026-06-12",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-09",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -314,8 +314,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Montana",
@@ -326,7 +326,7 @@
       "law_checked_through": "2026-06-05",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-02",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": true
     },
     {
@@ -338,7 +338,7 @@
       "law_checked_through": "2026-06-06",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-03",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": true
     },
     {
@@ -350,8 +350,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "New Hampshire",
@@ -362,7 +362,7 @@
       "law_checked_through": "2026-10-15",
       "human_reviewed_at": null,
       "next_review_due": "2027-04-13",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -374,7 +374,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -386,8 +386,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "New York",
@@ -398,8 +398,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "North Carolina",
@@ -410,7 +410,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -422,7 +422,7 @@
       "law_checked_through": "2026-06-12",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-09",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -434,7 +434,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -446,8 +446,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Oregon",
@@ -458,7 +458,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -482,7 +482,7 @@
       "law_checked_through": "2026-06-06",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-03",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": true
     },
     {
@@ -494,8 +494,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "South Dakota",
@@ -506,8 +506,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Tennessee",
@@ -518,7 +518,7 @@
       "law_checked_through": "2026-06-06",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-03",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": true
     },
     {
@@ -530,7 +530,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -554,7 +554,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -566,7 +566,7 @@
       "law_checked_through": "2026-11-28",
       "human_reviewed_at": null,
       "next_review_due": "2027-05-27",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -578,8 +578,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "West Virginia",
@@ -590,7 +590,7 @@
       "law_checked_through": "2026-06-12",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-09",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     },
     {
@@ -602,8 +602,8 @@
       "law_checked_through": "2026-06-11",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-08",
-      "content_packaged_at": "2026-12-08",
-      "stale": false
+      "content_packaged_at": "2026-12-09",
+      "stale": true
     },
     {
       "jurisdiction": "Wyoming",
@@ -614,7 +614,7 @@
       "law_checked_through": "2026-06-12",
       "human_reviewed_at": null,
       "next_review_due": "2026-12-09",
-      "content_packaged_at": "2026-12-08",
+      "content_packaged_at": "2026-12-09",
       "stale": false
     }
   ]

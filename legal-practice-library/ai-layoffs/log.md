@@ -1,4 +1,4 @@
-# Ai Layoffs Update Log
+# AI Layoffs Update Log
 
 ## 2026-12-04
 * **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)

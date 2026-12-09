@@ -6,7 +6,7 @@ description: >-
   document(s).
 citation: 'Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008).'
 resource: 'https://www.courtlistener.com/opinion/5608069/edwards-v-arthur-andersen-llp/'
-timestamp: '2026-12-04'
+timestamp: '2026-12-08'
 document_references:
   - type: Reviewer Checklist
     resource: 'https://openagreements.org/checklists/non-compete/us/california'

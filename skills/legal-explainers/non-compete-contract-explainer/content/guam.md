@@ -2,13 +2,13 @@
 jurisdiction: "Guam"
 slug: guam
 countryCode: US
-content_packaged_at: "2026-12-08"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-12-09"
+law_checked_through: "2026-12-08"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-06-06"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/guam
 license: CC BY 4.0
-stale: true
+stale: false
 ---
 
 > [!IMPORTANT]
@@ -17,10 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/guam · **Snapshot as of:** 2026-12-08 · License: CC BY 4.0 · © openagreements.org
-
-> [!WARNING]
-> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/guam.
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/guam · **Snapshot as of:** 2026-12-09 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Guam[^about]
 
@@ -35,14 +32,14 @@ Guam voids employee non-compete agreements by statute. The statute, 18 GCA § 88
 | **Bottom line** | Guam voids employee non-competes by statute — 18 GCA § 88105, a transplant of California's restraint-of-trade rule that the Supreme Court of Guam reads as a per-se ban — leaving only narrow sale-of-business and partnership-dissolution exceptions. |
 | **Main law or case** | 18 GCA § 88105. Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32. |
 | **Main exceptions** | Sale of business good will (§ 88106); partnership dissolution (§ 88107) |
-| **Can a court narrow it?** | No |
+| **Can a court narrow it?** | Unsettled |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Not addressed |
 | **Maximum length set by law** | Not applicable (employee covenant void regardless of duration) |
 
 ## Are employee non-compete agreements enforceable in Guam? {#employee-non-compete-enforceability}
 
-**Short answer.** No. Guam voids employee non-compete agreements by statute. Title 18 of the Guam Code Annotated, section 88105, makes every contract that restrains someone from exercising a lawful profession, trade, or business void to that extent, except for two narrow statutory exceptions — and in *Island Eye Center, Inc. v. Lombard* the Supreme Court of Guam read that language as a per-se ban [^stat-88105][^ie-void-holding].
+**Short answer.** Guam voids employee non-compete agreements by statute. Title 18 of the Guam Code Annotated, section 88105, makes every contract that restrains someone from exercising a lawful profession, trade, or business void to that extent, except for two narrow statutory exceptions — and in *Island Eye Center, Inc. v. Lombard* the Supreme Court of Guam read that language as a per-se ban [^stat-88105][^ie-void-holding].
 
 Guam's restraint-of-trade statute is not the product of local drafting — it is California law transplanted. Section 88105 descends from the former California Civil Code section 1673, since recodified as the heavily litigated Business and Professions Code section 16600, and the *Island Eye* court said so in the first case to construe the provision [^ie-first-time][^ie-derived].
 
@@ -52,7 +49,7 @@ Because the statutes are nearly identical, the court treats California's interpr
 
 "Therefore, we hold that section 88105 evidences public policy for employee mobility and every citizen's right to pursue lawful employment or enterprise of his or her choice."[^ie-policy]
 
-Applying that rule, the court struck the non-compete in *Island Eye*, which barred an ophthalmologist from practicing for 30 months across Guam and the Mariana Islands, as void rather than narrowing it to something enforceable [^ie-void-holding].
+Applying that rule, the court struck the non-compete in *Island Eye*, which barred an ophthalmologist from practicing for 30 months across Guam and the Mariana Islands, as void [^ie-void-holding].
 
 "These post-employment terms are undoubtedly a restraint of trade in violation of 18 GCA § 88105 and are to that extent void."[^ie-void-holding]
 
@@ -60,27 +57,27 @@ This is not a new development. Decades earlier, the Ninth Circuit applied the sa
 
 "Since this agreement attempted to make the prohibition and restraint complete within the Territory of Guam, it is to that extent void."[^shelton-void]
 
+Whether a court can narrow an overbroad employment covenant remains open in Guam. In its employee non-solicitation discussion, *Island Eye* explained that blue-penciling the contract was outside the scope of the appeal [^ie-blue-pencil-reserved]. *Shelton* remanded for a reasonable construction of the geographic exception tied to a sale of goodwill [^shelton-goodwill-geography]. The statutory ban and *Island Eye*’s holding still govern a provision that restrains an employee from competing [^stat-88105][^ie-void-holding].
+
 > [!NOTE]
 > **Practice note.**
 >
-> Do not paper a Guam employee with an out-of-state non-compete form and assume a court will blue-pencil it down to something enforceable. The Supreme Court of Guam voided the non-compete in *Island Eye* outright, and it expressly left open whether blue-penciling an overbroad covenant is even permissible — so reformation is no safe harbor. The only reliable paths to a valid covenant are the narrow sale-of-business and partnership exceptions discussed below [^stat-88105][^ie-void-holding].
+> Shortening the time or shrinking the territory of an employee non-compete still leaves a restraint on competition. The statute makes that restraint void to the extent it falls outside the statutory exceptions [^stat-88105].
 
 ## Are customer and employee non-solicitation clauses enforceable in Guam? {#non-solicitation}
 
-**Short answer.** Neither sits on firm ground, and a customer non-solicitation clause likely shares the non-compete's fate. No Guam decision squarely rules on a customer non-solicitation clause, but because *Island Eye* adopted California's section 16600 framework — under which a covenant that forecloses a former employee's ability to compete for business is an impermissible restraint — a customer non-solicit likely carries the same void risk. For clauses barring the solicitation of a former employer's *staff*, the Supreme Court of Guam expressly left the question of facial validity open in *Island Eye* [^q2-ie-postemp][^q2-ie-facial].
+**Short answer.** In Guam, a customer non-solicitation clause likely carries the same void risk as a non-compete under the restraint-of-trade framework *Island Eye* applied [^q2-ie-postemp]. For employee non-solicitation, the court held the perpetual clause before it overbroad under section 88105 and reserved facial validity [^island-eye-perpetual-clause][^island-eye-facial-validity].
 
 Guam took its restraint-of-trade rule from California, where post-employment covenants that foreclose a worker's ability to compete are impermissible restraints regardless of how they are labeled — including the former-client service restriction the court invalidated in *Edwards* [^q2-edwards-client-restriction], the decision *Island Eye* relied on [^q2-ie-edwards]. *Island Eye* itself distinguished employee anti-raiding clauses from client non-solicits and did not separately rule on a customer non-solicitation clause, so the customer-restriction conclusion is a prediction from the adopted framework rather than a Guam holding [^q2-ie-postemp].
 
 "California courts interpret post-employment covenants not to compete as impermissible restraints of trade which violate section 16600."[^q2-ie-postemp]
 
-Employee *anti-raiding* clauses — barring a departing worker from soliciting the employer's remaining staff — are the open question. In *Island Eye*, the employer conceded that such clauses are typically invalidated under California law, and the court resolved the dispute without deciding whether they facially violate section 88105 [^q2-ie-concede][^q2-ie-facial].
-
-"Because of Island Eye's concession, the parties' arguments on appeal are limited to whether non-solicitation clauses facially violate 18 GCA § 88105."[^q2-ie-facial]
+The Supreme Court of Guam affirmed summary judgment on two grounds. The perpetual employee non-solicit violated section 88105, and the record lacked evidence of solicitation sufficient to create a genuine factual dispute [^island-eye-perpetual-clause][^island-eye-summary-judgment].
 
 > [!NOTE]
 > **Practice note.**
 >
-> Treat a customer non-solicitation clause in a Guam employment agreement as carrying the same void risk as a non-compete, and recognize that an employee anti-raiding clause rests on unsettled ground after *Island Eye* — the court declined to rule on its facial validity, and the employer there conceded California voids such clauses. Protect customer relationships and workforce stability through a properly scoped trade-secret and confidentiality program instead [^q2-ie-postemp][^q2-ie-concede].
+> An employer relying on an employee non-solicit faces both enforceability and proof hurdles. In *Island Eye*, the evidence that employees discussed jobs after they made first contact did not create a triable issue of solicitation [^island-eye-first-contact].
 
 ## Are non-competes tied to the sale of a business enforceable in Guam? {#sale-of-business}
 
@@ -162,29 +159,37 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Guam. This article synthesizes Guam primary law and is not legal advice from a Guam-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Guam*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/guam.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-08. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Guam. This article synthesizes Guam primary law and is not legal advice from a Guam-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Guam*, OpenAgreements (last updated December 8, 2026), https://openagreements.org/practice-guides/non-compete/us/guam.
 
 [^stat-88105]: **18 GCA § 88105 — Contracts in Restraint of Trade** — "Every contract, by which anyone is restrained from exercising a lawful profession, trade, or business of any kind, otherwise than is provided in the next two sections, is to that extent void." *18 GCA § 88105.* <https://col.guamcourts.gov/sites/default/files/18gc088.pdf>
 
-[^ie-void-holding]: **Island Eye Center, Inc. v. Lombard** — "These post-employment terms are undoubtedly a restraint of trade in violation of 18 GCA § 88105 and are to that extent void." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^ie-void-holding]: **Island Eye Center, Inc. v. Lombard** — "These post-employment terms are undoubtedly a restraint of trade in violation of 18 GCA § 88105 and are to that extent void." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
-[^ie-first-time]: **Island Eye Center, Inc. v. Lombard** — "This is the first time we have been asked to interpret our restraint-of-trade provision." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^ie-first-time]: **Island Eye Center, Inc. v. Lombard** — "This is the first time we have been asked to interpret our restraint-of-trade provision." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
-[^ie-derived]: **Island Eye Center, Inc. v. Lombard** — "Our statute is derived from California Civil Code section 1673, since replaced by California Business and Professions Code section 16600." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^ie-derived]: **Island Eye Center, Inc. v. Lombard** — "Our statute is derived from California Civil Code section 1673, since replaced by California Business and Professions Code section 16600." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
-[^ie-policy]: **Island Eye Center, Inc. v. Lombard** — "Therefore, we hold that section 88105 evidences public policy for employee mobility and every citizen's right to pursue lawful employment or enterprise of his or her choice." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^ie-policy]: **Island Eye Center, Inc. v. Lombard** — "Therefore, we hold that section 88105 evidences public policy for employee mobility and every citizen's right to pursue lawful employment or enterprise of his or her choice." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
 [^shelton-void]: **Shelton v. Guam Service Games** — "Since this agreement attempted to make the prohibition and restraint complete within the Territory of Guam, it is to that extent void." *Shelton v. Guam Service Games, 239 F.2d 902 (9th Cir. 1956).* <https://www.courtlistener.com/opinion/241093/austin-j-shelton-v-guam-service-games-a-copartnership/#:~:text=Since%20this%20agreement%20attempted%20to,is%20to%20that%20extent%20void.>
 
-[^q2-ie-postemp]: **Island Eye Center, Inc. v. Lombard** — "California courts interpret post-employment covenants not to compete as impermissible restraints of trade which violate section 16600." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^ie-blue-pencil-reserved]: **Island Eye Center, Inc. v. Lombard** — "Another issue not before the court on appeal is whether ‘blue-penciling’ the parties’ contract is permissible." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32, ¶ 25 n.6.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
-[^q2-ie-facial]: **Island Eye Center, Inc. v. Lombard** — "Because of Island Eye's concession, the parties' arguments on appeal are limited to whether non-solicitation clauses facially violate 18 GCA § 88105." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^shelton-goodwill-geography]: **Shelton v. Guam Service Games** — "This Court holds that the trial court was bound to construe the exception containing the words ‘specified district, city, or part thereof’ in a reasonable manner and in accordance with the precedents of the California decisions, upon which it is purported to rely." *Shelton v. Guam Serv. Games, 239 F.2d 902, 904–05 (9th Cir. 1956).* <https://www.courtlistener.com/opinion/241093/austin-j-shelton-v-guam-service-games-a-copartnership/#:~:text=This%20Court%20holds%20that%20the,it%20is%20purported%20to%20rely.>
+
+[^q2-ie-postemp]: **Island Eye Center, Inc. v. Lombard** — "California courts interpret post-employment covenants not to compete as impermissible restraints of trade which violate section 16600." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
+
+[^island-eye-perpetual-clause]: **Island Eye Center, Inc. v. Lombard** — "The parties’ employee non-solicitation agreement is overbroad6 and violates section 88105 because it is perpetual in length." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32, ¶ 25.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
+
+[^island-eye-facial-validity]: **Island Eye Center, Inc. v. Lombard** — "Under the facts and arguments on appeal, we do not analyze whether non-solicitation agreements facially violate section 88105." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32, ¶ 23.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
 [^q2-edwards-client-restriction]: **Edwards v. Arthur Andersen LLP** — "The noncompetition agreement that Edwards was required to sign before commencing employment with Andersen was therefore invalid because it restrained his ability to practice his profession." *Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008).* <https://www.courtlistener.com/opinion/5608069/edwards-v-arthur-andersen-llp/#:~:text=The%20noncompetition%20agreement%20that%20Edwards,ability%20to%20practice%20his%20profession.>
 
-[^q2-ie-edwards]: **Island Eye Center, Inc. v. Lombard** — "The Edwards court found that an eighteen-month bar on performing professional services to former clients restricted the employee's ability to practice his profession and was therefore invalid." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^q2-ie-edwards]: **Island Eye Center, Inc. v. Lombard** — "The Edwards court found that an eighteen-month bar on performing professional services to former clients restricted the employee's ability to practice his profession and was therefore invalid." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
-[^q2-ie-concede]: **Island Eye Center, Inc. v. Lombard** — "Island Eye concedes that employee non-solicitation clauses are typically invalidated under California law as unlawful restraints of trade." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^island-eye-summary-judgment]: **Island Eye Center, Inc. v. Lombard** — "However, we affirm the trial court’s grant of summary judgment against Island Eye because the non-solicitation clause in the parties’ contract is overbroad by any standard, and there is no evidence on the record of solicitation." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32, ¶ 24.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
+
+[^island-eye-first-contact]: **Island Eye Center, Inc. v. Lombard** — "We believe it obvious, however, that Defendants cannot breach the non-solicitation clause by discussing employment opportunities with an Island Eye employee who contacts them first." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32, ¶ 26 & n.7.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
 [^stat-88106]: **18 GCA § 88106 — Exception: Sale of Good Will** — "One who sells the good will of a business may agree with the buyer to refrain from carrying on a similar business within a specified district, city, or a part thereof, so long as the buyer, or any person deriving title to the good will from him, carries on a like business therein." *18 GCA § 88106.* <https://col.guamcourts.gov/sites/default/files/18gc088.pdf>
 
@@ -198,9 +203,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^stat-88104]: **18 GCA § 88104 — Exceptions** — "The parties to a contract may agree therein on an amount which shall be presumed to be the amount of damage sustained by a breach thereof; when, from the nature of the case, it would be impracticable or extremely difficult to fix the actual damage." *18 GCA § 88104.* <https://col.guamcourts.gov/sites/default/files/18gc088.pdf>
 
-[^q6-ie-tradesecret]: **Island Eye Center, Inc. v. Lombard** — "Therefore, we hold that the definition of trade secrets in 9 GCA § 43.10(f) is the definition of trade secrets for civil trade-secret-misappropriation claims." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^q6-ie-tradesecret]: **Island Eye Center, Inc. v. Lombard** — "Therefore, we hold that the definition of trade secrets in 9 GCA § 43.10(f) is the definition of trade secrets for civil trade-secret-misappropriation claims." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
-[^q6-ie-shield]: **Island Eye Center, Inc. v. Lombard** — "Trade-secret protection should be a shield, not a sword used by employers to retain its employees by threat of rendering them substantially unemployable in their field of experience or prevent workers from pursuing their livelihoods when they leave their current positions." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://case-law.vlex.com/vid/island-eye-ctr-v-1039283384>
+[^q6-ie-shield]: **Island Eye Center, Inc. v. Lombard** — "Trade-secret protection should be a shield, not a sword used by employers to retain its employees by threat of rendering them substantially unemployable in their field of experience or prevent workers from pursuing their livelihoods when they leave their current positions." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

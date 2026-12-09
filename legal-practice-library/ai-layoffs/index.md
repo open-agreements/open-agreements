@@ -1,4 +1,4 @@
-# Ai Layoffs
+# AI Layoffs
 
 ## Documents
 

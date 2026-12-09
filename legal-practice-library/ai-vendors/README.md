@@ -2,7 +2,7 @@
 type: Navigation
 ---
 
-# Ai Vendors
+# AI Vendors
 
 ## Documents
 

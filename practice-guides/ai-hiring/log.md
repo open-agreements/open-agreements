@@ -1,4 +1,4 @@
-# Ai Hiring Update Log
+# AI Hiring Update Log
 
 ## 2026-11-28
 * **Update**: topics: narrow claims the peer reviewer found unsupported (031bc79)

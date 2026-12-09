@@ -1,4 +1,4 @@
-# Ai Policies
+# AI Policies
 
 ## Documents
 

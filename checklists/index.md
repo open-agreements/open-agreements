@@ -10,7 +10,7 @@ same content as the topic-first `legal-practice-library/` bundle.
 
 Published by [openagreements.org](https://openagreements.org). Licensed CC BY 4.0 (see `LICENSE`). Generated and maintained programmatically — open a content issue rather than editing files here.
 
-## Documents
+## Topics
 
 * [Asset Purchase](asset-purchase/)
 * [Corporate Governance](corporate-governance/)

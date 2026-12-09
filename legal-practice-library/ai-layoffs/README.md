@@ -2,7 +2,7 @@
 type: Navigation
 ---
 
-# Ai Layoffs
+# AI Layoffs
 
 ## Documents
 
