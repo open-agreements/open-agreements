@@ -32,10 +32,28 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 > In context, section 16600 is best read not to render void per se all contractual restraints on business dealings, but rather to subject such restraints to a rule of reason.
 
-- supports: `employee-non-recruitment`, `sale-of-business`
-- source_cards: `ca-ixchel-commercial-restraint`, `ixchel-rule-of-reason`
+- supports: `employee-non-recruitment`, `forfeiture-for-competition`, `sale-of-business`
+- source_cards: `ca-ixchel-commercial-restraint`, `ixchel-equity-business-restraints`, `ixchel-rule-of-reason`
 - cited_by: [Non-Competes in California](../non-compete/us/california.md), [Employee Non-Solicitation Agreements in California](../non-solicitation/us/california.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4772471/ixchel-pharma-llc-v-biogen-inc/#:~:text=In%20context%2C%20section%2016600%20is,to%20a%20rule%20of%20reason.>
+
+### ixchel-pharma-llc-v-biogen-inc-in-muggill-we-invalidated-a-68b1a0ec {#ixchel-pharma-llc-v-biogen-inc-in-muggill-we-invalidated-a-68b1a0ec}
+
+> In Muggill, we invalidated a noncompetition agreement between a retiree and his former employer when the former employer ceased pension payments after the employee went to work for a competitor.
+
+- supports: `forfeiture-for-competition`
+- source_cards: `ixchel-muggill-reaffirmed`
+- cited_by: [Non-Competes in California](../non-compete/us/california.md)
+- link_to_source: <https://www.courtlistener.com/opinion/4772471/ixchel-pharma-llc-v-biogen-inc/#:~:text=In%20Muggill%2C%20we%20invalidated%20a,to%20work%20for%20a%20competitor.>
+
+### ixchel-pharma-llc-v-biogen-inc-section-2-13-of-the-biogen-forward-9d1db595 {#ixchel-pharma-llc-v-biogen-inc-section-2-13-of-the-biogen-forward-9d1db595}
+
+> Section 2.13 of the Biogen-Forward Agreement is such a restraint because it prevents Forward from collaborating with Ixchel or any other partner in the development of treatments containing the active ingredient DMF. Its validity under section 16600 must therefore be evaluated based on a rule of reason.
+
+- supports: `independent-contractors`
+- source_cards: `advisor-ixchel-rule-of-reason`
+- cited_by: [Non-Competes in California](../non-compete/us/california.md)
+- link_to_source: <https://www.courtlistener.com/opinion/4772471/ixchel-pharma-llc-v-biogen-inc/#:~:text=Section%202.13%20of%20the%20Biogen%2DForward,on%20a%20rule%20of%20reason.>
 
 ### ixchel-pharma-llc-v-biogen-inc-we-do-not-disturb-the-holding-2d899343 {#ixchel-pharma-llc-v-biogen-inc-we-do-not-disturb-the-holding-2d899343}
 

@@ -2,7 +2,7 @@
 jurisdiction: "Rhode Island"
 slug: rhode-island
 countryCode: US
-content_packaged_at: "2026-12-09"
+content_packaged_at: "2026-12-10"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/rhode-island · **Snapshot as of:** 2026-12-09 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/rhode-island · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/rhode-island.
@@ -41,6 +41,28 @@ Rhode Island bans non-competes for several worker categories and regulated profe
 | **Restriction extended during a breach?** | Not addressed |
 | **Maximum length set by law** | No general statutory length limit; physician/APRN sale-of-practice exception capped at 5 years |
 
+## Questions in this guide
+
+### Scope and enforceability
+
+- [Are employee non-competes enforceable?](#employee-non-compete-enforceability) — Limited by earnings and worker category
+- [What restrictions are excluded?](#excluded-covenants) — Non-solicits, confidentiality and qualifying business sales
+- [What is the common-law test?](#common-law-reasonableness) — Strict reasonableness review
+- [Does continued employment count?](#continued-employment-termination) — Potentially, with other consideration
+### Other restrictions and professions
+
+- [Which professions have special bans?](#profession-specific-bans) — Physicians and advanced practice registered nurses
+- [How do trade secrets affect drafting?](#trade-secrets) — Injunctions can protect qualifying information
+### Enforcement and developments
+
+- [Will courts narrow overbroad covenants?](#court-narrowing) — Yes, within equitable limits
+- [What does federal law require it to say?](#federal-notices-and-pay-discussion) — Whistleblower notice and protected pay discussions
+### Recent developments
+
+- [What recent changes matter?](#recent-developments) — Worker-category and profession-specific limits remain
+
+<a name="employee-non-compete-enforceability"></a>
+
 ## Are employee non-compete agreements enforceable in Rhode Island? {#employee-non-compete-enforceability}
 
 **Short answer.** Often no for covered workers. The Rhode Island Noncompetition Agreement Act makes a non-compete unenforceable against FLSA-nonexempt employees, student interns, workers age 18 or younger, and low-wage employees [^rinaa-covered-workers].
@@ -53,6 +75,8 @@ The low-wage category is indexed to the federal poverty level. The statute defin
 > **Practice note.**
 >
 > Do not treat Rhode Island as a total-ban state. Chapter 28-59 bars non-competes only for the worker categories listed in the statute, while other workers and other restrictive covenants still require separate analysis [^rinaa-covered-workers][^durapin-reasonableness-baseline].
+
+<a name="excluded-covenants"></a>
 
 ## What Rhode Island restrictions are excluded from the statutory non-compete definition? {#excluded-covenants}
 
@@ -69,6 +93,8 @@ For drafting, the most important consequence is precision. A customer non-solici
 >
 > An employee non-solicit, a customer non-solicit, and a confidentiality clause sit outside the Chapter 28-59 definition of a noncompetition agreement, so the worker-category ban does not decide their fate and each runs through common law or trade-secret law instead [^rinaa-noncompete-definition][^rinaa-confidentiality-exclusion]. That exclusion holds only while each restraint stays the covenant type it claims to be: a customer non-solicit confined to served customers, a confidentiality clause confined to protecting information, and a no-business restraint that reaches customers who approach the worker sitting at the strict end of the reasonableness test because it restrains doing the work rather than chasing it. A restraint labeled a non-solicit or an NDA but drafted to bar ordinary competition reads as an activity restraint in disguise, which pulls it back under the definition it was meant to sit outside and invites analysis under the least favorable regime.
 
+<a name="common-law-reasonableness"></a>
+
 ## What common-law test applies to Rhode Island restrictive covenants not banned by statute? {#common-law-reasonableness}
 
 **Short answer.** Rhode Island applies strict reasonableness review. The party seeking enforcement must show a valid underlying relationship, adequate consideration, a legitimate interest, and a restraint no broader than reasonably necessary [^durapin-enforcement-elements][^cranston-strict-scrutiny].
@@ -81,6 +107,8 @@ For drafting, the most important consequence is precision. A customer non-solici
 > **Drafting note.**
 >
 > Every covenant not banned by statute is a disfavored restraint subject to strict judicial scrutiny, and the party seeking enforcement carries the burden of the full showing: that the covenant is ancillary to a valid relationship, supported by consideration, protective of a legitimate interest, and no broader than apparently necessary [^durapin-enforcement-elements][^cranston-strict-scrutiny]. Protection from ordinary competition is not a legitimate interest, so a covenant that names Protected Interests without a real interest behind it — confidential customer relationships, goodwill, or trade secrets — leaves nothing for the restraint to protect when the burden is tested. A covenant with no stated time or geographic limit is not automatically void, but it is enforced only to the extent necessary to protect the promisee's legitimate interests, so an open-ended restraint is measured down to what the record proves rather than to what it says [^cranston-necessity-limit]. An assignment moves the covenant without lightening that showing: whoever enforces it carries the same elements the original employer would.
+
+<a name="continued-employment-termination"></a>
 
 ## Does continued employment support a Rhode Island restrictive covenant? {#continued-employment-termination}
 
@@ -95,6 +123,8 @@ The restraint in *Walls* was customer-focused. It barred solicitation and pest-c
 >
 > Consideration is one of the enforcement elements the employer must prove, so a covenant signed during employment stands on what the record shows moved in exchange for it. Rhode Island treats continued at-will employment, plus training and licensure support, as part of a lawful exchange that can support a restraint agreed mid-employment, and it enforced such a covenant even after an involuntary termination where the covenant applied on any termination without language tied to the reason for departure [^walls-continued-employment][^walls-involuntary-termination]. That signal is strong but not final: it came from the affirmance of a preliminary injunction reviewed for abuse of discretion, not a final judgment on validity, so a covenant that rests on a thin or unrecorded exchange is exposed once a fuller record is developed [^walls-pi-posture]. The restraint that carried was customer-scoped rather than a broad activity ban, which is the shape a mid-employment refresh is measured against [^walls-customer-scope].
 
+<a name="court-narrowing"></a>
+
 ## Will Rhode Island courts narrow an overbroad non-compete? {#court-narrowing}
 
 **Short answer.** Usually yes if equitable. *Durapin* adopted partial enforcement rather than an all-or-nothing or mechanical blue-pencil rule, absent bad faith or deliberate overreaching [^durapin-partial-enforcement].
@@ -108,6 +138,8 @@ RINAA also has a severability rule for contracts containing a non-compete that i
 >
 > Statutory severability is not automatic enforcement. Rhode Island permits a court to modify and enforce an unreasonable restraint whether or not its terms are divisible, but that reformation still turns on reasonableness, legitimate interests, and equitable limits, and a court goes no further than is reasonably necessary to protect the promisee's legitimate interests [^durapin-partial-enforcement][^durapin-no-further-than-necessary]. Deliberate overreaching is the one posture that forfeits that modification, so a covenant drafted broad in reliance on judicial rescue is the covenant most likely to lose it. The act's severability layer runs the same way: where a non-compete is unenforceable against the worker, the remainder of the contract survives and a court may still impose a restriction as a remedy for breach of another agreement or duty, but that preserves the contract, not the banned covenant [^rinaa-severability-remedy].
 
+<a name="profession-specific-bans"></a>
+
 ## Which Rhode Island professions have special non-compete bans? {#profession-specific-bans}
 
 **Short answer.** Rhode Island has separate statutory bans for physicians and advanced practice registered nurses, each with a sale-of-practice exception for covenants lasting no more than five years [^physician-restrictive-covenants][^aprn-restrictive-covenants].
@@ -120,6 +152,8 @@ Both statutes share the same shape: a categorical ban on practice restrictions, 
 > **Drafting note.**
 >
 > The physician and APRN bans void any restriction of the right to practice, and they reach further than a clause labeled non-compete: geographic practice limits and limits on treating, consulting with, or soliciting current patients are all restrictions of the right to practice [^physician-restrictive-covenants][^aprn-restrictive-covenants]. A customer non-solicit aimed at a provider's patients therefore sits inside the ban even though it would otherwise fall outside Chapter 28-59, so a restraint that captures a physician's or an advanced practice registered nurse's patients is void as to that restriction while the rest of the agreement survives. Each statute shares one exception — a covenant made in connection with the sale of a practice that lasts no more than five years — and the APRN ban has applied since June 17, 2024, so a covenant against an APRN signed on or after that date is measured against it.
+
+<a name="trade-secrets"></a>
 
 ## How do Rhode Island trade-secret rules affect non-compete drafting? {#trade-secrets}
 
@@ -136,6 +170,8 @@ RIUTSA also preserves contractual remedies, so a well-drafted NDA can operate al
 >
 > When a worker falls inside a non-compete ban or a broad activity restraint is hard to justify, the confidentiality and trade-secret terms carry the entire protective load, and Rhode Island preserves them for that role: the act expressly permits an agreement not to share employer trade-secret information after employment [^rinaa-trade-secret-preserved]. That fallback holds only while the confidentiality clause stays a confidentiality clause. An NDA written broadly enough to bar ordinary post-employment work functions as a hidden non-compete and invites reclassification under the very regime the drafter was avoiding, so reserving trade-secret treatment for information that meets the statutory definition, and keeping a written return-and-certification record, are what stand up when protected material later surfaces at a competitor [^riutsa-trade-secret-definition][^riutsa-contract-remedies].
 
+<a name="recent-developments"></a>
+
 ## What recent Rhode Island and federal developments should employers monitor? {#recent-developments}
 
 **Short answer.** As of June 2, 2026, Rhode Island's enacted baseline remains Chapter 28-59 plus profession-specific statutes and common law. Recent proposals and federal activity matter for monitoring, but they should not be treated as the current Rhode Island rule unless enacted or effective [^rinaa-current-baseline][^aprn-current-baseline].
@@ -148,6 +184,8 @@ The federal FTC Non-Compete Rule is also background rather than an operative Rho
 > **Practice note.**
 >
 > Rhode Island non-compete law may change through future legislation, but un-enacted bills do not replace the enacted worker-category statute. Check Chapter 28-59 and any active bill text before reusing a Rhode Island form [^rinaa-current-baseline].
+
+<a name="federal-notices-and-pay-discussion"></a>
 
 ## What does federal law require a non-compete or confidentiality agreement in Rhode Island to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 

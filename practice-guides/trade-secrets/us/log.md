@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-09
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-10-02
 * **Update**: Restore source cards for named cases: Pressed Steel, Karlin, Vita, Ashland, Dynamex, Mothering Justice (#2993) (#3080) (fc46f34)
 

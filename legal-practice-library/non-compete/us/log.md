@@ -1,5 +1,20 @@
 # Us Update Log
 
+## 2026-12-09
+* **Update**: Clarify voluntary departure and the limits of Delaware equity forfeiture (0cb9487)
+* **Update**: Use the reported Bajorek case caption in the equity answer (2b11c0c)
+* **Update**: New York employee choice and competition-triggered equity forfeiture (34dfe0f)
+* **Update**: Use the canonical forfeiture-for-competition question anchor (5423a81)
+* **Update**: California non-competes for startup advisors paid in equity (6f85e7c)
+* **Update**: Quote the official NuLife order in complete contiguous passages (87e6376)
+* **Update**: Explain equity-linked non-compete enforcement in Delaware (8d3fd05)
+* **Update**: Use the canonical forfeiture-for-competition question anchor (9c5cbb3)
+* **Update**: Use the firm’s direct explanation of the Ixchel holding (abb2e8e)
+* **Update**: Tie Delaware equity remedies and open employee-choice questions to the opinions (dffded3)
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+* **Update**: Explain the contractor analysis and limits of the equity sale exception (fb177b0)
+* **Update**: California equity awards and forfeiture for joining a competitor (fdbe5a0)
+
 ## 2026-12-08
 * **Update**: content(non-compete): clarify Guam employee non-solicit holding (69223b5)
 * **Update**: content(non-compete): correct Guam Shelton reporter citation (6fe6956)

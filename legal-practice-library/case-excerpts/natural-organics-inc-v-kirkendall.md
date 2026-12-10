@@ -35,6 +35,15 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - cited_by: [New York Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/new-york.md), [Non-Competes in New York](../non-compete/us/new-york.md)
 - link_to_source: <https://www.courtlistener.com/opinion/5897806/natural-organics-inc-v-kirkendall/#:~:text=%22A%20restraint%20is%20reasonable%20only,not%20injurious%20to%20the%20public%22>
 
+### natural-organics-inc-v-kirkendall-a-restraint-is-reasonable-only-if-e7e35372 {#natural-organics-inc-v-kirkendall-a-restraint-is-reasonable-only-if-e7e35372}
+
+> “A restraint is reasonable only if it: (1) is no greater than is required for the protection of the legitimate interest of the employer, (2) does not impose undue hardship on the employee, and (3) is not injurious to the public” (id. at 388-389).
+
+- supports: `forfeiture-for-competition`
+- source_cards: `natural-organics-injunction-reasonableness`
+- cited_by: [Non-Competes in New York](../non-compete/us/new-york.md)
+- link_to_source: <https://www.courtlistener.com/opinion/5897806/natural-organics-inc-v-kirkendall/#:~:text=%E2%80%9CA%20restraint%20is%20reasonable%20only,the%20public%E2%80%9D%20(id.%20at%20388%2D389).>
+
 ### natural-organics-inc-v-kirkendall-since-there-is-no-legitimate-employer-1444fe2b {#natural-organics-inc-v-kirkendall-since-there-is-no-legitimate-employer-1444fe2b}
 
 > Since there is no legitimate employer interest to protect, the noncompete agreement is unenforceable and the issue of partial enforcement does not arise
