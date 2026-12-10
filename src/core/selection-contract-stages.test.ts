@@ -1,14 +1,15 @@
 import { expect } from 'vitest';
 import { itAllure } from '../../integration-tests/helpers/allure-test.js';
+import { COMMON_PAPER, fixtureTemplate } from '../../integration-tests/helpers/selection-contract-templates.js';
 import { cpSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { join } from 'node:path';
 import { compileSelectionContract, fillSelectionContract } from './selection-contract.js';
 
 const it = itAllure.epic('Filling & Rendering').withLabels({ feature: 'Declarative contracts' });
 
-const orderForm = resolve('templates/common-paper-cc-by-4.0/common-paper-order-form');
-const independentContractor = resolve('templates/common-paper-cc-by-4.0/common-paper-independent-contractor-agreement');
+const orderForm = fixtureTemplate(COMMON_PAPER, 'common-paper-order-form');
+const independentContractor = fixtureTemplate(COMMON_PAPER, 'common-paper-independent-contractor-agreement');
 const otherTermsSource = '[ Add any other terms relevant to the engagement, such as expense or travel reimbursements. Delete this row if not applicable ]';
 
 it('rejects string booleans rather than silently selecting an Order Form option', async () => {

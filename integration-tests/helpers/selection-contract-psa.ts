@@ -48,6 +48,6 @@ export async function assertPsaRejectsChangedProvenanceRecipe(psaSource: string)
     expect(changed, 'source.json must reference psa-cover-page.docx').not.toBe(original);
     writeFileSync(recipe, changed);
     await expect(fillSelectionContract(dir, contract, {}, join(dir, 'output.docx')),
-      'changed provenance recipe must be rejected').rejects.toThrow('Contract/source mismatch');
+      'changed provenance recipe must be rejected').rejects.toThrow('Contract/source mismatch; regenerate and verify');
   });
 }

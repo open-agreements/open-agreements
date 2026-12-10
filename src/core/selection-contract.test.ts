@@ -1,5 +1,6 @@
 import { afterEach, describe, expect } from 'vitest';
 import { itAllure } from '../../integration-tests/helpers/allure-test.js';
+import { BONTERMS, COMMON_PAPER, fixtureTemplate } from '../../integration-tests/helpers/selection-contract-templates.js';
 import { readFileSync, writeFileSync, mkdtempSync, cpSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -12,16 +13,17 @@ import {
   assertPsaRejectsChangedProvenanceRecipe,
 } from '../../integration-tests/helpers/selection-contract-psa.js';
 
+// Frozen copies (src/core/__fixtures__/selection-contract/templates), so live
+// content updates cannot break these unit tests. Whether live templates still
+// satisfy the contract is checked by `npm run check:selection-contract-live`.
 const it = itAllure.epic('Filling & Rendering').withLabels({ feature: 'Declarative contracts' });
 
-const source = resolve('templates/common-paper-cc-by-4.0/common-paper-mutual-nda');
-const baaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-business-associate-agreement');
-const dpaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-data-processing-agreement');
-const icaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-independent-contractor-agreement');
-// Frozen copy, so live content updates cannot break these unit tests; the live
-// folder is checked by `npm run check:selection-contract-live`.
-const psaSource = resolve('src/core/__fixtures__/selection-contract/bonterms-professional-services-agreement');
-const designPartnerSource = resolve('templates/common-paper-cc-by-4.0/common-paper-design-partner-agreement');
+const source = fixtureTemplate(COMMON_PAPER, 'common-paper-mutual-nda');
+const baaSource = fixtureTemplate(COMMON_PAPER, 'common-paper-business-associate-agreement');
+const dpaSource = fixtureTemplate(COMMON_PAPER, 'common-paper-data-processing-agreement');
+const icaSource = fixtureTemplate(COMMON_PAPER, 'common-paper-independent-contractor-agreement');
+const psaSource = fixtureTemplate(BONTERMS, 'bonterms-professional-services-agreement');
+const designPartnerSource = fixtureTemplate(COMMON_PAPER, 'common-paper-design-partner-agreement');
 const evidence = resolve('.cache/common-paper-declarative');
 const temporaryDirectories: string[] = [];
 const temporaryDirectory = (prefix: string) => {

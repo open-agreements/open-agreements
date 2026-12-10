@@ -1,6 +1,10 @@
 import { describe, expect } from 'vitest';
 import { itAllure } from '../../integration-tests/helpers/allure-test.js';
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { BONTERMS, COMMON_PAPER, FIXTURE_TEMPLATES_ROOT, templateSlugs } from '../../integration-tests/helpers/selection-contract-templates.js';
+import { assertContentSatisfiesContract, assertSelectionContractInvariants } from '../../integration-tests/helpers/selection-contract-invariants.js';
+import { seconds } from '../../integration-tests/helpers/timeouts.js';
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync, mkdirSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { resolve, join } from 'node:path';
 import AdmZip from 'adm-zip';
 import { DOMParser } from '@xmldom/xmldom';
@@ -9,7 +13,7 @@ import { fillTemplate } from './engine.js';
 
 const it = itAllure.epic('Filling & Rendering').withLabels({ feature: 'Declarative contracts' });
 
-const root = resolve('templates/common-paper-cc-by-4.0');
+const root = join(FIXTURE_TEMPLATES_ROOT, COMMON_PAPER);
 const evidence = resolve('.cache/common-paper-declarative/expansion');
 const parts = (file: string) => Object.fromEntries(new AdmZip(readFileSync(file)).getEntries()
   .filter(e => !e.isDirectory).map(e => [e.entryName, e.getData().toString('base64')]));
@@ -146,4 +150,88 @@ describe('additional source-generated Common Paper contracts', () => {
       await compare(id, 'blank-defaults', {}, true);
     });
   }
+});
+
+// Frozen-tree sweep. The exact slug lists and blocking reasons below are
+// snapshot facts about the frozen copy. The live check
+// (`npm run check:selection-contract-live`) holds only its explicit list of 13
+// required templates to the content properties: removing one of those fails
+// it on purpose, while adding or removing any other live template does not.
+const frozenSweep: Record<string, { compiles: string[]; blocked: Record<string, string> }> = {
+  [COMMON_PAPER]: {
+    compiles: [
+      'common-paper-amendment', 'common-paper-business-associate-agreement', 'common-paper-cloud-service-agreement',
+      'common-paper-csa-click-through', 'common-paper-independent-contractor-agreement', 'common-paper-letter-of-intent',
+      'common-paper-mutual-nda', 'common-paper-one-way-nda', 'common-paper-order-form', 'common-paper-order-form-with-sla',
+      'common-paper-software-license-agreement', 'common-paper-term-sheet',
+    ],
+    blocked: {
+      'common-paper-ai-addendum': 'Selection group must resolve to exactly one DOCX table cell: training_data_types',
+      'common-paper-ai-addendum-in-app': 'Selection group must resolve to exactly one DOCX table cell: training_data_types',
+      'common-paper-csa-with-ai': 'standalone:true is limited to context-free checkbox options',
+      'common-paper-csa-with-sla': 'standalone:true is limited to context-free checkbox options',
+      'common-paper-csa-without-sla': 'standalone:true is limited to context-free checkbox options',
+      'common-paper-data-processing-agreement': 'Literal replacement must match exactly one authored paragraph',
+      'common-paper-design-partner-agreement': 'Literal replacement must match exactly one authored paragraph',
+      'common-paper-partnership-agreement': 'Literal replacement must match exactly one authored paragraph',
+      'common-paper-pilot-agreement': 'Selection group must resolve to exactly one DOCX table cell: general_cap',
+      'common-paper-professional-services-agreement': 'Literal replacement must match exactly one authored paragraph',
+      'common-paper-statement-of-work': 'Selection group must resolve to exactly one DOCX table cell: third_party_materials',
+    },
+  },
+  [BONTERMS]: {
+    compiles: ['bonterms-mutual-nda', 'bonterms-professional-services-agreement'],
+    blocked: {},
+  },
+};
+
+describe('frozen template tree sweep', () => {
+  for (const [segment, expected] of Object.entries(frozenSweep)) {
+    it(`${segment}: frozen tree holds exactly the expected templates`, () => {
+      expect(templateSlugs(FIXTURE_TEMPLATES_ROOT, segment))
+        .toEqual([...expected.compiles, ...Object.keys(expected.blocked)].sort());
+    });
+    for (const [slug, reason] of Object.entries(expected.blocked)) {
+      it(`${segment}/${slug}: compilation fails closed (${reason})`, async () => {
+        await expect(compileSelectionContract(join(FIXTURE_TEMPLATES_ROOT, segment, slug))).rejects.toThrow(reason);
+      });
+    }
+    for (const slug of expected.compiles) {
+      it(`${segment}/${slug}: satisfies every contract invariant`, async () => {
+        await assertSelectionContractInvariants(join(FIXTURE_TEMPLATES_ROOT, segment, slug), `${segment}/${slug}`);
+      }, seconds(60));
+    }
+  }
+});
+
+describe('contract invariant helpers', () => {
+  const scratch = () => mkdtempSync(join(tmpdir(), 'oa-invariant-helper-'));
+  it('a legitimate default containing braces does not trip the nothing-left-unfilled rule', async () => {
+    const dir = scratch();
+    try {
+      cpSync(join(FIXTURE_TEMPLATES_ROOT, COMMON_PAPER, 'common-paper-mutual-nda'), dir, { recursive: true });
+      const meta = join(dir, 'metadata.yaml');
+      const yaml = readFileSync(meta, 'utf8');
+      const withBraces = yaml.replace(/(- name: purpose\n(?: {4}.*\n)*? {4}default: ).*\n/, '$1Schedule {A}\n');
+      expect(withBraces).not.toBe(yaml);
+      writeFileSync(meta, withBraces);
+      await assertSelectionContractInvariants(dir, 'mutual-nda with default "Schedule {A}"');
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }, seconds(60));
+  it('a legitimate 10,001-character default on a text field does not break the content assertions', async () => {
+    const dir = scratch();
+    try {
+      cpSync(join(FIXTURE_TEMPLATES_ROOT, COMMON_PAPER, 'common-paper-mutual-nda'), dir, { recursive: true });
+      const meta = join(dir, 'metadata.yaml');
+      const yaml = readFileSync(meta, 'utf8');
+      const long = yaml.replace(/(- name: purpose\n(?: {4}.*\n)*? {4}default: ).*\n/, `$1${'x'.repeat(10_001)}\n`);
+      expect(long).not.toBe(yaml);
+      writeFileSync(meta, long);
+      await assertContentSatisfiesContract(dir, 'mutual-nda with a 10,001-character purpose default');
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }, seconds(60));
 });
