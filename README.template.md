@@ -14,8 +14,8 @@ NVCA, and the Y Combinator SAFE are available here to read and download.
 
 ## What OpenAgreements does
 
-- Practice guides organized by topic and jurisdiction. {{PRIMARY_LAW_GUIDE_COUNT}} of
-  {{PRACTICE_GUIDE_COUNT}} practice guides cite statutes, regulations, or cases directly.
+- {{PRACTICE_GUIDE_COUNT}} practice guides organized by topic and jurisdiction. Most link
+  directly to statutes, regulations, or court opinions.
 - Law surveys that compare one rule across jurisdictions, in tables you can read
   or download.
 - Review checklists that turn legal requirements into steps for reviewing an
@@ -34,7 +34,7 @@ for the rationale.
 
 ## Find legal guidance
 
-- [Practice guides](https://github.com/open-agreements/open-agreements/tree/main/practice-guides) — start here when you want to understand a legal topic, such as non-competes or an asset purchase, with citations to statutes, regulations, or cases.
+- [Practice guides](https://github.com/open-agreements/open-agreements/tree/main/practice-guides) — start here when you want to understand a legal topic, such as non-competes or an asset purchase.
 - [Law surveys](https://github.com/open-agreements/open-agreements/tree/main/surveys) — use these when you need to compare how one rule differs across states or countries, in a table you can read or download.
 - [Checklists](https://github.com/open-agreements/open-agreements/tree/main/checklists) — use these when you are reviewing a specific agreement and want to work through the requirements one item at a time.
 - [Use legal guidance and checklists](https://github.com/open-agreements/open-agreements/blob/main/docs/workflows/use-legal-content.md) — read this when you are not sure which of the three fits your question, or you want the machine-readable versions for an AI agent.

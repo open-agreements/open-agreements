@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { buildCatalog } from "./lib/catalog-data.mjs";
 import { loadSkillsCatalog } from "./lib/skills-data.mjs";
 import { buildLibrary } from "./lib/library-data.mjs";
-import { countPrimaryLawGuides } from "./lib/practice-guide-citations.mjs";
+import { countPracticeGuides } from "./lib/practice-guide-count.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -331,11 +331,9 @@ function renderTemplate(template, replacements) {
 // repeatedly to assert determinism and compare against the committed README.
 export function buildReadme() {
   const template = readFileSync(README_TEMPLATE_PATH, "utf-8").trim();
-  const citations = countPrimaryLawGuides({ rootDir: root });
   const rendered = renderTemplate(template, {
     LINKS: renderLinks(),
-    PRIMARY_LAW_GUIDE_COUNT: String(citations.citing),
-    PRACTICE_GUIDE_COUNT: String(citations.total),
+    PRACTICE_GUIDE_COUNT: String(countPracticeGuides({ rootDir: root })),
   });
 
   return [

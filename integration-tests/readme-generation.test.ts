@@ -16,7 +16,7 @@ import { itAllure } from './helpers/allure-test.js';
 import { buildCatalogReference, buildReadme } from '../scripts/generate_readme.mjs';
 import { buildCatalog } from '../scripts/lib/catalog-data.mjs';
 import { buildLibrary } from '../scripts/lib/library-data.mjs';
-import { countPrimaryLawGuides } from '../scripts/lib/practice-guide-citations.mjs';
+import { countPracticeGuides } from '../scripts/lib/practice-guide-count.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const it = itAllure.epic('Platform & Distribution');
@@ -52,13 +52,12 @@ describe('README generation', () => {
         /^\*\*Links:\*\* \[Website\]\([^)]+\) \| \[Template Catalog\]\([^)]+\) \| \[Docs\]\([^)]+\)$/,
       );
 
-      // Primary-law citation count is computed, not typed.
-      const counts = countPrimaryLawGuides({ rootDir: ROOT });
+      // The guide count is computed, not typed, and no per-guide citation claim is made.
       expect(first).not.toMatch(/\{\{[A-Z_]+\}\}/);
-      const match = first.match(/(\d+) of\s+(\d+) practice guides cite statutes, regulations, or cases directly\./);
+      const match = first.match(/^- (\d+) practice guides organized by topic and jurisdiction\./m);
       expect(match).not.toBeNull();
-      expect(Number(match![1])).toBe(counts.citing);
-      expect(Number(match![2])).toBe(counts.total);
+      expect(Number(match![1])).toBe(countPracticeGuides({ rootDir: ROOT }));
+      expect(first).not.toMatch(/\d+ of\s+\d+ practice guides/);
       expect(first).not.toMatch(/every point cited/);
 
       // Content library front door: no fill walkthrough or install commands.
