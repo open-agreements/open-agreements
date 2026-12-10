@@ -7,6 +7,10 @@ import AdmZip from 'adm-zip';
 import { compileSelectionContract, fillSelectionContract } from './selection-contract.js';
 import { fillTemplate } from './engine.js';
 import { applySelections } from './selector.js';
+import {
+  assertPsaClosedRadioDomainParity,
+  assertPsaRejectsChangedProvenanceRecipe,
+} from '../../integration-tests/helpers/selection-contract-psa.js';
 
 const it = itAllure.epic('Filling & Rendering').withLabels({ feature: 'Declarative contracts' });
 
@@ -14,7 +18,9 @@ const source = resolve('templates/common-paper-cc-by-4.0/common-paper-mutual-nda
 const baaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-business-associate-agreement');
 const dpaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-data-processing-agreement');
 const icaSource = resolve('templates/common-paper-cc-by-4.0/common-paper-independent-contractor-agreement');
-const psaSource = resolve('templates/bonterms-cc0-1.0/bonterms-professional-services-agreement');
+// Frozen copy, so live content updates cannot break these unit tests; the live
+// folder is checked by `npm run check:selection-contract-live`.
+const psaSource = resolve('src/core/__fixtures__/selection-contract/bonterms-professional-services-agreement');
 const designPartnerSource = resolve('templates/common-paper-cc-by-4.0/common-paper-design-partner-agreement');
 const evidence = resolve('.cache/common-paper-declarative');
 const temporaryDirectories: string[] = [];
@@ -130,24 +136,10 @@ describe('Common Paper source-generated selection contract pilot', () => {
     expect(new AdmZip(join(dir, 'new.docx')).readAsText('word/document.xml')).not.toContain('Interpreting help text');
   });
   it('adapts Bonterms PSA’s closed declared radio domain with legacy parity', async () => {
-    const dir = temporaryDirectory('oa-psa-parity-');
-    const contract = await compileSelectionContract(psaSource);
-    expect(contract.selectionEnums).toEqual({ deliverables_type: ['licensed', 'assigned'] });
-    for (const deliverables_type of ['licensed', 'assigned']) {
-      const input = { customer_name: 'Customer', provider_name: 'Provider', effective_date: '2026-09-12', deliverables_type };
-      await fillSelectionContract(psaSource, contract, input, join(dir, `${deliverables_type}-new.docx`));
-      await fillTemplate({ templateDir: psaSource, values: input, outputPath: join(dir, `${deliverables_type}-legacy.docx`) });
-      expect(xmlParts(join(dir, `${deliverables_type}-new.docx`))).toEqual(xmlParts(join(dir, `${deliverables_type}-legacy.docx`)));
-    }
-    await expect(fillSelectionContract(psaSource, contract, { deliverables_type: 'other' }, join(dir, 'invalid.docx'))).rejects.toThrow('Invalid input');
+    await assertPsaClosedRadioDomainParity(psaSource);
   });
   it('rejects a changed Bonterms provenance recipe before filling', async () => {
-    const dir = temporaryDirectory('oa-psa-recipe-');
-    cpSync(psaSource, dir, { recursive: true });
-    const contract = await compileSelectionContract(dir);
-    const recipe = join(dir, 'source.json');
-    writeFileSync(recipe, readFileSync(recipe, 'utf8').replace('psa-cover-page.docx', 'changed-cover-page.docx'));
-    await expect(fillSelectionContract(dir, contract, {}, join(dir, 'output.docx'))).rejects.toThrow('Contract/source mismatch');
+    await assertPsaRejectsChangedProvenanceRecipe(psaSource);
   });
   const psaWithoutDeliverablesDefault = () => {
     const dir = temporaryDirectory('oa-psa-no-default-');
