@@ -175,7 +175,7 @@ describe('Common Paper source-generated selection contract pilot', () => {
       expect(xmlParts(join(out, `${id}-new.docx`))).toEqual(xmlParts(join(out, `${id}-legacy.docx`)));
     }
     const ticked = (id: string, marker: string) => new AdmZip(join(out, `${id}-new.docx`)).readAsText('word/document.xml')
-      .split('</w:p>').map(p => p.replace(/<[^>]+>/g, '')).some(text => text.includes(marker) && /^\s*(?:[\u2611\u2612]|\(\s*x\s*\)|\[\s*x\s*\])/i.test(text));
+      .split('</w:p>').map(p => [...p.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>/g)].map(m => m[1]).join('')).some(text => text.includes(marker) && /^\s*(?:[\u2611\u2612]|\(\s*x\s*\)|\[\s*x\s*\])/i.test(text));
     expect(ticked('licensed', 'Licensed Deliverables')).toBe(true);
     expect(ticked('assigned', 'Assigned Deliverables')).toBe(true);
     expect(ticked('omitted', 'Licensed Deliverables')).toBe(false);
