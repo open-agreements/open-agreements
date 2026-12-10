@@ -41,8 +41,15 @@ jobs:
           floor=$(node -pe 'require("./skills/legal-explainers/non-compete-contract-explainer/quality-card.json").law_checked_through')
           if [ "$due" = null ]; then
             review_status='no next_review_due is recorded; assign and record a review date'
+          elif [ "$days" -gt 0 ]; then
+            unit=days; if [ "$days" -eq 1 ]; then unit=day; fi
+            review_status="next_review_due: $due ($days UTC $unit remaining)"
+          elif [ "$days" -eq 0 ]; then
+            review_status="next_review_due: $due (due today, UTC)"
           else
-            review_status="next_review_due: $due ($days UTC days remaining)"
+            overdue=$((-days))
+            unit=days; if [ "$overdue" -eq 1 ]; then unit=day; fi
+            review_status="next_review_due: $due ($overdue UTC $unit overdue)"
           fi
           # The reminder lives as one marked comment on the decision issue #873.
           # Never edit #873's hand-written title or body, and never touch #874.
