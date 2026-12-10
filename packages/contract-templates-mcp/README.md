@@ -44,6 +44,54 @@ The APAP pilot is intentionally limited to the OpenAgreements-authored CIIAA.
 The DOCX tool returns a file path rather than inline base64 so clients do not
 need to decode or manually reconstruct binary attachments.
 
+## Writing DOCX files (`output_path`, `overwrite`)
+
+`fill_template` and `create_apap_agreement_docx` accept an optional `output_path`
+and an optional boolean `overwrite` (default `false`).
+
+- `output_path` must name a file (a path ending in a separator is rejected) and
+  its parent directory must already exist; otherwise the call fails with
+  `OUTPUT_PATH_INVALID`.
+- If anything already exists at `output_path` (a file, a symlink, even a
+  dangling one), the call fails with `OUTPUT_EXISTS` unless you pass
+  `overwrite: true`. A directory is always an error.
+- The DOCX is rendered in a private temporary directory first. If rendering
+  fails, nothing is placed at `output_path`. Placement is then done in one of
+  two ways:
+  - without `overwrite`, an exclusive copy that fails if the name was created
+    in the meantime;
+  - with `overwrite`, a copy to a staging file (`.oa-<random>.tmp`) in the
+    same directory followed by a rename onto `output_path`. A successful
+    overwrite replaces the directory entry itself, so a symlink at
+    `output_path` is replaced, not followed, and other hard links to the old
+    file keep their contents. The operating system may refuse to replace some
+    entries (for example a link to a directory on Windows); the call then fails
+    and the existing entry is left alone. Removing the staging file after a
+    failure is best-effort.
+- Set the environment variable `OPEN_AGREEMENTS_OUTPUT_ROOT` to a directory to
+  restrict caller-supplied destinations to it. A relative `output_path` then
+  resolves against that directory (not the server's working directory), and
+  the destination's parent directory, with symlinks resolved by the operating
+  system, must be the root or inside it; otherwise the call fails with
+  `OUTPUT_PATH_NOT_ALLOWED`. If the variable names something that is not an
+  existing directory, calls that pass `output_path` fail with
+  `OUTPUT_ROOT_INVALID`. When unset or empty, no containment check applies.
+- The server still uses the system temporary directory for rendering, and for
+  the output when `output_path` is omitted; `OPEN_AGREEMENTS_OUTPUT_ROOT` does
+  not apply to those server-chosen paths.
+
+```json
+{
+  "mcpServers": {
+    "contract-templates-mcp": {
+      "command": "npx",
+      "args": ["-y", "@open-agreements/contract-templates-mcp"],
+      "env": { "OPEN_AGREEMENTS_OUTPUT_ROOT": "/Users/me/Documents/contracts" }
+    }
+  }
+}
+```
+
 ## Local Run
 
 From this repository:
