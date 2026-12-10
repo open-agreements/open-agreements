@@ -25,7 +25,7 @@ Primary-source-backed legal practice guides, projected from openagreements.org a
 | AI & the Workforce | AI in hiring and adverse-action, workforce AI policies, and outside-counsel transitions. | 20 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library) | [HTML](https://openagreements.org/practice-guides) |
 | Privacy-Policy Requirement Phrasings | Preferred phrasings for what a U.S. consumer privacy policy must disclose. | 8 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/privacy-policy) | [HTML](https://openagreements.org/practice-guides/privacy/us) |
 
-Backed by 1461 verbatim [case excerpts](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/case-excerpts) — the passages our practice guides rely on, each linked to the full opinion on CourtListener. Supporting evidence, not a case database.
+Backed by 1495 verbatim [case excerpts](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/case-excerpts) — the passages our practice guides rely on, each linked to the full opinion on CourtListener. Supporting evidence, not a case database.
 
 ## Choose an agreement template
 
@@ -235,9 +235,9 @@ Side-by-side comparison tables across jurisdictions. The web pages also publish 
 
 | Survey | Markdown | HTML |
 |--------|----------|------|
-| U.S. 50-State Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/us.md) | [HTML](https://openagreements.org/law-surveys/non-compete/us) |
 | U.S. Employee Expense Reimbursement Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/expense-reimbursement/us.md) | [HTML](https://openagreements.org/law-surveys/expense-reimbursement/us) |
 | U.S. invention-assignment survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/invention-assignment/us.md) | [HTML](https://openagreements.org/law-surveys/invention-assignment/us) |
+| U.S. Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/us.md) | [HTML](https://openagreements.org/law-surveys/non-compete/us) |
 | U.S. State Consumer Privacy Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/privacy/us.md) | [HTML](https://openagreements.org/law-surveys/privacy/us) |
 | U.S. Stay-or-Pay & Employee Repayment Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/stay-or-pay/us.md) | [HTML](https://openagreements.org/law-surveys/stay-or-pay/us) |
 | U.S. Wage & Hour Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/wage-and-hour/us.md) | [HTML](https://openagreements.org/law-surveys/wage-and-hour/us) |

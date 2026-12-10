@@ -1,5 +1,10 @@
 # Expense Reimbursement Update Log
 
+## 2026-12-09
+* **Update**: Preserve reimbursement guide links after peer review (0c318a1)
+* **Update**: Keep legacy index coverage and align survey audit paths (17b0e0f)
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-12-04
 * **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)
 * **Update**: search: keep reader synonyms in content/search-synonyms.json, not guide frontmatter (aa6ed1d)

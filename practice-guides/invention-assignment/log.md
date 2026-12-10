@@ -1,5 +1,8 @@
 # Invention Assignment Update Log
 
+## 2026-12-09
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-11-23
 * **Update**: content(guide): describe the founder template's scope instead of an execution requirement (peer review) (429601e)
 * **Update**: content(guide): drop two uncited contract-scope sentences (peer review) (d91cb46)

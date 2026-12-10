@@ -28,6 +28,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 
 ## Quoted passages
 
+### cantor-fitzgerald-l-p-v-ainslie-delaware-courts-review-noncompete-and-ee8a0bc6 {#cantor-fitzgerald-l-p-v-ainslie-delaware-courts-review-noncompete-and-ee8a0bc6}
+
+> Delaware courts review noncompete and nonsolicit agreements subject to Delaware law to ensure that they are (i) reasonable in geographic scope and temporal duration, (ii) advance legitimate economic interests of the party seeking enforcement, and (iii) survive a balancing of the equities.
+
+- supports: `forfeiture-for-competition`
+- source_cards: `ainslie-direct-restraint-test`
+- cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=Delaware%20courts%20review%20noncompete%20and,a%20balancing%20of%20the%20equities.>
+
 ### cantor-fitzgerald-l-p-v-ainslie-it-found-instead-that-the-competitive-1b19cbd4 {#cantor-fitzgerald-l-p-v-ainslie-it-found-instead-that-the-competitive-1b19cbd4}
 
 > It found, instead, that the Competitive Activity Condition was a condition precedent to Cantor Fitzgerald’s duty to pay the Conditioned Amounts. We agree with that conclusion, and the Plaintiffs do not contest it on appeal.
@@ -63,5 +72,14 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - source_cards: `de-cantor-condition-not-penalty`
 - cited_by: [Stay-or-Pay and Employee Repayment in Delaware](../stay-or-pay/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=Unlike%20in%20Halpen%20and%20Wark%2C,receive%20a%20deferred%20financial%20benefit.>
+
+### cantor-fitzgerald-l-p-v-ainslie-when-sophisticated-actors-avail-135b7743 {#cantor-fitzgerald-l-p-v-ainslie-when-sophisticated-actors-avail-135b7743}
+
+> When sophisticated actors avail themselves of the contractual flexibility embodied in the Delaware Revised Uniform Limited Partnership Act—a statute that is expressly designed “to give maximum effect to the principle of freedom of contract and to the enforceability of partnership agreements”4—and agree that a departing partner will forfeit a specified benefit should he engage in competition with the partnership, our courts should, absent unconscionability, bad faith, or other extraordinary circumstances, hold them to their agreements.
+
+- supports: `forfeiture-for-competition`
+- source_cards: `ainslie-forfeiture-defenses`
+- cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=When%20sophisticated%20actors%20avail%20themselves,hold%20them%20to%20their%20agreements.>
 
 [Directory index](index.md)

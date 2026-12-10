@@ -2,7 +2,7 @@
 jurisdiction: "Delaware"
 slug: delaware
 countryCode: US
-content_packaged_at: "2026-12-09"
+content_packaged_at: "2026-12-10"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,14 +17,14 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/delaware · **Snapshot as of:** 2026-12-09 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/delaware · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/delaware.
 
 # Non-Competes in Delaware[^about]
 
-Delaware enforces reasonable non-competes under Court of Chancery and Supreme Court case law, but modern decisions refuse to blue-pencil overbroad covenants and must be read with the physician ban and choice-of-law statute.
+Delaware reviews direct non-competes for reasonableness, treats some equity forfeitures as conditions on an award, and gives courts discretion to narrow overbroad covenants. Statutory exceptions and choice-of-law limits can affect enforcement.
 
 
 ## At a glance
@@ -32,13 +32,39 @@ Delaware enforces reasonable non-competes under Court of Chancery and Supreme Co
 | Question | Delaware |
 | --- | --- |
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
-| **Bottom line** | Delaware enforces reasonable non-competes under Chancery/Supreme Court case law but increasingly refuses to blue-pencil overbroad ones, and physician practice-restricting covenants are void by statute. |
+| **Bottom line** | Delaware reviews direct restraints for reasonableness even when supported by equity. Courts may narrow overbroad covenants but often decline to do so, and physician practice restrictions are void by statute. |
 | **Main law or case** | Common law governs most employee non-competes; FP UC Holdings, LLC v. Hamilton, 2020 WL 1492783, at *6 (Del. Ch. Mar. 27, 2020). 6 Del. C. § 2707. |
 | **Main exceptions** | Physician practice covenants void (§ 2707); home-inspector trainees; sale-of-business reviewed less searchingly |
-| **Can a court narrow it?** | No |
+| **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Not addressed |
 | **Maximum length set by law** | No statutory limit |
+
+## Questions in this guide
+
+### Scope and enforceability
+
+- [Are employee non-competes enforceable?](#employee-non-compete-enforceability) — Generally yes, if reasonable
+- [What makes a covenant reasonable?](#reasonableness-test) — Tailoring to a legitimate interest
+- [What consideration is required?](#consideration) — Consideration is measured at formation
+### Other restrictions and professions
+
+- [How are sale covenants treated?](#sale-of-business) — Lighter review, tied to purchased goodwill
+- [How are non-solicitation covenants treated?](#non-solicitation) — Reasonableness review applies
+- [How does equity affect enforcement?](#forfeiture-for-competition) — Voluntary departure can trigger forfeiture
+- [Are physician non-competes allowed?](#physician-noncompetes) — Physician practice restrictions are void
+- [How do trade secrets fit in?](#trade-secrets-confidentiality) — Injunctions for actual or threatened misappropriation
+- [Are there other statutory bans?](#home-inspector-trainees) — Banned as a trainee qualification
+### Enforcement and developments
+
+- [Will courts narrow overbroad covenants?](#court-narrowing) — Discretionary, often declined
+- [Can contracts choose Delaware law?](#delaware-choice-of-law) — Qualified choice, subject to public policy
+- [What does federal law require it to say?](#federal-notices-and-pay-discussion) — Whistleblower notice and protected pay discussions
+### Recent developments
+
+- [What changed recently?](#recent-developments) — Equity forfeiture, narrowing, consideration and pleading
+
+<a name="employee-non-compete-enforceability"></a>
 
 ## Are employee non-compete agreements enforceable in Delaware? {#employee-non-compete-enforceability}
 
@@ -53,6 +79,8 @@ The practical posture is pro-enforcement only for disciplined drafting. A Delawa
 >
 > Every covenant in a Delaware agreement stands or falls on the Court of Chancery's three-part review — reasonable in geographic scope and temporal duration, advancing a legitimate economic interest, and surviving a balancing of the equities — and the court reviews the restraint holistically, weighing each dimension and how it operates alongside every other restriction in the contract [^fp-uc-reasonableness-test][^sunder-chancery-holistic-review]. Because the review reaches every dimension, added duration is measured too: a tolling extension that lengthens a restricted period during a breach is itself more duration the same holistic review weighs, so an open-ended or indefinite extension is exposed like any other overbroad term. Adequate consideration establishes only that a covenant is supported, not that it is reasonable, and even injunctive relief presupposes a covenant that first survives this review — a restraint that fails it is not rescued by a strong consideration recital or an irreparable-harm stipulation [^sunder-chancery-holistic-review].
 
+<a name="reasonableness-test"></a>
+
 ## What makes a Delaware non-compete reasonable? {#reasonableness-test}
 
 **Short answer.** A Delaware non-compete is reasonable only if its terms are tied to a legitimate interest Delaware law recognizes, such as protecting employer goodwill, key customer relationships, or confidential information from misuse [^payscale-legitimate-interests][^payscale-specific-interests-pleaded].
@@ -61,16 +89,20 @@ Recognized interests include employer goodwill and confidential information. In 
 
 That is not a safe harbor for nationwide clauses. It is a procedural and factual point: broad scope may be supportable when the pleaded business reality is equally broad, but Delaware still requires tailoring. Surviving a motion to dismiss is not a ruling that the covenant is reasonable; it means only that the complaint pleaded enough to proceed past the pleading stage.
 
+<a name="court-narrowing"></a>
+
 ## Will a Delaware court narrow or blue-pencil an overbroad non-compete? {#court-narrowing}
 
 **Short answer.** Delaware courts have discretion to blue-pencil an overbroad non-compete but may decline to rewrite one, particularly to rescue a sophisticated employer from its own overreach [^sunder-supreme-blue-pencil-discretion][^intertek-no-rescue]. The Court of Chancery has also relied on the inequities inherent in blue-penciling a non-compete to refuse to enforce only the portions supported by the employer's legitimate interests [^kodiak-blue-pencil-inequity].
 
-The modern no-blue-pencil spine comes from *Kodiak* [^kodiak-blue-pencil-inequity], *Intertek* [^intertek-no-rescue], and *Sunder* [^sunder-supreme-blue-pencil-discretion]. The reason is incentive-based: if courts routinely trim overbroad restrictions, employers can draft broadly, chill workers, and still get a lawful restraint if challenged [^kodiak-blue-pencil-inequity][^intertek-no-rescue][^sunder-supreme-perverse-incentives]. For a clause-by-clause pass over a specific agreement against these drafting rules, the [Delaware non-compete reviewer checklist](/checklists/non-compete/us/delaware) walks the full covenant suite item by item with each requirement's force level.
+In *Sunder Energy*, the Delaware Supreme Court explained that Chancery has narrowed geographic limits and shortened restricted periods [^sunder-narrowed-dimensions]. Specific negotiation, valuable consideration and a sale of a business can signal the bargaining parity that has supported narrowing in past cases [^sunder-bargaining-parity]. The court upheld Chancery’s refusal to rewrite the covenants in *Sunder*. The requested changes would have amounted to wholesale reformation, and allowing broad restraints to be salvaged whenever a worker’s conduct was particularly flagrant would reward overbroad drafting [^sunder-supreme-blue-pencil-discretion][^sunder-supreme-perverse-incentives]. In *Kodiak*, Chancery declined partial enforcement even though the defendant appeared to have violated portions supported by legitimate business interests [^kodiak-blue-pencil-inequity]. For a clause-by-clause pass over a specific agreement against these drafting rules, the [Delaware non-compete reviewer checklist](/checklists/non-compete/us/delaware) walks the full covenant suite item by item with each requirement's force level.
 
 > [!CAUTION]
 > **Drafting note.**
 >
 > A Delaware covenant drafted broader than the business needs, on the assumption that a court will narrow it later, risks failing entirely instead. Delaware courts may refuse to blue-pencil an overbroad covenant and treat rescuing a sophisticated drafter from its overreach as inequitable [^sunder-supreme-blue-pencil-discretion][^intertek-no-rescue].
+
+<a name="sale-of-business"></a>
 
 ## How does Delaware treat sale-of-business non-competes? {#sale-of-business}
 
@@ -85,9 +117,11 @@ The modern no-blue-pencil spine comes from *Kodiak* [^kodiak-blue-pencil-inequit
 >
 > A Delaware M&A covenant reaches only as far as the acquired business and the goodwill actually purchased; buyer-family affiliate language that sweeps in unrelated legacy businesses exceeds the interest bought in the transaction and is exposed to the same refusal to blue-pencil that governs employment covenants [^kodiak-goodwill-limit]. The same goodwill match follows the covenant when it is assigned: a successor whose business does not correspond to the goodwill and confidential information the covenant was written to protect inherits the covenant's posture and may find it harder to enforce in its hands.
 
+<a name="non-solicitation"></a>
+
 ## How does Delaware treat customer and employee non-solicitation covenants? {#non-solicitation}
 
-**Short answer.** Delaware reviews both customer and employee non-solicitation covenants for reasonableness the same way it reviews any restrictive covenant, and it refuses to blue-pencil an overbroad one [^de-cust-fp-reasonableness][^de-cust-sunder-noblue].
+**Short answer.** Delaware reviews both customer and employee non-solicitation covenants for reasonableness the same way it reviews any restrictive covenant, and may decline to blue-pencil an overbroad one [^de-cust-fp-reasonableness][^de-ns-sunder-refuse].
 
 *Sunder Energy* itself turned on restrictive covenants of exactly these kinds: a customer restriction barring any business with the company's customers [^de-cust-sunder-restriction] and a personnel restriction barring recruitment of its people [^de-emp-sunder-restriction].
 
@@ -96,17 +130,21 @@ The Delaware Supreme Court treated the personnel restriction as a true employee 
 > [!CAUTION]
 > **Drafting note.**
 >
-> Delaware reviews customer and employee non-solicitation covenants for reasonableness the same way it reviews a non-compete and refuses to blue-pencil an overbroad one, so a personnel restriction reaching anyone ever employed for any period, or a customer restriction untethered from the accounts an employee actually touched, is exposed to being voided whole rather than trimmed [^de-cust-fp-reasonableness][^de-emp-sunder-overbroad]. The scope Delaware credits is the narrow one tied to specific, identified relationships — the customers an employee had material contact with, protected through a defined look-back window — which is often a stronger and more readily enforceable protection than a broad non-compete when it sits beside the confidentiality and trade-secret terms [^de-cust-sunder-noblue].
+> Delaware reviews customer and employee non-solicitation covenants for reasonableness the same way it reviews a non-compete and may decline to blue-pencil an overbroad one, so a personnel restriction reaching anyone ever employed for any period, or a customer restriction untethered from the accounts an employee actually touched, is exposed to being voided whole rather than trimmed [^de-cust-fp-reasonableness][^de-emp-sunder-overbroad]. The scope Delaware credits is the narrow one tied to specific, identified relationships — the customers an employee had material contact with, protected through a defined look-back window — which is often a stronger and more readily enforceable protection than a broad non-compete when it sits beside the confidentiality and trade-secret terms [^de-cust-sunder-noblue].
 
-## Are equity-forfeiture or forfeiture-for-competition provisions enforceable in Delaware? {#forfeiture-for-competition}
+<a name="forfeiture-for-competition"></a>
 
-**Short answer.** When an employee voluntarily leaves employment, Delaware courts treat a forfeiture-for-competition provision as a condition on receiving a deferred benefit rather than a restraint of trade reviewed for reasonableness, and that rule is not limited to limited partnerships [^lkq-voluntary-termination-condition][^ainslie-summary-rule][^ainslie-condition-precedent][^lkq-not-limited-to-lp]. Under this employee-choice approach, the provision does not restrict the former employee's ability to work and does not support injunctive relief [^ainslie-employee-choice-distinction].
+## When does Delaware enforce a non-compete or forfeiture tied to equity? {#forfeiture-for-competition}
 
-The distinction matters. A true non-compete restrains work and is reviewed for reasonableness. A forfeiture-for-competition provision can let the former partner compete while losing a contingent benefit. In that setting, the Delaware Supreme Court held that public policy favored enforcing the limited partnership agreement against sophisticated parties [^ainslie-employee-choice-distinction][^ainslie-summary-rule].
+**Short answer.** Delaware reviews a promise to refrain from competition for reasonableness even when it appears in an equity agreement [^fortiline-equity-grant-distinction][^fortiline-direct-restraint-review]. If an employee voluntarily leaves and can choose between competing and keeping an award benefit, the forfeiture condition ordinarily can be enforced without that review [^lkq-voluntary-termination-condition][^lkq-not-limited-to-lp].
 
-*Ainslie* itself arose from a limited-partnership agreement, but the doctrine is not confined to that setting. In *LKQ Corp. v. Rutledge*, the Delaware Supreme Court advised the Seventh Circuit that *Ainslie* [^ainslie-summary-rule] is not restricted to the limited-partnership context, extending the employee-choice doctrine to a corporate restricted-stock-unit forfeiture-for-competition provision [^lkq-not-limited-to-lp][^lkq-rsu-agreements].
+**Withholding a payment.** In *Cantor Fitzgerald, L.P. v. Ainslie*, the Delaware Supreme Court treated noncompetition as a condition to paying certain amounts owed to withdrawing limited partners. When sophisticated partners agreed to that condition, the court would ordinarily hold them to it, subject to unconscionability, bad faith or other extraordinary circumstances. Competition could trigger loss of the conditional payment, and the provision supplied no basis for an injunction [^ainslie-condition-precedent][^ainslie-forfeiture-defenses][^ainslie-summary-rule][^ainslie-employee-choice-distinction].
 
-Do not overread the doctrine. It governs forfeiture conditions on deferred benefits such as partnership distributions or equity awards; it does not let an employer relabel a covenant that directly bars work and thereby escape the reasonableness review that still governs true restraints on post-employment competition.
+**Recovering equity proceeds.** On certification from the Seventh Circuit in *LKQ Corp. v. Rutledge*, the Delaware Supreme Court held that employee choice can apply to restricted stock unit agreements outside a limited partnership [^lkq-rsu-agreements][^lkq-not-limited-to-lp][^lkq-employee-choice-commentary]. The company sought eight years of stock award proceeds. Payment of the benefit did not by itself change the analysis [^lkq-vested-stock-proceeds][^lkq-return-paid-benefits]. The court left open whether a clawback so extreme in duration and financial hardship that it effectively eliminates choice for an unsophisticated employee would trigger reasonableness review, so an employer seeking a clawback of that kind should account for possible reasonableness review [^lkq-clawback-hardship]. The court also left unanswered whether the result would differ after an involuntary termination, so employers cannot assume the same treatment for a fired employee [^lkq-involuntary-termination-question][^lkq-second-question-unanswered].
+
+**Stopping the work or recovering damages.** A court reviewing a promise against competition considers the restraint’s scope and duration, the interests it protects and the balance of equities [^ainslie-direct-restraint-test]. In *Fortiline, Inc. v. McCall*, Chancery applied the same reasonableness test when the employers sought damages. It granted summary judgment to the defendants because it had already held the covenants overbroad and unenforceable [^fortiline-direct-restraint-review][^fortiline-summary-judgment]. The Delaware Supreme Court affirmed on Chancery’s reasoning [^fortiline-supreme-affirmance].
+
+<a name="consideration"></a>
 
 ## What consideration is required for a Delaware non-compete? {#consideration}
 
@@ -121,6 +159,8 @@ Consideration is not the whole analysis. A covenant supported by employment, pro
 >
 > Delaware measures consideration at the moment a covenant is formed, not at enforcement, so a covenant supported when signed is not unwound by a later forfeiture or change in benefits — and a covenant re-papered by amendment is its own formation event, which is why the value that moved at each signing is worth recording [^powell-continued-employment][^doorly-formation-timing]. Continued at-will employment can supply that consideration where signing is a condition of keeping the position, but a bare adequacy recital does less work than the specific value named: adequacy is not irrelevant, because the balancing of the equities still lets a court weigh how much the employee actually received against the breadth of the restraint [^payscale-adequacy-equities].
 
+<a name="physician-noncompetes"></a>
+
 ## Are physician non-competes allowed in Delaware? {#physician-noncompetes}
 
 **Short answer.** Delaware voids a non-compete between physicians that restricts a physician's right to practice medicine in a particular locale or for a defined period after the agreement ends [^delaware-physician-void].
@@ -131,6 +171,8 @@ The statute is targeted. It applies to physician covenants in employment, partne
 > **Drafting note.**
 >
 > In a Delaware physician agreement, a covenant that restricts a physician's right to practice medicine by locale or for a defined period after termination is void under Section 2707, which severs the practice restraint while leaving the rest of the agreement enforceable, including a damages provision in an amount reasonably related to the injury from termination [^delaware-physician-void][^delaware-physician-damages]. A damages clause bundled into the voided practice restraint, or set at an amount untethered to actual injury, sits outside what the statute preserves; the damages provision that survives is the one kept separate from any practice restriction and tied to reasonably related injury.
+
+<a name="delaware-choice-of-law"></a>
 
 ## Can a contract choose Delaware law to govern a non-compete? {#delaware-choice-of-law}
 
@@ -145,6 +187,8 @@ But *Ascension* refused to let Delaware's contractarian policy automatically ove
 >
 > Section 2708 gives a written Delaware choice-of-law selection a strong anchor — conclusively presumed to bear a significant, material, and reasonable relationship with Delaware and enforceable whether or not other relationships exist — but it does not reach a contract involving less than $100,000, so a selection resting on it in a smaller-value agreement rests on nothing [^delaware-choice-law-statute][^delaware-choice-law-threshold]. The anchor is not a universal workaround either: Delaware's own courts have declined to let its freedom-of-contract interest always trump another state's fundamental policy and have applied that other state's law where it had the materially greater interest, so a Delaware clause used against a worker whose residence and work center on another state invites a choice-of-law fight measured by the default state's policy and interest, not by the clause alone [^ascension-public-policy-limit][^fp-uc-choice-law-limit].
 
+<a name="trade-secrets-confidentiality"></a>
+
 ## How do trade-secret and confidentiality protections fit in? {#trade-secrets-confidentiality}
 
 **Short answer.** The Delaware Uniform Trade Secrets Act lets an employer enjoin actual or threatened misappropriation of its trade secrets [^dutsa-injunctive-relief]. A trade secret is information that derives independent economic value from not being generally known to, and not being readily ascertainable by proper means by, others who can obtain economic value from its disclosure or use, and that is the subject of reasonable efforts to maintain its secrecy [^dutsa-trade-secret-definition].
@@ -158,11 +202,15 @@ It also preserves contract remedies, whether or not based on trade-secret misapp
 >
 > A confidentiality obligation drawn so broadly that it functions as an indefinite bar on competition invites the reasonableness review a properly bounded confidentiality clause is meant to avoid; scoped to genuinely confidential information, it operates alongside a covenant rather than as a restraint on work, and it does not reach the general knowledge, skill, and experience an employee builds on the job [^dutsa-contract-remedies]. DUTSA supplies its own remedies independent of any covenant — an injunction against actual or threatened misappropriation, and fee-shifting to a prevailing party in specified bad-faith or wilful-and-malicious cases — so a one-sided contractual fee clause is not the only path to fees, and a fee provision written to run only one way is worth checking for mutuality against the statute's even-handed standard [^dutsa-injunctive-relief][^dutsa-fees].
 
+<a name="home-inspector-trainees"></a>
+
 ## Are there other Delaware statutory non-compete limits? {#home-inspector-trainees}
 
 **Short answer.** Delaware prohibits requiring a registered home inspector trainee to sign a non-compete with a supervising licensed home inspector as a condition of satisfying the trainee requirements [^home-inspector-trainee-ban].
 
 This is a narrow licensing rule, not a general employee non-compete statute. It should be included in profession-specific reviews, especially for inspection businesses and trainee-supervision arrangements.
+
+<a name="recent-developments"></a>
 
 ## What are the key recent developments in Delaware non-compete law? {#recent-developments}
 
@@ -175,6 +223,8 @@ This is a narrow licensing rule, not a general employee non-compete statute. It 
 - **March 19, 2026:** *Payscale* reversed dismissal and rejected a pleading-stage inference against a nationwide covenant where the plaintiff pleaded specific business interests [^payscale-recent-track].
 
 The through-line is not that Delaware became anti-enforcement. It is that Delaware separates contract forms carefully and demands fact-specific tailoring before enforcing true restraints on work.
+
+<a name="federal-notices-and-pay-discussion"></a>
 
 ## What does federal law require a non-compete or confidentiality agreement in Delaware to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 
@@ -200,13 +250,17 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^payscale-specific-interests-pleaded]: **Payscale Inc. v. Norman** — "Payscale alleges that the non-compete’s terms are directly tied to protecting specific contracts with its most valued customers; at the pleadings stage, it is reasonable to infer that protecting relationships with these key customers is in Payscale’s ‘particularly strong economic interest.’" *Payscale Inc. v. Norman, No. 297, 2025, slip op. at 18 (Del. Mar. 19, 2026).* <https://www.courtlistener.com/opinion/10811247/payscale-inc-v-erin-norman-and-bettercomp-inc/#:~:text=Payscale%20alleges%20that%20the%20non%2Dcompete%E2%80%99s,Payscale%E2%80%99s%20%E2%80%9Cparticularly%20strong%20economic%20interest.%E2%80%9D>
 
-[^sunder-supreme-blue-pencil-discretion]: **Sunder Energy, LLC v. Jackson** — "This is not to say that Delaware courts should never blue pencil an agreement that is overbroad in some respects. But the relief Appellant sought was a wholesale reformation of the parties’ agreement." *Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=This%20is%20not%20to%20say,reformation%20of%20the%20parties%E2%80%99%20agreement.>
+[^sunder-supreme-blue-pencil-discretion]: **Sunder Energy, LLC v. Jackson** — "The court also would have had to rewrite the persons to whom the Covenants applied and the type of conduct they restricted, which would extend well beyond what Delaware precedent has historically allowed. That is the opposite of the freedom of contract principles that are esteemed by Delaware’s legal system and that Appellant has urged us to uphold. The Court of Chancery’s decision to refuse to employ this discretionary power therefore fell well within the bounds of reason." *Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 33).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%20court%20also%20would%20have,within%20the%20bounds%20of%20reason.>
 
 [^intertek-no-rescue]: **Intertek Testing Services NA, Inc. v. Eastman** — "In my view, revising the non-compete to save Intertek—a sophisticated party—from its overreach would be inequitable." *Intertek Testing Servs. NA, Inc. v. Eastman, 2023 WL 2544236, at *5 (Del. Ch. Mar. 16, 2023).* <https://www.courtlistener.com/opinion/9384707/intertek-testing-services-na-inc-v-jeff-eastman/#:~:text=In%20my%20view%2C%20revising%20the,its%20overreach%20would%20be%20inequitable.>
 
 [^kodiak-blue-pencil-inequity]: **Kodiak Building Partners, LLC v. Adams** — "The inequities inherent in blue-penciling a noncompete also counsel against enforcing only those portions of the RCA that are supported by Kodiak’s legitimate business interests, even as Adams appears to have violated those portions." *Kodiak Bldg. Partners, LLC v. Adams, 2022 WL 5240507, at *13 n.108 (Del. Ch. Oct. 6, 2022).* <https://www.courtlistener.com/opinion/8247185/kodiak-building-partners-llc-v-philip-d-adams/#:~:text=The%20inequities%20inherent%20in%20blue%2Dpenciling,to%20have%20violated%20those%20portions.>
 
-[^sunder-supreme-perverse-incentives]: **Sunder Energy, LLC v. Jackson** — "This argument, however, turns the analysis on its head and creates perverse incentives for employers drafting restrictive covenants. If employers know that even the most unreasonable covenants will be enforced if an employee’s conduct is sufficiently flagrant, employers will be less incentivized to craft reasonable restrictions from the outset." *Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=This%20argument%2C%20however%2C%20turns%20the,reasonable%20restrictions%20from%20the%20outset.>
+[^sunder-narrowed-dimensions]: **Sunder Energy, LLC v. Jackson** — "On several occasions, the Court of Chancery has utilized blue penciling to narrow the geographic scope and temporal duration of restrictive covenants to make them reasonable and enforceable." *Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 23).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=On%20several%20occasions%2C%20the%20Court,make%20them%20reasonable%20and%20enforceable.>
+
+[^sunder-bargaining-parity]: **Sunder Energy, LLC v. Jackson** — "Delaware courts have exercised their discretion to blue pencil restrictive covenants under circumstances that indicate an equality of bargaining power between the parties, such as where the language of the covenants was specifically negotiated, valuable consideration was exchanged for the restriction, or in the context of the sale of a business." *Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 23).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=Delaware%20courts%20have%20exercised%20their,the%20sale%20of%20a%20business.>
+
+[^sunder-supreme-perverse-incentives]: **Sunder Energy, LLC v. Jackson** — "This argument, however, turns the analysis on its head and creates perverse incentives for employers drafting restrictive covenants. If employers know that even the most unreasonable covenants will be enforced if an employee’s conduct is sufficiently flagrant, employers will be less incentivized to craft reasonable restrictions from the outset." *Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 32).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=This%20argument%2C%20however%2C%20turns%20the,reasonable%20restrictions%20from%20the%20outset.>
 
 [^derge-sale-less-searching]: **Derge v. D&H United Fueling Solutions, Inc.** — "By comparison, ‘covenants not to compete in the context of a business sale are subject to a ‘less searching’ inquiry than if the covenant ‘had been contained in an employment contract.’’" *Derge v. D&H United Fueling Sols., Inc., C.A. No. 2025-0087-BWD, slip op. at 12 (Del. Ch. Dec. 8, 2025).* <https://www.courtlistener.com/opinion/10749078/william-brian-derge-v-dh-united-fueling-solutions-inc/#:~:text=By%20comparison%2C%20%E2%80%9Ccovenants%20not%20to,contained%20in%20an%20employment%20contract.%E2%80%99%E2%80%9D>
 
@@ -218,7 +272,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^de-cust-fp-reasonableness]: **FP UC Holdings, LLC v. Hamilton** — "Instead, our courts carefully review the covenants to assure they ‘(1) [are] reasonable in geographic scope and temporal duration, (2) advance a legitimate economic interest of the party seeking its enforcement, and (3) survive a balancing of the equities.’" *FP UC Holdings, LLC v. Hamilton, 2020 WL 1492783, at *6 (Del. Ch. Mar. 27, 2020).* <https://www.courtlistener.com/opinion/4739986/fp-uc-holdings-llc-fpmcm-llc-and-fast-pace-medical-clinic-pllc-v/#:~:text=Instead%2C%20our%20courts%20carefully%20review,a%20balancing%20of%20the%20equities.%E2%80%9D>
 
-[^de-cust-sunder-noblue]: **Sunder Energy, LLC v. Jackson** — "This argument, however, turns the analysis on its head and creates perverse incentives for employers drafting restrictive covenants." *Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=This%20argument%2C%20however%2C%20turns%20the,for%20employers%20drafting%20restrictive%20covenants.>
+[^de-ns-sunder-refuse]: **Sunder Energy, LLC v. Jackson** — "The Court of Chancery was well within its discretion to apply that precedent and refuse to blue pencil the covenants." *Sunder Energy, LLC v. Jackson, 332 A.3d 472, 492 (Del. 2024).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%20Court%20of%20Chancery%20was,to%20blue%20pencil%20the%20covenants.>
 
 [^de-cust-sunder-restriction]: **Sunder Energy, LLC v. Jackson** — "The 2019 LLC Agreement further prohibited Incentive Unit holders from soliciting, selling to, accepting any business from, or engaging in any business relationship with any of Sunder’s customers (the ‘Customer Restriction’)" *Sunder Energy, LLC v. Jackson, 332 A.3d 472, 481 n.35 (Del. 2024).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%202019%20LLC%20Agreement%20further,Sunder%E2%80%99s%20customers%20(the%20%E2%80%9CCustomer%20Restriction%E2%80%9D)>
 
@@ -228,19 +282,43 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^de-emp-fp-test]: **FP UC Holdings, LLC v. Hamilton** — "Under Delaware law, a non-solicitation covenant is enforceable if it ‘(1) meets general contract law requirements, (2) is reasonable in scope and duration, (3) advances a legitimate economic interest of the party enforcing the covenant, and (4) survives a balance of the equities.’" *FP UC Holdings, LLC v. Hamilton, 2020 WL 1492783 (Del. Ch. Mar. 27, 2020).* <https://www.courtlistener.com/opinion/4739986/fp-uc-holdings-llc-fpmcm-llc-and-fast-pace-medical-clinic-pllc-v/#:~:text=Under%20Delaware%20law%2C%20a%20non%2Dsolicitation,a%20balance%20of%20the%20equities.%E2%80%9D>
 
-[^de-ns-sunder-refuse]: **Sunder Energy, LLC v. Jackson** — "The Court of Chancery was well within its discretion to apply that precedent and refuse to blue pencil the covenants." *Sunder Energy, LLC v. Jackson, 332 A.3d 472, 492 (Del. 2024).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%20Court%20of%20Chancery%20was,to%20blue%20pencil%20the%20covenants.>
+[^de-cust-sunder-noblue]: **Sunder Energy, LLC v. Jackson** — "This argument, however, turns the analysis on its head and creates perverse incentives for employers drafting restrictive covenants." *Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 32).* <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=This%20argument%2C%20however%2C%20turns%20the,for%20employers%20drafting%20restrictive%20covenants.>
+
+[^fortiline-equity-grant-distinction]: **Fortiline, Inc. v. McCall** — "LKQ Corp. v. Rutledge echoes that a forfeiture-for-competition provision differs from a restrictive covenant in what the employee promises to do, and tells Delaware courts to respect that difference in triggering reasonableness review in equity grants as well as limited partnership agreements." *Fortiline, Inc. v. McCall, 341 A.3d 1027 (Del. Ch. 2025) (slip op. at 10).* <https://courts.delaware.gov/Opinions/Download.aspx?id=381630>
+
+[^fortiline-direct-restraint-review]: **Fortiline, Inc. v. McCall** — "The fact that Plaintiffs now seek damages, rather than injunctive relief, does not change that they seek to enforce restrictive covenants that prohibit competition. It does not change this Court’s mandate to review those covenants for reasonableness." *Fortiline, Inc. v. McCall, 341 A.3d 1027 (Del. Ch. 2025) (slip op. at 12).* <https://courts.delaware.gov/Opinions/Download.aspx?id=381630>
 
 [^lkq-voluntary-termination-condition]: **LKQ Corp. v. Rutledge** — "Under the employee choice doctrine, ‘courts do not review forfeiture-for-competition provisions for reasonableness so long as the employee voluntarily terminated her employment.’" *LKQ Corp. v. Rutledge, No. 110, 2024 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=Under%20the%20employee%20choice%20doctrine%2C,employee%20voluntarily%20terminated%20her%20employment.%E2%80%9D>
 
-[^ainslie-summary-rule]: **Cantor Fitzgerald, L.P. v. Ainslie** — "To sum up, we disagree with the Court of Chancery’s conclusion that forfeiture-for-competition provisions like the one at issue here are restraints of trade subject to review for reasonableness." *Cantor Fitzgerald, L.P. v. Ainslie, 312 A.3d 674, 700 (Del. 2024).* <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=To%20sum%20up%2C%20we%20disagree,subject%20to%20review%20for%20reasonableness.>
+[^lkq-not-limited-to-lp]: **LKQ Corp. v. Rutledge** — "Cantor Fitzgerald is not restricted to the limited partnership context." *LKQ Corp. v. Rutledge, No. 110, 2024 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=Cantor%20Fitzgerald%20is%20not%20restricted,to%20the%20limited%20partnership%20context.>
 
 [^ainslie-condition-precedent]: **Cantor Fitzgerald, L.P. v. Ainslie** — "It found, instead, that the Competitive Activity Condition was a condition precedent to Cantor Fitzgerald’s duty to pay the Conditioned Amounts. We agree with that conclusion, and the Plaintiffs do not contest it on appeal." *Cantor Fitzgerald, L.P. v. Ainslie, 312 A.3d 674, 690 (Del. 2024).* <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=It%20found%2C%20instead%2C%20that%20the,not%20contest%20it%20on%20appeal.>
 
-[^lkq-not-limited-to-lp]: **LKQ Corp. v. Rutledge** — "Cantor Fitzgerald is not restricted to the limited partnership context." *LKQ Corp. v. Rutledge, No. 110, 2024 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=Cantor%20Fitzgerald%20is%20not%20restricted,to%20the%20limited%20partnership%20context.>
+[^ainslie-forfeiture-defenses]: **Cantor Fitzgerald, L.P. v. Ainslie** — "When sophisticated actors avail themselves of the contractual flexibility embodied in the Delaware Revised Uniform Limited Partnership Act—a statute that is expressly designed ‘to give maximum effect to the principle of freedom of contract and to the enforceability of partnership agreements’4—and agree that a departing partner will forfeit a specified benefit should he engage in competition with the partnership, our courts should, absent unconscionability, bad faith, or other extraordinary circumstances, hold them to their agreements." *Cantor Fitzgerald, L.P. v. Ainslie, 312 A.3d 674, 677 (Del. 2024).* <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=When%20sophisticated%20actors%20avail%20themselves,hold%20them%20to%20their%20agreements.>
+
+[^ainslie-summary-rule]: **Cantor Fitzgerald, L.P. v. Ainslie** — "To sum up, we disagree with the Court of Chancery’s conclusion that forfeiture-for-competition provisions like the one at issue here are restraints of trade subject to review for reasonableness." *Cantor Fitzgerald, L.P. v. Ainslie, 312 A.3d 674, 700 (Del. 2024).* <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=To%20sum%20up%2C%20we%20disagree,subject%20to%20review%20for%20reasonableness.>
 
 [^ainslie-employee-choice-distinction]: **Cantor Fitzgerald, L.P. v. Ainslie** — "Thus, the Competitive Activity Condition does not restrict competition or a former partner’s ability to work; nor does competition support injunctive relief." *Cantor Fitzgerald, L.P. v. Ainslie, 312 A.3d 674, 694 (Del. 2024).* <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=Thus%2C%20the%20Competitive%20Activity%20Condition,does%20competition%20support%20injunctive%20relief.>
 
 [^lkq-rsu-agreements]: **LKQ Corp. v. Rutledge** — "The United States Court of Appeals for the Seventh Circuit is considering an appeal raising a similar forfeiture-for- competition dispute under Delaware law but arising from a company’s restricted stock unit agreements." *LKQ Corp. v. Rutledge, No. 110, 2024 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=The%20United%20States%20Court%20of%20Appeals%20for%20the%20Seventh%20Circuit%20is,company%E2%80%99s%20restricted%20stock%20unit%20agreements.>
+
+[^lkq-employee-choice-commentary]: **LKQ Corporation v. Rutledge** — "The Court agreed with the Seventh Circuit’s ‘broad’ view of Cantor Fitzgerald and made clear that Cantor Fitzgerald is not limited to the context of limited partnership agreements." *Potter Anderson & Corroon LLP, LKQ Corporation v. Rutledge, No. 110, 2024 (Del. 2024) (Seitz, C.J.).* <https://www.potteranderson.com/insights/cases/lkq-corporation-v-rutledge-no-110-2024-del-2024-seitz-c-j>
+
+[^lkq-vested-stock-proceeds]: **LKQ Corp. v. Rutledge** — "LKQ sought to recover eight years of stock award proceeds, worth hundreds of thousands of dollars, from a middle manager making a relatively modest salary." *LKQ Corp. v. Rutledge, No. 110, 2024, slip op. at 11 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=LKQ%20sought%20to%20recover%20eight,making%20a%20relatively%20modest%20salary.>
+
+[^lkq-return-paid-benefits]: **LKQ Corp. v. Rutledge** — "The fact that the LKQ RSU Agreements require the return of benefits already received does not alter our analysis." *LKQ Corp. v. Rutledge, No. 110, 2024, slip op. at 15 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=The%20fact%20that%20the%20LKQ,does%20not%20alter%20our%20analysis.>
+
+[^lkq-clawback-hardship]: **LKQ Corp. v. Rutledge** — "It might be the case that a forfeiture-for-competition provision which requires a claw back is so extreme in duration and financial hardship that it precludes employee choice by an unsophisticated party and should be reviewed for reasonableness. How to address that factual circumstance is beyond the scope of this request." *LKQ Corp. v. Rutledge, No. 110, 2024, slip op. at 17 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=It%20might%20be%20the%20case,the%20scope%20of%20this%20request.>
+
+[^lkq-involuntary-termination-question]: **LKQ Corp. v. Rutledge** — "For example, does it matter what type of agreement the forfeiture provision appears in, how sophisticated the parties are, whether the parties retained counsel to review the provision, whether the forfeiture involves a contingent payment or claw back, how far backward a claw back reaches, whether the employee quit or was involuntarily terminated, or whether the provision also entitled the company to injunctive relief?" *LKQ Corp. v. Rutledge, No. 110, 2024, slip op. at 3 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=For%20example%2C%20does%20it%20matter,the%20company%20to%20injunctive%20relief%3F>
+
+[^lkq-second-question-unanswered]: **LKQ Corp. v. Rutledge** — "We need not address the second certified question." *LKQ Corp. v. Rutledge, No. 110, 2024, slip op. at 18 (Del. Dec. 18, 2024).* <https://www.courtlistener.com/opinion/10296559/lkq-corporation-v-robert-rutledge/#:~:text=We%20need%20not%20address%20the%20second%20certified%20question.>
+
+[^ainslie-direct-restraint-test]: **Cantor Fitzgerald, L.P. v. Ainslie** — "Delaware courts review noncompete and nonsolicit agreements subject to Delaware law to ensure that they are (i) reasonable in geographic scope and temporal duration, (ii) advance legitimate economic interests of the party seeking enforcement, and (iii) survive a balancing of the equities." *Cantor Fitzgerald, L.P. v. Ainslie, 312 A.3d 674, 686 n.65 (Del. 2024).* <https://www.courtlistener.com/opinion/9469727/cantor-fitzgerald-lp-v-ainslie/#:~:text=Delaware%20courts%20review%20noncompete%20and,a%20balancing%20of%20the%20equities.>
+
+[^fortiline-summary-judgment]: **Fortiline, Inc. v. McCall** — "In sum, the defendants have shown they are entitled to judgment as a matter of law. Cantor Fitzgerald and LKQ require analyzing the provisions for what they are. Seeking damages instead of injunctive relief does not change what they are. Here, the provisions at issue are restrictive covenants that prohibit an employee from competing. They therefore implicate public policy interests that call for reasonableness review. As the PI Order explained, they are unreasonable and unenforceable. Plaintiffs are not entitled to any damages based on breaches of unenforceable restrictive covenants." *Fortiline, Inc. v. McCall, 341 A.3d 1027 (Del. Ch. 2025) (slip op. at 17).* <https://courts.delaware.gov/Opinions/Download.aspx?id=381630>
+
+[^fortiline-supreme-affirmance]: **Fortiline, Inc. v. McCall** — "This 10th day of February, 2026, after consideration of the parties’ briefs, the argument of counsel, and the record on appeal, it appears to the Court that the judgment of the Court of Chancery should be affirmed on the basis of and for the reasons stated in its memorandum opinion dated June 27, 2025." *Fortiline, Inc. v. McCall, No. 300, 2025, slip op. at 1–2 (Del. Feb. 10, 2026).* <https://courts.delaware.gov/Opinions/Download.aspx?id=391400>
 
 [^powell-continued-employment]: **Research & Trading Corp. v. Powell** — "The Court finds there was sufficient consideration at the time of the signing of the covenant to support an enforceable restrictive covenant." *Research & Trading Corp. v. Powell, 468 A.2d 1301, 1305 (Del. Ch. 1983).* <https://www.courtlistener.com/opinion/2275060/research-trading-corp-v-powell/#:~:text=The%20Court%20finds%20there%20was,support%20an%20enforceable%20restrictive%20covenant.>
 
