@@ -1,6 +1,6 @@
 # Contributing to OpenAgreements
 
-Thanks for your interest in contributing! OpenAgreements is an open-source tool for filling standard legal agreement templates. Contributions of new templates, field-selector improvements, bug fixes, and documentation are welcome.
+Thanks for your interest in contributing! OpenAgreements publishes U.S. legal content backed by primary sources (practice guides, law surveys, and review checklists) alongside standard agreement templates and the CLI and MCP tools that fill them. Contributions of new templates, field-selector improvements, bug fixes, and documentation are welcome. The practice guides, surveys, checklists, and `legal-practice-library/` are generated from the upstream content source, so please do not edit those files directly: to report an error or suggest a change, open a [practice-guide feedback issue](https://github.com/open-agreements/open-agreements/issues/new?template=practice-guide-feedback.yml) and we will fix it at the source.
 
 Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) in all project spaces.
 
