@@ -14,7 +14,6 @@ coverage/
 # Build artifacts
 _site/
 docs/assets/social-preview-candidates/
-packages/contracts-workspace/schemas/
 
 # Local test documents
 tests/test_documents/

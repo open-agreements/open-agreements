@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-09
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-12-05
 * **Update**: content(privacy): reword 30 guide descriptions without em dashes (2060e46)
 * **Update**: Link the Florida HB 3 injunction and stay orders (71eca6b)

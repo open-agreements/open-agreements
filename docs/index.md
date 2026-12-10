@@ -27,7 +27,6 @@ For the standards thesis behind the project, read
 ## Connect another system
 
 - [Connect an AI agent](using-with-ai-agents.md).
-- [Use the Contracts Workspace tools](contracts-workspace.md).
 - [Understand the processing boundaries and data flow](architecture.md).
 
 ## Change OpenAgreements

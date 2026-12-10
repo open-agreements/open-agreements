@@ -21,9 +21,8 @@
  * gated instead by check:docx-structure (in the validate job), which checks
  * structure rather than byte-for-byte regeneration.
  *
- * Also not registered: generate_json_schemas.mjs and generate_concerto_types.mjs
- * write untracked build product (packages/contracts-workspace/schemas/,
- * site/schemas/, concerto/generated/), so there is nothing to drift.
+ * Also not registered: generate_concerto_types.mjs writes untracked build
+ * product (concerto/generated/), so there is nothing to drift.
  */
 import { execFileSync } from "node:child_process";
 import { dirname, resolve } from "node:path";

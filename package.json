@@ -4,8 +4,6 @@
   "workspaces": [
     "packages/allure-test-factory",
     "packages/contract-templates-mcp",
-    "packages/contracts-workspace",
-    "packages/contracts-workspace-mcp",
     "packages/checklist-mcp"
   ],
   "description": "Open-source legal template filling CLI and library",
@@ -58,8 +56,6 @@
   "scripts": {
     "build": "tsc && node scripts/check_runtime_capabilities.mjs",
     "prepack": "node scripts/check_runtime_capabilities.mjs",
-    "build:workspace": "tsc -p packages/contracts-workspace/tsconfig.json",
-    "build:workspace-mcp": "tsc -p packages/contracts-workspace-mcp/tsconfig.json",
     "build:contract-templates-mcp": "tsc -p packages/contract-templates-mcp/tsconfig.json",
     "build:checklist-mcp": "tsc -p packages/checklist-mcp/tsconfig.json",
     "dev": "tsc --watch",
@@ -70,7 +66,6 @@
     "check:isolated-runtime": "node scripts/check_isolated_package_runtime.mjs",
     "generate:concerto": "node scripts/generate_concerto_types.mjs",
     "validate:concerto": "node scripts/validate_concerto_metadata_parity.mjs",
-    "generate:schemas": "node scripts/generate_json_schemas.mjs",
     "generate:templates": "node scripts/generate_templates.mjs && npm run check:docx-structure",
     "generate:employment-templates:libreoffice": "node scripts/generate_employment_templates_libreoffice.mjs",
     "generate:readme": "node scripts/generate_readme.mjs",
@@ -81,8 +76,6 @@
     "probe:published-schemas": "node scripts/probe_published_schemas.mjs",
     "render:docx-pages": "node scripts/render_docx_pages.mjs",
     "test": "npm run build && vitest",
-    "test:workspace": "vitest run packages/contracts-workspace/tests",
-    "test:workspace-mcp": "vitest run packages/contracts-workspace-mcp/tests",
     "test:coverage": "npm run build && VITEST_COVERAGE=1 vitest run --coverage --coverage.reporter=lcov --coverage.reporter=text-summary",
     "test:coverage:ci": "npm run build && VITEST_COVERAGE=1 vitest run --coverage --coverage.reporter=lcov --coverage.reporter=text-summary --reporter=default --reporter=junit --outputFile=./coverage/junit.xml",
     "test:junit": "npm run build && vitest run --reporter=default --reporter=junit --outputFile=./coverage/junit.xml",

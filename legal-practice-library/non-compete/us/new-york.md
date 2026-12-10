@@ -2,9 +2,8 @@
 type: State Law Practice Guide
 title: Non-Competes in New York
 description: >-
-  New York has no general non-compete statute; employee non-competes are
-  enforceable only to the extent they are reasonable under the common-law BDO
-  Seidman test.
+  New York generally applies the common-law BDO Seidman reasonableness test to
+  employee non-competes.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/new-york'
 timestamp: '2026-06-03'
 tags:
@@ -14,7 +13,7 @@ tags:
 
 # Non-Competes in New York[^about]
 
-New York has no general non-compete statute; employee non-competes are enforceable only to the extent they are reasonable under the common-law BDO Seidman test.
+New York generally applies the common-law BDO Seidman reasonableness test to employee non-competes.
 
 ## Are employee non-compete agreements enforceable in New York? {#employee-non-compete-enforceability}
 
@@ -74,6 +73,16 @@ New York treats at-will employment as a relationship that will support a restric
 > **Drafting note.**
 >
 > A post-hire covenant holds only on real consideration, recorded in the consideration recital. A promise not to compete must be supported by adequate consideration like any other contract term [^zellner-consideration-required], and forbearance from discharging an at-will worker is a legal detriment that can supply it [^zellner-forbearance] — but that forbearance is real rather than illusory only where employment in fact continues for a substantial period after the covenant is given [^zellner-substantial-period]. Continued employment alone is the weaker basis; fresh, identifiable consideration such as a raise, promotion, or bonus is safer because it does not depend on after-the-fact tenure. And an amendment that adds or expands a covenant mid-employment re-opens the same question, so a routine refresh can quietly create a covenant with no consideration behind it.
+
+## Can a former employee forfeit equity for competing in New York? {#forfeiture-for-competition}
+
+**Short answer.** Under New York’s employee-choice doctrine, a court can enforce forfeiture of an equity award without reviewing the non-compete for reasonableness when the employee voluntarily leaves and chooses to compete despite the award’s condition [^morris-voluntary-choice][^morris-without-cause][^lenel-option-rescission][^proskauer-voluntary-departure].
+
+In *Lenel*, the Fourth Department let an employer pursue rescission of three stock-option agreements without an express forfeiture clause. The majority treated the non-compete as the sole consideration for the options. Whether the employee breached and whether any breach substantially defeated the agreements’ purpose remained for trial [^lenel-option-rescission][^lenel-triable-breach]. The dissent would have rejected rescission because the employee’s compliance during employment supplied part of the consideration [^lenel-dissent-partial-performance].
+
+If the employer discharges the employee involuntarily and without cause, the court reviews the forfeiture for reasonableness [^morris-without-cause]. A resignation counts as involuntary if the employer deliberately makes working conditions so intolerable that a reasonable person would feel compelled to resign [^morris-constructive-discharge].
+
+Employee choice applies to economic relief, such as loss of the options. An employer seeking an injunction to stop the employee from competing must show under *BDO Seidman* that the restraint is no broader than necessary to protect a legitimate interest, causes no undue hardship, and does no injury to the public [^morris-economic-relief][^natural-organics-injunction-reasonableness].
 
 ## How does New York treat customer and employee non-solicitation covenants? {#nonsolicitation}
 
@@ -226,6 +235,24 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^zellner-substantial-period]: **Zellner v. Stephen D. Conrad, M.D., P.C.** — "However, where, as here, a relationship continues for a substantial period after the covenant is given, the forbearance is real, not illusory, and the consideration given for the promise is validated." *Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250 (2d Dep't 1992).* <https://www.courtlistener.com/opinion/6084767/zellner-v-stephen-d-conrad-md-p-c/#:~:text=However%2C%20where%2C%20as%20here%2C%20a,for%20the%20promise%20is%20validated.>
 
 [^zellner-consideration-required]: **Zellner v. Stephen D. Conrad, M.D., P.C.** — "As with any contract, the promise not to compete must be supported by adequate consideration on the part of the promisee." *Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250 (2d Dep't 1992).* <https://www.courtlistener.com/opinion/6084767/zellner-v-stephen-d-conrad-md-p-c/#:~:text=As%20with%20any%20contract%2C%20the,the%20part%20of%20the%20promisee.>
+
+[^morris-voluntary-choice]: **Morris v. Schroder Capital Management International** — "This exception applies in cases where an employer conditions receipt of postemployment benefits upon compliance with a restrictive covenant (Post v Merrill Lynch, Pierce, Fenner & Smith, 48 NY2d 84 [1979]). The doctrine rests on the premise that if the employee is given the choice of preserving his rights under his contract by refraining from competition or risking forfeiture of such rights by exercising his right to compete, there is no unreasonable restraint upon an employee’s liberty to earn a living (see Kristt v Whelan, 4 AD2d 195, 199 [1st Dept 1957], affd without op 5 NY2d 807 [1958]; see also Post, 48 NY2d at 88-89). It assumes that an employee who leaves his employer makes an informed choice between forfeiting his benefit or retaining the benefit by avoiding competitive employment (Kristt, 4 AD2d at 199)." *Morris v. Schroder Cap. Mgmt. Intl., 7 N.Y.3d 616, 620–21 (2006).* <https://www.nycourts.gov/Reporter/3dseries/2006/2006_08638.htm>
+
+[^morris-without-cause]: **Morris v. Schroder Capital Management International** — "Thus, although a restrictive covenant will be enforceable without regard to reasonableness if an employee left his employer voluntarily, a court must determine whether forfeiture is ‘reasonable’ if the employee was terminated involuntarily and without cause (see Post v Merrill Lynch, Pierce, Fenner & Smith, 48 NY2d 84, 89 [1979] [holding that a private pension plan provision permitting the employer to forfeit pension benefits earned by an employee who competes with an employer after being involuntarily discharged ‘is unreasonable as a matter of law and cannot stand’])." *Morris v. Schroder Cap. Mgmt. Intl., 7 N.Y.3d 616, 621 (2006).* <https://www.nycourts.gov/Reporter/3dseries/2006/2006_08638.htm>
+
+[^lenel-option-rescission]: **Lenel Systems International, Inc. v. Smith** — "Contrary to the contention of defendant, the absence of an explicit forfeiture-for-competition clause in the Option Agreements does not prevent plaintiff from seeking rescission of the stock options under the circumstances of this case. Here, defendant’s promise not to compete with plaintiff during his employment and for a period of time thereafter was the sole consideration for the Option Agreements." *Lenel Sys. Intl., Inc. v. Smith, 106 A.D.3d 1536, 1539 (4th Dep’t 2013).* <https://www.nycourts.gov/Reporter/3dseries/2013/2013_03259.htm>
+
+[^proskauer-voluntary-departure]: **New York’s Highest Court Confirms Trigger Standard of Employee Choice Doctrine** — "Where post-employment benefits are conditioned upon a covenant not to compete, the covenant is considered reasonable if the employee chose to leave a job ‘voluntarily.’" *Joseph Baumgarten et al., New York’s Highest Court Confirms Trigger Standard of Employee Choice Doctrine, Proskauer (Nov. 29, 2006).* <https://www.proskauer.com/insights/download-pdf/548>
+
+[^lenel-triable-breach]: **Lenel Systems International, Inc. v. Smith** — "Here, we conclude, as we did in the earlier appeal (Lenel Sys. Intl., Inc., 34 AD3d at 1285), that there are triable issues of fact whether defendant breached the Option Agreements by accepting employment with an allegedly competing business and, if so, whether such breach ‘substantially defeats’ the purpose of those agreements (Eldridge v Shaw, 99 AD3d 1224, 1225 [2012] [internal quotation marks omitted]; see WILJEFF, LLC v United Realty Mgt. Corp., 82 AD3d 1616, 1617 [2011])." *Lenel Sys. Intl., Inc. v. Smith, 106 A.D.3d 1536, 1537–38 (4th Dep’t 2013).* <https://www.nycourts.gov/Reporter/3dseries/2013/2013_03259.htm>
+
+[^lenel-dissent-partial-performance]: **Lenel Systems International, Inc. v. Smith** — "Here, because defendant gave partial consideration by complying with the restrictive covenant while employed by plaintiff, rescission of the Option Agreements is not permitted." *Lenel Sys. Intl., Inc. v. Smith, 106 A.D.3d 1536, 1540 (4th Dep’t 2013) (Garni & Whalen, JJ., dissenting).* <https://www.nycourts.gov/Reporter/3dseries/2013/2013_03259.htm>
+
+[^morris-constructive-discharge]: **Morris v. Schroder Capital Management International** — "Constructive discharge occurs ‘when the employer, rather than acting directly, deliberately makes an employee’s working conditions so intolerable that the employee is forced into an involuntary resignation’ (Pena v Brattleboro Retreat, 702 F2d 322, 325 [2d Cir 1983] [internal quotation marks omitted]). In order to meet this threshold, ‘the trier of fact must be satisfied that the . . . working conditions [were] so difficult or unpleasant that a reasonable person in the employee’s shoes would have felt compelled to resign’ (Pena, 702 F2d at 325 [internal quotation marks omitted])." *Morris v. Schroder Cap. Mgmt. Intl., 7 N.Y.3d 616, 621–22 (2006).* <https://www.nycourts.gov/Reporter/3dseries/2006/2006_08638.htm>
+
+[^morris-economic-relief]: **Morris v. Schroder Capital Management International** — "The ‘employee choice’ doctrine is applicable in cases involving economic relief, rather than injunctive relief." *Morris v. Schroder Cap. Mgmt. Intl., 7 N.Y.3d 616, 621 n.2 (2006).* <https://www.nycourts.gov/Reporter/3dseries/2006/2006_08638.htm>
+
+[^natural-organics-injunction-reasonableness]: **Natural Organics, Inc. v. Kirkendall** — "‘A restraint is reasonable only if it: (1) is no greater than is required for the protection of the legitimate interest of the employer, (2) does not impose undue hardship on the employee, and (3) is not injurious to the public’ (id. at 388-389)." *Natural Organics, Inc. v. Kirkendall, 52 A.D.3d 488 (2d Dep't 2008).* <https://www.courtlistener.com/opinion/5897806/natural-organics-inc-v-kirkendall/#:~:text=%E2%80%9CA%20restraint%20is%20reasonable%20only,the%20public%E2%80%9D%20(id.%20at%20388%2D389).>
 
 [^otg-nonrecruitment-less-restrictive]: **OTG Management, LLC v. Konstantinidis** — "While both Renaissance Nutrition and Lazer recognized that non-recruitment clauses are subject to reasonableness scrutiny because they are anti-competitive in nature, non-recruitment clauses are ‘inherently more reasonable and less restrictive’ than noncompete clauses." *OTG Mgt., LLC v. Konstantinidis, 40 Misc. 3d 617 (Sup. Ct. N.Y. County 2013).* <https://www.courtlistener.com/opinion/6314442/otg-management-llc-v-konstantinidis/#:~:text=While%20both%20Renaissance%20Nutrition%20and,less%20restrictive%E2%80%9D%20than%20noncompete%20clauses.>
 

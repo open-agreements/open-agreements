@@ -79,8 +79,6 @@ rendering is not legal approval.
   field-selectors.
 - Integrate template discovery and filling through
   `@open-agreements/contract-templates-mcp`.
-- Integrate folder planning and lifecycle status through
-  `@open-agreements/contracts-workspace-mcp`.
 - Add agent-specific command generation through the adapter interface described
   in [Supported tools](supported-tools.md).
 
