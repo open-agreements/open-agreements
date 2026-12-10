@@ -59,6 +59,14 @@ Allowed types include:
 4. GitHub Releases is the public changelog surface for published notes:
    - `https://github.com/open-agreements/open-agreements/releases`
 
+## Retired Packages
+
+- `@open-agreements/contracts-workspace-mcp` (last published version 0.10.3) and
+  `@open-agreements/contracts-workspace` (never published to npm) are no longer
+  maintained and were removed from this repository in December 2026. The npm
+  package is marked deprecated; existing installs keep working but receive no
+  updates.
+
 ## Skills Directory Publishing
 
 `Smithery` and `ClawHub` are published through the manual GitHub Actions workflow

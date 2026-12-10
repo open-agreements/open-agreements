@@ -31,10 +31,6 @@ const packTargets = [
     dir: REPO_ROOT,
   },
   {
-    name: '@open-agreements/contracts-workspace-mcp',
-    dir: resolve(REPO_ROOT, 'packages/contracts-workspace-mcp'),
-  },
-  {
     name: '@open-agreements/contract-templates-mcp',
     dir: resolve(REPO_ROOT, 'packages/contract-templates-mcp'),
   },
@@ -153,7 +149,6 @@ function resolveLocalBin(commandName, cwd) {
 
 function main() {
   run('npm', ['run', 'build'], { cwd: REPO_ROOT, timeout: 120000 });
-  run('npm', ['run', 'build:workspace-mcp'], { cwd: REPO_ROOT, timeout: 120000 });
   run('npm', ['run', 'build:contract-templates-mcp'], { cwd: REPO_ROOT, timeout: 120000 });
   run('npm', ['run', 'build:checklist-mcp'], { cwd: REPO_ROOT, timeout: 120000 });
 
@@ -204,7 +199,6 @@ function main() {
       assert.ok(RUNTIME_CAPABILITIES.capabilities.includes('selections.bounded-removal.v1'));
     `], { cwd: sandbox, timeout: 30000 });
 
-    assertMcpStartup('open-agreements-workspace-mcp', sandbox);
     assertMcpStartup('open-agreements-contract-templates-mcp', sandbox);
     assertMcpStartup('open-agreements-checklist-mcp', sandbox);
     assertApapRuntime(sandbox);

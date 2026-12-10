@@ -44,9 +44,6 @@ The APAP pilot is intentionally limited to the OpenAgreements-authored CIIAA.
 The DOCX tool returns a file path rather than inline base64 so clients do not
 need to decode or manually reconstruct binary attachments.
 
-It is intentionally separate from `@open-agreements/contracts-workspace-mcp`,
-which focuses on repository/workspace organization and catalog/status workflows.
-
 ## Local Run
 
 From this repository:
