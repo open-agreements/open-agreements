@@ -13,9 +13,11 @@ OpenAgreements uses an agent-agnostic `ToolCommandAdapter` interface for generat
 
 ### Claude Code
 
-- **Skill file**: `.claude/commands/open-agreements.md`
-- **How it works**: Claude reads template metadata, interviews the user via `AskUserQuestion`, and invokes the CLI to render the DOCX
-- **Usage**: `/open-agreements` in Claude Code
+- **Plugin**: `plugins/open-agreements/` (manifest `.claude-plugin/plugin.json`); try it locally with `claude --plugin-dir ./plugins/open-agreements`
+- **Skill file**: `skills/agreements/open-agreements/SKILL.md`, also bundled as `plugins/open-agreements/skills/open-agreements/SKILL.md`
+- **Install a skill**: `npx skills add open-agreements/open-agreements --skill <name>` (see [Install an agent skill](using-with-ai-agents.md#install-an-agent-skill))
+- **Generated command**: the Claude Code adapter can generate a project-local command for `.claude/commands/open-agreements.md`; this repository does not ship that file
+- **How it works**: Claude reads template metadata, interviews the user, and invokes the CLI to render the DOCX
 
 ### Cursor
 
