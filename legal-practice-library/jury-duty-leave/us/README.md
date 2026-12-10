@@ -8,6 +8,7 @@ type: Navigation
 
 * [Jury duty and pay in Alabama](alabama.md) - Alabama requires time away for jury service and protects usual pay for full-time workers, and state jurors receive a separate court allowance.
 * [Jury duty and pay in Alaska](alaska.md) - Jury-service job protection, employer wages, and court fees follow separate rules in Alaska.
+* [Jury duty and pay in Arizona](arizona.md) - Arizona protects jury service and accrued leave. The court system and the employer’s policy determine who pays.
 * [Jury duty and pay in California](california.md) - Time away from work for jury service, court fees and protection against retaliation.
 * [Jury duty and pay in New Jersey](new-jersey.md) - Employees can take time off for jury service. Pay depends on the court and the employer.
 * [Jury duty and pay in New York](new-york.md) - A summons protects time away from work. Employer size, daily earnings and the day of service determine who pays a New York state juror.

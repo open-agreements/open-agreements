@@ -18,6 +18,7 @@ type: Navigation
 * [A Place for Mom, Inc. v. Perkins](a-place-for-mom-inc-v-perkins.md) - A Place for Mom, Inc. v. Perkins, 475 F. Supp. 3d 1217 (W.D. Wash. 2020), No. C20-1028-JCC, slip op. at 16, lines 19–22 — quoted in 1 document(s).
 * [A.S. v. Bloom](a-s-v-bloom.md) - A.S. v. Bloom, No. 127,118, slip op. at 7 (Kan. Ct. App. June 27, 2025). — quoted in 1 document(s).
 * [Abalene Pest Control Service, Inc. v. Hall](abalene-pest-control-service-inc-v-hall.md) - Abalene Pest Control Service, Inc. v. Hall, 126 Vt. 1, 8–9, 220 A.2d 717, 721–22 (1966) (paragraph 5(c) at 8, relief at 9). — quoted in 1 document(s).
+* [Abdulhussain v. MV Public Transportation](abdulhussain-v-mv-public-transportation.md) - Abdulhussain v. MV Pub. Transp., No. 1 CA-CV 22-0522, ¶ 12 (Ariz. Ct. App. June 6, 2023) (nonprecedential memorandum decision) — quoted in 1 document(s).
 * [ABRY Partners V, L.P. v. F & W Acquisition LLC (Del. Ch. 2006)](abry-partners-v-l-p-v-f-w-acquisition-llc-del-ch-2006.md) - ABRY Partners V, L.P. v. F & W Acquisition LLC, 891 A.2d 1032 (Del. Ch. 2006). — quoted in 3 document(s).
 * [ACAS Acquisitions (Precitech) Inc. v. Hobert](acas-acquisitions-precitech-inc-v-hobert.md) - ACAS Acquisitions (Precitech) Inc. v. Hobert, 155 N.H. 381 (2007). — quoted in 2 document(s).
 * [Access Organics, Inc. v. Hernandez](access-organics-inc-v-hernandez.md) - Access Organics, Inc. v. Hernandez, 2008 MT 4, 341 Mont. 73, 175 P.3d 899. — quoted in 4 document(s).
@@ -700,7 +701,7 @@ type: Navigation
 * [Jacobsen v. Katzer, 535 F.3d 1373 (Fed. Cir. 2008)](jacobsen-v-katzer-535-f-3d-1373-fed-cir-2008.md) - Jacobsen v. Katzer, 535 F.3d 1373, 1380-81 (Fed. Cir. 2008). — quoted in 1 document(s).
 * [Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004)](jameson-realty-group-v-kostiner-351-ill-app-3d-416-2004.md) - Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004) — quoted in 1 document(s).
 * [Jamison v. Craven](jamison-v-craven.md) - Jamison v. Craven, 4 Del. Ch. 311, 328 (1872). — quoted in 1 document(s).
-* [Janus v. AFSCME, 585 U.S. 878 (2018)](janus-v-afscme-585-u-s-878-2018.md) - Janus v. AFSCME, 585 U.S. 878 (2018) — quoted in 6 document(s).
+* [Janus v. AFSCME, 585 U.S. 878 (2018)](janus-v-afscme-585-u-s-878-2018.md) - Janus v. AFSCME, 585 U.S. 878 (2018) — quoted in 7 document(s).
 * [Jeffcoat v. State, Department of Labor, 732 P.2d 1073 (Alaska 1987)](jeffcoat-v-state-department-of-labor-732-p-2d-1073-alaska-1987.md) - Jeffcoat v. State, Dep't of Labor, 732 P.2d 1073, 1075 (Alaska 1987) — quoted in 1 document(s).
 * [Jeffrey R. Kennedy, D.D.S., P.A. v. Kennedy](jeffrey-r-kennedy-d-d-s-p-a-v-kennedy.md) - Jeffrey R. Kennedy, D.D.S., P.A. v. Kennedy, 160 N.C. App. 1, 11–12 (2003) — quoted in 1 document(s).
 * [Jennings-Dill, Inc. v. Israel](jennings-dill-inc-v-israel.md) - Jennings-Dill, Inc. v. Israel, 442 S.C. 98, 897 S.E.2d 201 (Ct. App. 2024), slip op. at 2, 7–9. — quoted in 1 document(s).
