@@ -154,7 +154,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#identify-effective-date",
-        "requirementGuidance": "The date matters less here than in most states for the core question — a void restraint is unenforceable regardless of where and when the contract was signed — but it still selects the modern statutory layers: Labor Code section 925 reaches contracts entered into, modified, or extended on or after January 1, 2017, and the stay-or-pay and healthcare rules attach to contracts under the regimes taking effect January 1, 2026. An undated instrument leaves those gates unanchored.",
+        "requirementGuidance": "The agreement should record when the parties entered into it and when they modified or extended it. Business and Professions Code Section 16600.5 provides that a void restraint is unenforceable regardless of where or when the contract was signed. For the date rules that determine whether separate choice-of-law, stay-or-pay and healthcare statutes apply, see Entire agreement, amendment, waiver, e-signatures and California statutory gates.",
         "variants": [],
         "sources": [
           {
@@ -436,7 +436,7 @@
         "sectionId": "timing-and-execution-acknowledgements",
         "itemNumber": "3.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#acknowledge-timing",
-        "requirementGuidance": "California imposes no covenant-specific consideration or advance-notice ritual for the surviving suite, so this acknowledgement works as evidence rather than as a statutory gate. It still earns review: the signing date establishes whether the contract falls under the post-2017 choice-of-law protections — which also catch later modifications and extensions — and whether the 2026 stay-or-pay regime reaches it.",
+        "requirementGuidance": "California imposes no covenant-specific consideration or advance-notice ritual for the surviving suite, so this acknowledgement works as evidence rather than as a statutory gate. It still earns review: the signing date establishes whether the contract falls under the post-2017 choice-of-law protections — which also catch later modifications and extensions — and whether the stay-or-pay provision applies under the California statutory gates.",
         "variants": [],
         "sources": [
           {
@@ -1093,7 +1093,7 @@
         "sectionId": "entire-agreement-amendment-waiver-e-signatures",
         "itemNumber": "17.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#address-entire-agreement-amendment-waiver-and-e-signatures",
-        "requirementGuidance": "Boilerplate with two California dates hiding in it. The choice-of-law protections cover contracts entered into, modified, or extended on or after January 1, 2017 — so a routine amendment can pull a legacy agreement into the modern rule even if the original predates it — and the stay-or-pay regime applies to contracts entered into on or after January 1, 2026, making re-papering an event that can convert a tolerated old term into a void one. Review the amendment mechanics knowing every refresh is also a regime check.",
+        "requirementGuidance": "Boilerplate with two California dates hiding in it. The choice-of-law protections cover contracts entered into, modified, or extended on or after January 1, 2017 — so a routine amendment can pull a legacy agreement into the modern rule even if the original predates it — and the stay-or-pay regime applies to contracts entered into on or after January 1, 2027, making re-papering an event that can convert a tolerated old term into a void one. Review the amendment mechanics knowing every refresh is also a regime check.",
         "variants": [],
         "sources": [
           {
@@ -1111,11 +1111,11 @@
             "sourceId": "ca-16608-prospective",
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
-            "title": "Cal. Bus. & Prof. Code § 16608 (AB 692)",
+            "title": "Cal. Bus. & Prof. Code § 16608, as amended by AB 1697",
             "citation": "Cal. Bus. & Prof. Code § 16608(c).",
-            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=16608",
-            "proposition": "Section 16608(c) treats an unlawful stay-or-pay contract as a restraint of trade void under section 16600, but only if it was entered into on or after January 1, 2026.",
-            "verbatimQuote": "A contract that is unlawful under subdivision (b) is a contract restraining a person from engaging in a lawful profession, trade, or business, and is void under Section 16600 only if the contract was entered into on or after January 1, 2026.",
+            "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1697",
+            "proposition": "Section 16608(c) treats an unlawful stay-or-pay contract as a restraint of trade void under section 16600, but only if it was entered into on or after January 1, 2027.",
+            "verbatimQuote": "A contract that is unlawful under subdivision (b) is a contract restraining a person from engaging in a lawful profession, trade, or business, and is void under Section 16600 only if the contract was entered into on or after January 1, 2027.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/california#src-ca-16608-prospective"
           }
         ]
@@ -1257,17 +1257,17 @@
         "sectionId": "california-statutory-gates",
         "itemNumber": "18.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#exclude-stay-or-pay-and-training-repayment-terms",
-        "requirementGuidance": "For contracts entered into on or after January 1, 2026, scan for money-shaped restraints: training-repayment provisions, replacement-hire fees, quit fees, or any term charging the worker a penalty, fee, or cost for leaving. These are unlawful, void as restraints of trade, and privately actionable at actual damages or five thousand dollars per worker, whichever is greater, plus fees. The statute leaves room for a few genuine arrangements — a separately-papered sign-on bonus with a retention period of no more than two years, tuition for a transferable credential offered apart from the employment contract — so check any retention program against the carve-outs rather than assuming it survives.",
+        "requirementGuidance": "For contracts entered into on or after January 1, 2027, scan for money-shaped restraints: training-repayment provisions, replacement-hire fees, quit fees, or any term charging the worker a penalty, fee, or cost for leaving. These are unlawful, void as restraints of trade, and privately actionable at actual damages or five thousand dollars per worker, whichever is greater, plus fees. The statute leaves room for a few genuine arrangements — a separately-papered sign-on bonus with a retention period of no more than two years, tuition for a transferable credential offered apart from the employment contract — so check any retention program against the carve-outs rather than assuming it survives.",
         "variants": [],
         "sources": [
           {
             "sourceId": "ca-16608-penalty-gate",
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
-            "title": "Cal. Bus. & Prof. Code § 16608 (AB 692)",
+            "title": "Cal. Bus. & Prof. Code § 16608, as amended by AB 1697",
             "citation": "Cal. Bus. & Prof. Code § 16608(b)(1)(C).",
-            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=16608",
-            "proposition": "Section 16608(b)(1) makes it unlawful, for covered contracts entered on or after January 1, 2026, to include a term that imposes any penalty, fee, or cost on a worker if the worker's employment terminates.",
+            "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1697",
+            "proposition": "Section 16608(b)(1) makes it unlawful, for covered contracts entered on or after January 1, 2027, to include a term that imposes any penalty, fee, or cost on a worker if the worker's employment terminates.",
             "verbatimQuote": "Imposes any penalty, fee, or cost on a worker if the worker's employment or work relationship with a specific employer terminates.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/california#src-ca-16608-penalty-gate"
           },
@@ -1275,11 +1275,11 @@
             "sourceId": "ca-16608-void-gate",
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
-            "title": "Cal. Bus. & Prof. Code § 16608 (AB 692)",
+            "title": "Cal. Bus. & Prof. Code § 16608, as amended by AB 1697",
             "citation": "Cal. Bus. & Prof. Code § 16608(c).",
-            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=16608",
-            "proposition": "Section 16608(c) treats an unlawful stay-or-pay contract as a restraint of trade void under section 16600, but only if it was entered into on or after January 1, 2026.",
-            "verbatimQuote": "A contract that is unlawful under subdivision (b) is a contract restraining a person from engaging in a lawful profession, trade, or business, and is void under Section 16600 only if the contract was entered into on or after January 1, 2026.",
+            "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1697",
+            "proposition": "Section 16608(c) treats an unlawful stay-or-pay contract as a restraint of trade void under section 16600, but only if it was entered into on or after January 1, 2027.",
+            "verbatimQuote": "A contract that is unlawful under subdivision (b) is a contract restraining a person from engaging in a lawful profession, trade, or business, and is void under Section 16600 only if the contract was entered into on or after January 1, 2027.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/california#src-ca-16608-void-gate"
           },
           {

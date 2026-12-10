@@ -158,7 +158,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-dakota#identify-effective-date",
-        "requirementGuidance": "The surviving obligations — confidentiality terms, the anti-raiding window — still need a defined start point, and any covenant claiming the sale-of-goodwill or owner-exit exception must run for a reasonable length of time measured from somewhere. An undated agreement leaves every one of those clocks unanchored.",
+        "requirementGuidance": "The surviving obligations — confidentiality terms, the anti-raiding window — still need a defined start point, and any covenant claiming the sale-of-goodwill exception must have a reasonable duration. An undated agreement leaves these clocks unanchored.",
         "variants": [],
         "sources": []
       },
@@ -301,7 +301,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-dakota#define-covered-employees",
-        "requirementGuidance": "The anti-raiding covenant earns its narrow shelter by staying narrow. Keep the protected class to colleagues the departing worker actually worked with or could influence — a definition reaching the entire workforce reads like the broad restraint the statute voids rather than the targeted clause the supreme court let stand.",
+        "requirementGuidance": "Warner upheld a prohibition on soliciting or seeking to influence employees to leave for a competitor. A definition limited to employees the departing worker worked with can help narrow drafting. The case turned on the prohibited conduct and concerned a clause reaching any employee.",
         "variants": [],
         "sources": [
           {
@@ -311,9 +311,9 @@
             "title": "Warner & Co. v. Solberg",
             "citation": "Warner & Co. v. Solberg, 2001 ND 156, ¶ 25, 634 N.W.2d 65.",
             "url": "https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/",
-            "deepLink": "https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=This%20prohibition%20is%20narrowly%20drawn,as%20a%20restraint%20of%20trade.",
+            "deepLink": "https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=Paragraph%206(c)%20prohibits%20Solberg%20from,Paragraph%206(c)%20of%20the%20agreement.",
             "proposition": "Warner supports that a narrowly drawn employee non-solicitation covenant is not void under § 9-08-06, though enforcement still depends on ordinary proof and remedies.",
-            "verbatimQuote": "This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade.",
+            "verbatimQuote": "Paragraph 6(c) prohibits Solberg from soliciting or seeking to influence any employee of Warner to become the employee of Vaaler. This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade. Warner alleges Sol-berg solicited Hilkerbaumer to leave Warner and come to work for her at Vaaler. Solberg maintains Hilkerbaumer contacted her about a possible position at Vaaler and independently decided to come to work for Vaaler. The fact question remains if Sol-berg solicited Hilkerbaumer in violation of Paragraph 6(c) of the agreement.",
             "date": "2001-09-05",
             "anchor": "https://openagreements.org/checklists/non-compete/us/north-dakota#src-nd-warner-antiraiding-defs"
           }
@@ -405,9 +405,9 @@
             "title": "Warner & Co. v. Solberg",
             "citation": "Warner & Co. v. Solberg, 2001 ND 156, ¶ 25, 634 N.W.2d 65.",
             "url": "https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/",
-            "deepLink": "https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=This%20prohibition%20is%20narrowly%20drawn,as%20a%20restraint%20of%20trade.",
+            "deepLink": "https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=Paragraph%206(c)%20prohibits%20Solberg%20from,Paragraph%206(c)%20of%20the%20agreement.",
             "proposition": "Warner supports that a narrowly drawn employee non-solicitation covenant is not void under § 9-08-06, though enforcement still depends on ordinary proof and remedies.",
-            "verbatimQuote": "This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade.",
+            "verbatimQuote": "Paragraph 6(c) prohibits Solberg from soliciting or seeking to influence any employee of Warner to become the employee of Vaaler. This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade. Warner alleges Sol-berg solicited Hilkerbaumer to leave Warner and come to work for her at Vaaler. Solberg maintains Hilkerbaumer contacted her about a possible position at Vaaler and independently decided to come to work for Vaaler. The fact question remains if Sol-berg solicited Hilkerbaumer in violation of Paragraph 6(c) of the agreement.",
             "date": "2001-09-05",
             "anchor": "https://openagreements.org/checklists/non-compete/us/north-dakota#src-nd-warner-antiraiding-defs"
           },
@@ -1097,7 +1097,7 @@
         "sectionId": "north-dakota-statutory-gates",
         "itemNumber": "19.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-dakota#gate-goodwill-and-dissociation-covenants-by-statutory-exception",
-        "requirementGuidance": "A covenant defended under the statutory exceptions must rest on a genuine sale of business goodwill or on a partner, member, or shareholder dissolution, dissociation, or ownership-interest sale — and must stay within a reasonable geographic area and length of time. Test substance, not labels: the supreme court held a 1/200th equity sale cannot transfer goodwill as a matter of law, and the exception validates only covenants connected with the goodwill actually sold.",
+        "requirementGuidance": "A goodwill-sale covenant must protect goodwill actually transferred, cover a reasonable area, and last a reasonable time. It applies only if the buyer or a successor carries on a like business there. A covenant tied to a qualifying dissolution, dissociation, or ownership-interest sale must cover a reasonable area where the entity did business. Subsection (2) has no express duration requirement. Warner held that a 1/200th equity sale could not transfer goodwill. The holding concerns the goodwill-sale exception.",
         "variants": [],
         "sources": [
           {
@@ -1107,7 +1107,7 @@
             "title": "N.D. Cent. Code § 9-08-06",
             "citation": "N.D. Cent. Code § 9-08-06.",
             "url": "https://ndlegis.gov/cencode/t09c08.pdf",
-            "proposition": "N.D. Cent. Code § 9-08-06 carves out only two exceptions to the business-restraint ban — sale of goodwill and owner dissolution or dissociation — each requiring a reasonable geographic area and a reasonable length of time.",
+            "proposition": "Section 9-08-06 requires reasonable geography for both exceptions and a reasonable duration for a goodwill-sale covenant.",
             "verbatimQuote": "A contract by which anyone is restrained from exercising a lawful profession, trade, or business of any kind is to that extent void, except: 1. A person that sells the goodwill of a business and the person's partners, members, or shareholders may agree with the buyer to refrain from carrying on a similar business within a reasonable geographic area and for a reasonable length of time, if the buyer or any person deriving title to the goodwill from the buyer carries on a like business in that area. 2. Partners, members, or shareholders, upon or in anticipation of a dissolution of a partnership, limited liability company, or corporation; upon or in anticipation of a dissociation of a partner or member; or as part of an agreement addressing the dissociation or sale of a partner, member, or shareholder's ownership interest, may agree that all or any number of them will not carry on a similar business within a reasonable geographic area where the partnership, limited liability company, or corporation business has been transacted, or within a specified part of the area.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/north-dakota#src-nd-goodwill-exception-gate"
           },

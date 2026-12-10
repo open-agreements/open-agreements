@@ -1,5 +1,20 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Clarify Iowa health-care staffing and Business Court rules (1c54f8f)
+* **Update**: Name the Indiana source cards by their subject (315adf7)
+* **Update**: Use the HHS table without PDF dot leaders (36665a9)
+* **Update**: Show West Virginia’s facial reasonableness gate in comparisons (4b9d2a0)
+* **Update**: content(non-compete): record the denial of review in Steffes (4e171ed)
+* **Update**: Clarify North Dakota’s seller and anti-raiding limits (5db5958)
+* **Update**: Cite the operative Indiana ban and scope the Michigan holding (694d096)
+* **Update**: Source practice guide question indexes from authored Markdoc attributes (82c78a0)
+* **Update**: List Indiana physician non-compete exit protections (9699539)
+* **Update**: Clarify Indiana physician and Michigan non-solicit rules (99a7bd9)
+* **Update**: Resolve guide-owned short answers from the guide survey summary (c3ceb08)
+* **Update**: Clarify Rhode Island earnings, separations and bill history (e6f3c5b)
+* **Update**: Date Colorado’s 2027 restrictive-covenant thresholds (f7e4a44)
+
 ## 2026-12-09
 * **Update**: Clarify voluntary departure and the limits of Delaware equity forfeiture (0cb9487)
 * **Update**: Use the reported Bajorek case caption in the equity answer (2b11c0c)
