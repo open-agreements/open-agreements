@@ -20,13 +20,13 @@ The cross-state framework for employee invention-assignment agreements: which in
 
 ## What inventions can an employer require an employee to assign? {#what-can-be-assigned}
 
-**Short answer.** An employer can require an employee to assign inventions that relate to the employer's business or research, or that result from the employee's work for the employer, but in a state with an **own-time carve-out** statute it cannot claim an invention the employee developed entirely on their own time without the employer's equipment, supplies, facilities, or trade-secret information [^ia-2870-carveout]. Where California's statute applies, a clause that purports to capture those own-time inventions is void to that extent [^ia-2870-carveout]. Other states differ on whether the carve-out is statutory at all, and the [50-state survey](/surveys/invention-assignment/us) records each state's rule.
+**Short answer.** An employer can require an employee to assign inventions that relate to the employer's business or research, or that result from the employee's work for the employer, but in a state with an **own-time carve-out** statute it cannot claim an invention the employee developed entirely on their own time without the employer's equipment, supplies, facilities, or trade-secret information [^ia-2870-carveout]. Where California's statute applies, a clause that purports to capture those own-time inventions is void to that extent [^ia-2870-carveout]. Other states differ on whether the carve-out is statutory at all, and the [50-state survey](/law-surveys/invention-assignment/us) records each state's rule.
 
 The carve-out operates as a ceiling on what an assignment promise can do, not a matter of drafting around. However broadly the contract is written, in a section 2870 state it does not reach an invention the employee made on their own time and with their own resources unless the invention relates to the employer's business or anticipated R&D, or results from the employee's work [^ia-2870-carveout].
 
 "Any provision in an employment agreement which provides that an employee shall assign, or offer to assign, any of his or her rights in an invention to his or her employer shall not apply to an invention that the employee developed entirely on his or her own time without using the employer’s equipment, supplies, facilities, or trade secret information except for those inventions that either: (1) Relate at the time of conception or reduction to practice of the invention to the employer’s business, or actual or demonstrably anticipated research or development of the employer; or (2) Result from any work performed by the employee for the employer."[^ia-2870-carveout]
 
-The exact contours of the carve-out, and whether it is statutory at all, vary by state, so the [50-state survey](/surveys/invention-assignment/us) records each jurisdiction's rule. What is uniform is the core idea: an invention an employee makes wholly on their own time and resources, unrelated to the employer's business and not flowing from their work, sits on the employee's side of the line.
+The exact contours of the carve-out, and whether it is statutory at all, vary by state, so the [50-state survey](/law-surveys/invention-assignment/us) records each jurisdiction's rule. What is uniform is the core idea: an invention an employee makes wholly on their own time and resources, unrelated to the employer's business and not flowing from their work, sits on the employee's side of the line.
 
 ## Who owns an invention by default, absent a written assignment? {#default-ownership}
 
@@ -44,7 +44,7 @@ The two common-law doctrines narrow this default without displacing it. Under th
 
 "But the employer in such a case has no equity to demand a conveyance of the invention, which is the original conception of the employee alone, in which the employer had no part."[^ia-dubilier-shop-right-title]
 
-A written present-assignment (*hereby assigns*) clause does not depend on either doctrine. Its present-tense language transfers covered future inventions to the assignee as they arise [^ia-cafc-present-default], so the assignee gains equitable title without a further signed assignment [^ia-cafc-equitable-title]. The state-by-state default and the scope of these doctrines are tracked in the [50-state survey](/surveys/invention-assignment/us).
+A written present-assignment (*hereby assigns*) clause does not depend on either doctrine. Its present-tense language transfers covered future inventions to the assignee as they arise [^ia-cafc-present-default], so the assignee gains equitable title without a further signed assignment [^ia-cafc-equitable-title]. The state-by-state default and the scope of these doctrines are tracked in the [50-state survey](/law-surveys/invention-assignment/us).
 
 ## What makes an assignment actually transfer patent, copyright, and trademark rights? {#federal-transfer-formalities}
 
@@ -82,7 +82,7 @@ As a practical step before a financing or acquisition, a company can review the 
 
 ## Must the employer give the employee written notice of the carve-out? {#notice-requirement}
 
-**Short answer.** Whether the employer must give written notice of the own-time carve-out depends on the state: in California, Labor Code section 2872 requires an employer whose agreement was entered into after January 1, 1980, and requires the employee to assign or offer to assign invention rights to provide, when the agreement is made, written notice that it does not apply to an invention qualifying fully under section 2870 [^ia-2872-notice]. Other states differ on whether a notice is required, and the [50-state survey](/surveys/invention-assignment/us) records each state's rule. California's statute also places the burden of proof on the employee who later claims the carve-out's protection [^ia-2872-burden].
+**Short answer.** Whether the employer must give written notice of the own-time carve-out depends on the state: in California, Labor Code section 2872 requires an employer whose agreement was entered into after January 1, 1980, and requires the employee to assign or offer to assign invention rights to provide, when the agreement is made, written notice that it does not apply to an invention qualifying fully under section 2870 [^ia-2872-notice]. Other states differ on whether a notice is required, and the [50-state survey](/law-surveys/invention-assignment/us) records each state's rule. California's statute also places the burden of proof on the employee who later claims the carve-out's protection [^ia-2872-burden].
 
 The notice obligation is contemporaneous: the written notification must accompany the agreement when it is made. It does not change which inventions are carved out — the carve-out statute does that — but it ensures the employee is told the carve-out exists [^ia-2872-notice].
 
@@ -92,11 +92,11 @@ The allocation of proof cuts the other way. When a dispute arises, the employee 
 
 "In any suit or action arising thereunder, the burden of proof shall be on the employee claiming the benefits of its provisions."[^ia-2872-burden]
 
-Because both the notice duty and the burden allocation are creatures of each state's statute, they do not travel automatically across borders. The [50-state survey](/surveys/invention-assignment/us) records which jurisdictions require a written carve-out notice and how each allocates proof.
+Because both the notice duty and the burden allocation are creatures of each state's statute, they do not travel automatically across borders. The [50-state survey](/law-surveys/invention-assignment/us) records which jurisdictions require a written carve-out notice and how each allocates proof.
 
 ## How far can a post-employment holdover clause reach? {#holdover-limits}
 
-**Short answer.** How far a **holdover** (trailing-assignment) clause can reach depends on the state, and in California a clause reaching inventions conceived after employment ended is void: in *Whitewater West Industries v. Alleshouse*, the Federal Circuit held such a provision void under California Business and Professions Code section 16600 [^ia-whitewater-void][^ia-whitewater-16600]. The court applied the same statute that voids employee non-competes, because forcing a former worker to hand over inventions made after they leave restrains them from practicing their profession [^ia-whitewater-16600]. Other states differ on whether to void such a clause, narrow it, or enforce a short post-employment tail tied to trade-secret use, and the [50-state survey](/surveys/invention-assignment/us) records each state's limit.
+**Short answer.** How far a **holdover** (trailing-assignment) clause can reach depends on the state, and in California a clause reaching inventions conceived after employment ended is void: in *Whitewater West Industries v. Alleshouse*, the Federal Circuit held such a provision void under California Business and Professions Code section 16600 [^ia-whitewater-void][^ia-whitewater-16600]. The court applied the same statute that voids employee non-competes, because forcing a former worker to hand over inventions made after they leave restrains them from practicing their profession [^ia-whitewater-16600]. Other states differ on whether to void such a clause, narrow it, or enforce a short post-employment tail tied to trade-secret use, and the [50-state survey](/law-surveys/invention-assignment/us) records each state's limit.
 
 The former employee in *Whitewater* left, then invented and patented new technology without using any of his former employer's trade secrets. The court refused to enforce the trailing-assignment clause against him, holding the provision void under California law [^ia-whitewater-void].
 
@@ -115,7 +115,7 @@ How far a holdover clause can reach is one of the sharpest points of state-to-st
 > [!NOTE]
 > **Practice note.**
 >
-> Using one assign-everything form across states can leave a California agreement without the written notice of the own-time carve-out that California requires [^ia-2872-notice-practice], or with a *holdover* clause that claims inventions conceived after employment without use of the former employer's confidential information, as the provision *Whitewater* held void did [^ia-whitewater-premises][^ia-whitewater-void]. The [50-state survey](/surveys/invention-assignment/us) records each state's notice rule and holdover limit.
+> Using one assign-everything form across states can leave a California agreement without the written notice of the own-time carve-out that California requires [^ia-2872-notice-practice], or with a *holdover* clause that claims inventions conceived after employment without use of the former employer's confidential information, as the provision *Whitewater* held void did [^ia-whitewater-premises][^ia-whitewater-void]. The [50-state survey](/law-surveys/invention-assignment/us) records each state's notice rule and holdover limit.
 
 ## What does federal law require a confidentiality and invention assignment agreement to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 

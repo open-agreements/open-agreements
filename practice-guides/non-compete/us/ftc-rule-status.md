@@ -20,7 +20,7 @@ There is no federal ban on non-compete agreements in effect. The FTC's 2024 Non-
 
 ## Is there a federal ban on non-competes in 2026? {#federal-ban-status}
 
-**Short answer.** No. There is no federal rule banning non-compete agreements in effect, so non-competes remain governed by [state law](/surveys/non-compete/us). The Federal Trade Commission's 2024 Non-Compete Rule never took effect, and the Commission formally removed it from the Code of Federal Regulations in February 2026 [^ftc-cfr-removal].
+**Short answer.** No. There is no federal rule banning non-compete agreements in effect, so non-competes remain governed by [state law](/law-surveys/non-compete/us). The Federal Trade Commission's 2024 Non-Compete Rule never took effect, and the Commission formally removed it from the Code of Federal Regulations in February 2026 [^ftc-cfr-removal].
 
 The FTC issued a rule in 2024 that would have banned most employee non-competes nationwide, but a federal court set it aside before its effective date, the FTC then acceded to that vacatur, and the Commission conformed the CFR to the court's order by striking the rule from the books.
 
@@ -76,7 +76,7 @@ The order requiring Rollins to stop enforcing the non-competes became binding on
 
 "The Federal Trade Commission finalized a consent order that requires Rollins Inc.—one of the largest pest-control companies in the United States—to stop enforcing noncompete agreements against more than 18,000 employees nationwide."[^ftc-rollins-final-order]
 
-Alongside the Rollins action the agency sent warning letters to 13 other pest-control employers, signaling that an aggressive non-compete can still draw federal attention even with no rule on the books. For employers and workers generally, though, the operative law remains the [state-by-state framework](/surveys/non-compete/us) — and for reviewing a specific covenant against it, the [U.S. non-compete review checklist](/checklists/non-compete/us).
+Alongside the Rollins action the agency sent warning letters to 13 other pest-control employers, signaling that an aggressive non-compete can still draw federal attention even with no rule on the books. For employers and workers generally, though, the operative law remains the [state-by-state framework](/law-surveys/non-compete/us) — and for reviewing a specific covenant against it, the [U.S. non-compete review checklist](/checklists/non-compete/us).
 
 
 
