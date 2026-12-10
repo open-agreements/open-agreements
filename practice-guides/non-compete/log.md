@@ -1,5 +1,8 @@
 # Non Compete Update Log
 
+## 2026-12-09
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-12-05
 * **Update**: content(non-compete): trim the reasonableness opener under 50 words (26f929b)
 * **Update**: content(non-compete): narrow the migration to the Q&A-only changes (29cc3e4)

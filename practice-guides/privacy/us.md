@@ -31,7 +31,7 @@ Everywhere else, the duty is honesty rather than publication. No statute in the 
 > [!NOTE]
 > **Practice note.**
 >
-> Do not treat falling below every comprehensive act's thresholds as meaning no policy duty at all. A sectoral statute can still mandate one — a single fingerprint time-clock triggers the Illinois written-policy requirement [^il-bipa-written-policy] — and any policy you voluntarily post is enforceable against you as written under FTC Act Section 5 [^ftc-act-5-deceptive]. Check the governing state's note and the [50-state survey](/law-surveys/privacy/us) before deciding you are out of scope.
+> Do not treat falling below every comprehensive act's thresholds as meaning no policy duty at all. A sectoral statute can still mandate one — a single fingerprint time-clock triggers the Illinois written-policy requirement [^il-bipa-written-policy] — and any policy you voluntarily post is enforceable against you as written under FTC Act Section 5 [^ftc-act-5-deceptive]. Check the governing state's note and the [multi-jurisdiction comparison](/law-surveys/privacy/us) before deciding you are out of scope.
 
 ## What must a privacy policy say under state privacy laws? {#what-the-policy-must-say}
 
@@ -48,7 +48,7 @@ Two recurring add-ons deserve attention. First, advertising and data sales must 
 
 **Short answer.** The policy must describe the statutory rights the act gives consumers, and the catalog is remarkably consistent: to confirm processing and **access** the data, to **correct** inaccuracies, to **delete** personal data, to obtain a **portable copy**, and to **opt out** of targeted advertising, the sale of personal data, and profiling used for decisions with legal or similarly significant effects. [Florida](/practice-guides/privacy/us/florida)'s act enumerates that full list — and adds opt-outs for sensitive-data collection and for voice- and facial-recognition features [^fl-fdbr-rights].
 
-The disclosure is incomplete without the mechanics. The acts put controllers on a response clock — in Florida's formulation, a response without undue delay and no later than 45 days, extendable once by 15 days with notice and a reason given inside the initial window [^fl-fdbr-response-clock]. And a refusal is not the end of the road: the controller must run a conspicuously available **appeal process** and answer the appeal in writing, with reasons, within a fixed period — 60 days in Florida [^fl-fdbr-appeal]. State-to-state additions and omissions to the rights catalog are exactly what the per-state notes and the [50-state survey](/law-surveys/privacy/us) record, so confirm the governing state's list before drafting the rights section.
+The disclosure is incomplete without the mechanics. The acts put controllers on a response clock — in Florida's formulation, a response without undue delay and no later than 45 days, extendable once by 15 days with notice and a reason given inside the initial window [^fl-fdbr-response-clock]. And a refusal is not the end of the road: the controller must run a conspicuously available **appeal process** and answer the appeal in writing, with reasons, within a fixed period — 60 days in Florida [^fl-fdbr-appeal]. State-to-state additions and omissions to the rights catalog are exactly what the per-state notes and the [multi-jurisdiction comparison](/law-surveys/privacy/us) record, so confirm the governing state's list before drafting the rights section.
 
 ## When does a privacy policy need consent rather than just notice? {#consent-and-opt-out-duties}
 

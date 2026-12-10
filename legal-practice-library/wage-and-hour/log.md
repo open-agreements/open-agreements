@@ -1,5 +1,8 @@
 # Wage And Hour Update Log
 
+## 2026-12-09
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-12-05
 * **Update**: content(wage-and-hour): migrate the U.S. wage and hour pillar to Q&A-only (361991c)
 * **Update**: Leave the five Q&A-only-frozen guides for their migration (3b5e850)
