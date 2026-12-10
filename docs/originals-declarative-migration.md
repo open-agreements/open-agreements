@@ -14,9 +14,9 @@ rechecks are recorded in the September 17 regression section.
 The earlier visual checkpoint below did not establish production design parity.
 Steven identified a misleading publisher eyebrow, lost blue accents, and altered
 vertical spacing. Passing semantic checks and checking for clipping did not catch
-those differences. See [the feedback correction record](2026-09-16-rendering-feedback.md)
-for source comparisons, fixes, verification limits, and the separately owned site
-privacy-policy work. Earlier page counts describe the older renderer, not the
+those differences. The source comparison led to fixes for the header, blue accents,
+and spacing in the reviewed privacy-policy and board-consent examples. Earlier page
+counts describe the older renderer, not the
 corrected production-style profile.
 
 The statement below that source agreements remain unchanged describes the initial
@@ -267,9 +267,7 @@ The freshly rebuilt verified-only catalog contains all 81 originals.
   no canonical legal prose, metadata, distributed DOCX, or external recipe changed.
 
 The combined third-party extension verifies 12 fillable forms across 107 cases,
-validates one zero-field static copy, and keeps 12 forms blocked. See
-`thirdparty-declarative-blockers.md` for exact classifications and the independently
-checked explicit-empty reference profile. A global placeholder-truthiness change
+validates one zero-field static copy, and keeps 12 forms blocked. A global placeholder-truthiness change
 initially broke seven NVCA regression tests; it was corrected in `16468e5e` by
 making the new selection behavior adapter-only. The final full suite includes
 those unchanged NVCA tests. No NVCA or YC source is redistributed by this work.
