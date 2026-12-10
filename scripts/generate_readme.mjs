@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import { buildCatalog } from "./lib/catalog-data.mjs";
 import { loadSkillsCatalog } from "./lib/skills-data.mjs";
 import { buildLibrary } from "./lib/library-data.mjs";
+import { countPrimaryLawGuides } from "./lib/practice-guide-citations.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -31,7 +32,6 @@ const DOCUMENTATION_BASE_URL = normalizeUrl(
   README_CONFIG.documentationBaseUrl,
   "documentationBaseUrl",
 );
-const TRUST_URL = normalizeUrl(README_CONFIG.trustUrl, "trustUrl");
 // Content host for the Legal Practice Library. Deliberately separate from
 // websiteUrl/templateCatalogUrl (usejunior.com) — the practice guides, surveys,
 // and checklists live on openagreements.org.
@@ -309,7 +309,7 @@ function renderPackages() {
 }
 
 function renderLinks() {
-  return `**Links:** [Website](${withUtm(WEBSITE_URL)}) | [Template Catalog](${withUtm(TEMPLATE_CATALOG_URL)}) | [Docs](${DOCUMENTATION_INDEX_URL}) | [Trust](${withUtm(TRUST_URL)}) | [npm](https://www.npmjs.com/package/${rootPackage.name})`;
+  return `**Links:** [Website](${withUtm(WEBSITE_URL)}) | [Template Catalog](${withUtm(TEMPLATE_CATALOG_URL)}) | [Docs](${DOCUMENTATION_INDEX_URL})`;
 }
 
 function renderTemplate(template, replacements) {
@@ -331,8 +331,11 @@ function renderTemplate(template, replacements) {
 // repeatedly to assert determinism and compare against the committed README.
 export function buildReadme() {
   const template = readFileSync(README_TEMPLATE_PATH, "utf-8").trim();
+  const citations = countPrimaryLawGuides({ rootDir: root });
   const rendered = renderTemplate(template, {
     LINKS: renderLinks(),
+    PRIMARY_LAW_GUIDE_COUNT: String(citations.citing),
+    PRACTICE_GUIDE_COUNT: String(citations.total),
   });
 
   return [

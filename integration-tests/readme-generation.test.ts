@@ -16,6 +16,7 @@ import { itAllure } from './helpers/allure-test.js';
 import { buildCatalogReference, buildReadme } from '../scripts/generate_readme.mjs';
 import { buildCatalog } from '../scripts/lib/catalog-data.mjs';
 import { buildLibrary } from '../scripts/lib/library-data.mjs';
+import { countPrimaryLawGuides } from '../scripts/lib/practice-guide-citations.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const it = itAllure.epic('Platform & Distribution');
@@ -35,8 +36,30 @@ describe('README generation', () => {
       // Stable headings sourced from the checked-in template.
       expect(first).toContain('## What OpenAgreements does');
       expect(first).toContain('## Find legal guidance');
-      expect(first).toContain('## Fill a template with the CLI or MCP');
-      expect(first).toContain('docs/installation.md');
+
+      // Fill/install/MCP setup is gone; one pointer to the MCP migration guide remains.
+      expect(first).not.toContain('## Fill a template with the CLI or MCP');
+      expect(first).not.toContain('docs/installation.md');
+      expect(first).not.toContain('[Fill a template]');
+      expect(first).toContain(
+        '[MCP migration guide](https://github.com/open-agreements/open-agreements/blob/main/docs/mcp-migration-v2.md)',
+      );
+      expect(first).toContain('<!-- TODO(stage 5): point this passage to open-agreements/fill-templates. -->');
+
+      // Links row: Website, Template Catalog and Docs only.
+      const linksRow = first.split('\n').find((line) => line.startsWith('**Links:**'));
+      expect(linksRow).toMatch(
+        /^\*\*Links:\*\* \[Website\]\([^)]+\) \| \[Template Catalog\]\([^)]+\) \| \[Docs\]\([^)]+\)$/,
+      );
+
+      // Primary-law citation count is computed, not typed.
+      const counts = countPrimaryLawGuides({ rootDir: ROOT });
+      expect(first).not.toMatch(/\{\{[A-Z_]+\}\}/);
+      const match = first.match(/(\d+) of\s+(\d+) practice guides cite statutes, regulations, or cases directly\./);
+      expect(match).not.toBeNull();
+      expect(Number(match![1])).toBe(counts.citing);
+      expect(Number(match![2])).toBe(counts.total);
+      expect(first).not.toMatch(/every point cited/);
 
       // Content library front door: no fill walkthrough or install commands.
       expect(first).not.toContain('## Fill your first agreement');
