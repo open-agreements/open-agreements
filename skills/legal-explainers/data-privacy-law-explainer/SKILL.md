@@ -96,7 +96,7 @@ openagreements.org also publishes machine-readable twins you can fetch directly
 - **Practice guide** — append `.md` or `.json` to a guide's `canonicalUrl`
   (e.g. `…/practice-guides/privacy/us/texas.json`), or use the `/markdown` and
   `/json` path aliases.
-- **50-state survey** — `…/surveys/privacy/us.json` or `.csv` (spreadsheet
+- **Multi-jurisdiction comparison** — `…/law-surveys/privacy/us.json` or `.csv` (spreadsheet
   import). Surveys have no `/markdown` twin.
 - **Reviewer checklist** — `…/checklists/privacy-policy/us.json`.
 
