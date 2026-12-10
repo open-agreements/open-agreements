@@ -66,12 +66,18 @@ function mockModules(overrides: Record<string, unknown> = {}): any {
     listTemplateItems: () => [],
     findTemplateDir: () => '/mock/dir',
     loadMetadata: () => ({ name: 'mock', fields: [], priority_fields: [] }),
-    fillTemplate: async () => ({}),
+    fillTemplate: async (opts: { outputPath: string }) => {
+      writeFileSync(opts.outputPath, 'mock docx');
+      return {};
+    },
     categoryFromId: () => 'general',
     sourceName: () => null,
     mapFields: (f: unknown[]) => f,
     exportTemplateToApap: () => ({}),
-    fillApapAgreementToDocx: async () => ({}),
+    fillApapAgreementToDocx: async (opts: { outputPath: string }) => {
+      writeFileSync(opts.outputPath, 'mock apap docx');
+      return {};
+    },
     ...overrides,
   };
 }
@@ -727,7 +733,10 @@ describe('contract-templates-mcp tools', () => {
     it('fill_template exposes structured engine warnings to MCP callers', async () => {
       const warning = 'patch: 1 replacement key(s) had zero matches: [Unseen Carrier]';
       _setModuleOverride(mockModules({
-        fillTemplate: async () => ({ warnings: [warning] }),
+        fillTemplate: async (opts: { outputPath: string }) => {
+          writeFileSync(opts.outputPath, 'mock docx');
+          return { warnings: [warning] };
+        },
       }));
 
       const result = await callTool('fill_template', {
