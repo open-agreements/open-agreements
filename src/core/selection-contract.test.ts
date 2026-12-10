@@ -149,6 +149,46 @@ describe('Common Paper source-generated selection contract pilot', () => {
     writeFileSync(recipe, readFileSync(recipe, 'utf8').replace('psa-cover-page.docx', 'changed-cover-page.docx'));
     await expect(fillSelectionContract(dir, contract, {}, join(dir, 'output.docx'))).rejects.toThrow('Contract/source mismatch');
   });
+  const psaWithoutDeliverablesDefault = () => {
+    const dir = temporaryDirectory('oa-psa-no-default-');
+    cpSync(psaSource, dir, { recursive: true });
+    const meta = join(dir, 'metadata.yaml');
+    const yaml = readFileSync(meta, 'utf8');
+    const stripped = yaml.replace(/(- name: deliverables_type\n(?: {4}.*\n)*?) {4}default: .*\n/, '$1');
+    // Works whether or not the shipped metadata still carries the default.
+    expect(stripped).not.toMatch(/- name: deliverables_type\n(?: {4}.*\n)*? {4}default:/);
+    writeFileSync(meta, stripped);
+    return dir;
+  };
+  it('accepts Bonterms PSA’s closed radio domain when the trigger field has no default', async () => {
+    const dir = psaWithoutDeliverablesDefault();
+    const contract = await compileSelectionContract(dir);
+    expect(contract.metadata.fields.find(f => f.name === 'deliverables_type')?.default).toBeUndefined();
+    expect(contract.selectionEnums).toEqual({ deliverables_type: ['licensed', 'assigned'] });
+    const out = temporaryDirectory('oa-psa-no-default-out-');
+    const base = { customer_name: 'Customer', provider_name: 'Provider', effective_date: '2026-09-12' };
+    for (const deliverables_type of ['licensed', 'assigned', undefined]) {
+      const input = deliverables_type ? { ...base, deliverables_type } : base;
+      const id = deliverables_type ?? 'omitted';
+      await fillSelectionContract(dir, contract, input, join(out, `${id}-new.docx`));
+      await fillTemplate({ templateDir: dir, values: input, outputPath: join(out, `${id}-legacy.docx`) });
+      expect(xmlParts(join(out, `${id}-new.docx`))).toEqual(xmlParts(join(out, `${id}-legacy.docx`)));
+    }
+    const ticked = (id: string, marker: string) => new AdmZip(join(out, `${id}-new.docx`)).readAsText('word/document.xml')
+      .split('</w:p>').map(p => p.replace(/<[^>]+>/g, '')).some(text => text.includes(marker) && /^\s*(?:[\u2611\u2612]|\(\s*x\s*\)|\[\s*x\s*\])/i.test(text));
+    expect(ticked('licensed', 'Licensed Deliverables')).toBe(true);
+    expect(ticked('assigned', 'Assigned Deliverables')).toBe(true);
+    expect(ticked('omitted', 'Licensed Deliverables')).toBe(false);
+    expect(ticked('omitted', 'Assigned Deliverables')).toBe(false);
+    await expect(fillSelectionContract(dir, contract, { deliverables_type: 'other' }, join(out, 'invalid.docx'))).rejects.toThrow('Invalid input');
+    expect(existsSync(join(out, 'invalid.docx'))).toBe(false);
+  });
+  it('rejects a radio trigger default outside the closed selection domain', async () => {
+    const dir = psaWithoutDeliverablesDefault();
+    const meta = join(dir, 'metadata.yaml');
+    writeFileSync(meta, readFileSync(meta, 'utf8').replace(/(- name: deliverables_type\n)/, '$1    default: other\n'));
+    await expect(compileSelectionContract(dir)).rejects.toThrow('Radio without default requires a closed string selection domain');
+  });
   it('rejects the ambiguous literal replacement in the Design Partner Agreement', async () => {
     await expect(compileSelectionContract(designPartnerSource)).rejects.toThrow('Literal replacement must match exactly one authored paragraph');
   });
