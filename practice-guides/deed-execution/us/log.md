@@ -1,5 +1,13 @@
 # Us Update Log
 
+## 2026-12-09
+* **Update**: Add the California deed execution practice guide (2f241c8)
+* **Update**: Tie the recognition and recording answers to their precise statutory conditions (3f58b17)
+* **Update**: Add the Delaware deed execution practice guide (5d96238)
+* **Update**: Restore the source card for California witness competence (98def04)
+* **Update**: Date California witness requirements and cite out-of-state online notarization (bea2ea0)
+* **Update**: Specify Delaware deed filing requirements and limits of the curative statute (c907e53)
+
 ## 2026-10-06
 * **Update**: content(deed-execution): state the Tax Law 1409 exception as written (022b7cf)
 * **Update**: content(deed-execution): match the recording caution to 9 NYCRR 540.7(f) (081f63f)

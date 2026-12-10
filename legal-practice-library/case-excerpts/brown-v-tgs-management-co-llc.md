@@ -35,8 +35,8 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > Collectively, these overly restrictive provisions operate as a de facto noncompete provision; they plainly bar Brown in perpetuity from doing any work in the securities field, much less in his chosen profession of statistical arbitrage.
 
-- supports: `california-statutory-gates`, `confidentiality-and-trade-secret-treatment`, `definitions`, `trade-secrets`, `why-not-indefinite`
-- source_cards: `brown-de-facto`, `brown-tgs`, `ca-brown-de-facto-defs`, `ca-brown-duration`, `ca-brown-gate`
+- supports: `california-statutory-gates`, `confidentiality-and-trade-secret-treatment`, `definitions`, `independent-contractors`, `trade-secrets`, `why-not-indefinite`
+- source_cards: `advisor-brown-de-facto`, `brown-de-facto`, `brown-tgs`, `ca-brown-de-facto-defs`, `ca-brown-duration`, `ca-brown-gate`
 - cited_by: [Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us.md), [California Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/california.md), [Non-Competes in California](../non-compete/us/california.md), [Trade-Secret Confidentiality Duration in the United States](../trade-secrets/us/confidentiality-duration.md)
 - link_to_source: <https://www.courtlistener.com/opinion/4805583/brown-v-tgs-management-co-llc/#:~:text=Collectively%2C%20these%20overly%20restrictive%20provisions,chosen%20profession%20of%20statistical%20arbitrage.>
 

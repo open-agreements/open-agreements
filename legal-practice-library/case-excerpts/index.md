@@ -39,6 +39,7 @@
 * [Akers v. Cabell Huntington Hospital, No. 31586 (W. Va. 2004)](akers-v-cabell-huntington-hospital-no-31586-w-va-2004.md) - Akers v. Cabell Huntington Hospital, No. 31586 (W. Va. 2004) — quoted in 1 document(s).
 * [Akridge v. Alfa Mutual Ins. Co., 93 F.4th 1181 (11th Cir. 2024)](akridge-v-alfa-mutual-ins-co-93-f-4th-1181-11th-cir-2024.md) - Akridge v. Alfa Mutual Ins. Co., 93 F.4th 1181 (11th Cir. 2024). — quoted in 1 document(s).
 * [Akron Pest Control v. Radar Exterminating Co.](akron-pest-control-v-radar-exterminating-co.md) - Akron Pest Control v. Radar Exterminating Co., 216 Ga. App. 495, 497 (1995). — quoted in 1 document(s).
+* [Alaska Supreme Court, Luedtke v. Nabors Alaska Drilling](alaska-supreme-court-luedtke-v-nabors-alaska-drilling.md) - Luedtke v. Nabors Alaska Drilling, Inc., 768 P.2d 1123, 1136–37 (Alaska 1989) — quoted in 1 document(s).
 * [Albemarle Paper Co. v. Moody, 422 U.S. 405 (1975)](albemarle-paper-co-v-moody-422-u-s-405-1975.md) - Albemarle Paper Co. v. Moody, 422 U.S. 405 (1975). — quoted in 2 document(s).
 * [Alex Sheshunoff Management Services, L.P. v. Johnson](alex-sheshunoff-management-services-l-p-v-johnson.md) - Alex Sheshunoff Mgmt. Servs., L.P. v. Johnson, 209 S.W.3d 644 (Tex. 2006). — quoted in 3 document(s).
 * [AlixPartners, LLP v. Mori](alixpartners-llp-v-mori.md) - AlixPartners, LLP v. Mori, C.A. No. 2019-0392-KSJM, slip op. at 33–38 (Del. Ch. Apr. 14, 2022). — quoted in 1 document(s).
@@ -102,6 +103,7 @@
 * [Atronix, Inc. v. Morris](atronix-inc-v-morris.md) - Atronix, Inc. v. Morris, 197 A.3d 79 (N.H. 2018). — quoted in 2 document(s).
 * [Attorney General v. Eli Lilly & Co., No. 165961 (Mich. July 31, 2026)](attorney-general-v-eli-lilly-co-no-165961-mich-july-31-2026.md) - Attorney General v. Eli Lilly & Co., No. 165961 (Mich. July 31, 2026). — quoted in 1 document(s).
 * [August Healthcare Group, LLC v. Manglona](august-healthcare-group-llc-v-manglona.md) - August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012). — quoted in 3 document(s).
+* [Augustus v. ABM Security Services, Inc., 2 Cal. 5th 257 (2016)](augustus-v-abm-security-services-inc-2-cal-5th-257-2016.md) - Augustus v. ABM Security Services, Inc., 2 Cal. 5th 257 (2016) — quoted in 1 document(s).
 * [Austal Ships Pty Ltd v Clay](austal-ships-pty-ltd-v-clay.md) - Austal Ships Pty Ltd v Clay [2018] WASC 178 (Smith AJ). — quoted in 1 document(s).
 * [Auto Parts Group Pty Ltd v Cooper](auto-parts-group-pty-ltd-v-cooper.md) - Auto Parts Group Pty Ltd v Cooper [2015] QSC 155, quoting Vision Eye Institute Ltd v Kitchen [2014] QSC 260. — quoted in 1 document(s).
 * [Automile Holdings, LLC v. McGovern](automile-holdings-llc-v-mcgovern.md) - Automile Holdings, LLC v. McGovern, 483 Mass. 797 (2020). — quoted in 3 document(s).
@@ -189,6 +191,7 @@
 * [Brazen v. Bell Atlantic Corp.](brazen-v-bell-atlantic-corp.md) - Brazen v. Bell Atl. Corp., 695 A.2d 43 (Del. 1997) — quoted in 1 document(s).
 * [BrightView Landscape Development, Inc. v. Howard](brightview-landscape-development-inc-v-howard.md) - BrightView Landscape Dev., Inc. v. Howard, No. 1:25-cv-00240-BLW, ECF No. 8, slip op. at 5, 11 (D. Idaho May 8, 2025). — quoted in 1 document(s).
 * [Brignull v. Albert](brignull-v-albert.md) - Brignull v. Albert, 666 A.2d 82 (Me. 1995). — quoted in 4 document(s).
+* [Brinker Restaurant Corp. v. Superior Court, 53 Cal. 4th 1004 (2012)](brinker-restaurant-corp-v-superior-court-53-cal-4th-1004-2012.md) - Brinker Restaurant Corp. v. Superior Court, 53 Cal. 4th 1004 (2012) — quoted in 2 document(s).
 * [Brock Services, L.L.C. v. Rogillio](brock-services-l-l-c-v-rogillio.md) - Brock Servs., L.L.C. v. Rogillio, 936 F.3d 290 (5th Cir. 2019). — quoted in 3 document(s).
 * [Brooklyn Savings Bank v. O'Neil](brooklyn-savings-bank-v-o-neil.md) - Brooklyn Savings Bank v. O'Neil, 324 U.S. 697, 707 (1945). — quoted in 1 document(s).
 * [Brooks v. Bankson, 248 Va. 197 (1994)](brooks-v-bankson-248-va-197-1994.md) - Brooks v. Bankson, 248 Va. 197, 445 S.E.2d 473 (1994). — quoted in 1 document(s).
@@ -284,7 +287,7 @@
 * [Commissioner v. Bollinger (U.S. 1988), ownership and agency](commissioner-v-bollinger-u-s-1988-ownership-and-agency.md) - Commissioner v. Bollinger, 485 U.S. 340, 348 (1988). — quoted in 2 document(s).
 * [Commodity Futures Trading Comm'n v. Weintraub, 471 U.S. 343 (1985)](commodity-futures-trading-comm-n-v-weintraub-471-u-s-343-1985.md) - Commodity Futures Trading Comm'n v. Weintraub, 471 U.S. 343 (1985). — quoted in 1 document(s).
 * [Communication Technical Sys., Inc. v. Densmore](communication-technical-sys-inc-v-densmore.md) - Communication Technical Sys., Inc. v. Densmore, 1998 S.D. 87, ¶ 27, 583 N.W.2d 125. — quoted in 3 document(s).
-* [Communications Workers of America v. Beck, 487 U.S. 735 (1988)](communications-workers-of-america-v-beck-487-u-s-735-1988.md) - Communications Workers of America v. Beck, 487 U.S. 735 (1988) — quoted in 1 document(s).
+* [Communications Workers of America v. Beck, 487 U.S. 735 (1988)](communications-workers-of-america-v-beck-487-u-s-735-1988.md) - Communications Workers of America v. Beck, 487 U.S. 735 (1988) — quoted in 4 document(s).
 * [Community for Creative Non-Violence v. Reid, 490 U.S. 730 (1989)](community-for-creative-non-violence-v-reid-490-u-s-730-1989.md) - Cmty. for Creative Non-Violence v. Reid, 490 U.S. 730, 742-43 (1989). — quoted in 1 document(s).
 * [Community for Creative Non-Violence v. Reid](community-for-creative-non-violence-v-reid.md) - Cmty. for Creative Non-Violence v. Reid, 490 U.S. 730, 751 (1989). — quoted in 1 document(s).
 * [Community Foundation of Northwest Indiana v. Miranda, Ind. Ct. App. (2019)](community-foundation-of-northwest-indiana-v-miranda-ind-ct-app-2019.md) - Community Foundation of Northwest Indiana v. Miranda, Ind. Ct. App. (2019) — quoted in 1 document(s).
@@ -343,6 +346,7 @@
 * [DCS Sanitation Management, Inc. v. Castillo](dcs-sanitation-management-inc-v-castillo.md) - DCS Sanitation Management, Inc. v. Castillo, 435 F.3d 892, 895–98 (8th Cir. 2006). — quoted in 1 document(s).
 * [DDB Techs., L.L.C. v. MLB Advanced Media, L.P.](ddb-techs-l-l-c-v-mlb-advanced-media-l-p.md) - DDB Techs., L.L.C. v. MLB Advanced Media, L.P., 517 F.3d 1284 (Fed. Cir. 2008). — quoted in 1 document(s).
 * [De Long Corp. v. Lucas](de-long-corp-v-lucas.md) - De Long Corp. v. Lucas, 176 F. Supp. 104 (S.D.N.Y. 1959). — quoted in 1 document(s).
+* [Dean v. Akal Security, Inc., 3 F.4th 137 (5th Cir. 2021)](dean-v-akal-security-inc-3-f-4th-137-5th-cir-2021.md) - Dean v. Akal Security, Inc., 3 F.4th 137 (5th Cir. 2021), slip op. at 10. — quoted in 1 document(s).
 * [Dearborn v. Everett J. Prescott, Inc.](dearborn-v-everett-j-prescott-inc.md) - Dearborn v. Everett J. Prescott, Inc., 486 F. Supp. 2d 802, 811–20 (S.D. Ind. 2007), slip op. at 17–34 — quoted in 1 document(s).
 * [DeCristofaro v. Security Nat. Bank](decristofaro-v-security-nat-bank.md) - DeCristofaro v. Sec. Nat'l Bank, 664 P.2d 167, 168-69 (Alaska 1983). — quoted in 3 document(s).
 * [Del Castillo v. Richmond](del-castillo-v-richmond.md) - Del Castillo v. Richmond, G.R. No. L-21127, Feb. 9, 1924. — quoted in 1 document(s).
@@ -381,6 +385,7 @@
 * [Domenichello v. Tidal Basin Gov’t Consulting, LLC, No. 24-cv-005-TSM, slip op. at 15 (D.N.H. 2024)](domenichello-v-tidal-basin-gov-t-consulting-llc-no-24-cv-005-tsm-slip-op-at-15-d.md) - Domenichello v. Tidal Basin Gov’t Consulting, LLC, No. 24-cv-005-TSM, slip op. at 15 (D.N.H. 2024) — quoted in 1 document(s).
 * [Dominic Wenzell, DMD PC v. Ingrim](dominic-wenzell-dmd-pc-v-ingrim.md) - Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103 (Alaska 2010) (quoting Restatement (Second) of Contracts § 188(1)). — quoted in 4 document(s).
 * [Donahoe v. Tatum](donahoe-v-tatum.md) - Donahoe v. Tatum, 242 Miss. 253, 134 So. 2d 442 (Miss. 1961). — quoted in 2 document(s).
+* [Donohue v. AMN Services, LLC, 11 Cal.5th 58 (2021)](donohue-v-amn-services-llc-11-cal-5th-58-2021.md) - Donohue v. AMN Services, LLC, 11 Cal.5th 58 (2021) — quoted in 1 document(s).
 * [Dorton v. Ashland Oil & Refining Co.](dorton-v-ashland-oil-refining-co.md) - Dorton v. Ashland Oil & Refining Co., 303 Ky. 279, 197 S.W.2d 274 (Ky. 1946). — quoted in 1 document(s).
 * [Drabble v. Mikaele](drabble-v-mikaele.md) - Drabble v. Mikaele (Land & Titles Div. 2004). — quoted in 1 document(s).
 * [DraftKings Inc. v. Hermalyn](draftkings-inc-v-hermalyn.md) - DraftKings Inc. v. Hermalyn, 118 F.4th 416 (1st Cir. 2024). — quoted in 3 document(s).
@@ -435,6 +440,7 @@
 * [ERA Helicopters, LLC v. Amegin, 181 So. 3d 241 (La. App. 3 Cir. 2015)](era-helicopters-llc-v-amegin-181-so-3d-241-la-app-3-cir-2015.md) - ERA Helicopters, LLC v. Amegin, 15-753 (La. App. 3 Cir. 12/9/15), 181 So. 3d 241, 243. — quoted in 1 document(s).
 * [Erdman v. Jovoco, Inc., 181 Wis. 2d 736, 512 N.W.2d 487 (1994)](erdman-v-jovoco-inc-181-wis-2d-736-512-n-w-2d-487-1994.md) - Erdman v. Jovoco, Inc., 181 Wis. 2d 736, 752, 512 N.W.2d 487 (1994). — quoted in 2 document(s).
 * [Erie Railroad Co. v. Tompkins](erie-railroad-co-v-tompkins.md) - Erie R.R. Co. v. Tompkins, 304 U.S. 64 (1938). — quoted in 5 document(s).
+* [ESI/Employee Solutions, LP v. City of Dallas, No. 4:19-cv-570, slip op. at 26 (E.D. Tex. Mar. 31, 2021)](esi-employee-solutions-lp-v-city-of-dallas-no-4-19-cv-570-slip-op-at-26-e-d-tex-.md) - ESI/Employee Solutions, LP v. City of Dallas, No. 4:19-cv-570, slip op. at 26 (E.D. Tex. Mar. 31, 2021) — quoted in 1 document(s).
 * [Evans Laboratories, Inc. v. Melder](evans-laboratories-inc-v-melder.md) - Evans Laboratories, Inc. v. Melder, 262 Ark. 868, 562 S.W.2d 62, 64 (Ark. 1978) — quoted in 1 document(s).
 * [Evans v. Capital Blue Cross](evans-v-capital-blue-cross.md) - Evans v. Capital Blue Cross, 2022 PA Super 4 — quoted in 1 document(s).
 * [Ex parte Curry, 607 So. 2d 230 (Ala. 1992)](ex-parte-curry-607-so-2d-230-ala-1992.md) - Ex parte Curry, 607 So. 2d 230 (Ala. 1992) — quoted in 1 document(s).
@@ -458,6 +464,7 @@
 * [Federal Express Corp. v. Dutschmann](federal-express-corp-v-dutschmann.md) - Federal Express Corp. v. Dutschmann, 846 S.W.2d 282 (Tex. 1993) (per curiam). — quoted in 1 document(s).
 * [Federal Screw Works v. Interface Systems, Inc.](federal-screw-works-v-interface-systems-inc.md) - Federal Screw Works v. Interface Systems, Inc., 569 F. Supp. 1562 (E.D. Mich. 1983). — quoted in 1 document(s).
 * [Feiner & Lavy, P.C. v. Zohar](feiner-lavy-p-c-v-zohar.md) - Feiner & Lavy, P.C. v. Zohar, 195 A.D.3d 411, 412 (1st Dep't 2021). — quoted in 1 document(s).
+* [Ferra v. Loews Hollywood Hotel, LLC, 11 Cal.5th 858 (2021)](ferra-v-loews-hollywood-hotel-llc-11-cal-5th-858-2021.md) - Ferra v. Loews Hollywood Hotel, LLC, 11 Cal.5th 858 (2021) slip op. at 1 — quoted in 1 document(s).
 * [Ferrazzini v. Gsell](ferrazzini-v-gsell.md) - Ferrazzini v. Gsell, G.R. No. L-10712, Aug. 10, 1916. — quoted in 1 document(s).
 * [Fewer v. GFI Group Inc.](fewer-v-gfi-group-inc.md) - Fewer v. GFI Group Inc., 124 A.D.3d 457, 458 (1st Dep't 2015). — quoted in 1 document(s).
 * [Field v. Alexander & Alexander of Indiana, Inc.](field-v-alexander-alexander-of-indiana-inc.md) - Field v. Alexander & Alexander of Indiana, Inc., 503 N.E.2d 627, 634–35 & n.5 (Ind. Ct. App. 1987) — quoted in 1 document(s).
@@ -481,6 +488,8 @@
 * [Follmer, Rudzewicz & Co., P.C. v. Kosco](follmer-rudzewicz-co-p-c-v-kosco.md) - Follmer, Rudzewicz & Co., P.C. v. Kosco, 420 Mich. 394 (1984). — quoted in 2 document(s).
 * [Fordyce v Fordyce](fordyce-v-fordyce.md) - Fordyce v Fordyce, 80 Misc 2d 909, 913 (Sup Ct 1974). — quoted in 1 document(s).
 * [Foreign Academic & Cultural Exchange Services, Inc. v. Tripon, 394 S.C. 197, 715 S.E.2d 331 (2011)](foreign-academic-cultural-exchange-services-inc-v-tripon-394-s-c-197-715-s-e-2d-.md) - Foreign Academic & Cultural Exch. Servs., Inc. v. Tripon, 394 S.C. 197, 715 S.E.2d 331 (2011). — quoted in 1 document(s).
+* [Fortiline, Inc. v. McCall](fortiline-inc-v-mccall-b31265.md) - Fortiline, Inc. v. McCall, No. 300, 2025, slip op. at 1–2 (Del. Feb. 10, 2026). — quoted in 1 document(s).
+* [Fortiline, Inc. v. McCall](fortiline-inc-v-mccall.md) - Fortiline, Inc. v. McCall, 341 A.3d 1027 (Del. Ch. 2025) (slip op. at 10). — quoted in 1 document(s).
 * [Fossil Group, Inc. v. Harris](fossil-group-inc-v-harris.md) - Fossil Group, Inc. v. Harris, No. 23-0376 (Tex. June 14, 2024). — quoted in 1 document(s).
 * [Foti Fuels, Inc. v. Kurrle Corp.](foti-fuels-inc-v-kurrle-corp.md) - Foti Fuels, Inc. v. Kurrle Corp., 2013 VT 111, 195 Vt. 524, 90 A.3d 885. — quoted in 2 document(s).
 * [Fournil v. Turbeville Insurance Agency, Inc.](fournil-v-turbeville-insurance-agency-inc.md) - Fournil v. Turbeville Ins. Agency, Inc., No. 3:07-cv-03836-JFA (D.S.C. Mar. 2, 2009). — quoted in 4 document(s).
@@ -517,6 +526,7 @@
 * [Gear Grinding Machine Co. v. Stuber](gear-grinding-machine-co-v-stuber.md) - Gear Grinding Machine Co. v. Stuber, 282 Mich. 455, 276 N.W. 514 (1937). — quoted in 1 document(s).
 * [Gehrke v. Merritt Hawkins & Associates, LLC](gehrke-v-merritt-hawkins-associates-llc.md) - Gehrke v. Merritt Hawkins & Assocs., LLC, No. 05-18-01160-CV, slip op. at 4–6 (Tex. App.—Dallas Jan. 23, 2020, pet. denied) (mem. op.). — quoted in 1 document(s).
 * [Geisinger Health Plan v. Commissioner (3d Cir. 1994)](geisinger-health-plan-v-commissioner-3d-cir-1994.md) - Geisinger Health Plan v. Commissioner, 30 F.3d 494, 498 (3d Cir. 1994). — quoted in 2 document(s).
+* [Gelber v. Akal Security, Inc.](gelber-v-akal-security-inc.md) - Gelber v. Akal Security, Inc., 14 F.4th 1279 (11th Cir. 2021), slip op. 16–17 — quoted in 1 document(s).
 * [Gemco Engineering & Mfg. Co. v. Henderson](gemco-engineering-mfg-co-v-henderson.md) - Gemco Engineering & Mfg. Co. v. Henderson, 151 Ohio St. 95 (1949). — quoted in 1 document(s).
 * [General Medicine of Illinois Physicians, P.C. v. Ampadu](general-medicine-of-illinois-physicians-p-c-v-ampadu.md) - General Medicine of Illinois Physicians, P.C. v. Ampadu, No. 361260, slip op at 26 (Mich Ct App Nov. 9, 2023) (unpublished) — quoted in 1 document(s).
 * [George W. Kistler, Inc. v. O'Brien](george-w-kistler-inc-v-o-brien.md) - George W. Kistler, Inc. v. O'Brien, 347 A.2d 311 (Pa. 1975). — quoted in 2 document(s).
@@ -560,6 +570,7 @@
 * [H & R Block Tax Services, Inc. v. Circle A Enterprises, Inc.](h-r-block-tax-services-inc-v-circle-a-enterprises-inc.md) - H & R Block Tax Servs., Inc. v. Circle A Enters., Inc., 269 Neb. 411, 416–17, 693 N.W.2d 548, 552–53 (2005). — quoted in 1 document(s).
 * [Hall v. Marston](hall-v-marston.md) - Hall v. Marston, No. 25-cv-421-JDR-SH, ECF No. 57, at 4–5 (N.D. Okla. July 15, 2026). — quoted in 1 document(s).
 * [Hammons v. Big Sandy Claims Service, Inc.](hammons-v-big-sandy-claims-service-inc.md) - Hammons v. Big Sandy Claims Serv., Inc., 567 S.W.2d 313 (Ky. Ct. App. 1978) (quoting Ceresia v. Mitchell, 242 S.W.2d 359 (Ky. 1951)). — quoted in 3 document(s).
+* [Hamza v. United Continental Holdings, D.N.J. July 29, 2021, pp. 20–21, discussing Hennessey, 129 N.J. 81](hamza-v-united-continental-holdings-d-n-j-july-29-2021-pp-20-21-discussing-henne.md) - Hamza v. United Continental Holdings, D.N.J. July 29, 2021, pp. 20–21, discussing Hennessey, 129 N.J. 81 — quoted in 1 document(s).
 * [Hanna v OAMPS Insurance Brokers Ltd](hanna-v-oamps-insurance-brokers-ltd.md) - Hanna v OAMPS Insurance Brokers Ltd [2010] NSWCA 267. — quoted in 2 document(s).
 * [Hannaford v. Mann](hannaford-v-mann.md) - Hannaford v. Mann, 134 Conn. App. 265 (2012). — quoted in 1 document(s).
 * [Haromy v. Sawyer, 98 Nev. 544, 654 P.2d 1022 (1982)](haromy-v-sawyer-98-nev-544-654-p-2d-1022-1982.md) - Haromy v. Sawyer, 98 Nev. 544, 654 P.2d 1022 (1982). — quoted in 1 document(s).
@@ -586,6 +597,7 @@
 * [Henderson v. Moskowitz](henderson-v-moskowitz.md) - Henderson v. Moskowitz (Ariz. Nov. 28, 2025). — quoted in 2 document(s).
 * [Henderson v Purairclean Pty Ltd](henderson-v-purairclean-pty-ltd.md) - Henderson v Purairclean Pty Ltd [2013] NTSC 29 (Riley CJ). — quoted in 1 document(s).
 * [Hengxin Technology Ltd v Jiang Wei](hengxin-technology-ltd-v-jiang-wei.md) - Hengxin Technology Ltd v Jiang Wei [2009] SGHC 259. — quoted in 1 document(s).
+* [Hennessey v. Coastal Eagle Point Oil Co., 129 N.J. 81, 105–06 (1992)](hennessey-v-coastal-eagle-point-oil-co-129-n-j-81-105-06-1992.md) - Hennessey v. Coastal Eagle Point Oil Co., 129 N.J. 81, 105–06 (1992) — quoted in 1 document(s).
 * [Henry v. Red Hill Evangelical Lutheran Church of Tustin](henry-v-red-hill-evangelical-lutheran-church-of-tustin.md) - Henry v. Red Hill Evangelical Lutheran Church of Tustin, 201 Cal. App. 4th 1041 (2011). — quoted in 2 document(s).
 * [Heraeus Medical, LLC v. Zimmer, Inc. (Court of Appeals)](heraeus-medical-llc-v-zimmer-inc-court-of-appeals.md) - Heraeus Medical, LLC v. Zimmer, Inc., 123 N.E.3d 158, 165–66, ¶¶ 19–21 (Ind. Ct. App. 2019), summarily affirmed on this issue, 135 N.E.3d 150, 153 (Ind. 2019) — quoted in 1 document(s).
 * [Heraeus Medical, LLC v. Zimmer, Inc.](heraeus-medical-llc-v-zimmer-inc.md) - Heraeus Medical, LLC v. Zimmer, Inc., 135 N.E.3d 150 (Ind. 2019). — quoted in 3 document(s).
@@ -612,7 +624,7 @@
 * [HMS Holdings Corp. v. Arendt](hms-holdings-corp-v-arendt.md) - HMS Holdings Corp. v. Arendt, 48 Misc. 3d 1210(A), 2015 N.Y. Slip Op. 51034(U) (Sup. Ct. Albany Cnty. 2015). — quoted in 1 document(s).
 * [Hobbs v. United States](hobbs-v-united-states.md) - Hobbs v. United States, 376 F.2d 488 (5th Cir. 1967). — quoted in 1 document(s).
 * [Hodges v. Todd](hodges-v-todd.md) - Hodges v. Todd, 698 S.W.2d 317 (Ky. App. 1985). — quoted in 2 document(s).
-* [Hoffman-La Roche, Inc. v. Campbell, 512 So. 2d 725 (Ala. 1987)](hoffman-la-roche-inc-v-campbell-512-so-2d-725-ala-1987.md) - Hoffman-La Roche, Inc. v. Campbell, 512 So. 2d 725 (Ala. 1987) — quoted in 1 document(s).
+* [Hoffman-La Roche, Inc. v. Campbell](hoffman-la-roche-inc-v-campbell-cc7f07.md) - Hoffman-La Roche, Inc. v. Campbell, 512 So. 2d 725, 728 (Ala. 1987) — quoted in 3 document(s).
 * [Hoffman-La Roche, Inc. v. Campbell](hoffman-la-roche-inc-v-campbell.md) - Hoffman-La Roche, Inc. v. Campbell, 512 So. 2d 725 (Ala. 1987) — quoted in 1 document(s).
 * [Hogan v. Bergen Brunswig Corp.](hogan-v-bergen-brunswig-corp.md) - Hogan v. Bergen Brunswig Corp., 153 N.J. Super. 37 (App. Div. 1977). — quoted in 3 document(s).
 * [Hogeland v. Sibley, Lindsay & Curr Co.](hogeland-v-sibley-lindsay-curr-co.md) - Hogeland v. Sibley, Lindsay & Curr Co., 42 N.Y.2d 153 (1977). — quoted in 1 document(s).
@@ -665,6 +677,7 @@
 * [Insure Idaho, LLC v. Horn](insure-idaho-llc-v-horn.md) - Insure Idaho, LLC v. Horn, No. 49936 (Idaho July 11, 2025). — quoted in 4 document(s).
 * [Insure New Mexico, LLC v. McGonigle](insure-new-mexico-llc-v-mcgonigle.md) - Insure New Mexico, LLC v. McGonigle, 2000-NMCA-018, 995 P.2d 1053. — quoted in 2 document(s).
 * [Intermountain Eye & Laser Centers, P.L.L.C. v. Miller](intermountain-eye-laser-centers-p-l-l-c-v-miller.md) - Intermountain Eye & Laser Ctrs., P.L.L.C. v. Miller, 142 Idaho 218, 127 P.3d 121 (2005). — quoted in 2 document(s).
+* [International Business Machines Corp. v. Bajorek](international-business-machines-corp-v-bajorek.md) - Int'l Bus. Machs. Corp. v. Bajorek, 191 F.3d 1033, 1041 (9th Cir. 1999). — quoted in 1 document(s).
 * [International Cleaning Services (Australia) Pty Ltd v Dmytrenko](international-cleaning-services-australia-pty-ltd-v-dmytrenko.md) - International Cleaning Services (Australia) Pty Ltd v Dmytrenko [2020] SASC 222 (Stanley J). — quoted in 1 document(s).
 * [International Security Management Group, Inc. v. Sawyer](international-security-management-group-inc-v-sawyer.md) - Int’l Sec. Mgmt. Grp., Inc. v. Sawyer, No. 3:06-cv-00456, ECF No. 25, at 17 (M.D. Tenn. June 6, 2006) (discussing Vaughn v. Weems, 1994 WL 681158, at *1, *3 (Tenn. Ct. App. Dec. 7, 1994)). — quoted in 1 document(s).
 * [Intertek Testing Services NA, Inc. v. Eastman](intertek-testing-services-na-inc-v-eastman.md) - Intertek Testing Servs. NA, Inc. v. Eastman, 2023 WL 2544236, at *5 (Del. Ch. Mar. 16, 2023). — quoted in 2 document(s).
@@ -682,7 +695,8 @@
 * [Jacob v. Norris, McLaughlin & Marcus](jacob-v-norris-mclaughlin-marcus.md) - Jacob v. Norris, McLaughlin & Marcus, 128 N.J. 10 (1992). — quoted in 3 document(s).
 * [Jacobsen v. Katzer, 535 F.3d 1373 (Fed. Cir. 2008)](jacobsen-v-katzer-535-f-3d-1373-fed-cir-2008.md) - Jacobsen v. Katzer, 535 F.3d 1373, 1380-81 (Fed. Cir. 2008). — quoted in 1 document(s).
 * [Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004)](jameson-realty-group-v-kostiner-351-ill-app-3d-416-2004.md) - Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004) — quoted in 1 document(s).
-* [Janus v. AFSCME, 585 U.S. 878 (2018)](janus-v-afscme-585-u-s-878-2018.md) - Janus v. AFSCME, 585 U.S. 878 (2018) — quoted in 1 document(s).
+* [Jamison v. Craven](jamison-v-craven.md) - Jamison v. Craven, 4 Del. Ch. 311, 328 (1872). — quoted in 1 document(s).
+* [Janus v. AFSCME, 585 U.S. 878 (2018)](janus-v-afscme-585-u-s-878-2018.md) - Janus v. AFSCME, 585 U.S. 878 (2018) — quoted in 6 document(s).
 * [Jeffcoat v. State, Department of Labor, 732 P.2d 1073 (Alaska 1987)](jeffcoat-v-state-department-of-labor-732-p-2d-1073-alaska-1987.md) - Jeffcoat v. State, Dep't of Labor, 732 P.2d 1073, 1075 (Alaska 1987) — quoted in 1 document(s).
 * [Jeffrey R. Kennedy, D.D.S., P.A. v. Kennedy](jeffrey-r-kennedy-d-d-s-p-a-v-kennedy.md) - Jeffrey R. Kennedy, D.D.S., P.A. v. Kennedy, 160 N.C. App. 1, 11–12 (2003) — quoted in 1 document(s).
 * [Jennings-Dill, Inc. v. Israel](jennings-dill-inc-v-israel.md) - Jennings-Dill, Inc. v. Israel, 442 S.C. 98, 897 S.E.2d 201 (Ct. App. 2024), slip op. at 2, 7–9. — quoted in 1 document(s).
@@ -748,6 +762,7 @@
 * [Leaana v. Laban](leaana-v-laban.md) - Leaana v. Laban, 12 A.S.R.2d 93 (Land & Titles Div. 1989). — quoted in 1 document(s).
 * [Lefemine v. Baron, 573 So. 2d 326 (Fla. 1991)](lefemine-v-baron-573-so-2d-326-fla-1991.md) - Lefemine v. Baron, 573 So. 2d 326 (Fla. 1991). — quoted in 1 document(s).
 * [Lefever v. K.P. Hovnanian Enterprises, Inc., 160 N.J. 307 (1999) — the general rule and its four traditional exceptions](lefever-v-k-p-hovnanian-enterprises-inc-160-n-j-307-1999-the-general-rule-and-it.md) - Lefever v. K.P. Hovnanian Enters., Inc., 160 N.J. 307, 734 A.2d 290 (1999). — quoted in 1 document(s).
+* [Lenel Systems International, Inc. v. Smith](lenel-systems-international-inc-v-smith.md) - Lenel Sys. Intl., Inc. v. Smith, 106 A.D.3d 1536, 1539 (4th Dep’t 2013). — quoted in 1 document(s).
 * [Leprettre v. RCS, LLC, 206 So. 3d 1215 (La. App. 3 Cir. 2016)](leprettre-v-rcs-llc-206-so-3d-1215-la-app-3-cir-2016.md) - Leprettre v. RCS, LLC, 16-382 (La. App. 3 Cir. 11/16/16), 206 So. 3d 1215, 1219. — quoted in 1 document(s).
 * [Liberty National Life Insurance Company v. Gann](liberty-national-life-insurance-company-v-gann.md) - Liberty National Life Insurance Company v. Gann, No. 1:24-cv-00384, ECF No. 12, at 12–14 (S.D. Ala. Feb. 14, 2025), adopted, ECF No. 15 (Mar. 25, 2025). — quoted in 1 document(s).
 * [Light v. Centel Cellular Co. of Texas](light-v-centel-cellular-co-of-texas.md) - Light v. Centel Cellular Co. of Tex., 883 S.W.2d 642 (Tex. 1994). — quoted in 2 document(s).
@@ -757,6 +772,7 @@
 * [Lindner v Murdock's Garage](lindner-v-murdock-s-garage.md) - Lindner v Murdock's Garage [1950] HCA 48; (1950) 83 CLR 628 (per Kitto J). — quoted in 9 document(s).
 * [Litster v. Litster Frost Injury Lawyers PLLC (Idaho 2024)](litster-v-litster-frost-injury-lawyers-pllc-idaho-2024.md) - Litster v. Litster Frost Injury Lawyers PLLC, No. 50339 (Idaho Nov. 29, 2024). — quoted in 1 document(s).
 * [LKQ Corp. v. Rutledge](lkq-corp-v-rutledge.md) - LKQ Corp. v. Rutledge, No. 110, 2024 (Del. Dec. 18, 2024). — quoted in 3 document(s).
+* [Loder v. City of Glendale, 14 Cal.4th 846, 853–54 (1997)](loder-v-city-of-glendale-14-cal-4th-846-853-54-1997.md) - Loder v. City of Glendale, 14 Cal.4th 846, 853–54 (1997) — quoted in 1 document(s).
 * [LogicManager, Inc. v. Wilson](logicmanager-inc-v-wilson.md) - LogicManager, Inc. v. Wilson, No. 2284-CV-2852, slip op. at 7–8 (Mass. Super. Ct. Sept. 29, 2023). — quoted in 1 document(s).
 * [Loral Corp. v. Moyes](loral-corp-v-moyes.md) - Loral Corp. v. Moyes, 174 Cal. App. 3d 268 (1985). — quoted in 3 document(s).
 * [Lord v. Lord](lord-v-lord.md) - Lord v. Lord, 454 A.2d 830, 834 (Me. 1983). — quoted in 3 document(s).
@@ -846,7 +862,9 @@
 * [Medical Staffing Network, Inc. v. Ridgway](medical-staffing-network-inc-v-ridgway.md) - Med. Staffing Network, Inc. v. Ridgway, 194 N.C. App. 649, 656–57 (2009) — quoted in 1 document(s).
 * [Medispec, Ltd. v. Chouinard](medispec-ltd-v-chouinard.md) - Medispec, Ltd. v. Chouinard, 133 F. Supp. 3d 771 (D. Md. 2015). — quoted in 2 document(s).
 * [Meehan v. Medical Information Technology, Inc., 488 Mass. 730 (2021)](meehan-v-medical-information-technology-inc-488-mass-730-2021.md) - Meehan v. Medical Information Technology, Inc., 488 Mass. 730 (2021) — quoted in 1 document(s).
+* [Meinert v. Farm Bureau Insurance of North Carolina, Inc.](meinert-v-farm-bureau-insurance-of-north-carolina-inc.md) - Meinert v. Farm Bureau Ins. of N.C., Inc., No. 6:07-cv-01108-LSC, slip op. 10–11 (N.D. Ala. Aug. 11, 2008) (discussing Amoco Fabrics & Fibers Co. v. Hilson) — quoted in 1 document(s).
 * [Mejila v. Wrigley Philippines, Inc.](mejila-v-wrigley-philippines-inc.md) - Mejila v. Wrigley Philippines, Inc., G.R. Nos. 199469 & 199505, Sept. 11, 2019. — quoted in 1 document(s).
+* [Mendoza v. Nordstrom, Inc., 2 Cal.5th 1074 (2017)](mendoza-v-nordstrom-inc-2-cal-5th-1074-2017.md) - Mendoza v. Nordstrom, Inc., 2 Cal.5th 1074 (2017) slip op. at 3 — quoted in 1 document(s).
 * [Mental Illness Fellowship of Australia (NT) Inc v Sandrey](mental-illness-fellowship-of-australia-nt-inc-v-sandrey.md) - Mental Illness Fellowship of Australia (NT) Inc v Sandrey [2025] NTSC 57 (Kelly J). — quoted in 1 document(s).
 * [Mercer Global Advisors Inc. v. Crowley](mercer-global-advisors-inc-v-crowley.md) - Mercer Glob. Advisors Inc. v. Crowley, No. 1:21-cv-03932-JPB, ECF No. 52, at 13 (N.D. Ga. Mar. 15, 2023). — quoted in 1 document(s).
 * [Mercy Health Sys. of Nw. Ark., Inc. v. Bicak](mercy-health-sys-of-nw-ark-inc-v-bicak.md) - Mercy Health Sys. of Nw. Ark., Inc. v. Bicak, 2011 Ark. App. 341, 383 S.W.3d 869. — quoted in 2 document(s).
@@ -887,11 +905,13 @@
 * [Morris James, DecisiveEdge v. VNU Group PDF](morris-james-decisiveedge-v-vnu-group-pdf.md) - Morris James, DecisiveEdge v. VNU Group PDF. — quoted in 1 document(s).
 * [Morris v. New York State Department of Taxation & Finance (N.Y. 1993)](morris-v-new-york-state-department-of-taxation-finance-n-y-1993.md) - Morris v. New York State Dep't of Taxation & Fin., 82 N.Y.2d 135, 141 (1993). — quoted in 1 document(s).
 * [Morris v. Scenera Research, LLC](morris-v-scenera-research-llc.md) - Morris v. Scenera Research, LLC, 368 N.C. 857 (2016). — quoted in 1 document(s).
+* [Morris v. Schroder Capital Management International](morris-v-schroder-capital-management-international.md) - Morris v. Schroder Cap. Mgmt. Intl., 7 N.Y.3d 616, 620–21 (2006). — quoted in 1 document(s).
 * [Morriss v. Coleman Co., 241 Kan. 501, 514 (1987)](morriss-v-coleman-co-241-kan-501-514-1987.md) - Morriss v. Coleman Co., 241 Kan. 501, 514 (1987) — quoted in 1 document(s).
 * [Mothering Justice v. Attorney General](mothering-justice-v-attorney-general.md) - Mothering Justice v. Attorney General, No. 165325 (Mich. July 31, 2024). — quoted in 1 document(s).
 * [Motion Control Systems, Inc. v. East](motion-control-systems-inc-v-east.md) - Motion Control Sys., Inc. v. East, 262 Va. 33, 546 S.E.2d 424 (2001). — quoted in 2 document(s).
 * [Motorsports of Conyers, LLC v. Burbach](motorsports-of-conyers-llc-v-burbach-86141b.md) - Motorsports of Conyers, LLC v. Burbach, No. A25A1559, slip op. at 9–10, 13 (Ga. Ct. App. Jan. 13, 2026). — quoted in 1 document(s).
 * [Motorsports of Conyers, LLC v. Burbach](motorsports-of-conyers-llc-v-burbach.md) - Motorsports of Conyers, LLC v. Burbach, 317 Ga. 206 (2023). — quoted in 4 document(s).
+* [Muggill v. Reuben H. Donnelley Corp.](muggill-v-reuben-h-donnelley-corp.md) - Muggill v. Reuben H. Donnelley Corp., 62 Cal. 2d 239, 243 (1965). — quoted in 1 document(s).
 * [Muirhead v. Fairlawn Enterprise, Inc., 72 R.I. 163, 48 A.2d 414 (1946)](muirhead-v-fairlawn-enterprise-inc-72-r-i-163-48-a-2d-414-1946.md) - Muirhead v. Fairlawn Enterprise, Inc., 72 R.I. 163, 48 A.2d 414 (1946). — quoted in 1 document(s).
 * [Mujkic v. Lynx, Inc.](mujkic-v-lynx-inc.md) - Mujkic v. Lynx, Inc., No. 13-1885 (Iowa Ct. App. Mar. 11, 2015) — quoted in 1 document(s).
 * [Mungas v. Great Falls Clinic, LLP](mungas-v-great-falls-clinic-llp.md) - Mungas v. Great Falls Clinic, LLP, 2009 MT 426, 354 Mont. 50, 221 P.3d 1230. — quoted in 2 document(s).
@@ -941,6 +961,7 @@
 * [Northwest Bec-Corp v. Home Living Service](northwest-bec-corp-v-home-living-service.md) - Northwest Bec-Corp v. Home Living Service, 136 Idaho 835, 41 P.3d 263 (2002). — quoted in 1 document(s).
 * [NovelAire Technologies, L.L.C. v. Harrison](novelaire-technologies-l-l-c-v-harrison.md) - NovelAire Technologies, L.L.C. v. Harrison, 2009-1372 (La. App. 4 Cir. 10/13/10), 50 So. 3d 913. — quoted in 1 document(s).
 * [NPS, LLC v. Minihane](nps-llc-v-minihane.md) - NPS, LLC v. Minihane, 451 Mass. 417 (2008) — quoted in 1 document(s).
+* [NuLife Ventures, Inc. v. AVACEN, Inc.](nulife-ventures-inc-v-avacen-inc.md) - NuLife Ventures, Inc. v. AVACEN, Inc., No. 20-cv-2019-BAS-KSC, slip op. at 21 (S.D. Cal. Dec. 11, 2020). — quoted in 1 document(s).
 * [Nunez v. Syncsort Inc.](nunez-v-syncsort-inc.md) - Nunez v. Syncsort Inc., 496 Mass. 706 (2025) — quoted in 1 document(s).
 * [NuVasive, Inc. v. Day](nuvasive-inc-v-day.md) - NuVasive, Inc. v. Day, 954 F.3d 439 (1st Cir. 2020). — quoted in 3 document(s).
 * [NuVasive, Inc. v. Miles](nuvasive-inc-v-miles.md) - NuVasive, Inc. v. Miles, 2019 WL 4010814 (Del. Ch. Aug. 26, 2019), slip op. at 6–7, 14–16. — quoted in 1 document(s).
@@ -973,6 +994,7 @@
 * [Overdrive Espresso, L.L.C. v. Finein](overdrive-espresso-l-l-c-v-finein.md) - Overdrive Espresso, L.L.C. v. Finein, 2025-Ohio-5226 (8th Dist.) — quoted in 1 document(s).
 * [Oxford Global Res., LLC v. Hernandez](oxford-global-res-llc-v-hernandez.md) - Oxford Global Res., LLC v. Hernandez, 480 Mass. 462 (2018). — quoted in 3 document(s).
 * [Oxman v. Sherman](oxman-v-sherman.md) - Oxman v. Sherman, 239 S.C. 218, 122 S.E.2d 559 (1961). — quoted in 3 document(s).
+* [Pacific Coast Supply, LLC v. NLRB](pacific-coast-supply-llc-v-nlrb.md) - Pacific Coast Supply, LLC v. NLRB, No. 14-1047, slip op. at 14–15 (D.C. Cir. Sept. 18, 2015) — quoted in 1 document(s).
 * [PACIV, Inc. v. Pérez Rivera](paciv-inc-v-p-rez-rivera.md) - PACIV, Inc. v. Pérez Rivera, 159 D.P.R. 523 (2003). — quoted in 1 document(s).
 * [Palelei v. Star-Kist Samoa, Inc.](palelei-v-star-kist-samoa-inc.md) - Palelei v. Star-Kist Samoa, Inc., 5 A.S.R.2d 162 (Trial Div. 1987). — quoted in 2 document(s).
 * [Palmerone v Staples](palmerone-v-staples.md) - Palmerone v Staples, 195 AD3d 736, 2021 NY Slip Op 03598, *2 (2d Dept 2021). — quoted in 1 document(s).
@@ -1087,6 +1109,7 @@
 * [Riechers v Riechers (App Div)](riechers-v-riechers-app-div.md) - Riechers v Riechers, 267 AD2d 445, 446 (2d Dept 1999). — quoted in 1 document(s).
 * [Riechers v Riechers](riechers-v-riechers.md) - Riechers v Riechers, 178 Misc 2d 170, 174 (Sup Ct, Westchester County 1998), affd as mod 267 AD2d 445 (2d Dept 1999). — quoted in 1 document(s).
 * [Rivera v. Solidbank Corp.](rivera-v-solidbank-corp.md) - Rivera v. Solidbank Corp., G.R. No. 163269, Apr. 19, 2006. — quoted in 1 document(s).
+* [Rizzo-Rupon v. International Ass’n of Machinists, No. 19-221, slip op. at 2 (D.N.J. Dec. 16, 2019)](rizzo-rupon-v-international-ass-n-of-machinists-no-19-221-slip-op-at-2-d-n-j-dec.md) - Rizzo-Rupon v. International Ass’n of Machinists, No. 19-221, slip op. at 2 (D.N.J. Dec. 16, 2019) — quoted in 1 document(s).
 * [Roadway Express, Inc. v. Department of Labor, 500 So. 2d 795 (La. App. 1 Cir. 1986)](roadway-express-inc-v-department-of-labor-500-so-2d-795-la-app-1-cir-1986.md) - Roadway Express, Inc. v. Department of Labor, No. CA 85 1200 (La. App. 1 Cir. 12/23/86), 500 So. 2d 795. — quoted in 1 document(s).
 * [Robbins v. Finlay](robbins-v-finlay.md) - Robbins v. Finlay, 645 P.2d 623 (Utah 1982). — quoted in 3 document(s).
 * [Robert S. Weiss & Associates, Inc. v. Wiederlight](robert-s-weiss-associates-inc-v-wiederlight.md) - Robert S. Weiss & Associates, Inc. v. Wiederlight, 208 Conn. 525, 530–32 (1988). — quoted in 1 document(s).
@@ -1108,6 +1131,7 @@
 * [Roy's Orthopedic, Inc. v. Lavigne](roy-s-orthopedic-inc-v-lavigne.md) - Roy's Orthopedic, Inc. v. Lavigne, 142 Vt. 347, 454 A.2d 1242 (1982). — quoted in 3 document(s).
 * [Roy v. Bolduc](roy-v-bolduc.md) - Roy v. Bolduc, 140 Me. 103, 34 A.2d 479 (1943). — quoted in 1 document(s).
 * [Ruhl v. F. A. Bartlett Tree Expert Co.](ruhl-v-f-a-bartlett-tree-expert-co.md) - Ruhl v. F. A. Bartlett Tree Expert Co., 245 Md. 118 (1967). — quoted in 2 document(s).
+* [Ruiz v. Moss Bros. Auto Group, Inc.](ruiz-v-moss-bros-auto-group-inc.md) - Ruiz v. Moss Bros. Auto Group, Inc., 232 Cal. App. 4th 836, 844 (2014). — quoted in 1 document(s).
 * [Rullex Co., LLC v. Tel-Stream, Inc.](rullex-co-llc-v-tel-stream-inc.md) - Rullex Co., LLC v. Tel-Stream, Inc., 232 A.3d 620 (Pa. 2020). — quoted in 3 document(s).
 * [Rummery v. Illinois Bell Telephone Co., 250 F.3d 553 (7th Cir. 2001)](rummery-v-illinois-bell-telephone-co-250-f-3d-553-7th-cir-2001.md) - Rummery v. Illinois Bell Telephone Co., 250 F.3d 553 (7th Cir. 2001). — quoted in 1 document(s).
 * [Runyon v. McCrary](runyon-v-mccrary.md) - Runyon v. McCrary, 427 U.S. 160 (1976) (decided June 25, 1976). — quoted in 2 document(s).
@@ -1128,11 +1152,13 @@
 * [Sanborn Manufacturing Co. v. Currie](sanborn-manufacturing-co-v-currie.md) - Sanborn Mfg. Co. v. Currie, 500 N.W.2d 161 (Minn. Ct. App. 1993). — quoted in 2 document(s).
 * [Sander v. Westchester Reform Temple](sander-v-westchester-reform-temple.md) - Sander v. Westchester Reform Temple, 2025 NY Slip Op 06958 (N.Y. Dec. 16, 2025). — quoted in 1 document(s).
 * [Sanders v. Future Com, Ltd., No. 02-15-00077-CV (Tex. App.—Fort Worth May 18, 2017)](sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017.md) - Sanders v. Future Com, Ltd., No. 02-15-00077-CV, 2017 WL 2180706 (Tex. App.—Fort Worth May 18, 2017, no pet.). — quoted in 1 document(s).
+* [Sanders v. The Levari Group, LLC, No. A-2715-23, slip op. at 2 (N.J. Super. Ct. App. Div. May 26, 2026)](sanders-v-the-levari-group-llc-no-a-2715-23-slip-op-at-2-n-j-super-ct-app-div-ma.md) - Sanders v. The Levari Group, LLC, No. A-2715-23, slip op. at 2 (N.J. Super. Ct. App. Div. May 26, 2026) — quoted in 1 document(s).
 * [Sands Appliance Services, Inc. v. Wilson, 463 Mich. 231 (2000)](sands-appliance-services-inc-v-wilson-463-mich-231-2000.md) - Sands Appliance Services, Inc. v. Wilson, 463 Mich. 231, 615 N.W.2d 241 (2000). — quoted in 1 document(s).
 * [Sangamon County Sheriff’s Dep’t v. Ill. Human Rights Comm’n, 233 Ill. 2d 125 (2009)](sangamon-county-sheriff-s-dep-t-v-ill-human-rights-comm-n-233-ill-2d-125-2009.md) - Sangamon County Sheriff’s Dep’t v. Ill. Human Rights Comm’n, 233 Ill. 2d 125 (2009) — quoted in 1 document(s).
 * [Sattin v. Brooks (In re Brooks)](sattin-v-brooks-in-re-brooks.md) - In re Brooks, 217 B.R. 98 (Bankr. D. Conn. 1998). — quoted in 1 document(s).
 * [Saturn Systems, Inc. v. Militare](saturn-systems-inc-v-militare.md) - Saturn Systems, Inc. v. Militare, 252 P.3d 516, 526–28 (Colo. App. 2011). — quoted in 1 document(s).
 * [Savage v. Township of Neptune](savage-v-township-of-neptune.md) - Savage v. Township of Neptune, 257 N.J. 204 (2024). — quoted in 3 document(s).
+* [Schachter v. Citigroup, Inc.](schachter-v-citigroup-inc.md) - Schachter v. Citigroup, Inc., 47 Cal. 4th 610, 622–23 (2009). — quoted in 1 document(s).
 * [Schatz v. Allen Matkins Leck Gamble & Mallory LLP, 45 Cal. 4th 557 (2009)](schatz-v-allen-matkins-leck-gamble-mallory-llp-45-cal-4th-557-2009.md) - Schatz v. Allen Matkins Leck Gamble & Mallory LLP, 45 Cal. 4th 557 (2009). — quoted in 1 document(s).
 * [Scheiber v. St. John's University](scheiber-v-st-john-s-university.md) - Scheiber v. St. John's University, 84 N.Y.2d 120, 126–27 (1994). — quoted in 1 document(s).
 * [Schimenti Construction Co., LLC v. Schimenti](schimenti-construction-co-llc-v-schimenti.md) - Schimenti Constr. Co., LLC v. Schimenti, 217 Conn. App. 224 (2023). — quoted in 2 document(s).
@@ -1195,6 +1221,7 @@
 * [Socko v. Mid-Atlantic Systems of CPA, Inc.](socko-v-mid-atlantic-systems-of-cpa-inc.md) - Socko v. Mid-Atlantic Systems of CPA, Inc., 633 Pa. 555, 126 A.3d 1266 (Pa. 2015). — quoted in 6 document(s).
 * [SolarBee, Inc. v. Walker](solarbee-inc-v-walker.md) - SolarBee, Inc. v. Walker, 2013 ND 110, 833 N.W.2d 422. — quoted in 1 document(s).
 * [Solari Industries, Inc. v. Malady](solari-industries-inc-v-malady.md) - Solari Industries, Inc. v. Malady, 55 N.J. 571 (1970). — quoted in 4 document(s).
+* [Solartech Renewables, LLC v. Vitti](solartech-renewables-llc-v-vitti.md) - Solartech Renewables, LLC v. Vitti, 156 A.D.3d 995, 999–1000 (3d Dep’t 2017). — quoted in 1 document(s).
 * [Sosa v. Paulos (quoted in Addiction Treatment Centers, Inc. v. Shadow Mountain, LLC)](sosa-v-paulos-quoted-in-addiction-treatment-centers-inc-v-shadow-mountain-llc.md) - Sosa v. Paulos, 924 P.2d 357, 363 (Utah 1996), quoted in Addiction Treatment Ctrs., Inc. v. Shadow Mountain, LLC, No. 2:16-cv-00339-JNP, ECF No. 110, at 8 (D. Utah May 19, 2020). — quoted in 1 document(s).
 * [Soto v. State Industrial Products, Inc.](soto-v-state-industrial-products-inc.md) - Soto v. State Indus. Prods., Inc., 642 F.3d 67 (1st Cir. 2011). — quoted in 1 document(s).
 * [South Dakota v. Wayfair, Inc. (U.S. 2018)](south-dakota-v-wayfair-inc-u-s-2018.md) - South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018). — quoted in 1 document(s).
@@ -1240,11 +1267,12 @@
 * [Stonhard, Inc. v. Carolina Flooring Specialists, Inc.](stonhard-inc-v-carolina-flooring-specialists-inc.md) - Stonhard, Inc. v. Carolina Flooring Specialists, Inc., 366 S.C. 156, 621 S.E.2d 352 (2005). — quoted in 3 document(s).
 * [Stratech Systems Ltd v Nyam Chiu Shin](stratech-systems-ltd-v-nyam-chiu-shin.md) - Stratech Systems Ltd v Nyam Chiu Shin (alias Yan Qiuxin) [2005] SGCA 17; [2005] 2 SLR(R) 579. — quoted in 1 document(s).
 * [Stryker Corp. v. Ridgeway (Stone Surgical, LLC v. Stryker Corp.)](stryker-corp-v-ridgeway-stone-surgical-llc-v-stryker-corp.md) - Stryker Corp. v. Ridgeway, 858 F.3d 383 (6th Cir. 2017). — quoted in 2 document(s).
+* [Suastez v. Plastic Dress-Up Co., 31 Cal. 3d 774 (1982)](suastez-v-plastic-dress-up-co-31-cal-3d-774-1982.md) - Suastez, 31 Cal. 3d at 784 — quoted in 1 document(s).
 * [Suburban Air Freight, Inc. v. Aust, 262 Neb. 908, 636 N.W.2d 629 (2001)](suburban-air-freight-inc-v-aust-262-neb-908-636-n-w-2d-629-2001.md) - Suburban Air Freight, Inc. v. Aust, 262 Neb. 908, 636 N.W.2d 629 (2001). — quoted in 2 document(s).
 * [Summits 7, Inc. v. Kelly](summits-7-inc-v-kelly.md) - Summits 7, Inc. v. Kelly, 2005 VT 97, 178 Vt. 396, 886 A.2d 365. — quoted in 4 document(s).
 * [Sun Ridge Investors, Ltd. v. Parker, 1998 OK 22, 956 P.2d 876](sun-ridge-investors-ltd-v-parker-1998-ok-22-956-p-2d-876.md) - Sun Ridge Investors, Ltd. v. Parker, 1998 OK 22, ¶ 8, 956 P.2d 876. — quoted in 1 document(s).
 * [Sunder Energy, LLC v. Jackson](sunder-energy-llc-v-jackson-252465.md) - Sunder Energy, LLC v. Jackson, 305 A.3d 723, 754 (Del. Ch. 2023), aff'd in relevant part, 332 A.3d 472 (Del. 2024). — quoted in 3 document(s).
-* [Sunder Energy, LLC v. Jackson](sunder-energy-llc-v-jackson.md) - Sunder Energy, LLC v. Jackson, 332 A.3d 472, 495 (Del. 2024). — quoted in 4 document(s).
+* [Sunder Energy, LLC v. Jackson](sunder-energy-llc-v-jackson.md) - Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 33). — quoted in 4 document(s).
 * [Sunny Isle Shopping Center, Inc. v. Xtra Super Food Centers, Inc. (quoting 11 V.I.C. § 1503(2))](sunny-isle-shopping-center-inc-v-xtra-super-food-centers-inc-quoting-11-v-i-c-15.md) - Sunny Isle Shopping Ctr., Inc. v. Xtra Super Food Ctrs., Inc., 237 F. Supp. 2d 606 (D.V.I. 2002) (quoting 11 V.I.C. § 1503(2)). — quoted in 1 document(s).
 * [Superintendence Co. of India (P) Ltd. v. Krishan Murgai](superintendence-co-of-india-p-ltd-v-krishan-murgai.md) - Superintendence Co. of India (P) Ltd. v. Krishan Murgai, (1981) 2 SCC 246. — quoted in 1 document(s).
 * [Supreme Court of Virginia Granted Appeal Summary, Record 260286](supreme-court-of-virginia-granted-appeal-summary-record-260286.md) - Supreme Court of Virginia, Record No. 260286, Assignment of Error II (granted appeal summary). — quoted in 1 document(s).
@@ -1276,7 +1304,8 @@
 * [Teed v. Thomas & Betts Power Solutions, L.L.C. (7th Cir. 2013), federal standard](teed-v-thomas-betts-power-solutions-l-l-c-7th-cir-2013-federal-standard.md) - Teed v. Thomas & Betts Power Sols., L.L.C., 711 F.3d 763 (7th Cir. 2013). — quoted in 1 document(s).
 * [Teets v. Chromalloy Gas Turbine Corp.](teets-v-chromalloy-gas-turbine-corp.md) - Teets v. Chromalloy Gas Turbine Corp., 83 F.3d 403 (Fed. Cir. 1996) (applying Florida law). — quoted in 1 document(s).
 * [Tekni-Plex, Inc. v. Meyner & Landis, 89 N.Y.2d 123 (1996)](tekni-plex-inc-v-meyner-landis-89-n-y-2d-123-1996.md) - Tekni-Plex, Inc. v. Meyner & Landis, 89 N.Y.2d 123 (1996). — quoted in 1 document(s).
-* [Texas Association of Business v. City of Austin](texas-association-of-business-v-city-of-austin.md) - Tex. Ass'n of Bus. v. City of Austin, 565 S.W.3d 425 (Tex. App.—Austin 2018, pet. denied). — quoted in 1 document(s).
+* [Texas Association of Business v. City of Austin](texas-association-of-business-v-city-of-austin-b6cef1.md) - Tex. Ass'n of Bus. v. City of Austin, 565 S.W.3d 425 (Tex. App.—Austin 2018, pet. denied). — quoted in 1 document(s).
+* [Texas Association of Business v. City of Austin](texas-association-of-business-v-city-of-austin.md) - Tex. Ass’n of Bus. v. City of Austin, 565 S.W.3d 425 (Tex. App.—Austin 2018, pet. denied), slip op. at 22 — quoted in 1 document(s).
 * [Texas Road Boring Co. of Louisiana-Mississippi v. Parker](texas-road-boring-co-of-louisiana-mississippi-v-parker.md) - Texas Road Boring Co. of La.-Miss. v. Parker, 194 So. 2d 885 (Miss. 1967). — quoted in 3 document(s).
 * [Texas v. Blanche](texas-v-blanche.md) - Texas v. Blanche, No. 24-10386 (5th Cir. Nov. 20, 2026) (en banc). — quoted in 2 document(s).
 * [The Hilb Group of New Jersey, LLC v. Musuka](the-hilb-group-of-new-jersey-llc-v-musuka.md) - The Hilb Grp. of N.J., LLC v. Musuka, No. 23-1246, slip op. at 6–7 & n.8 (D.N.J. Apr. 4, 2024). — quoted in 1 document(s).
@@ -1326,6 +1355,8 @@
 * [Tuttle v. Riggs-Warfield-Roloson, Inc.](tuttle-v-riggs-warfield-roloson-inc.md) - Tuttle v. Riggs-Warfield-Roloson, Inc., 251 Md. 45, 48–51 (1968). — quoted in 1 document(s).
 * [Twin Falls Farm & City Distributing, Inc. v. D & B Supply Co.](twin-falls-farm-city-distributing-inc-v-d-b-supply-co.md) - Twin Falls Farm & City Distrib., Inc. v. D & B Supply Co., 96 Idaho 351, 358, 528 P.2d 1286, 1293 (1974). — quoted in 1 document(s).
 * [U.S. Bank National Association v. Kirk](u-s-bank-national-association-v-kirk.md) - U.S. Bank Nat’l Ass’n v. Kirk, No. 25-cv-1926, ECF No. 47, at 8–9 (D. Minn. June 6, 2025). — quoted in 1 document(s).
+* [U.S. District Court for New Jersey, Ehling v. Monmouth-Ocean Hospital Service Corp.](u-s-district-court-for-new-jersey-ehling-v-monmouth-ocean-hospital-service-corp.md) - Ehling v. Monmouth-Ocean Hospital Service Corp., 961 F. Supp. 2d 659, 669 (D.N.J. 2013) — quoted in 2 document(s).
+* [U.S. District Court for Northern Ohio, Lazette v. Kulmatycki](u-s-district-court-for-northern-ohio-lazette-v-kulmatycki.md) - Lazette v. Kulmatycki, 949 F. Supp. 2d 748, 756–57 (N.D. Ohio 2013) — quoted in 1 document(s).
 * [UARCO Inc. v. Lam](uarco-inc-v-lam.md) - UARCO Inc. v. Lam, 18 F. Supp. 2d 1116, 1121–22 (D. Haw. 1998). — quoted in 1 document(s).
 * [UAW-GM Human Resource Center v. KSL Recreation Corp., 228 Mich. App. 486 (1998)](uaw-gm-human-resource-center-v-ksl-recreation-corp-228-mich-app-486-1998.md) - UAW-GM Human Resource Center v. KSL Recreation Corp., 228 Mich. App. 486, 579 N.W.2d 411 (1998). — quoted in 1 document(s).
 * [Uhlig LLC v. Shirley](uhlig-llc-v-shirley.md) - Uhlig LLC v. Shirley, No. 6:08-cv-01208, ECF No. 1052, at 16–17 (D.S.C. July 17, 2012). — quoted in 1 document(s).
@@ -1397,6 +1428,7 @@
 * [Warner v. Gilbarco, Inc. (E.D. Mich.)](warner-v-gilbarco-inc-e-d-mich.md) - Warner v. Gilbarco, Inc., No. 2:24-cv-12333, 2026 WL 373043 (E.D. Mich. Feb. 10, 2026). — quoted in 1 document(s).
 * [Warner v. Gilbarco Inc. et al. (E.D. Mich.)](warner-v-gilbarco-inc-et-al-e-d-mich.md) - Warner v. Gilbarco Inc. et al., Case No. 2:24-cv-12333 (E.D. Mich. Feb. 10, 2026). — quoted in 2 document(s).
 * [Wasanyi v. Rite Aid Corp., No. 14-0844 (W. Va. Oct. 20, 2015) (memorandum decision)](wasanyi-v-rite-aid-corp-no-14-0844-w-va-oct-20-2015-memorandum-decision.md) - Wasanyi v. Rite Aid Corp., No. 14-0844 (W. Va. Oct. 20, 2015) (memorandum decision). — quoted in 1 document(s).
+* [Washington v. Associated Builders & Contractors of South Texas, Inc.](washington-v-associated-builders-contractors-of-south-texas-inc.md) - Washington v. Associated Builders & Contractors of South Texas, Inc., No. 04-20-00004-CV, slip op. at 26 (Tex. App.—San Antonio Mar. 10, 2021) — quoted in 1 document(s).
 * [Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010)](wass-v-npc-international-inc-688-f-supp-2d-1282-d-kan-2010.md) - Wass v. NPC International, Inc., 688 F. Supp. 2d 1282 (D. Kan. 2010) — quoted in 13 document(s).
 * [Wassenaar v. Panos, 111 Wis. 2d 518, 331 N.W.2d 357 (1983)](wassenaar-v-panos-111-wis-2d-518-331-n-w-2d-357-1983.md) - Wassenaar v. Panos, 111 Wis. 2d 518, 529, 331 N.W.2d 357 (1983). — quoted in 1 document(s).
 * [Wasserman's Inc. v. Township of Middletown, 137 N.J. 238 (1994)](wasserman-s-inc-v-township-of-middletown-137-n-j-238-1994.md) - Wasserman's Inc. v. Township of Middletown, 137 N.J. 238, 645 A.2d 100 (1994). — quoted in 1 document(s).
@@ -1458,6 +1490,7 @@
 * [Yartzoff v. Democrat-Herald Publ’g Co., 281 Or. 651, 657 (1978)](yartzoff-v-democrat-herald-publ-g-co-281-or-651-657-1978.md) - Yartzoff v. Democrat-Herald Publ’g Co., 281 Or. 651, 657 (1978) — quoted in 1 document(s).
 * [Yusen Air & Sea Service Phils., Inc. v. Villamor](yusen-air-sea-service-phils-inc-v-villamor.md) - Yusen Air & Sea Service Phils., Inc. v. Villamor, G.R. No. 154060, Aug. 16, 2005. — quoted in 1 document(s).
 * [Zammit v. Hobson & Hobson, P.C.](zammit-v-hobson-hobson-p-c.md) - Zammit v. Hobson & Hobson, P.C., No. A24A0585, slip op. at 8–9, 12–13 (Ga. Ct. App. June 26, 2024). — quoted in 1 document(s).
+* [Zanetich v. Wal-Mart Stores East, Inc., No. 23-1996, slip op. at 2–3 (3d Cir. Dec. 9, 2024)](zanetich-v-wal-mart-stores-east-inc-no-23-1996-slip-op-at-2-3-3d-cir-dec-9-2024.md) - Zanetich v. Wal-Mart Stores East, Inc., No. 23-1996, slip op. at 2–3 (3d Cir. Dec. 9, 2024) — quoted in 1 document(s).
 * [Zeff, Farrington & Associates, Inc. v. Farrington](zeff-farrington-associates-inc-v-farrington.md) - Zeff, Farrington & Assocs., Inc. v. Farrington, 168 Colo. 508, 449 P.2d 813 (1969). — quoted in 1 document(s).
 * [Zellner v. Stephen D. Conrad, M.D., P.C.](zellner-v-stephen-d-conrad-m-d-p-c-aa3d6b.md) - Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250 (2d Dep't 1992). — quoted in 2 document(s).
 * [Zellner v. Stephen D. Conrad, M.D., P.C.](zellner-v-stephen-d-conrad-m-d-p-c.md) - Zellner v. Stephen D. Conrad, M.D., P.C., 183 A.D.2d 250, 256 (2d Dep't 1992). — quoted in 1 document(s).

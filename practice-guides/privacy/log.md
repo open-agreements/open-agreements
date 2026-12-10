@@ -1,5 +1,8 @@
 # Privacy Update Log
 
+## 2026-12-09
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-12-05
 * **Update**: content: reword template, pillar and remaining guide descriptions without em dashes (e9c06e2)
 
