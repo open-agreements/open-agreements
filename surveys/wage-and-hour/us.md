@@ -2,7 +2,7 @@
 type: Law Survey
 title: U.S. Wage & Hour Survey
 description: State-by-state comparison matrix for wage-and-hour.
-resource: 'https://openagreements.org/surveys/wage-and-hour/us'
+resource: 'https://openagreements.org/law-surveys/wage-and-hour/us'
 tags:
   - wage-and-hour
   - survey

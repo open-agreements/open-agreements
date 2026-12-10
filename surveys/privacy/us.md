@@ -2,7 +2,7 @@
 type: Law Survey
 title: U.S. State Consumer Privacy Survey
 description: State-by-state comparison matrix for privacy.
-resource: 'https://openagreements.org/surveys/privacy/us'
+resource: 'https://openagreements.org/law-surveys/privacy/us'
 tags:
   - privacy
   - survey

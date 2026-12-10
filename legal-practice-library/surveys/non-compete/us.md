@@ -2,7 +2,7 @@
 type: Law Survey
 title: U.S. 50-State Non-Compete Survey
 description: State-by-state comparison matrix for non-compete.
-resource: 'https://openagreements.org/surveys/non-compete/us'
+resource: 'https://openagreements.org/law-surveys/non-compete/us'
 tags:
   - non-compete
   - survey

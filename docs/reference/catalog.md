@@ -231,17 +231,17 @@ Clause-by-clause reviewer checklists. Each has `.json` and `.docx` twins on the 
 
 ## Compare law across jurisdictions
 
-Side-by-side comparison tables across jurisdictions. The web pages also publish machine-readable `.json` and `.csv` twins (append `.json` / `.csv`, e.g. `/surveys/non-compete/us.csv`).
+Side-by-side comparison tables across jurisdictions. The web pages also publish machine-readable `.json` and `.csv` twins (append `.json` / `.csv`, e.g. `/law-surveys/non-compete/us.csv`).
 
 | Survey | Markdown | HTML |
 |--------|----------|------|
-| U.S. 50-State Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/us.md) | [HTML](https://openagreements.org/surveys/non-compete/us) |
-| U.S. Employee Expense Reimbursement Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/expense-reimbursement/us.md) | [HTML](https://openagreements.org/surveys/expense-reimbursement/us) |
-| U.S. invention-assignment survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/invention-assignment/us.md) | [HTML](https://openagreements.org/surveys/invention-assignment/us) |
-| U.S. State Consumer Privacy Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/privacy/us.md) | [HTML](https://openagreements.org/surveys/privacy/us) |
-| U.S. Stay-or-Pay & Employee Repayment Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/stay-or-pay/us.md) | [HTML](https://openagreements.org/surveys/stay-or-pay/us) |
-| U.S. Wage & Hour Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/wage-and-hour/us.md) | [HTML](https://openagreements.org/surveys/wage-and-hour/us) |
-| Worldwide Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/worldwide.md) | [HTML](https://openagreements.org/surveys/non-compete/worldwide) |
+| U.S. 50-State Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/us.md) | [HTML](https://openagreements.org/law-surveys/non-compete/us) |
+| U.S. Employee Expense Reimbursement Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/expense-reimbursement/us.md) | [HTML](https://openagreements.org/law-surveys/expense-reimbursement/us) |
+| U.S. invention-assignment survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/invention-assignment/us.md) | [HTML](https://openagreements.org/law-surveys/invention-assignment/us) |
+| U.S. State Consumer Privacy Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/privacy/us.md) | [HTML](https://openagreements.org/law-surveys/privacy/us) |
+| U.S. Stay-or-Pay & Employee Repayment Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/stay-or-pay/us.md) | [HTML](https://openagreements.org/law-surveys/stay-or-pay/us) |
+| U.S. Wage & Hour Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/wage-and-hour/us.md) | [HTML](https://openagreements.org/law-surveys/wage-and-hour/us) |
+| Worldwide Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/worldwide.md) | [HTML](https://openagreements.org/law-surveys/non-compete/worldwide) |
 
 ## Install an agent skill
 
