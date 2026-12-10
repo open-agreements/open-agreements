@@ -118,6 +118,29 @@ describe('README generation', () => {
   );
 
   it(
+    'generated files never link into the legal-practice-library/ repository folder',
+    () => {
+      // The topic-first library folder duplicates practice-guides/, checklists/
+      // and surveys/; generated output must link the content folders instead.
+      // The only allowed mention is the Hugging Face dataset that hosts the
+      // case excerpts.
+      const DATASET_URL =
+        'https://huggingface.co/datasets/open-agreements/legal-practice-library';
+      const generated: Record<string, string> = {
+        'README.md': buildReadme(),
+        'docs/reference/catalog.md': buildCatalogReference(),
+        'llms.txt': readRepoFile('llms.txt'),
+        'llms-full.txt': readRepoFile('llms-full.txt'),
+      };
+      for (const [file, text] of Object.entries(generated)) {
+        const stripped = text.split(DATASET_URL).join('');
+        expect(stripped, file).not.toContain('legal-practice-library');
+      }
+      expect(buildCatalogReference()).toContain(DATASET_URL);
+    },
+  );
+
+  it(
     'committed README matches generator output (drift gate)',
     () => {
       // This is the assertion behind `npm run check:readme`: regenerating the
