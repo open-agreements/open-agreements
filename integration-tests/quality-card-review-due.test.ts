@@ -101,12 +101,27 @@ describe('quality card review due', () => {
     expect(r.writes).toHaveLength(2);
     expect(r.writes[0]).toBe('WRITE:issue edit 873 --add-assignee stevenobiajulu');
     expect(r.writes[1]).toContain('WRITE:issue comment 873 --body ' + marker);
-    expect(r.log).toContain('next_review_due: 2026-10-11 (-59 UTC days remaining)');
+    expect(r.log).toContain('next_review_due: 2026-10-11 (59 UTC days overdue)');
     expect(r.log).not.toContain('tracked in #873');
     expect(r.log).not.toContain('874');
     expect(r.log).not.toContain('issue reopen');
     expect(r.log).not.toContain('--title');
   });
+
+  for (const [days, wording] of [
+    [12, 'next_review_due: 2026-10-11 (12 UTC days remaining)'],
+    [1, 'next_review_due: 2026-10-11 (1 UTC day remaining)'],
+    [0, 'next_review_due: 2026-10-11 (due today, UTC)'],
+    [-1, 'next_review_due: 2026-10-11 (1 UTC day overdue)'],
+    [-59, 'next_review_due: 2026-10-11 (59 UTC days overdue)'],
+  ] as const) {
+    it(`words a due date ${days} UTC days away as "${wording}"`, () => {
+      const r = run(dueNode.replace('-59', String(days)), openIssue);
+      expect(r.status).toBe(0);
+      expect(r.log).toContain(wording);
+      expect(r.log).not.toContain('(-');
+    });
+  }
 
   it('routes a missing date into the comment', () => {
     const r = run(missingNode, openIssue);
