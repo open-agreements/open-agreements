@@ -132,7 +132,9 @@ function baseline(contract: SelectionContract): Values {
   const extended = contract as SelectionContract & { computedFields?: string[]; rules: Array<{ op: string; target: string }> };
   const readonly = new Set(extended.computedFields ?? extended.rules.filter((rule) => rule.op !== 'copy-if-blank').map((rule) => rule.target));
   return Object.fromEntries(contract.metadata.fields.filter((field) => !readonly.has(field.name))
-    .map((field, index) => [field.name, representative(field, index)]));
+    // A closed selection domain bounds the field even without a metadata default.
+    .map((field, index) => [field.name, field.default === undefined && contract.selectionEnums[field.name]
+      ? contract.selectionEnums[field.name][0] : representative(field, index)]));
 }
 
 function forceInactive(values: Values, field: FieldDefinition | undefined): void {
