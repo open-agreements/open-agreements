@@ -189,12 +189,15 @@ export async function compileSelectionContract(templateDir: string) {
 
     // A radio without an authored default is safe only when its declarations
     // form a closed string domain. The adapter records that domain separately
-    // from public metadata and rejects values outside it at fill time.
+    // from public metadata and rejects values outside it at fill time. A field
+    // default is optional; when present it must be one of the domain values.
+    // Without one, an omitted field ticks no option (legacy engine parity).
     const fieldName = [...triggerFields][0];
     const values = g.options.map(option => option.trigger !== 'default' && option.trigger.equals).filter((value): value is string => typeof value === 'string');
     const field = metadata.fields.find(candidate => candidate.name === fieldName)!;
     if (values.length !== g.options.length || new Set(values).size !== values.length ||
-      !['string', 'enum'].includes(field.type) || typeof field.default !== 'string' || !values.includes(field.default)) {
+      !['string', 'enum'].includes(field.type) ||
+      (field.default !== undefined && (typeof field.default !== 'string' || !values.includes(field.default)))) {
       throw new Error('Radio without default requires a closed string selection domain');
     }
     if (field.type === 'enum' && (!field.options || !isDeepStrictEqual([...field.options].sort(), [...values].sort()))) {
