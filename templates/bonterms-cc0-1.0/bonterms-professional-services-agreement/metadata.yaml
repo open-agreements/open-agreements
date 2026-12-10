@@ -28,17 +28,14 @@ fields:
   - name: governing_law
     type: string
     description: State or jurisdiction whose laws govern the agreement
-    default: California
     section: Legal
   - name: courts
     type: string
     description: Courts with jurisdiction over disputes
-    default: courts located in San Francisco, California
     section: Legal
   - name: deliverables_type
     type: string
     description: 'Type of rights in deliverables: "licensed" or "assigned"'
-    default: licensed
     section: Terms
 priority_fields:
   - customer_name
