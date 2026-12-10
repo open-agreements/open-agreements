@@ -31,7 +31,7 @@ At the high end, a state sets its own rate well above the federal floor and take
 
 "The calculation shall increase the minimum wage by the lesser of 3.5 percent and the rate of change in the averages of the most recent July 1 to June 30, inclusive, period over the preceding July 1 to June 30, inclusive, period for the United States Bureau of Labor Statistics nonseasonally adjusted United States Consumer Price Index for Urban Wage Earners and Clerical Workers (U.S. CPI-W)."[^california-labor-code-sec-1182-12]
 
-The [50-state survey](/surveys/wage-and-hour/us) sets out each state’s figure.
+The [50-state survey](/law-surveys/wage-and-hour/us) sets out each state’s figure.
 
 ## Do states require overtime pay by the day, or only after 40 hours in a workweek? {#overtime}
 
@@ -41,7 +41,7 @@ Under the general federal weekly overtime rule, an employee who works four ten-h
 
 "Any work in excess of eight hours in one workday and any work in excess of 40 hours in any one workweek and the first eight hours worked on the seventh day of work in any one workweek shall be compensated at the rate of no less than one and one-half times the regular rate of pay for an employee."[^california-labor-code-sec-510]
 
-Whether a state owes daily overtime is one of the largest swings in wage-and-hour exposure, because it changes how every long shift is priced. The [50-state survey](/surveys/wage-and-hour/us) flags which states have a daily rule.
+Whether a state owes daily overtime is one of the largest swings in wage-and-hour exposure, because it changes how every long shift is priced. The [50-state survey](/law-surveys/wage-and-hour/us) flags which states have a daily rule.
 
 ## Do states require meal and rest breaks, and what does an employer owe for a missed break? {#breaks}
 
@@ -75,7 +75,7 @@ Under an ABC regime, a worker is an employee unless the company proves the worke
 
 "For purposes of this code and the Unemployment Insurance Code, and for the purposes of wage orders of the Industrial Welfare Commission, a person providing labor or services for remuneration shall be considered an employee rather than an independent contractor unless the hiring entity demonstrates that all of the following conditions are satisfied: (A) The person is free from the control and direction of the hiring entity in connection with the performance of the work, both under the contract for the performance of the work and in fact. (B) The person performs work that is outside the usual course of the hiring entity’s business. (C) The person is customarily engaged in an independently established trade, occupation, or business of the same nature as that involved in the work performed."[^california-labor-code-sec-2775]
 
-A common-law state asks a looser, more fact-intensive question about the right to control the means and details of the work, which gives businesses more room but less certainty. Because the same worker can be an employee in one state and a contractor in another, classification is where a multistate wage-and-hour analysis has to start. Each state’s practice guide, listed in the [wage and hour directory](/practice-guides/wage-and-hour), sets out that state’s test, and the [50-state survey](/surveys/wage-and-hour/us) compares them.
+A common-law state asks a looser, more fact-intensive question about the right to control the means and details of the work, which gives businesses more room but less certainty. Because the same worker can be an employee in one state and a contractor in another, classification is where a multistate wage-and-hour analysis has to start. Each state’s practice guide, listed in the [wage and hour directory](/practice-guides/wage-and-hour), sets out that state’s test, and the [50-state survey](/law-surveys/wage-and-hour/us) compares them.
 
 ## How should a multistate employer check its pay practices against each state’s wage and hour law? {#using-this-guide}
 
@@ -84,9 +84,9 @@ A common-law state asks a looser, more fact-intensive question about the right t
 > [!NOTE]
 > **Practice note.**
 >
-> Do not run one national wage-and-hour policy without checking each state’s rules. The federal FLSA is only the floor: a state can require a higher minimum wage, daily overtime, paid breaks, faster final pay, and a stricter employee-classification test than the federal-floor baseline a state like Texas adopts [^tex-lab-code-sec-62-051-guide], up to the ABC-test, indexed-wage regime a state like California imposes [^california-labor-code-sec-2775-guide]. Begin with the governing state’s note and the [50-state survey](/surveys/wage-and-hour/us), confirm the minimum wage and classification test first because they decide who and what the rest of the rules reach, and treat final-pay timing as separation-specific rather than tied to the next payroll run.
+> Do not run one national wage-and-hour policy without checking each state’s rules. The federal FLSA is only the floor: a state can require a higher minimum wage, daily overtime, paid breaks, faster final pay, and a stricter employee-classification test than the federal-floor baseline a state like Texas adopts [^tex-lab-code-sec-62-051-guide], up to the ABC-test, indexed-wage regime a state like California imposes [^california-labor-code-sec-2775-guide]. Begin with the governing state’s note and the [50-state survey](/law-surveys/wage-and-hour/us), confirm the minimum wage and classification test first because they decide who and what the rest of the rules reach, and treat final-pay timing as separation-specific rather than tied to the next payroll run.
 
-Each state’s practice guide answers the same core questions in the same order, so a policy can be compared jurisdiction by jurisdiction. The [wage and hour directory](/practice-guides/wage-and-hour) links every state’s guide, and the [50-state survey](/surveys/wage-and-hour/us) is the at-a-glance grid across every jurisdiction.
+Each state’s practice guide answers the same core questions in the same order, so a policy can be compared jurisdiction by jurisdiction. The [wage and hour directory](/practice-guides/wage-and-hour) links every state’s guide, and the [50-state survey](/law-surveys/wage-and-hour/us) is the at-a-glance grid across every jurisdiction.
 
 
 
