@@ -5,6 +5,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import { z } from 'zod';
+import { OutputPathError, placeOutput, resolveOutputPath } from './output-path.js';
 import { fetchSurveyEvidence, isValidTopic, surveyEvidenceUrl, SurveyFetchError } from './surveys.js';
 
 type JsonSchema = Record<string, unknown>;
@@ -140,6 +141,7 @@ const FillTemplateArgsSchema = z.object({
   template: z.string().min(1),
   values: z.record(z.string(), z.unknown()).optional().default({}),
   output_path: z.string().min(1).optional(),
+  overwrite: z.boolean().optional().default(false),
   return_mode: z.enum(['local_path', 'inline_base64']).optional().default('local_path'),
 });
 
@@ -170,6 +172,7 @@ const CreateApapAgreementDocxArgsSchema = z.object({
   template_id: z.string().min(1),
   agreement_data: z.record(z.string(), z.unknown()),
   output_path: z.string().min(1).optional(),
+  overwrite: z.boolean().optional().default(false),
 });
 
 interface TemplateField {
@@ -671,7 +674,11 @@ const tools: ToolDefinition[] = [
         },
         output_path: {
           type: 'string',
-          description: 'Optional output DOCX path. Defaults to a temporary location.',
+          description: 'Optional output DOCX path. Defaults to a server-chosen temporary location. When OPEN_AGREEMENTS_OUTPUT_ROOT is set, a relative path resolves against that root and the destination must lie inside it.',
+        },
+        overwrite: {
+          type: 'boolean',
+          description: 'Replace output_path if a file already exists there. Defaults to false: an existing file is left untouched and the call fails with OUTPUT_EXISTS.',
         },
         return_mode: {
           type: 'string',
@@ -682,13 +689,22 @@ const tools: ToolDefinition[] = [
       required: ['template'],
       additionalProperties: false,
     },
-    annotations: { readOnlyHint: false, destructiveHint: false },
+    annotations: { readOnlyHint: false, destructiveHint: true },
     invoke: async (args) => {
       const input = FillTemplateArgsSchema.parse(args ?? {});
+      let destination: string | null = null;
+      if (input.output_path) {
+        try {
+          destination = resolveOutputPath(input.output_path, { overwrite: input.overwrite });
+        } catch (error) {
+          if (error instanceof OutputPathError) return toolError('fill_template', error.code, error.message);
+          throw error;
+        }
+      }
       const workingDir = mkdtempSync(join(tmpdir(), 'oa-templates-mcp-'));
-      const outputPath = input.output_path
-        ? resolve(input.output_path)
-        : resolve(workingDir, `${input.template}-${Date.now()}.docx`);
+      // Render inside workingDir first, then place the file at its destination.
+      const renderPath = join(workingDir, 'rendered.docx');
+      let defaultOutDir: string | undefined;
 
       try {
         const mod = await importRepoModules();
@@ -700,16 +716,35 @@ const tools: ToolDefinition[] = [
           if (!dir) {
             return toolError('fill_template', 'TEMPLATE_NOT_FOUND', `Unknown template: "${input.template}"`);
           }
-          const result = await mod.fillTemplate({ templateDir: dir, values: input.values, outputPath });
+          const result = await mod.fillTemplate({ templateDir: dir, values: input.values, outputPath: renderPath });
           warnings = result.warnings ?? [];
         } else {
           // Child process fallback
           const dataPath = join(workingDir, 'values.json');
           writeFileSync(dataPath, `${JSON.stringify(input.values, null, 2)}\n`, 'utf8');
-          const result = await runOpenAgreements(['fill', input.template, '--data', dataPath, '--output', outputPath]);
+          const result = await runOpenAgreements(['fill', input.template, '--data', dataPath, '--output', renderPath]);
           warnings = result.stderr.split(/\r?\n/)
             .filter((line) => line.startsWith('Warning: '))
             .map((line) => line.slice('Warning: '.length));
+        }
+
+        // Read inline bytes from the completed render before touching any
+        // caller-visible path, so a read error cannot follow a placement.
+        const base64 = input.return_mode === 'inline_base64'
+          ? readFileSync(renderPath).toString('base64')
+          : undefined;
+
+        let outputPath: string;
+        if (destination) {
+          placeOutput(renderPath, destination, input.overwrite);
+          outputPath = destination;
+        } else {
+          // workingDir is removed below, so the server-chosen output needs its own dir.
+          // It stays owned by the server (removed on error) until the success
+          // response has been built.
+          defaultOutDir = mkdtempSync(join(tmpdir(), 'oa-templates-mcp-out-'));
+          outputPath = join(defaultOutDir, `${input.template.replace(/[^A-Za-z0-9._-]/g, '_')}.docx`);
+          placeOutput(renderPath, outputPath, false);
         }
 
         const basePayload = {
@@ -720,22 +755,23 @@ const tools: ToolDefinition[] = [
           warnings,
         };
 
-        if (input.return_mode === 'inline_base64') {
-          const base64 = readFileSync(outputPath).toString('base64');
-          return successResult('fill_template', { ...basePayload, inline_base64: base64 });
-        }
-
-        return successResult('fill_template', basePayload);
+        const response = successResult(
+          'fill_template',
+          base64 !== undefined ? { ...basePayload, inline_base64: base64 } : basePayload,
+        );
+        defaultOutDir = undefined; // handed to the caller
+        return response;
       } catch (error) {
+        if (defaultOutDir) removeBestEffort(defaultOutDir);
+        if (error instanceof OutputPathError) return toolError('fill_template', error.code, error.message);
         const message = extractErrorMessage(error);
         const code = message.toLowerCase().includes('unknown template')
           ? 'TEMPLATE_NOT_FOUND'
           : 'FILL_FAILED';
         return toolError('fill_template', code, message);
       } finally {
-        // Always clean workingDir; if output_path was provided, the output file
-        // lives outside workingDir so it's safe to remove.
-        rmSync(workingDir, { recursive: true, force: true });
+        // Always clean workingDir; the returned output never lives inside it.
+        removeBestEffort(workingDir);
       }
     },
   },
@@ -784,12 +820,19 @@ const tools: ToolDefinition[] = [
           description: 'APAP agreement data carrying the template Concerto $class and field values.',
           additionalProperties: true,
         },
-        output_path: { type: 'string', description: 'Optional local DOCX output path.' },
+        output_path: {
+          type: 'string',
+          description: 'Optional local DOCX output path. Defaults to a server-chosen temporary location. When OPEN_AGREEMENTS_OUTPUT_ROOT is set, a relative path resolves against that root and the destination must lie inside it.',
+        },
+        overwrite: {
+          type: 'boolean',
+          description: 'Replace output_path if a file already exists there. Defaults to false: an existing file is left untouched and the call fails with OUTPUT_EXISTS.',
+        },
       },
       required: ['template_id', 'agreement_data'],
       additionalProperties: false,
     },
-    annotations: { readOnlyHint: false, destructiveHint: false },
+    annotations: { readOnlyHint: false, destructiveHint: true },
     invoke: async (args) => {
       const input = CreateApapAgreementDocxArgsSchema.parse(args ?? {});
       const mod = await importRepoModules();
@@ -806,23 +849,37 @@ const tools: ToolDefinition[] = [
             `agreement_data.$class must be "${templateModel?.typeName}"`,
           );
         }
+        const destination = input.output_path
+          ? resolveOutputPath(input.output_path, { overwrite: input.overwrite })
+          : null;
         const workingDir = mkdtempSync(join(tmpdir(), 'oa-apap-mcp-'));
-        const outputPath = input.output_path
-          ? resolve(input.output_path)
-          : resolve(workingDir, `${input.template_id}-${Date.now()}.docx`);
-        await mod.fillApapAgreementToDocx({
-          templateDir: dir,
-          agreementData: input.agreement_data,
-          outputPath,
-        });
-        return successResult('create_apap_agreement_docx', {
-          template_id: input.template_id,
-          apap_template_uri: template.uri,
-          agreement_id: input.agreement_data.$identifier ?? input.agreement_data.contractId ?? null,
-          output_path: outputPath,
-          content_type: DOCX_MIME,
-        });
+        const renderPath = join(workingDir, 'rendered.docx');
+        let outputPath = renderPath;
+        let response: ToolCallResult | undefined;
+        try {
+          await mod.fillApapAgreementToDocx({
+            templateDir: dir,
+            agreementData: input.agreement_data,
+            outputPath: renderPath,
+          });
+          if (destination) {
+            placeOutput(renderPath, destination, input.overwrite);
+            outputPath = destination;
+          }
+          response = successResult('create_apap_agreement_docx', {
+            template_id: input.template_id,
+            apap_template_uri: template.uri,
+            agreement_id: input.agreement_data.$identifier ?? input.agreement_data.contractId ?? null,
+            output_path: outputPath,
+            content_type: DOCX_MIME,
+          });
+        } finally {
+          // Keep workingDir only when it holds the returned output of a successful call.
+          if (destination || !response) removeBestEffort(workingDir);
+        }
+        return response;
       } catch (error) {
+        if (error instanceof OutputPathError) return toolError('create_apap_agreement_docx', error.code, error.message);
         return toolError('create_apap_agreement_docx', 'DOCX_RENDER_FAILED', extractErrorMessage(error));
       }
     },
@@ -1131,6 +1188,14 @@ function successResult(tool: string, data: Record<string, unknown>): ToolCallRes
     content: [{ type: 'text', text: JSON.stringify(payload) }],
     structuredContent: payload,
   };
+}
+
+function removeBestEffort(path: string): void {
+  try {
+    rmSync(path, { recursive: true, force: true });
+  } catch {
+    // Cleanup of server-owned temp files must not turn a result into an error.
+  }
 }
 
 function toolError(tool: string, code: string, message: string): ToolCallResult {
