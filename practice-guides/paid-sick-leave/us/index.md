@@ -2,4 +2,9 @@
 
 ## Documents
 
+* [Paid sick leave in Alabama](alabama.md) - The rules for Alabama state employees, workers on covered federal contracts and employer-provided sick time differ in accrual, proof and carryover.
+* [Paid sick leave in Alaska](alaska.md) - Alaska’s paid sick time law took effect July 1, 2025 and covers health, family care, and qualifying safety needs.
+* [Paid sick leave in California](california.md) - How California workers earn and use paid sick time and when city rules apply.
+* [Paid sick leave in New Jersey](new-jersey.md) - Most New Jersey workers earn paid sick time they can use for their own health, family needs and qualifying safety reasons.
 * [Paid sick leave in New York](new-york.md) - New York sick time depends on employer size and, at small employers, income. Prenatal appointments and some local needs have separate banks of protected time.
+* [Paid sick leave in Texas](texas.md) - Texas sick-time policies, state employee benefits and time off for prenatal care.

@@ -30,6 +30,7 @@ Published by [openagreements.org](https://openagreements.org). Licensed CC BY 4.
 * [Corporate Governance](corporate-governance/)
 * [Deed Execution](deed-execution/)
 * [Directors And Officers Insurance](directors-and-officers-insurance/)
+* [Electronic Signatures](electronic-signatures/)
 * [Employee Social Media Privacy](employee-social-media-privacy/)
 * [Employment Offer Letter](employment-offer-letter/)
 * [Endorsements And Testimonials](endorsements-and-testimonials/)

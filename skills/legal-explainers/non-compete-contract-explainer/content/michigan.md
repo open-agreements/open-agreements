@@ -2,7 +2,7 @@
 jurisdiction: "Michigan"
 slug: michigan
 countryCode: US
-content_packaged_at: "2026-12-09"
+content_packaged_at: "2026-12-10"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/michigan · **Snapshot as of:** 2026-12-09 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/michigan · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/michigan.
@@ -40,6 +40,32 @@ Michigan enforces employee non-competes only when they are reasonable under MCL 
 | **Restriction extended during a breach?** | Unsettled |
 | **Maximum length set by law** | No fixed numeric cap |
 
+## Questions in this guide
+
+### Scope and enforceability
+
+- [Are employee non-competes enforceable?](#employee-non-compete-enforceability) — Generally yes, if reasonable
+- [What interests are protectable?](#protectable-interests) — Confidential information and customer goodwill
+- [How long and how broad can it be?](#duration-limits) — Reasonable time, territory and work restrictions
+- [Is continued employment enough consideration?](#continued-employment-consideration) — Yes, for at-will employees
+### Other restrictions and professions
+
+- [Are B2B and sale-of-business covenants judged differently?](#business-to-business) — Commercial restraints face antitrust review
+- [What rules affect physician non-competes?](#physician-rules) — Ordinary reasonableness review applies
+- [How does the trade-secret act interact?](#trade-secret-overlay) — Contract remedies remain available
+- [Are employee non-solicits judged differently?](#employee-non-solicitation) — Statutory coverage is uncertain
+### Enforcement and developments
+
+- [Can a court narrow an overbroad covenant?](#court-narrowing) — Yes, within equitable limits
+- [Will Michigan enforce choice-of-law and forum clauses?](#choice-of-law-forum) — Courts may enforce the chosen forum
+- [Does a non-compete toll during breach?](#extended-for-breach) — Automatic extension remains unsettled
+- [What does federal law require it to say?](#federal-notices-and-pay-discussion) — Whistleblower notice and protected pay discussions
+### Recent developments
+
+- [What reform should employers watch?](#pending-reform) — Court rulings and a proposed worker ban
+
+<a name="employee-non-compete-enforceability"></a>
+
 ## Are employee non-compete agreements enforceable in Michigan? {#employee-non-compete-enforceability}
 
 **Short answer.** Michigan lets an employer enforce an employee non-compete that protects its reasonable competitive business interests and is reasonable in duration, geographic area, and the type of employment or line of business restricted [^mcl-774a-employer-may-obtain]. A reasonable covenant protects against the employee's gaining an unfair competitive advantage but may not bar the employee from using general knowledge or skill [^borgiel-unfair-advantage].
@@ -52,6 +78,8 @@ The governing statute is part of the Michigan Antitrust Reform Act. A covenant i
 > **Drafting note.**
 >
 > A Michigan non-compete is measured against MCL 445.774a, so a covenant that does no more than suppress ordinary competition fails even though the statute permits non-competes: it protects a reasonable competitive business interest only where it guards against the employee gaining an unfair advantage rather than shielding the employer from lawful rivalry [^mcl-774a-employer-may-obtain][^borgiel-unfair-advantage]. A covenant whose recited purpose is ordinary competition, or one bolted onto a role that touches no confidential information, customer relationship, or trade secret, has no interest to defend and is exposed on that ground before duration or geography is ever reached.
+
+<a name="protectable-interests"></a>
 
 ## What legitimate business interests can support a Michigan non-compete? {#protectable-interests}
 
@@ -68,6 +96,8 @@ The Michigan Uniform Trade Secrets Act supplies the trade-secret overlay. A trad
 >
 > A Michigan covenant reaches only as far as the confidential information it reasonably protects and no further, so a restraint that sweeps in the general knowledge, skill, and experience the employee acquired on the job is enforceable only to the extent it guards real confidential information [^follmer-confidential-info][^borgiel-general-skill]. A confidentiality definition that carves out general skill, and a covenant tied to identified protectable interests rather than to the employee's expertise, keep the restraint on the enforceable side of that line; a covenant that would bar the employee from using ordinary professional ability is unenforceable to that extent.
 
+<a name="duration-limits"></a>
+
 ## How long and how broad can a Michigan non-compete be? {#duration-limits}
 
 **Short answer.** Michigan requires an employee non-compete to be reasonable in its duration, geographic area, and the type of employment or line of business it restricts [^mcl-774a-reasonable-scope]. Whether a covenant clears that bar is a question of law when the relevant facts are undisputed [^coates-question-of-law].
@@ -80,6 +110,8 @@ Reasonableness is fact-specific, but the outer bounds are clear: in *Mid Michiga
 > **Drafting note.**
 >
 > Duration, geography, and covered activity are measured against the specific interest the covenant protects, so a long default term copied from another form is tested against a market it was never sized to. An unlimited or open-ended client restriction is vulnerable as unreasonable, and a narrower, interest-matched scope is the one a court is more likely to leave standing [^mcl-774a-reasonable-scope][^mid-michigan-unlimited].
+
+<a name="continued-employment-consideration"></a>
 
 ## Is continued employment enough consideration for a Michigan non-compete? {#continued-employment-consideration}
 
@@ -94,6 +126,8 @@ The outcome in *QIS* is the cautionary part. The court agreed the agreement was 
 >
 > Continued employment alone is sufficient consideration for a Michigan covenant only where the worker is genuinely at will. Where the worker is a just-cause or contract employee, a covenant supported by nothing more than continued employment is void, because refusing to sign would not have been just cause for termination, so a covenant in that setting stands only on separate, identifiable consideration such as a signing or retention bonus, a raise, a promotion, or new confidential access [^qis-just-cause].
 
+<a name="court-narrowing"></a>
+
 ## Can a Michigan court rewrite or limit an overbroad non-compete? {#court-narrowing}
 
 **Short answer.** A Michigan court may limit an unreasonable non-compete to render it reasonable and then enforce it as limited under MCL 445.774a [^mcl-774a-court-may-limit][^mid-michigan-limited].
@@ -106,6 +140,8 @@ This power is real but discretionary, not guaranteed. In *Mid Michigan Medical B
 > **Drafting note.**
 >
 > MCL 445.774a lets a court limit an overbroad covenant, but the power is discretionary — the statute says a court *may* narrow a covenant, not that it must, and a court may decline to save one it views as punitive [^mcl-774a-court-may-limit][^mid-michigan-limited]. A covenant drawn to the minimum scope, geography, and duration the protectable interest requires does not depend on that discretion, while one that reaches wide on the assumption a judge will trim it is exposed if the judge declines. That same discretion shapes what an employer can safely tell third parties about the covenant: a notice to a prospective employer built on a restraint a court later narrows or refuses to enforce can expose the employer to a tortious-interference claim, so a disclosure keyed to the covenant as it would actually be enforced carries less risk than one keyed to its full drafted breadth [^mcl-774a-court-may-limit].
+
+<a name="business-to-business"></a>
 
 ## Are Michigan business-to-business or sale-of-business non-competes judged differently? {#business-to-business}
 
@@ -120,6 +156,8 @@ The rule of reason flows from the Michigan Antitrust Reform Act, which makes con
 >
 > An employee restrictive covenant and a covenant ancillary to the sale of a business or between businesses run on different tracks in Michigan: a genuine commercial covenant is judged under the antitrust rule of reason, not the MCL 445.774a duration-geography-and-line-of-business test [^innovation-rule-of-reason][^mcl-772-restraint]. A covenant that mislabels a business-to-business restraint as an employee covenant, or the reverse, is analyzed under the wrong standard, and a restraint sized to satisfy one framework can fail the other; an employee agreement kept clear of transaction-ancillary restraints leaves each covenant measured against the standard it was drafted for.
 
+<a name="physician-rules"></a>
+
 ## What special non-compete issues affect Michigan physicians? {#physician-rules}
 
 **Short answer.** Michigan does not categorically ban physician non-competes — they are analyzed under the ordinary MCL 445.774a reasonableness test, and *Borgiel* itself upheld a physician covenant [^borgiel-physician-upheld]. The distinctive problem is evidentiary, not categorical.
@@ -132,6 +170,8 @@ In *Isidore Steiner, DPM, PC v. Bonanni*, the Court of Appeals held that Michiga
 > **Drafting note.**
 >
 > Michigan applies no categorical physician rule: a physician covenant runs through the ordinary MCL 445.774a reasonable-competitive-business-interest test and can satisfy it [^borgiel-physician-upheld]. The distinctive Michigan problem is proof rather than validity — the physician-patient privilege can block discovery of nonparty patient information, so a covenant that reads well can still be hard to enforce where the employer's diversion case depends on patient records it cannot reach [^steiner-patient-privilege]. A radius and term sized to the interest protected, and an enforcement theory resting on non-privileged evidence of diversion, are what carry a physician restraint in practice rather than only on paper.
+
+<a name="trade-secret-overlay"></a>
 
 ## How does Michigan's trade-secret act interact with non-competes? {#trade-secret-overlay}
 
@@ -146,6 +186,8 @@ MUTSA has its own timing and fee rules that a non-compete does not. A misappropr
 >
 > Confidentiality and trade-secret protection run independent of any covenant and outlast it: a trade-secret obligation holds for as long as the information keeps the secrecy that makes it a trade secret, and the Michigan Uniform Trade Secrets Act supplies remedies for misappropriation whether or not a non-compete survives [^mutsa-displacement]. Return, deletion, and certification mechanics matter here because they are part of the reasonable secrecy efforts a trade secret requires, so a program that fails to reclaim confidential material can forfeit trade-secret status altogether. Fee exposure runs both ways: the non-compete statute carries no fee award, while the trade-secret act lets a court award fees to the prevailing party for a bad-faith misappropriation claim or willful and malicious misappropriation, so an aggressive or unfounded misappropriation theory carries its own downside [^mutsa-fees].
 
+<a name="choice-of-law-forum"></a>
+
 ## Will Michigan enforce a non-compete's choice-of-law or forum-selection clause? {#choice-of-law-forum}
 
 **Short answer.** A Michigan court may enforce a non-compete's Michigan forum-selection clause, as the Sixth Circuit held for the clause in *Stryker Corp. v. Ridgeway* [^stryker-michigan-clauses]. In *Barshaw v. Allegheny Performance Plastics, LLC*, the Court of Appeals held that, absent factors it found not germane to that appeal, a forum-selection clause may be considered separately from the contract's choice-of-law provision, and the Michigan court applies Michigan law to decide its effect [^barshaw-michigan-forum-law].
@@ -153,6 +195,8 @@ MUTSA has its own timing and fee rules that a non-compete does not. A misappropr
 But the clause type matters. In *Barshaw v. Allegheny Performance Plastics, LLC*, the Court of Appeals held that a Michigan court applies Michigan law to decide the effect of a forum-selection clause, even when the contract chooses another state's law for the merits [^barshaw-michigan-forum-law].
 
 "Under Michigan law, the Michigan forum-selection clause is valid and enforceable."[^stryker-michigan-clauses]
+
+<a name="extended-for-breach"></a>
 
 ## Does a Michigan non-compete toll or extend during breach or litigation? {#extended-for-breach}
 
@@ -164,6 +208,8 @@ The relevant backdrop cuts against assuming an automatic extension. MCL 445.774a
 > **Drafting note.**
 >
 > Whether a Michigan court will extend a covenant past its stated end date for a period of breach is unsettled, and the statutory text cuts against assuming it will: MCL 445.774a authorizes a court to limit an unreasonable covenant, not to expand one, and any extension is itself a restraint that must clear the same reasonableness test [^mcl-774a-tolling-backdrop][^coates-tolling-backdrop]. An extension-on-breach clause written as an open-ended toll that lengthens as litigation drags on invites the very unreasonableness the statute targets, while one bounded to the duration of the breach and tied to a legitimate interest stays inside the framework a court would apply as a question of law when the facts are undisputed.
+
+<a name="pending-reform"></a>
 
 ## What Michigan non-compete reform should employers watch? {#pending-reform}
 
@@ -180,6 +226,8 @@ A separate 2025 development affects onboarding paperwork that bundles covenants.
 >
 > A form or worker notice that treats HB 4040's ban as Michigan law misstates the governing test: unless the bill is enacted, a Michigan non-compete is measured by the reasonableness standard in MCL 445.774a, and an overstated notice can mislead workers about covenants that may still be enforceable [^mcl-774a-reform-baseline].
 
+<a name="employee-non-solicitation"></a>
+
 ## How does Michigan treat employee (anti-raiding) non-solicits? {#employee-non-solicitation}
 
 **Short answer.** Michigan's non-compete statute, MCL 445.774a, may not govern an employee non-solicitation covenant, because in *Total Quality, Inc. v. Fewless* the Court of Appeals noted that the defendants had cited no authority subjecting nonsolicitation agreements to it [^fewless-not-statute].
@@ -192,6 +240,8 @@ In *Total Quality, Inc. v. Fewless*, the nonsolicitation agreement barred a depa
 > **Practice note.**
 >
 > Because the statute does not govern, a Michigan employee non-solicit stands or falls on common-law reasonableness — a reasonable competitive business interest plus reasonable duration and scope. Aim it at a real competitive business interest, not at barring ordinary competition [^fewless-not-statute].
+
+<a name="federal-notices-and-pay-discussion"></a>
 
 ## What does federal law require a non-compete or confidentiality agreement in Michigan to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 

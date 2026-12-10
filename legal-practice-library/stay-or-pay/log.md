@@ -1,5 +1,8 @@
 # Stay Or Pay Update Log
 
+## 2026-12-09
+* **Update**: Move survey pages to /law-surveys (edcfad5)
+
 ## 2026-12-05
 * **Update**: stay-or-pay: neutral labels, map-key scope line, Maine limited, IL/WA penalty authority, NY earned/contingent/debt, overview middle example (380134a)
 * **Update**: stay-or-pay: Hudacs limits NY 193 separate-transaction bar to payments from wages; Maine 629 exceptions verbatim; NY opening split; Methodology scopes class-rule to contract defenses and names CBAs; key-note viewport check (review round 2) (ba7728f)
