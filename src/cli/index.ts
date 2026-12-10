@@ -12,16 +12,6 @@ import { createNumberingRenderCopy } from '../core/field-selector/numbering-rend
 import { FieldSelectorMetadataSchema } from '../core/metadata.js';
 import yaml from 'js-yaml';
 import { runScan } from '../commands/scan.js';
-import {
-  runChecklistCreate,
-  runChecklistList,
-  runChecklistShow,
-  runChecklistUpdate,
-  runChecklistRender,
-  runChecklistHistory,
-  runChecklistPatchValidate,
-  runChecklistPatchApply,
-} from '../commands/checklist.js';
 import { type MemoFormat } from '../core/employment/memo.js';
 import {
   loadAgreementTerms,
@@ -282,117 +272,6 @@ export function createProgram(): Command {
     .action((input: string, opts: { outputReplacements?: string }) => {
       runScan({ input, outputReplacements: opts.outputReplacements });
     });
-
-  // --- Checklist command ---
-
-  const checklistCmd = new Command('checklist');
-  checklistCmd.description('Work with closing checklists');
-
-  checklistCmd
-    .command('create')
-    .description('Initialize a new checklist in the state directory')
-    .argument('<deal-name>', 'Deal name for the checklist')
-    .option('-d, --data <json-file>', 'JSON file with initial checklist data (brownfield)')
-    .option('--values <json-file>', 'Alias for --data')
-    .action(async (dealName: string, opts: { data?: string; values?: string }) => {
-      await runChecklistCreate({ dealName, data: opts.data ?? opts.values });
-    });
-
-  checklistCmd
-    .command('list')
-    .description('List all checklists')
-    .action(async () => {
-      await runChecklistList();
-    });
-
-  checklistCmd
-    .command('show')
-    .description('Show current checklist state')
-    .argument('<name-or-id>', 'Deal name or UUID')
-    .option('--json', 'Print full JSON state')
-    .action(async (nameOrId: string, opts: { json?: boolean }) => {
-      await runChecklistShow({ nameOrId, json: opts.json });
-    });
-
-  checklistCmd
-    .command('update')
-    .description('Validate and apply a patch to a checklist (unified command)')
-    .argument('<name-or-id>', 'Deal name or UUID')
-    .requiredOption('-d, --data <json-file>', 'Patch envelope JSON file')
-    .action(async (nameOrId: string, opts: { data: string }) => {
-      await runChecklistUpdate({ nameOrId, data: opts.data });
-    });
-
-  checklistCmd
-    .command('render')
-    .description('Render a checklist to DOCX')
-    .argument('<name-or-id>', 'Deal name or UUID')
-    .option('-o, --output <path>', 'Output file path (default: closing-checklist.docx)')
-    .action(async (nameOrId: string, opts: { output?: string }) => {
-      await runChecklistRender({ nameOrId, output: opts.output });
-    });
-
-  checklistCmd
-    .command('history')
-    .description('Show update history for a checklist')
-    .argument('<name-or-id>', 'Deal name or UUID')
-    .action(async (nameOrId: string) => {
-      await runChecklistHistory({ nameOrId });
-    });
-
-  checklistCmd
-    .command('patch-validate')
-    .description('Validate a checklist patch against state (dry run, no mutation)')
-    .requiredOption('--state <json-file>', 'Checklist state JSON ({ checklist_id, revision, checklist })')
-    .requiredOption('--patch <json-file>', 'Patch envelope JSON file')
-    .option('-o, --output <json-file>', 'Output JSON path for validation result')
-    .option('--validation-store <json-file>', 'Persist validation artifacts to this JSON file')
-    .action(async (
-      opts: {
-        state: string;
-        patch: string;
-        output?: string;
-        validationStore?: string;
-      }
-    ) => {
-      await runChecklistPatchValidate({
-        state: opts.state,
-        patch: opts.patch,
-        output: opts.output,
-        validationStore: opts.validationStore,
-      });
-    });
-
-  checklistCmd
-    .command('patch-apply')
-    .description('Apply a previously validated checklist patch to state')
-    .requiredOption('--state <json-file>', 'Checklist state JSON ({ checklist_id, revision, checklist })')
-    .requiredOption('--request <json-file>', 'Patch apply request JSON ({ validation_id, patch })')
-    .option('-o, --output <json-file>', 'Output JSON path for apply result')
-    .option('--validation-store <json-file>', 'Validation artifact JSON store')
-    .option('--applied-store <json-file>', 'Applied patch JSON store')
-    .option('--proposed-store <json-file>', 'Proposed patch JSON store')
-    .action(async (
-      opts: {
-        state: string;
-        request: string;
-        output?: string;
-        validationStore?: string;
-        appliedStore?: string;
-        proposedStore?: string;
-      }
-    ) => {
-      await runChecklistPatchApply({
-        state: opts.state,
-        request: opts.request,
-        output: opts.output,
-        validationStore: opts.validationStore,
-        appliedStore: opts.appliedStore,
-        proposedStore: opts.proposedStore,
-      });
-    });
-
-  program.addCommand(checklistCmd);
 
   return program;
 }

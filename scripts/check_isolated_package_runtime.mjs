@@ -34,10 +34,6 @@ const packTargets = [
     name: '@open-agreements/contract-templates-mcp',
     dir: resolve(REPO_ROOT, 'packages/contract-templates-mcp'),
   },
-  {
-    name: '@open-agreements/checklist-mcp',
-    dir: resolve(REPO_ROOT, 'packages/checklist-mcp'),
-  },
 ];
 
 function run(command, args, options = {}) {
@@ -150,7 +146,6 @@ function resolveLocalBin(commandName, cwd) {
 function main() {
   run('npm', ['run', 'build'], { cwd: REPO_ROOT, timeout: 120000 });
   run('npm', ['run', 'build:contract-templates-mcp'], { cwd: REPO_ROOT, timeout: 120000 });
-  run('npm', ['run', 'build:checklist-mcp'], { cwd: REPO_ROOT, timeout: 120000 });
 
   const packed = packTargets.map(pack);
   const sandbox = mkdtempSync(join(tmpdir(), 'oa-isolated-runtime-'));
@@ -200,7 +195,6 @@ function main() {
     `], { cwd: sandbox, timeout: 30000 });
 
     assertMcpStartup('open-agreements-contract-templates-mcp', sandbox);
-    assertMcpStartup('open-agreements-checklist-mcp', sandbox);
     assertApapRuntime(sandbox);
 
     console.log('PASS isolated package runtime checks.');

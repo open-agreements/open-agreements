@@ -298,7 +298,6 @@ Internal repo-maintenance skills (marked `internal: true` in their SKILL.md meta
 |---------|-------------|
 | [open-agreements](https://www.npmjs.com/package/open-agreements) | Open-source legal template filling CLI and library |
 | [@open-agreements/contract-templates-mcp](https://github.com/open-agreements/open-agreements/blob/main/packages/contract-templates-mcp/README.md) | Local stdio MCP server for OpenAgreements template discovery and filling |
-| [@open-agreements/checklist-mcp](https://github.com/open-agreements/open-agreements/blob/main/packages/checklist-mcp/README.md) | Local stdio MCP server for OpenAgreements checklist memory operations |
 
 This file is generated from live repository metadata. Run
 `npm run generate:readme` after catalog metadata changes.

@@ -66,6 +66,11 @@ Allowed types include:
   maintained and were removed from this repository in December 2026. The npm
   package is marked deprecated; existing installs keep working but receive no
   updates.
+- `@open-agreements/checklist-mcp` (last published version 0.10.3) and the
+  `open-agreements checklist` CLI commands it shared code with were removed
+  from this repository in December 2026. Existing installs of the npm package
+  keep working but receive no updates. The closing-checklist template still
+  fills through `open-agreements fill` and the `fill_template` MCP tool.
 
 ## Skills Directory Publishing
 

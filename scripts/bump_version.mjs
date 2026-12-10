@@ -10,7 +10,6 @@
  * Updates:
  *   - package.json
  *   - packages/contract-templates-mcp/package.json
- *   - packages/checklist-mcp/package.json
  *   - .cursor-plugin/plugin.json
  *   - server.json (top-level version AND packages[].version)
  *   - package-lock.json (root version, via `npm install --package-lock-only`)
@@ -35,7 +34,6 @@ import { fileURLToPath } from "node:url";
 export const VERSION_FILES = [
   "package.json",
   "packages/contract-templates-mcp/package.json",
-  "packages/checklist-mcp/package.json",
   ".cursor-plugin/plugin.json",
 ];
 

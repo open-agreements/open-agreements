@@ -22,7 +22,7 @@ Please do not open a public GitHub issue for a suspected vulnerability until the
 ## In scope
 
 - The `open-agreements` npm package.
-- MCP server code under `packages/contract-templates-mcp/` and `packages/checklist-mcp/`.
+- MCP server code under `packages/contract-templates-mcp/`.
 - The template-fill pipeline.
 - Signing utilities.
 
