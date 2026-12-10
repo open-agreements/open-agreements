@@ -60,7 +60,6 @@ For local processing, register the servers you use:
 
 ```bash
 gemini mcp add --scope user contract-templates-mcp npx -- -y @open-agreements/contract-templates-mcp
-gemini mcp add --scope user contracts-workspace-mcp npx -- -y @open-agreements/contracts-workspace-mcp
 gemini mcp add --scope user checklist-mcp npx -- -y @open-agreements/checklist-mcp
 ```
 
@@ -95,5 +94,3 @@ The expected sequence is:
 6. leave acceptance and signature to a person.
 
 For direct automation without an agent, use the [CLI reference](reference/cli.md).
-For workspace folder planning and lifecycle status, see
-[Contracts Workspace](contracts-workspace.md).

@@ -1,7 +1,7 @@
 ---
 type: Case Excerpt
 title: 'Janus v. AFSCME, 585 U.S. 878 (2018)'
-description: 'Janus v. AFSCME, 585 U.S. 878 (2018) — quoted in 6 document(s).'
+description: 'Janus v. AFSCME, 585 U.S. 878 (2018) — quoted in 7 document(s).'
 citation: 'Janus v. AFSCME, 585 U.S. 878 (2018)'
 resource: 'https://www.govinfo.gov/content/pkg/USREPORTS-585/pdf/USREPORTS-585-878.pdf'
 timestamp: '2026-12-09'
@@ -10,6 +10,8 @@ document_references:
     resource: 'https://openagreements.org/practice-guides/right-to-work/us/alabama'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/right-to-work/us/alaska'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/right-to-work/us/arizona'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/right-to-work/us/california'
   - type: State Law Practice Guide
@@ -27,7 +29,7 @@ tags:
 
 *Janus v. AFSCME, 585 U.S. 878 (2018)*
 
-Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 7 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -45,8 +47,8 @@ Supporting case-law excerpt. Quoted across 6 document(s) in the OpenAgreements l
 > Under Illinois law, if a public-sector collective-bargaining agreement includes an agency-fee provision and the union certifes to the employer the amount of the fee, that amount is automatically deducted from the nonmember's wages. § 315/6(e). No form of employee consent is required. This procedure violates the First Amendment and cannot continue. Neither an agency fee nor any other payment to the union may be deducted from a nonmember's wages, nor may any other attempt be made to collect such a payment, unless the employee affrmatively consents to pay.
 
 - supports: `public-and-transportation-workers`
-- source_cards: `texas-us-janus-correct-public-and-transportation-workers`
-- cited_by: [Union membership and right-to-work in Texas](../right-to-work/us/texas.md)
+- source_cards: `az-public-and-transportation-workers-janus-under-illinois-law-if-a-authority`, `texas-us-janus-correct-public-and-transportation-workers`
+- cited_by: [Union membership and right-to-work in Arizona](../right-to-work/us/arizona.md), [Union membership and right-to-work in Texas](../right-to-work/us/texas.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USREPORTS-585/pdf/USREPORTS-585-878.pdf>
 
 ### janus-v-afscme-585-u-s-878-2018-under-illinois-law-if-a-public-sector-43e52d79 {#janus-v-afscme-585-u-s-878-2018-under-illinois-law-if-a-public-sector-43e52d79}

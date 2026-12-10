@@ -1,9 +1,13 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Apply editorial review to Arizona employment guides (41e5231)
+
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
 * **Update**: Apply editorial review to California employment guides (0276a0d)
 * **Update**: Verify additional Alaska municipal and federal coverage (0532539)
+* **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Address California claim review and refine source excerpts (1054ec5)
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Apply editorial review to California employment guides (297d1e3)
@@ -12,20 +16,27 @@
 * **Update**: Apply editorial review to California employment guides (46fb083)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
+* **Update**: Preserve employer discretion over Arizona voting leave hours (7a06177)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
+* **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: State voting leave eligibility and advance application together (988b30e)
 * **Update**: Match Alaska voting and screening rules to their scope (9cba81c)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
+* **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
 * **Update**: Address California employment guide review findings (b3ed92d)
 * **Update**: Carry material qualifications into California opening claims (c2309c0)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify Fairbanks employment coverage and repair audit findings (cc3d4c9)
 * **Update**: Document Texas state agency voting and parental leave pay and federal hemp test rules (cf665e8)
+* **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Qualify leave and break claims on independent review (df21e73)
+* **Update**: Keep scoped absences alongside cited Arizona answers (e97666c)
 * **Update**: Apply editorial review to New Jersey employment guides (fd5ac46)
 
 ## 2026-12-08

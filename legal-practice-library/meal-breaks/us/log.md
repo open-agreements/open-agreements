@@ -1,8 +1,12 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Apply editorial review to Arizona employment guides (41e5231)
+
 ## 2026-12-09
 * **Update**: Apply editorial review to California employment guides (0276a0d)
 * **Update**: Apply editorial review to Alabama employment guides (06dad94)
+* **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Address California claim review and refine source excerpts (1054ec5)
 * **Update**: Pin four narrowed California statements to their exact terms (1104613)
 * **Update**: Clarify California duty-free breaks and fix the opinion deep link (13db1ff)
@@ -19,15 +23,19 @@
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
+* **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
 * **Update**: Scope Alaska youth breaks and combined leave statements (a10e6ba)
+* **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
 * **Update**: Address California employment guide review findings (b3ed92d)
 * **Update**: Carry material qualifications into California opening claims (c2309c0)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Apply editorial review to Arizona employment guides (ca272d8)
+* **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Apply editorial review to Alaska employment guides (d44ab27)
 * **Update**: Address California employee rights review findings (db7ebf3)
 

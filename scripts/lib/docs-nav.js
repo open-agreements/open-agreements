@@ -18,7 +18,6 @@ export default function () {
       items: [
         { title: "Use Legal Content", slug: "workflows/use-legal-content" },
         { title: "Connect an AI Agent", slug: "using-with-ai-agents" },
-        { title: "Contracts Workspace", slug: "contracts-workspace" },
       ],
     },
     {

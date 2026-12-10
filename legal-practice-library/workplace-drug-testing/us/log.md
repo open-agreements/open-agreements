@@ -1,9 +1,13 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Apply editorial review to Arizona employment guides (41e5231)
+
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
 * **Update**: Apply editorial review to California employment guides (0276a0d)
 * **Update**: Apply editorial review to Alabama employment guides (06dad94)
+* **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Include conditions on Alaska testing and dues deductions (0f7f1a9)
 * **Update**: Address California claim review and refine source excerpts (1054ec5)
 * **Update**: Pin four narrowed California statements to their exact terms (1104613)
@@ -20,11 +24,14 @@
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Clarify California authority scope and update freshness profiles (603a95d)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
+* **Update**: Tighten Arizona claims after independent review (6d578be)
 * **Update**: Bind Juneau leave and federal screening to complete qualifications (6fe1490)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
 * **Update**: Carry the San Francisco sample and record safeguards into the test answer (854bb76)
+* **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Match Alaska voting and screening rules to their scope (9cba81c)
+* **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
@@ -32,8 +39,10 @@
 * **Update**: Address California employment guide review findings (b3ed92d)
 * **Update**: Specify written request for Alaska test results (c2ec01c)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify the complete drug testing exceptions and remedies (cbc89f8)
 * **Update**: Document Texas state agency voting and parental leave pay and federal hemp test rules (cf665e8)
+* **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Address California employee rights review findings (db7ebf3)
 * **Update**: Apply editorial review to New Jersey employment guides (fd5ac46)
 
