@@ -34,9 +34,13 @@ describe('README generation', () => {
 
       // Stable headings sourced from the checked-in template.
       expect(first).toContain('## What OpenAgreements does');
-      expect(first).toContain('## Fill your first agreement');
-      expect(first).toContain('## Understand the workflow');
-      expect(first).toContain('docs/quickstart.md');
+      expect(first).toContain('## Find legal guidance');
+      expect(first).toContain('## Fill a template with the CLI or MCP');
+      expect(first).toContain('docs/installation.md');
+
+      // Content library front door: no fill walkthrough or install commands.
+      expect(first).not.toContain('## Fill your first agreement');
+      expect(first).not.toContain('npm install -g');
 
       // Exhaustive inventories live in the generated reference, not the front door.
       expect(first).not.toContain('## Available Templates');
