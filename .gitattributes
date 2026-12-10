@@ -1,0 +1,4 @@
+# GitHub Linguist hints only: no storage, line-ending, diff, or merge settings.
+# .mdoc defaults to Roff in Linguist; these files are Markdoc, so count them as Markdown.
+*.mdoc linguist-language=Markdown
+*.mdoc linguist-detectable
