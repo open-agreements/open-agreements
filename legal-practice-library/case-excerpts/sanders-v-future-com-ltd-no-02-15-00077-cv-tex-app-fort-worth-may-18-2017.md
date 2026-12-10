@@ -5,13 +5,15 @@ title: >-
   2017)
 description: >-
   Sanders v. Future Com, Ltd., No. 02-15-00077-CV, 2017 WL 2180706 (Tex.
-  App.—Fort Worth May 18, 2017, no pet.). — quoted in 1 document(s).
+  App.—Fort Worth May 18, 2017, no pet.). — quoted in 2 document(s).
 citation: >-
   Sanders v. Future Com, Ltd., No. 02-15-00077-CV, 2017 WL 2180706 (Tex.
   App.—Fort Worth May 18, 2017, no pet.).
 resource: 'https://cases.justia.com/texas/second-court-of-appeals/2017-02-15-00077-cv.pdf'
 timestamp: '2026-09-10'
 document_references:
+  - type: Law Topic
+    resource: 'https://openagreements.org/practice-guides/stay-or-pay/us'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/texas'
 tags:
@@ -23,7 +25,7 @@ tags:
 
 *Sanders v. Future Com, Ltd., No. 02-15-00077-CV, 2017 WL 2180706 (Tex. App.—Fort Worth May 18, 2017, no pet.).*
 
-Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -31,9 +33,9 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 
 > Because we hold that Sanders's employment contract required him to reimburse Future Com for any training costs it incurred in the twelve months prior to Sanders's resignation, that Future Com established its entitlement to permanent injunctive relief, and that Sanders was not entitled to attorney's fees, we affirm the trial court's judgment.
 
-- supports: `clawback-earned-comp`, `repayment-enforceability`, `training-repayment`
-- source_cards: `sanders-v-future-com-2017`, `sanders-v-future-com-2017-clawback`, `sanders-v-future-com-2017-training`
-- cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
+- supports: `clawback-earned-comp`, `drafting-spine`, `repayment-enforceability`, `three-regimes`, `training-repayment`
+- source_cards: `sanders-v-future-com-2017`, `sanders-v-future-com-2017-clawback`, `sanders-v-future-com-2017-training`, `texas-sanders-stay-or-pay`, `texas-sanders-stay-or-pay-drafting`
+- cited_by: [Stay-or-Pay and Employee Repayment: When a Worker Can Be Made to Pay an Employer Back Across the United States](../stay-or-pay/us.md), [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://cases.justia.com/texas/second-court-of-appeals/2017-02-15-00077-cv.pdf>
 
 ### sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-in-reaching-this-conclusion-we-do-ddc42abc {#sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-in-reaching-this-conclusion-we-do-ddc42abc}
