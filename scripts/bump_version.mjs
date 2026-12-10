@@ -9,7 +9,6 @@
  *
  * Updates:
  *   - package.json
- *   - packages/contracts-workspace-mcp/package.json
  *   - packages/contract-templates-mcp/package.json
  *   - packages/checklist-mcp/package.json
  *   - .cursor-plugin/plugin.json
@@ -35,7 +34,6 @@ import { fileURLToPath } from "node:url";
 
 export const VERSION_FILES = [
   "package.json",
-  "packages/contracts-workspace-mcp/package.json",
   "packages/contract-templates-mcp/package.json",
   "packages/checklist-mcp/package.json",
   ".cursor-plugin/plugin.json",

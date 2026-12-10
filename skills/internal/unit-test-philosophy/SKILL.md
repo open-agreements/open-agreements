@@ -25,7 +25,7 @@ catalog_order: 20
 
 ## Use this skill when
 - A request asks to add tests, improve coverage, or harden regressions.
-- A change touches `src/`, `integration-tests/`, `packages/contracts-workspace`, or `packages/contracts-workspace-mcp`.
+- A change touches `src/`, `integration-tests/`, or `packages/`.
 - You need readable Allure behavior specs.
 
 ## Core philosophy
