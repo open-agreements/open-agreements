@@ -23,14 +23,14 @@ Please do not open a public GitHub issue for a suspected vulnerability until the
 
 ## Threat model for the local MCP server
 
-The MCP servers in this repository (`contract-templates-mcp` and
-`checklist-mcp`) run over stdio on your own machine, with your own file
-permissions. They open no network listener.
+The MCP server in this repository, `contract-templates-mcp`, runs over stdio
+on your own machine, with your own file permissions. It opens no network
+listener.
 
 The realistic risk is an AI client that has been steered by untrusted content
-(for example, a document or web page it read) into asking a server to write a
+(for example, a document or web page it read) into asking the server to write a
 DOCX to a path you did not intend, such as over an existing file.
-`contract-templates-mcp` has two mitigations for its `fill_template` and
+The server has two mitigations for its `fill_template` and
 `create_apap_agreement_docx` tools:
 
 - **No overwrite by default.** If anything already exists at the requested
@@ -54,7 +54,6 @@ What this does not defend against:
   for a symlink after the check.
 - A client, or you, choosing `overwrite: true` for a path inside the allowed
   area.
-- `checklist-mcp`, which does not yet have these mitigations.
 
 ## Out of scope
 
