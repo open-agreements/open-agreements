@@ -2,7 +2,7 @@
 type: Law Survey
 title: U.S. invention-assignment survey
 description: State-by-state comparison matrix for invention-assignment.
-resource: 'https://openagreements.org/surveys/invention-assignment/us'
+resource: 'https://openagreements.org/law-surveys/invention-assignment/us'
 tags:
   - invention-assignment
   - survey

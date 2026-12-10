@@ -144,7 +144,7 @@ function renderLawSurveys() {
   const library = buildLibrary({ rootDir: root });
   const lines = [];
   lines.push(
-    "Side-by-side comparison tables across jurisdictions. The web pages also publish machine-readable `.json` and `.csv` twins (append `.json` / `.csv`, e.g. `/surveys/non-compete/us.csv`).",
+    "Side-by-side comparison tables across jurisdictions. The web pages also publish machine-readable `.json` and `.csv` twins (append `.json` / `.csv`, e.g. `/law-surveys/non-compete/us.csv`).",
   );
   lines.push("");
   lines.push(
