@@ -2,7 +2,7 @@
 type: Law Survey
 title: U.S. Employee Expense Reimbursement Survey
 description: State-by-state comparison matrix for expense-reimbursement.
-resource: 'https://openagreements.org/surveys/expense-reimbursement/us'
+resource: 'https://openagreements.org/law-surveys/expense-reimbursement/us'
 tags:
   - expense-reimbursement
   - survey

@@ -2,7 +2,7 @@
 type: Law Survey
 title: Worldwide Non-Compete Survey
 description: Worldwide comparison matrix for non-compete.
-resource: 'https://openagreements.org/surveys/non-compete/worldwide'
+resource: 'https://openagreements.org/law-surveys/non-compete/worldwide'
 tags:
   - non-compete
   - survey

@@ -2,7 +2,7 @@
 type: Law Survey
 title: U.S. Stay-or-Pay & Employee Repayment Survey
 description: State-by-state comparison matrix for stay-or-pay.
-resource: 'https://openagreements.org/surveys/stay-or-pay/us'
+resource: 'https://openagreements.org/law-surveys/stay-or-pay/us'
 tags:
   - stay-or-pay
   - survey

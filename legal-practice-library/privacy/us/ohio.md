@@ -22,7 +22,7 @@ Ohio has no comprehensive consumer-privacy law. The main Ohio rules are the 45-d
 
 **Short answer.** Our review found no comprehensive Ohio consumer-privacy law; instead, Ohio law requires notice of qualifying data breaches, bans deceptive acts in consumer transactions, and gives a lawsuit defense to businesses with a qualifying cybersecurity program [^q1-breach-duty] [^q1-cspa-deception] [^q1-dpa-defense].
 The breach-notice law requires a person or business that owns or licenses computerized personal information to notify Ohio residents of a qualifying data breach [^q1-breach-duty]; some health-care and financial organizations are exempt [^q1-exempt-hipaa] [^q1-exempt-fi]. The Ohio Data Protection Act gives a business with a qualifying written cybersecurity program a defense to tort claims that blame a data breach on weak security [^q1-dpa-defense]. Federal law adds the FTC Act, GLBA for financial institutions, HIPAA for covered health entities, and COPPA for websites and online services directed to children [^q1-ftc5] [^q1-glba-notice] [^q1-hipaa-notice] [^q1-coppa-notice].
-A multistate business must also comply with each other state's privacy law that applies to it; the [50-state consumer privacy survey](/surveys/privacy/us) compares them.
+A multistate business must also comply with each other state's privacy law that applies to it; the [50-state consumer privacy survey](/law-surveys/privacy/us) compares them.
 
 Our review found no Ohio statute that gives residents a general right to see, delete, correct, or move their personal data, or to opt out of data sales or targeted ads. It found no universal opt-out-signal rule and no general duty to give notice at collection, get consent, or run data-protection assessments.
 
