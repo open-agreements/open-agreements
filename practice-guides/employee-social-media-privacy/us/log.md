@@ -1,9 +1,13 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Apply editorial review to Arizona employment guides (41e5231)
+
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
 * **Update**: Apply editorial review to California employment guides (0276a0d)
 * **Update**: Verify additional Alaska municipal and federal coverage (0532539)
+* **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
 * **Update**: Limit social account conclusions to the cited federal provision (268463c)
@@ -14,10 +18,13 @@
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
+* **Update**: Tighten Arizona claims after independent review (6d578be)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
+* **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: Document Arizona at-will authority and review dispositions (96e09b5)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
@@ -27,10 +34,13 @@
 * **Update**: Carry material qualifications into California opening claims (c2309c0)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
 * **Update**: Preserve pregnancy leave qualification and answer evidence (c411703)
+* **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify Fairbanks employment coverage and repair audit findings (cc3d4c9)
+* **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Apply editorial review to Alaska employment guides (d44ab27)
 * **Update**: Address California employee rights review findings (db7ebf3)
 * **Update**: Qualify leave and break claims on independent review (df21e73)
+* **Update**: Keep scoped absences alongside cited Arizona answers (e97666c)
 
 ## 2026-12-08
 * **Update**: Align Alabama guide citations with the published authorities (00119da)

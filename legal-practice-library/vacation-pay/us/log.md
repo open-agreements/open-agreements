@@ -1,10 +1,14 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Apply editorial review to Arizona employment guides (41e5231)
+
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
 * **Update**: Apply editorial review to California employment guides (0276a0d)
 * **Update**: Verify additional Alaska municipal and federal coverage (0532539)
 * **Update**: Apply editorial review to Alabama employment guides (06dad94)
+* **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Address California claim review and refine source excerpts (1054ec5)
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
@@ -16,6 +20,7 @@
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
+* **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Match Alaska voting and screening rules to their scope (9cba81c)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
@@ -25,10 +30,13 @@
 * **Update**: Lead with cited conclusions and preserve scoped statutory absences (bfc50c9)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
 * **Update**: Preserve pregnancy leave qualification and answer evidence (c411703)
+* **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify Fairbanks employment coverage and repair audit findings (cc3d4c9)
+* **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Apply editorial review to Alaska employment guides (d44ab27)
 * **Update**: Keep the vacation payout answer self-contained (d9245e6)
 * **Update**: Address California employee rights review findings (db7ebf3)
+* **Update**: Keep scoped absences alongside cited Arizona answers (e97666c)
 * **Update**: Apply editorial review to New Jersey employment guides (fd5ac46)
 
 ## 2026-12-08

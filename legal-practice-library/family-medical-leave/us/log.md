@@ -1,10 +1,14 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Apply editorial review to Arizona employment guides (41e5231)
+
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
 * **Update**: Apply editorial review to California employment guides (0276a0d)
 * **Update**: Verify additional Alaska municipal and federal coverage (0532539)
 * **Update**: Apply editorial review to Alabama employment guides (06dad94)
+* **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Address California claim review and refine source excerpts (1054ec5)
 * **Update**: Pin four narrowed California statements to their exact terms (1104613)
 * **Update**: Cite the separate federal family leave health benefit rule (1837ef8)
@@ -12,6 +16,7 @@
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
+* **Update**: Pin Arizona FMLA notice and pilot coordination to governing rules (421572d)
 * **Update**: Tighten California coverage and entitlement conditions (45de824)
 * **Update**: Apply editorial review to California employment guides (46fb083)
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
@@ -21,8 +26,10 @@
 * **Update**: Bind Juneau leave and federal screening to complete qualifications (6fe1490)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
+* **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
+* **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
@@ -32,8 +39,10 @@
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
 * **Update**: Preserve pregnancy leave qualification and answer evidence (c411703)
 * **Update**: Qualify Alaska public and Juneau parental leave rules (c627d58)
+* **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify Fairbanks employment coverage and repair audit findings (cc3d4c9)
 * **Update**: Document Texas state agency voting and parental leave pay and federal hemp test rules (cf665e8)
+* **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Apply editorial review to Alaska employment guides (d44ab27)
 * **Update**: Address California employee rights review findings (db7ebf3)
 * **Update**: Qualify leave and break claims on independent review (df21e73)
