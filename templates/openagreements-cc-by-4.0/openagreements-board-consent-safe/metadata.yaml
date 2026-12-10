@@ -8,7 +8,7 @@ license: CC-BY-4.0
 allow_derivatives: true
 distribution: bundled
 artifact_type: template
-attribution_text: Licensed under CC BY 4.0.
+attribution_text: Authored by OpenAgreements contributors. Licensed under CC BY 4.0.
 fields:
   - name: company_name
     type: string

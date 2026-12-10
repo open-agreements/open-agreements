@@ -311,7 +311,7 @@
           "required": true,
           "section": "Legal",
           "description": "State or jurisdiction whose laws govern the agreement",
-          "default": "California",
+          "default": null,
           "default_value_rationale": null
         },
         {
@@ -320,7 +320,7 @@
           "required": true,
           "section": "Legal",
           "description": "Courts with jurisdiction over disputes",
-          "default": "courts located in San Francisco, California",
+          "default": null,
           "default_value_rationale": null
         },
         {
@@ -329,7 +329,7 @@
           "required": false,
           "section": "Terms",
           "description": "Type of rights in deliverables: \"licensed\" or \"assigned\"",
-          "default": "licensed",
+          "default": null,
           "default_value_rationale": null
         }
       ]
@@ -16364,7 +16364,7 @@
       "license": "CC-BY-4.0",
       "source_url": "https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-board-consent-safe",
       "source": "OpenAgreements",
-      "attribution_text": "Licensed under CC BY 4.0.",
+      "attribution_text": "Authored by OpenAgreements contributors. Licensed under CC BY 4.0.",
       "allow_derivatives": true,
       "distribution": "bundled",
       "artifact_type": "template",
@@ -21166,7 +21166,7 @@
       "license": "CC-BY-4.0",
       "source_url": "https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-privacy-policy",
       "source": "OpenAgreements",
-      "attribution_text": "Licensed under CC BY 4.0.",
+      "attribution_text": "Authored by OpenAgreements contributors. Licensed under CC BY 4.0.",
       "allow_derivatives": true,
       "distribution": "bundled",
       "artifact_type": "template",
