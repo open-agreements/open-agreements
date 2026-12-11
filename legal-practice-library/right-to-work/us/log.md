@@ -1,7 +1,14 @@
 # Us Update Log
 
 ## 2026-12-10
+* **Update**: Apply editorial review to Arkansas employment guides (0f926c4)
+* **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
+* **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
+* **Update**: Apply editorial review to Illinois employment guides (628b2e9)
+* **Update**: Apply editorial review to Illinois employment guides (6677a74)
+* **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Illinois employment guides (a936356)
 
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
@@ -13,18 +20,24 @@
 * **Update**: Narrow California short-shift and union-security statements (13ec35c)
 * **Update**: Explain California safe-time proof and drug-testing remedies (1479a6e)
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
+* **Update**: Clarify Arkansas exception scope and quotation context (1ed95b2)
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
+* **Update**: Explain Illinois pumping accommodation remedies and paid-leave bargaining coverage (27bdbb5)
 * **Update**: Apply editorial review to California employment guides (297d1e3)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
 * **Update**: Clarify Alaska vacation and union dues source limits (4b64211)
+* **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
+* **Update**: Keep each revised guide opening to a single sourced sentence (69d2038)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
+* **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
 * **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
@@ -35,6 +48,7 @@
 * **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Apply editorial review to Alaska employment guides (d44ab27)
 * **Update**: Address California employee rights review findings (db7ebf3)
+* **Update**: Correct Illinois employment answers and prepare eleven guide routes (f594ddc)
 
 ## 2026-12-08
 * **Update**: Align Alabama guide citations with the published authorities (00119da)
@@ -42,6 +56,7 @@
 * **Update**: Resolve Texas guide citation and coverage review findings (0f2b2e2)
 * **Update**: Correct New Jersey employment answers and prepare eleven guide routes (0ff9e83)
 * **Update**: Resolve Alabama employment guide third review (449ac0a)
+* **Update**: Use the registered Illinois guide title accents (4b4d7d7)
 * **Update**: Resolve Alabama employment guide peer review (5117894)
 * **Update**: Correct Texas leave and union evidence after unit review (545c311)
 * **Update**: Ground Alabama school sick pay and clarify worker-specific answers (55a008e)
@@ -52,6 +67,7 @@
 * **Update**: Use semantic source IDs and Texas guide title accents (9f8260a)
 * **Update**: Resolve Alabama employment guide follow-up review (a4be2f5)
 * **Update**: Record independent Alabama claim and evidence audits (b07d9b1)
+* **Update**: Add draft Illinois employee rights guides (b9df367)
 * **Update**: Enable the eleven New York employment guide routes (c40fddc)
 * **Update**: Draft Alabama employment rights guides (d91b631)
 * **Update**: Resolve Texas employment guide review findings (eeb2302)

@@ -1,5 +1,13 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Correct California stay-or-pay checklist contract cutoff (22a70dc)
+* **Update**: Point the checklist’s date item to the cited statutory rules (418e959)
+* **Update**: Clarify North Dakota’s seller and anti-raiding limits (5db5958)
+* **Update**: List Indiana physician non-compete exit protections (9699539)
+* **Update**: Align remaining California checklist references with the 2027 cutoff (b5ad0c3)
+* **Update**: Date Colorado’s 2027 restrictive-covenant thresholds (f7e4a44)
+
 ## 2026-12-06
 * **Update**: Washington non-compete guide: add the Jan. 1, 2027 earnings thresholds before the June 30 ban (#4258) (98fb3b5)
 

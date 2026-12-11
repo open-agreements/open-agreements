@@ -2,11 +2,11 @@
 type: Case Excerpt
 title: 'Steffes v. Fond du Lac Regional Clinic, S.C.'
 description: >-
-  Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review
-  filed). — quoted in 2 document(s).
+  Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (review denied, Nov.
+  10, 2026). — quoted in 2 document(s).
 citation: >-
-  Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review
-  filed).
+  Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (review denied, Nov.
+  10, 2026).
 resource: >-
   https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=1122745
 timestamp: '2026-11-28'
@@ -22,7 +22,7 @@ tags:
 
 # Steffes v. Fond du Lac Regional Clinic, S.C.
 
-*Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (petition for review filed).*
+*Steffes v. Fond du Lac Reg'l Clinic, S.C., 2026 WI App 35 (review denied, Nov. 10, 2026).*
 
 Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 

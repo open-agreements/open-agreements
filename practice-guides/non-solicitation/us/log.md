@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Date Colorado customer non-solicitation benchmarks in the dedicated guide (c8563fe)
+
 ## 2026-12-05
 * **Update**: Enable publication for the reviewed state guides (15018a0)
 * **Update**: Publish employee non-solicitation guides for the remaining states (559c84f)
