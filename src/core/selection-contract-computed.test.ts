@@ -1,8 +1,9 @@
 import { afterEach, describe, expect } from 'vitest';
 import { itAllure } from '../../integration-tests/helpers/allure-test.js';
+import { BONTERMS, COMMON_PAPER, fixtureTemplate } from '../../integration-tests/helpers/selection-contract-templates.js';
 import { appendFileSync, cpSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { join } from 'node:path';
 import AdmZip from 'adm-zip';
 import { DOMParser } from '@xmldom/xmldom';
 import { getParagraphText } from '@usejunior/docx-core';
@@ -11,8 +12,8 @@ import { BLANK_PLACEHOLDER } from './fill-utils.js';
 
 const it = itAllure.epic('Filling & Rendering').withLabels({ feature: 'Declarative contracts' });
 
-const bontermsDir = resolve('templates/bonterms-cc0-1.0/bonterms-mutual-nda');
-const csaDir = resolve('templates/common-paper-cc-by-4.0/common-paper-cloud-service-agreement');
+const bontermsDir = fixtureTemplate(BONTERMS, 'bonterms-mutual-nda');
+const csaDir = fixtureTemplate(COMMON_PAPER, 'common-paper-cloud-service-agreement');
 const derivedTargets = new Set([
   'party_1_signatory_name_and_title', 'party_2_signatory_name_and_title',
   'party_1_notice_email_check', 'party_1_notice_postal_check',
@@ -220,13 +221,13 @@ describe('computed display rules compile from actual third-party templates', () 
     expect(tampered.rules.length).toBeGreaterThan(0);
     tampered.rules.reverse();
     await expect(fillSelectionContract(csaDir, tampered, representativeValues(contract), outputPath('tampered-contract')))
-      .rejects.toThrow(/contract\/source mismatch|regenerate and verify/i);
+      .rejects.toThrow('Contract/source mismatch; regenerate and verify');
 
     const copied = temporaryDirectory('oa-computed-source-');
     cpSync(bontermsDir, copied, { recursive: true });
     const copiedContract = await compileSelectionContract(copied);
     appendFileSync(join(copied, 'metadata.yaml'), '\n# synthetic source drift\n');
     await expect(fillSelectionContract(copied, copiedContract, representativeValues(copiedContract), outputPath('tampered-source')))
-      .rejects.toThrow(/contract\/source mismatch|regenerate and verify/i);
+      .rejects.toThrow('Contract/source mismatch; regenerate and verify');
   });
 });

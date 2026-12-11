@@ -18,9 +18,8 @@
  * generate_employment_templates_libreoffice.mjs) but deliberately stay out:
  * they need LibreOffice, are slow, and DOCX is a zip whose bytes are not stable
  * across runs, so a git-diff freshness gate would false-positive. They are
- * gated instead by template-preview-gate (check:template-previews,
- * check:docx-structure) and preview-freshness-gate, which check structure and
- * preview currency rather than byte-for-byte regeneration.
+ * gated instead by check:docx-structure (in the validate job), which checks
+ * structure rather than byte-for-byte regeneration.
  *
  * Also not registered: generate_concerto_types.mjs writes untracked build
  * product (concerto/generated/), so there is nothing to drift.

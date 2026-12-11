@@ -1,13 +1,16 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { join } from 'node:path';
 import { compileSelectionContract } from '../src/core/selection-contract.js';
 import { selectionReferenceInputs, verifyThirdpartyTemplate } from './verify-thirdparty-contracts.js';
 import { seconds } from '../integration-tests/helpers/timeouts.js';
+import { COMMON_PAPER, fixtureTemplate } from '../integration-tests/helpers/selection-contract-templates.js';
 
-const orderForm = resolve('templates/common-paper-cc-by-4.0/common-paper-order-form');
-const businessAssociate = resolve('templates/common-paper-cc-by-4.0/common-paper-business-associate-agreement');
+// Frozen copies; live templates are checked by `npm run check:selection-contract-live`.
+
+const orderForm = fixtureTemplate(COMMON_PAPER, 'common-paper-order-form');
+const businessAssociate = fixtureTemplate(COMMON_PAPER, 'common-paper-business-associate-agreement');
 const temporaryPaths: string[] = [];
 
 afterEach(() => {

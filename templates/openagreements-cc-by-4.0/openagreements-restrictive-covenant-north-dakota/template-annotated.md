@@ -150,7 +150,7 @@ For an employee who primarily lives and works in North Dakota, a foreign choice-
 
 ### The narrow anti-raiding shelter
 
-An employee non-solicitation covenant clears § 9-08-06 only in the narrow anti-raiding shape the North Dakota Supreme Court left standing: one that penalizes soliciting or influencing an employee to leave, reaches only colleagues the departing worker actually worked with, and leaves the worker free to compete. A version that bars hiring without solicitation, sweeps in the whole workforce, or shades into competing for customers loses that shelter and falls back into the void rule as a restraint of trade. The shelter is also only as strong as the proof: even a lawful anti-raiding clause yields no injunction on a record devoid of competent evidence of actual solicitation.
+A clause that restricts hiring without proof of solicitation risks extending beyond the provision upheld in _Warner_. The court upheld a promise against soliciting or seeking to influence any company employee to leave for a competitor. Whether the employee had been induced to leave or had approached the departing worker independently remained in dispute. Even a valid anti-raiding clause may yield no injunction without competent evidence of actual solicitation.
 
 ### Protection routed through trade-secret and loyalty tools
 

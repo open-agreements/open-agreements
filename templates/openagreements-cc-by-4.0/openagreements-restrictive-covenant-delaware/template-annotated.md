@@ -207,13 +207,13 @@ Drafting and enforceability considerations for this template, from the related p
 
 Every covenant in a Delaware agreement stands or falls on the Court of Chancery's three-part review — reasonable in geographic scope and temporal duration, advancing a legitimate economic interest, and surviving a balancing of the equities — and the court reviews the restraint holistically, weighing each dimension and how it operates alongside every other restriction in the contract. Because the review reaches every dimension, added duration is measured too: a tolling extension that lengthens a restricted period during a breach is itself more duration the same holistic review weighs, so an open-ended or indefinite extension is exposed like any other overbroad term. Adequate consideration establishes only that a covenant is supported, not that it is reasonable, and even injunctive relief presupposes a covenant that first survives this review — a restraint that fails it is not rescued by a strong consideration recital or an irreparable-harm stipulation.
 
-### Sale-of-business scope
-
-A Delaware M&A covenant reaches only as far as the acquired business and the goodwill actually purchased; buyer-family affiliate language that sweeps in unrelated legacy businesses exceeds the interest bought in the transaction and is exposed to the same refusal to blue-pencil that governs employment covenants. The same goodwill match follows the covenant when it is assigned: a successor whose business does not correspond to the goodwill and confidential information the covenant was written to protect inherits the covenant's posture and may find it harder to enforce in its hands.
-
 ### Formation-stage consideration
 
 Delaware measures consideration at the moment a covenant is formed, not at enforcement, so a covenant supported when signed is not unwound by a later forfeiture or change in benefits — and a covenant re-papered by amendment is its own formation event, which is why the value that moved at each signing is worth recording. Continued at-will employment can supply that consideration where signing is a condition of keeping the position, but a bare adequacy recital does less work than the specific value named: adequacy is not irrelevant, because the balancing of the equities still lets a court weigh how much the employee actually received against the breadth of the restraint.
+
+### Sale-of-business scope
+
+A Delaware M&A covenant reaches only as far as the acquired business and the goodwill actually purchased; buyer-family affiliate language that sweeps in unrelated legacy businesses exceeds the interest bought in the transaction and is exposed to the same refusal to blue-pencil that governs employment covenants. The same goodwill match follows the covenant when it is assigned: a successor whose business does not correspond to the goodwill and confidential information the covenant was written to protect inherits the covenant's posture and may find it harder to enforce in its hands.
 
 ### Physician damages
 
