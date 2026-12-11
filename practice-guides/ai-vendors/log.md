@@ -1,5 +1,10 @@
 # AI Vendors Update Log
 
+## 2026-12-10
+* **Update**: Use contiguous vendor and statutory source excerpts (49b188b)
+* **Update**: Clarify AI-vendor waiver and Anthropic plan scope (506e1f0)
+* **Update**: Use the official Federal Rule 502 text (67597e2)
+
 ## 2026-11-28
 * **Update**: content(topics): peer-review round 7 — BAA card proposition matches its quote (006da5d)
 * **Update**: zdr-cross-provider-comparison: Fable 5.2 Covered Model, Claude Code Enterprise ZDR, Grok sharing (1866adb)

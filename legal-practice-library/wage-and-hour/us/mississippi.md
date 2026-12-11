@@ -5,10 +5,10 @@ description: >-
   How Mississippi, which has no state minimum wage or overtime law, relies on
   the federal Fair Labor Standards Act for the $7.25 wage floor, weekly
   overtime, tip credit and wage claims, bars counties and cities from setting a
-  local minimum wage, requires twice-monthly pay only for large manufacturers
-  and public service corporations, has no final-pay statute and no general
-  requirement to provide meal or rest breaks, and gives employees a state equal
-  pay claim.
+  local minimum wage, has limited regular-pay requirements for manufacturing and
+  public service corporations, sets no generally applicable deadline triggered
+  by separation and no general requirement to provide meal or rest breaks, and
+  gives employees a state equal pay claim.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/mississippi'
 timestamp: '2026-11-23'
 tags:
@@ -18,7 +18,7 @@ tags:
 
 # Wage and Hour Law in Mississippi[^about]
 
-How Mississippi, which has no state minimum wage or overtime law, relies on the federal Fair Labor Standards Act for the $7.25 wage floor, weekly overtime, tip credit and wage claims, bars counties and cities from setting a local minimum wage, requires twice-monthly pay only for large manufacturers and public service corporations, has no final-pay statute and no general requirement to provide meal or rest breaks, and gives employees a state equal pay claim.
+How Mississippi, which has no state minimum wage or overtime law, relies on the federal Fair Labor Standards Act for the $7.25 wage floor, weekly overtime, tip credit and wage claims, bars counties and cities from setting a local minimum wage, has limited regular-pay requirements for manufacturing and public service corporations, sets no generally applicable deadline triggered by separation and no general requirement to provide meal or rest breaks, and gives employees a state equal pay claim.
 
 ## What is the minimum wage? {#minimum-wage}
 
@@ -53,7 +53,7 @@ Federal law limits what an employer may take out of a final paycheck. Wages coun
 
 ## How often must workers be paid? {#pay-frequency}
 
-**Short answer.** No Mississippi statute imposes a generally applicable pay-frequency requirement on private employers. Mississippi's pay-frequency statute, Miss. Code Ann. § 71-1-35, applies to every entity engaged in manufacturing in the state that employs 50 or more employees and employs public labor, and to every public service corporation doing business in the state, and requires those employers to pay at least once every two weeks or twice during each calendar month. [^ms-dol-payday-manufacturing] [^ms-71-1-35-text] The statute does not cover employees in a bona fide executive, administrative or professional capacity, and each payment must include everything due for work performed up to no more than 10 days before payment, or 15 days for a public service corporation. [^ms-71-1-35-text] For an employee covered by federal law, overtime earned in a workweek generally must be paid on the regular payday for the period in which that workweek ends. [^ms-federal-overtime-regular-payday-frequency]
+**Short answer.** No Mississippi statute imposes a generally applicable pay-frequency requirement on private employers. Mississippi's pay-frequency statute, Miss. Code Ann. § 71-1-35, applies to every entity engaged in manufacturing in the state that employs 50 or more employees and employs public labor, and to every public service corporation doing business in the state, and requires those employers to pay at least once every two weeks, twice during each calendar month, or on the second and fourth Saturdays of each month. [^ms-dol-payday-manufacturing] [^ms-71-1-35-text] The statute does not cover employees in a bona fide executive, administrative or professional capacity, and each payment must include everything due for work performed up to no more than 10 days before payment, or 15 days for a public service corporation. [^ms-71-1-35-text] For an employee covered by federal law, overtime earned in a workweek generally must be paid on the regular payday for the period in which that workweek ends. [^ms-federal-overtime-regular-payday-frequency]
 
 The federal Fair Labor Standards Act itself does not require overtime to be paid weekly. [^ms-federal-overtime-not-weekly]
 

@@ -5,11 +5,11 @@ description: >-
   A question-by-question summary of Ohio wage and hour law, covering the
   constitutional CPI-indexed minimum wage that reaches $11.00 in 2026 with a
   half-wage tip credit of $5.50, weekly-only overtime with no daily-overtime
-  mandate, the absence of any adult meal-or-rest-break rule (minors excepted), a
-  next-regular-payday final-pay default backed by a 6%-or-$200 late-pay penalty,
-  a default semimonthly pay schedule, the itemized wage statement required by
-  the Pay Stub Protection Act, and the FLSA economic-realities classification
-  test imported by R.C. 4111.14.
+  mandate, the absence of any adult meal-or-rest-break rule (minors excepted),
+  ordinary payday deadlines for final wages backed by a 6%-or-$200 late-pay
+  penalty, a default semimonthly pay schedule, the itemized wage statement
+  required by the Pay Stub Protection Act, and the FLSA economic-realities
+  classification test imported by R.C. 4111.14.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/ohio'
 timestamp: '2026-07-15'
 tags:
@@ -19,7 +19,7 @@ tags:
 
 # Wage and Hour Law in Ohio[^about]
 
-A question-by-question summary of Ohio wage and hour law, covering the constitutional CPI-indexed minimum wage that reaches $11.00 in 2026 with a half-wage tip credit of $5.50, weekly-only overtime with no daily-overtime mandate, the absence of any adult meal-or-rest-break rule (minors excepted), a next-regular-payday final-pay default backed by a 6%-or-$200 late-pay penalty, a default semimonthly pay schedule, the itemized wage statement required by the Pay Stub Protection Act, and the FLSA economic-realities classification test imported by R.C. 4111.14.
+A question-by-question summary of Ohio wage and hour law, covering the constitutional CPI-indexed minimum wage that reaches $11.00 in 2026 with a half-wage tip credit of $5.50, weekly-only overtime with no daily-overtime mandate, the absence of any adult meal-or-rest-break rule (minors excepted), ordinary payday deadlines for final wages backed by a 6%-or-$200 late-pay penalty, a default semimonthly pay schedule, the itemized wage statement required by the Pay Stub Protection Act, and the FLSA economic-realities classification test imported by R.C. 4111.14.
 
 ## What is the minimum wage? {#minimum-wage}
 
@@ -69,9 +69,9 @@ For adults, break compensation is a matter of federal law. Under the FLSA, short
 
 ## When is final pay due? {#final-pay}
 
-**Short answer.** Ohio sets no separation-specific deadline for final pay. There is no statute making wages due on the day of discharge or within a fixed number of days after a quit; final wages are simply governed by the ordinary wage-payment statute, whose default schedule sets first-of-the-month and fifteenth-of-the-month paydays [^oh-stat-4113-15-payday]. In practice that means final pay, whether the worker quit or was discharged, is due on the next regularly scheduled payday.
+**Short answer.** Ohio’s ordinary wage-payment deadlines apply to each pay period worked, whether the employee quits or is discharged. Under the default schedule, wages earned in the first half of a month are due by the first day of the next month. Wages earned in the second half are due by the fifteenth day of the next month, subject to lawful exceptions [^oh-stat-4113-15-payday].
 
-Because no statute accelerates the deadline, the timing question turns on the ordinary pay cycle rather than on the manner of separation — a discharge and a voluntary quit are treated alike.
+For example, if an employee leaves on December 20, wages earned December 16 through December 20 are due by January 15 under the default schedule. The January 1 payday normally covers wages earned in the first half of December [^oh-stat-4113-15-payday].
 
 "Every employer doing business in this state shall, on or before the first day of each month, pay all its employees the wages earned by them during the first half of the preceding month ending with the fifteenth day thereof, and shall, on or before the fifteenth day of each month, pay such employees the wages earned by them during the last half of the preceding calendar month."[^oh-stat-4113-15-payday]
 

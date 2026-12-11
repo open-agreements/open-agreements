@@ -54,7 +54,7 @@ Second, even a covenant that tracks the statutory language must still be reasona
 
 ## Can an Oklahoma employer restrict soliciting its employees? {#employee-nonsolicitation}
 
-**Short answer.** Yes. 15 O.S. § 219B expressly allows an employee anti-raiding covenant that bars a former employee from soliciting the employer's employees or independent contractors — and, unlike the customer rule, it may reach *direct or indirect* solicitation [^stat-219b-antiraid].
+**Short answer.** Yes. Under 15 O.S. § 219B, an employee or independent contractor may agree to refrain from soliciting that person’s or business’s employees or independent contractors to become employees or contractors of another person or business. The provision covers direct or indirect and active or inactive solicitation [^stat-219b-antiraid].
 
 Section 219B was enacted to give employers broader protection for their workforce than § 219A gives them for their customers. It removes employee-anti-raiding clauses from the general restraint-of-trade prohibition altogether [^stat-219b-antiraid].
 
@@ -67,7 +67,7 @@ Section 219B was enacted to give employers broader protection for their workforc
 
 ## Are non-competes tied to the sale of a business enforceable in Oklahoma? {#sale-of-business}
 
-**Short answer.** Yes, within statutory limits. Under 15 O.S. § 218 the seller of a business's goodwill may agree not to compete within a specified county and contiguous counties, or a specified city or town. A parallel rule in § 219 allows the same on the dissolution of a partnership [^stat-218-goodwill][^stat-219-partners].
+**Short answer.** Yes. Under 15 O.S. § 218, a seller of goodwill may agree to refrain from carrying on a similar business in a specified county and adjoining counties or in a specified city or town or part of it. The restriction applies for as long as the buyer or a successor in title to the goodwill carries on a like business there [^stat-218-goodwill]. Separately, § 219 permits a similar geographic restriction on partners on or in anticipation of dissolution [^stat-219-partners].
 
 This is the most important practical exception, and Oklahoma courts enforce it [^berry-218-goodwill].
 

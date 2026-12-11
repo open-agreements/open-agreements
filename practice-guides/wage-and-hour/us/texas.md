@@ -5,9 +5,10 @@ description: >-
   A question-by-question summary of Texas wage and hour law, covering the
   federal $7.25 minimum wage adopted by the Texas Minimum Wage Act, the absence
   of any state overtime or meal-and-rest-break mandate, the statutory final-pay
-  deadlines, the administrative Texas Payday Law penalty, semi-monthly paydays,
-  the basic written earnings statement, the common-law right-of-control test for
-  worker status, and the full federal tip credit.
+  deadlines, the administrative Texas Payday Law penalty, regular paydays, the
+  written earnings statement for workers covered by the Texas Minimum Wage Act,
+  the common-law right-of-control test for worker status, and the full federal
+  tip credit.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/texas'
 timestamp: '2026-06-30'
 tags:
@@ -17,9 +18,7 @@ tags:
 
 # Wage and Hour Law in Texas[^about]
 
-A question-by-question summary of Texas wage and hour law, covering the federal $7.25 minimum wage adopted by the Texas Minimum Wage Act, the absence of any state overtime or meal-and-rest-break mandate, the statutory final-pay deadlines, the administrative Texas Payday Law penalty, semi-monthly paydays, the basic written earnings statement, the common-law right-of-control test for worker status, and the full federal tip credit.
-
-Texas takes a light touch on wage and hour law and leans on the federal Fair Labor Standards Act for most of the rules that other states legislate themselves. There is no state overtime statute, no general meal-or-rest-break mandate, and no minimum wage above the federal floor. What Texas does regulate — through the Texas Minimum Wage Act and the Texas Payday Law — is the mechanics of getting workers paid: the wage floor tracks the FLSA, wages are due on fixed paydays, final wages are due on deadlines keyed to how the job ends, and unpaid-wage disputes run through an administrative claim at the Texas Workforce Commission. This note walks through each rule an in-house team has to get right for a Texas workforce. For the cross-state framework, see the [wage and hour practice guide](/practice-guides/wage-and-hour).
+A question-by-question summary of Texas wage and hour law, covering the federal $7.25 minimum wage adopted by the Texas Minimum Wage Act, the absence of any state overtime or meal-and-rest-break mandate, the statutory final-pay deadlines, the administrative Texas Payday Law penalty, regular paydays, the written earnings statement for workers covered by the Texas Minimum Wage Act, the common-law right-of-control test for worker status, and the full federal tip credit.
 
 ## What is the minimum wage? {#minimum-wage}
 
@@ -53,7 +52,7 @@ For employers, that means break policy in Texas is driven by the FLSA compensabi
 
 ## When is final pay due? {#final-pay}
 
-**Short answer.** It depends on how the job ends. Under the Texas Payday Law, an employee who is discharged must be paid in full no later than the sixth day after discharge; an employee who leaves voluntarily is paid in full by the next regularly scheduled payday [^tex-lab-code-sec-61-014][^tex-lab-code-sec-61-014-quit]. Texas does not accelerate final pay to the moment of separation the way some states do for discharges.
+**Short answer.** It depends on how the job ends. Under the Texas Payday Law, an employee who is discharged must be paid in full no later than the sixth day after discharge; an employee whose employment ends for any other reason is paid in full by the next regularly scheduled payday [^tex-lab-code-sec-61-014][^tex-lab-code-sec-61-014-quit]. Texas does not accelerate final pay to the moment of separation the way some states do for discharges.
 
 Section 61.014 draws the line between an involuntary discharge and a voluntary departure. A discharge starts a fixed six-calendar-day clock.
 
@@ -82,7 +81,7 @@ Separate from the administrative penalty, Section 61.019 makes it an offense for
 
 ## How often must workers be paid? {#pay-frequency}
 
-**Short answer.** At least twice a month for most workers. Under the Texas Payday Law, an employee who is not exempt from the FLSA overtime rules must be paid at least twice a month (semi-monthly), while an employee who is FLSA-exempt may be paid at least once a month [^tex-lab-code-sec-61-011][^tex-lab-code-sec-61-011-exempt]. If an employer does not designate paydays, they default to the first and fifteenth of each month.
+**Short answer.** At least twice a month for most workers. Under the Texas Payday Law, an employee exempt from the FLSA overtime rules must be paid at least once a month. All other employees covered by the Texas Payday Law must be paid at least twice a month [^tex-lab-code-sec-61-011][^tex-lab-code-sec-61-011-exempt]. If an employer does not designate paydays, they default to the first and fifteenth of each month.
 
 Section 61.011 fixes the baseline cadence around the employee's FLSA status. Non-exempt employees get the twice-a-month floor.
 
@@ -96,9 +95,9 @@ When wages are paid twice a month, each pay period must consist as nearly as pos
 
 ## What must a pay stub show? {#wage-statement}
 
-**Short answer.** Texas requires a basic written earnings statement each pay period, but nothing like California's itemized nine-item list. At the end of each pay period the employer must give each employee a signed written statement showing the employee's name, the rate of pay, total pay earned, any deductions and their purpose, net pay, and total hours or piece-rate units [^tex-lab-code-sec-62-003][^tex-lab-code-sec-62-003-contents]. The statement may be in any form the employer chooses, including a check voucher.
+**Short answer.** Employers must give workers covered by the Texas Minimum Wage Act a written earnings statement each pay period [^tex-lab-code-sec-62-003]. Chapter 62 excludes people covered by the FLSA, regardless of whether they are exempt from federal overtime [^tex-labor-flsa-coverage-exclusion]. The employer or its agent must sign the statement. It must show the employee’s name, pay rate, total pay earned during the period, each deduction and its purpose, and net pay. For hourly pay it must also show total hours worked. For piece-rate pay it must show total units produced during the period [^tex-lab-code-sec-62-003][^tex-lab-code-sec-62-003-contents]. The statement may be in any form the employer chooses, including a check voucher [^tex-lab-code-sec-62-003-form].
 
-Section 62.003 sets the obligation and its timing: a written earnings statement covering the pay period, furnished at the end of each pay period.
+Section 62.003 sets the timing for covered workers. Federal payroll recordkeeping is a separate question from issuing a statement under Texas law.
 
 "At the end of each pay period, an employer shall give each employee a written earnings statement covering the pay period."[^tex-lab-code-sec-62-003]
 
@@ -170,7 +169,11 @@ Texas employees also retain the full federal remedy: a private FLSA action for u
 
 [^tex-lab-code-sec-62-003]: **Texas Labor Code Sec. 62.003** — "At the end of each pay period, an employer shall give each employee a written earnings statement covering the pay period." *Texas Labor Code Sec. 62.003.* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm>
 
-[^tex-lab-code-sec-62-003-contents]: **Texas Labor Code Sec. 62.003** — "An earnings statement must be signed by the employer or the employer's agent and must show: (1) the name of the employee; (2) the rate of pay; (3) the total amount of pay earned by the employee during the pay period; (4) any deduction made from the employee's pay and the purpose of the deduction; (5) the amount of pay after all deductions are made" *Texas Labor Code Sec. 62.003.* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm>
+[^tex-labor-flsa-coverage-exclusion]: **Texas Labor Code Sec. 62.151** — "This chapter and a municipal ordinance or charter provision governing wages in private employment, other than wages under a public contract, do not apply to a person covered by the Fair Labor Standards Act of 1938 (29 U.S.C. Section 201 et seq.)." *Texas Labor Code Sec. 62.151.* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm>
+
+[^tex-lab-code-sec-62-003-contents]: **Texas Labor Code Sec. 62.003** — "An earnings statement must be signed by the employer or the employer's agent and must show: (1) the name of the employee; (2) the rate of pay; (3) the total amount of pay earned by the employee during the pay period; (4) any deduction made from the employee's pay and the purpose of the deduction; (5) the amount of pay after all deductions are made; and (6) the total number of: (A) hours worked by the employee if the employee's pay is computed by the hour; or (B) units produced by the employee during the pay period if the employee's pay is computed on a piece rate." *Texas Labor Code Sec. 62.003.* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm>
+
+[^tex-lab-code-sec-62-003-form]: **Texas Labor Code Sec. 62.003** — "An earnings statement may be in any form determined by the employer. The information required by Subsection (b) may be stated on a check voucher or bank draft given to an employee for the employee's wages." *Tex. Lab. Code § 62.003(c).* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.62.htm>
 
 [^limestone-mcnamara-right-to-control]: **Limestone Products Distribution, Inc. v. McNamara** — "The test to determine whether a worker is an employee rather than an independent contractor is whether the employer has the right to control the progress, details, and methods of operations of the work." *Limestone Products Distribution, Inc. v. McNamara, 71 S.W.3d 308, 312 (Tex. 2002).* <https://www.courtlistener.com/opinion/1662534/limestone-products-distribution-inc-v-mcnamara/#:~:text=The%20test%20to%20determine%20whether,of%20operations%20of%20the%20work.>
 

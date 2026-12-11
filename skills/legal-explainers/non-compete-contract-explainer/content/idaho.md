@@ -2,7 +2,7 @@
 jurisdiction: "Idaho"
 slug: idaho
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/idaho · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/idaho · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/idaho.
@@ -32,12 +32,12 @@ A question-by-question summary of Idaho non-compete law under Idaho Code title 4
 | Question | Idaho |
 | --- | --- |
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
-| **Bottom line** | Idaho enforces non-competes only against key employees or key independent contractors and only if reasonable, with an 18-month duration safe harbor and mandatory judicial modification of overbroad terms. |
+| **Bottom line** | Idaho permits written postemployment non-competes for key employees and key independent contractors when the restraint is reasonable and no broader than necessary to protect legitimate business interests. A term of 18 months or less carries a rebuttable duration presumption. A direct-competition restraint extending more than 18 months from termination requires consideration beyond employment or continued employment. Courts must modify unreasonable covered covenants and enforce them as modified. |
 | **Main law or case** | Idaho Code § 44-2701. |
 | **Main exceptions** | Only key employees/independent contractors; healthcare weighed against patient access; sale-of-business reviewed less strictly |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Yes |
-| **Restriction extended during a breach?** | Unsettled — no authority |
+| **Restriction extended during a breach?** | No Idaho appellate authority found for employment covenants. A federal court equitably extended an Idaho business-sale covenant on unusually strong evidence of breach. |
 | **Maximum length set by law** | 18 months (rebuttable presumption) |
 
 ## Are employee non-compete agreements enforceable in Idaho? {#employee-non-compete-enforceability}
@@ -148,16 +148,14 @@ That makes no-service or non-dealing clauses a drafting risk. A clause that bars
 
 ## Does an Idaho non-compete period toll or extend during a breach or litigation? {#extended-for-breach}
 
-**Short answer.** In our review we found no Idaho statute or appellate decision deciding whether a non-compete's term tolls or extends during a breach or during litigation. A tolling clause that pushes the restriction past eighteen months may fall outside the statutory presumption that a term of eighteen months or less is reasonable, and a court that finds a covenant unreasonable must limit or modify it [^idaho-44-2704-tolling-tension][^idaho-44-2703-tolling-modification].
+**Short answer.** Our review found no Idaho statute or appellate decision deciding whether an employment non-compete tolls or extends during a breach or litigation. In *MWI Veterinary Supply Co. v. Wotton*, a federal district court equitably extended a separate business-sale covenant by one year. The defendants’ own submissions supplied strong evidence that they competed during its original term. [^idaho-mwi-sale-extension]
 
-The statutory tension is real. Section 44-2704 presumes terms of eighteen months or less reasonable and requires additional consideration for a direct-competition restriction that exceeds eighteen months [^idaho-44-2704-tolling-tension]. Section 44-2703 tells courts to modify unreasonable covenants and enforce them as modified [^idaho-44-2703-tolling-modification].
-
-That leaves an unresolved question: if a tolling or extension-on-breach clause pushes the effective restraint beyond eighteen months, an Idaho court may treat the extension as outside the duration presumption and may require independent consideration. No Idaho court has resolved that issue.
+The employment covenant independently supported the preliminary injunction and ran for its own term. [^idaho-mwi-employment-alternative] The federal order also described an earlier Idaho trial-court extension on unusually clear evidence of competition. [^idaho-mwi-gorrill-discussion] Our review found no Idaho appellate decision addressing automatic contractual tolling or how § 44-2704’s duration presumption and consideration requirement apply when an extension pushes a restraint beyond 18 months from termination. [^idaho-44-2704-tolling-tension] [^idaho-tolling-additional-consideration] [^idaho-44-2703-tolling-modification]
 
 > [!NOTE]
 > **Practice note.**
 >
-> Tolling and extension-on-breach language is an open Idaho drafting question rather than a settled remedy: a clause that extends the effective restraint past eighteen months risks losing the statutory duration presumption and triggering the additional-consideration requirement, even though section 44-2703 may let a court modify unreasonable terms [^idaho-44-2704-tolling-tension][^idaho-44-2703-tolling-modification].
+> Tolling and extension-on-breach language is an open Idaho drafting question rather than a settled remedy: a clause that extends the effective restraint past eighteen months risks losing the statutory duration presumption and triggering the additional-consideration requirement, even though section 44-2703 may let a court modify unreasonable terms [^idaho-44-2704-tolling-tension][^idaho-tolling-additional-consideration][^idaho-44-2703-tolling-modification].
 
 ## Will Idaho enforce an out-of-state choice-of-law or forum-selection clause? {#choice-of-law-forum}
 
@@ -256,7 +254,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^dick-public-welfare]: **Dick v. Geist** — "It has been shown, in this case, by sufficient competent, though disputed, evidence that the welfare of the public in the Twin Falls area would have been seriously impaired by enjoining Geist and Miles from practicing their specialty." *Dick v. Geist, 107 Idaho 931, 693 P.2d 1133 (Ct. App. 1985).* <https://www.courtlistener.com/opinion/1173077/dick-v-geist/#:~:text=It%20has%20been%20shown%2C%20in,Miles%20from%20practicing%20their%20specialty.>
 
+[^idaho-mwi-sale-extension]: **MWI Veterinary Supply Co. v. Wotton** — "These points are all established by the Wottons’ own submissions and hence provide the necessary solid record supporting the extension of the APA non-compete provision under the case law discussed above. The Court will therefore extend the APA non-compete provision for a year, representing the time period in 2010 that the Wottons, through their two family trusts, became members of Globe. Accordingly, the Court finds that the APA remains in effect and expires on June 8, 2013." *MWI Veterinary Supply Co. v. Wotton, 896 F. Supp. 2d 905 (D. Idaho 2012).* <https://www.govinfo.gov/content/pkg/USCOURTS-idd-1_12-cv-00055/pdf/USCOURTS-idd-1_12-cv-00055-2.pdf>
+
+[^idaho-mwi-employment-alternative]: **MWI Veterinary Supply Co. v. Wotton** — "Even if the APA non-compete clause should not be extended, the Court finds that MWI is likely to prevail on its argument that the EA non-compete clause bars Everost’s sales of these items." *MWI Veterinary Supply Co. v. Wotton, 896 F. Supp. 2d 905 (D. Idaho 2012).* <https://www.govinfo.gov/content/pkg/USCOURTS-idd-1_12-cv-00055/pdf/USCOURTS-idd-1_12-cv-00055-2.pdf>
+
+[^idaho-mwi-gorrill-discussion]: **MWI Veterinary Supply Co. v. Wotton** — "That solid record is rarely available at the early stage in a case where TROs or even preliminary injunctions are at issue. One such rare case occurred in Idaho. WGI Heavy Minerals Inc v. Gorrill, 2006 WL 6105887 (Id.1stJud.Dist. April 21, 2006). There, the court considered a request to enforce a non-compete clause and enjoin defendant from competing with plaintiff. The case was just a few months old at the time. Even on the basis of that meager record, it was clear the defendant was working for a company in competition with the plaintiff. Accordingly, even though the non-compete clause had expired, the court extended the ban and issued the injunction." *MWI Veterinary Supply Co. v. Wotton, 896 F. Supp. 2d 905 (D. Idaho 2012), discussing WGI Heavy Minerals Inc. v. Gorrill.* <https://www.govinfo.gov/content/pkg/USCOURTS-idd-1_12-cv-00055/pdf/USCOURTS-idd-1_12-cv-00055-2.pdf>
+
 [^idaho-44-2704-tolling-tension]: **Idaho Code § 44-2704** — "(2) It shall be a rebuttable presumption that an agreement or covenant with a postemployment term of eighteen (18) months or less is reasonable as to duration." *Idaho Code § 44-2704.* <https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH27/SECT44-2704/>
+
+[^idaho-tolling-additional-consideration]: **Idaho Code § 44-2704** — "(1) Under no circumstances shall a provision of such agreement or covenant, as set forth herein, establish a postemployment restriction of direct competition that exceeds a period of eighteen (18) months from the time of the key employee’s or key independent contractor’s termination unless consideration, in addition to employment or continued employment, is given to a key employee or key independent contractor." *Idaho Code § 44-2704(1).* <https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH27/SECT44-2704/>
 
 [^idaho-44-2703-tolling-modification]: **Idaho Code § 44-2703** — "To the extent any such agreement or covenant is found to be unreasonable in any respect, a court shall limit or modify the agreement or covenant as it shall determine necessary to reflect the intent of the parties and render it reasonable in light of the circumstances in which it was made and specifically enforce the agreement or covenant as limited or modified." *Idaho Code § 44-2703.* <https://legislature.idaho.gov/statutesrules/idstat/Title44/T44CH27/SECT44-2703/>
 

@@ -198,7 +198,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/arizona#identify-governing-law",
-        "requirementGuidance": "Check that a governing state is stated — and treat a out-of-state selection in an Arizona-centered employment relationship as a red flag rather than a fix. A federal court applying Arizona conflicts principles has refused to let a foreign choice-of-law clause import a friendlier non-compete regime, because Arizona law does not approve of broad non-compete provisions.",
+        "requirementGuidance": "Check that a governing state is stated — and treat a out-of-state selection in an Arizona-centered employment relationship as a red flag rather than a fix. At the temporary-restraining-order stage, a federal court applying Arizona conflicts principles declined to let a foreign choice-of-law clause import a friendlier non-compete regime, because Arizona law does not approve of broad non-compete provisions.",
         "variants": [],
         "sources": [
           {
@@ -1189,7 +1189,7 @@
         "sectionId": "governing-law-venue-dispute-process",
         "itemNumber": "17.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/arizona#avoid-importing-foreign-law-to-escape-arizona-policy",
-        "requirementGuidance": "Flag a out-of-state choice-of-law clause in an Arizona-centered employment relationship as a strategy, not a setting — and one that has failed. A federal court refused to apply a foreign clause that would have imported a friendlier regime, including judicial rewriting of overbroad covenants, holding the selection likely unenforceable under the Restatement because Arizona law does not approve of broad non-compete provisions. The clause should still state governing law, venue, and process; just confirm the forum-selection benefit stays with the parties who signed, because the state supreme court has declined to let closely related non-signatories enforce it.",
+        "requirementGuidance": "Flag a out-of-state choice-of-law clause in an Arizona-centered employment relationship as a strategy, not a setting — and one that has failed. At the temporary-restraining-order stage, a federal court declined to apply a foreign clause that would have imported a friendlier regime, including judicial rewriting of overbroad covenants, holding the selection likely unenforceable under the Restatement because Arizona law does not approve of broad non-compete provisions. The clause should still state governing law, venue, and process; just confirm the forum-selection benefit stays with the parties who signed, because the state supreme court has declined to let closely related non-signatories enforce it.",
         "variants": [],
         "sources": [
           {

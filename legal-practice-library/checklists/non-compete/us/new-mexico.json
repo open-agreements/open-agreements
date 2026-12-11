@@ -170,7 +170,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/new-mexico#identify-effective-date",
-        "requirementGuidance": "The execution date does statutory work in New Mexico: psychologists, physician assistants, and pharmacists are covered by the practitioner ban only for agreements, renewals, or extensions executed on or after the effective date of the 2023 act. An undated covenant leaves its own coverage indeterminate.",
+        "requirementGuidance": "The execution date does statutory work in New Mexico: psychologists, physician assistants, and pharmacists are covered by the practitioner ban only for agreements, renewals, or extensions executed on or after April 4, 2023. An undated covenant leaves its own coverage indeterminate.",
         "variants": [],
         "sources": [
           {
@@ -183,6 +183,17 @@
             "proposition": "Section 24A-4-5 states effective-date rules, including the 2023 expansion for psychologists, physician assistants, and pharmacists.",
             "verbatimQuote": "For psychologists, physician assistants and pharmacists, the provisions of Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after the effective date of this 2023 act.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/new-mexico#src-hc-2023-classes-date"
+          },
+          {
+            "sourceId": "hc-2023-calendar-date",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "NMSA 1978, § 24A-4-5, compiler’s annotations",
+            "citation": "NMSA 1978, § 24A-4-5, annotations (2023 amendment).",
+            "url": "https://nmonesource.com/nmos/nmsa/en/18973/1/document.do",
+            "proposition": "The 2023 expansion took effect on April 4, 2023.",
+            "verbatimQuote": "The 2023 amendment, effective April 4, 2023, included psychologists, physician assistants, and pharmacists within the scope of Chapter 24, Article 1I NMSA 1978 for the purpose of making certain provisions in health care practitioner agreements void, unenforceable and against public policy; in Subsection B, added “and D”; in Subsection C, after “on or after”, deleted “the effective date of this 2017 act” and added “April 6, 2017”; and added Subsection D.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/new-mexico#src-hc-2023-calendar-date"
           }
         ]
       },
@@ -965,7 +976,7 @@
         "sectionId": "tolling-during-breach",
         "itemNumber": "12.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/new-mexico#address-tolling-during-breach",
-        "requirementGuidance": "The agreement should say whether the clock pauses during a breach — but treat any extension mechanism as an open New Mexico question. The identified cases enforce or reform fixed restricted periods and announce no tolling rule, so a tolling clause should be drafted as its own restraint, tied to proven breach and a legitimate interest, with no assumption that a court will add time after the original period expires.",
+        "requirementGuidance": "The agreement should say whether the clock pauses during a breach — but treat extension of an employment covenant as an open New Mexico question. The identified cases enforce or reform fixed restricted periods and announce no tolling rule, so a tolling clause should be drafted as its own restraint, tied to proven breach and a legitimate interest, with no assumption that a court will add time after the original period expires.",
         "variants": [],
         "sources": [
           {
@@ -1108,7 +1119,7 @@
         "sectionId": "governing-law-venue-dispute-process",
         "itemNumber": "17.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/new-mexico#keep-clinical-health-care-agreements-under-new-mexico-law-and-forum",
-        "requirementGuidance": "For an agreement covering clinical health-care services rendered in New Mexico, a provision choosing another state's law or requiring litigation in another state is void, unenforceable, and against public policy — flag either one as a form that was never localized, because neither can carry the covenant past the practitioner statute. The clause should still state governing law, venue, and process; outside the health-care statute, do not assume a foreign-law selection controls a restraint operating in New Mexico without a conflicts and public-policy analysis behind it.",
+        "requirementGuidance": "For a covered agreement for clinical health care services to be rendered in New Mexico, a provision choosing another state’s law or requiring litigation in another state is void, unenforceable, and against public policy when the agreement, renewal, or extension was executed on or after April 6, 2017 — flag either one as a form that was never localized, because neither can carry the covenant past the practitioner statute. The clause should still state governing law, venue, and process; outside the health-care statute, do not assume a foreign-law selection controls a restraint operating in New Mexico without a conflicts and public-policy analysis behind it.",
         "variants": [],
         "sources": [
           {
@@ -1121,6 +1132,17 @@
             "proposition": "Section 24A-4-2 voids foreign choice-of-law and out-of-state litigation provisions in covered New Mexico clinical health-care services agreements.",
             "verbatimQuote": "A provision in an agreement for clinical health care services to be rendered in this state is void, unenforceable and against public policy if the provision: (1) makes the agreement subject to the laws of another state; or (2) requires any litigation arising out of the agreement to be conducted in another state.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/new-mexico#src-hc-choice-of-law-gate"
+          },
+          {
+            "sourceId": "hc-forum-execution-date",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "NMSA 1978, § 24A-4-5",
+            "citation": "NMSA 1978, § 24A-4-5(B)–(C).",
+            "url": "https://nmonesource.com/nmos/nmsa/en/18973/1/document.do",
+            "proposition": "The general cutoff is July 1, 2015; the separate choice-of-law and litigation cutoff is April 6, 2017.",
+            "verbatimQuote": "Except as provided by Subsections C and D of this section, the provisions of Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after July 1, 2015. C. The provisions of Subsection B of Section 24-1I-2 NMSA 1978 [24A-4-2 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after April 6, 2017.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/new-mexico#src-hc-forum-execution-date"
           }
         ]
       },

@@ -2,9 +2,9 @@
 type: Case Excerpt
 title: 'Sunder Energy, LLC v. Jackson'
 description: >-
-  Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 33). —
-  quoted in 4 document(s).
-citation: 'Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 33).'
+  Sunder Energy, LLC v. Jackson, 332 A.3d 472, 481 n.35 (Del. 2024). — quoted in
+  4 document(s).
+citation: 'Sunder Energy, LLC v. Jackson, 332 A.3d 472, 481 n.35 (Del. 2024).'
 resource: >-
   https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/
 timestamp: '2026-12-05'
@@ -26,7 +26,7 @@ tags:
 
 # Sunder Energy, LLC v. Jackson
 
-*Sunder Energy, LLC v. Jackson, 332 A.3d 472 (Del. 2024) (slip op. at 33).*
+*Sunder Energy, LLC v. Jackson, 332 A.3d 472, 481 n.35 (Del. 2024).*
 
 Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
 
@@ -58,6 +58,15 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `de-sunder-reasonableness`
 - cited_by: [Employee Non-Solicitation Agreements in Delaware](../non-solicitation/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=Delaware%20courts%20review%20non%2Dcompete%20and,a%20balancing%20of%20the%20equities.%E2%80%9D>
+
+### sunder-energy-llc-v-jackson-for-the-foregoing-reasons-we-affirm-311b249f {#sunder-energy-llc-v-jackson-for-the-foregoing-reasons-we-affirm-311b249f}
+
+> For the foregoing reasons, we affirm the Court of Chancery’s decision denying Sunder’s preliminary injunction motion.
+
+- supports: `non-solicitation`
+- source_cards: `de-ns-sunder-disposition`
+- cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=For%20the%20foregoing%20reasons%2C%20we,denying%20Sunder%E2%80%99s%20preliminary%20injunction%20motion.>
 
 ### sunder-energy-llc-v-jackson-on-several-occasions-the-court-of-8314b95c {#sunder-energy-llc-v-jackson-on-several-occasions-the-court-of-8314b95c}
 
@@ -121,24 +130,6 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `de-emp-sunder-overbroad`
 - cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%20Personnel%20Restriction%20is%20similarly,for%20any%20period%20of%20time.>
-
-### sunder-energy-llc-v-jackson-the-personnel-restriction-prohibited-e87d300e {#sunder-energy-llc-v-jackson-the-personnel-restriction-prohibited-e87d300e}
-
-> The Personnel Restriction prohibited Incentive Unit holders and their affiliates from recruiting or “encourag[ing] to leave” any individual whom Sunder employed, received services from, or had a business relationship with.
-
-- supports: `non-solicitation`
-- source_cards: `de-emp-sunder-restriction`
-- cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
-- link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=The%20Personnel%20Restriction%20prohibited%20Incentive,had%20a%20business%20relationship%20with.>
-
-### sunder-energy-llc-v-jackson-this-argument-however-turns-the-analysis-a4e50165 {#sunder-energy-llc-v-jackson-this-argument-however-turns-the-analysis-a4e50165}
-
-> This argument, however, turns the analysis on its head and creates perverse incentives for employers drafting restrictive covenants.
-
-- supports: `non-solicitation`
-- source_cards: `de-cust-sunder-noblue`
-- cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
-- link_to_source: <https://www.courtlistener.com/opinion/10291288/sunder-energy-llc-v-tyler-jackson/#:~:text=This%20argument%2C%20however%2C%20turns%20the,for%20employers%20drafting%20restrictive%20covenants.>
 
 ### sunder-energy-llc-v-jackson-this-argument-however-turns-the-analysis-2acdb638 {#sunder-energy-llc-v-jackson-this-argument-however-turns-the-analysis-2acdb638}
 

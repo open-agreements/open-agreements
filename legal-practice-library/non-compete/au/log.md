@@ -1,5 +1,13 @@
 # Au Update Log
 
+## 2026-12-10
+* **Update**: Resolve independent review of reader wording and downstream projections (026c4a2)
+* **Update**: Resolve independent review of reader wording and downstream projections (2a3102f)
+* **Update**: Cite the full NSW remedy and Tasmania severance conditions (2ecbc64)
+* **Update**: Resolve exact-head review of scope, qualifications and source placement (5c0607c)
+* **Update**: Resolve independent review of reader wording and downstream projections (a84f044)
+* **Update**: Fold ordinary drafting guidance into non compete international answers (d479564)
+
 ## 2026-12-05
 * **Update**: content(non-compete): reword 13 guide descriptions without em dashes (3bab47b)
 

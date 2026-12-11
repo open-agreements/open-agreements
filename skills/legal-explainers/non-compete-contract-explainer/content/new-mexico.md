@@ -2,7 +2,7 @@
 jurisdiction: "New Mexico"
 slug: new-mexico
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-mexico · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/new-mexico · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/new-mexico.
@@ -34,10 +34,10 @@ New Mexico enforces ordinary employee non-competes only when they are reasonable
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | New Mexico enforces ordinary employee non-competes only when reasonable and supported by valid consideration, but a statute makes covered health-care practitioner non-competes unenforceable. |
 | **Main law or case** | Common law governs, with a health-care practitioner statute; Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966). NMSA 1978, § 24A-4-2(A). |
-| **Main exceptions** | Health-care practitioner ban (§ 24A-4-2); sale-of-business more lenient |
+| **Main exceptions** | Covered clinical health care: instrument dates and ownership exception in §§ 24A-4-2 and 24A-4-5. Sale-of-business covenants receive more latitude. |
 | **Can a court narrow it?** | Unsettled |
 | **Applies to contractors?** | — |
-| **Restriction extended during a breach?** | Open question — no authority |
+| **Restriction extended during a breach?** | Unsettled for employment non-competes. A federal bankruptcy court applying New Mexico law recognized possible equitable tolling of a business-sale non-compete. |
 | **Maximum length set by law** | No statutory limit |
 
 ## Are employee non-compete agreements enforceable in New Mexico? {#employee-non-compete-enforceability}
@@ -107,22 +107,17 @@ The drafting takeaway is direct: include an express severability and reformation
 
 ## Does a New Mexico non-compete toll or extend during breach or litigation? {#extended-for-breach}
 
-**Short answer.** This is an open New Mexico question. The identified New Mexico non-compete cases and statutes do not squarely say that a court may automatically toll or extend a non-compete's restricted period while the former employee is allegedly breaching or while litigation is pending [^q6-lovelace-fixed-period][^q6-kidskare-fixed-period].
+**Short answer.** Our review found no New Mexico appellate decision establishing automatic tolling of an employment non-compete for breach or litigation. A federal bankruptcy court applying New Mexico law recognized that equitable tolling can extend a business-sale non-compete in appropriate circumstances [^stek-equitable-tolling][^stek-sale-covenant][^stek-governing-law].
 
-The existing cases enforce or reform fixed restraints under a reasonableness framework. *Lovelace* enforced a physician covenant through the end of the contract's three-year period [^q6-lovelace-fixed-period]. *KidsKare* upheld a reformed one-year and thirty-mile restraint based on the contract's reformation language and the district court's reasonableness findings [^q6-kidskare-fixed-period]. Neither case announces a tolling rule.
+In *In re S-Tek 1, LLC*, the court considered continuous and persistent breach, diligent enforcement or inability to enforce, and the balance of equities [^stek-equitable-factors]. It rejected statutory suspension under 11 U.S.C. § 108(c) and rejected extension under the agreement’s narrowing clause [^stek-statutory-suspension][^stek-savings-clause]. The court reserved whether to grant equitable relief and the length of any extension pending additional evidence [^stek-equitable-tolling][^stek-reserved-evidence].
 
-That silence matters. A contractual tolling clause should be drafted as its own restraint and tested for reasonableness, rather than assumed to revive or extend an expired covenant automatically.
-
-> [!NOTE]
-> **Practice note.**
->
-> Open question: New Mexico authority in this source set is silent on judicial tolling and contractual extension-on-breach clauses for non-competes. Draft any tolling clause narrowly, tie it to proven breach and legitimate interest, and do not assume a court will add time after the original period expires [^q6-lovelace-fixed-period][^q6-kidskare-fixed-period].
+New Mexico employment decisions in this review enforced or reformed fixed periods without announcing a tolling rule. The reasonableness of a contractual extension remains a separate issue [^q6-lovelace-fixed-period][^q6-kidskare-fixed-period].
 
 ## Which New Mexico workers have special non-compete limits? {#health-care-practitioners}
 
 **Short answer.** Covered health-care practitioners have the major New Mexico statutory limit. A non-compete that restricts a covered practitioner's right to provide clinical health-care services in New Mexico is unenforceable when the agreement, renewal, extension, or employment ends [^healthcare-ban][^healthcare-covered-practitioners].
 
-The covered practitioners include dentists, osteopathic physicians, physicians, podiatrists, certified registered nurse anesthetists, certified nurse practitioners, certified nurse-midwives, psychologists, physician assistants, and pharmacists [^healthcare-covered-practitioners]. The statute is not limited to one profession. Psychologists, physician assistants, and pharmacists are covered for agreements, renewals, or extensions executed on or after the effective date of the 2023 act [^healthcare-effective-dates].
+The covered practitioners include dentists, osteopathic physicians, physicians, podiatrists, certified registered nurse anesthetists, certified nurse practitioners, certified nurse-midwives, psychologists, physician assistants, and pharmacists [^healthcare-covered-practitioners]. The article generally applies to agreements, renewals, or extensions executed on or after July 1, 2015. The rule voiding another state’s law or litigation in another state applies to covered clinical-services agreements, renewals, or extensions executed on or after April 6, 2017. For psychologists, physician assistants, and pharmacists, the article applies to agreements, renewals, or extensions executed on or after April 4, 2023 [^healthcare-instrument-dates][^healthcare-effective-dates][^healthcare-2023-date].
 
 The statute leaves several tools available. It preserves repayment provisions for certain loans, relocation expenses, signing bonuses, recruiting, education, and training expenses when the practitioner worked for an initial period of less than three years [^healthcare-repayment]. It also preserves nondisclosure provisions for confidential information and trade secrets, patient and employee non-solicitation provisions lasting one year or less, other lawful provisions, and reasonable liquidated damages [^healthcare-nda-nonsolicit][^healthcare-liquidated-damages].
 
@@ -131,13 +126,13 @@ Two additional limits matter. First, a covered clinical-services agreement canno
 > [!CAUTION]
 > **Drafting note.**
 >
-> The health-care practitioner non-compete ban reaches not only the original agreement but any renewal or extension of it, so a covenant renewed or amended after the covered relationship began can fall within the statute even where the original did not [^healthcare-ban]. For psychologists, physician assistants, and pharmacists the ban attaches to agreements, renewals, or extensions executed on or after the 2023 amendment's effective date, so the execution date fixes whether those three classes are covered [^healthcare-effective-dates]. A non-compete the statute makes unenforceable gains nothing from ordinary reasonableness drafting, and presenting or enforcing it against a prospective employer on the strength of an unenforceable covenant exposes the enforcing party to a tortious-interference claim. A liquidated-damages provision offered in place of a foreclosed restraint holds only in an amount reasonable at signing in light of the anticipated harm; an unreasonably large amount operates as an unenforceable penalty [^healthcare-liquidated-damages].
+> The health-care practitioner non-compete ban reaches not only the original agreement but any renewal or extension of it, so an agreement originally outside the statute can come within it if the parties later execute a covered renewal or extension [^healthcare-ban]. For psychologists, physician assistants, and pharmacists the ban attaches to agreements, renewals, or extensions executed on or after the 2023 amendment's effective date, so the execution date fixes whether those three classes are covered [^healthcare-effective-dates]. A non-compete the statute makes unenforceable gains nothing from ordinary reasonableness drafting, and presenting or enforcing it against a prospective employer on the strength of an unenforceable covenant exposes the enforcing party to a tortious-interference claim. A liquidated-damages provision offered in place of a foreclosed restraint holds only in an amount reasonable at signing in light of the anticipated harm; an unreasonably large amount operates as an unenforceable penalty [^healthcare-liquidated-damages].
 
 ## Will a choice-of-law or venue clause avoid New Mexico non-compete law? {#choice-of-law}
 
-**Short answer.** Not for covered clinical health-care services agreements. New Mexico voids provisions that make those agreements subject to another state's law or require litigation in another state [^q8-healthcare-choice-law-venue].
+**Short answer.** For covered agreements for clinical health care services to be rendered in New Mexico, provisions choosing another state’s law or requiring litigation in another state are void if the parties executed the agreement, renewal or extension on or after April 6, 2017 [^q8-healthcare-choice-law-venue][^nm-healthcare-forum-start-date].
 
-That statutory rule is specific and strong. If a covered health-care practitioner is providing clinical services in New Mexico, the agreement cannot contract around the New Mexico statute through foreign law or out-of-state venue [^q8-healthcare-choice-law-venue].
+The article separately exempts agreements between practitioner shareholders, owners, partners or directors of a health care practice [^nm-healthcare-owner-exemption]. For psychologists, physician assistants and pharmacists, the governing instrument must have been executed on or after April 4, 2023. The [health-care practitioner discussion](/practice-guides/non-compete/us/new-mexico#health-care-practitioners) gives the three instrument dates [^nm-healthcare-forum-start-date][^nm-healthcare-2023-expansion-date].
 
 Outside the health-care statute, the provided New Mexico source set does not contain a non-compete-specific choice-of-law rule. The practical question is therefore whether the forum court will apply ordinary contract and conflicts principles while also respecting New Mexico's reasonableness and public-policy limits for restraints that operate in New Mexico [^q8-lovelace-public-policy].
 
@@ -230,6 +225,20 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^kidskare-no-general-ruling]: **KidsKare, P.C. v. Mann** — "Because we conclude that an alternative basis to alter the covenant not to 6 compete allows for disposition of this case, we do not reach Defendant’s argument 7 regarding New Mexico case law." *KidsKare, P.C. v. Mann, 2015-NMCA-064, 350 P.3d 1228.* <https://www.courtlistener.com/opinion/2789328/kidskare-v-mann/#:~:text=Because%20we%20conclude%20that%20an,regarding%20New%20Mexico%20case%20law.>
 
+[^stek-equitable-tolling]: **In re S-Tek 1, LLC** — "But the lack of a tolling provision in a noncompete agreement does not prevent a court from applying equitable tolling in appropriate circumstances to extend a noncompete period beyond the time fixed in the parties’ agreement." *In re S-Tek 1, LLC, 650 B.R. 716 (Bankr. D.N.M. 2023), slip op. at 16.* <https://nmb.uscourts.gov/sites/default/files/opinions/S-Tek_MO_Tolling.pdf>
+
+[^stek-sale-covenant]: **In re S-Tek 1, LLC** — "By the Motion for Declaratory Judgment, Randy Asselin asks the Court to determine the rights and obligations of the parties under a Non-Compete Agreement executed in connection with the sale of Surv-Tek, Inc.’s surveying business to S-Tek." *In re S-Tek 1, LLC, 650 B.R. 716 (Bankr. D.N.M. 2023), slip op. at 1.* <https://nmb.uscourts.gov/sites/default/files/opinions/S-Tek_MO_Tolling.pdf>
+
+[^stek-governing-law]: **In re S-Tek 1, LLC** — "The Non-Compete Agreement is governed by New Mexico law." *In re S-Tek 1, LLC, 650 B.R. 716 (Bankr. D.N.M. 2023), slip op. at 11.* <https://nmb.uscourts.gov/sites/default/files/opinions/S-Tek_MO_Tolling.pdf>
+
+[^stek-equitable-factors]: **In re S-Tek 1, LLC** — "To apply equitable tolling, courts generally require that 1) violation of the noncompete restriction have been continuous and persistent;53 and 2) the party asking for equitable tolling acted diligently to enforce its rights under the noncompete agreement or was prevented from doing so. 54 Courts also balance the equities, taking into account, for example, whether the breaching party engaged in inequitable conduct such as concealing noncompete violations or otherwise acting egregiously." *In re S-Tek 1, LLC, 650 B.R. 716 (Bankr. D.N.M. 2023), slip op. at 17.* <https://nmb.uscourts.gov/sites/default/files/opinions/S-Tek_MO_Tolling.pdf>
+
+[^stek-statutory-suspension]: **In re S-Tek 1, LLC** — "Section 108(c) simply does not apply to toll the noncompete period itself." *In re S-Tek 1, LLC, 650 B.R. 716 (Bankr. D.N.M. 2023), slip op. at 14.* <https://nmb.uscourts.gov/sites/default/files/opinions/S-Tek_MO_Tolling.pdf>
+
+[^stek-savings-clause]: **In re S-Tek 1, LLC** — "Extending or expanding restrictions is not what the Savings Clause was designed to address. It is therefore not appropriate for the Court to extend or toll the noncompete period under the equitable Savings Clause." *In re S-Tek 1, LLC, 650 B.R. 716 (Bankr. D.N.M. 2023), slip op. at 14.* <https://nmb.uscourts.gov/sites/default/files/opinions/S-Tek_MO_Tolling.pdf>
+
+[^stek-reserved-evidence]: **In re S-Tek 1, LLC** — "Additional evidence is needed regarding Surv-Tek and the Surv-Tek Parties’ business operations, including when Surv-Tek resumed surveying in New Mexico after April 2, 2020 and the duration and nature of those operations. If Surv-Tek has not been conducting a survey business in New Mexico after August 26, 2020 or does not intend to continue its New Mexico surveying business, the Court may conclude that equitable tolling should not be applied either because S-Tek has not been operating in violation of its noncompete obligations or because it will not benefit Surv-Tek or the Surv-Tek Parties." *In re S-Tek 1, LLC, 650 B.R. 716 (Bankr. D.N.M. 2023), slip op. at 21.* <https://nmb.uscourts.gov/sites/default/files/opinions/S-Tek_MO_Tolling.pdf>
+
 [^q6-lovelace-fixed-period]: **Lovelace Clinic v. Murphy** — "At the conclusion of the trial, judgínént was entered for the clinic restraining;.^nd enjoining Dr. Murphy from practicing viped-i-, icine, directly or indirectly, in Bernalillo, County from November 29, 1965, the .date, of the judgment, to and including January 31, 1967." *Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966).* <https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/#:~:text=At%20the%20conclusion%20of%20the,and%20including%20January%2031%2C%201967.>
 
 [^q6-kidskare-fixed-period]: **KidsKare, P.C. v. Mann** — "As reformed by the district 7 court, the covenant not to compete was reasonable and enforceable." *KidsKare, P.C. v. Mann, 2015-NMCA-064, 350 P.3d 1228.* <https://www.courtlistener.com/opinion/2789328/kidskare-v-mann/#:~:text=As%20reformed%20by%20the%20district,compete%20was%20reasonable%20and%20enforceable.>
@@ -238,7 +247,11 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^healthcare-covered-practitioners]: **NMSA 1978, § 24A-4-1** — "‘health care practitioner’ means: (1) a dentist; (2) an osteopathic physician; (3) a physician; (4) a podiatrist; (5) a certified registered nurse anesthetist; (6) a certified nurse practitioner; (7) a certified nurse-midwife; (8) a psychologist; (9) a physician assistant; and (10) a pharmacist." *NMSA 1978, § 24A-4-1(B).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
 
+[^healthcare-instrument-dates]: **NMSA 1978, § 24A-4-5** — "Except as provided by Subsections C and D of this section, the provisions of Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after July 1, 2015. C. The provisions of Subsection B of Section 24-1I-2 NMSA 1978 [24A-4-2 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after April 6, 2017." *NMSA 1978, § 24A-4-5(B)–(C).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
+
 [^healthcare-effective-dates]: **NMSA 1978, § 24A-4-5** — "For psychologists, physician assistants and pharmacists, the provisions of Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after the effective date of this 2023 act." *NMSA 1978, § 24A-4-5(D).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
+
+[^healthcare-2023-date]: **NMSA 1978, § 24A-4-5, compiler’s annotations** — "The 2023 amendment, effective April 4, 2023, included psychologists, physician assistants, and pharmacists within the scope of Chapter 24, Article 1I NMSA 1978 for the purpose of making certain provisions in health care practitioner agreements void, unenforceable and against public policy; in Subsection B, added ‘and D’; in Subsection C, after ‘on or after’, deleted ‘the effective date of this 2017 act’ and added ‘April 6, 2017’; and added Subsection D." *NMSA 1978, § 24A-4-5, annotations (2023 amendment).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
 
 [^healthcare-repayment]: **NMSA 1978, § 24A-4-3** — "Nothing in this act shall be construed to limit the enforceability of: A. a provision in an agreement requiring a health care practitioner who has worked for an employer for an initial period of less than three years to repay all or a portion of: (1) a loan; (2) relocation expenses; (3) a signing bonus or other remuneration to induce the health care practitioner to relocate or establish a health care practice in a specified geographic area; or (4) recruiting, education and training expenses;" *NMSA 1978, § 24A-4-3(A).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
 
@@ -251,6 +264,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^healthcare-owner-exemption]: **NMSA 1978, § 24A-4-5** — "Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] does not apply to agreements between health care practitioners who are shareholders, owners, partners or directors of a health care practice." *NMSA 1978, § 24A-4-5(A).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
 
 [^q8-healthcare-choice-law-venue]: **NMSA 1978, § 24A-4-2** — "A provision in an agreement for clinical health care services to be rendered in this state is void, unenforceable and against public policy if the provision: (1) makes the agreement subject to the laws of another state; or (2) requires any litigation arising out of the agreement to be conducted in another state." *NMSA 1978, § 24A-4-2(B).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
+
+[^nm-healthcare-forum-start-date]: **NMSA 1978, § 24A-4-5** — "Except as provided by Subsections C and D of this section, the provisions of Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after July 1, 2015. C. The provisions of Subsection B of Section 24-1I-2 NMSA 1978 [24A-4-2 NMSA 1978] apply to agreements, or renewals or extensions of agreements, executed on or after April 6, 2017." *NMSA 1978, § 24A-4-5(B)–(C).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
+
+[^nm-healthcare-owner-exemption]: **NMSA 1978, § 24A-4-5** — "Chapter 24, Article 1I NMSA 1978 [Chapter 24A, Article 4 NMSA 1978] does not apply to agreements between health care practitioners who are shareholders, owners, partners or directors of a health care practice." *NMSA 1978, § 24A-4-5(A).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
+
+[^nm-healthcare-2023-expansion-date]: **NMSA 1978, § 24A-4-5, compiler’s annotations** — "The 2023 amendment, effective April 4, 2023, included psychologists, physician assistants, and pharmacists within the scope of Chapter 24, Article 1I NMSA 1978 for the purpose of making certain provisions in health care practitioner agreements void, unenforceable and against public policy; in Subsection B, added ‘and D’; in Subsection C, after ‘on or after’, deleted ‘the effective date of this 2017 act’ and added ‘April 6, 2017’; and added Subsection D." *NMSA 1978, § 24A-4-5, annotations (2023 amendment).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
 
 [^q8-lovelace-public-policy]: **Lovelace Clinic v. Murphy** — "The public has an interest in seeing that competition is not unreasonably limited or restricted, but it also has an interest in protecting the freedom of persons to contract, and in enforcing contractual rights and obligations." *Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966).* <https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/#:~:text=The%20public%20has%20an%20interest,enforcing%20contractual%20rights%20and%20obligations.>
 

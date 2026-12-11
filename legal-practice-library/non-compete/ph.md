@@ -55,21 +55,11 @@ The practical takeaway is that a defensible Philippine covenant looks narrow: a 
 
 The line the courts police is between protecting an asset and merely suppressing a competitor. A restraint built around genuinely confidential information, key client relationships, or specialised training the employer paid for stands on firm ground. A bare desire to keep a former employee out of the market does not. That is also why a confidentiality or non-disclosure obligation — which restricts only the misuse of information, not the right to work — is the most durable protection an employer has, while a blanket bar on competing is the most exposed.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Anchor the covenant to a specific protectable interest — the confidential strategy, trade secret, or client goodwill the employee actually handled — rather than barring competition in the abstract. A clause framed around a real interest and confined to the employer's line of business is what carried the day in *Tiu*; an untethered ban on working for a competitor is the weakest position [^q4-tiu-trade].
-
 ## Can a Philippine court narrow an overbroad non-compete? {#court-narrowing}
 
 **Short answer.** There is no established practice of doing so. When the Supreme Court has found a restraint unreasonable, it has treated the covenant as void against public policy — as it did with the five-year, all-trades ban in *Ferrazzini* [^q5-ferrazzini-void] — rather than rewriting it to a reasonable scope. No decision squarely holds whether a Philippine court may instead narrow an overbroad covenant, and the courts have not adopted the judicial-reformation or read-down approach used in some United States states. The safe assumption is therefore that an overbroad clause fails entirely rather than being trimmed.
 
 The drafting consequence is the same one that follows from the reasonableness test: each restriction has to be defensible on its own terms, because there is no settled doctrine for a court to salvage an aggressive clause by narrowing it. What a court *can* adjust is the money side. Under the Civil Code a court may equitably reduce a stipulated penalty when it is iniquitous or unconscionable, but in *Tiu* the Court refused to reduce the agreed liquidated damages because the employee had shown no good-faith intention to comply [^q5-tiu-goodfaith].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> Do not draft a deliberately broad non-compete in the hope a court will pare it back. A restraint the Supreme Court has found unreasonable was struck down as contrary to public policy, and no decision establishes that a court will instead narrow an overbroad covenant [^q5-ferrazzini-void], so calibrate the time, trade, and territory to what you can defend as reasonable from the outset.
 
 ## Which court hears a Philippine non-compete dispute? {#which-court}
 
@@ -129,11 +119,6 @@ Garden leave operates while the employment relationship still exists, so it does
 **Short answer.** The Supreme Court has not addressed it. No Philippine decision holds that the restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs, so a clause that purports to extend the covenant by the length of any breach is untested. An employer should treat the stated period as the maximum and not assume the clock stops while the employee competes.
 
 This open question sits in tension with a principle the Court *has* stated. *Rivera* requires a covenant to be drawn so the employee can tell with certainty what counts as a violation and how far the restraint reaches [^q11-rivera-certainty]. An automatic extension-on-breach provision cuts the other way: it leaves the end date contingent on contested conduct, which is exactly the kind of uncertainty the Court has warned against. Until there is direct authority, the safer course is a fixed, defensible period rather than a self-extending one.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> Do not rely on a clause that extends the non-compete by the length of any breach. No Philippine authority validates tolling of the restraint period, and an open-ended end date is in tension with the requirement that the employee be able to tell with certainty what the covenant forbids [^q11-rivera-certainty]. Treat the stated duration as the ceiling.
 
 ## Is a non-compete statute coming in the Philippines? {#statutory-outlook}
 

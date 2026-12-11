@@ -18,7 +18,7 @@ When New York recognizes electronic signatures, which documents have separate si
 
 ## Is an electronic signature valid for a contract in New York? {#validity}
 
-**Short answer.** For an ordinary commercial contract in New York, an electronic signature has the same validity and effect as a handwritten signature unless a specific law provides otherwise. [^ny-esra-304-signature-validity] New York applies its own Electronic Signatures and Records Act (ESRA), State Technology Law Article 3, and has never adopted the Uniform Electronic Transactions Act (UETA). [^ny-esra-304-signature-validity] [^mayer-brown-new-york-esra] Federal E-SIGN also protects contracts in or affecting interstate or foreign commerce from being denied legal effect solely because they use an electronic signature or record. [^federal-esign-7001-validity]
+**Short answer.** For an ordinary commercial contract in New York, an electronic signature has the same validity and effect as a handwritten signature unless a specific law provides otherwise. [^ny-esra-304-signature-validity] New York applies its own Electronic Signatures and Records Act (ESRA), State Technology Law Article 3, and, as of this writing, has not adopted the Uniform Electronic Transactions Act (UETA). [^ny-esra-304-signature-validity] [^mayer-brown-new-york-esra] For covered transactions in or affecting interstate or foreign commerce, the federal E-SIGN Act protects a contract from losing legal effect, validity, or enforceability solely because the parties used an electronic signature or record to form it. [^federal-esign-7001-validity]
 
 ## In New York, do the parties have to agree to sign electronically, and what shows that they did? {#consent-to-electronic}
 

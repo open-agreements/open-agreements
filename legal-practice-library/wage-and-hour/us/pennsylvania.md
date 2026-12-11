@@ -4,12 +4,12 @@ title: Wage and Hour Law in Pennsylvania
 description: >-
   A question-by-question summary of Pennsylvania wage and hour law, covering the
   state minimum wage that tracks the federal $7.25 floor through a statutory
-  ratchet, the weekly-only overtime rule, the absence of any adult
-  meal-or-rest-break mandate, the Wage Payment and Collection Law rules on final
-  pay, pay frequency, and its 25%-or-$500 liquidated-damages penalty, the FLSA
-  economic-realities test for general worker status alongside the strict
-  construction-only test under Act 72, and the partial tip credit that sets a
-  $2.83 cash wage.
+  ratchet, the weekly-only overtime rule, general meal and rest break rules and
+  the seasonal farm worker exception, the Wage Payment and Collection Law rules
+  on final pay, pay frequency, and its 25%-or-$500 liquidated-damages penalty,
+  the FLSA economic-realities test for general worker status alongside the
+  strict construction-only test under Act 72, and the partial tip credit that
+  sets a $2.83 cash wage.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/pennsylvania'
 timestamp: '2026-07-05'
 tags:
@@ -19,9 +19,7 @@ tags:
 
 # Wage and Hour Law in Pennsylvania[^about]
 
-A question-by-question summary of Pennsylvania wage and hour law, covering the state minimum wage that tracks the federal $7.25 floor through a statutory ratchet, the weekly-only overtime rule, the absence of any adult meal-or-rest-break mandate, the Wage Payment and Collection Law rules on final pay, pay frequency, and its 25%-or-$500 liquidated-damages penalty, the FLSA economic-realities test for general worker status alongside the strict construction-only test under Act 72, and the partial tip credit that sets a $2.83 cash wage.
-
-Pennsylvania splits its wage-and-hour rules between two statutes and one regulation. The Minimum Wage Act of 1968 sets the wage floor and the overtime rule, but it pegs the floor to the federal Fair Labor Standards Act rather than to any state schedule — so the Pennsylvania minimum wage is still $7.25 an hour, the same as the federal figure, with no state overtime tier and no adult break mandate. Where Pennsylvania is more demanding than federal law is on the back end of the pay cycle: the Wage Payment and Collection Law governs final pay and pay frequency, arming employees with a 25%-or-$500 liquidated-damages penalty, mandatory attorney's fees, and a three-year limitations period, while the Minimum Wage regulation (34 Pa. Code § 231.36) requires an itemized pay statement with every check. This note walks through each rule an in-house team has to get right for a Pennsylvania workforce. For the cross-state framework, see the [wage and hour practice guide](/practice-guides/wage-and-hour).
+A question-by-question summary of Pennsylvania wage and hour law, covering the state minimum wage that tracks the federal $7.25 floor through a statutory ratchet, the weekly-only overtime rule, general meal and rest break rules and the seasonal farm worker exception, the Wage Payment and Collection Law rules on final pay, pay frequency, and its 25%-or-$500 liquidated-damages penalty, the FLSA economic-realities test for general worker status alongside the strict construction-only test under Act 72, and the partial tip credit that sets a $2.83 cash wage.
 
 ## What is the minimum wage? {#minimum-wage}
 
@@ -35,6 +33,8 @@ The Minimum Wage Act also displaces local wage-setting for private employers: a 
 
 "Except as set forth in subsection (b), this act shall preempt and supersede any local ordinance or rule concerning the subject matter of this act."[^pa-pmwa-preemption]
 
+On December 21, 2026, Act 101 extends Pennsylvania’s prevailing-wage requirements to qualifying off-site fabrication of nonstandard goods or materials produced specifically for covered public works [^pa-prevailing-wage-fabrication-definition] [^pa-prevailing-wage-effective-date]. The project must be under contract, funded at least in part by a public body and have an estimated total cost exceeding $25,000, subject to statutory exclusions [^pa-prevailing-wage-public-work]. The rate for the applicable trade or classification is based on the public work project’s locality [^pa-prevailing-wage-fabrication-rate]. The custom-fabrication definition excludes structural steel members and precast concrete [^pa-prevailing-wage-fabrication-exclusions]. The Department of Labor and Industry is preparing implementation guidance [^pa-prevailing-wage-effective-date].
+
 ## When is overtime owed? {#overtime}
 
 **Short answer.** Overtime in Pennsylvania is a weekly rule, not a daily one. Covered employees must be paid one and one-half times their regular rate for all hours over 40 in a workweek, and the Minimum Wage regulation states that standard in the same terms as the federal FLSA — with no daily-overtime tier and no double-time requirement [^pa-reg-231-41-overtime]. The workweek is a fixed, recurring seven-day period, and overtime earned in one week cannot be offset by comp time given in another; private-sector compensatory time off in lieu of overtime pay is not permitted.
@@ -45,27 +45,33 @@ The regulation sets the operative rule that a Pennsylvania payroll system must a
 
 ## Are breaks required? {#meal-rest-breaks}
 
-**Short answer.** No — not for adults. Pennsylvania wage-and-hour law does not require meal or rest breaks for employees 18 and over; break policy is left to the employer and to the FLSA rules on which breaks count as paid time. The one clear state break mandate is for minors: the Child Labor Act requires a 30-minute rest break for any minor who works more than five continuous hours [^pa-cla-break]. For the adult workforce there is no state entitlement to a meal or rest break and no missed-break premium of the kind California imposes.
+**Short answer.** Pennsylvania requires a rest break of at least 30 minutes for a covered minor working more than five continuous hours [^pa-cla-break]. Covered seasonal farm workers, including adults, must receive a meal or rest period of at least 30 minutes before working beyond five continuous hours. A shorter break does not interrupt the continuous work period [^pa-farm-worker-break]. Pennsylvania has no general adult break mandate.
 
-The child-labor break rule is the exception that proves the rule — Pennsylvania legislated a break entitlement only for minors, and stopped there. The core requirement is a 30-minute interval once a minor has worked five continuous hours, and a shorter gap does not reset the clock.
+The Child Labor Act also provides that a break shorter than 30 minutes does not restart the five-hour period.
 
 "No minor may be employed for more than five hours continuously without an interval of at least 30 minutes for a rest break. No period of less than 30 minutes shall be deemed to interrupt a continuous period of work."[^pa-cla-break]
 
-For adults, break compensation is a matter of federal law: under the FLSA, short rest breaks of roughly five to twenty minutes that an employer offers are compensable working time, while a bona fide meal period of thirty minutes or more, during which the employee is fully relieved of duty, need not be paid. Pennsylvania adds nothing on top for adult workers.
+For adults, break compensation is a matter of federal law: under the FLSA, short rest breaks of roughly five to twenty minutes that an employer offers are compensable working time, while a bona fide meal period of thirty minutes or more, during which the employee is fully relieved of duty, need not be paid. The Seasonal Farm Labor Act excludes its required break period from hours of labor [^pa-farm-worker-break].
 
 ## When is final pay due? {#final-pay}
 
-**Short answer.** Final wages are due on the next regular payday — and Pennsylvania treats a discharge and a voluntary quit exactly the same. Under the Wage Payment and Collection Law, when an employer separates an employee from the payroll, or the employee quits or resigns, the earned wages become due and payable no later than the next regular payday on which they would otherwise have been paid [^pa-wpcl-final-pay]. There is no accelerated day-of-discharge deadline; if the employee asks, the final payment must be sent by certified mail. What gives the deadline teeth is the WPCL's penalty structure, covered in the next question.
+**Short answer.** Under Pennsylvania’s general wage-payment law, final wages after discharge or resignation are due by the next regular payday on which they would otherwise be paid. If the employee requests it, payment must be sent by certified mail [^pa-wpcl-final-pay]. Covered seasonal farm workers must be paid in full by the end of the next business day after their employment period ends and, if a seasonal farm labor camp is involved, before the camp closes [^pa-seasonal-farm-final-pay].
 
 Because the timing turns on the ordinary pay cycle rather than the manner of separation, an involuntary termination and a resignation are on the same footing — both are paid out at the next scheduled payday.
 
 "Whenever an employer separates an employe from the payroll, or whenever an employe quits or resigns his employment, the wages or compensation earned shall become due and payable not later than the next regular payday of his employer on which such wages would otherwise be due and payable."[^pa-wpcl-final-pay]
 
+Seasonal farm worker coverage generally excludes workers who commute daily from their permanent residence unless a farm labor contractor provides transportation. It expressly includes workers staying in quarters owned, leased or operated by an employer or farm labor contractor and occupied by at least four unrelated people [^pa-seasonal-farm-worker-coverage].
+
 ## What is the penalty for paying late? {#late-pay-penalty}
 
-**Short answer.** Pennsylvania punishes a late or missing paycheck with liquidated damages, not a per-day waiting-time penalty. Where wages remain unpaid for 30 days beyond the regularly scheduled payday and no good-faith dispute exists, the employee may claim, on top of the wages owed, liquidated damages equal to 25% of the total wages due or $500, whichever is greater [^pa-wpcl-liquidated]. The good-faith-dispute carve-out is a genuine safe harbor: an employer that withholds a bona fide contested amount — while unconditionally paying the undisputed portion — avoids the penalty on the disputed sum. The penalty is one lever of the WPCL enforcement scheme discussed under enforcement below.
+**Short answer.** Pennsylvania’s Wage Payment and Collection Law allows liquidated damages of 25% of wages due or $500, whichever is greater, if a statutory condition is met and no good-faith dispute, including a good-faith setoff or counterclaim, explains the nonpayment [^pa-wpcl-liquidated].
 
-The 25%-or-$500 floor is what makes even small systematic payroll errors expensive at scale, and it is the WPCL's signature remedy.
+An employee can claim liquidated damages in any of three circumstances, subject to the good-faith dispute rule [^pa-wpcl-liquidated].
+
+- Wages remain unpaid for 30 days after the regularly scheduled payday.
+- If there is no regularly scheduled payday, wages remain unpaid for 60 days after the employee files a proper claim or after the agreement, award or other act making wages payable, as applicable.
+- Wage shortages exceed 5% of gross wages payable on two regularly scheduled paydays in the same calendar quarter.
 
 "Where wages remain unpaid for thirty days beyond the regularly scheduled payday, or, in the case where no regularly scheduled payday is applicable, for sixty days beyond the filing by the employe of a proper claim or for sixty days beyond the date of the agreement, award or other act making wages payable, or where shortages in the wage payments made exceed five percent (5%) of the gross wages payable on any two regularly scheduled paydays in the same calendar quarter, and no good faith contest or dispute of any wage claim including the good faith assertion of a right of set-off or counter-claim exists accounting for such non-payment, the employe shall be entitled to claim, in addition, as liquidated damages an amount equal to twenty-five percent (25%) of the total amount of wages due, or five hundred dollars ($500), whichever is greater."[^pa-wpcl-liquidated]
 
@@ -76,13 +82,13 @@ The 25%-or-$500 floor is what makes even small systematic payroll errors expensi
 
 ## How often must workers be paid? {#pay-frequency}
 
-**Short answer.** Pennsylvania does not mandate a specific payroll cadence — no rule fixes weekly versus biweekly versus semi-monthly pay by employee class — but it does set when earned wages must be handed over. The Wage Payment and Collection Law requires employers to pay wages on regular paydays designated in advance [^pa-wpcl-payday], and it fixes the payment timing through a fallback ladder: wages earned in a pay period are due within the number of days set by a written employment contract or, if the contract does not specify, within the customary trade lapse or within 15 days of the end of the pay period [^pa-wpcl-15day]. Separately, the Minimum Wage regulation requires an itemized pay statement with every payment, listing hours, rates, gross wages, allowances, deductions, and net wages [^pa-reg-231-36-statement].
+**Short answer.** Pennsylvania employers must set regular paydays in advance [^pa-wpcl-payday]. Wages other than fringe benefits and wage supplements are due within the time after the pay period ends specified in a written employment contract. If the contract specifies no deadline, payment is due within the customary trade interval or within 15 days after the pay period ends [^pa-wpcl-15day]. Under state law, overtime wages may be treated as earned and payable in the next pay period [^pa-wpcl-payday]. Covered seasonal farm workers must be paid on regular paydays set in advance and within seven days after the calendar week ends [^pa-seasonal-farm-payday]. The Minimum Wage regulation requires an itemized pay statement with each wage payment [^pa-reg-231-36-statement].
 
 So Pennsylvania is best understood as a regular-payday state rather than a fixed-cadence state: the employer picks the schedule and announces it in advance, and the payment deadline follows the written contract or, where the contract is silent, the customary trade lapse or a 15-day fallback.
 
 "Every employer shall pay all wages, other than fringe benefits and wage supplements, due to his employes on regular paydays designated in advance by the employer."[^pa-wpcl-payday]
 
-The 15-day rule is the ceiling on the gap between the close of a pay period and the paycheck, absent a contract or customary trade practice that sets a shorter one.
+The written contract or customary trade interval may set the applicable deadline. The general statute does not set a fixed weekly, biweekly or semimonthly cadence [^pa-wpcl-15day].
 
 "All wages, other than fringe benefits and wage supplements, earned in any pay period shall be due and payable within the number of days after the expiration of said pay period as provided in a written contract of employment or, if not so specified, within the standard time lapse customary in the trade or within 15 days from the end of such pay period."[^pa-wpcl-15day]
 
@@ -145,17 +151,35 @@ The claim is time-limited: the WPCL sets a three-year window running from the da
 
 [^pa-pmwa-preemption]: **Minimum Wage Act, 43 P.S. § 333.114a** — "Except as set forth in subsection (b), this act shall preempt and supersede any local ordinance or rule concerning the subject matter of this act." *43 P.S. § 333.114a(a).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0005&sessInd=0&sessYr=1968>
 
+[^pa-prevailing-wage-fabrication-definition]: **Pennsylvania Act 101 of 2026** — "(11) ‘Custom fabrication’ means the fabrication, assembly or other production of nonstandard goods or materials, including components, fixtures or parts thereof, that are fabricated or assembled offsite but produced specifically for a public work project." *2026 Pa. Laws Act 101, §§ 1–2.* <https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ActNum=0101.&SessInd=0&SessYr=2026&txtType=PDF>
+
+[^pa-prevailing-wage-effective-date]: **Pennsylvania Department of Labor and Industry, Labor Law Compliance** — "Governor Shapiro signed Act 101 of 2026 on October 22, 2026, and it goes into effect on December 21, 2026. The Department is assessing enforcement and compliance requirements and will provide more information soon." *Pa. Dep’t of Labor & Indus., Labor Law Compliance.* <https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/labor-law-compliance>
+
+[^pa-prevailing-wage-public-work]: **Pennsylvania Act 101 of 2026** — "(5) ‘Public work’ means construction, reconstruction, demolition, alteration, custom fabrication and/or repair work other than maintenance work, with the exception reserved for HVAC duct cleaning, done under contract and paid for in whole or in part out of the funds of a public body where the estimated cost of the total project is in excess of twenty-five thousand dollars ($25,000), but shall not include work performed under a rehabilitation or manpower training program, the rehabilitation of a residential property or school safety and security improvements ." *2026 Pa. Laws Act 101, §§ 1–2.* <https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ActNum=0101.&SessInd=0&SessYr=2026&txtType=PDF>
+
+[^pa-prevailing-wage-fabrication-rate]: **Pennsylvania Act 101 of 2026** — "For workmen engaged in custom fabrication for a public work project, the applicable prevailing minimum wage rates shall be the prevailing minimum wage rate for the applicable craft or trade in the locality in which the public work project is located." *2026 Pa. Laws Act 101, §§ 1–2.* <https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ActNum=0101.&SessInd=0&SessYr=2026&txtType=PDF>
+
+[^pa-prevailing-wage-fabrication-exclusions]: **Pennsylvania Act 101 of 2026** — "The term does not include components or materials, such as structural steel members or precast concrete." *2026 Pa. Laws Act 101, § 1.* <https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ActNum=0101.&SessInd=0&SessYr=2026&txtType=PDF>
+
 [^pa-reg-231-41-overtime]: **34 Pa. Code § 231.41** — "Except as otherwise provided in section 5(a)—(c) of the act (43 P. S. § 333.105(a)—(c)), each employee shall be paid for overtime not less than 1-1/2 times the employee’s regular rate of pay for all hours in excess of 40 hours in a workweek." *34 Pa. Code § 231.41.* <https://www.pacodeandbulletin.gov/secure/pacode/data/034/chapter231/034_0231.pdf>
 
 [^pa-cla-break]: **Child Labor Act, 43 P.S. § 40.3** — "No minor may be employed for more than five hours continuously without an interval of at least 30 minutes for a rest break. No period of less than 30 minutes shall be deemed to interrupt a continuous period of work." *43 P.S. § 40.3(a).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0151&sessInd=0&sessYr=2012>
 
-[^pa-wpcl-final-pay]: **Wage Payment and Collection Law, 43 P.S. § 260.5** — "Whenever an employer separates an employe from the payroll, or whenever an employe quits or resigns his employment, the wages or compensation earned shall become due and payable not later than the next regular payday of his employer on which such wages would otherwise be due and payable." *43 P.S. § 260.5(a).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
+[^pa-farm-worker-break]: **Pennsylvania Seasonal Farm Labor Act** — "(c) No seasonal farm worker shall be required to work for more than five hours continuously on any premises without a meal or rest period of at least 30 minutes, which period shall not be considered a part of the hours of labor, and no period of less than 30 minutes shall be deemed to interrupt a continuous period of work." *Pa. Seasonal Farm Labor Act § 207(c).* <https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1978/0/0093..HTM>
+
+[^pa-wpcl-final-pay]: **Wage Payment and Collection Law, 43 P.S. § 260.5** — "Whenever an employer separates an employe from the payroll, or whenever an employe quits or resigns his employment, the wages or compensation earned shall become due and payable not later than the next regular payday of his employer on which such wages would otherwise be due and payable. If requested by the employe, such payment shall be made by certified mail." *43 P.S. § 260.5(a).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
+
+[^pa-seasonal-farm-final-pay]: **Pennsylvania Seasonal Farm Labor Act** — "(c) Notwithstanding any provisions of subsection (a), or of any other law, every employer of seasonal farm labor, pursuant to subsection (b), shall pay in full all wages or other compensation for time, labor and employment due and payable to every seasonal farm worker by the end of the next business day after termination of the period of employment for which the seasonal farm worker was employed: Provided, however, That such payment must be made before the closing of the seasonal farm labor camp." *Pa. Seasonal Farm Labor Act § 206(c).* <https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1978/0/0093..HTM>
+
+[^pa-seasonal-farm-worker-coverage]: **Pennsylvania Seasonal Farm Labor Act** — "includes every individual, irrespective of his primary employment, while he performs agricultural labor on a seasonal or other temporary basis, except any person who commutes daily from his permanent residence to the work site unless transportation is provided such a person by a farm labor contractor; and, other provisions of this act to the contrary notwithstanding, includes any person residing in living quarters owned, leased or operated by an employer or a farm labor contractor and occupied by four or more unrelated persons." *Pa. Seasonal Farm Labor Act § 103.* <https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1978/0/0093..HTM>
 
 [^pa-wpcl-liquidated]: **Wage Payment and Collection Law, 43 P.S. § 260.10** — "Where wages remain unpaid for thirty days beyond the regularly scheduled payday, or, in the case where no regularly scheduled payday is applicable, for sixty days beyond the filing by the employe of a proper claim or for sixty days beyond the date of the agreement, award or other act making wages payable, or where shortages in the wage payments made exceed five percent (5%) of the gross wages payable on any two regularly scheduled paydays in the same calendar quarter, and no good faith contest or dispute of any wage claim including the good faith assertion of a right of set-off or counter-claim exists accounting for such non-payment, the employe shall be entitled to claim, in addition, as liquidated damages an amount equal to twenty-five percent (25%) of the total amount of wages due, or five hundred dollars ($500), whichever is greater." *43 P.S. § 260.10.* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
 
-[^pa-wpcl-payday]: **Wage Payment and Collection Law, 43 P.S. § 260.3** — "Every employer shall pay all wages, other than fringe benefits and wage supplements, due to his employes on regular paydays designated in advance by the employer." *43 P.S. § 260.3(a).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
+[^pa-wpcl-payday]: **Wage Payment and Collection Law, 43 P.S. § 260.3** — "Every employer shall pay all wages, other than fringe benefits and wage supplements, due to his employes on regular paydays designated in advance by the employer. Overtime wages may be considered as wages earned and payable in the next succeeding pay period." *43 P.S. § 260.3(a).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
 
 [^pa-wpcl-15day]: **Wage Payment and Collection Law, 43 P.S. § 260.3** — "All wages, other than fringe benefits and wage supplements, earned in any pay period shall be due and payable within the number of days after the expiration of said pay period as provided in a written contract of employment or, if not so specified, within the standard time lapse customary in the trade or within 15 days from the end of such pay period." *43 P.S. § 260.3(a).* <https://www.palegis.us/statutes/unconsolidated/law-information?actNum=0329&sessInd=0&sessYr=1961>
+
+[^pa-seasonal-farm-payday]: **Pennsylvania Seasonal Farm Labor Act** — "(a) Notwithstanding any contrary provisions of the act of July 14, 1961 (P.L.637, No.329), known as the ‘Wage Payment and Collection Law,’ every employer of seasonal farm labor shall pay directly all wages due to every seasonal farm worker, on account of time, labor or employment in any calendar week, including payment for piece rates, or differential piece rates, excepting only lawful deductions, on regular paydays designated in advance by the employer but in no case more than seven days after the end of such calendar week." *Pa. Seasonal Farm Labor Act § 206(a).* <https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1978/0/0093..HTM>
 
 [^pa-reg-231-36-statement]: **34 Pa. Code § 231.36** — "Every employer shall furnish to each employee a statement with every payment of wages, listing hours worked, rates paid, gross wages, allowances, if any, claimed as part of the minimum wage, deductions and net wages." *34 Pa. Code § 231.36.* <https://www.pacodeandbulletin.gov/secure/pacode/data/034/chapter231/034_0231.pdf>
 

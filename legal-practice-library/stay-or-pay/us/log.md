@@ -1,5 +1,35 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Cite the Texas penalty rule where each proposition appears (1c0d503)
+* **Update**: Distinguish California hospital training duties from the contract cutoff (232f208)
+* **Update**: Limit Texas penalty summary to damages fixed for breach (5ab2eae)
+
+## 2026-12-10
+* **Update**: Restore the Texas damages qualification and cite the complete sentence (03fffcd)
+* **Update**: Clarify reader references in stay or pay guides (092fa02)
+* **Update**: Qualify South Dakota contractor and Maine stay-or-pay survey answers (24092be)
+* **Update**: Clarify repayment deductions and separation wages (2579409)
+* **Update**: Add Texas authorization, loan and wage advance rules (264792c)
+* **Update**: Preserve the original Texas training-repayment answer pending owner direction (2e82586)
+* **Update**: Update the Rollins consent order and Wisconsin training repayment (31482b3)
+* **Update**: Resolve independent review of reader wording and downstream projections (44e1bfc)
+* **Update**: Identify both Sanders defenses and scope the Texas program exception (59d291f)
+* **Update**: Resolve independent review of reader wording and downstream projections (5c8e58f)
+* **Update**: Separate Ohio contract remedies from late-wage damages (828452f)
+* **Update**: Match the Texas drafting recommendation to its source (84c3fe7)
+* **Update**: Verify sources and apply editorial decisions for texas (88f003e)
+* **Update**: Resolve independent review of reader wording and downstream projections (8b35a5d)
+* **Update**: Clarify Louisiana profits interests and final-pay deductions (8fbad3f)
+* **Update**: Resolve independent review of reader wording and downstream projections (aafade0)
+* **Update**: Resolve independent review of reader wording and downstream projections (b6ff68d)
+* **Update**: Resolve independent review of reader wording and downstream projections (c27853c)
+* **Update**: Cite Pennsylvania bill status and Texas agency guidance (c37049d)
+* **Update**: Use contiguous stay-or-pay citations and unique anchors (cb95bda)
+* **Update**: Resolve independent review of reader wording and downstream projections (de36635)
+* **Update**: Clarify reader references in stay or pay guides (dff59af)
+* **Update**: Preserve the Texas wage distinction and support the damages comparison (e013909)
+
 ## 2026-12-06
 * **Update**: Add Virginia's 2027 minimum wage to the stay-or-pay guide (#4253) (5ce2e9b)
 * **Update**: Washington non-compete guide: add the Jan. 1, 2027 earnings thresholds before the June 30 ban (#4258) (98fb3b5)

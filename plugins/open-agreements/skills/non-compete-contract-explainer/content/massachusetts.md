@@ -2,7 +2,7 @@
 jurisdiction: "Massachusetts"
 slug: massachusetts
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-12-04"
 human_reviewed_at: null
 next_review_due: "2027-06-02"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/massachusetts · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/massachusetts · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Massachusetts[^about]
 
@@ -36,7 +36,7 @@ Massachusetts enforces employee non-competes signed on or after October 1, 2018 
 | **Applies to contractors?** | Yes |
 | **Restriction extended during a breach?** | No automatic extension; statutory misconduct trigger (up to 2 yrs) or express tolling clause |
 | **Maximum length set by law** | 12 months (up to 2 years on breach of fiduciary duty/taking property) |
-| **Must the employer pay to enforce?** | Yes — required for any non-compete |
+| **Must the employer pay to enforce?** | Garden leave pay or other agreed consideration |
 
 ## Are employee non-compete agreements enforceable in Massachusetts? {#employee-non-compete-enforceability}
 

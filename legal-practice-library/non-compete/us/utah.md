@@ -96,6 +96,8 @@ This asymmetric fee-shifting is the teeth of the Act. It applies not only to non
 
 The statutory non-compete is narrow: an agreement that the employee will not compete by providing a product, process, or service similar to the employer's [^carve-definition]. Because non-solicits and NDAs fall outside that definition, they can run longer than a year, but a clause that is a non-compete in everything but name can still be treated as one and pulled back under the cap.
 
+Section 34-51-206 separately voids statutory nonsolicitation agreements that a person and a veterinarian enter into on or after May 6, 2026 [^ut-vet-nonsolicit].
+
 The carve-out is from the one-year cap, not from the Act's enforcement penalty. If an employer pursues and loses an enforcement action on a nondisclosure clause or nonsolicitation agreement, § 34-51-301 still shifts the employee's arbitration costs, attorney fees, and actual damages onto the employer [^carve-fee-shift].
 
 > [!CAUTION]
@@ -213,6 +215,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^carve-definition]: **Utah Code § 34-51-102** — "‘Non-compete agreement’ means an agreement, written or oral, between an employer and employee under which the employee agrees that on or after the day on which the employer no longer employs the employee, the employee, either alone or as an employee of another person, will not compete with the employer in providing a product, process, or service that is similar to the employer's product, process, or service." *Utah Code Ann. § 34-51-102(8)(a).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S102.html>
 
 [^carve-exclusion]: **Utah Code § 34-51-102** — "‘Non-compete agreement’ does not include: (i) a nonsolicitation agreement; (ii) a nondisclosure agreement; or (iii) a confidentiality agreement." *Utah Code Ann. § 34-51-102(8)(b).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S102.html>
+
+[^ut-vet-nonsolicit]: **Utah Code § 34-51-206** — "(1) On or after May 6, 2026, a person and a veterinarian may not enter into a nonsolicitation agreement. (2) A nonsolicitation agreement that violates this section is void." *Utah Code § 34-51-206, effective May 6, 2026 (2026 Utah Laws ch. 66).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S206.html?v=C34-51-S206_2026050620260506>
 
 [^carve-fee-shift]: **Utah Code § 34-51-301** — "the employer is liable for the employee's: (1) costs associated with arbitration; (2) attorney fees and court costs; and (3) actual damages." *Utah Code Ann. § 34-51-301.* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S301.html>
 

@@ -48,6 +48,15 @@ Supporting case-law excerpt. Quoted across 3 document(s) in the OpenAgreements l
 - cited_by: [Employee Non-Solicitation Agreements in Delaware](../non-solicitation/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/9444424/sunder-energy-llc-v-jackson/#:~:text=Jackson%20was%20head%20of%20Sunder%E2%80%99s%20nationwide%20sales.>
 
+### sunder-energy-llc-v-jackson-252465-read-literally-the-customer-restriction-e72348fe {#sunder-energy-llc-v-jackson-252465-read-literally-the-customer-restriction-e72348fe}
+
+> Read literally, the Customer Restriction applies to every homeowner in the states where Sunder did business before Jackson’s departure.
+
+- supports: `non-solicitation`
+- source_cards: `de-cust-sunder-homeowners`
+- cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/9444424/sunder-energy-llc-v-jackson/#:~:text=Read%20literally%2C%20the%20Customer%20Restriction,did%20business%20before%20Jackson%E2%80%99s%20departure.>
+
 ### sunder-energy-llc-v-jackson-252465-when-evaluating-the-reasonableness-of-a-034f19d5 {#sunder-energy-llc-v-jackson-252465-when-evaluating-the-reasonableness-of-a-034f19d5}
 
 > When evaluating the reasonableness of a restrictive covenant, a court examines the restriction holistically and in context. That means evaluating all of the dimensions of the restrictive covenant and considering how it operates with other restrictions in the contract.

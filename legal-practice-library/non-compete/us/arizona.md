@@ -205,9 +205,11 @@ This matters for covenant disputes, where a party often tries to invoke a contra
 
 ## Can an employer use another state's law to make an Arizona non-compete easier to enforce? {#out-of-state-law}
 
-**Short answer.** Often not, when Arizona has the strongest connection to the employment. A federal court in Arizona declined to apply a Washington choice-of-law clause that would have imported Washington's more employer-friendly approach to non-competes, reasoning that doing so would be contrary to a fundamental policy of Arizona law [^qcol-pathway-policy][^qcol-pathway-187].
+**Short answer.** In *Pathway Medical Technologies, Inc. v. Nelson*, a federal court considering preliminary relief for an Arizona-centered employee covenant concluded that the Washington choice-of-law clause was invalid under Restatement § 187(1) and likely unenforceable under § 187(2)(b) [^pathway-parties-choice][^qcol-pathway-187]. The court denied a temporary restraining order and preliminary injunction [^pathway-preliminary-disposition].
 
-In *Pathway Medical Technologies, Inc. v. Nelson*, the employer's agreement selected Washington law, which is friendlier to non-competes — including allowing courts to rewrite an overbroad covenant. Applying the Restatement (Second) of Conflict of Laws § 187, the court treated that as an attempt to escape Arizona's policy.
+Under § 187(2)(b), a court may disregard the chosen law if its application would conflict with a fundamental Arizona policy, Arizona has a materially greater interest in the issue than the chosen state, and Arizona law would apply under § 188 without an effective choice [^pathway-conflicts-material-interest][^qcol-pathway-187].
+
+The Washington authorities before the court in 2011 allowed courts to modify overbroad covenants. The court compared that approach with Arizona’s rule, which permits striking severable unreasonable language and bars adding terms or rewriting a covenant [^pathway-historical-washington-rule][^pathway-arizona-severability-rule].
 
 "Arizona law does not approve of broad non-compete provisions."[^qcol-pathway-policy]
 
@@ -216,7 +218,7 @@ In *Pathway Medical Technologies, Inc. v. Nelson*, the employer's agreement sele
 > [!CAUTION]
 > **Drafting note.**
 >
-> A sister-state choice-of-law clause does not reliably obtain a more lenient non-compete rule or judicial reformation for an Arizona-centered employment relationship. Where Arizona has the most significant relationship, a court may apply Arizona law — including its strict no-rewrite rule — regardless of the contract's chosen law [^qcol-pathway-187][^qcol-pathway-policy]. A Governing Law set to Arizona, with governing-law and venue choices matched to where the employee actually lives and works, aligns the agreement with that result: a clause selecting another state's more lenient regime is likely unenforceable under Restatement (Second) of Conflict of Laws § 187(2)(b) because Arizona does not approve of broad non-compete provisions [^qcol-pathway-187][^qcol-pathway-policy].
+> A governing-law clause that chooses another state to permit reformation of an overbroad Arizona employee covenant may be disregarded. Arizona’s rule would then leave any indivisible overbroad restraint unenforceable as written [^qcol-pathway-187][^pathway-arizona-severability-rule].
 
 ## Who pays attorney fees in an Arizona non-compete lawsuit? {#attorney-fees}
 
@@ -322,9 +324,19 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q11-henderson-forum]: **Henderson v. Moskowitz** — "We decline to adopt that doctrine with regard to forum selection clauses, holding that the provisions of the contract control and that other established doctrines providing non-signatories with benefits under a contract are ample." *Henderson v. Moskowitz (Ariz. Nov. 28, 2025).* <https://www.courtlistener.com/opinion/10743771/henderson-v-hon-moskowitzsullivan/#:~:text=We%20decline%20to%20adopt%20that,under%20a%20contract%20are%20ample.>
 
-[^qcol-pathway-policy]: **Pathway Medical Technologies, Inc. v. Nelson** — "Arizona law does not approve of broad non-compete provisions." *Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011).* <https://scholar.google.com/scholar_case?case=17995886739076358627>
+[^pathway-parties-choice]: **Pathway Medical Technologies, Inc. v. Nelson** — "Because the parties could not accomplish by contract in Arizona what the Agreement seeks to accomplish by choosing Washington law, the Court concludes that the choice of law provision is not valid under section 187(1)." *Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011).* <https://scholar.google.com/scholar_case?case=17995886739076358627>
 
 [^qcol-pathway-187]: **Pathway Medical Technologies, Inc. v. Nelson** — "the Agreement's choice of Washington law likely is not enforceable under Restatement section 187(2)(b)." *Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011).* <https://scholar.google.com/scholar_case?case=17995886739076358627>
+
+[^pathway-preliminary-disposition]: **Pathway Medical Technologies, Inc. v. Nelson** — "Pathway’s application for a TRO and preliminary injunction (Doc. 44) is denied." *Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011).* <https://scholar.google.com/scholar_case?case=17995886739076358627>
+
+[^pathway-conflicts-material-interest]: **Pathway Medical Technologies, Inc. v. Nelson** — "(a) the chosen state has no substantial relationship to the parties or the transaction and there is no other reasonable basis for the parties’ choice, or (b) application of the law of the chosen state would be contrary to a fundamental policy of a state which has a materially greater interest than the chosen state in the determination of the particular issue and which, under the rule of § 188, would be the state of the applicable law in the absence of an effective choice of law by the parties." *Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011).* <https://scholar.google.com/scholar_case?case=17995886739076358627>
+
+[^pathway-historical-washington-rule]: **Pathway Medical Technologies, Inc. v. Nelson** — "Washington law, by contrast, provides that ‘a trial court has the power to modify a covenant so that it may be enforced to some extent, rather than invalidating the covenant entirely.’" *Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011).* <https://scholar.google.com/scholar_case?case=17995886739076358627>
+
+[^pathway-arizona-severability-rule]: **Varsity Gold, Inc. v. Porzio** — "The court explained that, while Arizona courts may ‘blue pencil’ a restrictive covenant by eliminating grammatically sever-able, unreasonable terms, the court cannot add provisions or rewrite them." *Varsity Gold, Inc. v. Porzio, 202 Ariz. 355, 45 P.3d 352 (Ct. App. 2002).* <https://www.courtlistener.com/opinion/2638678/varsity-gold-inc-v-porzio/#:~:text=The%20court%20explained%20that%2C%20while,add%20provisions%20or%20rewrite%20them.>
+
+[^qcol-pathway-policy]: **Pathway Medical Technologies, Inc. v. Nelson** — "Arizona law does not approve of broad non-compete provisions." *Pathway Medical Technologies, Inc. v. Nelson, No. CV11-0857-PHX-DGC, 2011 WL 4543928 (D. Ariz. Sept. 30, 2011).* <https://scholar.google.com/scholar_case?case=17995886739076358627>
 
 [^q12-ars-12-341-fees]: **A.R.S. § 12-341.01** — "In any contested action arising out of a contract, express or implied, the court may award the successful party reasonable attorney fees." *A.R.S. § 12-341.01(A).* <https://www.azleg.gov/ars/12/00341-01.htm>
 

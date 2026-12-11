@@ -58,11 +58,6 @@ This is not a fading doctrine. In *Varun Tyagi v. Daffodil Software*, decided in
 
 "In view of the above, it is clear that any terms of the employment contract that imposes a restriction on right of the employee to get employed post-termination of the contract of employment shall be void being contrary to Section 27 of the ICA."[^varun-tyagi-void]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Do not try to save a post-employment non-compete by trimming its duration, shrinking its territory, or attaching a payment. None of those moves brings an Indian covenant within Section 27, because the statute has no reasonableness gateway for post-term restraints — the covenant is void either way [^krishan-murgai-no-reasonableness][^q2-percept-s27].
-
 ## Can an Indian employer restrict competition during employment? {#during-employment}
 
 **Short answer.** Yes. A negative covenant that binds an employee to serve the employer exclusively *during* the employment is not treated as a restraint of trade and does not fall under Section 27, and a court may, in its discretion, enjoin breach of that negative promise under Section 42 of the Specific Relief Act, 1963 [^golikari-in-term][^sra-s42].
@@ -80,11 +75,6 @@ The same distinction reaches beyond employment. In *Gujarat Bottling Co. v. Coca
 "As held by this Court in Gujarat Bottling vs. Coca Cola (supra), this doctrine is not confined only to contracts of employment, but is also applicable to all other contracts."[^q3-percept-not-confined]
 
 The procedural mechanism is Section 42 of the Specific Relief Act, which lets a court enjoin breach of a negative covenant even though it cannot order the affirmative service to be performed — though that relief is discretionary and conditioned on the plaintiff's own performance of the contract [^sra-s42].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> An in-term exclusivity or *whole-time service* covenant is enforceable, but it must be confined to the period the employment or contract is actually running — the moment it purports to operate after the relationship ends, it crosses into Section 27 and is void. Draft the obligation to expire with the contract, and rely on Section 42 of the Specific Relief Act for an injunction during the term [^golikari-in-term][^sra-s42].
 
 ## Are customer and employee non-solicitation clauses enforceable in India? {#non-solicitation}
 
@@ -107,11 +97,6 @@ On customer non-solicitation, the relief Indian courts will grant is narrow. In 
 The outer limit is set by *American Express Bank v. Priya Puri*, where the Delhi High Court rejected the idea that an employer can lock up its customer base through a former employee [^amex-monopoly].
 
 "In my opinion no Bank should be allowed to create monopolies on the ground that they have developed exhaustive data of their clients/customers."[^amex-monopoly]
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A *narrowly drawn* non-solicitation clause is the more defensible cousin of a non-compete in India, but do not over-read it. An employee non-solicitation clause is enforced against the contracting party as damages or an anti-solicitation injunction, never as a no-hire bar on the workers; and a customer non-solicitation clause cannot be stretched into a *de facto* non-compete that fences off the former employee's livelihood [^wipro-remedy][^desiccant-livelihood].
 
 ## Is garden leave enforceable in India? {#garden-leave}
 
@@ -183,11 +168,6 @@ The boundary is that confidentiality cannot be used as a back-door non-compete. 
 "Freedom of changing employment for improving service conditions is a vital and important right of an employee which cannot be restricted or curtailed on the ground that the employee has employer's data and confidential information of customers which is capable of ascertainment on behalf of defendant or any one else, by an independent canvass at a small expense and in a very limited period of time."[^amex-freedom]
 
 Because Section 27 applies to all contracts, not just employment, engaging a worker as a consultant or independent contractor does not take a post-contract restraint outside it. *Percept*, a dispute over an agency contract, held that the doctrine is not confined to contracts of employment [^q8-percept-not-confined]. *Gujarat Bottling* tested a franchise restriction under Section 27 and upheld it because it operated only while the agreement subsisted [^q8-gujarat-franchise], so timing and commercial context still matter outside employment. These freedoms are reinforced by the constitutional right to practise any profession or carry on any trade or business [^const-art19].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> Build the protection program around what Indian law actually enforces: a confidentiality clause tied to identifiable trade secrets, a narrow non-solicitation clause, in-term exclusivity, garden leave inside the notice period, and a cost-based bond — used consistently for employees and contractors. Do not define *confidential information* so broadly that it sweeps in the worker's general skill and experience, which would make the clause a *de facto* non-compete and void under Section 27 [^vfs-confidentiality][^amex-freedom].
 
 
 

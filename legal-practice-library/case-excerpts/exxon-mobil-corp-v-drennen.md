@@ -31,9 +31,9 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Accordingly, we hold that, under Texas law, this provision is not a covenant not to compete.
 
-- supports: `choice-of-law`
-- source_cards: `tx-drennen-forfeiture`
-- cited_by: [Employee Non-Solicitation Agreements in Texas](../non-solicitation/us/texas.md)
+- supports: `choice-of-law`, `repayment-enforceability`
+- source_cards: `exxon-mobil-v-drennen-2014-holding`, `tx-drennen-forfeiture`
+- cited_by: [Employee Non-Solicitation Agreements in Texas](../non-solicitation/us/texas.md), [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2831439/exxon-mobil-corporation-v-william-t-drennen-iii/#:~:text=Accordingly%2C%20we%20hold%20that%2C%20under,a%20covenant%20not%20to%20compete.>
 
 ### exxon-mobil-corp-v-drennen-forfeiture-provisions-conditioned-on-3c019094 {#exxon-mobil-corp-v-drennen-forfeiture-provisions-conditioned-on-3c019094}
@@ -89,5 +89,14 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `exxon-mobil-v-drennen-2014-choice-of-law`
 - cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://www.courtlistener.com/opinion/2831439/exxon-mobil-corporation-v-william-t-drennen-iii/#:~:text=We%20hold%20that%20the%20New,enforceable%20under%20New%20York%20law.>
+
+### exxon-mobil-corp-v-drennen-whether-such-provisions-in-46b87f21 {#exxon-mobil-corp-v-drennen-whether-such-provisions-in-46b87f21}
+
+> Whether such provisions in non-contributory employee incentive programs are unreasonable restraints of trade under Texas law, such that they are unenforceable, is a separate question and one which we reserve for another day.
+
+- supports: `repayment-enforceability`
+- source_cards: `exxon-mobil-v-drennen-2014-restraint-reservation`
+- cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
+- link_to_source: <https://www.courtlistener.com/opinion/2831439/exxon-mobil-corporation-v-william-t-drennen-iii/#:~:text=Whether%20such%20provisions%20in%20non%2Dcontributory,we%20reserve%20for%20another%20day.>
 
 [Directory index](index.md)

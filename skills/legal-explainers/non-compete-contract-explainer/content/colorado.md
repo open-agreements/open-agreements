@@ -2,7 +2,7 @@
 jurisdiction: "Colorado"
 slug: colorado
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/colorado · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/colorado · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Colorado[^about]
 
@@ -29,7 +29,7 @@ Colorado makes most employee non-competes and customer non-solicits void by stat
 | Question | Colorado |
 | --- | --- |
 | **Are non-competes enforceable?** | Employee non-competes limited by an income threshold |
-| **Bottom line** | Colorado voids most employee non-competes and customer non-solicits, allowing a non-compete only against a highly compensated worker ($130,014 for 2026 executions and $134,694 for 2027 executions) to protect trade secrets — and no compensation level rescues a covenant restricting the practice of medicine, advanced practice registered nursing, or dentistry. |
+| **Bottom line** | Colorado voids most employee non-competes and customer non-solicits, allowing a non-compete only against a highly compensated worker ($130,014 for 2026 executions and $134,694 for covenants executed while the 2027 PAY CALC Order applies, beginning January 1, 2027) to protect trade secrets — and no compensation level rescues a covenant restricting the practice of medicine, advanced practice registered nursing, or dentistry. |
 | **Main law or case** | C.R.S. § 8-2-113(2)(a). C.R.S. § 8-2-113(2)(b). |
 | **Main exceptions** | Health-care provider ban (eff. Aug 6, 2025, SB 25-083); sale-of-business; reasonable confidentiality; capped training-repayment |
 | **When the ban took effect** | Aug 10, 2022 (covenants entered or renewed on/after; HB 22-1317) |
@@ -37,6 +37,7 @@ Colorado makes most employee non-competes and customer non-solicits void by stat
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Open question — threshold must be met at enforcement, cutting against extension |
 | **Maximum length set by law** | No general duration limit |
+| **Upcoming changes** | Colorado’s 2027 PAY CALC Order takes effect [7 CCR 1103-14, Rule 1.2.1(G) (2027).], effective 2027-01-01 — For covenants executed while this order applies, the benchmark is $134,694 for non-competes and $80,816.40 for customer non-solicits. The worker’s annualized cash compensation is tested at signing and enforcement against the same applicable benchmark. |
 
 ## Are employee non-compete agreements enforceable in Colorado? {#employee-non-compete-enforceability}
 

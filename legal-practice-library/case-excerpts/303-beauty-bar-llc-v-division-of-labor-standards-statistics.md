@@ -31,8 +31,8 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > We conclude that the wage deductions were for the employer’s costs of doing business, and an agreement for such deductions is unenforceable under section 8-4- 105(1)(b). Accordingly, we affirm.
 
-- supports: `covered-expenses`, `final-pay-deduction`, `waiver`
-- source_cards: `co-303-beauty-business-costs`, `co-303-beauty-business-costs-covered`, `co-303-beauty-business-costs-waiver`
+- supports: `covered-expenses`, `deadlines-and-remedies`, `final-pay-deduction`, `waiver`
+- source_cards: `co-303-beauty-business-costs`, `co-303-beauty-business-costs-covered`, `co-303-beauty-business-costs-remedy`, `co-303-beauty-business-costs-waiver`
 - cited_by: [Employee Expense Reimbursement in Colorado](../expense-reimbursement/us/colorado.md), [Stay-or-Pay and Employee Repayment in Colorado](../stay-or-pay/us/colorado.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10337514/303-beauty-v-division-of-labor/#:~:text=We%20conclude%20that%20the%20wage,8%2D4%2D%20105(1)(b).%20Accordingly%2C%20we%20affirm.>
 

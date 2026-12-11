@@ -2,7 +2,7 @@
 jurisdiction: "Northern Mariana Islands"
 slug: cnmi
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/cnmi · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/cnmi · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/cnmi.
@@ -37,7 +37,7 @@ The CNMI has no non-compete statute; post-employment covenants are enforceable o
 | **Main exceptions** | No statutory carve-outs; small-island public-interest and hardship factors weigh heavily against healthcare/specialist covenants |
 | **Can a court narrow it?** | Unsettled |
 | **Applies to contractors?** | Unclear |
-| **Restriction extended during a breach?** | Silent — rely on an explicit tolling clause kept within § 188 reasonableness |
+| **Restriction extended during a breach?** | Unsettled. Our review found no Commonwealth authority on judicial extension or express tolling. |
 | **Maximum length set by law** | No statutory limit |
 
 ## Are employee non-compete agreements enforceable in the CNMI? {#employee-non-compete-enforceability}
@@ -119,18 +119,18 @@ That outcome is narrow in two respects. The court found the employer had produce
 
 ## Does the restricted period toll or extend if the employee breaches? {#extended-for-breach}
 
-**Short answer.** CNMI primary law is silent. No Commonwealth statute or decision approves or rejects pausing or extending a non-compete during a period of breach or pending litigation, so the question is genuinely open. A contractual tolling clause is the safer route, but any extension must still leave the total restraint reasonable under § 188 [^tolling-188].
+**Short answer.** CNMI primary law is silent. No Commonwealth statute or decision identified in our review approves or rejects pausing or extending a non-compete during a period of breach or pending litigation, so the question is genuinely open. An express tolling clause is a drafting option. Commonwealth authority has yet to establish whether a court would enforce one. The total restraint would still face reasonableness review under Restatement (Second) of Contracts § 188 [^tolling-188].
 
-Because there is no CNMI authority on point, an employer should not assume a court will pause the clock while litigation runs. The nearest guidance is persuasive only. In *EMC Corp. v. Arturi*, the First Circuit, applying Massachusetts law, refused to equitably extend a covenant after its term expired and observed that the employer could have contracted for tolling instead.
+Because there is no CNMI authority on point, an employer should not assume a court will pause the clock while litigation runs. The nearest guidance is persuasive only. In *EMC Corp. v. Arturi*, the First Circuit, applying Massachusetts law, refused to equitably extend a covenant after its term expired and observed that the employer could have contracted for tolling. The agreement there had no such clause [^emc-tolling].
 
 "Being forewarned, EMC could have contracted, as the district judge noted, for tolling the term of the restriction during litigation, or for a period of restriction to commence upon preliminary finding of breach."[^emc-tolling]
 
-*EMC* is not CNMI law, and it cuts in two directions: it supports drafting an explicit tolling clause, but it also shows courts are reluctant to rewrite the calendar themselves. Under § 188, even a contractual extension is vulnerable if it pushes the effective duration past what is reasonable to protect the employer.
+In *August Healthcare*, a federal district court used Restatement (Second) of Contracts § 188 to assess preliminary relief under Commonwealth law [^tolling-188]. The order did not address tolling. Section 3401 makes the Restatements rules of decision in the absence of contrary written or local customary law [^cnmi-tolling-gapfill].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> If you want the clock to pause during a breach, say so in the contract. CNMI courts have not decided whether they will extend a covenant equitably, so rely on an explicit tolling clause, and keep the maximum extended duration reasonable so the extension itself does not make the covenant unenforceable under § 188 [^emc-tolling][^tolling-188].
+> An express tolling provision can specify how the parties intend to handle a breach. Both judicial extension and enforcement of an express term remain unsettled. A proposed extension should be considered when assessing the reasonableness of the total restraint under § 188 [^emc-tolling][^tolling-188].
 
 ## What recent developments should employers monitor? {#recent-developments}
 
@@ -183,6 +183,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^tolling-188]: **August Healthcare Group, LLC v. Manglona** — "A promise to refrain from competition that imposes a restraint that is ancillary to an otherwise valid transaction or relationship is unreasonably in restraint of trade if (a) the restraint is greater than is needed to protect the promisee's legitimate interest, or (b) the promisee's need is outweighed by the hardship to the promisor and the likely injury to the public." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
 
 [^emc-tolling]: **EMC Corp. v. Arturi** — "Being forewarned, EMC could have contracted, as the district judge noted, for tolling the term of the restriction during litigation, or for a period of restriction to commence upon preliminary finding of breach." *EMC Corp. v. Arturi, 655 F.3d 75 (1st Cir. 2011).* <https://www.courtlistener.com/opinion/612666/emc-corp-v-arturi/#:~:text=Being%20forewarned%2C%20EMC%20could%20have,upon%20preliminary%20finding%20of%20breach.>
+
+[^cnmi-tolling-gapfill]: **7 CMC § 3401** — "In all proceedings, the rules of the common law, as expressed in the restatements of the law approved by the American Law Institute and, to the extent not so expressed as generally understood and applied in the United States, shall be the rules of decision in the courts of the Commonwealth, in the absence of written law or local customary law to the contrary; provided, that no person shall be subject to criminal prosecution except under the written law of the Commonwealth." *7 CMC § 3401.* <https://cnmilaw.org/pdf/cmc_section/T7/3401.pdf>
 
 [^pang-current]: **Pangelinan v. Pangelinan** — "shall be the rules of decision in the courts of the Commonwealth, in the absence of written law or local customary law to the contrary." *Pangelinan v. Pangelinan, 2024 MP 5.* <https://www.courtlistener.com/opinion/10124676/pangelinan-v-pangelinan/#:~:text=shall%20be%20the%20rules%20of,customary%20law%20to%20the%20contrary.>
 

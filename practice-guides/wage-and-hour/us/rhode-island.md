@@ -3,11 +3,11 @@ type: State Law Practice Guide
 title: Wage and Hour Law in Rhode Island
 description: >-
   How Rhode Island sets a $16.00 minimum wage for 2026 that rises to $17.00 on
-  January 1, 2027, keeps a $3.89 cash wage for tipped employees, requires weekly
-  overtime, a 20-minute meal period in a six-hour shift and a 30-minute meal
-  period in an eight-hour shift, pays final wages on the next regular payday,
-  and lets employees sue for unpaid wages with liquidated damages of up to twice
-  the amount owed.
+  January 1, 2027, keeps a $3.89 cash wage for tipped employees, generally
+  requires overtime after 40 hours in a workweek, a 20-minute meal period in a
+  six-hour shift and a 30-minute meal period in an eight-hour shift, generally
+  requires final wages by the next regular payday, and lets employees sue for
+  unpaid wages with liquidated damages of up to twice the amount owed.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/rhode-island'
 timestamp: '2026-11-23'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Wage and Hour Law in Rhode Island[^about]
 
-How Rhode Island sets a $16.00 minimum wage for 2026 that rises to $17.00 on January 1, 2027, keeps a $3.89 cash wage for tipped employees, requires weekly overtime, a 20-minute meal period in a six-hour shift and a 30-minute meal period in an eight-hour shift, pays final wages on the next regular payday, and lets employees sue for unpaid wages with liquidated damages of up to twice the amount owed.
+How Rhode Island sets a $16.00 minimum wage for 2026 that rises to $17.00 on January 1, 2027, keeps a $3.89 cash wage for tipped employees, generally requires overtime after 40 hours in a workweek, a 20-minute meal period in a six-hour shift and a 30-minute meal period in an eight-hour shift, generally requires final wages by the next regular payday, and lets employees sue for unpaid wages with liquidated damages of up to twice the amount owed.
 
 ## What is the minimum wage? {#minimum-wage}
 

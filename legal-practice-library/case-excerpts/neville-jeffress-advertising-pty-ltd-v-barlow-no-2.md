@@ -153,4 +153,13 @@ Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements l
 - cited_by: [Non-Compete Enforceability in Tasmania](../non-compete/au/tasmania.md)
 - link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/1993/113.html>
 
+### neville-jeffress-advertising-pty-ltd-v-barlow-no-2-the-tests-for-severance-have-been-e6f2c95a {#neville-jeffress-advertising-pty-ltd-v-barlow-no-2-the-tests-for-severance-have-been-e6f2c95a}
+
+> The tests for severance have been stated as being whether "(1) the severed parts are independent of one another and are substantially equivalent to a number of separate covenants; (2) the severance can be effected without affecting the meaning of the part remaining; and (3) the excess to be severed is not a part of the main purport and substance of the agreement" (Halsbury, 4th edn, vol47, par62).
+
+- supports: `court-narrowing`
+- source_cards: `jeffress-severance-conditions`
+- cited_by: [Non-Compete Enforceability in Tasmania](../non-compete/au/tasmania.md)
+- link_to_source: <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/1993/113.html>
+
 [Directory index](index.md)

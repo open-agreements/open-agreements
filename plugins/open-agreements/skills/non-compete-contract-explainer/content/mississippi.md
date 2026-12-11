@@ -2,7 +2,7 @@
 jurisdiction: "Mississippi"
 slug: mississippi
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/mississippi · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/mississippi · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/mississippi.
@@ -37,7 +37,7 @@ Mississippi enforces non-competes only when the restraint is reasonable under co
 | **Main exceptions** | Bad-faith-termination defense (Empiregas); minors may disaffirm; lawyers barred (R. 5.6); no health-care statutory ban |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
-| **Restriction extended during a breach?** | No judicial tolling (Frierson); express extension clause given effect (Cascio) |
+| **Restriction extended during a breach?** | No automatic tolling (Frierson). Courts may give effect to express extension terms (Cascio). |
 | **Maximum length set by law** | No statutory limit |
 
 ## Are employee non-compete agreements enforceable in Mississippi? {#employee-non-compete-enforceability}
@@ -86,11 +86,13 @@ Remote work does not dissolve a geographic limit. In *Timber Lake Foods v. Estes
 
 ## Will a Mississippi court reform or blue-pencil an overbroad non-compete? {#court-narrowing}
 
-**Short answer.** Often, yes. Mississippi follows an equitable-reformation approach: rather than voiding an overbroad covenant outright, its courts will enforce the agreement to the extent it is reasonable, narrowing scope to the area the employer is entitled to protect [^heatherly-enforce-reasonable-part].
+**Short answer.** A Mississippi court may partially enforce an overbroad covenant to the extent it reasonably protects the employer’s interest [^heatherly-enforce-reasonable-part].
 
 *Redd Pest Control Co. v. Heatherly* is the classic example. The covenant on its face barred competition across the entire state, but the court enforced it only within Tupelo and a fifty-mile radius — the area where the employee actually held customer relationships — and remanded for an injunction limited to that reasonable scope [^heatherly-enforce-reasonable-part]. The court framed the issue as whether a restraint reasonable in part and unreasonable in the rest should be enforced as to the reasonable part, and answered yes [^heatherly-partial-enforcement-issue].
 
 This power is broader than a strict blue pencil that only crosses out severable words, but it is not a safety net for abusive drafting. Reformation rests on the chancellor's equitable discretion, and a grossly overbroad covenant invites a court to decline enforcement rather than rewrite it. For a clause-by-clause pass over a specific agreement against these drafting rules, the [Mississippi non-compete reviewer checklist](/checklists/non-compete/us/mississippi) walks the full covenant suite item by item with each requirement's force level.
+
+In *Allen & Smith Insurance Agency, Inc. v. Merrill*, the Court of Appeals’ lead opinion concluded that three conflicting subsections were unreasonable and unenforceable and would affirm striking them from the agreement. The judges split 5–5 on the merits of those restrictions [^allen-smith-conflicting-restrictions][^allen-smith-vote-line][^allen-smith-dissent-merits].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -125,18 +127,14 @@ In *Kennedy v. Metropolitan Life Insurance Co.*, the covenant barred conduct tha
 
 ## Does a Mississippi non-compete toll or extend during breach or litigation? {#extended-for-breach}
 
-**Short answer.** Two different rules apply. A Mississippi court will not, on its own, extend a covenant beyond the end date the contract sets just because enforcement was delayed — under *Frierson*, the restricted period runs from the contractual termination date, not from a later decree. But where the agreement itself provides for an extension on breach, a court can give that clause effect [^frierson-no-extension][^cascio-extension-effect].
+**Short answer.** Breach or litigation does not automatically pause a Mississippi non-compete. In *Frierson*, the Mississippi Supreme Court honored the contract’s fixed end date. In *Cascio*, it upheld an injunction extending a shareholder-settlement covenant by the time spent in breach, as the agreement expressly provided [^frierson-no-extension][^cascio-extension-clause][^cascio-extension-effect][^cascio-extension-affirmance].
 
-There is no Mississippi rule that a non-compete automatically tolls simply because the former employee is in breach or litigation is pending. *Frierson v. Sheppard Building Supply* points the other way: the court ran the two-year restraint from the contractual termination date and held that, having limited the period that way, a court may not extend the time beyond it [^frierson-no-extension]. So judicial tolling is not the lever — the contract is.
-
-A well-drafted extension clause can do what judicial tolling will not. In *Cascio v. Cascio Investments*, the agreement provided that the non-compete period would be extended by the time the covenantor was in breach, even past the term's ordinary expiration [^cascio-extension-clause]. The trial court enforced that mechanism — extending the covenant and awarding injunctive relief for the covenantor's continuing failure to cancel a protected trade name — and the Supreme Court affirmed the circuit court on the issue [^cascio-extension-effect].
-
-Any such extension still has to satisfy ordinary reasonableness. A clause tied to the duration of an actual breach is far more defensible than an open-ended, automatic extension that could turn a fixed restraint into a perpetual one [^q7-texas-road-boring].
+In *Southern Pipe & Supply Co. v. Wiseman*, a federal district court applying Mississippi law on a motion for default judgment found that the employment agreement contemplated an extension and entered a two-year injunction running from entry of the order [^southern-pipe-default-judgment][^southern-pipe-agreement-extension][^southern-pipe-injunction-length].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> A Mississippi court will not, on its own, add time to an expired covenant — under *Frierson* it cannot. Pausing the clock during a breach depends on an explicit extension-on-breach clause tied to the actual period of breach, because that contractual route, not judicial tolling, is what Mississippi courts have enforced [^frierson-no-extension][^cascio-extension-effect]. Such a clause holds up where it extends each covenant only by the actual period of breach and caps the extension at that period, because an extension is itself a restraint that must stay reasonable rather than a lever that turns a fixed term into a perpetual one [^q7-texas-road-boring].
+> A clause that omits an extension trigger and duration leaves the parties without a contractual basis to recover time lost to breach. In *Frierson*, the court held that it could not extend a restraint beyond its fixed two-year term from termination [^frierson-no-extension]. An express extension provision can specify its trigger and limit added time to the period of actual breach. The restraint remains subject to Mississippi’s reasonableness inquiry, which considers the interests of the employer, employee, and public [^q7-texas-road-boring]. *Southern Pipe* supplies a contract-specific example of an injunction measured from entry of the order [^cascio-extension-effect][^southern-pipe-injunction-length].
 
 ## Are sale-of-business and ownership covenants treated differently in Mississippi? {#sale-of-business}
 
@@ -144,7 +142,7 @@ Any such extension still has to satisfy ordinary reasonableness. A clause tied t
 
 In *Cooper v. Gidden*, the seller of a sand-and-gravel business breached a covenant not to compete that he had voluntarily made on the sale; the court held that it scrutinizes the facts supporting reasonableness to a lesser degree where the sale of a business's goodwill is involved [^cooper-lesser-scrutiny-sale], treated the restraint as protecting the goodwill conveyed to the buyer, and explained that such covenants are given general application unless the contract makes them personal to the original buyer [^cooper-general-application]. The modern high-water mark is *Cascio v. Cascio Investments*, where a five-year covenant covering Mississippi and four other states — arising from a shareholder settlement — was enforced; the trial court found a willful and malicious breach and awarded damages, injunctive relief, and attorney's fees, and the Supreme Court affirmed the circuit court on every issue but a party-joinder point [^cascio-affirmed].
 
-The same favorable treatment reaches modern ownership and buyout disputes. In the 2025 decision *Wiggins v. Southern Securities Group*, an LLC member argued that once his interest was bought out he was no longer bound by the operating agreement's non-compete; the Supreme Court disagreed, holding that the trial court did not err in finding the covenant binding and enjoining him from competing [^wiggins-bound-after-buyout]. Because the seller or departing owner has been paid, the public-policy concern about restraining a livelihood is weaker, and longer terms and wider territories survive that would fail in the pure employment context.
+In *Wiggins v. Southern Securities Group*, Hoover bought Wiggins’s LLC interest under a purchase-and-sale contract that provided for continued employment after the buyout, subject to termination for cause [^wiggins-continued-employment]. The parties signed the operating agreement containing the non-compete on the same day, and the two agreements cross-referenced each other [^wiggins-same-day-agreements]. The Mississippi Supreme Court affirmed a preliminary injunction based on the trial court’s hearing record, leaving final enforceability and Wiggins’s wrongful-termination claim for further proceedings [^wiggins-bound-after-buyout][^wiggins-claims-reserved].
 
 ## Can a business buyer enforce an employee's non-compete signed with the seller? {#successor-assignment}
 
@@ -227,6 +225,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^heatherly-partial-enforcement-issue]: **Redd Pest Control Co. v. Heatherly** — "The second question raised by appellant is whether an agreement restricting competition which is reasonable as to part of the territory described in the agreement but unreasonable as to the rest should be enforced as to the reasonable part." *Redd Pest Control Co. v. Heatherly, 248 Miss. 34, 157 So. 2d 133 (Miss. 1963).* <https://www.courtlistener.com/opinion/1851641/redd-pest-control-co-v-heatherly/#:~:text=The%20second%20question%20raised%20by,as%20to%20the%20reasonable%20part.>
 
+[^allen-smith-conflicting-restrictions]: **Allen & Smith Insurance Agency, Inc. v. Merrill** — "We therefore hold those subsections unreasonable and unenforceable and affirm the circuit court’s decision to strike them from the agreement." *Allen & Smith Ins. Agency, Inc. v. Merrill, No. 2023-CA-00468-COA, paragraphs 38 through 42 (Miss. Ct. App. May 20, 2025).* <https://www.courtlistener.com/opinion/10628589/allen-smith-insurance-agency-inc-v-cale-merrill/#:~:text=We%20therefore%20hold%20those%20subsections,strike%20them%20from%20the%20agreement.>
+
+[^allen-smith-vote-line]: **Allen & Smith Insurance Agency, Inc. v. Merrill** — "WESTBROOKS, McDONALD, WEDDLE AND ST. PÉ, JJ., CONCUR. CARLTON, P.J., AND EMFINGER, J., CONCUR IN PART AND DISSENT IN PART WITHOUT SEPARATE WRITTEN OPINION. WILSON, P.J., DISSENTS WITH SEPARATE WRITTEN OPINION, JOINED BY BARNES, C.J., AND McCARTY, J.; CARLTON, P.J., AND EMFINGER, J., JOIN IN PART II." *Allen & Smith Ins. Agency, Inc. v. Merrill, No. 2023-CA-00468-COA, vote line following ¶ 42 (Miss. Ct. App. May 20, 2025).* <https://www.courtlistener.com/opinion/10628589/allen-smith-insurance-agency-inc-v-cale-merrill/#:~:text=WESTBROOKS%2C%20McDONALD%2C%20WEDDLE%20AND%20ST.,J.%2C%20JOIN%20IN%20PART%20II.>
+
+[^allen-smith-dissent-merits]: **Allen & Smith Insurance Agency, Inc. v. Merrill** — "Although I agree with Merrill that the terms ‘prospects’ and ‘proposed insured’ in paragraphs 7.b and 7.d of the parties’ contract are undefined and ambiguous, the remaining terms of paragraphs 7.b, 7.c, and 7.d are not so facially ambiguous or conflicting as to be unenforceable as a matter of law." *Allen & Smith Ins. Agency, Inc. v. Merrill, No. 2023-CA-00468-COA, ¶ 51 (Miss. Ct. App. May 20, 2025) (Wilson, P.J., dissenting).* <https://www.courtlistener.com/opinion/10628589/allen-smith-insurance-agency-inc-v-cale-merrill/#:~:text=Although%20I%20agree%20with%20Merrill,as%20a%20matter%20of%20law.>
+
 [^empiregas-bad-faith]: **Empiregas, Inc. of Kosciusko v. Bain** — "Moreover, as we have indicated, when an employer terminates an employee in bad faith, the terms of a non-competition agreement will not be enforced." *Empiregas, Inc. of Kosciusko v. Bain, 599 So. 2d 971 (Miss. 1992).* <https://www.courtlistener.com/opinion/1870077/empiregas-inc-of-kosciusko-v-bain/#:~:text=Moreover%2C%20as%20we%20have%20indicated%2C,agreement%20will%20not%20be%20enforced.>
 
 [^empiregas-equity]: **Empiregas, Inc. of Kosciusko v. Bain** — "However, when the Chancellor finds that the employee's termination was arbitrary, capricious or in bad faith, he can ‘lend the hand of equity’ in refusing to enforce the agreement." *Empiregas, Inc. of Kosciusko v. Bain, 599 So. 2d 971 (Miss. 1992).* <https://www.courtlistener.com/opinion/1870077/empiregas-inc-of-kosciusko-v-bain/#:~:text=However%2C%20when%20the%20Chancellor%20finds,refusing%20to%20enforce%20the%20agreement.>
@@ -237,9 +241,17 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^frierson-no-extension]: **Frierson v. Sheppard Building Supply Co.** — "Having made the contract limiting the period to two years from the date of termination of employment, the court may not extend the time beyond that date." *Frierson v. Sheppard Bldg. Supply Co., 247 Miss. 157, 154 So. 2d 151 (Miss. 1963).* <https://www.courtlistener.com/opinion/1722477/frierson-v-sheppard-building-supply-co/#:~:text=Having%20made%20the%20contract%20limiting,the%20time%20beyond%20that%20date.>
 
+[^cascio-extension-clause]: **Cascio v. Cascio Investments, LLC** — "Further, in the event of any breach of this agreement, the time period of non-competition shall be extended by the time the undersigned was in breach, even if the time period of non-competition would have otherwise expired according to the terms of this Non-Competition Agreement." *Cascio v. Cascio Investments, LLC, 327 So. 3d 59 (Miss. 2021).* <https://www.courtlistener.com/opinion/10627857/philip-t-cascio-jr-v-cascio-investments-llc-jackie-cascio-pearson-and/#:~:text=Further%2C%20in%20the%20event%20of,terms%20of%20this%20Non%2DCompetition%20Agreement.>
+
 [^cascio-extension-effect]: **Cascio v. Cascio Investments, LLC** — "Also, injunctive relief was awarded by extending the NCA for Cascio’s failure to cancel the C- Rental trade name." *Cascio v. Cascio Investments, LLC, 327 So. 3d 59 (Miss. 2021).* <https://www.courtlistener.com/opinion/10627857/philip-t-cascio-jr-v-cascio-investments-llc-jackie-cascio-pearson-and/#:~:text=Also%2C%20injunctive%20relief%20was%20awarded,the%20C%2D%20Rental%20trade%20name.>
 
-[^cascio-extension-clause]: **Cascio v. Cascio Investments, LLC** — "Further, in the event of any breach of this agreement, the time period of non-competition shall be extended by the time the undersigned was in breach, even if the time period of non-competition would have otherwise expired according to the terms of this Non-Competition Agreement." *Cascio v. Cascio Investments, LLC, 327 So. 3d 59 (Miss. 2021).* <https://www.courtlistener.com/opinion/10627857/philip-t-cascio-jr-v-cascio-investments-llc-jackie-cascio-pearson-and/#:~:text=Further%2C%20in%20the%20event%20of,terms%20of%20this%20Non%2DCompetition%20Agreement.>
+[^cascio-extension-affirmance]: **Cascio v. Cascio Investments, LLC** — "Regarding the direct appeal, we conclude that substantial evidence supports the circuit court’s findings, and the circuit court is affirmed as to all issues except the joinder of the Jackie and Phyllis as plaintiffs." *Cascio v. Cascio Investments, LLC, 327 So. 3d 59 (Miss. 2021).* <https://www.courtlistener.com/opinion/10627857/philip-t-cascio-jr-v-cascio-investments-llc-jackie-cascio-pearson-and/#:~:text=Regarding%20the%20direct%20appeal%2C%20we,Jackie%20and%20Phyllis%20as%20plaintiffs.>
+
+[^southern-pipe-default-judgment]: **Southern Pipe & Supply Co. v. Wiseman** — "Plaintiff filed a motion for Default Judgment. Docket No. 7. Despite receiving notice of this action through personal service, Defendant has not appeared in this case. As discussed below, Plaintiff’s motion is granted in part and denied in part." *Southern Pipe & Supply Co. v. Wiseman, No. 3:25-cv-00420-CWR-LGI, Dkt. 9, at 1 (S.D. Miss. Dec. 12, 2025).* <https://cases.justia.com/federal/district-courts/mississippi/mssdce/3:2025cv00420/129485/9/0.pdf>
+
+[^southern-pipe-agreement-extension]: **Southern Pipe & Supply Co. v. Wiseman** — "Further, the extension of the non-compete period requested—achieved by enforcing the length of the original non-compete period from the date of the entry of this Order, rather than from the date of employment termination—is contemplated by the Agreement, and granting this type of injunctive relief has been approved by the Mississippi Supreme Court." *Southern Pipe & Supply Co. v. Wiseman, No. 3:25-cv-00420-CWR-LGI, Dkt. 9, at pages 5 and 6 (S.D. Miss. Dec. 12, 2025).* <https://cases.justia.com/federal/district-courts/mississippi/mssdce/3:2025cv00420/129485/9/0.pdf>
+
+[^southern-pipe-injunction-length]: **Southern Pipe & Supply Co. v. Wiseman** — "Defendant Chris Wiseman is enjoined from violating his Employment and Noncompetition Agreement with Southern Pipe by competing against Southern Pipe in the utilities plumbing or pipe supply business within a 125-mile radius of Southern Pipe’s Nashville, Tennessee branch, for a period of two years from the entry of this Order." *Southern Pipe & Supply Co. v. Wiseman, No. 3:25-cv-00420-CWR-LGI, Dkt. 9, at pages 5 and 6 (S.D. Miss. Dec. 12, 2025).* <https://cases.justia.com/federal/district-courts/mississippi/mssdce/3:2025cv00420/129485/9/0.pdf>
 
 [^q7-texas-road-boring]: **Texas Road Boring Co. of Louisiana-Mississippi v. Parker** — "Non-competition agreements are not favored in law and in considering them, courts recognize there are three major aspects to be looked to: the rights of the employer, the rights of the employee, and the rights of the public." *Texas Road Boring Co. of La.-Miss. v. Parker, 194 So. 2d 885 (Miss. 1967).* <https://www.courtlistener.com/opinion/1880375/texas-road-boring-co-of-louisiana-miss-v-parker/#:~:text=Non%2Dcompetition%20agreements%20are%20not%20favored,the%20rights%20of%20the%20public.>
 
@@ -251,7 +263,13 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^cascio-affirmed]: **Cascio v. Cascio Investments, LLC** — "Regarding the direct appeal, we conclude that substantial evidence supports the circuit court’s findings, and the circuit court is affirmed as to all issues except the joinder of the Jackie and Phyllis as plaintiffs." *Cascio v. Cascio Investments, LLC, 327 So. 3d 59 (Miss. 2021).* <https://www.courtlistener.com/opinion/10627857/philip-t-cascio-jr-v-cascio-investments-llc-jackie-cascio-pearson-and/#:~:text=Regarding%20the%20direct%20appeal%2C%20we,Jackie%20and%20Phyllis%20as%20plaintiffs.>
 
+[^wiggins-continued-employment]: **Wiggins v. Southern Securities Group, LLC** — "The purchase-and-sale contract notes that Wiggins ‘shall continue to be employed at [SSG] [at] a salary consistent with his past W-2 earnings after the completion of the buyout hereunder for so long as he chooses, and may only be terminated for cause.’" *Wiggins v. Southern Securities Group, LLC, No. 2024-CA-00251-SCT, ¶ 25 (Miss. 2025).* <https://www.courtlistener.com/opinion/10840985/robert-c-wiggins-v-southern-securities-group-llc-and-brandi-hoover/#:~:text=The%20purchase%2Dand%2Dsale%20contract%20notes%20that,only%20be%20terminated%20for%20cause.%E2%80%9D>
+
+[^wiggins-same-day-agreements]: **Wiggins v. Southern Securities Group, LLC** — "Additionally, both agreements reference each other. The operating agreement acknowledges that the purchase-and-sale contract was executed by Wiggins and Hoover on the same day and that the contract provides for the buyout of Wiggins’s interest in SSG." *Wiggins v. Southern Securities Group, LLC, No. 2024-CA-00251-SCT, ¶ 23 (Miss. 2025).* <https://www.courtlistener.com/opinion/10840985/robert-c-wiggins-v-southern-securities-group-llc-and-brandi-hoover/#:~:text=Additionally%2C%20both%20agreements%20reference%20each,of%20Wiggins%E2%80%99s%20interest%20in%20SSG.>
+
 [^wiggins-bound-after-buyout]: **Wiggins v. Southern Securities Group, LLC** — "Thus, based on the evidence presented at the preliminary-injunction hearing, the trial court did not err by finding that the noncompete provision was binding on Wiggins and that Wiggins was enjoined from competing with SSG" *Wiggins v. Southern Securities Group, LLC, No. 2024-CA-00251-SCT (Miss. 2025).* <https://www.courtlistener.com/opinion/10840985/robert-c-wiggins-v-southern-securities-group-llc-and-brandi-hoover/#:~:text=Thus%2C%20based%20on%20the%20evidence,enjoined%20from%20competing%20with%20SSG>
+
+[^wiggins-claims-reserved]: **Wiggins v. Southern Securities Group, LLC** — "As previously stated, this case is before us following the trial court’s grant of a preliminary injunction. As a result, this matter has not been fully litigated or heard. Thus, while Wiggins’s argument is premature, he may continue to assert and pursue in the trial court his wrongful-termination claim and request for back profits." *Wiggins v. Southern Securities Group, LLC, No. 2024-CA-00251-SCT, ¶ 26 (Miss. 2025).* <https://www.courtlistener.com/opinion/10840985/robert-c-wiggins-v-southern-securities-group-llc-and-brandi-hoover/#:~:text=As%20previously%20stated%2C%20this%20case,and%20request%20for%20back%20profits.>
 
 [^herring-not-enforceable]: **Herring Gas Co. v. Pine Belt Gas, Inc.** — "We find that the covenant not to compete contained within Rutland’s employment contract with Broome Gas may not be enforced by Herring Gas against Pine Belt Gas for the following two reasons: (1) the plain language of the asset-purchase agreement precludes enforcement; and (2) the purported assignment of Rutland’s employment contract after the sale of assets was of no effect because it occurred after Rutland’s resignation." *Herring Gas Co. v. Pine Belt Gas, Inc., 2 So. 3d 636 (Miss. 2009).* <https://www.courtlistener.com/opinion/5104773/herring-gas-co-v-pine-belt-gas-inc/#:~:text=We%20find%20that%20the%20covenant,it%20occurred%20after%20Rutland%E2%80%99s%20resignation.>
 
