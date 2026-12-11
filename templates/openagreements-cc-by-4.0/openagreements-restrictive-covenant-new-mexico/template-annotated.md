@@ -18,7 +18,7 @@ Employee Title / Position
 : [Employee job title or position (optional)]
 
 Effective Date
-: [Effective date of this agreement. The execution date does statutory work in New Mexico: for psychologists, physician assistants, and pharmacists, the health-care practitioner article applies only to agreements, renewals, or extensions executed on or after the effective date of the 2023 act.]
+: [Effective date of this agreement. The execution date does statutory work in New Mexico: for psychologists, physician assistants, and pharmacists, the health-care practitioner article applies only to agreements, renewals, or extensions executed on or after April 4, 2023. Coverage turns on the date the parties actually executed the instrument.]
 
 Covenant Timing
 : at the outset of employment as a condition of the offer
@@ -230,7 +230,7 @@ A New Mexico duration or radius carried over from another form is measured again
 
 ### Statutory coverage of renewals and extensions
 
-The health-care practitioner non-compete ban reaches not only the original agreement but any renewal or extension of it, so a covenant renewed or amended after the covered relationship began can fall within the statute even where the original did not. For psychologists, physician assistants, and pharmacists the ban attaches to agreements, renewals, or extensions executed on or after the 2023 amendment's effective date, so the execution date fixes whether those three classes are covered. A non-compete the statute makes unenforceable gains nothing from ordinary reasonableness drafting, and presenting or enforcing it against a prospective employer on the strength of an unenforceable covenant exposes the enforcing party to a tortious-interference claim. A liquidated-damages provision offered in place of a foreclosed restraint holds only in an amount reasonable at signing in light of the anticipated harm; an unreasonably large amount operates as an unenforceable penalty.
+The health-care practitioner non-compete ban reaches not only the original agreement but any renewal or extension of it, so an agreement originally outside the statute can come within it if the parties later execute a covered renewal or extension. For psychologists, physician assistants, and pharmacists the ban attaches to agreements, renewals, or extensions executed on or after the 2023 amendment's effective date, so the execution date fixes whether those three classes are covered. A non-compete the statute makes unenforceable gains nothing from ordinary reasonableness drafting, and presenting or enforcing it against a prospective employer on the strength of an unenforceable covenant exposes the enforcing party to a tortious-interference claim. A liquidated-damages provision offered in place of a foreclosed restraint holds only in an amount reasonable at signing in light of the anticipated harm; an unreasonably large amount operates as an unenforceable penalty.
 
 ### Sale of business
 

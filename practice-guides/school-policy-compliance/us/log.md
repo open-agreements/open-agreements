@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Add Connecticut paid sick leave notices to school handbooks (112f3af)
+* **Update**: Add Massachusetts schools’ 2027 PFML notices and rates (b756b72)
+
 ## 2026-12-06
 * **Update**: Address handbook legal review for nebraska (066c5f3)
 * **Update**: Address handbook legal review for idaho (0c634f7)

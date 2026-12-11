@@ -1,5 +1,33 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Quote Florida’s effective date and keep Puerto Rico’s statutory pay interval (22b5590)
+* **Update**: Correct Washington agricultural overtime and wage appeal guidance (29a6aa8)
+* **Update**: Add Maryland minor breaks and both statutory pay schedules (301efc2)
+* **Update**: Clarify Maryland FAMLI employee notices (330e930)
+* **Update**: Date New Jersey wage schedules and add adopted ABC rule (34ff070)
+* **Update**: Explain West Virginia worker-control exceptions and voluntary employee hire (4aec3d0)
+* **Update**: Explain Maryland’s December payroll notice and January rates (5598d33)
+* **Update**: Date Washington’s 2027 minimum wage and overtime salary thresholds (5c84b20)
+* **Update**: Fix ambiguous Nevada semimonthly payday and final-pay summary (5fcf6f2)
+* **Update**: Remove the remaining Maryland guide introduction (600d4cf)
+* **Update**: Support Washington overtime and domestic exceptions within their answers (605e077)
+* **Update**: Clarify Virginia farm wage coverage and pay statements (6e4eb20)
+* **Update**: Correct current wage rules in Florida, Arkansas, Ohio and Puerto Rico (84e8582)
+* **Update**: Cite the statutes supporting the current wage corrections (89404c8)
+* **Update**: Add Washington dated youth, computer and domestic wage coverage (8d952ea)
+* **Update**: Include the exact Maryland rights-notice dates in the source card (b16ae23)
+* **Update**: Remove Washington guide introduction covered by its summary (b1d6467)
+* **Update**: Expose Florida manual labor and covered minor breaks in the wage survey (c3b4254)
+* **Update**: Anchor Virginia farm coverage and exemptions to exact published text (c68a16b)
+* **Update**: Place Maryland’s citation at the contribution-rate sentence (e8e608c)
+
+## 2026-12-09
+* **Update**: Fill New York expense and payroll recovery guide gaps (800b014)
+* **Update**: Clarify New York wage-overpayment timing and statutory sunset (8e81ccf)
+* **Update**: Clarify reimbursement proof and the limits of New York payroll recovery (8f43285)
+* **Update**: Lead the held overpayment answer with the cited eight-week rule (b35e02c)
+
 ## 2026-12-08
 * **Update**: content(wage-hour): update New York 2027 wage and hospitality tip rates (098cb7d)
 * **Update**: content(wage-hour): align New York hospitality citations and PDF pages (2c83a99)

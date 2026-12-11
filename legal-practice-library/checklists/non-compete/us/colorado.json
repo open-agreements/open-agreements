@@ -1173,7 +1173,7 @@
         "sectionId": "colorado-statutory-gates",
         "itemNumber": "19.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#gate-non-compete-by-highly-compensated-worker-threshold",
-        "requirementGuidance": "A non-compete survives only against a worker whose annualized cash compensation meets the highly compensated worker threshold — at signing and again at enforcement — and only as a trade-secret protection drafted no broader than reasonably necessary. Check the worker's pay against the figure for the execution year (the labor department resets it annually; $130,014 for 2026) and demand that the covenant identify the trade-secret interest it protects. Anything short of both is void, and presenting it is itself unlawful.",
+        "requirementGuidance": "A non-compete survives only against a worker whose annualized cash compensation meets the highly compensated worker threshold — at signing and again at enforcement — and only as a trade-secret protection drafted no broader than reasonably necessary. Check the worker's pay against the figure for the execution year (the labor department resets it annually, with $130,014 for a 2026 execution and $134,694 for a 2027 execution) and demand that the covenant identify the trade-secret interest it protects. Anything short of both is void, and presenting it is itself unlawful.",
         "variants": [],
         "sources": [
           {
@@ -1199,6 +1199,17 @@
             "verbatimQuote": "Highly compensated employees (R. 2.2.11) $130,014 annually, and the EAP salary (row E) weekly",
             "date": "2026-01-01",
             "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#src-paycalc-2026-threshold"
+          },
+          {
+            "sourceId": "colorado-hcw-2027-checklist",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Colorado 2027 PAY CALC Order",
+            "citation": "7 CCR 1103-14, Rule 1.2.1(G) (2027).",
+            "url": "https://www.coloradosos.gov/CCR/Upload/AGORequest/AdoptedRules02026-00467.docx",
+            "proposition": "The 2027 PAY CALC Order sets the annual highly compensated employee threshold at $134,694.",
+            "verbatimQuote": "(E) Executive/supervisor, administrative, or professional employees (EAP) (R. 2.5.1); certain owners or proprietors of non-profit employers (R. 2.2.5); decision-making managers at agricultural employers (C.R.S. § 8-6-120(1)(c)) $1,151.23 per week ($59,864.00 rounded annual equivalent); and sufficient for the minimum wage for all hours worked in a workweek Prior year’s level adjusted by inflation (F) Highly technical computer employees (R. 2.5.2, 2.2.10) $36.10 per hour or the EAP salary above (row E) Prior year’s hourly wage adjusted by inflation, or the EAP salary above (G) Highly compensated employees (R. 2.2.11) $134,694.00 annually, and the EAP salary (row E) weekly The annual EAP salary (row E) multiplied by 2.25",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#src-colorado-hcw-2027-checklist"
           }
         ]
       },
@@ -1211,7 +1222,7 @@
         "sectionId": "colorado-statutory-gates",
         "itemNumber": "19.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#gate-customer-nonsolicit-by-sixty-percent-earnings-threshold",
-        "requirementGuidance": "The customer non-solicit gets its own gate at sixty percent of the highly compensated worker figure — $78,008.40 for 2026 — measured at signing and at enforcement, with the same requirement that the clause be no broader than reasonably necessary to protect trade secrets. Verify the worker's compensation clears the derived number for the execution year before reviewing anything else about the clause.",
+        "requirementGuidance": "The customer non-solicit gets its own gate at sixty percent of the highly compensated worker figure $78,008.40 for a 2026 execution and $80,816.40 for a 2027 execution, measured at signing and at enforcement, with the same requirement that the clause be no broader than reasonably necessary to protect trade secrets. Verify the worker's compensation clears the derived number for the execution year before reviewing anything else about the clause.",
         "variants": [],
         "sources": [
           {
@@ -1237,6 +1248,17 @@
             "verbatimQuote": "Effective January 1, 2026, the threshold amount for highly compensated workers is $130,014. Furthermore, an employer cannot subject an employee to a non-solicitation provision where an employee earns less than 60% of the threshold amount for highly compensated workers. Colorado’s 2026 non-solicitation salary threshold is $78,008.40.",
             "date": "2025-12-10",
             "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#src-ebg-2026-derived-threshold"
+          },
+          {
+            "sourceId": "colorado-hcw-2027-checklist",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Colorado 2027 PAY CALC Order",
+            "citation": "7 CCR 1103-14, Rule 1.2.1(G) (2027).",
+            "url": "https://www.coloradosos.gov/CCR/Upload/AGORequest/AdoptedRules02026-00467.docx",
+            "proposition": "The 2027 PAY CALC Order sets the annual highly compensated employee threshold at $134,694.",
+            "verbatimQuote": "(E) Executive/supervisor, administrative, or professional employees (EAP) (R. 2.5.1); certain owners or proprietors of non-profit employers (R. 2.2.5); decision-making managers at agricultural employers (C.R.S. § 8-6-120(1)(c)) $1,151.23 per week ($59,864.00 rounded annual equivalent); and sufficient for the minimum wage for all hours worked in a workweek Prior year’s level adjusted by inflation (F) Highly technical computer employees (R. 2.5.2, 2.2.10) $36.10 per hour or the EAP salary above (row E) Prior year’s hourly wage adjusted by inflation, or the EAP salary above (G) Highly compensated employees (R. 2.2.11) $134,694.00 annually, and the EAP salary (row E) weekly The annual EAP salary (row E) multiplied by 2.25",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#src-colorado-hcw-2027-checklist"
           }
         ]
       },

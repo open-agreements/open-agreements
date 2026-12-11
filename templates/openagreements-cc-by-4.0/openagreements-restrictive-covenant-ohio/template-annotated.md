@@ -221,7 +221,7 @@ _Acordia_ reaches only covenants that pass by statutory merger, so a covenant si
 
 ### A bounded extension-on-breach term
 
-An Ohio covenant does not necessarily lapse on its stated end date while a dispute is pending: under _Homan_, a covenant may not expire while the enforceability of the agreement is being litigated, so the restricted period can be tolled until the case resolves. That judicial tolling is equitable rather than automatic, and any contractual extension-on-breach term is measured against the same _Raimonde_ reasonableness backdrop, so an open-ended or indefinite extension is exposed to being cut back like any other overbroad restraint, while an extension bounded to the duration of the breach stands with the covenant it protects.
+An Ohio covenant does not necessarily lapse on its stated end date while a dispute is pending: under _Homan_, the employee may remain bound for any unserved portion after litigation ends. That judicial tolling is equitable rather than automatic, and any contractual extension-on-breach term is measured against the same _Raimonde_ reasonableness backdrop, so an open-ended or indefinite extension is exposed to being cut back like any other overbroad restraint, while the duration of a contractual extension is one factor in assessing the restraint’s reasonableness.
 
 ### Heightened public-interest scrutiny for physician covenants
 

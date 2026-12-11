@@ -51,6 +51,15 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - cited_by: [Employee Non-Solicitation Agreements in North Dakota](../non-solicitation/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=Our%20decisions%20in%20Werlinger%2C%20Spectrum,solicitation%20after%20the%20employment%20ceases.>
 
+### warner-and-co-v-solberg-paragraph-6-c-prohibits-solberg-from-1709d5eb {#warner-and-co-v-solberg-paragraph-6-c-prohibits-solberg-from-1709d5eb}
+
+> Paragraph 6(c) prohibits Solberg from soliciting or seeking to influence any employee of Warner to become the employee of Vaaler. This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade. Warner alleges Sol-berg solicited Hilkerbaumer to leave Warner and come to work for her at Vaaler. Solberg maintains Hilkerbaumer contacted her about a possible position at Vaaler and independently decided to come to work for Vaaler. The fact question remains if Sol-berg solicited Hilkerbaumer in violation of Paragraph 6(c) of the agreement.
+
+- supports: `definitions`, `employee-nonsolicits`
+- source_cards: `nd-warner-antiraiding-defs`, `warner-employee-nonsolicit-not-void`
+- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md)
+- link_to_source: <https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=Paragraph%206(c)%20prohibits%20Solberg%20from,Paragraph%206(c)%20of%20the%20agreement.>
+
 ### warner-and-co-v-solberg-solberg-maintains-hilkerbaumer-contacted-ea60a2fb {#warner-and-co-v-solberg-solberg-maintains-hilkerbaumer-contacted-ea60a2fb}
 
 > Solberg maintains Hilkerbaumer contacted her about a possible position at Vaaler and independently decided to come to work for Vaaler.
@@ -100,9 +109,9 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade.
 
-- supports: `choice-of-law`, `court-narrowing`, `definitions`, `employee-non-recruitment`, `employee-nonsolicits`, `restrictive-covenants-each-independently-includable`
-- source_cards: `nd-warner-antiraiding-cov`, `nd-warner-antiraiding-defs`, `nd-warner-recruiting`, `nd-warner-recruiting-choice-of-law`, `nd-warner-recruiting-court-narrowing`, `warner-employee-nonsolicit-not-void`
-- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Non-Competes in North Dakota](../non-compete/us/north-dakota.md), [Employee Non-Solicitation Agreements in North Dakota](../non-solicitation/us/north-dakota.md)
+- supports: `choice-of-law`, `court-narrowing`, `employee-non-recruitment`, `restrictive-covenants-each-independently-includable`
+- source_cards: `nd-warner-antiraiding-cov`, `nd-warner-recruiting`, `nd-warner-recruiting-choice-of-law`, `nd-warner-recruiting-court-narrowing`
+- cited_by: [North Dakota Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-dakota.md), [Employee Non-Solicitation Agreements in North Dakota](../non-solicitation/us/north-dakota.md)
 - link_to_source: <https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=This%20prohibition%20is%20narrowly%20drawn,as%20a%20restraint%20of%20trade.>
 
 ### warner-and-co-v-solberg-we-agree-with-the-trial-court-352a3def {#warner-and-co-v-solberg-we-agree-with-the-trial-court-352a3def}
