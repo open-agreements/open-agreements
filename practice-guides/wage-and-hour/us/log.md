@@ -1,7 +1,10 @@
 # Us Update Log
 
 ## 2026-12-11
+* **Update**: Flag the Illinois CNA act’s January effective date (2e10439)
 * **Update**: Separate Washington agricultural and motor-carrier overtime citations (5a35a14)
+* **Update**: Show both Connecticut final pay deadlines in the survey (64c2966)
+* **Update**: Show Vermont’s weekly payday default in the survey (bef0ca7)
 
 ## 2026-12-10
 * **Update**: Describe Florida's completed minimum wage schedule (00f136e)

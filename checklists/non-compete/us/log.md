@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Align Virginia and District non-compete checklists with the guides (48037e6)
+* **Update**: Align Iowa covenant materials with mental-health coverage (55af641)
+* **Update**: Preserve checklist coverage qualifications and citations (a0abe34)
+
 ## 2026-12-10
 * **Update**: Distinguish amended New Jersey non-compete bill from Senate proposal (0a38fd5)
 * **Update**: Correct California stay-or-pay checklist contract cutoff (22a70dc)

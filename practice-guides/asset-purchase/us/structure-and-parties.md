@@ -1,5 +1,5 @@
 ---
-type: Law Topic
+type: State Law Practice Guide
 title: 'Small-Business Asset Purchase Agreements: Structure and Parties'
 description: >-
   Whether to buy a small business through an asset purchase or a stock purchase,
@@ -7,10 +7,11 @@ description: >-
   owners must approve the sale, and when the owner should sign as well as the
   company.
 resource: >-
-  https://openagreements.org/practice-guides/asset-purchase-structure-and-parties/us
+  https://openagreements.org/practice-guides/asset-purchase/us/structure-and-parties
 timestamp: '2026-11-14'
 tags:
-  - asset-purchase-structure-and-parties
+  - asset-purchase
+  - United States
 ---
 
 # Small-Business Asset Purchase Agreements: Structure and Parties[^about]
@@ -23,7 +24,7 @@ Whether to buy a small business through an asset purchase or a stock purchase, w
 
 **Liabilities.** In a stock purchase, the buyer acquires the company as an entity, and the company keeps all of its liabilities, so the buyer bears them as the new owner. [^p1-kddk-stock-vs-asset-liabilities] In an asset purchase, the buyer generally does not take on the seller's debts, but in some cases an asset buyer can be held liable for certain liabilities of the seller; the [successor liability question](#successor-liability) covers those exceptions. [^p1-kddk-asset-buyer-exceptions]
 
-**Tax.** In an asset sale, each asset is classified and its gain or loss is figured separately, so the seller's result depends on the mix of assets; for example, the sale of inventory produces ordinary income or loss. [^p1-irs-inventory-ordinary] The buyer's basis in purchased property is generally its cost, [^p1-usc-1012-cost-basis] which the [price allocation](/practice-guides/asset-purchase-price-and-payment/us#purchase-price-allocation) spreads across the assets.
+**Tax.** In an asset sale, each asset is classified and its gain or loss is figured separately, so the seller's result depends on the mix of assets; for example, the sale of inventory produces ordinary income or loss. [^p1-irs-inventory-ordinary] The buyer's basis in purchased property is generally its cost, [^p1-usc-1012-cost-basis] which the [price allocation](/practice-guides/asset-purchase/us/price-and-payment#purchase-price-allocation) spreads across the assets.
 
 In a stock sale, the owner sells shares instead of assets and usually realizes capital gain or loss. [^p1-irs-corporation-interest-capital] The buyer's basis in the shares it buys is generally their cost; [^p1-usc-1012-cost-basis] because the company itself sells nothing, its basis in its own assets does not change unless the parties make one of the elections described next.
 
@@ -33,7 +34,7 @@ In a stock sale, the owner sells shares instead of assets and usually realizes c
 
 An election is not a unilateral buyer decision: a § 338(h)(10) election is made jointly by the buyer and the sellers, and S corporation shareholders who do not sell must also consent, so a stock purchase agreement that depends on an election addresses it expressly. [^p1-reg-338h10-joint-election]
 
-**Consents.** Transferring contracts in an asset purchase typically triggers any anti-assignment clause and may require the counterparty's consent, [^potomac-asset-purchase-anti-assignment] while a stock purchase generally does not, because the company continues to own its contracts after closing. [^potomac-stock-purchase-contracts-stay][^dla-piper-stock-purchase-simple-anti-assignment] A stock purchase can still trigger a change-of-control clause, which may require notice or consent or give the other party a termination right; the [consent question](/practice-guides/asset-purchase-closing-and-handover/us#consent-failure) covers what happens when a consent is not obtained. [^potomac-stock-purchase-can-trigger-change-of-control][^potomac-change-of-control-notice-consent-termination]
+**Consents.** Transferring contracts in an asset purchase typically triggers any anti-assignment clause and may require the counterparty's consent, [^potomac-asset-purchase-anti-assignment] while a stock purchase generally does not, because the company continues to own its contracts after closing. [^potomac-stock-purchase-contracts-stay][^dla-piper-stock-purchase-simple-anti-assignment] A stock purchase can still trigger a change-of-control clause, which may require notice or consent or give the other party a termination right; the [consent question](/practice-guides/asset-purchase/us/closing-and-handover#consent-failure) covers what happens when a consent is not obtained. [^potomac-stock-purchase-can-trigger-change-of-control][^potomac-change-of-control-notice-consent-termination]
 
 **Approvals.** A Delaware corporation may sell all or substantially all of its property and assets through its board of directors when authorized by a resolution of the holders of a majority of its outstanding voting stock, adopted at a meeting called on at least 20 days' notice. [^p1-dgcl-271a-approval] In a stock purchase, the buyer instead buys the owners' shares in the corporation or limited liability company, so each selling owner signs for its own shares, while the [signing question](#owner-signing-capacity) covers who signs for the seller in an asset purchase. [^p1-mellor-stock-purchase-shares]
 
@@ -47,7 +48,7 @@ Whether a sale reaches all or substantially all of the assets is not only a matt
 
 Section 271 is a corporate statute, and for a Delaware limited liability company management is vested in the members in proportion to their interests in profits, with members owning more than 50 percent controlling, unless the LLC agreement provides otherwise or provides for management by a manager, so the LLC agreement is the first document that answers who approves a sale of the business. [^p3-dellc-18-402]
 
-A buyer can make the approvals a closing condition, as in one filed agreement where the buyer's obligation to close depended on receiving certified copies of the seller's board and shareholder resolutions authorizing the agreement and the transaction; the [closing-deliverables question](/practice-guides/asset-purchase-closing-and-handover/us#closing-exchange) lists where those certificates fit. [^p3-greenfield-resolutions-condition]
+A buyer can make the approvals a closing condition, as in one filed agreement where the buyer's obligation to close depended on receiving certified copies of the seller's board and shareholder resolutions authorizing the agreement and the transaction; the [closing-deliverables question](/practice-guides/asset-purchase/us/closing-and-handover#closing-exchange) lists where those certificates fit. [^p3-greenfield-resolutions-condition]
 
 ## Can the buyer become responsible for the seller's debts? {#successor-liability}
 
@@ -126,7 +127,7 @@ The purchase agreement bears directly on the first exception, which turns on whe
 
 ### Indemnity and escrow
 
-A seller indemnity for retained liabilities allocates the loss between the parties, but an unsecured indemnity from an individual seller who has spent the proceeds is worth far less than its face value. [^p2-meyers-individual-seller] A [holdback or escrow](/practice-guides/asset-purchase-price-and-payment/us#escrow-holdback-and-deferred-payment) keeps part of the price available for those claims; one filed agreement held its escrow amount as security for the seller's indemnification obligations. [^p2-luna-escrow-security]
+A seller indemnity for retained liabilities allocates the loss between the parties, but an unsecured indemnity from an individual seller who has spent the proceeds is worth far less than its face value. [^p2-meyers-individual-seller] A [holdback or escrow](/practice-guides/asset-purchase/us/price-and-payment#escrow-holdback-and-deferred-payment) keeps part of the price available for those claims; one filed agreement held its escrow amount as security for the seller's indemnification obligations. [^p2-luna-escrow-security]
 
 ### Sales tax exposure in stock deals
 
@@ -172,7 +173,7 @@ In a stock or membership-interest purchase, by contrast, the buyer buys the owne
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-14. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for U.S. purchases of profitable businesses with $1 million or less of earnings before interest, taxes, depreciation and amortization (EBITDA), including online and software businesses; negotiation, drafting and closing of the asset purchase agreement and transfer of the assets; Delaware, California, New York and Texas law used as examples, with federal successor liability for labor and employment claims; other state, tax and industry rules require separate review coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Steven Obiajulu, an attorney admitted in New York, reviewed this guide on November 6, 2026. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Small-Business Asset Purchase Agreements: Structure and Parties*, OpenAgreements (last updated November 14, 2026), https://openagreements.org/practice-guides/asset-purchase-structure-and-parties/us.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-14. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for U.S. purchases of profitable businesses with $1 million or less of earnings before interest, taxes, depreciation and amortization (EBITDA), including online and software businesses; negotiation, drafting and closing of the asset purchase agreement and transfer of the assets; Delaware, California, New York and Texas law used as examples, with federal successor liability for labor and employment claims; other state, tax and industry rules require separate review coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Steven Obiajulu, an attorney admitted in New York, reviewed this guide on November 6, 2026. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Small-Business Asset Purchase Agreements: Structure and Parties*, OpenAgreements (last updated November 14, 2026), https://openagreements.org/practice-guides/asset-purchase/us/structure-and-parties.
 
 [^p1-kddk-stock-vs-asset-liabilities]: **Successor liability in the purchase of a business, part 1 (Kahn, Dees, Donovan & Kahn)** — "In a stock purchase, the buyer purchases the target company as an entity, and therefore assumes the seller’s liabilities, since the company being acquired retains all of its liabilities as a matter of law. By restructuring the transaction as an asset purchase rather than a stock purchase, a buyer is provided with a much greater level of protection against liability for the target company’s obligations." *Jeffrey K. Helfrich, Successor Liability in the Purchase of a Business: Express or Implied Assumption of Obligations (Part 1 of 8), Kahn, Dees, Donovan & Kahn, LLP (May 5, 2015).* <https://kddk.com/2015/05/05/successor-liability-in-the-purchase-of-a-business-part-1-of-8/>
 

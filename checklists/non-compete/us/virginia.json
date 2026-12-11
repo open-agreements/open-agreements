@@ -286,7 +286,7 @@
         "sectionId": "virginia-statutory-gates",
         "itemNumber": "1.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#preserve-customer-initiated-business-for-protected-workers",
-        "requirementGuidance": "No covenant binding a protected worker may stop that worker from serving a customer the worker neither approached nor solicited — the carve-out is written into the statutory definition itself. The Court of Appeals read the line from both sides: a bar on the worker's own direct solicitation survives, while customer-initiated business stays open to the worker. Audit every customer-facing clause for verbs that reach passive acceptance.",
+        "requirementGuidance": "The statute protects a worker who serves a customer the worker neither approached nor solicited. In the unpublished, interlocutory Sentry Force opinion, the Court of Appeals allowed the specific direct-solicitation restraint, assuming the worker was low wage. The Supreme Court of Virginia granted review of that ruling in No. 260286. A customer-facing clause that blocks customer-initiated business conflicts with the statutory carve-out.",
         "variants": [],
         "sources": [
           {
@@ -302,6 +302,29 @@
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-va-gate-carveout"
           },
           {
+            "sourceId": "sentry-gate-direct",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Sentry Force Security, LLC v. Barrera",
+            "citation": "Sentry Force Sec., LLC v. Barrera, Record No. 1405-24-4, slip op. at 14 (Va. Ct. App. Jan. 27, 2026) (unpublished).",
+            "url": "https://www.vacourts.gov/opinions/opncavwp/1405244.pdf",
+            "proposition": "Sentry Force supports the unpublished reading that the direct-solicitation restriction at issue survived the statutory challenge on the assumption that Barrera was low wage.",
+            "verbatimQuote": "Thus, even assuming Barrera is a low-wage employee for the purposes of this interlocutory appeal (as the parties do), Barrera cannot solicit his former employer’s customers for his own company.",
+            "date": "2026-01-27",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-gate-direct"
+          },
+          {
+            "sourceId": "sentry-gate-appeals",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Supreme Court of Virginia, Appeals Granted",
+            "citation": "Supreme Court of Virginia, Appeals Granted 2026, Record Nos. 260286 and 260290.",
+            "url": "https://www.vacourts.gov/courts/scv/appeals/home",
+            "proposition": "The official docket records October 2, 2026 grants in Nos. 260286 and 260290.",
+            "verbatimQuote": "260042 INSIDER, INC., ET AL. v. VIRGINIA DEPARTMENT OF CORRECTIONS (Date Granted: 10-06-2026) 260414 AARON CHRISTOPHER GORDON, JR. v. COMMONWEALTH OF VIRGINIA (Date Granted: 10-06-2026) 260286 JAIME R. BARRERA, JR., ET AL. v. SENTRY FORCE SECURITY, LLC (Date Granted: 10-02-2026) 260290 SENTRY FORCE SECURITY, LLC v. JAIME R. BARRERA, JR., ET AL. (Date Granted: 10-02-2026) 260089 JOSEPH WALTERS, DIRECTOR, VIRGINIA DEPARTMENT OF CORRECTIONS v. WAYNE FLEMING, JR. (Date Granted: 09-16-2026)",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-gate-appeals"
+          },
+          {
             "sourceId": "sentry-gate-passive",
             "authorityType": "case-law",
             "tier": "primary-source-backed",
@@ -312,18 +335,6 @@
             "verbatimQuote": "In short, if the customer approaches the former employee with its business, the former employee is not restricted from accepting that customer’s business—and doing work for that customer of the former employer.",
             "date": "2026-01-27",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-gate-passive"
-          },
-          {
-            "sourceId": "sentry-gate-direct",
-            "authorityType": "case-law",
-            "tier": "primary-source-backed",
-            "title": "Sentry Force Security, LLC v. Barrera",
-            "citation": "Sentry Force Sec., LLC v. Barrera, Record No. 1405-24-4, slip op. at 14 (Va. Ct. App. Jan. 27, 2026) (unpublished).",
-            "url": "https://www.vacourts.gov/opinions/opncavwp/1405244.pdf",
-            "proposition": "Sentry Force supports the unpublished reading that a bar on direct customer solicitation survives even for a low-wage employee.",
-            "verbatimQuote": "Thus, even assuming Barrera is a low-wage employee for the purposes of this interlocutory appeal (as the parties do), Barrera cannot solicit his former employer’s customers for his own company.",
-            "date": "2026-01-27",
-            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-gate-direct"
           }
         ]
       },
@@ -336,7 +347,7 @@
         "sectionId": "virginia-statutory-gates",
         "itemNumber": "1.4",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#avoid-employee-nonsolicits-for-protected-workers",
-        "requirementGuidance": "Skip the employee non-solicit for any worker the statute protects. The Court of Appeals held the statute prevented enforcement of a covenant barring a departed protected worker from recruiting former colleagues — an unpublished memorandum opinion with limited precedential weight, but the only Virginia appellate reading on point. Treat the clause as presumptively unenforceable for protected workers until published authority says otherwise.",
+        "requirementGuidance": "Screen the worker before including an employee non-solicit. In the unpublished, interlocutory Sentry Force opinion, the Court of Appeals rejected the specific coworker-solicitation restraint, assuming the worker was low wage. The Supreme Court of Virginia granted review in No. 260290.",
         "variants": [],
         "sources": [
           {
@@ -346,10 +357,21 @@
             "title": "Sentry Force Security, LLC v. Barrera",
             "citation": "Sentry Force Sec., LLC v. Barrera, Record No. 1405-24-4, slip op. at 20 (Va. Ct. App. Jan. 27, 2026) (unpublished).",
             "url": "https://www.vacourts.gov/opinions/opncavwp/1405244.pdf",
-            "proposition": "Sentry Force supports the unpublished holding that § 40.1-28.7:8 prevents enforcing a covenant barring a protected worker from soliciting the employer's other employees.",
+            "proposition": "Sentry Force supports the unpublished holding that § 40.1-28.7:8 barred enforcement of the coworker-solicitation clause at issue, assuming Barrera was low wage.",
             "verbatimQuote": "However, we affirm the circuit court’s decision on Sentry Force’s second assignment of error because Code § 40.1-28.7:8 does prevent Sentry Force from enforcing a “covenant not to compete” agreement against Barrera that stops Barrera (after he left Sentry Force) from soliciting Sentry Force’s other employees.",
             "date": "2026-01-27",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-gate-no-poach"
+          },
+          {
+            "sourceId": "sentry-gate-appeals",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Supreme Court of Virginia, Appeals Granted",
+            "citation": "Supreme Court of Virginia, Appeals Granted 2026, Record Nos. 260286 and 260290.",
+            "url": "https://www.vacourts.gov/courts/scv/appeals/home",
+            "proposition": "The official docket records October 2, 2026 grants in Nos. 260286 and 260290.",
+            "verbatimQuote": "260042 INSIDER, INC., ET AL. v. VIRGINIA DEPARTMENT OF CORRECTIONS (Date Granted: 10-06-2026) 260414 AARON CHRISTOPHER GORDON, JR. v. COMMONWEALTH OF VIRGINIA (Date Granted: 10-06-2026) 260286 JAIME R. BARRERA, JR., ET AL. v. SENTRY FORCE SECURITY, LLC (Date Granted: 10-02-2026) 260290 SENTRY FORCE SECURITY, LLC v. JAIME R. BARRERA, JR., ET AL. (Date Granted: 10-02-2026) 260089 JOSEPH WALTERS, DIRECTOR, VIRGINIA DEPARTMENT OF CORRECTIONS v. WAYNE FLEMING, JR. (Date Granted: 09-16-2026)",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-gate-appeals"
           }
         ]
       },
@@ -507,7 +529,7 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "2.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#permit-employee-nonsolicit",
-        "requirementGuidance": "Optional — but in Virginia, screen the worker before evaluating the clause. The Court of Appeals has read the statute to block enforcement of an employee no-poach against a protected worker, so for low-wage or overtime-eligible employees this covenant may be dead on arrival no matter how narrowly it is drafted.",
+        "requirementGuidance": "Screen the worker before evaluating the employee non-solicit. In the unpublished, interlocutory Sentry Force opinion, the Court of Appeals rejected the coworker-solicitation restraint at issue, assuming the worker was low wage. The Supreme Court of Virginia granted review in No. 260290.",
         "variants": [],
         "sources": [
           {
@@ -517,10 +539,21 @@
             "title": "Sentry Force Security, LLC v. Barrera",
             "citation": "Sentry Force Sec., LLC v. Barrera, Record No. 1405-24-4, slip op. at 20 (Va. Ct. App. Jan. 27, 2026) (unpublished).",
             "url": "https://www.vacourts.gov/opinions/opncavwp/1405244.pdf",
-            "proposition": "Sentry Force supports the unpublished holding that the statute prevents enforcing an employee non-solicit against a protected worker.",
+            "proposition": "Sentry Force supports the unpublished holding that the statute barred enforcement of the coworker-solicitation clause at issue, assuming Barrera was low wage.",
             "verbatimQuote": "However, we affirm the circuit court’s decision on Sentry Force’s second assignment of error because Code § 40.1-28.7:8 does prevent Sentry Force from enforcing a “covenant not to compete” agreement against Barrera that stops Barrera (after he left Sentry Force) from soliciting Sentry Force’s other employees.",
             "date": "2026-01-27",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-no-poach"
+          },
+          {
+            "sourceId": "sentry-terms-appeals",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Supreme Court of Virginia, Appeals Granted",
+            "citation": "Supreme Court of Virginia, Appeals Granted 2026, Record Nos. 260286 and 260290.",
+            "url": "https://www.vacourts.gov/courts/scv/appeals/home",
+            "proposition": "The official docket records October 2, 2026 grants in Nos. 260286 and 260290.",
+            "verbatimQuote": "260042 INSIDER, INC., ET AL. v. VIRGINIA DEPARTMENT OF CORRECTIONS (Date Granted: 10-06-2026) 260414 AARON CHRISTOPHER GORDON, JR. v. COMMONWEALTH OF VIRGINIA (Date Granted: 10-06-2026) 260286 JAIME R. BARRERA, JR., ET AL. v. SENTRY FORCE SECURITY, LLC (Date Granted: 10-02-2026) 260290 SENTRY FORCE SECURITY, LLC v. JAIME R. BARRERA, JR., ET AL. (Date Granted: 10-02-2026) 260089 JOSEPH WALTERS, DIRECTOR, VIRGINIA DEPARTMENT OF CORRECTIONS v. WAYNE FLEMING, JR. (Date Granted: 09-16-2026)",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-terms-appeals"
           }
         ]
       },
@@ -533,7 +566,7 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "2.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#permit-customer-nonsolicit",
-        "requirementGuidance": "The covenant with the clearest lane in Virginia — provided it stays in that lane. A restriction confined to the worker's own outreach to former customers survives even for a protected worker, while anything reaching customer-initiated business runs into the statutory carve-out. Check the verbs: solicit and initiate, not serve or accept.",
+        "requirementGuidance": "Confine a customer non-solicit to the worker’s own outreach. The statute protects customer-initiated business. In the unpublished, interlocutory Sentry Force opinion, the Court of Appeals allowed the specific direct-solicitation restraint, assuming the worker was low wage. The Supreme Court of Virginia granted review in No. 260286.",
         "variants": [],
         "sources": [
           {
@@ -559,6 +592,17 @@
             "verbatimQuote": "Thus, even assuming Barrera is a low-wage employee for the purposes of this interlocutory appeal (as the parties do), Barrera cannot solicit his former employer’s customers for his own company.",
             "date": "2026-01-27",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-direct-ok"
+          },
+          {
+            "sourceId": "sentry-terms-appeals",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Supreme Court of Virginia, Appeals Granted",
+            "citation": "Supreme Court of Virginia, Appeals Granted 2026, Record Nos. 260286 and 260290.",
+            "url": "https://www.vacourts.gov/courts/scv/appeals/home",
+            "proposition": "The official docket records October 2, 2026 grants in Nos. 260286 and 260290.",
+            "verbatimQuote": "260042 INSIDER, INC., ET AL. v. VIRGINIA DEPARTMENT OF CORRECTIONS (Date Granted: 10-06-2026) 260414 AARON CHRISTOPHER GORDON, JR. v. COMMONWEALTH OF VIRGINIA (Date Granted: 10-06-2026) 260286 JAIME R. BARRERA, JR., ET AL. v. SENTRY FORCE SECURITY, LLC (Date Granted: 10-02-2026) 260290 SENTRY FORCE SECURITY, LLC v. JAIME R. BARRERA, JR., ET AL. (Date Granted: 10-02-2026) 260089 JOSEPH WALTERS, DIRECTOR, VIRGINIA DEPARTMENT OF CORRECTIONS v. WAYNE FLEMING, JR. (Date Granted: 09-16-2026)",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-terms-appeals"
           }
         ]
       },
@@ -571,9 +615,21 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "2.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#permit-non-dealing",
-        "requirementGuidance": "Non-dealing bars serving covered customers even when they call first — which is precisely the conduct Virginia's statute protects for covered workers: a customer who approaches the former employee can give that employee its business. Treat a non-dealing clause aimed at any protected worker as presumptively broken, and one aimed at exempt staff as a deliberate risk decision.",
+        "requirementGuidance": "A non-dealing clause bars serving customers even when they call first. Virginia’s statute protects customer-initiated work, and the unpublished Sentry Force opinion applied that distinction assuming the worker was low wage. The Supreme Court of Virginia granted review of the customer-solicitation ruling in No. 260286.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "va-carveout-covenants",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Va. Code § 40.1-28.7:8",
+            "citation": "Va. Code Ann. § 40.1-28.7:8(A).",
+            "enactedCitation": "2020 Va. Acts cc. 948, 949; 2025 Va. Acts c. 585; 2026 Va. Acts cc. 883, 1113, 1114.",
+            "url": "https://law.lis.virginia.gov/vacode/40.1-28.7:8/",
+            "proposition": "Va. Code § 40.1-28.7:8 supports the carveout that customer non-solicits cannot reach customers the employee did not initiate contact with or solicit.",
+            "verbatimQuote": "shall not restrict an employee from providing a service to a customer or client of the employer if the employee does not initiate contact with or solicit the customer or client.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-va-carveout-covenants"
+          },
           {
             "sourceId": "sentry-customer-initiated",
             "authorityType": "case-law",
@@ -585,6 +641,17 @@
             "verbatimQuote": "In short, if the customer approaches the former employee with its business, the former employee is not restricted from accepting that customer’s business—and doing work for that customer of the former employer.",
             "date": "2026-01-27",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-customer-initiated"
+          },
+          {
+            "sourceId": "sentry-terms-appeals",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Supreme Court of Virginia, Appeals Granted",
+            "citation": "Supreme Court of Virginia, Appeals Granted 2026, Record Nos. 260286 and 260290.",
+            "url": "https://www.vacourts.gov/courts/scv/appeals/home",
+            "proposition": "The official docket records October 2, 2026 grants in Nos. 260286 and 260290.",
+            "verbatimQuote": "260042 INSIDER, INC., ET AL. v. VIRGINIA DEPARTMENT OF CORRECTIONS (Date Granted: 10-06-2026) 260414 AARON CHRISTOPHER GORDON, JR. v. COMMONWEALTH OF VIRGINIA (Date Granted: 10-06-2026) 260286 JAIME R. BARRERA, JR., ET AL. v. SENTRY FORCE SECURITY, LLC (Date Granted: 10-02-2026) 260290 SENTRY FORCE SECURITY, LLC v. JAIME R. BARRERA, JR., ET AL. (Date Granted: 10-02-2026) 260089 JOSEPH WALTERS, DIRECTOR, VIRGINIA DEPARTMENT OF CORRECTIONS v. WAYNE FLEMING, JR. (Date Granted: 09-16-2026)",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-terms-appeals"
           }
         ]
       },
@@ -807,7 +874,7 @@
         "sectionId": "definitions",
         "itemNumber": "3.6",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#define-covered-employees",
-        "requirementGuidance": "Keep the no-poach class to colleagues the departing worker actually worked with or supervised. In Virginia the class definition may not even be the main event: the Court of Appeals has read the statute to block enforcement of an employee non-solicit against a protected worker entirely, so a tight definition only helps where the worker falls outside the protected class.",
+        "requirementGuidance": "Keep any coworker restriction narrow. In the unpublished, interlocutory Sentry Force opinion, the Court of Appeals rejected the provision at issue assuming the worker was low wage. The Supreme Court of Virginia granted review in No. 260290.",
         "variants": [],
         "sources": [
           {
@@ -817,10 +884,21 @@
             "title": "Sentry Force Security, LLC v. Barrera",
             "citation": "Sentry Force Sec., LLC v. Barrera, Record No. 1405-24-4, slip op. at 20 (Va. Ct. App. Jan. 27, 2026) (unpublished).",
             "url": "https://www.vacourts.gov/opinions/opncavwp/1405244.pdf",
-            "proposition": "Sentry Force supports the unpublished Court of Appeals holding that § 40.1-28.7:8 prevents enforcing a covenant barring a protected worker from soliciting the employer's other employees.",
+            "proposition": "Sentry Force supports the unpublished Court of Appeals holding that § 40.1-28.7:8 barred enforcement of the coworker-solicitation clause at issue, assuming Barrera was low wage.",
             "verbatimQuote": "However, we affirm the circuit court’s decision on Sentry Force’s second assignment of error because Code § 40.1-28.7:8 does prevent Sentry Force from enforcing a “covenant not to compete” agreement against Barrera that stops Barrera (after he left Sentry Force) from soliciting Sentry Force’s other employees.",
             "date": "2026-01-27",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-employee-nonsolicit"
+          },
+          {
+            "sourceId": "sentry-definitions-appeals",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Supreme Court of Virginia, Appeals Granted",
+            "citation": "Supreme Court of Virginia, Appeals Granted 2026, Record Nos. 260286 and 260290.",
+            "url": "https://www.vacourts.gov/courts/scv/appeals/home",
+            "proposition": "The official docket records October 2, 2026 grants in Nos. 260286 and 260290.",
+            "verbatimQuote": "260042 INSIDER, INC., ET AL. v. VIRGINIA DEPARTMENT OF CORRECTIONS (Date Granted: 10-06-2026) 260414 AARON CHRISTOPHER GORDON, JR. v. COMMONWEALTH OF VIRGINIA (Date Granted: 10-06-2026) 260286 JAIME R. BARRERA, JR., ET AL. v. SENTRY FORCE SECURITY, LLC (Date Granted: 10-02-2026) 260290 SENTRY FORCE SECURITY, LLC v. JAIME R. BARRERA, JR., ET AL. (Date Granted: 10-02-2026) 260089 JOSEPH WALTERS, DIRECTOR, VIRGINIA DEPARTMENT OF CORRECTIONS v. WAYNE FLEMING, JR. (Date Granted: 09-16-2026)",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-definitions-appeals"
           }
         ]
       },
@@ -913,7 +991,7 @@
         "sectionId": "definitions",
         "itemNumber": "3.11",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#define-solicit",
-        "requirementGuidance": "Pin the term to initiating contact. Virginia's statute draws exactly that line for protected workers — service to a customer the worker did not approach stays lawful — and the Court of Appeals upheld a restriction precisely because it targeted the worker's own outreach to former customers. A definition that also captures passively received inquiries erases the distinction that keeps the clause alive.",
+        "requirementGuidance": "Draft a customer non-solicit around the worker’s own outreach. Virginia’s statute protects service to a customer the worker did not approach or solicit. The unpublished Sentry Force opinion allowed the direct-solicitation restriction at issue, assuming the worker was low wage. The Supreme Court of Virginia granted review in No. 260286.",
         "variants": [],
         "sources": [
           {
@@ -935,10 +1013,21 @@
             "title": "Sentry Force Security, LLC v. Barrera",
             "citation": "Sentry Force Sec., LLC v. Barrera, Record No. 1405-24-4, slip op. at 14 (Va. Ct. App. Jan. 27, 2026) (unpublished).",
             "url": "https://www.vacourts.gov/opinions/opncavwp/1405244.pdf",
-            "proposition": "Sentry Force supports the unpublished Court of Appeals reading that § 40.1-28.7:8 does not prevent barring direct customer solicitation by a former low-wage employee.",
+            "proposition": "Sentry Force supports the unpublished Court of Appeals reading that § 40.1-28.7:8 did not bar the direct-solicitation restriction at issue, assuming Barrera was low wage.",
             "verbatimQuote": "Thus, even assuming Barrera is a low-wage employee for the purposes of this interlocutory appeal (as the parties do), Barrera cannot solicit his former employer’s customers for his own company.",
             "date": "2026-01-27",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-direct-solicitation"
+          },
+          {
+            "sourceId": "sentry-definitions-appeals",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Supreme Court of Virginia, Appeals Granted",
+            "citation": "Supreme Court of Virginia, Appeals Granted 2026, Record Nos. 260286 and 260290.",
+            "url": "https://www.vacourts.gov/courts/scv/appeals/home",
+            "proposition": "The official docket records October 2, 2026 grants in Nos. 260286 and 260290.",
+            "verbatimQuote": "260042 INSIDER, INC., ET AL. v. VIRGINIA DEPARTMENT OF CORRECTIONS (Date Granted: 10-06-2026) 260414 AARON CHRISTOPHER GORDON, JR. v. COMMONWEALTH OF VIRGINIA (Date Granted: 10-06-2026) 260286 JAIME R. BARRERA, JR., ET AL. v. SENTRY FORCE SECURITY, LLC (Date Granted: 10-02-2026) 260290 SENTRY FORCE SECURITY, LLC v. JAIME R. BARRERA, JR., ET AL. (Date Granted: 10-02-2026) 260089 JOSEPH WALTERS, DIRECTOR, VIRGINIA DEPARTMENT OF CORRECTIONS v. WAYNE FLEMING, JR. (Date Granted: 09-16-2026)",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sentry-definitions-appeals"
           }
         ]
       },

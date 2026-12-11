@@ -45,7 +45,7 @@ Alaska uses a common-law reasonableness test for non-competes, led by Alaska Sup
 
 Alaska has no general statute banning employee non-competes as of June 2026. The working rule comes from Alaska Supreme Court common law. *DeCristofaro* sets the posture [^decristofaro-disfavored-strictly-construed], and *Data Management* supplies the modern enforcement framework for overbroad employment covenants [^data-management-reasonableness-factors].
 
-The practical answer is that Alaska is neither a ban state nor an automatic-enforcement state. A covenant should be tied to a real protectable interest, such as customer relationships, confidential information, trade secrets, or goodwill, and should avoid cutting off ordinary competition or the worker's livelihood [^data-management-reasonableness-factors][^decristofaro-disfavored-strictly-construed].
+Writing in 2023, attorneys Michael Geraghty and Wiley Cason described Alaska courts’ historical practice of enforcing reasonable noncompetes [^geraghty-cason-alaska-enforcement]. A covenant should be tied to a real protectable interest, such as customer relationships, confidential information, trade secrets, or goodwill, and should avoid cutting off ordinary competition or the worker's livelihood [^data-management-reasonableness-factors][^decristofaro-disfavored-strictly-construed].
 
 ## What makes an Alaska non-compete covenant reasonable? {#reasonableness-test}
 
@@ -55,10 +55,7 @@ In employment cases, *Data Management* points courts to practical factors: time 
 
 That makes reasonableness fact-bound. A statewide or long covenant is not automatically invalid, and a short covenant is not automatically valid. The drafting question is whether each restraint maps to the business interest at stake.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A non-compete drawn to eliminate ordinary competition, or broad enough to bar the worker's sole means of support, risks failing Alaska's reasonableness review [^data-management-reasonableness-factors-reasonable]. An extension of the restricted period for breach lengthens the time limit that the same review weighs, so an open-ended extension carries the same risk [^data-management-reasonableness-factors-reasonable].
+A non-compete drawn to eliminate ordinary competition, or broad enough to bar the worker's sole means of support, risks failing Alaska's reasonableness review [^data-management-reasonableness-factors-reasonable]. An extension of the restricted period for breach lengthens the time limit that the same review weighs, so an open-ended extension carries the same risk [^data-management-reasonableness-factors-reasonable].
 
 ## Will Alaska courts rewrite an overbroad non-compete? {#court-narrowing}
 
@@ -67,11 +64,6 @@ That makes reasonableness fact-bound. A statewide or long covenant is not automa
 Alaska does not follow a mechanical blue-pencil rule. *Data Management* rejected word-deletion formalism and adopted a reasonableness-based alteration approach that lets the court tailor a covenant to the facts.
 
 That doctrine is not a drafting license. If the employer willfully overreached, the court should refuse alteration [^data-management-overreach-good-faith]. The safest drafting posture is to write the covenant as narrowly as the evidence will support, then treat reasonable alteration as a backstop for good-faith excess. For a clause-by-clause pass over a specific agreement against these drafting rules, the [Alaska non-compete reviewer checklist](/checklists/non-compete/us/alaska) walks the full covenant suite item by item with each requirement's force level.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> Alaska is not a mechanical blue-pencil state: its narrowing power is a reasonable-alteration rewrite rather than word deletion, and a court reforms an overbroad covenant only where the covenant can be made enforceable and the employer carries the burden of proving it was drafted in good faith [^data-management-reasonable-alteration]. Where the employer has overreached willfully the court refuses to alter the covenant at all, so a covenant that drafts broad and counts on judicial rescue stakes its enforceability on a good-faith showing the employer must affirmatively win [^data-management-overreach-good-faith]. A covenant drawn as a tiered, severable restraint sized to the protectable interest at signing stands on its own terms rather than on that rescue.
 
 ## Must an Alaska non-compete include geographic and time limits? {#duration-limits}
 
@@ -90,14 +82,9 @@ The same opinion gives the limiting principle. A customer restriction can become
 
 **Short answer.** Sale-of-business covenants are treated differently from ordinary employment covenants: the particular care Alaska applies to an employee covenant is not applied to one ancillary to a sale [^wenzell-sale-less-scrutiny]. Alaska still weighs goodwill, seller hardship, and likely public injury [^wenzell-sale-business-test].
 
-In *Wenzell*, the covenant arose from a dental-practice sale. Alaska recognized the buyer's legitimate interest in purchased goodwill, while also reading the restraint as a covenant against competition, not a ban on all dentistry in any capacity.
+In *Wenzell*, the Alaska Supreme Court reviewed a dental-practice buyer’s attempt to enforce a sale covenant against a dentist working at a federally funded nonprofit that offered free or low-cost care [^wenzell-low-cost-competition-proof].
 
-Healthcare facts sharpen the public-interest analysis. Because the challenged work was at a federally funded nonprofit provider offering free or low-cost care, the court held that competition would not be presumed and required proof [^wenzell-low-cost-competition-proof]. If competition exists, the court must still consider whether enforcement would harm the public.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A sale-of-business covenant in the agreement is read as a covenant against competition protecting the goodwill the buyer purchased, not as a ban on practicing the profession in any capacity, and it is weighed as a three-way balance: the buyer's need to protect that goodwill, the hardship to the seller, and the likely injury to the public [^wenzell-sale-business-test]. That public-injury prong sharpens on health-care facts — where the restrained work serves a population needing important low-cost care, competition is not presumed and must be proven, and even proven competition leaves the court weighing the harm to patient access [^wenzell-low-cost-competition-proof][^wenzell-public-interest-low-cost]. A covenant tied to a sale, or one restraining a clinician, that is sized only to a radius and a duration is measured against a balance it was never drafted to survive, so the covenant that holds is drawn to the purchased goodwill and the public interest it affects — and where the covenant later changes hands in the sale, that same balance travels with it.
+A sale-of-business covenant in an agreement is read as a covenant against competition protecting the goodwill the buyer purchased, not as a ban on practicing the profession in any capacity, and it is weighed as a three-way balance: the buyer's need to protect that goodwill, the hardship to the seller, and the likely injury to the public [^wenzell-sale-business-test]. That public-injury prong sharpens on health-care facts — where the restrained work serves a population needing important low-cost care, competition is not presumed and must be proven, and even proven competition leaves the court weighing the harm to patient access [^wenzell-low-cost-competition-proof][^wenzell-public-interest-low-cost]. A covenant tied to a sale, or one restraining a clinician, that is sized only to a radius and a duration is measured against a balance it was never drafted to survive, so the covenant that holds is drawn to the purchased goodwill and the public interest it affects — and where the covenant later changes hands in the sale, that same balance travels with it.
 
 ## How does Alaska treat employee non-solicitation covenants? {#employee-non-solicitation}
 
@@ -140,16 +127,15 @@ The notice describes a federal immunity: an individual cannot be held liable und
 
 Section 7 gives employees the National Labor Relations Act covers a statutory right to engage in concerted activity for mutual aid or protection, including joining together to improve pay and working conditions. For employees the Act covers, the Board's work-rule standard adopted in 2023 makes a rule presumptively unlawful if it has a reasonable tendency to chill employees from exercising their Section 7 rights; an employer can rebut that presumption only by showing a legitimate and substantial business interest it cannot serve with a more narrowly tailored rule.[^nlra-section-7-rights][^nlrb-wages-working-conditions][^stericycle-work-rule-standard] The 2023 standard may change, but the Section 7 right it enforces is statutory. State law may add its own requirements for the same clauses.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
+A confidentiality definition that covers pay and working conditions without a carve-out for protected activity can expose the employer to an unfair-labor-practice finding for employees the National Labor Relations Act covers [^stericycle-work-rule-standard].
 
 [^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-01. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Alaska. This article synthesizes Alaska primary law and is not legal advice from an Alaska-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Alaska*, OpenAgreements (last updated June 1, 2026), https://openagreements.org/practice-guides/non-compete/us/alaska.
 
 [^data-management-reasonableness-factors]: **Data Management, Inc. v. Greene** — "Among the factors properly to be considered are: ‘[t]he absence or presence of limitations as to time and space, * * * whether the employee represents the sole contact with the customer; whether the employee is possessed with confidential information or trade secrets; whether the covenant seeks to eliminate competition which would be unfair to the employer or merely seeks to eliminate ordinary competition; whether the covenant seeks to stifle the inherent skill and experience of the employee; whether the benefit to the employer is disproportional to the detriment to the employee; whether the covenant operates as a bar to the employee’s sole means of support; whether the employee’s talent which the employer seeks to suppress was actually developed during the period of employment; and whether the forbidden employment is merely incidental to the main employment.’" *Data Mgmt., Inc. v. Greene, 757 P.2d 62, 65 (Alaska 1988).* <https://www.courtlistener.com/opinion/1350283/data-management-inc-v-greene/#:~:text=Among%20the%20factors%20properly%20to,incidental%20to%20the%20main%20employment.%E2%80%9D>
 
 [^decristofaro-disfavored-strictly-construed]: **DeCristofaro v. Security Nat. Bank** — "They are, therefore, strictly construed." *DeCristofaro v. Sec. Nat'l Bank, 664 P.2d 167, 168-69 (Alaska 1983).* <https://www.courtlistener.com/opinion/1234367/decristofaro-v-security-national-bank/#:~:text=They%20are%2C%20therefore%2C%20strictly%20construed.>
+
+[^geraghty-cason-alaska-enforcement]: **No More Non-Competes** — "In Alaska, courts have historically taken a moderate approach to enforcement." *Michael C. Geraghty and Wiley G. Cason, No More Non-Competes, Alaska Contractor (Spring 2023)* <https://alaskacontractor.akbizmag.com/issue/spring-2023/no-more-non-competes/>
 
 [^data-management-reasonableness-factors-reasonable]: **Data Management, Inc. v. Greene** — "Among the factors properly to be considered are: ‘[t]he absence or presence of limitations as to time and space, * * * whether the employee represents the sole contact with the customer; whether the employee is possessed with confidential information or trade secrets; whether the covenant seeks to eliminate competition which would be unfair to the employer or merely seeks to eliminate ordinary competition; whether the covenant seeks to stifle the inherent skill and experience of the employee; whether the benefit to the employer is disproportional to the detriment to the employee; whether the covenant operates as a bar to the employee’s sole means of support; whether the employee’s talent which the employer seeks to suppress was actually developed during the period of employment; and whether the forbidden employment is merely incidental to the main employment.’" *Data Mgmt., Inc. v. Greene, 757 P.2d 62, 65 (Alaska 1988).* <https://www.courtlistener.com/opinion/1350283/data-management-inc-v-greene/#:~:text=Among%20the%20factors%20properly%20to,incidental%20to%20the%20main%20employment.%E2%80%9D>
 
@@ -169,7 +155,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^wenzell-sale-business-test]: **Dominic Wenzell, DMD PC v. Ingrim** — "Under the second prong, the superior court must balance Wen-zell's need to protect the goodwill he purchased with the hardship to Ingrim from enforcing the covenant and the likely injury to the public." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 111 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=Under%20the%20second%20prong%2C%20the,likely%20injury%20to%20the%20public.>
 
-[^wenzell-low-cost-competition-proof]: **Dominic Wenzell, DMD PC v. Ingrim** — "In such a case, competition will not be presumed and must be proven." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 109 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=In%20such%20a%20case%2C%20competition,presumed%20and%20must%20be%20proven.>
+[^wenzell-low-cost-competition-proof]: **Dominic Wenzell, DMD PC v. Ingrim** — "This case, however, presents a rare instance where a party is attempting to enforce a covenant not to compete against a person employed by a federally-funded non-profit organization that provides free or low-cost health care services. In such a case, competition will not be presumed and must be proven." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 109 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=This%20case%2C%20however%2C%20presents%20a,presumed%20and%20must%20be%20proven.>
 
 [^wenzell-public-interest-low-cost]: **Dominic Wenzell, DMD PC v. Ingrim** — "It appears from the record that Ingrim is employed by an organization providing an important, low-cost service to a population in need of such care." *Dominic Wenzell, DMD PC v. Ingrim, 228 P.3d 103, 111 (Alaska 2010).* <https://www.courtlistener.com/opinion/2601652/dominic-wenzell-dmd-pc-v-ingrim/#:~:text=It%20appears%20from%20the%20record,in%20need%20of%20such%20care.>
 

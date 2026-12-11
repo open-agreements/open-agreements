@@ -3,6 +3,7 @@
 ## 2026-12-10
 * **Update**: Name the corporation in the approval question (42825c4)
 * **Update**: Clarify answer openings and retain source qualifications after review (53e565c)
+* **Update**: Move the six APA stage guides beneath the U.S. hub (72adfb5)
 * **Update**: Give the asset purchase guide focused answers and a related-articles rail (c746e11)
 
 ## 2026-11-06

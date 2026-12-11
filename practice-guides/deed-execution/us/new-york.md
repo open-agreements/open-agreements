@@ -1,10 +1,12 @@
 ---
 type: State Law Practice Guide
-title: Notary and Deed-Execution Requirements Under New York Law
+title: Deed Execution in New York
 description: >-
   What makes a New York deed valid and recordable, who may take the
   acknowledgment, when a New York notary may act online, how recording offices
-  treat electronic deeds, and which defects New York cures.
+  treat electronic deeds, and which defects New York cures. The guide covers
+  lifetime deeds and identifies differences for transfers on death. Title
+  examination, tax computation and drafting the grant are outside its scope.
 resource: 'https://openagreements.org/practice-guides/deed-execution/us/new-york'
 timestamp: '2026-10-06'
 tags:
@@ -12,11 +14,9 @@ tags:
   - New York
 ---
 
-# Notary and Deed-Execution Requirements Under New York Law[^about]
+# Deed Execution in New York[^about]
 
-What makes a New York deed valid and recordable, who may take the acknowledgment, when a New York notary may act online, how recording offices treat electronic deeds, and which defects New York cures.
-
-This guide covers the formalities for signing a deed of New York land: the writing and signature, the acknowledgment and its certificate, subscribing witnesses, New York's electronic notarization statute, out-of-state online notarization, the COVID-era executive order, recording offices, the statutes that cure some defects, and the transfer-tax forms that accompany a deed. It addresses the execution of the instrument, not title examination, tax computation or the drafting of the deed's grant. It is written for ordinary deeds that take effect during the grantor's life, and it notes where a transfer on death deed differs. The first question numbers five elements, (i) through (v), and later questions refer back to them.
+What makes a New York deed valid and recordable, who may take the acknowledgment, when a New York notary may act online, how recording offices treat electronic deeds, and which defects New York cures. The guide covers lifetime deeds and identifies differences for transfers on death. Title examination, tax computation and drafting the grant are outside its scope.
 
 ## What does New York require for a deed of New York land to be valid and recordable? {#execution-requirements}
 
@@ -231,7 +231,7 @@ This guide does not address tax rates, exemptions, the mansion tax or the mortga
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-06. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York. This article synthesizes New York primary law and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Notary and Deed-Execution Requirements Under New York Law*, OpenAgreements (last updated October 6, 2026), https://openagreements.org/practice-guides/deed-execution/us/new-york.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-06. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York. This article synthesizes New York primary law and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Deed Execution in New York*, OpenAgreements (last updated October 6, 2026), https://openagreements.org/practice-guides/deed-execution/us/new-york.
 
 [^gol-5-703-writing-subscribed]: **N.Y. Gen. Oblig. Law § 5-703(1) — Conveyances concerning real property required to be in writing** — "1. An estate or interest in real property, other than a lease for a term not exceeding one year, or any trust or power, over or concerning real property, or in any manner relating thereto, cannot be created, granted, assigned, surrendered or declared, unless by act or operation of law, or by a deed or conveyance in writing, subscribed by the person creating, granting, assigning, surrendering or declaring the same, or by his lawful agent, thereunto authorized by writing." *N.Y. Gen. Oblig. Law § 5-703(1) (2026).* <https://www.nysenate.gov/legislation/laws/GOB/5-703>
 
