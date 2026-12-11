@@ -114,7 +114,7 @@ node bin/open-agreements.js fill openagreements-peoples-court-arbitration-clause
 Omit `--data` to render the default AI-only draft.
 Use `peoples-court-human.json` or `peoples-court-at-filing.json` to render another election, and add `--declarative` to exercise canonical-source rendering.
 Refresh derived catalog artifacts with `npm run generate:derived`.
-For preview images, use the configured headless renderer with `node scripts/render_docx_pages.mjs --input templates/openagreements-cc-by-4.0/openagreements-peoples-court-arbitration-clause/template.docx --output-dir data/template-previews/openagreements-peoples-court-arbitration-clause --prefix page`.
+To check the rendered pages, use the configured headless renderer with `node scripts/render_docx_pages.mjs --input templates/openagreements-cc-by-4.0/openagreements-peoples-court-arbitration-clause/template.docx --output-dir artifacts/arbitration-clause/pages --prefix page`.
 Word output follows the repository’s canonical document styles.
 
 ## Provenance and license
