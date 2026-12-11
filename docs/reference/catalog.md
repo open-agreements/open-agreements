@@ -15,17 +15,17 @@ page when you already know which kind of material you need.
 
 ## Find primary-source-backed legal guidance
 
-Primary-source-backed legal practice guides, projected from openagreements.org as plain markdown under [`legal-practice-library/`](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library). Each guide cites primary law and links to its canonical page. See [Use legal guidance and checklists](../workflows/use-legal-content.md) for the machine-readable formats.
+Primary-source-backed legal practice guides, projected from openagreements.org as plain markdown under [`practice-guides/`](https://github.com/open-agreements/open-agreements/tree/main/practice-guides), with law surveys under [`surveys/`](https://github.com/open-agreements/open-agreements/tree/main/surveys) and review checklists under [`checklists/`](https://github.com/open-agreements/open-agreements/tree/main/checklists). Each guide cites primary law and links to its canonical page. See [Use legal guidance and checklists](../workflows/use-legal-content.md) for the machine-readable formats.
 
 | Topic | What it covers | Coverage | Markdown | HTML |
 |-------|----------------|----------|----------|------|
-| Non-Compete & Restrictive Covenants | Enforceability, blue-pencil reformation, tolling, choice of law, and FTC-rule status. | 57 U.S. states + international | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/non-compete) | [HTML](https://openagreements.org/practice-guides/non-compete) |
-| Consumer Data Privacy | CCPA/CPRA and every comprehensive state privacy act — who's covered, consumer rights, opt-outs, and who enforces. | 51 U.S. states | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/privacy) | [HTML](https://openagreements.org/practice-guides/privacy/us) |
-| AI Vendors | Zero-data-retention, data residency, and the terms that matter in AI vendor contracts. | 9 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/ai-vendors) | [HTML](https://openagreements.org/practice-guides/ai-vendors) |
-| AI & the Workforce | AI in hiring and adverse-action, workforce AI policies, and outside-counsel transitions. | 20 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library) | [HTML](https://openagreements.org/practice-guides) |
-| Privacy-Policy Requirement Phrasings | Preferred phrasings for what a U.S. consumer privacy policy must disclose. | 8 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/privacy-policy) | [HTML](https://openagreements.org/practice-guides/privacy/us) |
+| Non-Compete & Restrictive Covenants | Enforceability, blue-pencil reformation, tolling, choice of law, and FTC-rule status. | 57 U.S. states + international | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/practice-guides/non-compete) | [HTML](https://openagreements.org/practice-guides/non-compete) |
+| Consumer Data Privacy | CCPA/CPRA and every comprehensive state privacy act — who's covered, consumer rights, opt-outs, and who enforces. | 51 U.S. states | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/practice-guides/privacy) | [HTML](https://openagreements.org/practice-guides/privacy/us) |
+| AI Vendors | Zero-data-retention, data residency, and the terms that matter in AI vendor contracts. | 9 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/practice-guides/ai-vendors) | [HTML](https://openagreements.org/practice-guides/ai-vendors) |
+| AI & the Workforce | AI in hiring and adverse-action, workforce AI policies, and outside-counsel transitions. | 20 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/practice-guides) | [HTML](https://openagreements.org/practice-guides) |
+| Privacy-Policy Requirement Phrasings | Preferred phrasings for what a U.S. consumer privacy policy must disclose. | 8 practice guides | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/practice-guides/privacy-policy) | [HTML](https://openagreements.org/practice-guides/privacy/us) |
 
-Backed by 1499 verbatim [case excerpts](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/case-excerpts) — the passages our practice guides rely on, each linked to the full opinion on CourtListener. Supporting evidence, not a case database.
+The verbatim case excerpts cited by the guides are published as a [dataset on Hugging Face](https://huggingface.co/datasets/open-agreements/legal-practice-library). They are supporting evidence, not a case database.
 
 ## Choose an agreement template
 
@@ -225,9 +225,9 @@ Clause-by-clause reviewer checklists. Each has `.json` and `.docx` twins on the 
 
 | Topic | What it covers | Markdown | HTML |
 |-------|----------------|----------|------|
-| Non-Compete review | Clause-by-clause reviewer checklists — a baseline plus 50-state overlays. | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/checklists/non-compete) | [HTML](https://openagreements.org/checklists/non-compete/us) |
-| Privacy-Policy review | What a compliant U.S. consumer privacy policy must contain. | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/checklists/privacy-policy) | [HTML](https://openagreements.org/checklists/privacy-policy/us) |
-| Venture Financing review | NVCA model-document review (e.g. the Stock Purchase Agreement). | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/legal-practice-library/checklists/venture-financing) | [HTML](https://openagreements.org/checklists/venture-financing/nvca-stock-purchase-agreement) |
+| Non-Compete review | Clause-by-clause reviewer checklists — a baseline plus 50-state overlays. | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/checklists/non-compete) | [HTML](https://openagreements.org/checklists/non-compete/us) |
+| Privacy-Policy review | What a compliant U.S. consumer privacy policy must contain. | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/checklists/privacy-policy) | [HTML](https://openagreements.org/checklists/privacy-policy/us) |
+| Venture Financing review | NVCA model-document review (e.g. the Stock Purchase Agreement). | [Markdown](https://github.com/open-agreements/open-agreements/tree/main/checklists/venture-financing) | [HTML](https://openagreements.org/checklists/venture-financing/nvca-stock-purchase-agreement) |
 
 ## Compare law across jurisdictions
 
@@ -235,13 +235,13 @@ Side-by-side comparison tables across jurisdictions. The web pages also publish 
 
 | Survey | Markdown | HTML |
 |--------|----------|------|
-| U.S. Employee Expense Reimbursement Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/expense-reimbursement/us.md) | [HTML](https://openagreements.org/law-surveys/expense-reimbursement/us) |
-| U.S. invention-assignment survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/invention-assignment/us.md) | [HTML](https://openagreements.org/law-surveys/invention-assignment/us) |
-| U.S. Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/us.md) | [HTML](https://openagreements.org/law-surveys/non-compete/us) |
-| U.S. State Consumer Privacy Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/privacy/us.md) | [HTML](https://openagreements.org/law-surveys/privacy/us) |
-| U.S. Stay-or-Pay & Employee Repayment Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/stay-or-pay/us.md) | [HTML](https://openagreements.org/law-surveys/stay-or-pay/us) |
-| U.S. Wage & Hour Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/wage-and-hour/us.md) | [HTML](https://openagreements.org/law-surveys/wage-and-hour/us) |
-| Worldwide Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/legal-practice-library/surveys/non-compete/worldwide.md) | [HTML](https://openagreements.org/law-surveys/non-compete/worldwide) |
+| U.S. Employee Expense Reimbursement Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/surveys/expense-reimbursement/us.md) | [HTML](https://openagreements.org/law-surveys/expense-reimbursement/us) |
+| U.S. invention-assignment survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/surveys/invention-assignment/us.md) | [HTML](https://openagreements.org/law-surveys/invention-assignment/us) |
+| U.S. Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/surveys/non-compete/us.md) | [HTML](https://openagreements.org/law-surveys/non-compete/us) |
+| U.S. State Consumer Privacy Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/surveys/privacy/us.md) | [HTML](https://openagreements.org/law-surveys/privacy/us) |
+| U.S. Stay-or-Pay & Employee Repayment Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/surveys/stay-or-pay/us.md) | [HTML](https://openagreements.org/law-surveys/stay-or-pay/us) |
+| U.S. Wage & Hour Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/surveys/wage-and-hour/us.md) | [HTML](https://openagreements.org/law-surveys/wage-and-hour/us) |
+| Worldwide Non-Compete Survey | [Markdown](https://github.com/open-agreements/open-agreements/blob/main/surveys/non-compete/worldwide.md) | [HTML](https://openagreements.org/law-surveys/non-compete/worldwide) |
 
 ## Install an agent skill
 

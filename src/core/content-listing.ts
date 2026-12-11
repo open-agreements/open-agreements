@@ -10,9 +10,8 @@
  *   consumes `template-listing.ts` the same way)
  *
  * The content lives as markdown bundles at the repository root
- * (`practice-guides/`, `checklists/`, `surveys/` — the product-line-first
- * views; the topic-first `legal-practice-library/` duplicates the same
- * documents and is intentionally NOT indexed to keep IDs unique). These
+ * (`practice-guides/`, `checklists/`, `surveys/`; only these three folders
+ * are indexed, so each document has exactly one ID). These
  * directories are part of the git repository but are NOT shipped in the npm
  * package (`files` in package.json), so callers must treat "no content roots
  * present" as a valid runtime state, reported by
