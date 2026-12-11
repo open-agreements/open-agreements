@@ -2,11 +2,11 @@
 type: Case Excerpt
 title: 'Kodiak Building Partners, LLC v. Adams'
 description: >-
-  Kodiak Bldg. Partners, LLC v. Adams, 2022 WL 5240507, at *13 n.108 (Del. Ch.
-  Oct. 6, 2022). — quoted in 2 document(s).
+  Kodiak Bldg. Partners, LLC v. Adams, 2022 WL 5240507, at *8 (Del. Ch. Oct. 6,
+  2022). — quoted in 2 document(s).
 citation: >-
-  Kodiak Bldg. Partners, LLC v. Adams, 2022 WL 5240507, at *13 n.108 (Del. Ch.
-  Oct. 6, 2022).
+  Kodiak Bldg. Partners, LLC v. Adams, 2022 WL 5240507, at *8 (Del. Ch. Oct. 6,
+  2022).
 resource: >-
   https://www.courtlistener.com/opinion/8247185/kodiak-building-partners-llc-v-philip-d-adams/
 timestamp: '2026-06-12'
@@ -22,7 +22,7 @@ tags:
 
 # Kodiak Building Partners, LLC v. Adams
 
-*Kodiak Bldg. Partners, LLC v. Adams, 2022 WL 5240507, at *13 n.108 (Del. Ch. Oct. 6, 2022).*
+*Kodiak Bldg. Partners, LLC v. Adams, 2022 WL 5240507, at *8 (Del. Ch. Oct. 6, 2022).*
 
 Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 

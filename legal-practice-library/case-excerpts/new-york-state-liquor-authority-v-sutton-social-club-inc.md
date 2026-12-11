@@ -3,10 +3,10 @@ type: Case Excerpt
 title: 'New York State Liquor Authority v. Sutton Social Club, Inc.'
 description: >-
   New York State Liquor Auth. v. Sutton Social Club, Inc., 93 Misc. 2d 1024, 403
-  N.Y.S.2d 443 (Sup. Ct. 1978). — quoted in 1 document(s).
+  N.Y.S.2d 443 (Sup. Ct. N.Y. County 1978). — quoted in 1 document(s).
 citation: >-
   New York State Liquor Auth. v. Sutton Social Club, Inc., 93 Misc. 2d 1024, 403
-  N.Y.S.2d 443 (Sup. Ct. 1978).
+  N.Y.S.2d 443 (Sup. Ct. N.Y. County 1978).
 resource: >-
   https://www.courtlistener.com/opinion/6330341/new-york-state-liquor-authority-v-sutton-social-club-inc/
 timestamp: '2026-10-08'
@@ -20,7 +20,7 @@ tags:
 
 # New York State Liquor Authority v. Sutton Social Club, Inc.
 
-*New York State Liquor Auth. v. Sutton Social Club, Inc., 93 Misc. 2d 1024, 403 N.Y.S.2d 443 (Sup. Ct. 1978).*
+*New York State Liquor Auth. v. Sutton Social Club, Inc., 93 Misc. 2d 1024, 403 N.Y.S.2d 443 (Sup. Ct. N.Y. County 1978).*
 
 Supporting case-law excerpt. Quoted across 1 document(s) in the OpenAgreements legal practice library.
 

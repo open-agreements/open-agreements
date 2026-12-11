@@ -2,7 +2,7 @@
 jurisdiction: "South Dakota"
 slug: south-dakota
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in South Dakota[^about]
 
@@ -33,7 +33,7 @@ A question-by-question summary of South Dakota non-compete law under SDCL chapte
 | **Main law or case** | S.D. Codified Laws § 53-9-8. S.D. Codified Laws § 53-9-11. |
 | **Main exceptions** | Sale-of-goodwill (§ 53-9-9); partnership dissolution (§ 53-9-10); captive insurance agent contractors (§ 53-9-12); healthcare practitioner restrictions voidable for contracts on/after July 1, 2023; developmental-disability community services provider restrictions voidable for contracts on/after July 1, 2026 (SB 153); owner covenants on transfer of an ownership interest in a business entity, up to three years (HB 1180, SDCL 53-9-10.1, effective July 1, 2026) |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
-| **Applies to contractors?** | No |
+| **Applies to contractors?** | Generally no. SDCL § 53-9-12 allows limited non-competes for qualifying independent-contractor captive insurance producers. |
 | **Restriction extended during a breach?** | Not addressed by statute |
 | **Maximum length set by law** | Two years or less for employee covenants (SDCL 53-9-11) |
 

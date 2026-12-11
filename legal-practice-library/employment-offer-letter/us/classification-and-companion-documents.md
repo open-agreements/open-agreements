@@ -32,12 +32,7 @@ California applies its own, stricter test to employees who work there. Its execu
 
 **Short answer.** A statement in an offer letter that the job is exempt adds no protection when the job's salary and duties do not support the exemption. [^q2-title] [^q2-541-2] A title or label cannot establish exempt status on its own. [^q2-title] Some filed offer letters do state the classification. [^q2-zura-exempt] [^q2-lantronix-exempt] This guide's drafting preference is to leave the label out, document the classification analysis internally, and give any wage notice a state requires separately; in New York, that notice must state the regular and overtime rates for an employee who is not exempt. [^q2-ny-rate]
 
-Leaving the label out is this guide's drafting choice, and the caution below sets out the risks it avoids.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> An exempt entry beside the title or salary in the [OpenAgreements Employment Offer Letter](/templates/openagreements-employment-offer-letter) may later conflict with the company's own reclassification or with the duties the job comes to involve. Set beside a salary below the applicable threshold, the label documents the shortfall on one page. [^q2-600] And if the company later reclassifies the job, it has to walk back an expectation the letter itself created.
+An exempt entry beside the title or salary in the [OpenAgreements Employment Offer Letter](/templates/openagreements-employment-offer-letter) may later conflict with the company's own reclassification or with the duties the job comes to involve. Set beside a salary below the applicable threshold, the label documents the shortfall on one page. [^q2-600] And if the company later reclassifies the job, it has to walk back an expectation the letter itself created.
 
 ## How should an offer letter describe pay for a job treated as exempt from overtime? {#describe-salary-on-salary-basis}
 
@@ -54,10 +49,7 @@ Leaving the label out is this guide's drafting choice, and the caution below set
 
 The reservation still has a job to do. It tells the employee at hire that the classification may change if the duties or the law change or the original classification proves wrong, so a later move to hourly pay with overtime reads as the letter operating as written rather than as a departure from it.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A reclassification clause drafted to reach back, by recomputing earlier weeks at the new hourly rate or treating the employee's acceptance of the new rate as settling them, does not reduce what is owed for those weeks: the overtime already earned stays recoverable despite the clause [^q4-barrentine] [^q4-1194], and the clause adds a term the company cannot enforce.
+A reclassification clause drafted to reach back, by recomputing earlier weeks at the new hourly rate or treating the employee's acceptance of the new rate as settling them, does not reduce what is owed for those weeks: the overtime already earned stays recoverable despite the clause [^q4-barrentine] [^q4-1194], and the clause adds a term the company cannot enforce.
 
 ## Which classification documents sit outside the offer letter? {#classification-documents-outside-the-letter}
 

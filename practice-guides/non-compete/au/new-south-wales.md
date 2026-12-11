@@ -43,11 +43,6 @@ This statutory power is stronger than the blue-pencil rule, but it is not a powe
 
 The read-down power also has a safety valve that runs the other way. Section 4(3) lets a person who is subject to a restraint apply to the Supreme Court, and where the restraint is against public policy partly because of a manifest failure to attempt to make it a reasonable restraint, the Court may — notwithstanding s 4(1) — order the restraint to be altogether invalid or valid only to a lesser extent [^rota-s4-3]. In other words, an employer who draws a grossly overbroad clause with no genuine attempt at reasonableness cannot always count on s 4(1) to rescue it; that is one reason a cascading clause, which is evidence of an attempt to confine the restraint to reasonable bounds, matters.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> The s 4(1) read-down power is not a reason to draft aggressively. The court can enforce a wide clause only to a reasonable extent and cannot add or substitute words to save it, so a covenant that can be narrowed only by re-drafting still fails. Draft scope, area, and duration to the minimum the legitimate interest requires, so the clause is defensible as written rather than dependent on the court trimming it [^olson-amputation].
-
 ## Are cascading or ladder restraint clauses valid in New South Wales? {#cascading-clauses}
 
 **Short answer.** They can be, and they remain common in New South Wales drafting. A cascading clause sets out a menu of progressively narrower combinations of period and area, each expressed as a separate, severable restraint. In *Hanna v OAMPS Insurance Brokers Ltd*, the Court of Appeal held that a nine-rung cascading restraint was not void for uncertainty, because each rung was an independent covenant that could be understood and obeyed on its own [^hanna-nine-restraints]. The restraints in *Hanna* were client non-solicitation and non-dealing covenants — restrictions on canvassing, soliciting, or dealing with named clients — rather than a blanket bar on competing, but the certainty and read-down reasoning applies equally to a cascading non-compete.
@@ -58,11 +53,6 @@ The certainty objection to cascading clauses is that the employee cannot tell wh
 
 The decision also explains why these clauses persist. Because the common law allows a court to delete severable words but not to read a clause down, employers draft multiple severable restraints so that, if the widest is unreasonable, a narrower one can still stand [^hanna-why-cascading]. The Court left open whether a sufficiently complex, repetitive cascading structure might be against public policy under s 4(1), but held that this particular deed was not [^hanna-not-against-policy].
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A cascading clause is not a guaranteed safety net. The Court of Appeal reserved the question whether an overly complex, multi-layered cascade could be against public policy under s 4(1), so each rung should still represent a genuinely reasonable restraint rather than a mechanical ladder of every possible permutation [^hanna-not-against-policy]. The flip side also matters: under s 4(3) a restrained person can ask the Court to strike a clause down where there has been a manifest failure to attempt a reasonable restraint, so a cascade should read as a genuine attempt to confine the restraint, not as an aggressive maximal grab [^rota-s4-3-cascade].
-
 ## What legitimate interest must an employer show to enforce a NSW non-compete? {#legitimate-interest}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee just because the new employer is a rival [^lindner-not-competition-per-se]. The recognised interests are the employer's trade connection with its customers and the goodwill of the business, together with trade secrets and confidential information [^lindner-trade-connection], and, increasingly, the maintenance of a stable trained workforce, usually protected through a non-solicitation clause rather than a blanket non-compete.
@@ -72,11 +62,6 @@ The dividing line drawn in *Lindner v Murdock's Garage* is between protecting an
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-not-competition-per-se]
 
 The NSW Court of Appeal has confirmed the confidential-information limb. In *Woolworths Ltd v Olson* it held that the interests an employer may protect by a restraint go beyond goodwill and customers and extend to trade secrets [^olson-interests-extend], and that the separate legal protection against misuse of trade secrets does not make a contractual restraint unreasonable [^olson-trade-secrets]. The practical point for drafters is that the interest has to be identified and real; an employer who cannot point to a protectable interest cannot enforce the clause whatever its scope.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from joining or starting a competing business, without tying the restraint to a specific protectable interest, is the weakest position. Identify the actual interest — the customer connection, the trade secrets, or the workforce — and draft the restraint around it, because a restraint aimed only at competition by a former employee is not enforceable [^lindner-not-competition-per-se].
 
 ## How long and how wide can a New South Wales non-compete be? {#reasonableness-factors}
 
@@ -114,11 +99,6 @@ The reasonableness analysis assumes a clause an employer is entitled to rely on,
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled New South Wales authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Australian courts treat rolling or indefinite restraints with suspicion and generally prefer to address a breach through damages or a tailored injunction rather than by extending the restraint period [^lindner-prima-facie-void-tolling].
 
 The reasonableness of a restraint is judged as at the date the contract was made [^olson-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct. A drafting device that extends the period by the length of any breach pushes the effective duration beyond what was assessed as reasonable at the outset, and there is no clear NSW authority validating it. The safer assumption is that the stated period is the maximum the employer can rely on.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> No clear New South Wales authority validates tolling of the restraint period. Because reasonableness is tested as at the date of the contract, an automatic extension risks being treated as unreasonable. The stated duration is the period assessed for reasonableness, while an actual breach may give rise to an injunction or damages claim [^olson-tested-at-contract-tolling].
 
 ## Do New South Wales restraint rules differ for contractors and business sales? {#contractors-and-sale}
 
@@ -176,8 +156,6 @@ Because this is a future legislative matter, employers should treat the timeline
 [^hanna-why-cascading]: **Hanna v OAMPS Insurance Brokers Ltd** — "Given the common law rules and, in particular, those concerning severance and the so-called ‘blue-pencil’ test, it is understandable why commercial parties seek to employ multiple severable clauses." *Hanna v OAMPS Insurance Brokers Ltd [2010] NSWCA 267.* <https://www.caselaw.nsw.gov.au/decision/549ff3313004262463c5979a>
 
 [^hanna-not-against-policy]: **Hanna v OAMPS Insurance Brokers Ltd** — "The restraint deed is not against public policy by reason of the multiple and several operation of cll 2 and 4." *Hanna v OAMPS Insurance Brokers Ltd [2010] NSWCA 267.* <https://www.caselaw.nsw.gov.au/decision/549ff3313004262463c5979a>
-
-[^rota-s4-3-cascade]: **Restraints of Trade Act 1976 (NSW) s 4(3)** — "a manifest failure by a person who created or joined in creating the restraint to attempt to make the restraint a reasonable restraint" *Restraints of Trade Act 1976 (NSW) s 4(3).* <https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-1976-067>
 
 [^lindner-not-competition-per-se]: **Lindner v Murdock's Garage** — "An employer must be prepared to face the competition of a former employee if it comes." *Lindner v Murdock's Garage [1950] HCA 48; (1950) 83 CLR 628 (per McTiernan J).* <https://www.hcourt.gov.au/sites/default/files/eresources/1950/HCA/48.pdf>
 

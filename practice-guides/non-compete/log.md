@@ -1,5 +1,18 @@
 # Non Compete Update Log
 
+## 2026-12-10
+* **Update**: Resolve independent review of reader wording and downstream projections (026c4a2)
+* **Update**: Cite interim injunction hardship and Commonwealth tolling sources (0b07451)
+* **Update**: Cite the full NSW remedy and Tasmania severance conditions (2ecbc64)
+* **Update**: Update the Rollins consent order and Wisconsin training repayment (31482b3)
+* **Update**: Explain the Boston Scientific interim-injunction disposition (3c77b7e)
+* **Update**: Resolve exact-head review of scope, qualifications and source placement (5c0607c)
+* **Update**: Resolve independent review of reader wording and downstream projections (a84f044)
+* **Update**: Use semantic Singapore source-card identifiers (baec8ea)
+* **Update**: Ground the injunction analysis in the relevant paragraphs (c4a3637)
+* **Update**: Clarify Singapore interim relief, CNMI tolling and Alabama survey scope (cc9238e)
+* **Update**: Fold ordinary drafting guidance into non compete international answers (d479564)
+
 ## 2026-12-09
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 

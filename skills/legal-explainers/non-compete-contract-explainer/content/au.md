@@ -2,7 +2,7 @@
 jurisdiction: "Australia"
 slug: au
 countryCode: AU
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Australia[^about]
 
@@ -55,11 +55,6 @@ The central distinction is between protecting an asset and suppressing a rival. 
 
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-not-competition-per-se]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Start with the interest, not the restraint. Identify the customer connection, confidential information, trade secrets, or workforce risk that actually needs protection, then draft the covenant around that interest. A restraint aimed only at preventing ordinary competition is exposed from the start [^lindner-not-competition-per-se].
-
 ## How long and how wide can it be? {#reasonableness}
 
 **Short answer.** There is no Australian statutory maximum. Reasonableness is fact-specific and turns on the activity restrained, the geographic area, the period, the worker's role, the employer's business footprint, and the interest being protected. A restraint is reasonable only so far as it is necessary to protect that interest while preserving the worker's fullest liberty of action consistent with that protection [^bendtech-reasonableness-test], and the question is tested as at contract formation [^olson-tested-at-contract-reasonableness].
@@ -83,10 +78,7 @@ The general common-law position is strict. Severance is deletion, not reconstruc
 
 NSW is the major exception and is dealt with separately below. Elsewhere, draft every operative rung so it can stand on its own. A court applying the common law is enforcing a contract, not designing a better restraint after the fact.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Draft the narrow clause you can defend. A severance clause and a long list of fallback positions do not let a court rewrite a restraint into a reasonable one [^just-no-new-agreement].
+A severance clause and a list of fallback restraints do not give a court power to rewrite an unreasonable restraint [^just-no-new-agreement].
 
 ## Does any State let a court read a restraint down? {#nsw-read-down}
 
@@ -112,11 +104,6 @@ The point of a cascade is to give the court independent covenants, not a single 
 "Neither their operation nor any principle of law concerned with certainty of contract requires a mechanism or hierarchy of order of operation."[^hanna-no-mechanism]
 
 The trap is a shared definition that contaminates every rung. In *Emeco International Pty Ltd v O'Shea [No 2]*, the court would not internally sever an overbroad definition of client, because doing so would rewrite each restraint using that definition [^emeco-rewrite-restraints]. The ACT Supreme Court applied the same logic in *Steadfast ICT Security Pty Ltd v Peak*, where the embedded definition meant no severance question could arise [^steadfast-no-read-down].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A cascade should be built from genuinely independent restraints and definitions that are themselves narrow enough to defend. If the same overbroad defined term sits inside every rung, a court may be unable to remove the defect without rewriting the clause [^emeco-client-definition].
 
 ## Which State or Territory's law applies? {#which-jurisdiction}
 

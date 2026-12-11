@@ -3,9 +3,11 @@ type: State Law Practice Guide
 title: Wage and Hour Law in North Dakota
 description: >-
   How North Dakota sets a $7.25 minimum wage, requires weekly overtime after 40
-  hours, requires a meal period on longer shifts when two or more employees are
-  on duty, and sets final-pay, pay-frequency, pay-statement, deduction,
-  worker-classification, tip-credit and wage-claim rules.
+  hours, generally requires a 30-minute meal period on shifts longer than five
+  hours with two or more employees on duty, subject to mutual waiver or a
+  controlling collective bargaining agreement, and sets final-pay,
+  pay-frequency, pay-statement, deduction, worker-classification, tip-credit and
+  wage-claim rules.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/north-dakota'
 timestamp: '2026-11-19'
 tags:
@@ -15,7 +17,7 @@ tags:
 
 # Wage and Hour Law in North Dakota[^about]
 
-How North Dakota sets a $7.25 minimum wage, requires weekly overtime after 40 hours, requires a meal period on longer shifts when two or more employees are on duty, and sets final-pay, pay-frequency, pay-statement, deduction, worker-classification, tip-credit and wage-claim rules.
+How North Dakota sets a $7.25 minimum wage, requires weekly overtime after 40 hours, generally requires a 30-minute meal period on shifts longer than five hours with two or more employees on duty, subject to mutual waiver or a controlling collective bargaining agreement, and sets final-pay, pay-frequency, pay-statement, deduction, worker-classification, tip-credit and wage-claim rules.
 
 ## What is the minimum wage? {#minimum-wage}
 
@@ -56,7 +58,7 @@ When an employee is on duty for 24 hours or more, the employer and employee may 
 
 ## When is final pay due? {#final-pay}
 
-**Short answer.** In North Dakota, final wages are due on the next regular payday. Whether an employee is discharged, quits or is suspended because of an industrial dispute, the unpaid wages become due at the regular paydays the employer set in advance for the periods worked. [^nd-final-pay-regular-payday] When the employer discharges or terminates the employee, it must pay those wages by certified mail to an address the employee designates, or as both parties otherwise agree. [^nd-final-pay-certified-mail] If the employer does not pay on time, the employee may collect wages at the contract rate for each day the employer is in default until it pays in full, for up to 30 days. [^nd-final-pay-daily-wage-penalty]
+**Short answer.** When an employee is discharged, quits or is suspended because of an industrial dispute, unpaid wages are due on the regular payday the employer set in advance for each pay period worked. [^nd-final-pay-regular-payday] When the employer discharges or terminates the employee, it must pay those wages by certified mail to an address the employee designates, or as both parties otherwise agree. [^nd-final-pay-certified-mail] If the employer does not pay on time, the employee may collect wages at the contract rate for each day the employer is in default until it pays in full, for up to 30 days. [^nd-final-pay-daily-wage-penalty]
 
 When the amount is disputed, the employer must give the employee written notice of the amount it concedes is due, less what the employee owes the employer, and pay that amount without condition within the statutory time. Accepting the payment does not release the rest of the claim. [^nd-undisputed-wages-unconditional]
 
@@ -68,7 +70,7 @@ Earned bonuses and commissions can also be owed. Under the order, an earned bonu
 
 ## How often must wages be paid? {#pay-frequency}
 
-**Short answer.** North Dakota requires pay at least once a month. Every employer must pay all wages due at least once each calendar month on regular paydays it designates in advance. [^nd-pay-frequency-monthly] Wages may be paid in cash, by check drawn on a bank or credit union convenient to the workplace, by direct deposit at the employee's chosen financial institution or, if the employer offers it and the employee elects it, by a stored value card. [^nd-pay-methods] A stored value card used for wages must be issued by a federally insured bank or credit union, [^nd-stored-value-card-insured-issuer] and the employer must first deposit funds at least equal to the wages due and any fees the issuer charges the employer. [^nd-stored-value-card-funding]
+**Short answer.** North Dakota requires pay at least once a month. Every employer must pay all wages due at least once each calendar month on regular agreed paydays it designates in advance. [^nd-pay-frequency-monthly] Wages may be paid in cash, by check drawn on a bank or credit union convenient to the workplace, by direct deposit at the employee's chosen financial institution or, if the employer offers it and the employee elects it, by a stored value card. [^nd-pay-methods] A stored value card used for wages must be issued by a federally insured bank or credit union, [^nd-stored-value-card-insured-issuer] and the employer must first deposit funds at least equal to the wages due and any fees the issuer charges the employer. [^nd-stored-value-card-funding]
 
 ## What must a pay statement show, and what deductions are allowed? {#wage-statements}
 

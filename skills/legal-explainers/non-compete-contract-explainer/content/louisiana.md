@@ -2,7 +2,7 @@
 jurisdiction: "Louisiana"
 slug: louisiana
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Louisiana[^about]
 
@@ -31,11 +31,11 @@ A question-by-question summary of Louisiana non-compete law under La. R.S. 23:92
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Louisiana voids every non-compete by default and enforces one only if it fits a narrow statutory exception with named parishes and a two-year cap, so most out-of-state templates fail. |
 | **Main law or case** | La. R.S. 23:921(A)(1). |
-| **Main exceptions** | Employee exception (subsection C, 2-yr/named parishes); sale of business; physician burn-off limits; automobile salesmen banned; intern/apprentice ban (Aug 1, 2026) |
+| **Main exceptions** | Employee and written-contract independent contractor covenants under subsection C; sale of goodwill; physician-specific limits; restraints on automobile salesmen selling automobiles barred; Act 150 protections for apprentices and qualifying student interns (Aug 1, 2026) |
 | **Can a court narrow it?** | Only strikes wording |
-| **Applies to contractors?** | Unclear |
+| **Applies to contractors?** | Yes |
 | **Restriction extended during a breach?** | Silent — likely barred by 2-year cap |
-| **Maximum length set by law** | 2 years from termination (employee covenant) |
+| **Maximum length set by law** | Up to 2 years from employment termination or from the contractor’s last work under the written contract |
 
 ## Are employee non-compete agreements enforceable in Louisiana? {#employee-non-compete-enforceability}
 
@@ -58,6 +58,8 @@ The practical consequence is that an out-of-state template will almost never sur
 The employee exception in subsection C is the most litigated part of the statute. It permits a covenant only within named geography where the employer actually does business, and only for a capped period.
 
 "Any person, including a corporation and the individual shareholders of such corporation, who is employed as an agent, servant, or employee may agree with his employer to refrain from carrying on or engaging in a business similar to that of the employer and/or from soliciting customers of the employer within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment."[^rs-23921-c]
+
+Under the same named-geography and like-business conditions, an independent contractor performing under a written contract may agree to refrain from similar business activity for up to two years from the last work performed under that contract. Worker classification is a separate question [^rs-23921-c-contractor].
 
 The geographic rule is the single most common drafting trap. Louisiana requires the agreement to list parishes or municipalities by name; a radius around an office does not count. In *AMCOM of Louisiana, Inc. v. Battson*, the trial court struck a seventy-five-mile-radius clause under the agreement's severability clause and enforced the covenant only in the parishes and municipalities it named. The Louisiana Supreme Court reversed the court of appeal and reinstated the trial court's judgment [^amcom-trial-court-severance][^aon-amcom-radius]. The radius language fell either way; the severability clause is what saved the named parishes.
 
@@ -179,7 +181,7 @@ The statute also narrows the geography for physician covenants and exempts certa
 
 ## Which Louisiana professions have their own non-compete carve-outs? {#profession-carveouts}
 
-**Short answer.** Several. Automobile salesmen cannot be subject to a non-compete at all, real estate licensees get a three-day rescission right, and as of August 1, 2026, interns and apprentices are protected by a new statutory ban [^rs-23921-i][^rs-37-1448][^act150-intern].
+**Short answer.** Louisiana bars restraints on automobile salesmen selling automobiles, gives real estate licensees a three-business-day rescission right, and since August 1, 2026 protects apprentices and qualifying student interns from restraints on engaging in a business or employment similar to the employer’s [^rs-23921-i][^rs-37-1448][^act150-intern].
 
 Beyond the general framework, the legislature has carved out specific occupations. Automobile salesmen are protected by a categorical bar inside the statute itself.
 
@@ -189,16 +191,16 @@ Real estate brokers and licensees are governed by a separate statute that makes 
 
 "A non-compete agreement between a real estate broker and licensee which requires the licensee to refrain from carrying on or engaging in a business similar to that of the real estate broker or from soliciting customers of the real estate broker within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the real estate broker carries on a like business therein, for any period of time up to two years, shall be unenforceable and an absolute nullity unless the licensee shall have the right to rescind the non-compete agreement until midnight of the third business day following the execution of the non-compete agreement or the delivery of the agreement to the licensee, whichever is later."[^rs-37-1448]
 
-The newest carve-out covers interns and apprentices. Act 150 of 2026, enacting La. R.S. 23:921(P) effective August 1, 2026, bars non-competes for interns and apprentices outright [^act150-intern].
+Since August 1, 2026, La. R.S. 23:921(P) has barred employers from using a non-compete to keep an apprentice or qualifying intern from engaging in similar business or employment. It also protects the pursuit of employment, educational, or professional opportunities after the placement ends. The employer’s confidentiality, intellectual property, and data protection agreements remain applicable [^act150-intern].
 
-"There shall be no contract or agreement or provision entered into by an intern, whether paid or unpaid, or apprentice and his employer restraining the intern or apprentice from engaging in a business or an employment similar to that of the employer."[^act150-intern]
+A qualifying intern is a paid or unpaid student learner in an internship authorized and regulated under LAC 28:CXV.3113 or its successor Louisiana Board of Elementary and Secondary Education regulations governing work-based learning programs classified as internships [^rs-23921-p-intern-definition].
 
 Lawyers are separately constrained by the Louisiana Rules of Professional Conduct, which generally bar agreements restricting a lawyer's right to practice after the relationship ends.
 
 > [!NOTE]
 > **Practice note.**
 >
-> Do not use a standard non-compete for an automobile salesman, a real estate licensee, an intern, or an apprentice. Each has a specific statutory rule: salesmen and, as of August 1, 2026, interns and apprentices cannot be restrained at all, and a real estate licensee must receive a third-business-day rescission right [^rs-23921-i][^act150-intern][^rs-37-1448].
+> Subsection (P) bars a non-compete in an apprenticeship or qualifying student internship and protects access to later employment, education, and professional opportunities. Automobile sales and real estate have separate rules [^act150-intern][^rs-23921-p-intern-definition][^rs-23921-i][^rs-37-1448].
 
 ## How are Louisiana sale-of-business covenants treated? {#sale-of-business}
 
@@ -249,6 +251,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^aon-amcom-radius]: **Aon Risk Services of Louisiana, Inc. v. Ryan** — "The non-compete agreement in AMCOM also had a severability clause. The trial court severed and removed the language referring to the seventy-five mile radius, but maintained the agreement insofar as it specified specific parishes and municipalities. In reversing the appellate court, the Supreme court reinstated this judgment of the trial court." *Aon Risk Servs. of La., Inc. v. Ryan, 807 So. 2d 1058 (La. Ct. App. 2002).* <https://www.courtlistener.com/opinion/1903378/aon-risk-services-of-louisiana-inc-v-ryan/#:~:text=The%20non%2Dcompete%20agreement%20in%20AMCOM,judgment%20of%20the%20trial%20court.>
 
+[^rs-23921-c-contractor]: **La. R.S. 23:921** — "An independent contractor, whose work is performed pursuant to a written contract, may enter into an agreement to refrain from carrying on or engaging in a business similar to the business of the person with whom the independent contractor has contracted, on the same basis as if the independent contractor were an employee, for a period not to exceed two years from the date of the last work performed under the written contract." *La. R.S. 23:921(C).* <https://legis.la.gov/legis/Law.aspx?d=155841>
+
 [^amcom-trial-court-severance]: **AMCOM of Louisiana, Inc. v. Battson** — "The trial court found the agreement geographically overbroad in violation of LRS 23:921 but reformed the contract by deleting or severing the language that the trial court found overbroad to reform the contract to comply with the statutory limitations." *AMCOM of La., Inc. v. Battson, 666 So. 2d 1227 (La. Ct. App. 1996), rev'd, 670 So. 2d 1223 (La. 1996).* <https://www.courtlistener.com/opinion/1094717/amcom-of-louisiana-inc-v-battson/#:~:text=The%20trial%20court%20found%20the,comply%20with%20the%20statutory%20limitations.>
 
 [^q3-rs-23921-c]: **La. R.S. 23:921** — "within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the employer carries on a like business therein, not to exceed a period of two years from termination of employment." *La. R.S. 23:921(C).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
@@ -289,7 +293,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^rs-37-1448]: **La. R.S. 37:1448.1** — "A non-compete agreement between a real estate broker and licensee which requires the licensee to refrain from carrying on or engaging in a business similar to that of the real estate broker or from soliciting customers of the real estate broker within a specified parish or parishes, municipality or municipalities, or parts thereof, so long as the real estate broker carries on a like business therein, for any period of time up to two years, shall be unenforceable and an absolute nullity unless the licensee shall have the right to rescind the non-compete agreement until midnight of the third business day following the execution of the non-compete agreement or the delivery of the agreement to the licensee, whichever is later." *La. R.S. 37:1448.1(A).* <https://legis.la.gov/Legis/Law.aspx?d=93285>
 
-[^act150-intern]: **La. Acts 2026, No. 150 (H.B. 315)** — "There shall be no contract or agreement or provision entered into by an intern, whether paid or unpaid, or apprentice and his employer restraining the intern or apprentice from engaging in a business or an employment similar to that of the employer." *La. Acts 2026, No. 150 (enacting La. R.S. 23:921(P)), eff. Aug. 1, 2026.* <https://legis.la.gov/legis/ViewDocument.aspx?d=1475140>
+[^act150-intern]: **La. R.S. 23:921** — "Notwithstanding any provision of this Section to the contrary, there shall be no contract or agreement or provision entered into by an intern, whether paid or unpaid, or apprentice and his employer restraining the intern or apprentice from engaging in a business or an employment similar to that of the employer. The contract or agreement or provision shall not restrict an intern or apprentice from pursuing employment, educational, or professional opportunities following the completion of the internship or apprenticeship. The intern or apprentice shall, however, remain subject to the employer's confidentiality, intellectual property, and data protection agreements." *La. R.S. 23:921(P)(1).* <https://legis.la.gov/legis/Law.aspx?d=155841>
+
+[^rs-23921-p-intern-definition]: **La. R.S. 23:921** — "For the purposes of this Subsection, ‘intern’ means a student learner who participates in an internship authorized and regulated by the provisions of LAC 28:CXV.3113 or any successor regulations the State Board of Elementary and Secondary Education may publish relative to a work-based learning program classified as an internship." *La. R.S. 23:921(P)(2).* <https://legis.la.gov/legis/Law.aspx?d=155841>
 
 [^rs-23921-b]: **La. R.S. 23:921** — "Any person, including a corporation and the individual shareholders of such corporation, who sells the goodwill of a business may agree with the buyer that the seller or other interested party in the transaction, will refrain from carrying on or engaging in a business similar to the business being sold or from soliciting customers of the business being sold within a specified parish or parishes, or municipality or municipalities, or parts thereof, so long as the buyer, or any person deriving title to the goodwill from him, carries on a like business therein, not to exceed a period of two years from the date of sale." *La. R.S. 23:921(B).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 

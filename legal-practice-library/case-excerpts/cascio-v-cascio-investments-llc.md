@@ -57,8 +57,8 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > Regarding the direct appeal, we conclude that substantial evidence supports the circuit court’s findings, and the circuit court is affirmed as to all issues except the joinder of the Jackie and Phyllis as plaintiffs.
 
-- supports: `sale-of-business`
-- source_cards: `cascio-affirmed`
+- supports: `extended-for-breach`, `sale-of-business`
+- source_cards: `cascio-affirmed`, `cascio-extension-affirmance`
 - cited_by: [Non-Competes in Mississippi](../non-compete/us/mississippi.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10627857/philip-t-cascio-jr-v-cascio-investments-llc-jackie-cascio-pearson-and/#:~:text=Regarding%20the%20direct%20appeal%2C%20we,Jackie%20and%20Phyllis%20as%20plaintiffs.>
 

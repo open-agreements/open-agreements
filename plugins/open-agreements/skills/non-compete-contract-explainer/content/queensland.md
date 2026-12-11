@@ -2,7 +2,7 @@
 jurisdiction: "Queensland, Australia"
 slug: queensland
 countryCode: AU
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/queensland · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/queensland · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in Queensland[^about]
 
@@ -57,11 +57,6 @@ This is the single most important practical point about Queensland restraint law
 
 A recent Supreme Court decision shows the limit in action. Faced with an extremely broad definition driving the restraint, the Court — at an interlocutory stage — considered that the argument for validity faced real challenges, on the view that the offending words were not capable of being severed, read down, or supplemented [^maglis-cannot-be-severed]. That was a provisional assessment on an interlocutory application rather than a final holding of invalidity, but the lesson for drafters is the same: an overbroad Queensland covenant whose breadth cannot be cleanly excised is at real risk of failing entirely rather than being narrowed by the court.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Because a Queensland court will not read an overbroad restraint down to a reasonable level — it can only delete severable words and cannot rewrite the clause — draft scope, area, and duration to the minimum the legitimate interest actually requires [^aeci-no-read-down]. Build the clause from separate, independently severable covenants rather than one sweeping prohibition, so that if the widest covenant is unreasonable a narrower one can still stand on its own [^autoparts-severance].
-
 ## Are cascading or ladder restraint clauses valid in Queensland? {#cascading-clauses}
 
 **Short answer.** Yes, within limits, and they are essential drafting in Queensland precisely because a court cannot read an overbroad clause down. A cascading clause sets out a menu of progressively narrower combinations of period and area, each expressed as a separate, severable restraint, so that if the widest is unreasonable a narrower rung can still be enforced on its own. Queensland courts accept that, within certain limits, a contract may contain cascading restraint of trade clauses [^autoparts-cascading].
@@ -69,11 +64,6 @@ A recent Supreme Court decision shows the limit in action. Faced with an extreme
 The reason cascading clauses are the standard route to survive blue-pencil severance follows directly from the no-read-down rule. Since a court can only delete severable words and will not rewrite the bargain, the drafter does the narrowing in advance by writing several independent covenants. In *Auto Parts Group Pty Ltd v Cooper*, the employment contract used exactly this structure — a six-month restraint, then three months, then two months, then one month — and the Court enforced the six-month rung as reasonable, treating the ladder as a set of separate covenants rather than a single clause requiring judicial editing [^autoparts-cascading].
 
 A cascade only works if each rung is genuinely independent and severable. A provision can be cut out only where it is divisible and can be deleted without materially modifying what remains, and the parties should expressly state that each restraint operates independently [^autoparts-severance-cascade]. The opposite drafting choice is dangerous: where the breadth comes from a single definition woven through the operative words, the offending language cannot simply be struck out, and the whole restraint can fail [^maglis-sever-definition].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A cascading clause is the practical answer to Queensland's no-read-down rule, but only if each rung is a self-contained, reasonable restraint that can stand after the wider rungs are deleted [^autoparts-severance-cascade]. Do not bury the breadth in a defined term that runs through every rung — if the unreasonable element sits inside a single definition rather than in a separable covenant, a court cannot blue-pencil it out and the clause may fail in its entirety [^maglis-sever-definition].
 
 ## What legitimate interest must an employer show to enforce a Queensland non-compete? {#legitimate-interest}
 
@@ -84,11 +74,6 @@ The dividing line drawn in *Lindner v Murdock's Garage* is between protecting an
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-face-competition]
 
 Confidential information is a recognised interest in its own right, and a restraint protecting it need not be limited to a bare non-disclosure promise: it may stop the employee from joining a competitive business that could use the information [^aeci-confidential-restraint]. The practical point for drafters is that the interest has to be identified and real. An employer who cannot point to a genuine customer connection, goodwill, or confidential-information interest cannot enforce the clause whatever its scope.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from joining or starting a competing business, without tying the restraint to a specific protectable interest, is the weakest position, because an employer is not entitled to protection against competition as such [^lindner-face-competition]. Identify the actual interest — the customer connection, the goodwill, or the confidential information — and draft the restraint around it; a covenant protecting confidential information can extend to barring work for a competitor that could use that information [^aeci-confidential-restraint].
 
 ## How long and how wide can a Queensland non-compete be? {#reasonableness-factors}
 
@@ -124,11 +109,6 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Queensland authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Reasonableness is determined as at the date of the agreement [^autoparts-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 
 Because validity is fixed at the date of contract, a drafting device that extends the period by the length of any breach pushes the effective duration beyond what was assessed as reasonable at the outset, and there is no clear Queensland authority validating it. Australian courts tend to treat rolling or indefinite restraints with suspicion and to prefer addressing a breach through a tailored injunction or damages rather than by extending the restraint period. The safer assumption is that the stated period is the maximum the employer can rely on.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> No clear Queensland authority validates tolling of the restraint period. Because reasonableness is determined as at the date of the agreement, an automatic extension risks being treated as unreasonable [^autoparts-tested-at-contract-tolling]. The stated duration is the period assessed for reasonableness, while an actual breach may give rise to an injunction or damages claim.
 
 ## How does Queensland treat customer non-solicitation covenants? {#customer-non-solicitation}
 

@@ -42,8 +42,8 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > However, parties cannot contract to give a court power that it does not have.
 
-- supports: `court-narrowing`, `severability-and-reformation`
-- source_cards: `nc-beverage-contract`, `nc-beverage-no-reformation`, `q5-beverage-contract`
+- supports: `court-narrowing`, `seller-non-competes`, `severability-and-reformation`
+- source_cards: `beverage-seller-no-rewrite`, `nc-beverage-contract`, `nc-beverage-no-reformation`, `q5-beverage-contract`
 - cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md), [Employee Non-Solicitation in North Carolina](../non-solicitation/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=However%2C%20parties%20cannot%20contract%20to,that%20it%20does%20not%20have.>
 
@@ -51,8 +51,8 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 
 > North Carolina has adopted the “strict blue pencil doctrine” under which a court cannot rewrite a faulty covenant not to compete but may enforce divisible and reasonable portions of the covenant while striking the unenforceable portions.
 
-- supports: `court-narrowing`, `severability-and-reformation`
-- source_cards: `nc-beverage-strict`, `q5-beverage-strict`
+- supports: `court-narrowing`, `seller-non-competes`, `severability-and-reformation`
+- source_cards: `beverage-seller-severability`, `nc-beverage-strict`, `q5-beverage-strict`
 - cited_by: [North Carolina Non-Compete Agreement Reviewer Checklist](../checklists/non-compete/us/north-carolina.md), [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=North%20Carolina%20has%20adopted%20the,while%20striking%20the%20unenforceable%20portions.>
 
@@ -64,5 +64,14 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 - source_cards: `nc-no-reformation`
 - cited_by: [Employee Invention Assignment in North Carolina](../invention-assignment/us/north-carolina.md)
 - link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=The%20courts%20will%20not%20rewrite,will%20simply%20not%20enforce%20it.>
+
+### beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-this-court-will-enforce-a-covenant-98daa390 {#beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc-this-court-will-enforce-a-covenant-98daa390}
+
+> This Court will enforce a covenant not to compete made in connection with the sale of a business “(1) if it is reasonably necessary to protect the legitimate interest of the purchaser; (2) if it is reasonable with respect to both time and territory; and (3) if it does not interfere with the interest of the public.”
+
+- supports: `seller-non-competes`
+- source_cards: `beverage-seller-reasonableness`
+- cited_by: [Non-Competes in North Carolina](../non-compete/us/north-carolina.md)
+- link_to_source: <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=This%20Court%20will%20enforce%20a,the%20interest%20of%20the%20public.%E2%80%9D>
 
 [Directory index](index.md)

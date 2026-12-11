@@ -3,9 +3,9 @@ type: State Law Practice Guide
 title: Wage and Hour Law in California
 description: >-
   A question-by-question summary of California wage and hour law, covering the
-  indexed statewide minimum wage, daily overtime and double-time, paid meal and
-  rest breaks with a one-hour premium, immediate final pay backed by the
-  waiting-time penalty, semi-monthly paydays, the Labor Code Section 226
+  indexed statewide minimum wage, daily overtime and double-time, paid rest
+  breaks, generally unpaid duty-free meals, premium wages for missed breaks, and
+  notice-dependent final pay, semi-monthly paydays, the Labor Code Section 226
   itemized wage statement, the ABC test for worker classification, and the rule
   that no tip credit is allowed.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/california'
@@ -17,19 +17,19 @@ tags:
 
 # Wage and Hour Law in California[^about]
 
-A question-by-question summary of California wage and hour law, covering the indexed statewide minimum wage, daily overtime and double-time, paid meal and rest breaks with a one-hour premium, immediate final pay backed by the waiting-time penalty, semi-monthly paydays, the Labor Code Section 226 itemized wage statement, the ABC test for worker classification, and the rule that no tip credit is allowed.
-
-California layers a dense set of wage-and-hour rules on top of the federal Fair Labor Standards Act, and almost every one is more protective of workers. This note walks through the rules an in-house team has to get right for a California workforce: the indexed minimum wage, daily overtime and double-time, paid breaks and the missed-break premium, the timing of final pay and the penalty for getting it wrong, pay frequency, the itemized wage statement, the test for employee status, tips, and how the law is enforced. For the cross-state framework, see the [wage and hour practice guide](/practice-guides/wage-and-hour).
+A question-by-question summary of California wage and hour law, covering the indexed statewide minimum wage, daily overtime and double-time, paid rest breaks, generally unpaid duty-free meals, premium wages for missed breaks, and notice-dependent final pay, semi-monthly paydays, the Labor Code Section 226 itemized wage statement, the ABC test for worker classification, and the rule that no tip credit is allowed.
 
 ## What is the minimum wage? {#minimum-wage}
 
-**Short answer.** California has a single statewide minimum wage that is indexed to inflation and sits far above the federal floor of $7.25 per hour. Under that formula the Director of Finance set the statewide rate at $16.90 per hour effective January 1, 2026, and it adjusts automatically in years the cost-of-living index rises — with no decrease in a year the index falls — rather than by a fresh vote of the Legislature [^california-labor-code-sec-1182-12]. Many cities and counties set higher local minimums on top of the state floor.
+**Short answer.** California has a single statewide minimum wage that is indexed to inflation and sits far above the federal floor of $7.25 per hour. Under that formula the Director of Finance set the statewide rate at $16.90 per hour effective January 1, 2026, and it adjusts automatically in years the cost-of-living index rises — with no decrease in a year the index falls — rather than by a fresh vote of the Legislature [^california-labor-code-sec-1182-12]. Many cities and counties set higher local minimums on top of the state floor. The general statewide rate rises to $17.40 on January 1, 2027 [^california-dir-2027-minimum-wage].
 
 Once the scheduled increases reached $15, Labor Code Section 1182.12 handed the annual adjustment to the Director of Finance, who recalculates the floor each year against the national price index. The mechanism is capped: the floor rises by the *lesser* of 3.5 percent and the measured change in the cost of living, so the rate can climb but its annual step is bounded.
 
 "The calculation shall increase the minimum wage by the lesser of 3.5 percent and the rate of change in the averages of the most recent July 1 to June 30, inclusive, period over the preceding July 1 to June 30, inclusive, period for the United States Bureau of Labor Statistics nonseasonally adjusted United States Consumer Price Index for Urban Wage Earners and Clerical Workers (U.S. CPI-W)."[^california-labor-code-sec-1182-12]
 
-Because the adjustment is formula-driven and tied to the prior twelve-month CPI-W window, the statewide rate is predictable a year out, and the dollar figure changes every January 1 without further legislation.
+The Director of Finance recalculates the statewide rate annually. If the calculation results in an increase, the increased rate takes effect on January 1 of the following year [^california-minimum-wage-effective-date].
+
+California’s Labor Commissioner lists a minimum wage of $20.40 an hour beginning January 1, 2027, for two categories of agricultural employees [^california-dir-approved-agricultural-wage]. It covers nonresidents who may work temporarily or seasonally in California through a process in which the Labor and Workforce Development Agency or the Employment Development Department approves all or part of an application or job order to hire them [^california-approved-agricultural-workers]. It also covers California residents doing the same or substantially similar agricultural work for the same employer in the same county and during the same period [^california-corresponding-agricultural-workers]. Labor Code § 1208 sets a $19.75 base and ties annual adjustments to the Social Security cost-of-living adjustment beginning January 1, 2027 [^california-agricultural-base-wage] [^california-agricultural-cost-adjustment].
 
 ## When is overtime owed? {#overtime}
 
@@ -39,6 +39,8 @@ Section 510 defines a day's work as eight hours and pegs the premium rate to the
 
 "Any work in excess of eight hours in one workday and any work in excess of 40 hours in any one workweek and the first eight hours worked on the seventh day of work in any one workweek shall be compensated at the rate of no less than one and one-half times the regular rate of pay for an employee."[^california-labor-code-sec-510]
 
+Beginning January 1, 2027, the minimum annual salary for qualifying executive, administrative and professional exemptions is $72,384 [^california-dir-2027-exempt-salary]. The minimum for qualifying computer software employees is $61.03 an hour or an annual salary of $127,108.34 paid at least $10,592.37 monthly [^california-dir-2027-computer-pay]. The minimum hourly rate for qualifying licensed physicians and surgeons is $111.14 [^california-dir-2027-physician-pay]. The duties and other exemption conditions still apply.
+
 The double-time tier is distinctly Californian: the rate doubles once a shift passes 12 hours, and on a seventh straight workday it doubles after the first eight hours.
 
 "Any work in excess of 12 hours in one day shall be compensated at the rate of no less than twice the regular rate of pay for an employee."[^california-labor-code-sec-510-double-time]
@@ -47,9 +49,9 @@ Alternative workweek schedules and certain collective-bargaining arrangements mo
 
 ## Are breaks required? {#meal-rest-breaks}
 
-**Short answer.** Yes. California mandates a 30-minute meal period for shifts over five hours (a second for shifts over 10 hours), and wage orders separately require paid 10-minute rest periods. When the employer fails to provide a required meal, rest, or recovery period, it owes the worker one extra hour of pay at the *regular rate of compensation* for each workday a period is missed; because meal and rest are separate triggers, up to two premiums can be owed in a single day [^california-labor-code-sec-512][^california-labor-code-sec-226-7].
+**Short answer.** California generally requires a 30-minute meal period for shifts over five hours and a second for shifts over 10 hours [^california-labor-code-sec-512] [^california-dlse-meal-waiver]. Wage orders separately require paid rest periods [^california-dlse-paid-rest-period]. A meal period generally may be unpaid if the employee is relieved of all duty and free to leave [^california-dlse-duty-free-meal]. When the employer fails to provide a required meal, rest, or recovery period, it owes the worker one extra hour of pay at the *regular rate of compensation* for each workday a period is missed; because meal and rest are separate triggers, up to two premiums can be owed in a single day [^california-labor-code-sec-512][^california-labor-code-sec-226-7].
 
-Section 512 sets the meal-period thresholds. A first 30-minute meal period is owed once a shift passes five hours, waivable by mutual consent only when the day runs six hours or less; a second meal period attaches past 10 hours.
+The general rule in Section 512 sets the meal-period thresholds. A first 30-minute meal period is owed once a shift passes five hours, waivable by mutual consent only when the day runs six hours or less; a second 30-minute meal period is required for work beyond 10 hours. Under that general rule, the second may be waived by mutual consent only if total work is no more than 12 hours and the first meal was not waived [^california-dlse-meal-waiver].
 
 "An employer shall not employ an employee for a work period of more than five hours per day without providing the employee with a meal period of not less than 30 minutes, except that if the total work period per day of the employee is no more than six hours, the meal period may be waived by mutual consent of both the employer and employee."[^california-labor-code-sec-512]
 
@@ -57,11 +59,11 @@ The teeth come from Section 226.7. A missed meal, rest, or recovery period is no
 
 "If an employer fails to provide an employee a meal or rest or recovery period in accordance with a state law, including, but not limited to, an applicable statute or applicable regulation, standard, or order of the Industrial Welfare Commission, the Occupational Safety and Health Standards Board, or the Division of Occupational Safety and Health, the employer shall pay the employee one additional hour of pay at the employee’s regular rate of compensation for each workday that the meal or rest or recovery period is not provided."[^california-labor-code-sec-226-7]
 
-Rest periods are paid time that counts as hours worked, while the 30-minute meal period is unpaid, off-duty time the employee is free to use as they choose. Either way the Section 226.7 premium is a penalty on top of, not a substitute for, ordinary wages.
+Rest periods are paid [^california-dlse-paid-rest-period]. A meal period generally may be unpaid when the employee is relieved of all duty and free to leave [^california-dlse-duty-free-meal]. An on-duty meal is paid and allowed only if the nature of the work prevents relief from all duty and a written agreement allows the employee to revoke it in writing at any time [^california-dlse-on-duty-meals]. The additional hour is wages for wage-statement and final-pay purposes and is owed in addition to pay for time worked [^california-naranjo-break-premium] [^california-labor-code-sec-226-7].
 
 ## When is final pay due? {#final-pay}
 
-**Short answer.** It depends on how the job ends, and the timing is strict. Wages are due *immediately* when an employer discharges an employee; when an employee quits without notice, final wages are due within 72 hours, and at once if the worker gave 72 hours notice. Missing the deadline triggers the waiting-time penalty — the worker's daily wage continues as a penalty for up to 30 days [^california-labor-code-sec-201][^california-labor-code-sec-202][^california-labor-code-sec-203].
+**Short answer.** Final wages are generally due immediately on discharge [^california-labor-code-sec-201]. For an employee without a written contract for a definite period, final wages are due at quitting if the employee gives at least 72 hours’ prior notice and within 72 hours after quitting otherwise [^california-labor-code-sec-202]. A willful failure to meet the applicable deadline can trigger a waiting-time penalty for up to 30 days [^california-labor-code-sec-203].
 
 Section 201 governs the involuntary side. A discharge accelerates everything earned and unpaid to the moment of separation.
 
@@ -71,14 +73,14 @@ Section 202 governs a voluntary quit, keying the deadline to whether the worker 
 
 "If an employee not having a written contract for a definite period quits his or her employment, his or her wages shall become due and payable not later than 72 hours thereafter, unless the employee has given 72 hours previous notice of his or her intention to quit, in which case the employee is entitled to his or her wages at the time of quitting."[^california-labor-code-sec-202]
 
-The penalty for a *willful* failure to meet these deadlines is potent: the unpaid worker keeps earning a full day's wages, as a penalty, for every day the payment is late, capped at 30 days. On a higher salary that penalty can dwarf the wages actually owed.
+If the employer willfully fails to pay, the penalty runs at the employee’s daily rate from the due date until payment or commencement of an action, for up to 30 days [^california-labor-code-sec-203]. A good-faith dispute over whether wages are due precludes waiting-time penalties under Section 203 [^california-good-faith-dispute]. The employer must still pay undisputed wages on time without requiring a release [^california-dlse-undisputed-wages].
 
 "If an employer willfully fails to pay, without abatement or reduction, in accordance with Sections 201, 201.3, 201.5, 201.6, 201.8, 201.9, 202, and 205.5, any wages of an employee who is discharged or who quits, the wages of the employee shall continue as a penalty from the due date thereof at the same rate until paid or until an action therefor is commenced; but the wages shall not continue for more than 30 days."[^california-labor-code-sec-203]
 
 > [!NOTE]
 > **Practice note.**
 >
-> Final pay is governed by the date and manner of separation, not the next regular payroll run: a discharge requires payment the same day and a no-notice quit within 72 hours, and a willful miss carries the Section 203 waiting-time penalty [^california-labor-code-sec-203].
+> Final pay is governed by the date and manner of separation, not the next regular payroll run: a discharge generally requires immediate payment and a quit without sufficient notice generally requires payment within 72 hours, and a willful miss carries the Section 203 waiting-time penalty [^california-labor-code-sec-203].
 
 ## How often must workers be paid? {#pay-frequency}
 
@@ -138,19 +140,53 @@ Beyond Section 1194, California's Private Attorneys General Act lets an aggrieve
 
 [^california-labor-code-sec-1182-12]: **California Labor Code Sec. 1182.12** — "The calculation shall increase the minimum wage by the lesser of 3.5 percent and the rate of change in the averages of the most recent July 1 to June 30, inclusive, period over the preceding July 1 to June 30, inclusive, period for the United States Bureau of Labor Statistics nonseasonally adjusted United States Consumer Price Index for Urban Wage Earners and Clerical Workers (U.S. CPI-W)." *California Labor Code Sec. 1182.12.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1182.12>
 
+[^california-dir-2027-minimum-wage]: **California DIR 2027 statewide minimum wage** — "OAKLAND—Beginning January 1, 2027, California’s statewide minimum wage will increase to $17.40 per hour, helping wages keep pace with inflation and providing greater economic support to workers across the state." *California DIR News Release 2026-66.* <https://www.dir.ca.gov/DIRNews/2026/2026-66.html>
+
+[^california-minimum-wage-effective-date]: **California Labor Code § 1182.12** — "(c) (1) Following the implementation of the minimum wage increase specified in subparagraph (F) of paragraph (2) of subdivision (b), on or before August 1 of that year, and on or before each August 1 thereafter, the Director of Finance shall calculate an adjusted minimum wage. The calculation shall increase the minimum wage by the lesser of 3.5 percent and the rate of change in the averages of the most recent July 1 to June 30, inclusive, period over the preceding July 1 to June 30, inclusive, period for the United States Bureau of Labor Statistics nonseasonally adjusted United States Consumer Price Index for Urban Wage Earners and Clerical Workers (U.S. CPI-W). The result shall be rounded to the nearest ten cents ($0.10). Each adjusted minimum wage increase calculated under this subdivision shall take effect on the following January 1." *Cal. Lab. Code § 1182.12(c)(1).* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1182.12>
+
+[^california-dir-approved-agricultural-wage]: **California DIR, Minimum Wage** — "Starting January 1, 2027, approved agricultural employees and corresponding employees must be paid $20.40 per hour." *California DIR, Minimum Wage, approved agricultural employees* <https://www.dir.ca.gov/dlse/minimum_wage.htm>
+
+[^california-approved-agricultural-workers]: **California AB 2646 (chaptered)** — "‘Approved agricultural employee’ means an employee engaged in agriculture who is a resident outside of the state and is permitted to work in the state on a temporary or seasonal basis through an application process where the Labor and Workforce Development Agency or the Employment Development Department has approved, in part or in whole, an application or job order to hire agricultural workers from outside of the state on a temporary or seasonal basis." *Cal. Lab. Code § 1208(c)(3)* <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2646>
+
+[^california-corresponding-agricultural-workers]: **California AB 2646 (chaptered)** — "‘Corresponding employee’ means an employee engaged in agriculture who is a resident of the state and who performs the same, or substantially similar, work during the same time period as an approved agricultural employee employed by the same employer in the same county." *Cal. Lab. Code § 1208(c)(4)* <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2646>
+
+[^california-agricultural-base-wage]: **California AB 2646 (chaptered)** — "The minimum hourly wage for an approved agricultural employee and corresponding employee shall be nineteen dollars and seventy-five cents ($19.75) per hour." *Cal. Lab. Code § 1208(a)* <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2646>
+
+[^california-agricultural-cost-adjustment]: **California AB 2646 (chaptered)** — "Commencing on January 1, 2027, and each January 1 thereafter, the wage specified in subdivision (a) shall be adjusted by an amount equal to the cost-of-living adjustment for social security benefits for that year as published by the Social Security Administration based on changes in the United States Consumer Price Index, and be applied to the previous year’s amount in the same manner as social security adjustments are applied." *Cal. Lab. Code § 1208(b)* <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2646>
+
 [^california-labor-code-sec-510]: **California Labor Code Sec. 510** — "Any work in excess of eight hours in one workday and any work in excess of 40 hours in any one workweek and the first eight hours worked on the seventh day of work in any one workweek shall be compensated at the rate of no less than one and one-half times the regular rate of pay for an employee." *California Labor Code Sec. 510.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=510>
 
 [^california-labor-code-sec-510-double-time]: **California Labor Code Sec. 510** — "Any work in excess of 12 hours in one day shall be compensated at the rate of no less than twice the regular rate of pay for an employee. In addition, any work in excess of eight hours on any seventh day of a workweek shall be compensated at the rate of no less than twice the regular rate of pay of an employee." *California Labor Code Sec. 510.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=510>
 
+[^california-dir-2027-exempt-salary]: **California DIR 2027 exemption salary threshold** — "Beginning January 1, 2027, an employee must earn an annual salary of at least $72,384 to meet the salary threshold for exemption. Employees must also satisfy the duties and other requirements applicable to the specific exemption." *California DIR News Release 2026-66.* <https://www.dir.ca.gov/DIRNews/2026/2026-66.html>
+
+[^california-dir-2027-computer-pay]: **California DIR 2027 Computer Software Employees Rate** — "In accordance with Labor Code Section 515.5(a)(4), the department has adjusted the computer software employee’s minimum hourly rate of pay exemption from $58.85 to $61.03, the minimum monthly salary exemption from $10,214.44 to $10,592.37, and the minimum annual salary exemption from $122,573.13 to $127,108.34 effective January 1, 2027, reflecting the 3.7% increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers." *California DIR, Computer Software Employee Exemption, effective January 1, 2027.* <https://www.dir.ca.gov/oprl/ComputerSoftware.htm>
+
+[^california-dir-2027-physician-pay]: **California DIR 2027 Licensed Physicians and Surgeons Rate** — "In accordance with Labor Code Section 515.6(a), the department has adjusted the licensed physicians and surgeons employee’s minimum hourly rate of pay exemption from $107.17 to $111.14 effective January 1, 2027, reflecting the 3.7% increase in the California Consumer Price Index for Urban Wage Earners and Clerical Workers." *California DIR, Licensed Physicians and Surgeons Exemption, effective January 1, 2027.* <https://www.dir.ca.gov/oprl/Physicians.htm>
+
 [^california-labor-code-sec-512]: **California Labor Code Sec. 512** — "An employer shall not employ an employee for a work period of more than five hours per day without providing the employee with a meal period of not less than 30 minutes, except that if the total work period per day of the employee is no more than six hours, the meal period may be waived by mutual consent of both the employer and employee." *California Labor Code Sec. 512.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=512>
 
+[^california-dlse-meal-waiver]: **California DLSE, Meal Periods FAQ** — "A second meal period of not less than thirty minutes is required if an employee works more than ten hours per day, except that if the total hours worked is no more than 12 hours, the second meal period may be waived by mutual consent of the employer and employee only if the first meal period was not waived." *California DLSE, Meal Periods FAQ, question 1.* <https://www.dir.ca.gov/dlse/FAQ_MealPeriods.htm>
+
+[^california-dlse-paid-rest-period]: **California DLSE, Rest Periods FAQ** — "The rest period is counted as time worked and therefore, the employer must pay for such periods." *California DLSE, Rest Periods FAQ.* <https://www.dir.ca.gov/dlse/FAQ_RestPeriods.htm>
+
+[^california-dlse-duty-free-meal]: **California DLSE, Meal Periods FAQ** — "Unless the employee is relieved of all duty during the entire thirty-minute meal period and is free to leave the employer's premises, the meal period shall be considered ‘on duty,’ counted as hours worked, and paid for at the employee's regular rate of pay." *California DLSE, Meal Periods FAQ.* <https://www.dir.ca.gov/dlse/FAQ_MealPeriods.htm>
+
 [^california-labor-code-sec-226-7]: **California Labor Code Sec. 226.7** — "If an employer fails to provide an employee a meal or rest or recovery period in accordance with a state law, including, but not limited to, an applicable statute or applicable regulation, standard, or order of the Industrial Welfare Commission, the Occupational Safety and Health Standards Board, or the Division of Occupational Safety and Health, the employer shall pay the employee one additional hour of pay at the employee’s regular rate of compensation for each workday that the meal or rest or recovery period is not provided." *California Labor Code Sec. 226.7.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=226.7>
+
+[^california-dlse-on-duty-meals]: **California DLSE, Meal Periods FAQ** — "An ‘on duty’ meal period shall be permitted only when the nature of the work prevents an employee from being relieved of all duty and when by written agreement between the employer and employee an on-the-job paid meal period is agreed to. The written agreement must state that the employee may, in writing, revoke the agreement at any time." *California DLSE, Meal Periods FAQ, question 1.* <https://www.dir.ca.gov/dlse/FAQ_MealPeriods.htm>
+
+[^california-naranjo-break-premium]: **Naranjo v. Spectrum Security Services, Inc.** — "The primary issue before us is whether this extra pay for missed breaks constitutes ‘wages’ that must be reported on statutorily required wage statements during employment (Lab. Code, § 226) and paid within statutory deadlines when an employee leaves the job (id., § 203). We conclude, contrary to the Court of Appeal, that the answer is yes." *Naranjo v. Spectrum Security Services, Inc., 13 Cal. 5th 93, 102 (2022).* <https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/2022-08/S258966.pdf>
 
 [^california-labor-code-sec-201]: **California Labor Code Sec. 201** — "If an employer discharges an employee, the wages earned and unpaid at the time of discharge are due and payable immediately." *California Labor Code Sec. 201.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=201>
 
 [^california-labor-code-sec-202]: **California Labor Code Sec. 202** — "If an employee not having a written contract for a definite period quits his or her employment, his or her wages shall become due and payable not later than 72 hours thereafter, unless the employee has given 72 hours previous notice of his or her intention to quit, in which case the employee is entitled to his or her wages at the time of quitting." *California Labor Code Sec. 202.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=202>
 
 [^california-labor-code-sec-203]: **California Labor Code Sec. 203** — "If an employer willfully fails to pay, without abatement or reduction, in accordance with Sections 201, 201.3, 201.5, 201.6, 201.8, 201.9, 202, and 205.5, any wages of an employee who is discharged or who quits, the wages of the employee shall continue as a penalty from the due date thereof at the same rate until paid or until an action therefor is commenced; but the wages shall not continue for more than 30 days." *California Labor Code Sec. 203.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=203>
+
+[^california-good-faith-dispute]: **California Code of Regulations, Title 8, § 13520** — "A willful failure to pay wages within the meaning of Labor Code Section 203 occurs when an employer intentionally fails to pay wages to an employee when those wages are due. However, a good faith dispute that any wages are due will preclude imposition of waiting time penalties under Section 203." *Cal. Code Regs. tit. 8, § 13520.* <https://www.dir.ca.gov/t8/13520.html>
+
+[^california-dlse-undisputed-wages]: **California DLSE, Paydays, Pay Periods and Final Wages FAQ** — "Even if there is a dispute, the employer must pay, without requiring a release, whatever wages are due and not in dispute." *California DLSE, Paydays, Pay Periods and Final Wages FAQ, applying Labor Code § 206.* <https://www.dir.ca.gov/dlse/FAQ_Paydays.htm>
 
 [^california-labor-code-sec-204]: **California Labor Code Sec. 204** — "All wages, other than those mentioned in Section 201, 201.3, 202, 204.1, or 204.2, earned by any person in any employment are due and payable twice during each calendar month, on days designated in advance by the employer as the regular paydays." *California Labor Code Sec. 204.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=204>
 

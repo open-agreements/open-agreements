@@ -57,7 +57,8 @@ Review every item below the way an Alabama court would: the Restrictive Covenant
 
 ## Timing and execution acknowledgements {#timing-and-execution-acknowledgements}
 
-- [ ] **When the agreement was signed** (Recommended) — The timing acknowledgement should establish two facts: that the employment relationship existed when the covenant was signed, and what consideration supported it. Alabama requires adequate consideration as a formation element, treats continued employment of an existing employee as adequate, and — the trap — holds that paying for a covenant cannot rescue one signed before the relationship began, because the statute already presupposes consideration. [^ala-192-consideration-timing][^pitney-consideration-timing] [#acknowledge-timing]
+- [ ] **When the agreement was signed** (Recommended) — The timing acknowledgement should establish two facts: that the employment relationship existed when the covenant was signed, and what consideration supported it. Alabama requires adequate consideration as a formation element, treats continued employment of an existing employee as adequate, and — the trap — holds that paying for a covenant cannot rescue one signed before the relationship began, because the statute already presupposes consideration. [^ala-192-consideration-timing][^pitney-consideration-timing]
+  The federal court in *AWP* reasoned in dicta that the relationship-at-signing rule likely carries over to the current Alabama Act [^awp-checklist-signing]. [#acknowledge-timing]
 
 - [ ] **Chance to consult a lawyer** (Recommended) — No Alabama statute demands it, but it remains cheap insurance. The Act puts the burden of proof on the enforcing party, and an acknowledged opportunity to seek advice is the kind of procedural-fairness evidence that costs nothing at signing and helps at enforcement. [#acknowledge-opportunity-to-consult-counsel]
 
@@ -70,6 +71,8 @@ Review every item below the way an Alabama court would: the Restrictive Covenant
 - [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term. The two-track structure — status-bounded for trade secrets, dated for everything else — keeps the open-ended obligation where the law actually supports it and spares the broader clause from reading as an indefinite restraint on using general experience. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
+
+For agreements entered into, executed, or amended on or after October 1, 2026, Trey’s Law voids provisions that bar disclosure of an act of sexual abuse or related facts to another person or entity. The rule reaches employment, confidentiality, settlement, and other agreements. It applies only to the abuse-related terms and leaves other terms, including compensation, unaffected [^al-treys-law-checklist].
 
 - [ ] **DTSA whistleblower notice** (Required) — Federal law, fully applicable in Alabama: omit the immunity notice and the employer forfeits exemplary damages and attorney fees in a later trade-secret suit against the worker. With Alabama covenants leaning so heavily on trade secrets as the protectable interest, surrendering those remedies is an unforced error. [^dtsa-immunity-notice] [#disclose-dtsa-notice]
 
@@ -131,7 +134,8 @@ Review every item below the way an Alabama court would: the Restrictive Covenant
 
 ## Assignment and successors {#assignment-and-successors}
 
-- [ ] **Assignment and successors** (Recommended) — Confirm employer-side assignability to successors and that the worker cannot assign. Then note the Alabama-specific caution for deal teams: a covenant signed before the employer-employee relationship with the new entity existed has been held void, and later employment did not cure it — so after an acquisition that changes the employing entity, the safe course is a fresh, fully signed covenant rather than reliance on the assignment clause alone. [^pitney-timing-assignment] [#address-assignment-and-successors]
+- [ ] **Assignment and successors** (Recommended) — Confirm employer-side assignability to successors and that the worker cannot assign. Then note the Alabama-specific caution for deal teams: a covenant signed before the employer-employee relationship with the new entity existed has been held void, and later employment did not cure it — so after an acquisition that changes the employing entity, the safe course is a fresh, fully signed covenant rather than reliance on the assignment clause alone. [^pitney-timing-assignment]
+  The federal court in *AWP* reasoned in dicta that the relationship-at-signing rule likely carries over to the current Alabama Act [^awp-checklist-assignment]. [#address-assignment-and-successors]
 
 ## Governing law, venue, dispute process {#governing-law-venue-dispute-process}
 
@@ -185,7 +189,11 @@ The seven items below exist only on this Alabama page: they implement the Restri
 
 [^pitney-consideration-timing]: **Pitney Bowes, Inc. v. Berney Office Solutions** — "This statute, however, presupposes noncompete agreements supported by consideration." *Pitney Bowes, Inc. v. Berney Office Solutions, 823 So. 2d 659 (Ala. 2001).* <https://www.courtlistener.com/opinion/1099624/pitney-bowes-inc-v-berney-office-solutions/#:~:text=This%20statute%2C%20however%2C%20presupposes%20noncompete%20agreements%20supported%20by%20consideration.>
 
+[^awp-checklist-signing]: **AWP, Inc. v. Foose** — "Because the new statute also requires that a party to a contract presently be an ‘agent, servant, or employee,’ or the associated ‘entity,’ Pitney Bowes' logic likely carries over and continues to apply." *AWP, Inc. v. Foose, No. 5:25-CV-00782-M-BM, ECF No. 21, at 7 n.5 (E.D.N.C. June 29, 2026).* <https://cases.justia.com/federal/district-courts/north-carolina/ncedce/5%3A2025cv00782/223468/21/0.pdf>
+
 [^dtsa-trade-secret-definition]: **Defend Trade Secrets Act — definition of a trade secret, 18 U.S.C. § 1839** — "the information derives independent economic value, actual or potential, from not being generally known to, and not being readily ascertainable through proper means by, another person who can obtain economic value from the disclosure or use of the information" *18 U.S.C. § 1839(3)(B) (2018).* <https://www.law.cornell.edu/uscode/text/18/1839#:~:text=the%20information%20derives%20independent%20economic,or%20use%20of%20the%20information>
+
+[^al-treys-law-checklist]: **Ala. Act 2026-63 (Trey’s Law)** — "Any provision of a nondisclosure agreement, confidentiality agreement, employment agreement, settlement agreement, or any other type of agreement that prohibits an individual or entity from disclosing an act of sexual abuse or facts related to an act of sexual abuse to another individual or entity is void and unenforceable. (2) This subsection shall apply to any agreement entered into, executed, or amended on or after October 1, 2026, and shall apply solely to elements of an agreement related to the act of sexual abuse and shall not apply to other aspects of an agreement, including, but not limited to, compensation." *Ala. Act 2026-63, §§ 3(b), 4 (Ala. Code § 6-5-861(b)).* <https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB30-enr.pdf>
 
 [^dtsa-immunity-notice]: **Defend Trade Secrets Act — employer immunity-notice requirement, 18 U.S.C. § 1833(b)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A) (2018).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 
@@ -226,6 +234,8 @@ The seven items below exist only on this Alabama page: they implement the Restri
 [^ala-193-void-sev]: **Ala. Code § 8-1-193** — "If a contractually specified restraint does not fall within the limited exceptions set out in subsection (b) of Section 8-1-190, a court may void the restraint in its entirety." *Ala. Code § 8-1-193.* <https://alison.legislature.state.al.us/code-of-alabama/8-1-193>
 
 [^pitney-timing-assignment]: **Pitney Bowes, Inc. v. Berney Office Solutions** — "The voidness of the agreement in this case did not disappear when Pitney employed Morris almost a month after the signing." *Pitney Bowes, Inc. v. Berney Office Solutions, 823 So. 2d 659 (Ala. 2001).* <https://www.courtlistener.com/opinion/1099624/pitney-bowes-inc-v-berney-office-solutions/#:~:text=The%20voidness%20of%20the%20agreement,a%20month%20after%20the%20signing.>
+
+[^awp-checklist-assignment]: **AWP, Inc. v. Foose** — "Because the new statute also requires that a party to a contract presently be an ‘agent, servant, or employee,’ or the associated ‘entity,’ Pitney Bowes' logic likely carries over and continues to apply." *AWP, Inc. v. Foose, No. 5:25-CV-00782-M-BM, ECF No. 21, at 7 n.5 (E.D.N.C. June 29, 2026).* <https://cases.justia.com/federal/district-courts/north-carolina/ncedce/5%3A2025cv00782/223468/21/0.pdf>
 
 [^ala-197-policy-col]: **Ala. Code § 8-1-197** — "It is hereby declared that this article expresses fundamental public policies of the State of Alabama." *Ala. Code § 8-1-197.* <https://alison.legislature.state.al.us/code-of-alabama/8-1-197>
 

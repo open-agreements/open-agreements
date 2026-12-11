@@ -19,8 +19,6 @@ tags:
 
 Delaware employers must pay at least $15.00 an hour under the state Minimum Wage Act, look to the federal Fair Labor Standards Act for overtime, give an unpaid meal break of at least 30 minutes on shifts of 7½ or more consecutive hours, and follow the Wage Payment and Collection Act on paydays, final pay, pay statements, deductions, and wage claims, while a separate Workplace Fraud Act governs worker classification in the construction services industry.
 
-This practice note covers how Delaware's wage-and-hour rules fit together with the federal Fair Labor Standards Act. It deals with the minimum wage, overtime, meal breaks, final pay, paydays and pay statements, worker classification, tipped work, and enforcement. Each answer links to the statutory text it relies on.
-
 ## What is the minimum wage? {#minimum-wage}
 
 **Short answer.** Delaware employers must pay covered employees at least $15.00 an hour, the rate the state Minimum Wage Act has set since January 1, 2025 [^del-902a-rate]. That is above the federal minimum wage of $7.25 an hour under the Fair Labor Standards Act [^fed-206a-minimum-wage].
@@ -39,28 +37,38 @@ The federal rule covers employees engaged in commerce or in producing goods for 
 **Short answer.** Delaware employers must allow an unpaid meal break of at least 30 consecutive minutes to any employee who works 7 1/2 or more consecutive hours [^del-707a-threshold]. The break must come some time after the first 2 hours of work and before the last 2 hours [^del-707a-timing].
 The Delaware sections cited here require no separate rest break for adult workers [^del-707a-threshold]. Minors have their own rule: a worker under 18 may not work more than 5 hours continuously without a nonworking period of at least one half hour [^del-507-minors]. The same section also bars a minor under 18 from spending more than 12 hours a day in a combination of school hours and work hours [^del-507c-combined], and requires that a minor under 18 have at least 8 consecutive hours of nonwork, nonschool time in each 24-hour day [^del-507d-nonwork].
 The adult meal-break rule has narrow carve-outs [^del-707a-carveouts]:
+
 - It does not apply to professional employees who are certified by the State Board of Education and employed by a local school board to work directly with children [^del-707a-carveouts].
 - It does not apply where a collective bargaining agreement or other written employer-employee agreement provides otherwise [^del-707a-carveouts].
+
 The Secretary of Labor must also issue rules for granting exemptions in four situations [^del-707a-exemptions]:
+
 - compliance would adversely affect public safety [^del-707a-exemptions]
 - only 1 employee can perform the duties of a position [^del-707a-exemptions]
 - an employer has fewer than 5 employees on a shift at a single place of business (the exemption then covers only that shift) [^del-707a-exemptions]
 - continuous operations require employees to respond to urgent conditions at all times, and the employees are paid for their meal breaks [^del-707a-exemptions]
+
 Federal regulations add one point on pay: rest periods that count as paid time may not be offset against other working time, such as paid waiting time or on-call time [^fed-785-18].
 
 ## When is final pay due? {#final-pay}
 
 **Short answer.** Delaware employers must pay a departing employee's final wages by the later of the next regular payday for the last day worked or three business days after the last day worked, whether the employee quit, resigned, was discharged, suspended, or laid off [^del-1103a1-final-pay-deadline]. The two alternatives are:
+
 - the next date wages would be paid through the last day worked under the employer's regular pay cycle, as if employment had not stopped [^del-1103a1-final-pay-deadline]
 - three business days after the last day worked [^del-1103a1-final-pay-deadline]
+
 The employer must deliver final pay by either of two methods: through the usual pay channels as if the employment had not been suspended or terminated, or, if the employee requests it, by mail to the address provided in the employee's request or, if the request provides no address, the most recent address provided to the employer [^del-1103a2-method].
+
 An employer that fails to pay wages as the Wage Payment and Collection Act requires, without reasonable grounds for dispute, also owes the employee liquidated damages equal to the lower of two amounts: ten percent of the unpaid wages for each day, except Sundays and legal holidays, that the failure continues after payment is due, or an amount equal to the unpaid wages [^del-1103b2-damages]. If the employer is adjudicated bankrupt, the failure to pay is not treated as continuing after the date a bankruptcy petition is filed [^del-1103b3-bankruptcy].
+
 An employer is not in violation if it cannot prepare payroll because of a labor dispute, power failure, blizzard or similar weather catastrophe, epidemic, fire, or explosion [^del-1103c-excuse].
+
 In a dispute over the amount of wages, the employer must pay without condition, and within the time the Act sets, all wages or parts of wages it concedes are due [^del-1104-dispute]. The employee keeps all remedies the employee might otherwise have as to any balance claimed [^del-1104-dispute]. A dispute over the amount therefore does not excuse late payment of the wages the employer concedes are due [^del-1104-dispute]. The employee's acceptance of that payment does not release the balance of the employee's claim [^del-1104b-release].
 
 > [!NOTE]
 > **Practice note.**
 >
+> A final-pay or property-return clause that holds back wages until the employee returns company property violates Rule 1328 § 12 [^del-rule-1328-property]. An employer may deduct a deposit for a specific item only with written consent and in full by the first regular payday after issue [^del-rule-1328-deposit-consent]. If the employee returns the item before final payment, the employer must refund the deposit with final pay. For a later return, the employer must refund the deposit immediately if possible and by the next regular payday at the latest [^del-rule-1328-deposits].
 > A separation agreement or final-pay release clause that conditions payment of conceded wages on the employee releasing the disputed balance is a release required as a condition of payment, and such a release violates the Act and is void [^del-1104b-release].
 
 ## How often must workers be paid? {#pay-frequency}
@@ -68,15 +76,25 @@ In a dispute over the amount of wages, the employer must pay without condition, 
 **Short answer.** Delaware employers must pay all wages on regular paydays set in advance, at least once each calendar month [^del-1102a-paydays]. They must also pay all wages within 7 days after the close of the pay period in which the wages were earned [^del-1102b-seven-days]. If the regular payday falls on a nonwork day, payment moves to the preceding workday [^del-1102b-seven-days]. When the regular payday falls within the pay period and the pay period is no longer than 16 days, the employer may delay until the next pay period the pay for overtime hours, for employees hired or resuming employment during the pay period, and for part-time or temporary employees with variable working time [^del-1102b-delay].
 Wages must be paid in lawful United States money, or by check if the employer arranges for the check to be cashed for its full amount at a bank or business convenient to the workplace [^del-1102a-paydays]. On an employee's written request, an employer may pay by credit to a bank account the employee designates [^del-1102a-deposit]. An employee who is absent on payday is paid in one of three ways: by mail if requested, on the next regular workday the employee is present, or by credit to the designated bank account [^del-1102c-absent].
 Delaware employers of over 3 employees must give each employee a pay statement at the time of payment [^del-1108-scope] [^del-1108-4-statement]. The statement may be on the check, on a separate slip, or electronic in a form the employee can keep, and it must show [^del-1108-4-statement]:
+
 - the wages due [^del-1108-4-statement]
 - the pay period [^del-1108-4-statement]
 - the total deductions, separately specified [^del-1108-4-statement]
 - for hourly employees, the total hours worked in the pay period [^del-1108-4-statement]
+
 An employee who receives the statement electronically may ask for it in written form on a separate slip [^del-1108-4-electronic]. The same employers must also notify each employee in writing at hiring of the rate of pay and the day, hour, and place of payment, give written or posted notice before any reduction in the regular rate of pay or change in the day, hour, or place of payment, and make their vacation pay, sick leave, and comparable policies available in writing or on a posted notice [^del-1108-scope]. They must post a summary of the Act supplied by the Department and keep wage and hour records for at least 3 years [^del-1108-5-6].
+
 Delaware employers may withhold or divert wages only in three cases [^del-1107-deductions]:
+
 - state or federal law requires or allows it [^del-1107-deductions]
 - the deduction is for medical, surgical, or hospital care, without financial benefit to the employer, and is properly recorded [^del-1107-deductions]
 - the employee has signed an authorization for a lawful purpose that benefits the employee, unless the Department prohibits that withholding by regulation in the public interest [^del-1107-deductions]
+
+Rule 1328 § 8 requires an employee’s voluntary written authorization for an employee-benefit deduction after the employer gives written notice of the terms, benefits and deduction method. The employer must keep the authorization on its premises throughout employment and for six years after employment ends [^del-rule-1328-authorization]. The employer must give notice of substantial changes as soon as practicable, before implementation and before taking any increased deduction. A collective bargaining agreement may supply authorization [^del-rule-1328-deduction-changes].
+
+An employer cannot deduct cash or inventory shortages or losses from damage to employer, customer or client property, even with a signed agreement [^del-rule-1328-shortages] [^del-rule-1328-damage]. Payroll repayment of a cash advance or charges for goods or services requires a written agreement signed by both parties that states the amount or value, repayment schedule and method [^del-rule-1328-advances]. Repayments may not exceed 15% of gross wages per pay period. A larger outstanding amount may be withheld from final compensation only if the original agreement says so [^del-rule-1328-advance-cap].
+
+Rule 1328 requires its employee wage notices in both English and the employee's primary language [^del-rule-1328-language].
 
 ## Employee or independent contractor? {#worker-classification}
 
@@ -84,18 +102,25 @@ Delaware employers may withhold or divert wages only in three cases [^del-1107-d
 Under § 3501, an independent contractor must meet all of three conditions: the work is performed free from the employer's control and direction; the individual is customarily engaged in an independently established trade, occupation, profession, or business; and the work is either outside the employer's usual course of business or performed by a registered contractor outside any place of business of the employer [^del-3501a9-test].
 Section 3501 gives both of those phrases specific meanings. Work is outside the usual course of business if it is any of the following: performed at a location that is not the employer's place of business, not integrated into the employer's operation, or unrelated to the employer's business [^del-3501a12-usual-course]. An employer's place of business means its principal office or headquarters, and does not mean a work site at which the employer has been contracted to perform services [^del-3501a13-place].
 Delaware's unemployment insurance law uses its own three-part test: services performed for wages count as employment unless the Department is satisfied of all three of the following [^del-3302-unemployment]:
+
 - the individual is free from control and direction in performing the work, both under the contract and in fact [^del-3302-unemployment]
 - the work is outside the usual course of the business, or is performed outside all of the enterprise's places of business [^del-3302-unemployment]
 - the individual is customarily engaged in an independently established trade, occupation, profession, or business of the same nature [^del-3302-unemployment]
+
 The Workplace Fraud Act applies only to the construction services industry [^del-3502-construction]. Within that industry, an employer-employee relationship is presumed when an individual works for pay from an employer [^del-3503c1-presumption]. The employer can overcome the presumption only by showing the Department that the individual is an exempt person or an independent contractor [^del-3503c1-presumption].
+
 An exempt person is an individual who meets every one of the following conditions [^del-3501a7-exempt]:
+
 - performs services in a personal capacity and employs no individuals other than a spouse, child, or immediate family member [^del-3501a7-exempt]
 - performs services free from direction and control over the means and manner of providing them, subject only to the right of the person or entity for whom the services are provided to specify the desired result [^del-3501a7-exempt]
 - furnishes the tools and equipment necessary to provide the services [^del-3501a7-exempt]
 - operates a business considered inseparable from the individual for purposes of taxes, profits, and liabilities, in which the individual owns all of the assets and profits, does not pay taxes for the business separately but reports business income on a personal income tax return, and either has sole, unlimited, personal liability for all of the business's debts and liabilities or, if the business is organized as a single-person corporate entity to which sole, unlimited personal liability does not apply, is the sole member of that single-person corporate entity [^del-3501a7-exempt]
 - exercises complete control over the management and operations of the business [^del-3501a7-exempt]
+
 An employer must not act as a labor broker by improperly classifying an individual who works for pay as an independent contractor [^del-3503a-broker], and an individual is improperly classified when an employer-employee relationship exists but the employer has not classified the individual as an employee [^del-3503b-improper]. A labor broker providing construction services is rebuttably presumed to have violated the Act knowingly [^del-3503c3-knowing]. A general contractor or subcontractor may, by contract, engage a registered independent contractor to do the same type of work at the same location without creating an employer-employee relationship [^del-3503c2-registered]. Because the Workplace Fraud Act applies only to construction, that presumption does not reach employers outside construction [^del-3502-construction].
+
 Once the Department has adopted the regulations on the notice's content and form that the statute makes a prerequisite, construction employers must give each individual classified as an independent contractor or exempt person written notice of that classification at the time of hire [^del-3511-notice] [^del-3511f-regulations]. The notice must explain the implications of the classification, give the Department's contact information, be in English and Spanish, and be signed by both parties [^del-3511c-contents]. An employer that complies with the notice requirement is presumed to have acted in good faith in classifying the individual [^del-3511e-good-faith].
+
 Construction employers must also keep, for at least 3 years and in or about their place of business, records of the name, address, occupation, and classification of each employee or independent contractor [^del-3511a-records] [^del-3502-construction]. For each employee, the records must show the rate of pay, the amount paid each pay period, and the hours worked each day and each work week [^del-3511a-records]. For each independent contractor, the records must show the method of payment [^del-3511a-records]. For each individual not classified as an employee, the records must include the written classification notice and any other evidence in the employer's possession that the employer believes is relevant to whether the individual is an exempt person, an independent contractor, or an employee [^del-3511a-records].
 
 > [!NOTE]
@@ -106,8 +131,10 @@ Construction employers must also keep, for at least 3 years and in or about thei
 ## Is a tip credit allowed? {#tip-credit}
 
 **Short answer.** Delaware employers may count tips toward the minimum wage for employees in customarily tipped occupations, up to the tip credit percentage set by the federal government as of June 15, 2006, applied to the state minimum rate, and the resulting minimum rate may never be less than $2.23 per hour [^del-902b-credit] [^del-902b-floor]. The sections cited here do not state the dollar amount of that percentage credit against the current $15.00 rate [^del-902b-credit].
+Delaware DOL says employers must pay tipped employees at least $2.23 an hour in direct wages and make up any difference when tips and wages fall short of the applicable minimum [^del-dol-direct-tip-wages].
 A tipped employee is a worker in an occupation where workers customarily and regularly receive more than $30 per month in tips [^del-902c1-tipped].
 **Who owns the tips.** A tip belongs to the primary direct service employee who earned it, and the employer may not take or keep it except as state or federal law requires [^del-902d1-property]. The employer may not receive any portion of employees' tips under any circumstances [^del-902d2-employer].
+If the employer accepts tips by card or another noncash method, it must pay the tipped employee the full amount the patron authorized, without subtracting processing fees [^del-rule-1328-card-tips].
 **Tip pools.** Employees may set up their own tip-sharing or tip-pooling system among direct service employees, but the employer may not require or pressure them into one [^del-902d2-pool]. There is one exception: where more than 1 direct service employee serves the same customer, the employer may require a pool of no more than 15% of the primary direct service employee's tips [^del-902d2-pool].
 **Service charges.** A service charge is a mandatory amount on the bill [^del-902c4-notice]. Management may keep all or part of it only with clear and conspicuous notice to the customer [^del-902c4-notice] [^del-902c4-form]. The notice must be clearly printed, stamped, or written in bold type, and type of at least 18 points on a placard, or 10 points or larger on other notices, counts as clear and conspicuous [^del-902c4-form]. Without that notice, the service charge belongs to the primary direct service employees [^del-902c4-form].
 **Diverted tips.** The Department may require an employer that diverts tips to pay them back as restitution [^del-902d3-restitution]. If the employer's records are too thin to show the exact amount, the Department may estimate it from the available evidence [^del-902d3-restitution].
@@ -120,11 +147,14 @@ The statute states the credit as a percentage tied to a fixed federal reference 
 
 **Short answer.** Delaware workers may sue their employers for unpaid wages: under the Minimum Wage Act, an employer that pays less than the full wages owed under that Act is liable in a civil action for the shortfall, plus costs, necessary expenses of prosecution, and reasonable attorney's fees [^del-911-mwa-action]. An agreement between the employee and the employer to work for less than the Act's minimum wage rate is no defense to that action [^del-911a-no-defense].
 **Minimum Wage Act (19 Del. C. chapter 9).**
+
 - The Department of Labor may bring any legal action necessary to collect minimum wages it believes are unpaid [^del-911b-department].
 - Employers must keep, for at least 3 years, records of each employee's name, address, and occupation; rate of pay; amount paid each pay period; and hours worked each day and each workweek [^del-907-records].
 - An employer that pays less than the applicable rate, fails to keep or falsifies required records, fails to post the required summary, obstructs the Department, or otherwise violates the Act is subject to a civil penalty of $1,000 to $5,000 for each violation [^del-910a-penalty].
 - An employer that fires or otherwise discriminates against an employee for complaining or giving information to the Department, or for taking part in proceedings under the Act, violates the Act [^del-910-retaliation]. The employer is subject to a civil penalty of $1,000 to $5,000 for each violation [^del-910-retaliation].
+
 **Wage Payment and Collection Act (19 Del. C. chapter 11).**
+
 - An employee may bring a civil action to recover unpaid wages and liquidated damages in any court of competent jurisdiction [^del-1113a-action].
 - The Department may also sue to collect unpaid wages and, with the employee's consent, settle and adjust the claim [^del-1113b-department].
 - A judgment for the employee must include costs of the action, necessary costs of prosecution, and reasonable attorney's fees, all paid by the employer [^del-1113c-fees].
@@ -134,8 +164,11 @@ The statute states the credit as a percentage tied to a fixed federal reference 
 - Corporate officers and managing agents who knowingly permit the corporation to violate the Act are deemed the employer of its employees [^del-1101b-officers].
 - The Act's protections cannot be contracted away by private agreement except as the Act itself provides [^del-1110-waiver].
 - A person who subcontracts work it has undertaken is civilly liable to the subcontractor's employees for unpaid wages, excluding liquidated damages, when their direct employer fails to pay, and the direct employer is liable to that person for any wages it pays [^del-1105-contractor].
+
 **Meal-break rule.** An employer that fires or otherwise discriminates against an employee for complaining to the Department of Labor about a meal-break violation, or for taking part in related proceedings, violates the meal-break section [^del-707b-retaliation]. Any violation of the meal-break section carries a civil penalty of $1,000 to $5,000 for each violation [^del-707c-penalty].
+
 **Workplace Fraud Act (construction only).**
+
 - An employer that violates the classification rules is subject to a civil penalty of $5,000 to $20,000 for each violation, and each misclassified employee counts as a separate violation [^del-3505-penalty].
 - An employer that does not produce requested books and records within 30 days of the Department's written request may face a stop-work order and an administrative penalty of up to $500 a day [^del-3505b-records].
 - An employer that discharges or in any manner discriminates against a person because the person complained or gave information to the Department under the Act, caused or is about to cause proceedings to be instituted under it, or testified or is about to testify in those proceedings, is subject to a civil penalty of $20,000 to $50,000 for each violation [^del-3505c-retaliation].
@@ -144,6 +177,7 @@ The statute states the credit as a percentage tied to a fixed federal reference 
 - Corporate officers and managing agents who knowingly permit the corporation to violate the Act are deemed the employers of its employees [^del-3501b-officers].
 - A person alleging a violation of § 3503 or § 3509 of the Act must first notify the Department in writing and request an investigation [^del-3508a-notice]. If the Department does not investigate or file suit in the Superior Court within 90 days of that written notice, the person alleging the § 3503 or § 3509 violation may sue for declaratory relief, actual damages, or both, within 3 years of the alleged violation [^del-3508-action].
 - For that suit, damages means treble damages for lost wages or benefits caused by each violation, and also include back wages, fringe benefits, seniority rights, actual damages, litigation costs, and attorneys' fees [^del-3508c-damages].
+
 **Time limit for wage claims.** Under Delaware's statute, 10 Del. C. § 8111, claims for wages, salary, or overtime, and for related damages, interest, or penalties, must be brought within 2 years after the claim accrues [^del-8111-limitations]. Federal law, 29 U.S.C. § 255(a), provides that an action under the Fair Labor Standards Act for unpaid minimum wages, unpaid overtime compensation, or liquidated damages must be commenced within two years after the cause of action accrued, except that a cause of action arising out of a willful violation may be commenced within three years after it accrued [^fed-255a-limitations].
 
 
@@ -196,6 +230,12 @@ The statute states the credit as a percentage tied to a fixed federal reference 
 
 [^del-1104b-release]: **19 Del. C. § 1104** — "The acceptance by an employee of a payment under this section shall not constitute a release as to the balance of the employee’s claim and any release required or obtained by an employer as a condition to payment shall be in violation of this chapter and shall be null and void." *19 Del. C. § 1104(b)* <https://delcode.delaware.gov/title19/c011/index.html>
 
+[^del-rule-1328-property]: **19 Del. Admin. Code 1328 § 12** — "In no case shall an employer withhold all or part of the final compensation due an employee while the employer awaits return of property in the possession of the employee." *19 Del. Admin. Code 1328 § 12* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
+
+[^del-rule-1328-deposit-consent]: **19 Del. Admin. Code 1328** — "An employer may request that a deposit be paid on a particular piece of property but such a deposit may not be deducted from the employee's wages without the employee's written consent. If the deposit is to be paid out of the employee's wages, the full deduction must be made by the first regular payday following the issuance of the property to the employee." *19 Del. Admin. Code 1328 § 5.2 (carried forward in § 12.2).* <https://regulations.delaware.gov/AdminCode/title19/1328>
+
+[^del-rule-1328-deposits]: **19 Del. Admin. Code 1328 §§ 12.2–12.4** — "A deposit must be returned to the employee along with any financial compensation, provided the employee has returned the property on which the deposit was paid. 5.412.4 If property is returned after all other final compensation has been paid, the deposit on the property must be given to the employee immediately upon return of the property, if possible, but in no case later than the next regular payday." *19 Del. Admin. Code 1328 §§ 12.2–12.4* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
+
 [^del-1102a-paydays]: **19 Del. C. § 1102** — "Every employer shall pay all wages due to the employer’s employees on regular paydays designated in advance by the employer, which shall be at least once during each calendar month, and in lawful money of the United States or checks provided suitable arrangements are made by the employer for cashing such checks for the full amount of the wages due at a bank or other business establishment convenient to the place of employment." *19 Del. C. § 1102(a)* <https://delcode.delaware.gov/title19/c011/index.html>
 
 [^del-1102b-seven-days]: **19 Del. C. § 1102** — "Every employer shall pay all wages due within 7 days from the close of the pay period in which the wages were earned; provided, that if the regular payday falls on a nonwork day, payment shall be made on the preceding workday." *19 Del. C. § 1102(b)* <https://delcode.delaware.gov/title19/c011/index.html>
@@ -215,6 +255,20 @@ The statute states the credit as a percentage tied to a fixed federal reference 
 [^del-1108-5-6]: **19 Del. C. § 1108** — "(5) Post and maintain in a place accessible to the employees and where they normally pass a summary of this chapter to be supplied by the Department upon request without charge; (6) Make, keep and preserve for a period not less than 3 years the records specified in the chapter, including wage and hour records, in or about the premises or place of business or employment or at 1 or more central record keeping offices, and make such reports therefrom to the Department as it shall deem by regulation to be necessary or appropriate to administer or enforce this chapter." *19 Del. C. § 1108(5)-(6)* <https://delcode.delaware.gov/title19/c011/index.html>
 
 [^del-1107-deductions]: **19 Del. C. § 1107** — "No employer may withhold or divert any portion of an employee’s wages unless: (1) The employer is required or empowered to do so by state or federal law; or (2) The deductions are for medical, surgical or hospital care or service, without financial benefit to the employer, and are openly, clearly and in due course recorded in the employers’ books; or (3) The employer has a signed authorization by the employee for deductions for a lawful purpose accruing to the benefit of the employee, except that the Department, upon finding that it is acting in the public interest, may, by regulation, prohibit such withholding or diverting for such purpose." *19 Del. C. § 1107* <https://delcode.delaware.gov/title19/c011/index.html>
+
+[^del-rule-1328-authorization]: **19 Del. Admin. Code 1328 §§ 8.1.2–8.1.3** — "Are expressly authorized in writing by the employee and are for the benefit of the employee, provided that the authorization is voluntary and only given following receipt by the employee of a written notice of all terms and conditions of the payment or its benefits and the details of the manner in which the deductions are made. 8.1.3 An authorization shall be kept on file on the employer's premises for the period during which the employee is employed by the employer and for 6 years after the employment ends." *19 Del. Admin. Code 1328 §§ 8.1.2–8.1.3* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
+
+[^del-rule-1328-deduction-changes]: **19 Del. Admin. Code 1328 §§ 8.2–8.3** — "Whenever there is a substantial change in the terms or conditions of the payment, including any change in the amount of the deduction, or a substantial change in the benefits of the deduction or the details in the manner in which deductions shall be made, the employer shall, as soon as practicable, but in each case before any increased deduction is made on the employee's behalf, notify the employee prior to the implementation of the change. 8.3 Notwithstanding the foregoing, employee authorization for deductions under this Section may also be provided to the employer pursuant to the terms of a collective bargaining agreement." *19 Del. Admin. Code 1328 §§ 8.2–8.3* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
+
+[^del-rule-1328-shortages]: **19 Del. Admin. Code 1328 § 9.1** — "Cash and/or inventory shortages may not be deducted from an employee's pay in any case." *19 Del. Admin. Code 1328 § 2.1 (prior numbering, carried forward in § 9.1).* <https://regulations.delaware.gov/AdminCode/title19/1328>
+
+[^del-rule-1328-damage]: **19 Del. Admin. Code 1328 § 11** — "A financial loss suffered by an employer due to damage to the employer’s property or to that of a customer or client may not be deducted from an employee's pay in any case." *19 Del. Admin. Code 1328 § 11* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
+
+[^del-rule-1328-advances]: **19 Del. Admin. Code 1328 § 10** — "If a cash advance or charges for goods or services are to be repaid through payroll deductions, both the employer and the employee must sign a written agreement specifying the amount of the advance or the value of the goods or services, the repayment schedule, and the method of repayment." *19 Del. Admin. Code 1328 § 10* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
+
+[^del-rule-1328-advance-cap]: **19 Del. Admin. Code 1328** — "No such agreement shall provide for a repayment schedule of more than 15% of an employee’s gross wages per pay period. 3.3 If, upon termination, an employee owes an amount greater than 15% of gross wages, that amount may be withheld from the employee's final compensation, but only if such an arrangement was included in the original agreement." *19 Del. Admin. Code 1328 §§ 3.2–3.3 (carried forward in §§ 10.2–10.3).* <https://regulations.delaware.gov/AdminCode/title19/1328>
+
+[^del-rule-1328-language]: **19 Del. Admin. Code 1328 § 16.2** — "Notices must be given both in English and in the employee's primary language." *19 Del. Admin. Code 1328 § 16.2* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
 
 [^del-1101a4-employee]: **19 Del. C. § 1101** — "‘Employee’ means a person suffered or permitted to work by an employer in this State. This chapter does not apply to any of the following: a. Employees of the United States government. b. Employees of the State of Delaware or any political subdivision of this State. c. Independent contractors." *19 Del. C. § 1101(a)(4)* <https://delcode.delaware.gov/title19/c011/index.html>
 
@@ -258,11 +312,15 @@ The statute states the credit as a percentage tied to a fixed federal reference 
 
 [^del-902b-floor]: **19 Del. C. § 902** — "In no event shall the minimum rate, under this subsection, be less than $2.23 per hour." *19 Del. C. § 902(b)* <https://delcode.delaware.gov/title19/c009/index.html>
 
+[^del-dol-direct-tip-wages]: **Delaware Department of Labor, Tipped Worker Minimum Cash Wage** — "Employers must pay tipped employees at least $2.23 per hour in direct wages. If an employee’s tips do not bring their total earnings to at least the minimum wage, the employer must make up the difference." *Delaware Department of Labor, Tipped Worker Minimum Cash Wage* <https://industrialaffairs.delaware.gov/en/knowledgebase-employer/what-is-the-minimum-cash-wage-employers-must-pay-tipped-workers>
+
 [^del-902c1-tipped]: **19 Del. C. § 902** — "An employee engaged in an occupation in which gratuities customarily constitute part of the remuneration shall be any worker engaged in an occupation in which workers customarily and regularly receive more than $30 per month in tips or gratuities." *19 Del. C. § 902(c)(1)* <https://delcode.delaware.gov/title19/c009/index.html>
 
 [^del-902d1-property]: **19 Del. C. § 902** — "Any gratuity received by an employee, indicated on any receipt as a gratuity, or deposited in or about a place of business for direct services rendered by an employee is the sole property of the primary direct service employee and may not be taken or retained by the employer except as required by state or federal law." *19 Del. C. § 902(d)(1)* <https://delcode.delaware.gov/title19/c009/index.html>
 
 [^del-902d2-employer]: **19 Del. C. § 902** — "The employer shall not, under any circumstances, receive any portion of the gratuities received by the employees." *19 Del. C. § 902(d)(2)* <https://delcode.delaware.gov/title19/c009/index.html>
+
+[^del-rule-1328-card-tips]: **19 Del. Admin. Code 1328 § 6.2** — "An employer that permits patrons to pay tips by credit card or other non-cash forms of payment shall pay the tipped employee the full amount of the tip authorized by the patron and may not deduct credit card payment or other processing fees or costs that the credit card or other company may charge to the employer." *19 Del. Admin. Code 1328 § 6.2* <https://regulations.delaware.gov/api/register/june2026/71896fa4-1ee6-431e-9c6c-58b41ded8068>
 
 [^del-902d2-pool]: **19 Del. C. § 902** — "Employees may establish a system for the sharing or pooling of gratuities among direct service employees, provided that the employer shall not in any fashion require or coerce employees to agree upon such a system. Where more than 1 direct service employee provides personal service to the same customer from whom gratuities are received, the employer may require that such employees establish a tip pooling or sharing system not to exceed 15% of the primary direct service employee’s gratuities." *19 Del. C. § 902(d)(2)* <https://delcode.delaware.gov/title19/c009/index.html>
 

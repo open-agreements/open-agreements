@@ -48,9 +48,9 @@ Staying inside the cap is necessary, not sufficient. Section 3-716(b) sets outer
 > [!CAUTION]
 > **Drafting note.**
 >
-> A Maryland high-earner clinician covenant that runs beyond one year or reaches more than ten miles from the primary practice site sits outside the ceiling § 3-716(b) sets, so a term or radius carried over from a longer general-purpose covenant is unenforceable to the extent it exceeds the cap. The statutory cap also carries a patient-notice process the covenant depends on [^statute-cap-duration][^statute-patient-notice].
+> For a position requiring Health Occupations Article licensure, direct patient care, and more than $350,000 in total annual compensation, the covenant may not exceed one year from the last day of employment or ten miles from the primary place of employment [^statute-highearner-bucket][^statute-cap-duration][^statute-cap-geography]. The covenant still must satisfy common-law reasonableness [^becker-highearner-reasonableness].
 
-There is also a patient-notice duty. On a patient's request, the employer must tell the patient where the departing clinician will be practicing [^statute-patient-notice].
+Section 3-716(b)(3) separately requires employers of the covered high-earning clinicians to tell a requesting patient where a former employee will be practicing [^statute-patient-notice].
 
 ## What legitimate business interests can support a Maryland non-compete? {#protectable-interests}
 
@@ -63,12 +63,14 @@ There is also a patient-notice duty. On a patient's request, the employer must t
 >
 > Naming the employer's actual competitors may help show that the restriction is limited to what is reasonably necessary. An open-ended definition of a competitive business creates a greater risk of overbreadth than a list of named competitors [^fowler-no-broader-than-necessary].
 
-Section 3-716 reinforces that focus. Section 3-716(a)'s void rule carves out provisions aimed at the taking or use of a client or patient list or other proprietary client information — signaling that protecting customer data is treated differently from blocking competition outright [^statute-client-list-carveout].
+Section 3-716 reinforces that focus. Section 3-716(a)(3) excludes from subsection (a) provisions about taking or using client or patient lists or other proprietary client- or patient-related information — signaling that protecting customer data is treated differently from blocking competition outright [^statute-client-list-carveout].
 
 > [!CAUTION]
 > **Drafting note.**
 >
 > A no-business or non-dealing covenant applies even when the customer initiates contact. That broader restriction is enforceable only to the extent a customer-relationship or trade-secret interest supports it, and only if its scope is no wider than necessary to protect that interest [^becker-protectable-interests][^statute-client-list-carveout].
+
+In *Ginsberg v. FR Conversions, LLC*, a federal district court applying Maryland law preliminarily enjoined a two-year competitor ban and a two-year ban on accepting work, contracts, or employment from the former employer’s customers. The court found those provisions likely overbroad because neither had geographic or job-role limits, and the customer restriction reached accounts the employee had never served [^ginsberg-no-business-scope][^ginsberg-customer-contact]. The court reserved blue-penciling for later proceedings. The motion did not challenge the employee non-solicit, which was outside the injunction [^ginsberg-blue-pencil-reserved][^ginsberg-recruitment-outside-motion]. The [Maryland non-solicitation guide](/practice-guides/non-solicitation/us/maryland) discusses customer and employee solicitation separately.
 
 ## What duration and geographic scope are reasonable for a Maryland non-compete? {#duration-limits}
 
@@ -217,6 +219,14 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^fowler-no-broader-than-necessary]: **Fowler v. Printers II, Inc.** — "Of course, even a restrictive covenant that serves an employer’s ‘legitimate interest’ can be no broader, or more restrictive, than necessary to effectuate that interest." *Fowler v. Printers II, Inc., 89 Md. App. 448 (1991).* <https://www.courtlistener.com/opinion/1930228/fowler-v-printers-ii-inc/#:~:text=Of%20course%2C%20even%20a%20restrictive,necessary%20to%20effectuate%20that%20interest.>
 
 [^statute-client-list-carveout]: **Md. Code, Lab. & Empl. § 3-716** — "This subsection does not apply to an employment contract or a similar document or agreement with respect to the taking or use of a client or patient list or other proprietary client–related or patient–related information." *Md. Code, Lab. & Empl. § 3-716(a)(3).* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-716>
+
+[^ginsberg-no-business-scope]: **Ginsberg v. FR Conversions, LLC** — "The practical effect of these two covenants is to prohibit Ms. Ginsberg from working in any capacity for any customer or competitor of FRC anywhere in the world for a duration of two years. These provisions are not limited to the work Ms. Ginsberg actually performed at FRC and are far wider in geographic scope than is reasonably necessary to protect the goodwill that Ms. Ginsberg may have created with FRC customers." *Ginsberg v. FR Conversions, LLC, No. RDB-26-2733, ECF 45, at 10 (D. Md. Oct. 29, 2026).* <https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_26-cv-02733/pdf/USCOURTS-mdd-1_26-cv-02733-0.pdf>
+
+[^ginsberg-customer-contact]: **Ginsberg v. FR Conversions, LLC** — "Here, too, it would not be possible for Ms. Ginsberg to exploit the goodwill she created with FRC’s customers in her future endeavors if she never had contact with the customer during her employment with FRC." *Ginsberg v. FR Conversions, LLC, No. RDB-26-2733, ECF 45, at 14 (D. Md. Oct. 29, 2026).* <https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_26-cv-02733/pdf/USCOURTS-mdd-1_26-cv-02733-0.pdf>
+
+[^ginsberg-blue-pencil-reserved]: **Ginsberg v. FR Conversions, LLC** — "Because the Court is considering the enforceability of the covenants in the context of a motion for preliminary relief, rather than adjudicating the enforceability of the covenants on the merits, the Court does not reach this issue. Whether and to what extent the blue pencil rule applies is a question more appropriately reserved for later in the proceedings." *Ginsberg v. FR Conversions, LLC, No. RDB-26-2733, ECF 45, at 16 n. 5 (D. Md. Oct. 29, 2026).* <https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_26-cv-02733/pdf/USCOURTS-mdd-1_26-cv-02733-0.pdf>
+
+[^ginsberg-recruitment-outside-motion]: **Ginsberg v. FR Conversions, LLC** — "Ms. Ginsberg does not seek to enjoin FRC from enforcing the employee non-solicitation provision." *Ginsberg v. FR Conversions, LLC, No. RDB-26-2733, ECF 45, at 5 n. 4 (D. Md. Oct. 29, 2026).* <https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_26-cv-02733/pdf/USCOURTS-mdd-1_26-cv-02733-0.pdf>
 
 [^ruhl-no-yardstick]: **Ruhl v. F. A. Bartlett Tree Expert Co.** — "There is no arbitrary yardstick as to what protection of the business of the employer is reasonably necessary, no categorical measurement of what constitutes undue hardship on the employee, no precise scales to weigh the interest of the public." *Ruhl v. F. A. Bartlett Tree Expert Co., 245 Md. 118 (1967).* <https://www.courtlistener.com/opinion/2292892/ruhl-v-f-a-bartlett-tree-expert-co/#:~:text=There%20is%20no%20arbitrary%20yardstick,the%20interest%20of%20the%20public.>
 

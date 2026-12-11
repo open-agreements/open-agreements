@@ -2,7 +2,7 @@
 jurisdiction: "Northern Territory, Australia"
 slug: northern-territory
 countryCode: AU
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/northern-territory · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/northern-territory · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in the Northern Territory[^about]
 
@@ -57,11 +57,6 @@ No Northern Territory decision squarely decides how far the common-law blue-penc
 
 The one local data point on contractual narrowing machinery comes from the franchise context, where the agreement itself provided for reading down and severance of the restraint clause where necessary [^henderson-readdown-term]. The Court in that case resolved the matter by fixing a twelve-month period as sufficient without setting out any doctrinal analysis of how the reading-down provision operated, so the decision is a precedent for sensible drafting rather than a settled rule about what a court will do to rescue an overbroad clause.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Because no Northern Territory authority establishes that a court will cut an overbroad restraint back to a reasonable level — and the leading employment case ended with the clause failing entirely rather than being shortened [^oamps-clause-void] — draft scope, area, and duration to the minimum the legitimate interest actually requires. A restraint whose term is longer than necessary is unreasonable and void [^oamps-too-long], so the drafting burden of getting the period right sits with the employer, not the court.
-
 ## Are cascading or ladder restraint clauses valid in the Northern Territory? {#cascading-clauses}
 
 **Short answer.** There is no Northern Territory decision squarely upholding or striking down a cascading clause, so treat their validity as untested locally rather than assured. The closest local authority is the franchise case, where the restraint period was expressed as a graduated period running from three months through to three years [^henderson-graduated-period] and the Court enforced the restraint for twelve months as sufficient to protect the franchisor [^henderson-twelve-months] — but it did so without any doctrinal analysis of the ladder mechanism itself.
@@ -72,11 +67,6 @@ A cascading clause sets out a menu of progressively narrower combinations of per
 
 What the franchise case shows is a Territory court working comfortably within a graduated structure: faced with a ladder running to three years and a submission for two, the Court selected one year as the appropriate and sufficient period [^henderson-one-year] and declared the restraint valid and enforceable for twelve months from termination [^henderson-twelve-months]. What it does not supply is a holding on the validity questions that cascading clauses can raise — whether a particular ladder is so wide or so uncertain that it fails as a whole. That question remains open in the Territory.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Cascading restraints are standard Australian drafting, but no Northern Territory decision has squarely tested one, so build the ladder conservatively: make each rung a self-contained, independently reasonable restraint that can stand after the wider rungs are disregarded, and keep the widest rung defensible on its own terms. The local franchise case shows a court selecting a single period from within a graduated range and enforcing it [^henderson-one-year], but it is not authority that any ladder, however wide, will be saved.
-
 ## What legitimate interest must an employer show to enforce a Northern Territory non-compete? {#legitimate-interest}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The recognised interests in the Territory cases are the employer's customer connection and goodwill [^oamps-customer-connection] and, in the franchise setting, the franchise business itself and the confidential information provided within it [^henderson-franchisor-interest].
@@ -86,11 +76,6 @@ The dividing line is between protecting an asset and suppressing a rival. The cu
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-face-competition]
 
 The Territory's most recent restraint case is a sharp lesson in what the interest does and does not let an employer control. The employer sued a former support co-ordinator on a six-month client-solicitation restraint after seven clients moved to his new employer — and lost, because it could not prove he had solicited anyone: the Court was not prepared to infer solicitation merely from the clients' departure [^sandrey-no-inference]. The clause restricts the former employee's freedom to solicit; it cannot restrict the clients' own freedom to follow a person they trust or to leave a service they are dissatisfied with [^sandrey-clients-choice]. A restraint's words must actually catch the conduct complained of, and the employer must prove that conduct occurred.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from dealing with clients is only as strong as the employer's ability to prove conduct within its terms: clients who choose to follow the employee of their own accord put the employer to proof of actual solicitation, and a court will not infer it from departures alone [^sandrey-no-inference]. Identify the real interest — the customer connection or the confidential information [^oamps-customer-connection] — draft the restraint around it, and remember that protection against competition as such is not a legitimate interest [^lindner-face-competition].
 
 ## How long and how wide can a Northern Territory non-compete be? {#reasonableness-factors}
 
@@ -126,11 +111,6 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No Northern Territory authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Validity is decided as at the date of the agreement [^henderson-tested-at-date], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 
 Because validity is fixed when the restraint is agreed [^henderson-tested-at-date], a drafting device that extends the period by the length of any breach pushes the effective duration beyond what was assessed as reasonable at the outset, and nothing in the Territory cases validates it. Australian courts generally treat rolling or indefinite restraints with suspicion and prefer to address a breach through a tailored injunction or damages rather than by extending the restraint period. The safer assumption is that the stated period is the maximum the employer can rely on.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> No Northern Territory authority validates tolling of the restraint period. Because validity is decided as at the date of the agreement, an automatic extension risks being treated as unreasonable [^henderson-tested-at-date]. The stated duration is the period assessed at the agreement date, while an actual breach may give rise to an injunction or damages claim.
 
 ## Do Northern Territory restraint rules differ for contractors and business sales? {#contractors-and-sale}
 

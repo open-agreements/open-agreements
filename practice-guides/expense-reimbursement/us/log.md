@@ -1,7 +1,18 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Verify sources and apply editorial decisions for colorado (05afd85)
+* **Update**: Show the unpaid-wages award and the Colorado court’s holding in the remedies question (28f8344)
+* **Update**: Clarify the Colorado unpaid-wage remedy and cite the analysis of salon product fees (2c64a74)
+
 ## 2026-12-10
+* **Update**: Resolve independent review of reader wording and downstream projections (0505b9a)
 * **Update**: Explain how the reimbursement agreement governs a missing receipt (0ada083)
+* **Update**: Clarify reader references in expense reimbursement guides (239328f)
+* **Update**: Resolve independent review of reader wording and downstream projections (2d10696)
+* **Update**: Retain the regulation’s tools-of-the-trade wording (3a4cf90)
+* **Update**: Clarify reader references in expense reimbursement guides (688eab8)
+* **Update**: Resolve independent review of reader wording and downstream projections (a1d34d9)
 * **Update**: Tie the receipt rule to its authority and clarify the proof examples (e52390a)
 * **Update**: State the agreed-reimbursement rule in the opening sentence (efdc46a)
 * **Update**: Support the New York missing-receipt answer with state and IRS guidance (f5a0301)

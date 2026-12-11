@@ -38,12 +38,30 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - cited_by: [Stay-or-Pay and Employee Repayment: When a Worker Can Be Made to Pay an Employer Back Across the United States](../stay-or-pay/us.md), [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://cases.justia.com/texas/second-court-of-appeals/2017-02-15-00077-cv.pdf>
 
+### sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-considering-sanders-s-and-future-com-s-5ecbb49d {#sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-considering-sanders-s-and-future-com-s-5ecbb49d}
+
+> Considering Sanders's and Future Com's general commercial background and the commercial needs in this case, we cannot say that the clause involved is so one-sided that it is substantively unconscionable under the circumstances existing when the parties made the Contract.
+
+- supports: `training-repayment`
+- source_cards: `sanders-substantive-unconscionability`
+- cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
+- link_to_source: <https://cases.justia.com/texas/second-court-of-appeals/2017-02-15-00077-cv.pdf>
+
+### sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-here-the-trial-court-did-not-905adf2e {#sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-here-the-trial-court-did-not-905adf2e}
+
+> Here, the trial court did not abuse its discretion in determining that the repayment provision was not procedurally unconscionable.
+
+- supports: `training-repayment`
+- source_cards: `sanders-procedural-unconscionability`
+- cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
+- link_to_source: <https://cases.justia.com/texas/second-court-of-appeals/2017-02-15-00077-cv.pdf>
+
 ### sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-in-reaching-this-conclusion-we-do-ddc42abc {#sanders-v-future-com-ltd-no-02-15-00077-cv-tex-app-fort-worth-may-18-2017-in-reaching-this-conclusion-we-do-ddc42abc}
 
 > In reaching this conclusion, we do not hold that any training repayment provision may never be against public policy.
 
-- supports: `clawback-earned-comp`, `training-repayment`
-- source_cards: `sanders-public-policy-limit`, `sanders-public-policy-limit-training`
+- supports: `clawback-earned-comp`, `repayment-enforceability`, `training-repayment`
+- source_cards: `sanders-public-policy-limit`, `sanders-public-policy-limit-enforceability`, `sanders-public-policy-limit-training`
 - cited_by: [Stay-or-Pay and Employee Repayment in Texas](../stay-or-pay/us/texas.md)
 - link_to_source: <https://cases.justia.com/texas/second-court-of-appeals/2017-02-15-00077-cv.pdf>
 

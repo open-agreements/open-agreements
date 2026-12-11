@@ -2,7 +2,7 @@
 jurisdiction: "North Carolina"
 slug: north-carolina
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-carolina · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-carolina · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in North Carolina[^about]
 
@@ -31,7 +31,7 @@ A question-by-question summary of North Carolina non-compete law, including the 
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | North Carolina enforces an employee non-compete only if it is in writing, supported by consideration, reasonable in time and territory, and protects a legitimate business interest. |
 | **Main law or case** | Common law governs, with a statutory writing requirement; Whittaker Gen. Med. Corp. v. Daniel, 324 N.C. 523 (1989). N.C. Gen. Stat. § 75-4. |
-| **Main exceptions** | Physician/health-care covenants face a public-policy bar (Zaldivar); pending HB 269 (<$75k) and SB 673 (hospital) not enacted |
+| **Main exceptions** | Physician covenants face case-specific public-health scrutiny. Courts refuse enforcement when it would raise a substantial question of potential harm to public health. As of December 10, 2026, H.B. 269 and S.B. 673 remain proposals. |
 | **Can a court narrow it?** | Only strikes wording |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Express tolling clauses enforced (federal courts); equitable tolling unsettled |
@@ -120,6 +120,12 @@ The restriction must also be limited to the kind of work the employee performed.
 >
 > A North Carolina covenant reaches a legitimate interest only where the employee acquired intimate knowledge of the business not generally available to the public, and only for work within the duties the employee actually performed; a covenant that bars any capacity at a competitor, including work the employee never did, reaches past that interest and is unenforceable [^q4-kuykendall-interest][^q4-ridgway-duties]. Restricted activities defined by the employee's real role, rather than every line of the company's business, stay inside that interest, and a covenant expressly limited to named competitors is stronger evidence still that it reaches no further than reasonably necessary [^q4-ridgway-duties].
 
+## How do North Carolina courts review a seller’s non-compete? {#seller-non-competes}
+
+**Short answer.** North Carolina courts review a seller’s non-compete less strictly than an employee’s [^seaboard-seller-latitude]. It must be reasonably necessary to protect a legitimate buyer interest such as purchased goodwill, reasonable in time and territory, and consistent with the public interest. There must be valid consideration and a writing signed by the seller [^beverage-seller-reasonableness][^jewel-box-seller-consideration][^nc-seller-signed-writing].
+
+A court may strike distinctly separable, unenforceable language and enforce the reasonable remainder. It cannot rewrite an indivisible, overbroad territory, even if the agreement purports to authorize revision [^beverage-seller-severability][^beverage-seller-no-rewrite].
+
 ## Can a North Carolina court rewrite or blue-pencil an overbroad non-compete? {#court-narrowing}
 
 **Short answer.** No — and this is the trap that catches many employers. North Carolina follows the *strict* blue-pencil doctrine: a court may strike a distinctly separable, unreasonable part of a covenant, but it may not rewrite or revise the remaining terms to make them reasonable [^q5-beverage-strict][^q5-hartman-separable]. A reformation clause does not change this — parties cannot give a court a power the law withholds [^q5-beverage-contract].
@@ -185,7 +191,7 @@ The Eastern District reached the same result, giving effect to a clause that tol
 
 ## Are physician and health-care non-competes enforceable in North Carolina? {#physicians}
 
-**Short answer.** Not categorically, and they face an extra public-policy hurdle. North Carolina courts will refuse to enforce a physician covenant when doing so would create a substantial question of potential harm to the public health, weighing factors such as the shortage of specialists in the restricted area, the risk of a local monopoly, emergency availability, and patient choice [^q8-zaldivar-balance][^q8-zaldivar-factors]. A pending bill, SB 673, would go further and ban non-competes for hospital-employed health-care professionals — defined as licensed physicians, physician assistants, advanced practice registered nurses, and registered nurses — outright [^q8-sb673][^q8-sb673-def].
+**Short answer.** Not categorically, and they face an extra public-policy hurdle. North Carolina courts will refuse to enforce a physician covenant when doing so would create a substantial question of potential harm to the public health, weighing factors such as the shortage of specialists in the restricted area, the risk of a local monopoly, emergency availability, and patient choice [^q8-zaldivar-balance][^q8-zaldivar-factors]. As of December 10, 2026, [SB 673](https://www.ncleg.gov/BillLookUp/2025/S673) remained in committee. It would ban non-competes for hospital-employed health-care professionals — defined as licensed physicians, physician assistants, advanced practice registered nurses, and registered nurses — outright [^q8-sb673][^q8-sb673-def].
 
 In *Zaldivar*, the Court of Appeals affirmed summary judgment for the physician, holding the covenants unenforceable on public-policy grounds.
 
@@ -253,7 +259,7 @@ The remedies are robust, including injunctive relief and, for willful and malici
 
 ## Is North Carolina non-compete law about to change? {#pending-legislation}
 
-**Short answer.** Possibly, but not yet. Two 2025 bills would restrict non-competes — HB 269 would bar them for covered employees earning less than $75,000 a year, and SB 673 would ban them for hospital-employed health-care professionals — but both were introduced in the 2025 session and remain pending, and neither has become law [^q12-hb269-threshold][^q12-sb673]. Until one is enacted, the common-law five-factor test continues to govern.
+**Short answer.** Possibly, but not yet. Two 2025 bills would restrict non-competes — HB 269 would bar them for covered employees earning less than $75,000 a year, and SB 673 would ban them for hospital-employed health-care professionals — and neither has become law [^q12-hb269-threshold][^q12-sb673]. Until one is enacted, the common-law five-factor test continues to govern.
 
 HB 269, the Workforce Freedom and Protection Act, would declare a covenant restraining lawful work void for lower-paid workers.
 
@@ -267,10 +273,12 @@ SB 673 would impose a categorical ban for hospital-employed health-care professi
 
 "An employment contract for a health care professional employed by a hospital, as defined in G.S. 95-28.1B, shall not contain a non-compete clause."[^q12-sb673]
 
+As of December 10, 2026, each bill’s official history showed a committee referral as its latest action. [HB 269](https://www.ncleg.gov/BillLookUp/2025/H269) was referred on March 5, 2025, and [SB 673](https://www.ncleg.gov/BillLookUp/2025/S673) on March 26, 2025.
+
 > [!NOTE]
 > **Practice note.**
 >
-> Track HB 269 and SB 673 before relying on a covenant for a lower-paid worker or a hospital-employed clinician, but draft to current law. Both bills remain pending in committee and have not been enacted, so the existing common-law test still controls [^q12-hb269-policy][^q12-sb673].
+> Draft restraints for lower-paid employees and hospital-employed clinicians under the existing common-law test and the applicable public-health analysis [^q12-hb269-policy][^q12-sb673].
 
 ## What does federal law require a non-compete or confidentiality agreement in North Carolina to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 
@@ -319,6 +327,18 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q4-kuykendall-interest]: **United Laboratories, Inc. v. Kuykendall** — "Before a covenant can be found reasonably necessary for the protection of a legitimate business interest, we hold that it is first necessary to find the employee, as a result of his employment, acquired intimate knowledge of the nature and character of the business which was not otherwise generally available to the public." *United Labs., Inc. v. Kuykendall, 322 N.C. 643 (1988).* <https://www.courtlistener.com/opinion/1294109/united-laboratories-inc-v-kuykendall/#:~:text=Before%20a%20covenant%20can%20be,generally%20available%20to%20the%20public.>
 
 [^q4-ridgway-duties]: **Medical Staffing Network, Inc. v. Ridgway** — "However, we have held that restrictive covenants are unenforceable where they prohibit the employee from engaging in future work that is distinct from the duties actually performed by the employee." *Med. Staffing Network, Inc. v. Ridgway, 194 N.C. App. 649 (2009).* <https://www.courtlistener.com/opinion/1156110/medical-staffing-network-inc-v-ridgway/#:~:text=However%2C%20we%20have%20held%20that,actually%20performed%20by%20the%20employee.>
+
+[^seaboard-seller-latitude]: **Seaboard Industries, Inc. v. Blair** — "Greater latitude is generally allowed in those covenants given by the seller in connection with the sale of a business than in covenants ancillary to an employment contract." *Seaboard Indus., Inc. v. Blair, 10 N.C. App. 323, 333, 178 S.E.2d 781, 787 (1971).* <https://hallapproved.com/nc/cases/appeals/1971/1327204/>
+
+[^beverage-seller-reasonableness]: **Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC** — "This Court will enforce a covenant not to compete made in connection with the sale of a business ‘(1) if it is reasonably necessary to protect the legitimate interest of the purchaser; (2) if it is reasonable with respect to both time and territory; and (3) if it does not interfere with the interest of the public.’" *Beverage Sys. of the Carolinas, LLC v. Associated Beverage Repair, LLC, 368 N.C. 693 (2016).* <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=This%20Court%20will%20enforce%20a,the%20interest%20of%20the%20public.%E2%80%9D>
+
+[^jewel-box-seller-consideration]: **Jewel Box Stores Corp. v. Morrow** — "It is sufficient that the contract shows on its face a legal and valuable consideration; but whether it is adequate or inadequate to the restraint imposed must be determined by the parties themselves upon their own view of all the circumstances attending the particular transaction." *Jewel Box Stores Corp. v. Morrow, 272 N.C. 659, 158 S.E.2d 840 (1968).* <https://hallapproved.com/nc/cases/supreme/1968/1204033/>
+
+[^nc-seller-signed-writing]: **N.C. Gen. Stat. § 75-4** — "No contract or agreement hereafter made, limiting the rights of any person to do business anywhere in the State of North Carolina shall be enforceable unless such agreement is in writing duly signed by the party who agrees not to enter into any such business within such territory: Provided, nothing herein shall be construed to legalize any contract or agreement not to enter into business in the State of North Carolina, or at any point in the State of North Carolina, which contract is now illegal, or which contract is made illegal by any other section of this Chapter." *N.C. Gen. Stat. § 75-4.* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-4.html>
+
+[^beverage-seller-severability]: **Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC** — "North Carolina has adopted the ‘strict blue pencil doctrine’ under which a court cannot rewrite a faulty covenant not to compete but may enforce divisible and reasonable portions of the covenant while striking the unenforceable portions." *Beverage Sys. of the Carolinas, LLC v. Associated Beverage Repair, LLC, 368 N.C. 693 (2016).* <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=North%20Carolina%20has%20adopted%20the,while%20striking%20the%20unenforceable%20portions.>
+
+[^beverage-seller-no-rewrite]: **Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC** — "However, parties cannot contract to give a court power that it does not have." *Beverage Sys. of the Carolinas, LLC v. Associated Beverage Repair, LLC, 368 N.C. 693 (2016).* <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=However%2C%20parties%20cannot%20contract%20to,that%20it%20does%20not%20have.>
 
 [^q5-beverage-strict]: **Beverage Systems of the Carolinas, LLC v. Associated Beverage Repair, LLC** — "North Carolina has adopted the ‘strict blue pencil doctrine’ under which a court cannot rewrite a faulty covenant not to compete but may enforce divisible and reasonable portions of the covenant while striking the unenforceable portions." *Beverage Sys. of the Carolinas, LLC v. Associated Beverage Repair, LLC, 368 N.C. 693 (2016).* <https://www.courtlistener.com/opinion/3186954/beverage-systems-of-the-carolinas-llc-v-associated-beverage-repair-llc/#:~:text=North%20Carolina%20has%20adopted%20the,while%20striking%20the%20unenforceable%20portions.>
 

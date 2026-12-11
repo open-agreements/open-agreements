@@ -1,11 +1,19 @@
 # Us Update Log
 
 ## 2026-12-10
+* **Update**: Distinguish amended New Jersey non-compete bill from Senate proposal (0a38fd5)
 * **Update**: Correct California stay-or-pay checklist contract cutoff (22a70dc)
 * **Update**: Point the checklist’s date item to the cited statutory rules (418e959)
+* **Update**: Clarify how both New Jersey proposals treat existing worker covenants (41f3554)
+* **Update**: Resolve statutory and case citation review findings (54dd3c2)
+* **Update**: Date New Mexico clinical restraints and distinguish business-sale tolling (577b4dc)
 * **Update**: Clarify North Dakota’s seller and anti-raiding limits (5db5958)
+* **Update**: Support New Mexico checklist dates and tolling answer (63d1fc4)
+* **Update**: Clarify Alabama signing, confidentiality and solicitation rules (6905039)
 * **Update**: List Indiana physician non-compete exit protections (9699539)
 * **Update**: Align remaining California checklist references with the 2027 cutoff (b5ad0c3)
+* **Update**: Date Colorado’s execution-year compensation benchmarks (e7d6e6c)
+* **Update**: Clarify Arizona conflict rules and North Carolina seller covenants (eefb564)
 * **Update**: Date Colorado’s 2027 restrictive-covenant thresholds (f7e4a44)
 
 ## 2026-12-06

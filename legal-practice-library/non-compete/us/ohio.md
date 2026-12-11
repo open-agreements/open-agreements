@@ -101,16 +101,18 @@ That holding turns on a statutory merger. A deal structured as an asset purchase
 
 ## Does an Ohio non-compete toll or extend during breach or litigation? {#extended-for-breach}
 
-**Short answer.** It can. Ohio appellate courts have held that a non-compete may not expire while its enforceability is being litigated, so the restricted period can be effectively extended until the case is resolved [^homan-tolling].
+**Short answer.** An Ohio court may equitably extend a non-compete while its enforceability is being litigated [^homan-tolling].
 
-In *Homan, Inc. v. A1 AG Services, L.L.C.*, the Third District adopted the Sixth District's rule that a covenant not to compete may not expire while the enforceability of the contract is being litigated [^homan-tolling]. The court applied that rule to a covenant whose period it had already reformed for reasonableness, so the defendant remained bound for the remaining reasonable term after the litigation concluded.
+In *Homan*, the Third District reversed the trial court’s ruling that the covenant was unenforceable because the term, as shortened by the trial court, had run. The appellate court held that the employee remained bound for any unserved portion after litigation [^homan-tolling].
+
+In *Weickert*, the Sixth District declined to extend a covenant from the sale of an insurance business. The arbitrator had found no substantial breach as of May 26, 2004, and the appeals court had already held that the original ten-year, 30-mile restraint remained in effect. [^ohio-weickert-no-extension]
 
 This judicial tolling is equitable rather than automatic, and it operates against the *Raimonde* reasonableness backdrop [^q7-raimonde-reasonableness]. A contractual extension-on-breach clause must itself be reasonable; an open-ended or indefinite extension risks being cut back like any other overbroad term.
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> An Ohio covenant does not necessarily lapse on its stated end date while a dispute is pending: under *Homan*, a covenant may not expire while the enforceability of the agreement is being litigated, so the restricted period can be tolled until the case resolves [^homan-tolling]. That judicial tolling is equitable rather than automatic, and any contractual extension-on-breach term is measured against the same *Raimonde* reasonableness backdrop, so an open-ended or indefinite extension is exposed to being cut back like any other overbroad restraint, while an extension bounded to the duration of the breach stands with the covenant it protects [^q7-raimonde-reasonableness].
+> An Ohio covenant does not necessarily lapse on its stated end date while a dispute is pending: under *Homan*, the employee may remain bound for any unserved portion after litigation ends [^homan-tolling]. That judicial tolling is equitable rather than automatic, and any contractual extension-on-breach term is measured against the same *Raimonde* reasonableness backdrop, so an open-ended or indefinite extension is exposed to being cut back like any other overbroad restraint, while the duration of a contractual extension is one factor in assessing the restraint’s reasonableness [^q7-raimonde-reasonableness].
 
 ## Which Ohio workers face special non-compete treatment? {#industry-specific-limits}
 
@@ -203,7 +205,9 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^acordia-successor]: **Acordia of Ohio, L.L.C. v. Fishel** — "We hold that the L.L.C. may enforce the noncompete agreements as if it had stepped into the shoes of the original contracting companies, provided that the noncompete agreements are reasonable under the circumstances of this case." *Acordia of Ohio, L.L.C. v. Fishel, 133 Ohio St. 3d 356, 2012-Ohio-4648, 978 N.E.2d 823.* <https://www.courtlistener.com/opinion/2690659/acordia-of-ohio-llc-v-fishel/#:~:text=We%20hold%20that%20the%20L.L.C.,the%20circumstances%20of%20this%20case.>
 
-[^homan-tolling]: **Homan, Inc. v. A1 AG Services, L.L.C.** — "The Sixth Appellate District has held that a covenant not to compete may not expire while the enforceability of that contract is being litigated." *Homan, Inc. v. A1 AG Servs., L.L.C., 175 Ohio App. 3d 51, 2008-Ohio-277, 885 N.E.2d 253 (3d Dist.).* <https://www.courtlistener.com/opinion/3953241/homan-inc-v-a1-ag-services-llc/#:~:text=The%20Sixth%20Appellate%20District%20has,that%20contract%20is%20being%20litigated.>
+[^homan-tolling]: **Homan, Inc. v. A1 AG Services, L.L.C.** — "Following the conclusion of this litigation, Kaiser is bound to abide by the terms of the covenant not to compete for any remaining period of time. {¶ 19} Based on our above analysis, the trial court abused its discretion when it summarily determined that the covenant not to compete, as reformed, was unenforceable due to the expiration of the restrictive time period." *Homan, Inc. v. A1 AG Servs., L.L.C., 175 Ohio App. 3d 51, 2008-Ohio-277, 885 N.E.2d 253 (3d Dist.).* <https://www.courtlistener.com/opinion/3953241/homan-inc-v-a1-ag-services-llc/#:~:text=Following%20the%20conclusion%20of%20this,of%20the%20restrictive%20time%20period.>
+
+[^ohio-weickert-no-extension]: **Weickert v. Bowden** — "But here, the arbitrator specifically found that ‘Lee Bowden had not substantially breached the non-compete agreement as of May 26, 2004.’ In Bowden III, we held that the ‘original 10-year, 30-mile non-compete provision in the purchase agreement was not terminated or abbreviated by the arbitrator's decision, and it remains in effect.’ Bowden III, at ¶ 58. Thus, the rationale set forth in Trim-Line does not apply to extend the duration of the noncompete agreement." *Weickert v. Bowden, 2010-Ohio-2581, paragraphs 14 through 16 (6th Dist.).* <https://www.supremecourt.ohio.gov/rod/docs/pdf/6/2010/2010-Ohio-2581.pdf>
 
 [^q7-raimonde-reasonableness]: **Raimonde v. Van Vlerah** — "A covenant restraining an employee from competing with his former employer upon termination of employment is reasonable if it is no greater than is required for the protection of the employer, does not impose undue hardship on the employee, and is not injurious to the public." *Raimonde v. Van Vlerah, 42 Ohio St. 2d 21, 325 N.E.2d 544 (1975).* <https://www.courtlistener.com/opinion/6865409/raimonde-v-van-vlerah/#:~:text=A%20covenant%20restraining%20an%20employee,not%20injurious%20to%20the%20public.>
 

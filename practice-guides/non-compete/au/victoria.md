@@ -40,25 +40,15 @@ The practical consequence is that severance is not a safety net. If the words th
 
 *Just Group Ltd v Peck* is the cautionary example. The restraint was an elaborate, multi-limb clause, yet the Court of Appeal held that the first limb went further than the employer's legitimate interests required and was therefore invalid [^just-first-limb-invalid]. The Court refused to read that limb down, because doing so would impermissibly rewrite the restraint rather than give effect to its meaning [^just-rewrite], and it declined to sever the offending parts; the covenant and words were not severed and the appeal was dismissed [^just-dismiss]. The lesson is that careful, layered drafting does not substitute for drafting each restraint no wider than the interest actually requires.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Because a Victorian court will not read an overbroad covenant down and may refuse to sever it, an unreasonable restraint is more likely to fall entirely than to be trimmed by the court. Draft scope, geographic area, and duration to the minimum the legitimate business interest actually requires, so the clause is defensible exactly as written rather than dependent on the court excising words [^just-no-new-agreement].
-
 ## Are cascading or ladder restraint clauses valid in Victoria? {#cascading-clauses}
 
-**Short answer.** They are a common drafting device, but they are not a guarantee. A cascading clause sets out a menu of progressively narrower combinations of period and area, each expressed as a separate, severable restraint, so that if the widest is unreasonable a narrower one can still stand. Describing that device, the Court of Appeal in *Wallis Nominees (Computing) Pty Ltd v Pickett* explained the commonly used cascading form precisely in order to point out that the clause before it was NOT drafted that way — its supposed alternative was not a stand-alone option but referred back to the first option, so the clause was not severable [^wallis-cascading]. The device works only if each rung is genuinely independent and capable of being struck out without rewriting the rest, and only if each rung is itself reasonable. Where the words that make a restraint unreasonable cannot simply be crossed out without changing the meaning of what remains, severance fails and the restraint falls.
+**Short answer.** They are a common drafting device, but they are not a guarantee. A cascading clause sets out a menu of progressively narrower combinations of period and area, each expressed as a separate, severable restraint, so that if the widest is unreasonable a narrower one can still stand. Describing that device, the Court of Appeal in *Wallis Nominees (Computing) Pty Ltd v Pickett* explained the commonly used cascading form precisely in order to point out that the clause before it was NOT drafted that way — its supposed alternative was not a stand-alone option but referred back to the first option, so the clause was not severable [^wallis-cascading]. The device works only if each rung is genuinely independent and capable of being struck out without rewriting the rest, and only if the rung the employer relies on is reasonable as written, because a court cannot narrow an unduly wide rung to save it [^just-no-readdown-cascade]. Where the words that make a restraint unreasonable cannot simply be crossed out without changing the meaning of what remains, severance fails and the restraint falls.
 
 Two parts have to be satisfied before a court will sever. The impugned part must be capable of being removed as if crossed out with a blue pen — a court can remove words from a restraint clause but not rewrite it — and the part removed must be an independent covenant whose excision does not change the meaning of what is left [^wallis-remove-not-rewrite]. A clause that reads as a single covenant, even if drafted with apparent alternatives, will not satisfy that test.
 
 "a court can remove words from a restraint clause but not rewrite it."[^wallis-remove-not-rewrite]
 
 *Just Group Ltd v Peck* shows that even a multi-limb restraint can fail this analysis: the Court of Appeal declined to sever the offending parts and dismissed the appeal, because severing the clause down to what the employer wanted would have amounted to making a new agreement for the parties [^just-no-new-agreement-cascade].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A cascading clause is not a safety net. Each rung should be drafted as a genuinely independent covenant that is reasonable on its own, not as a mechanical ladder of every possible permutation, because a court can only delete severable words and will not rewrite or read the clause down to rescue an overbroad rung [^just-no-readdown-cascade].
 
 ## What legitimate interest must an employer show to enforce a Victorian non-compete? {#legitimate-interest}
 
@@ -67,11 +57,6 @@ Two parts have to be satisfied before a court will sever. The impugned part must
 Identifying the interest is not enough on its own; the restraint must do no more than is reasonably necessary to protect it [^wallis-test]. In *Wallis Nominees (Computing) Pty Ltd v Pickett* the Court of Appeal accepted that the employer did have a legitimate interest in protecting its customer connections, but still held the restraint void because it went further than that interest required and was unreasonable in both extent and duration [^wallis-conclude-unreasonable]. The practical point for drafters is that the protectable interest has to be real and the restraint has to be tied to it; a clause aimed at competition by itself, rather than at a recognised interest, is invalid.
 
 "we conclude that while DWS did have a legitimate interest in restraining Mr Pickett, the clause was unreasonable having regard to both its extent and to its duration."[^wallis-conclude-unreasonable]
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from joining or starting a competing business, without tying the restraint to a specific protectable interest, is the weakest position. Identify the actual interest — the customer connection, the goodwill, or the genuine trade secrets — and draft the restraint no wider than is reasonably necessary to protect it, because a restraint that does more than that interest requires is unreasonable and void [^wallis-test].
 
 ## How long and how wide can a Victorian non-compete be? {#reasonableness-factors}
 
@@ -107,11 +92,6 @@ This is grounded in equity as well as contract. A party seeking an injunction to
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Victorian authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Because the existence of a legitimate interest is assessed as at the date the contract was entered into [^wallis-assessed-at-time-tolling], and reasonableness is generally tested by reference to that date, a clause that automatically lengthens the restraint depending on the employee's later conduct may sit uneasily with the way Victorian courts test validity.
 
 A drafting device that extends the period by the length of any breach pushes the effective duration beyond what was assessed as reasonable at the outset, and there is no clear Victorian authority validating it. The safer assumption is that the stated period is the maximum the employer can rely on, and that a breach is generally better addressed through an injunction or a damages claim rather than by stretching the restraint — Australian courts generally prefer a damages or injunction remedy over a restraint that extends itself. The restraint-of-trade doctrine confines a covenant to what is reasonably necessary [^just-no-readdown-tolling], which on one view sits awkwardly with open-ended or self-extending restraints, though that is commentary rather than a holding on tolling.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> No clear Victorian authority validates tolling of the restraint period. Because the existence of the interest is tested as at the date of the contract, with reasonableness generally tested by reference to that date, an automatic extension may risk being treated as unreasonable [^wallis-assessed-at-time-tolling]. The stated duration is the period assessed at contracting, while an actual breach may give rise to an injunction or damages claim.
 
 ## How does Victoria treat customer non-solicitation covenants? {#customer-non-solicitation}
 
@@ -168,11 +148,11 @@ Because this is a future legislative matter, employers should treat the timeline
 
 [^wallis-cascading]: **Wallis Nominees (Computing) Pty Ltd v Pickett** — "the commonly used form of a cascading clause where it starts with the broadest possible restraint then provides increasingly narrow alternatives, each one standing alone." *Wallis Nominees (Computing) Pty Ltd v Pickett [2013] VSCA 24 (Warren CJ and Davies AJA).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSCA/2013/24.html>
 
+[^just-no-readdown-cascade]: **Just Group Ltd v Peck** — "However, it is not permissible for a court to read down an unduly wide clause in order to preserve its validity." *Just Group Ltd v Peck [2016] VSCA 334 (the Court).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSCA/2016/334.html>
+
 [^wallis-remove-not-rewrite]: **Wallis Nominees (Computing) Pty Ltd v Pickett** — "a court can remove words from a restraint clause but not rewrite it." *Wallis Nominees (Computing) Pty Ltd v Pickett [2013] VSCA 24 (Warren CJ and Davies AJA).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSCA/2013/24.html>
 
 [^just-no-new-agreement-cascade]: **Just Group Ltd v Peck** — "It is not for the Court to make a new agreement for the parties." *Just Group Ltd v Peck [2016] VSCA 334 (the Court).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSCA/2016/334.html>
-
-[^just-no-readdown-cascade]: **Just Group Ltd v Peck** — "However, it is not permissible for a court to read down an unduly wide clause in order to preserve its validity." *Just Group Ltd v Peck [2016] VSCA 334 (the Court).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VSCA/2016/334.html>
 
 [^lindner-face-competition-interest]: **Lindner v Murdock's Garage** — "An employer must be prepared to face the competition of a former employee if it comes." *Lindner v Murdock's Garage [1950] HCA 48; (1950) 83 CLR 628 (per McTiernan J).* <https://www.hcourt.gov.au/sites/default/files/eresources/1950/HCA/48.pdf>
 

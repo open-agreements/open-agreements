@@ -2,7 +2,7 @@
 jurisdiction: "Iowa"
 slug: iowa
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/iowa · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/iowa · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/iowa.
@@ -34,7 +34,7 @@ Iowa non-compete law uses a three-prong common-law reasonableness test, lets a c
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Iowa enforces an employee non-compete only if it satisfies a three-prong reasonableness test, with the employer bearing the burden; courts may reform an overbroad covenant rather than void it. |
 | **Main law or case** | Common law governs most employee non-competes; Revere Transducers, Inc. v. Deere & Co., 595 N.W.2d 751 (Iowa 1999). |
-| **Main exceptions** | Mental-health professionals (§ 147.161); health-care staffing workers, with a narrow work-authorization placement exception (§ 135Q.2); certain health-care platform agreements (§ 135Q.3); franchise nonrenewal (§ 537A.10); covered UIHC clinical contracts entered into, extended or renewed from June 2, 2026 |
+| **Main exceptions** | Mental-health professionals, including temporary licensees completing required supervision and licensed master social workers with current, active supervision plans on file with the board (§ 147.161); health-care staffing workers, with a narrow work-authorization placement exception (§ 135Q.2); certain health-care platform agreements (§ 135Q.3); franchise nonrenewal (§ 537A.10); covered UIHC clinical contracts entered into, extended or renewed from June 2, 2026 |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Yes |
 | **Restriction extended during a breach?** | Unsettled |
@@ -149,9 +149,9 @@ This consideration rule does not make the covenant enforceable by itself. It onl
 
 ## Are there Iowa industry-specific non-compete bans? {#industry-specific-bans}
 
-**Short answer.** Yes, but they are narrow. Iowa has no general employee non-compete ban, but statutes restrict covenants for licensed mental health professionals, health-care employment agency workers, certain franchise nonrenewal situations, and 2026 UIHC clinical employment contracts [^q9-mental-health-ban][^q9-health-agency-ban][^q9-franchise-nonrenewal][^q9-hf2254-uihc].
+**Short answer.** Yes, but they are narrow. Iowa has no general employee non-compete ban, but statutes restrict covenants for mental health professionals covered by § 147.161, health-care employment agency workers, certain franchise nonrenewal situations, and 2026 UIHC clinical employment contracts [^q9-mental-health-ban][^q9-health-agency-ban][^q9-franchise-nonrenewal][^q9-hf2254-uihc].
 
-The mental-health statute prohibits employers from entering agreements that limit practice location, former-patient contact, or time of practice for licensed mental health professionals, and any provision contrary to the statute is void and unenforceable [^q9-mental-health-ban][^q9-mh-void]. Iowa Code § 135Q.2 generally bars a health-care employment agency from using a non-compete to restrict an agency worker or charging a fee when the health-care entity later hires that worker as a permanent employee [^q9-health-agency-ban]. Both prohibitions have a narrow exception. The agency must have helped obtain U.S. work authorization for the worker the contract places. The contract must set an initial term of at least 24 months, cap the total term including renewals or extensions at 36 months, and require the worker to work for a single health-care entity throughout. A contract that violates subsection (3) is unenforceable in court [^iowa-agency-work-authorization-exception].
+Section 147.161 uses the definition of mental health professional in § 228.1(7). It expressly includes people completing their supervision requirement under a temporary license and licensed master social workers whose current, active supervision plan is on file with the Iowa Board of Behavioral Health Professionals [^iowa-mental-health-coverage]. An employer may not enter into an agreement that limits where a covered professional may practice, bars the professional from contacting someone they previously treated for professional services, or restricts how long the professional may practice. A contrary provision is void and unenforceable whether the agreement was entered into before, on, or after June 1, 2023 [^q9-mental-health-ban][^q9-mh-void]. Iowa Code § 135Q.2 generally bars a health-care employment agency from using a non-compete to restrict an agency worker or charging a fee when the health-care entity later hires that worker as a permanent employee [^q9-health-agency-ban]. Both prohibitions have a narrow exception. The agency must have helped obtain U.S. work authorization for the worker the contract places. The contract must set an initial term of at least 24 months, cap the total term including renewals or extensions at 36 months, and require the worker to work for a single health-care entity throughout. A contract that violates subsection (3) is unenforceable in court [^iowa-agency-work-authorization-exception].
 
 Section 135Q.3 separately bars a health-care technology platform from using a non-compete to restrict an independent nursing services professional or requiring payment if the health-care entity later hires the professional permanently or engages them directly as a contractor. A violating contract is unenforceable in court [^iowa-platform-noncompete-prohibitions].
 
@@ -258,6 +258,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q9-franchise-nonrenewal]: **Iowa Code § 537A.10** — "The franchisor completely withdraws from directly or indirectly distributing its products or services in the geographic market served by the franchisee, provided that upon expiration of the franchise, the franchisor agrees not to seek to enforce any covenant of the nonrenewed franchisee not to compete with the franchisor or franchisees of the franchisor." *Iowa Code § 537A.10.* <https://www.legis.iowa.gov/docs/code/2025/537A.10.pdf>
 
 [^q9-hf2254-uihc]: **2026 Iowa Acts, House File 2254** — "Develop a policy that prohibits the university of Iowa hospitals and clinics from including a noncompete clause in an employment contract with an advanced registered nurse practitioner, a licensed practical nurse, a pharmacist, a physician, a physician assistant, or a registered nurse." *2026 Iowa Acts, House File 2254 (codified at Iowa Code § 262.9(43)).* <https://www.legis.iowa.gov/docs/publications/LGE/91/HF2254.pdf>
+
+[^iowa-mental-health-coverage]: **Iowa Code § 147.161(1)(b)** — "‘Mental health professional’ means the same as defined in section 228.1, and includes all of the following: (1) Individuals who are completing their supervisory requirement under a temporary license. (2) Licensed master social workers with a current and active supervision plan on file with the board of behavioral health professionals." *Iowa Code § 147.161(1)(b) (2025, unchanged in 2026).* <https://www.legis.iowa.gov/docs/code/2025/147.161.pdf>
 
 [^q9-mh-void]: **Iowa Code § 147.161** — "A provision of an agreement entered into between an employer and a licensed mental health professional prior to, on, or after June 1, 2023, that is contrary to this section shall be void and unenforceable." *Iowa Code § 147.161.* <https://www.legis.iowa.gov/docs/code/2025/147.161.pdf>
 

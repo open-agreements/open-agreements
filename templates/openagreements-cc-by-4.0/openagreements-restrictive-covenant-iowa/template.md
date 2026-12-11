@@ -116,7 +116,7 @@ During the Restricted Period, Employee must not Solicit, recruit, hire, or attem
 
 ### Non-Solicitation of Customers, Vendors, Referral Sources, and Business Partners
 
-During the Restricted Period, Employee must not Solicit the business of any Covered Customer. Where Employee is a licensed mental health professional, this covenant does not restrict Employee from contacting for professional services a person Employee previously treated.
+During the Restricted Period, Employee must not Solicit the business of any Covered Customer. Where Employee is a licensed mental health professional covered by Iowa Code § 147.161, including a person completing required supervision under a temporary license or a licensed master social worker with a current, active supervision plan on file with the Iowa Board of Behavioral Health Professionals, this covenant does not restrict Employee from contacting for professional services a person Employee previously treated.
 
 ### No Business with Covered Customers
 
@@ -134,9 +134,13 @@ During the Restricted Period, Employee must not acquire or hold any active owner
 
 During the Restricted Period specified in Cover Terms for Non-Disparagement, Employee must not make statements that are intended to or reasonably likely to disparage Employer, its officers, directors, employees, products, or services. This section does not restrict Employee from making truthful statements in legal proceedings, providing truthful testimony, making disclosures to government agencies, or exercising rights protected by law, including rights protected under Section 7 of the National Labor Relations Act.
 
+### Mental Health Practice Protections
+
+If Employee is a licensed mental health professional covered by Iowa Code § 147.161, including a person completing required supervision under a temporary license or a licensed master social worker with a current, active supervision plan on file with the Iowa Board of Behavioral Health Professionals, this agreement does not limit the location at which Employee may practice, prohibit Employee from contacting for professional services a person Employee previously treated, or impose a time restriction on Employee's practice.
+
 ### Occupation- and Sector-Specific Rights and Notices
 
-If Employee is a licensed mental health professional, this agreement does not limit the location at which Employee may practice, prohibit Employee from contacting for professional services a person Employee previously treated, or impose a time restriction on Employee's practice. If Employer is a health-care employment agency and Employee is an agency worker, this agreement does not restrict Employee's employment opportunities or require Employee to pay liquidated damages, employment fees, or other compensation if Employee is later hired by a health care entity. If Employer is the University of Iowa Hospitals and Clinics and Employee is an advanced registered nurse practitioner, licensed practical nurse, pharmacist, physician, physician assistant, or registered nurse, the non-competition covenant does not apply.
+If Employer is a health-care employment agency and Employee is an agency worker, this agreement does not restrict Employee's employment opportunities or require Employee to pay liquidated damages, employment fees, or other compensation if Employee is later hired by a health care entity. If Employer is the University of Iowa Hospitals and Clinics and Employee is an advanced registered nurse practitioner, licensed practical nurse, pharmacist, physician, physician assistant, or registered nurse, the non-competition covenant does not apply.
 
 ### No Conflicting Obligations
 

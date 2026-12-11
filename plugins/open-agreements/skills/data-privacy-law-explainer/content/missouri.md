@@ -2,7 +2,7 @@
 jurisdiction: "Missouri"
 slug: missouri
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-11"
 human_reviewed_at: null
 next_review_due: "2026-12-08"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/missouri · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/missouri · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/missouri.
@@ -36,7 +36,7 @@ Missouri has no omnibus consumer-privacy statute; the main commercial spine is b
 | **Main law** | No comprehensive consumer-privacy law; Mo. Rev. Stat. § 407.1500.2(1). Mo. Rev. Stat. § 407.020.1. Mo. Rev. Stat. § 375.1400.2. |
 | **Privacy policy required?** | No general Missouri mandate fixes a privacy policy's contents — they are driven by FTC Act § 5 and the sectoral overlay (GLBA, HIPAA, COPPA), with the MMPA supplying the state deception hook for a policy that misstates actual practices; an insurance licensee must hand its privacy policy to the insurance director after a cybersecurity event |
 | **Who does it cover?** | Breach statute: any person that owns or licenses personal information of Missouri residents, or that conducts business in Missouri and owns or licenses a resident's personal information, with no size threshold. MMPA: anyone selling or advertising merchandise — defined to include services and intangibles — in or from Missouri. Insurance Data Security Act: persons licensed or registered under Missouri insurance law |
-| **Can consumers sue?** | Yes |
+| **Can consumers sue?** | Limited path |
 | **Privacy policy rule** | No state policy checklist |
 | **Consent for sensitive data?** | No special rule |
 | **Browser opt-out signals?** | Not required |
@@ -87,7 +87,7 @@ When the security-program deadline arrives, the program must include a written i
 
 **Short answer.** Not under the breach statute — the Attorney General has exclusive authority to sue for a willful and knowing violation [^q6-breach-ag-exclusive] — and not under the Insurance Data Security Act, which expressly creates no private cause of action [^q6-idsa-no-pra]. The real private-suit exposure is the MMPA: any person who purchases or leases merchandise primarily for personal, family, or household purposes and suffers an ascertainable loss of money or property from an unlawful practice may bring a private civil action for actual damages [^q6-mmpa-pra]. Courts may also award punitive damages, attorney's fees to the prevailing party, and equitable relief [^q6-mmpa-remedies].
 
-The MMPA is how a misleading privacy promise, an undisclosed data practice, or a mishandled incident most plausibly becomes a Missouri lawsuit. But the claim is materially harder to plead and prove than it once was. A 2020 amendment (S.B. 591) rewrote § 407.025: a plaintiff now must establish that they acted as a reasonable consumer would in light of all circumstances, that the unlawful practice would cause a reasonable person to enter into the transaction that resulted in damages, and individual damages with sufficiently definitive and objective evidence allowing the loss to be calculated with a reasonable degree of certainty [^q6-mmpa-elements]. Those requirements apply to cases filed after August 28, 2020 [^q6-mmpa-sb591-date]. For privacy claims, the objective-damages element is the practical battleground — a plaintiff who cannot quantify an ascertainable loss from the data practice with objective evidence does not get past it, and the reasonable-consumer standard replaces the more plaintiff-friendly subjective framing that preceded it.
+The MMPA is how a misleading privacy promise, an undisclosed data practice, or a mishandled incident most plausibly becomes a Missouri lawsuit. But the claim is materially harder to plead and prove than it once was. A 2020 amendment (S.B. 591) rewrote § 407.025: a plaintiff now must establish that they acted as a reasonable consumer would in light of all circumstances, that the unlawful practice would cause a reasonable person to enter into the transaction that resulted in damages, and individual damages with sufficiently definitive and objective evidence allowing the loss to be calculated with a reasonable degree of certainty [^q6-mmpa-elements]. Those requirements apply to cases filed after August 28, 2020 [^q6-mmpa-sb591-date]. Without objective evidence of a measurable loss, a privacy plaintiff cannot satisfy § 407.025 [^q6-mmpa-elements]. [Stefanie Brody’s 2026 analysis of Missouri privacy claims](https://chambers.com/practice-guides/guides/data-protection-privacy-2026/usa-missouri/trends-and-developments) explains the difficulty. A consumer whose browsing data was shared with an advertiser may struggle to put a dollar value on time lost or harm to their reputation.
 
 Two structural features still cut in opposite directions. The exposure scales: the MMPA authorizes class actions where an unlawful practice causes similar injury to numerous persons [^q6-mmpa-class], and class representatives carry the same heightened proof elements. And the exposure has a sectoral boundary: the MMPA does not apply to entities within the listed Missouri-regulated insurance, credit-union, and finance chapters unless those regulators authorize the Attorney General to act or a statute gives the powers to the Attorney General or a private citizen [^q6-mmpa-exemption]. For everyone else, the durable takeaway is that Missouri's privacy-suit risk runs through consumer-deception law: keep the privacy policy true, and the heightened § 407.025 elements become your second line of defense rather than your first.
 

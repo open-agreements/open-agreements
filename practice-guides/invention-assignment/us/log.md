@@ -1,5 +1,26 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Fold ordinary drafting guidance into invention assignment answers (05bf93e)
+* **Update**: Clarify reader references in invention assignment guides (0a7ef1e)
+* **Update**: Resolve independent review of reader wording and downstream projections (0b73424)
+* **Update**: Clarify reader references in invention assignment guides (17cf9b6)
+* **Update**: Resolve independent review of reader wording and downstream projections (21069a4)
+* **Update**: Clarify reader references in invention assignment guides (22875ec)
+* **Update**: Resolve independent review of reader wording and downstream projections (257781a)
+* **Update**: Preserve the assignment clause’s scope and the Nevada statute’s consequences (30187ab)
+* **Update**: Resolve independent review of reader wording and downstream projections (325d400)
+* **Update**: Resolve independent review of reader wording and downstream projections (3fc5cf1)
+* **Update**: Resolve independent review of reader wording and downstream projections (410f095)
+* **Update**: Clarify reader references in invention assignment guides (4efa7a8)
+* **Update**: Clarify reader references in invention assignment guides (541c7c8)
+* **Update**: Resolve independent review of reader wording and downstream projections (684ef2a)
+* **Update**: Resolve independent review of reader wording and downstream projections (71c366a)
+* **Update**: Resolve independent review of reader wording and downstream projections (7ccacc7)
+* **Update**: Clarify reader references in invention assignment guides (ae9dea4)
+* **Update**: Fold the Nevada holdover qualifications into one sourced template passage (bdbc251)
+* **Update**: Resolve independent review of reader wording and downstream projections (dd0f999)
+
 ## 2026-12-05
 * **Update**: content(invention-assignment): narrow Tennessee and Utah descriptions per peer review round 2 (26e4e1e)
 * **Update**: content(invention-assignment): scope description claims per peer review (65eb31b)

@@ -2,11 +2,11 @@
 type: Case Excerpt
 title: 'Derge v. D&H United Fueling Solutions, Inc.'
 description: >-
-  Derge v. D&H United Fueling Sols., Inc., C.A. No. 2025-0087-BWD, slip op. at
-  12 (Del. Ch. Dec. 8, 2025). — quoted in 2 document(s).
+  Derge v. D&H United Fueling Solutions, Inc., C.A. No. 2025-0087-BWD, slip op.
+  at 19 (Del. Ch. Dec. 8, 2025). — quoted in 2 document(s).
 citation: >-
-  Derge v. D&H United Fueling Sols., Inc., C.A. No. 2025-0087-BWD, slip op. at
-  12 (Del. Ch. Dec. 8, 2025).
+  Derge v. D&H United Fueling Solutions, Inc., C.A. No. 2025-0087-BWD, slip op.
+  at 19 (Del. Ch. Dec. 8, 2025).
 resource: >-
   https://www.courtlistener.com/opinion/10749078/william-brian-derge-v-dh-united-fueling-solutions-inc/
 timestamp: '2026-06-12'
@@ -22,7 +22,7 @@ tags:
 
 # Derge v. D&H United Fueling Solutions, Inc.
 
-*Derge v. D&H United Fueling Sols., Inc., C.A. No. 2025-0087-BWD, slip op. at 12 (Del. Ch. Dec. 8, 2025).*
+*Derge v. D&H United Fueling Solutions, Inc., C.A. No. 2025-0087-BWD, slip op. at 19 (Del. Ch. Dec. 8, 2025).*
 
 Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements legal practice library.
 
@@ -45,6 +45,15 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 - source_cards: `derge-substantial-consideration`
 - cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
 - link_to_source: <https://www.courtlistener.com/opinion/10749078/william-brian-derge-v-dh-united-fueling-solutions-inc/#:~:text=Plaintiff%20received%20substantial%20consideration,conditioned%20on%20his%20agreement%20to%20the%20Non%2DCompete.>
+
+### derge-v-d-h-united-fueling-solutions-inc-the-record-here-shows-that-tanknology-4e7e58f2 {#derge-v-d-h-united-fueling-solutions-inc-the-record-here-shows-that-tanknology-4e7e58f2}
+
+> The record here shows that Tanknology conducted business across the United States and internationally, and that, as COO, Plaintiff had responsibility over operations across all markets. Thus, Defendants have a legitimate business interest in the protected area.
+
+- supports: `sale-of-business`
+- source_cards: `derge-acquired-market-scope`
+- cited_by: [Non-Competes in Delaware](../non-compete/us/delaware.md)
+- link_to_source: <https://www.courtlistener.com/opinion/10749078/william-brian-derge-v-dh-united-fueling-solutions-inc/#:~:text=The%20record%20here%20shows%20that,interest%20in%20the%20protected%20area.>
 
 ### derge-v-d-h-united-fueling-solutions-inc-the-record-here-shows-that-tanknology-7ede5c70 {#derge-v-d-h-united-fueling-solutions-inc-the-record-here-shows-that-tanknology-7ede5c70}
 

@@ -26,7 +26,7 @@ A question-by-question summary of Florida wage and hour law, covering the voter-
 
 **Short answer.** Florida’s statewide minimum wage has been $15.00 per hour since September 30, 2026, above the federal floor of $7.25. The first inflation-adjusted rate after the scheduled increases is calculated on September 30, 2027 and takes effect January 1, 2028. [^fl-const-art10-s24-schedule] [^fl-const-art10-s24-index] Florida generally preempts local minimum wages for private employers. [^fl-stat-218-077] Under the amendments effective September 30, 2026, political subdivisions generally may not use purchasing or contracting procedures to influence the wages or benefits their vendors and contractors provide or award preferences on either basis. [^fl-stat-218-077-contracting] [^fl-ch-2024-80-effective] Contracts entered into before that date are protected against impairment. [^fl-ch-2024-80-savings] The law retains exceptions for a subdivision’s own employees and conditions on direct tax abatements or subsidies. It also limits preemption to the extent necessary to resolve conflicts with federal funding requirements. [^fl-stat-218-077-exceptions]
 
-Because the floor lives in the constitution, no ordinary statute can lower it, and the annual step-ups happen automatically. Section 24 fixes the climb to $15.00 on a dollar-a-year schedule.
+Because the floor is in the Florida Constitution, an ordinary statute cannot lower it. Article X, section 24 raised the minimum wage by one dollar each year until it reached $15.00 on September 30, 2026.
 
 "Effective September 30th, 2021, the existing state Minimum Wage shall increase to $10.00 per hour, and then increase each September 30th thereafter by $1.00 per hour, until the Minimum Wage reaches $15.00 per hour on September 30th, 2026."[^fl-const-art10-s24-schedule]
 
@@ -58,7 +58,7 @@ For adults, break compensation is a matter of federal law: under the FLSA, short
 
 ## When is final pay due? {#final-pay}
 
-**Short answer.** Florida sets no statutory deadline for final pay. There is no Florida analogue to the accelerated final-pay statutes that make wages due on the day of discharge or within a fixed number of days; final wages are simply due on the next regular payday, and an employee who is shorted pursues the money as an ordinary unpaid-wage claim. Florida does make that claim worth bringing: Section 448.08 lets a court award attorney's fees and costs to the prevailing party in an action for unpaid wages, which is the state's main lever for enforcing any wage debt [^fl-stat-448-08].
+**Short answer.** Florida sets no general statutory deadline for final pay. An employee whose final wages are unpaid can pursue an unpaid-wage claim. Section 448.08 permits the court to award reasonable attorney’s fees and costs to the prevailing party in such a suit [^fl-stat-448-08].
 
 Because no statute accelerates the deadline, the timing question turns on the ordinary pay cycle rather than on the manner of separation — a discharge and a voluntary quit are treated the same.
 
@@ -116,7 +116,7 @@ And the construction clause tells Florida courts to follow federal interpretatio
 
 ## Is a tip credit allowed? {#tip-credit}
 
-**Short answer.** Yes, but only a partial one, capped below the full federal credit. Article X, section 24 lets an employer credit tips toward the minimum wage up to the amount of the allowable FLSA tip credit as it stood in 2003 [^fl-const-art10-s24-tipcredit]. Under the 2003 federal law that cap works out to $3.02 an hour (the $5.15 federal minimum then less the $2.13 tipped cash wage). Because the credit is frozen at that 2003 amount while the state minimum wage keeps rising, a tipped employee's minimum cash wage is the current Florida minimum minus $3.02 — $11.98 an hour since September 30, 2026 if the employer can claim the full credit, and far above the $2.13 federal tipped cash wage.
+**Short answer.** Yes, but only a partial one, capped below the full federal credit. Article X, section 24 lets an employer credit tips toward the minimum wage up to the amount of the allowable FLSA tip credit as it stood in 2003 [^fl-const-art10-s24-tipcredit]. Under the 2003 federal law that cap works out to $3.02 an hour (the $5.15 federal minimum then less the $2.13 tipped cash wage). Because the credit is fixed at the 2003 amount, an employer that can claim the full credit must pay the current Florida minimum wage minus $3.02. Since September 30, 2026, that has meant a cash wage of at least $11.98 an hour, compared with the $2.13 federal tipped cash wage.
 
 The constitutional cap is what distinguishes Florida from a full-federal-tip-credit state: the dollar amount of the credit is fixed, not a percentage of the current wage.
 
