@@ -20,7 +20,7 @@ When California businesses can sign and retain contracts electronically, which d
 
 **Short answer.** Under California’s Uniform Electronic Transactions Act (UETA), an electronic signature satisfies a signature requirement for an ordinary commercial contract when the parties agree to transact electronically [^ca-1633-7-recognition][^ca-1633-5-consent].
 
-A typed name or click can qualify if the signer adopts it with intent to sign and it is attached to or logically associated with the record [^ca-1633-2-intent]. Federal E-SIGN likewise recognizes electronic signatures in transactions in or affecting interstate or foreign commerce [^esign-7001-federal-recognition].
+A typed name or click can qualify if the signer adopts it with intent to sign and it is attached to or logically associated with the record [^ca-1633-2-intent]. For covered transactions in or affecting interstate or foreign commerce, the federal E-SIGN Act protects a contract from losing legal effect, validity, or enforceability solely because the parties used an electronic signature or record to form it. [^esign-7001-federal-recognition]
 
 ## Do the parties have to agree to sign electronically, and what shows that they did? {#consent-to-electronic}
 

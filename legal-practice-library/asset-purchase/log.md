@@ -1,5 +1,10 @@
 # Asset Purchase Update Log
 
+## 2026-12-10
+* **Update**: Name the corporation in the approval question (42825c4)
+* **Update**: Clarify answer openings and retain source qualifications after review (53e565c)
+* **Update**: Give the asset purchase guide focused answers and a related-articles rail (c746e11)
+
 ## 2026-11-06
 * **Update**: content: record Steven Obiajulu's review of the 12 AI-draft pages (5190c83)
 * **Update**: content(asset-purchase): link the template and checklists from the guides (#2319) (6a5a4fb)

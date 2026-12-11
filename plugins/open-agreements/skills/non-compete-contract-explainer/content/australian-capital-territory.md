@@ -2,7 +2,7 @@
 jurisdiction: "Australian Capital Territory, Australia"
 slug: australian-capital-territory
 countryCode: AU
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/australian-capital-territory · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in the Australian Capital Territory[^about]
 
@@ -57,10 +57,7 @@ This is the single most important practical point about restraint drafting in th
 
 The consequence was total failure of those clauses, not narrowing: each was, as a result of the breadth of the definition, not a reasonable restraint, and therefore invalid [^steadfast-embedded-invalid]. Mossop J did not decide what a reasonable version would have looked like and then trim the words to fit — that exercise is simply not available. An overbroad covenant whose breadth cannot be cleanly excised is at real risk of failing in its entirety rather than being narrowed by the court.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Because an Australian Capital Territory court will not read an overbroad restraint down to a reasonable level, draft scope, area, and duration to the minimum the legitimate interest actually requires. Above all, do not bury the breadth in a defined term that runs through every operative clause: where the unreasonable element sits inside an embedded definition, the clauses cannot be read down or severed and the restraint fails entirely [^steadfast-no-read-down]. Time-limit client definitions and tie them to the employee's own dealings [^steadfast-client-not-confined].
+A client definition limited to the clients the employee personally dealt with in a defined period addresses two defects in the *Steadfast* definition. That definition had no time limit and did not require the employee to have dealt personally with the client [^steadfast-client-not-confined].
 
 ## Are cascading or ladder restraint clauses valid in the Australian Capital Territory? {#cascading-clauses}
 
@@ -72,11 +69,6 @@ The cascade matters in the Territory for the same reason the embedded-definition
 
 Mossop J's own conclusion was that the 24-month period was reasonable having regard to the limited restraint area and the restraint's limitation to clients with whom the employee had direct dealings in the final 12 months of his employment [^steadfast-cascade-top-rung] — the length of the longest rung was tolerable precisely because the other dimensions of the clause were tightly drawn [^steadfast-duration-qualified]. The contrast with the failed restraint in the same case is the drafting lesson: a cascade of periods cannot rescue a clause whose unreasonable breadth sits inside an embedded definition, because that defect infects every rung and cannot be severed or read down [^steadfast-no-severance-cascade].
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A cascading clause is worth drafting in the Australian Capital Territory — the longest rung of a 24/18/12/6-month ladder was upheld in the Territory's leading case, with the duration justified by a narrow area and a tightly defined client pool [^steadfast-cascade-top-rung]. But cascade the periods, not the defect: if the unreasonable element is a broad defined term running through every rung, no rung survives, because the clauses carrying the definition cannot be read down or severed [^steadfast-no-severance-cascade].
-
 ## What legitimate interest must an employer show to enforce an Australian Capital Territory non-compete? {#legitimate-interest}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The recognised interests are the employer's client connection and goodwill and its confidential information, and both did real work in the Territory's leading case: the restraint upheld there was anchored to clients with whom the employee had direct dealings in his final year [^steadfast-direct-dealings], and the employee's misuse of confidential information was separately established [^steadfast-confidential-breach].
@@ -86,11 +78,6 @@ The dividing line is between protecting an asset and suppressing a rival. A cove
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-face-competition]
 
 Confidential information is a protectable interest in its own right, and *Steadfast* shows that it is also protected through other doctrines that operate alongside the restraint. Mossop J found the general manager in breach of his contractual confidentiality obligations for taking and deploying the company's information in the competitor's business [^steadfast-confidential-breach], and held his overall course of conduct to be a very clear breach of the fiduciary duties he owed his employer [^steadfast-fiduciary]. The practical point for drafters is that the interest has to be identified and real: an employer who cannot point to a genuine client connection, goodwill, or confidential-information interest cannot enforce the clause whatever its scope.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from joining or starting a competing business, without tying the restraint to a specific protectable interest, is the weakest position, because an employer is not entitled to protection against competition as such [^lindner-face-competition]. Anchor the restraint to the actual interest — in the Territory's leading case that meant clients the employee had personally dealt with in a defined recent window [^steadfast-direct-dealings] — and remember that confidentiality and fiduciary obligations protect information independently of the restraint [^steadfast-fiduciary].
 
 ## How long and how wide can an Australian Capital Territory non-compete be? {#reasonableness-factors}
 
@@ -128,11 +115,6 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No identified Territory authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. The validity of a restraint is assessed at the time the contract is made [^steadfast-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 
 The Territory's leading case is itself the best illustration of what happens instead. By the time *Steadfast* reached trial the restraint period had run out, and the claim for an injunction was not pressed because the period during which it might have operated had elapsed [^steadfast-injunction-elapsed]. The court did not extend or revive the restraint to compensate; it turned to money. Mossop J held that an account of profits was the most appropriate remedy because it most accurately responded to the wrongdoer's course of conduct and its consequences for the employer [^steadfast-account-remedy] — and ordered the competing vehicle to disgorge over $1.18 million in profits. In *Steadfast* itself, a breach that outlasted the restraint was answered by monetary relief rather than a longer restraint — the pattern an employer in that position should expect.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> No identified Australian Capital Territory authority validates tolling of the restraint period. Because validity is assessed at the time the contract is made, an automatic extension risks being treated as unreasonable [^steadfast-tested-at-contract-tolling]. In the Territory's leading case, the restraint period expired before trial and the injunction claim fell away; the court instead ordered an account of profits [^steadfast-injunction-elapsed][^steadfast-account-remedy]. The stated duration is therefore the period assessed at contracting, while a breach that outlasts it may give rise to damages or an account of profits.
 
 ## Do Australian Capital Territory restraint rules differ for contractors and business sales? {#contractors-and-sale}
 

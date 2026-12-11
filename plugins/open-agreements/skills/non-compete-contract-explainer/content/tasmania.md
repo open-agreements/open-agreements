@@ -2,7 +2,7 @@
 jurisdiction: "Tasmania, Australia"
 slug: tasmania
 countryCode: AU
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/tasmania · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/tasmania · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in Tasmania[^about]
 
@@ -55,12 +55,7 @@ The severance anchor in Tasmania is *Neville Jeffress Advertising Pty Ltd v Barl
 
 "It does not follow that the covenant fails in toto. The six separate provisions contained within the covenant which earlier I have identified each is a separate severable covenant."[^jeffress-no-toto]
 
-Zeeman J described the familiar blue-pencil label as misleading, and located the real question in the parties' own drafting: severance is possible where the covenant is expressed in terms which amount to a clear severance by the parties themselves, so that what is covenanted is substantially equivalent to a number of separate covenants [^jeffress-blue-pencil]. The exercise remains deletion, not rewriting — the severed parts must be independent of one another, the deletion must not change the meaning of what remains, and what is cut away must not be the main substance of the agreement. Applying that approach, the covenant survived only insofar as it protected the purchased client connection, and the injunction granted was confined accordingly [^jeffress-clients-only].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> Because a Tasmanian court will not read an overbroad restraint down to a reasonable level — severance works only where the parties' own drafting amounts to a clear severance into genuinely separate covenants [^jeffress-blue-pencil] — draft scope, area, and duration to the minimum the legitimate interest actually requires. Build the clause from separate, independently severable covenants rather than one sweeping prohibition, so that if the widest covenant is unreasonable a narrower one can still stand on its own [^jeffress-no-toto].
+In *Neville Jeffress Advertising Pty Ltd v Barlow (No 2)*, Zeeman J of the Supreme Court of Tasmania focused on how the parties drafted the restraint. A court can sever provisions if the drafting makes them effectively separate covenants [^jeffress-blue-pencil]. Severance permits deletion only. The removed parts must be independent, their removal must leave the remaining provisions with the same meaning, and the removed parts cannot be the main substance of the agreement [^jeffress-severance-conditions]. Applying that approach, the covenant survived only insofar as it protected the purchased client connection, and the injunction granted was confined accordingly [^jeffress-clients-only][^jeffress-no-toto].
 
 ## Are cascading or ladder restraint clauses valid in Tasmania? {#cascading-clauses}
 
@@ -72,11 +67,6 @@ The case concerned the general manager of a food wholesaler's southern Tasmanian
 
 The outcome matters as much as the arithmetic. The point of the structure is that the clause stands or falls covenant by covenant: because each combination was an independent severable covenant, the clause was not void if any one of the 8,190 covenants was reasonable [^bulk-any-one-reasonable]. Blow CJ determined that the clause was not void for uncertainty and not wholly void for unreasonableness, while expressly leaving open whether some of the individual covenants were too wide [^bulk-outcome]. The determination resolved only that preliminary validity issue — no injunction was granted at that stage, and it was not a final ruling that every rung of the ladder could be enforced.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A cascading clause is the practical answer to the absence of any read-down power in Tasmania, but the protection is conditional. The structure was upheld in *Bulk Frozen Foods Pty Ltd v Excell* because it was a genuine attempt to define the employer's need for protection, with severance agreed as a precaution [^bulk-genuine-attempt] — the reasoning Blow CJ adopted warns that the more numerous and mechanical the combinations, the more the exercise looks like leaving the court to make the parties' contract for them. Keep each rung a self-contained, plausibly reasonable covenant, and remember that surviving a validity attack still leaves each rung open to challenge as too wide [^bulk-outcome].
-
 ## What legitimate interest must an employer show to enforce a Tasmanian non-compete? {#legitimate-interest}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The Supreme Court of Tasmania has put the requirement in property terms: a restraint of trade is only valid if the covenantee has some property or interest that can be protected, such as confidential information or trade secrets [^bulk-property-interest].
@@ -85,12 +75,7 @@ The dividing line drawn in *Lindner v Murdock's Garage* is between protecting an
 
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-face-competition]
 
-*Bulk Frozen Foods Pty Ltd v Excell* shows what a sufficient interest looks like in practice. The departing general manager had been routinely supplied with information about the employer's customers, the products and quantities they bought, the prices they paid, profit margins, and supplier pricing across all of the company's food service branches, and Blow CJ was satisfied that the plaintiff had confidential information that could reasonably be protected by a restraint of trade provision in a contract of employment [^bulk-confidential-satisfied]. The flip side is equally settled: the general skill and knowledge a person acquires in their work is not property and will not be protected [^bulk-skill-not-property]. Zeeman J adopted the same principle in the Privy Council's formulation — the employee is entitled to use to the full any personal skill or experience even if acquired in the employer's service, and the employer's claim must rest on some advantage or asset inherent in the business that can fairly be regarded as its property [^jeffress-skill-experience].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from joining or starting a competing business, without tying the restraint to a specific protectable interest, is the weakest position, because an employer is not entitled to protection against competition as such [^lindner-face-competition]. Identify the actual interest — the customer connection, the goodwill, or the confidential information — and be ready to prove it with the kind of concrete evidence of customer, pricing, and margin information that carried the day in *Bulk Frozen Foods Pty Ltd v Excell* [^bulk-confidential-satisfied].
+*Bulk Frozen Foods Pty Ltd v Excell* shows what a sufficient interest looks like in practice. The departing general manager had been routinely supplied with information about the employer's customers, the products and quantities they bought, the prices they paid, profit margins, and supplier pricing across all of the company's food service branches, and Blow CJ was satisfied that the plaintiff had confidential information that could reasonably be protected by a restraint of trade provision in a contract of employment [^bulk-confidential-satisfied]. An employer should be ready to prove the protected interest with concrete evidence of this kind. The flip side is equally settled: the general skill and knowledge a person acquires in their work is not property and will not be protected [^bulk-skill-not-property]. Zeeman J adopted the same principle in the Privy Council's formulation — the employee is entitled to use to the full any personal skill or experience even if acquired in the employer's service, and the employer's claim must rest on some advantage or asset inherent in the business that can fairly be regarded as its property [^jeffress-skill-experience].
 
 ## How long and how wide can a Tasmanian non-compete be? {#reasonableness-factors}
 
@@ -132,11 +117,6 @@ The implication is that a more serious employer breach — a repudiatory termina
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Tasmanian authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Reasonableness is judged by reference to the circumstances at the time of the contract [^bulk-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 
 Because validity is fixed at the date of contract, a drafting device that extends the period by the length of any breach pushes the effective duration beyond what was assessed as reasonable at the outset, and there is no Tasmanian authority validating it. Australian courts tend to treat rolling or indefinite restraints with suspicion and to prefer addressing a breach through a tailored injunction or damages rather than by extending the restraint period. The safer assumption is that the stated period is the maximum the employer can rely on.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> No Tasmanian authority validates tolling of the restraint period. Because reasonableness is judged at the time of the contract, an automatic extension risks being treated as unreasonable [^bulk-tested-at-contract-tolling]. The stated duration is the period assessed for reasonableness, while an actual breach may give rise to an injunction or damages claim.
 
 ## How does Tasmania treat customer non-solicitation covenants? {#customer-non-solicitation}
 
@@ -184,6 +164,8 @@ Because this is a future legislative matter, employers should treat the timeline
 [^jeffress-clients-only]: **Neville Jeffress Advertising Pty Ltd v Barlow (No 2)** — "I hold that severance is possible. Insofar as the Clients are concerned, but not otherwise, the covenant is valid in respect of the period of three years from the date of the termination of the employment of the defendant." *Neville Jeffress Advertising Pty Ltd v Barlow (No 2) [1993] TASSC 113 (Zeeman J).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/1993/113.html>
 
 [^jeffress-no-toto]: **Neville Jeffress Advertising Pty Ltd v Barlow (No 2)** — "It does not follow that the covenant fails in toto. The six separate provisions contained within the covenant which earlier I have identified each is a separate severable covenant." *Neville Jeffress Advertising Pty Ltd v Barlow (No 2) [1993] TASSC 113 (Zeeman J).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/1993/113.html>
+
+[^jeffress-severance-conditions]: **Neville Jeffress Advertising Pty Ltd v Barlow (No 2)** — "The tests for severance have been stated as being whether ‘(1) the severed parts are independent of one another and are substantially equivalent to a number of separate covenants; (2) the severance can be effected without affecting the meaning of the part remaining; and (3) the excess to be severed is not a part of the main purport and substance of the agreement’ (Halsbury, 4th edn, vol47, par62)." *Neville Jeffress Advertising Pty Ltd v Barlow (No 2) [1993] TASSC 113 (Zeeman J).* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/1993/113.html>
 
 [^bulk-8190]: **Bulk Frozen Foods Pty Ltd v Excell** — "The result, as pointed out by senior counsel for the defendant, is that the parties entered into not one covenant, but 8,190 separate covenants. That figure is calculated by multiplying together the number of specified capacities (7), the number of specified businesses or activities (15), the number of specified areas (13), and the number of periods (6): 7 x 15 x 13 x 6 = 8,190." *Bulk Frozen Foods Pty Ltd v Excell [2014] TASSC 58 (Blow CJ), recording a submission of senior counsel for the defendant.* <https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/tas/TASSC/2014/58.html>
 

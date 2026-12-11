@@ -40,7 +40,7 @@ An employee non-compete escapes that rule only if it fits the employee exception
 
 The exceptions are listed in § 8-1-190(b). They are the entire universe of allowed restraints; anything that does not fit one of the six is void. The employee-facing categories carry the most-cited duration presumptions.
 
-For a covenant by a seller of a business's goodwill, a restraint of one year or less is presumed reasonable [^ala-8-1-190-sale][^ala-8-1-190-sale-goodwill]. The customer non-solicitation exception reaches only *current* customers, not former or merely prospective ones, and for such a covenant the presumed-reasonable period is eighteen months or as long as post-separation consideration is paid, whichever is greater.
+For a covenant by a seller of a business's goodwill, a restraint of one year or less is presumed reasonable [^ala-8-1-190-sale][^ala-8-1-190-sale-goodwill]. The customer non-solicitation exception reaches only current customers. Its presumed-reasonable period is eighteen months or as long as post-separation consideration is paid, whichever is greater [^ala-8-1-190-nonsolicit]. Section 8-1-191(a)(3) lists relationships with specific prospective customers as a protectable interest. That does not expand the exception beyond current customers [^ala-nonsolicit-prospect-interest][^ala-8-1-190-nonsolicit]. In *McGriff*, a federal district court said in a footnote it was inclined to find the prospective-client restriction void. It declined to decide enforceability of the restrictive provisions where the employer did not show likely breach [^mcgriff-prospective-footnote][^mcgriff-customer-breach].
 
 "Restraints of 18 months or for as long as post-separation consideration is paid for such agreement, whichever is greater, are presumed to be reasonable."[^ala-8-1-190-nonsolicit]
 
@@ -89,13 +89,15 @@ The Court rejected the employer's arguments that mutual assent shown by conduct,
 
 ## When does an Alabama non-compete have to be signed relative to employment? {#timing-of-signing}
 
-**Short answer.** Under Alabama's predecessor statute, a non-compete signed before employment began was void and stayed void once employment started, as the Alabama Supreme Court held in *Pitney Bowes v. Berney Office Solutions* [^pitney-timing]. In our review we found no decision under the 2016 Act addressing the point.
+**Short answer.** Under Alabama's predecessor statute, a non-compete signed before employment began was void and stayed void once employment started, as the Alabama Supreme Court held in *Pitney Bowes v. Berney Office Solutions* [^pitney-timing]. A federal court later reasoned in dicta that the rule likely carries over to the current Act [^awp-timing-dicta].
 
 This is a timing trap that predates the 2016 Act but remains a live drafting risk. In *Pitney Bowes, Inc. v. Berney Office Solutions*, an employee signed a non-compete before the acquiring company became his employer, and the company tried to enforce it after the acquisition closed about a month later. The Court refused.
 
 "The voidness of the agreement in this case did not disappear when Pitney employed Morris almost a month after the signing."[^pitney-timing]
 
 *Pitney Bowes* construed the former § 8-1-1, but the employee exceptions in the current Act are written the same relationship-first way: § 8-1-190(b)(4) and (b)(5) allow a covenant by an *agent, servant, or employee of a commercial entity* with *such entity*, which presupposes an existing employment relationship at signing. The case also disposes of a common argument that paying for the covenant cures the problem; the Court explained the statute already assumes the covenant is supported by consideration [^pitney-consideration]. That is why Alabama treats continued employment of an existing employee as adequate consideration, while a payment cannot rescue a covenant that is void for a different reason.
+
+In *AWP, Inc. v. Foose*, the federal court assumed validity and enforceability for the motion and denied preliminary relief because the plaintiffs did not show likely breach under Ohio or Alabama law [^awp-assumed-validity][^awp-no-likely-breach]. Its discussion of the Alabama signing rule was dicta [^awp-timing-dicta][^awp-no-likely-breach].
 
 > [!NOTE]
 > **Practice note.**
@@ -148,6 +150,8 @@ So a professional cannot be barred from practicing, but conduct outside that pra
 
 Many non-compete forms add a tolling or extension clause so the employer gets the full restricted period even if the former employee competes during it. Alabama has no statute or controlling case on whether such a clause is enforceable, so this is an open question that calls for caution rather than confidence.
 
+In *Rogers v. Burch Corp.*, the Alabama Supreme Court dismissed an appeal from a preliminary nonsolicitation injunction as moot after the contractual restraint expired [^rogers-nonsolicit-moot]. The decision did not resolve whether a contractual tolling clause could extend a restraint under the current Act.
+
 The statutory text is the best available guide. The employee exception presumes a restraint of two years or less to be reasonable.
 
 "Restraints of two years or less are presumed to be reasonable."[^q8-ala-8-1-190-2yr]
@@ -188,14 +192,16 @@ Because the legislature labeled its restrictive-covenant rules fundamental publi
 >
 > Do not count on a Delaware, Florida, or other foreign choice-of-law clause to make an otherwise void Alabama covenant enforceable. Section 8-1-197 designates the Act as fundamental public policy and directs courts to apply Alabama law instead of a conflicting foreign law, so a choice-of-law workaround is unreliable for covenants Alabama would void [^ala-8-1-197-govern].
 
-## What does federal law require a non-compete or confidentiality agreement in Alabama to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
+## What notice and disclosure rules apply to a non-compete or confidentiality agreement in Alabama? {#federal-notices-and-pay-discussion}
 
 **Short answer.** An employee confidentiality, non-compete, or invention assignment agreement signed or updated now that governs trade secrets or other confidential information must give the Defend Trade Secrets Act whistleblower-immunity notice, and for employees the National Labor Relations Act covers, Section 7 of that Act protects concerted activity, including joining together over pay and working conditions, that a broad confidentiality clause can restrict.[^dtsa-notice-duty][^nlra-section-7-rights][^nlrb-wages-working-conditions]
 The employer may satisfy the notice duty by cross-referencing a qualifying policy document provided to the employee, but an employer that omits the notice may not be awarded exemplary damages or attorney fees under the Defend Trade Secrets Act in an action against an employee who was not given notice.[^dtsa-notice-policy-cross-reference][^dtsa-notice-noncompliance]
 
 The notice describes a federal immunity: an individual cannot be held liable under federal or state trade-secret law for disclosing a trade secret in confidence to a government official or an attorney solely to report or investigate a suspected violation of law, or in a court filing made under seal.[^dtsa-immunity-scope] For an agreement signed or updated now, the duty to give that notice reaches any agreement with an employee that governs trade secrets or other confidential information, whatever else the agreement does.[^dtsa-notice-duty]
 
-Section 7 gives employees the National Labor Relations Act covers a statutory right to engage in concerted activity for mutual aid or protection, including joining together to improve pay and working conditions. For employees the Act covers, the Board's work-rule standard adopted in 2023 makes a rule presumptively unlawful if it has a reasonable tendency to chill employees from exercising their Section 7 rights; an employer can rebut that presumption only by showing a legitimate and substantial business interest it cannot serve with a more narrowly tailored rule.[^nlra-section-7-rights][^nlrb-wages-working-conditions][^stericycle-work-rule-standard] The 2023 standard may change, but the Section 7 right it enforces is statutory. State law may add its own requirements for the same clauses.
+Section 7 gives employees the National Labor Relations Act covers a statutory right to engage in concerted activity for mutual aid or protection, including joining together to improve pay and working conditions. For employees the Act covers, the Board's work-rule standard adopted in 2023 makes a rule presumptively unlawful if it has a reasonable tendency to chill employees from exercising their Section 7 rights; an employer can rebut that presumption only by showing a legitimate and substantial business interest it cannot serve with a more narrowly tailored rule.[^nlra-section-7-rights][^nlrb-wages-working-conditions][^stericycle-work-rule-standard] The 2023 standard may change, but the Section 7 right it enforces is statutory.
+
+For agreements entered into, executed, or amended on or after October 1, 2026, Trey’s Law voids provisions that bar disclosure of an act of sexual abuse or related facts to another person or entity. The rule reaches employment, confidentiality, settlement, and other agreements. It applies only to the abuse-related terms and leaves other terms, including compensation, unaffected [^al-treys-law-disclosure].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -226,6 +232,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^ala-8-1-190-nonsolicit]: **Ala. Code § 8-1-190** — "Restraints of 18 months or for as long as post-separation consideration is paid for such agreement, whichever is greater, are presumed to be reasonable." *Ala. Code § 8-1-190(b)(5).* <https://alison.legislature.state.al.us/code-of-alabama/8-1-190>
 
+[^ala-nonsolicit-prospect-interest]: **Ala. Code § 8-1-191** — "Commercial relationships or contacts with specific prospective or existing customers, patients, vendors, or clients." *Ala. Code § 8-1-191(a)(3).* <https://alison.legislature.state.al.us/code-of-alabama/8-1-191>
+
+[^mcgriff-prospective-footnote]: **McGriff, Seibels & Williams, Inc. v. Sparks** — "Under § 8-1-190, the court would be inclined to find that the provision of Mr. McMahan’s Agreement prohibiting solicitation of prospective clients is void because § 8-1-190(b)(5) expressly contemplates only restrictions on an employee’s ability to solicit his former employer’s current customers." *McGriff, Seibels & Williams, Inc. v. Sparks, No. 2:19-cv-01196-ACA, Doc. 61, at 42 n.9 (N.D. Ala. Sept. 23, 2019).* <https://www.govinfo.gov/content/pkg/USCOURTS-alnd-2_19-cv-01196/pdf/USCOURTS-alnd-2_19-cv-01196-2.pdf>
+
+[^mcgriff-customer-breach]: **McGriff, Seibels & Williams, Inc. v. Sparks** — "Given the breadth of the prohibitions, the court doubts that many of the provisions are enforceable, but it need not address that question at this stage because, to obtain preliminary injunctive relief based on alleged breaches of the provisions, MSW must show a substantial likelihood of success on the merits of its claim that Defendants have actually breached them. It has not done so." *McGriff, Seibels & Williams, Inc. v. Sparks, No. 2:19-cv-01196-ACA, Doc. 61, at 36 (N.D. Ala. Sept. 23, 2019).* <https://www.govinfo.gov/content/pkg/USCOURTS-alnd-2_19-cv-01196/pdf/USCOURTS-alnd-2_19-cv-01196-2.pdf>
+
 [^ala-8-1-191-customers]: **Ala. Code § 8-1-191** — "Commercial relationships or contacts with specific prospective or existing customers, patients, vendors, or clients." *Ala. Code § 8-1-191(a)(3).* <https://alison.legislature.state.al.us/code-of-alabama/8-1-191>
 
 [^ala-8-1-191-jobskills]: **Ala. Code § 8-1-191** — "Job skills in and of themselves, without more, are not protectable interests." *Ala. Code § 8-1-191(b).* <https://alison.legislature.state.al.us/code-of-alabama/8-1-191>
@@ -240,7 +252,13 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^pitney-timing]: **Pitney Bowes, Inc. v. Berney Office Solutions** — "The voidness of the agreement in this case did not disappear when Pitney employed Morris almost a month after the signing." *Pitney Bowes, Inc. v. Berney Office Solutions, 823 So. 2d 659 (Ala. 2001).* <https://www.courtlistener.com/opinion/1099624/pitney-bowes-inc-v-berney-office-solutions/#:~:text=The%20voidness%20of%20the%20agreement,a%20month%20after%20the%20signing.>
 
+[^awp-timing-dicta]: **AWP, Inc. v. Foose** — "Because the new statute also requires that a party to a contract presently be an ‘agent, servant, or employee,’ or the associated ‘entity,’ Pitney Bowes' logic likely carries over and continues to apply." *AWP, Inc. v. Foose, No. 5:25-CV-00782-M-BM, ECF No. 21, at 7 n.5 (E.D.N.C. June 29, 2026).* <https://cases.justia.com/federal/district-courts/north-carolina/ncedce/5%3A2025cv00782/223468/21/0.pdf>
+
 [^pitney-consideration]: **Pitney Bowes, Inc. v. Berney Office Solutions** — "This statute, however, presupposes noncompete agreements supported by consideration." *Pitney Bowes, Inc. v. Berney Office Solutions, 823 So. 2d 659 (Ala. 2001).* <https://www.courtlistener.com/opinion/1099624/pitney-bowes-inc-v-berney-office-solutions/#:~:text=This%20statute%2C%20however%2C%20presupposes%20noncompete%20agreements%20supported%20by%20consideration.>
+
+[^awp-assumed-validity]: **AWP, Inc. v. Foose** — "Regardless of whether Ohio or Alabama law is applied, and assuming for the sake of argument that the Agreement is valid and enforceable, Plaintiffs would have to prove that Foose likely violated the terms of the Agreement." *AWP, Inc. v. Foose, No. 5:25-cv-782, ECF No. 21, at 8 (E.D.N.C.).* <https://cases.justia.com/federal/district-courts/north-carolina/ncedce/5%3A2025cv00782/223468/21/0.pdf>
+
+[^awp-no-likely-breach]: **AWP, Inc. v. Foose** — "From the evidence presented thus far, Plaintiffs have not met that burden." *AWP, Inc. v. Foose, No. 5:25-CV-00782-M-BM, ECF No. 21, at 8 (E.D.N.C. June 29, 2026).* <https://cases.justia.com/federal/district-courts/north-carolina/ncedce/5%3A2025cv00782/223468/21/0.pdf>
 
 [^ala-8-1-193-reform]: **Ala. Code § 8-1-193** — "If a contractually specified restraint is overly broad or unreasonable in its duration, a court may void the restraint in part and reform it to preserve the protectable interest or interests." *Ala. Code § 8-1-193.* <https://alison.legislature.state.al.us/code-of-alabama/8-1-193>
 
@@ -259,6 +277,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q8-ala-8-1-190-2yr]: **Ala. Code § 8-1-190** — "Restraints of two years or less are presumed to be reasonable." *Ala. Code § 8-1-190(b)(4).* <https://alison.legislature.state.al.us/code-of-alabama/8-1-190>
 
 [^q8-ala-8-1-193-reform]: **Ala. Code § 8-1-193** — "If a contractually specified restraint is overly broad or unreasonable in its duration, a court may void the restraint in part and reform it to preserve the protectable interest or interests." *Ala. Code § 8-1-193.* <https://alison.legislature.state.al.us/code-of-alabama/8-1-193>
+
+[^rogers-nonsolicit-moot]: **Rogers v. Burch Corp.** — "That is, there is nothing justiciable concerning the preliminary injunction because the nonsolicitation clause in the employment agreement expired, at the latest, on December 6, 2019." *Rogers v. Burch Corp., No. 1190088, slip op. at pages 14 and 15 (Ala. June 26, 2020).* <https://acis.alabama.gov/displaydocs.cfm?event=5SN0LXN82&no=1026547>
 
 [^ala-8-1-194]: **Ala. Code § 8-1-194** — "The party seeking enforcement of the covenant has the burden of proof on every element." *Ala. Code § 8-1-194.* <https://alison.legislature.state.al.us/code-of-alabama/8-1-194>
 
@@ -285,5 +305,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[^al-treys-law-disclosure]: **Ala. Act 2026-63 (Trey’s Law)** — "Any provision of a nondisclosure agreement, confidentiality agreement, employment agreement, settlement agreement, or any other type of agreement that prohibits an individual or entity from disclosing an act of sexual abuse or facts related to an act of sexual abuse to another individual or entity is void and unenforceable. (2) This subsection shall apply to any agreement entered into, executed, or amended on or after October 1, 2026, and shall apply solely to elements of an agreement related to the act of sexual abuse and shall not apply to other aspects of an agreement, including, but not limited to, compensation." *Ala. Act 2026-63, §§ 3(b), 4 (Ala. Code § 6-5-861(b)).* <https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB30-enr.pdf>
 
 [Directory index](index.md)

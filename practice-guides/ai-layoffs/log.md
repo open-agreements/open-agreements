@@ -1,5 +1,8 @@
 # AI Layoffs Update Log
 
+## 2026-12-10
+* **Update**: Update the Rollins consent order and Wisconsin training repayment (31482b3)
+
 ## 2026-12-04
 * **Update**: search: topic synonyms, one-edit typo tier and an honest empty state (#4071) (a1935a1)
 * **Update**: search: keep reader synonyms in content/search-synonyms.json, not guide frontmatter (aa6ed1d)

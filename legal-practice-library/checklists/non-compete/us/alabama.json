@@ -496,7 +496,7 @@
         "sectionId": "timing-and-execution-acknowledgements",
         "itemNumber": "3.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/alabama#acknowledge-timing",
-        "requirementGuidance": "The timing acknowledgement should establish two facts: that the employment relationship existed when the covenant was signed, and what consideration supported it. Alabama requires adequate consideration as a formation element, treats continued employment of an existing employee as adequate, and — the trap — holds that paying for a covenant cannot rescue one signed before the relationship began, because the statute already presupposes consideration.",
+        "requirementGuidance": "The timing acknowledgement should establish two facts: that the employment relationship existed when the covenant was signed, and what consideration supported it. Alabama requires adequate consideration as a formation element, treats continued employment of an existing employee as adequate, and — the trap — holds that paying for a covenant cannot rescue one signed before the relationship began, because the statute already presupposes consideration. The federal court in AWP reasoned in dicta that the relationship-at-signing rule likely carries over to the current Alabama Act.",
         "variants": [],
         "sources": [
           {
@@ -522,6 +522,17 @@
             "verbatimQuote": "This statute, however, presupposes noncompete agreements supported by consideration.",
             "date": "2001-12-21",
             "anchor": "https://openagreements.org/checklists/non-compete/us/alabama#src-pitney-consideration-timing"
+          },
+          {
+            "sourceId": "awp-checklist-signing",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "AWP, Inc. v. Foose",
+            "citation": "AWP, Inc. v. Foose, No. 5:25-CV-00782-M-BM, ECF No. 21, at 7 n.5 (E.D.N.C. June 29, 2026).",
+            "url": "https://cases.justia.com/federal/district-courts/north-carolina/ncedce/5%3A2025cv00782/223468/21/0.pdf",
+            "proposition": "In dicta, the federal court reasoned that the relationship-at-signing rule likely carries forward under the current Alabama statute.",
+            "verbatimQuote": "Because the new statute also requires that a party to a contract presently be an \"agent, servant, or employee,\" or the associated \"entity,\" Pitney Bowes' logic likely carries over and continues to apply.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/alabama#src-awp-checklist-signing"
           }
         ]
       },
@@ -1088,7 +1099,7 @@
         "sectionId": "assignment-and-successors",
         "itemNumber": "16.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/alabama#address-assignment-and-successors",
-        "requirementGuidance": "Confirm employer-side assignability to successors and that the worker cannot assign. Then note the Alabama-specific caution for deal teams: a covenant signed before the employer-employee relationship with the new entity existed has been held void, and later employment did not cure it — so after an acquisition that changes the employing entity, the safe course is a fresh, fully signed covenant rather than reliance on the assignment clause alone.",
+        "requirementGuidance": "Confirm employer-side assignability to successors and that the worker cannot assign. Then note the Alabama-specific caution for deal teams: a covenant signed before the employer-employee relationship with the new entity existed has been held void, and later employment did not cure it — so after an acquisition that changes the employing entity, the safe course is a fresh, fully signed covenant rather than reliance on the assignment clause alone. The federal court in AWP reasoned in dicta that the relationship-at-signing rule likely carries over to the current Alabama Act.",
         "variants": [],
         "sources": [
           {
@@ -1103,6 +1114,17 @@
             "verbatimQuote": "The voidness of the agreement in this case did not disappear when Pitney employed Morris almost a month after the signing.",
             "date": "2001-12-21",
             "anchor": "https://openagreements.org/checklists/non-compete/us/alabama#src-pitney-timing-assignment"
+          },
+          {
+            "sourceId": "awp-checklist-assignment",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "AWP, Inc. v. Foose",
+            "citation": "AWP, Inc. v. Foose, No. 5:25-CV-00782-M-BM, ECF No. 21, at 7 n.5 (E.D.N.C. June 29, 2026).",
+            "url": "https://cases.justia.com/federal/district-courts/north-carolina/ncedce/5%3A2025cv00782/223468/21/0.pdf",
+            "proposition": "In dicta, the federal court reasoned that the relationship-at-signing rule likely carries forward under the current Alabama statute.",
+            "verbatimQuote": "Because the new statute also requires that a party to a contract presently be an \"agent, servant, or employee,\" or the associated \"entity,\" Pitney Bowes' logic likely carries over and continues to apply.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/alabama#src-awp-checklist-assignment"
           }
         ]
       },

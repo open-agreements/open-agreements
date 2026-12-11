@@ -2,7 +2,7 @@
 jurisdiction: "Utah"
 slug: utah
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/utah · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/utah · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Utah[^about]
 
@@ -31,7 +31,7 @@ Utah caps employee non-competes at one year under the Post-Employment Restrictio
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Utah enforces employee non-competes only if they satisfy both the common-law Rose Park reasonableness test and a hard one-year statutory cap, and it bans healthcare and veterinarian non-competes entered on or after May 6, 2026. |
 | **Main law or case** | Utah Code Ann. § 34-51-201(1)(a). England Logistics, Inc. v. Kelle's Transp. Serv., LLC, 2024 UT App 137. Utah Code Ann. § 34-51-201(1)(b). Utah Code Ann. § 34-51-201(3)(a). |
-| **Main exceptions** | Health-care worker & veterinarian bans (5% owner carve-out) from May 6, 2026; sale-of-business; reasonable severance; narrow broadcasting exception |
+| **Main exceptions** | Health care worker and veterinarian non-compete bans for agreements entered into on or after May 6, 2026. The veterinarian non-compete ban excepts veterinarians who own at least 5% of the business. Qualifying sale and reasonable severance exceptions apply to the one-year cap and the health-care ban. A separate broadcasting exception qualifies the one-year cap. |
 | **Can a court narrow it?** | No |
 | **Applies to contractors?** | — |
 | **Restriction extended during a breach?** | No safe extension — one-year cap runs from separation; equitable tolling within the cap open |
@@ -114,6 +114,8 @@ This asymmetric fee-shifting is the teeth of the Act. It applies not only to non
 **Short answer.** The one-year cap does not, but the penalty can. The Act's definition of a *non-compete agreement* expressly excludes nonsolicitation, nondisclosure, and confidentiality agreements, so those covenants are not bound by the one-year cap and instead answer to the common-law reasonableness test [^carve-definition][^carve-exclusion].
 
 The statutory non-compete is narrow: an agreement that the employee will not compete by providing a product, process, or service similar to the employer's [^carve-definition]. Because non-solicits and NDAs fall outside that definition, they can run longer than a year, but a clause that is a non-compete in everything but name can still be treated as one and pulled back under the cap.
+
+Section 34-51-206 separately voids statutory nonsolicitation agreements that a person and a veterinarian enter into on or after May 6, 2026 [^ut-vet-nonsolicit].
 
 The carve-out is from the one-year cap, not from the Act's enforcement penalty. If an employer pursues and loses an enforcement action on a nondisclosure clause or nonsolicitation agreement, § 34-51-301 still shifts the employee's arbitration costs, attorney fees, and actual damages onto the employer [^carve-fee-shift].
 
@@ -230,6 +232,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^carve-definition]: **Utah Code § 34-51-102** — "‘Non-compete agreement’ means an agreement, written or oral, between an employer and employee under which the employee agrees that on or after the day on which the employer no longer employs the employee, the employee, either alone or as an employee of another person, will not compete with the employer in providing a product, process, or service that is similar to the employer's product, process, or service." *Utah Code Ann. § 34-51-102(8)(a).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S102.html>
 
 [^carve-exclusion]: **Utah Code § 34-51-102** — "‘Non-compete agreement’ does not include: (i) a nonsolicitation agreement; (ii) a nondisclosure agreement; or (iii) a confidentiality agreement." *Utah Code Ann. § 34-51-102(8)(b).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S102.html>
+
+[^ut-vet-nonsolicit]: **Utah Code § 34-51-206** — "(1) On or after May 6, 2026, a person and a veterinarian may not enter into a nonsolicitation agreement. (2) A nonsolicitation agreement that violates this section is void." *Utah Code § 34-51-206, effective May 6, 2026 (2026 Utah Laws ch. 66).* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S206.html?v=C34-51-S206_2026050620260506>
 
 [^carve-fee-shift]: **Utah Code § 34-51-301** — "the employer is liable for the employee's: (1) costs associated with arbitration; (2) attorney fees and court costs; and (3) actual damages." *Utah Code Ann. § 34-51-301.* <https://le.utah.gov/xcode/Title34/Chapter51/34-51-S301.html>
 

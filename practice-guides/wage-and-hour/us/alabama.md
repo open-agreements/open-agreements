@@ -22,8 +22,6 @@ tags:
 
 A plain-language guide for Alabama employers and workers explaining that Alabama has no state minimum wage rate, no state overtime rule for private employers, and no general payday or final-pay statute, so the federal Fair Labor Standards Act supplies the wage floor, overtime rule, and tip credit, while the Alabama Uniform Minimum Wage and Right-to-Work Act sets no wage rate and instead bars counties and cities from requiring wages or benefits beyond state or federal law, alongside Alabama's narrow rules on child-labor breaks, transportation-company paydays, recordkeeping, equal pay, and the two-year deadline for wage actions.
 
-This note covers minimum wage, overtime, breaks, final pay, pay frequency, worker classification, tip credits, and enforcement for Alabama employers and workers. Each answer says whether a rule comes from Alabama law or from the federal Fair Labor Standards Act, and where Alabama has no rule on a point, it says so.
-
 ## What is the minimum wage? {#minimum-wage}
 
 **Short answer.** Alabama sets no state minimum wage rate, so an Alabama worker covered by the Fair Labor Standards Act is generally owed the federal minimum wage of $7.25 an hour [^aldol-guidance-mw] [^usc-29-206-a]. That rate is federal law, not an Alabama rate. It applies to an employee who, in any workweek, is engaged in commerce or in the production of goods for commerce, or who is employed in an enterprise engaged in commerce or in the production of goods for commerce [^usc-29-206-a].

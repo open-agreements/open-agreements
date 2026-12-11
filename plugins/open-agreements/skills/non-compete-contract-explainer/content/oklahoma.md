@@ -2,7 +2,7 @@
 jurisdiction: "Oklahoma"
 slug: oklahoma
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/oklahoma · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/oklahoma · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/oklahoma.
@@ -34,11 +34,11 @@ Oklahoma voids employee non-compete agreements by statute and allows only narrow
 | **Are non-competes enforceable?** | Employee non-competes banned |
 | **Bottom line** | Oklahoma voids employee non-competes by statute, permitting only narrow carve-outs for direct customer non-solicitation, employee anti-raiding, and sale-of-business or partnership-dissolution covenants. |
 | **Main law or case** | Okla. Stat. tit. 15, § 217. |
-| **Main exceptions** | Sale of goodwill (§ 218); partnership dissolution (§ 219); direct customer non-solicit (§ 219A); employee anti-raiding (§ 219B); trade-secret clauses outside the ban |
+| **Main exceptions** | Sale of goodwill (§ 218); partnership dissolution (§ 219); direct customer non-solicit (§ 219A); workforce non-solicitation (§ 219B); trade-secret clauses outside the ban |
 | **Can a court narrow it?** | No |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Not addressed |
-| **Maximum length set by law** | No statutory limit on the ban; sale covenants limited to a county and contiguous counties |
+| **Maximum length set by law** | Not applicable to banned employee non-competes. |
 
 ## Are employee non-compete agreements enforceable in Oklahoma? {#employee-non-compete-enforceability}
 
@@ -78,7 +78,7 @@ Second, even a covenant that tracks the statutory language must still be reasona
 
 ## Can an Oklahoma employer restrict soliciting its employees? {#employee-nonsolicitation}
 
-**Short answer.** Yes. 15 O.S. § 219B expressly allows an employee anti-raiding covenant that bars a former employee from soliciting the employer's employees or independent contractors — and, unlike the customer rule, it may reach *direct or indirect* solicitation [^stat-219b-antiraid].
+**Short answer.** Yes. Under 15 O.S. § 219B, an employee or independent contractor may agree to refrain from soliciting that person’s or business’s employees or independent contractors to become employees or contractors of another person or business. The provision covers direct or indirect and active or inactive solicitation [^stat-219b-antiraid].
 
 Section 219B was enacted to give employers broader protection for their workforce than § 219A gives them for their customers. It removes employee-anti-raiding clauses from the general restraint-of-trade prohibition altogether [^stat-219b-antiraid].
 
@@ -91,7 +91,7 @@ Section 219B was enacted to give employers broader protection for their workforc
 
 ## Are non-competes tied to the sale of a business enforceable in Oklahoma? {#sale-of-business}
 
-**Short answer.** Yes, within statutory limits. Under 15 O.S. § 218 the seller of a business's goodwill may agree not to compete within a specified county and contiguous counties, or a specified city or town. A parallel rule in § 219 allows the same on the dissolution of a partnership [^stat-218-goodwill][^stat-219-partners].
+**Short answer.** Yes. Under 15 O.S. § 218, a seller of goodwill may agree to refrain from carrying on a similar business in a specified county and adjoining counties or in a specified city or town or part of it. The restriction applies for as long as the buyer or a successor in title to the goodwill carries on a like business there [^stat-218-goodwill]. Separately, § 219 permits a similar geographic restriction on partners on or in anticipation of dissolution [^stat-219-partners].
 
 This is the most important practical exception, and Oklahoma courts enforce it [^berry-218-goodwill].
 

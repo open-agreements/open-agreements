@@ -1,5 +1,12 @@
 # AI Policies Update Log
 
+## 2026-12-10
+* **Update**: Match the worker testimony and Washington directive to their wording (11afb2d)
+* **Update**: Clarify public employee protections and proposed refusal rights (1d11e3b)
+* **Update**: Restore Colorado legislative support for covered employment decisions (644e9d7)
+* **Update**: Restore prerendering for the AI-conditioning guide (c4a0963)
+* **Update**: Update when employers can require AI use at work (c8f282c)
+
 ## 2026-11-28
 * **Update**: company-aup-essentials: EU omnibus Reg. 2026/1744 moved the Annex III date, NLRB GC 23-02 rescinded, IDHR rules withdrawn (02b4481)
 * **Update**: topics: narrow claims the peer reviewer found unsupported (031bc79)

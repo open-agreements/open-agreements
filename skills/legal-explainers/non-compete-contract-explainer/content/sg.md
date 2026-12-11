@@ -2,7 +2,7 @@
 jurisdiction: "Singapore"
 slug: sg
 countryCode: SG
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/sg · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/sg · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/sg.
@@ -62,11 +62,6 @@ How real this requirement is was shown in 2025. In *FirstCom Academy Pte Ltd v O
 
 "The Restraint of Trade Clauses in Mr Chew's and Ms Leong's LOAs are unenforceable on account of FCA failing to prove that it has a legitimate proprietary interest which ought to be protected by way of a restraint of trade clause."[^firstcom-no-lpi]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from joining or starting a competing business, without tying the restraint to a specific protectable interest, is the weakest possible position. Identify the actual interest — the confidential information, the customer connection, or the workforce — and draft the restraint around it, because an employer who cannot prove a legitimate proprietary interest loses before reasonableness is even considered [^firstcom-no-lpi].
-
 ## Can a non-compete protect information an NDA already covers? {#confidentiality-overlap}
 
 **Short answer.** Usually not, without more. If the confidential information is already protected by a separate confidentiality clause, the employer must show the non-compete protects a legitimate interest *over and above* that information — otherwise the court treats the non-compete as a bare attempt to stifle competition and strikes it down [^shopee-over-and-above].
@@ -98,11 +93,6 @@ This is a sharp difference from jurisdictions that allow judicial reformation or
 "In other words, the court will not rewrite the contract for the parties."[^mf-blue-pencil]
 
 The practical consequence is that an employer cannot draft an aggressive clause and rely on a court to trim it to size. If the only way to save the covenant is to add words, substitute words, or reinterpret it more narrowly, the court will strike it down entirely. A cascading clause that offers the court a menu of progressively shorter durations does not solve this; as *MoneySmart* shows, that structure is itself treated as a red flag rather than a safe harbour [^ms-cascading-narrow].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> Do not rely on a Singapore court to narrow an overbroad non-compete. Draft each restriction at a scope you can defend as reasonable on its own, because the court can delete severable words but will not rewrite the clause or read it down, and an unreasonably wide covenant simply fails [^mf-blue-pencil].
 
 ## Are non-competes from a business sale treated differently? {#sale-of-business}
 
@@ -145,16 +135,16 @@ The *springboard* injunction, set out in *Goh Seng Heng v RSP Investments Pte Lt
 
 "The facts showed that the AM group had more than made out a prima facie case that confidential information had been misused by Dr Goh and Michelle to give an unfair advantage to Quikglow."[^springboard-goh]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Do not rely on a clause that purports to extend the non-compete by the length of any breach. No Singapore authority validates tolling of the restraint period, so treat the stated duration as the maximum, and pursue a springboard injunction if the real problem is an unfair head-start from misused confidential information [^springboard-goh].
-
 ## How is a Singapore non-compete enforced? {#enforcement-remedies}
 
-**Short answer.** Mainly by injunction — but only to enforce a covenant that is itself valid. The applicant must first show a serious question that the restraint is valid and enforceable, and that it has been or will be breached [^shopee-validity]; a signed non-compete does not get automatic interim enforcement merely because breach is alleged. Once validity is in view, a prohibitory injunction to restrain breach of a negative covenant is granted comparatively readily [^rga-injunction]. Money damages are also available in principle, but in practice they are hard to win because the employer must prove the loss its breach caused [^tky-damages].
+**Short answer.** An employer seeking an ordinary interim injunction must raise serious questions about the covenant’s validity, enforceability and breach. The court then asks whether damages would adequately compensate the employer and, if damages would be inadequate or their adequacy is doubtful, where the balance of convenience lies [^boston-ordinary-interim][^boston-scientific-doubtful-damages].
+Under the approach in *RGA Holdings* that *MoneySmart* applied to employment covenants, the employer must show a good arguable case that the covenant is valid and enforceable and has been or is likely to be breached. Under that approach the court may grant prohibitory relief unless the respondent shows hardship beyond what compliance with the contract entails [^boston-rga-threshold][^boston-rga-hardship].
 
-The primary remedy is an interim or final prohibitory injunction stopping the former employee from competing in breach of a valid covenant. For a negative covenant, an injunction is granted comparatively readily [^rga-injunction]. Where the real harm is an unfair head-start from misused confidential information, the employer can seek the *springboard* injunction discussed above, which lasts only as long as the unfair advantage persists [^q10-springboard].
+In *Boston Scientific*, the Assistant Registrar found serious questions to be tried but held the evidence fell short of a good arguable case. Boston Scientific did not adduce sufficient objective evidence that the asserted trade and client connections with medical opinion leaders and associations existed [^boston-scientific-connections]. Its explanation for the 12-month restriction did not show a good arguable case that its duration was reasonable [^boston-scientific-duration].
+
+Damages were adequate because the employer’s claimed lost sales could be measured with objective evidence [^boston-scientific-sales-loss]. The balance of convenience independently favoured preserving the status quo, given the possible irreversible harm to the employee’s career. The Assistant Registrar dismissed the interim application, leaving open whether the asserted medical relationships could qualify as a legitimate interest [^boston-scientific-disposition][^boston-scientific-dismissal].
+
+Where the real harm is an unfair head start from misused confidential information, the employer can seek the springboard injunction discussed above, which lasts only as long as the unfair advantage persists [^q10-springboard].
 
 "When a defendant is about to breach, or has already breached, a negative covenant in a contract, an interim prohibitory injunction will readily be granted to restrain a prospective breach or a further breach, as the case may be."[^rga-injunction]
 
@@ -220,13 +210,29 @@ In its January 2025 written answer, the Ministry of Manpower said it was discuss
 
 [^springboard-goh]: **Goh Seng Heng v RSP Investments Pte Ltd** — "The facts showed that the AM group had more than made out a prima facie case that confidential information had been misused by Dr Goh and Michelle to give an unfair advantage to Quikglow." *Goh Seng Heng v RSP Investments Pte Ltd [2016] SGHC 275; [2017] 3 SLR 657.* <https://www.elitigation.sg/gd/s/2016_SGHC_275>
 
-[^shopee-validity]: **Shopee Singapore Pte Ltd v Lim Teck Yong** — "In the context of a restraint of trade clause, the applicant must first show that the restraint of trade clause is valid and enforceable, in that it protects a legitimate interest of the applicant and in addition is reasonable in the interests of the parties and the public." *Shopee Singapore Pte Ltd v Lim Teck Yong [2024] SGHC 29.* <https://www.elitigation.sg/gd/s/2024_SGHC_29>
+[^boston-ordinary-interim]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "(a) That there is a serious question to be tried that the restrictive covenant is valid and enforceable, ie, that it protects a legitimate interest and that it is reasonable in the interests of the parties and the public. (b) That there is a serious question to be tried that the restrictive covenant has been breached. (c) If there are serious questions to be tried, that the balance of convenience lies in favour of granting the interim injunction. This involves a two-stage analysis – first, whether damages would be an adequate remedy for the applicant, and if not, secondly, where the balance of convenience lies." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [19].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-scientific-doubtful-damages]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "There are two steps to this analysis – the court considers whether damages would be an adequate remedy, and if not or if the court is doubtful about the adequacy of damages, where the balance of convenience lies (see Karen Leong ([36] above) at [42])." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [61].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-rga-threshold]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "In MoneySmart (at [22] and [26]), the High Court held that the principle in RGA Holdings applied where the applicant could show a good arguable case that the restrictive covenant in question was valid and enforceable, and has been breached or is likely to be breached." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [20].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-rga-hardship]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "The Court of Appeal has held in RGA Holdings International Inc v Loh Choon Phing Robin and another [2017] 2 SLR 997 (‘RGA Holdings’) (at [30] and [33]) that, in an application for an interim prohibitory injunction where the respondent is about to breach, or has already breached, a negative covenant in a contract, and an interim injunction is sought to restrain a prospective breach or a further breach, it would be readily be granted except where the defendant shows that he will suffer hardship over and above that which results from having to observe the contract, and the court is not concerned with the balance of convenience that would otherwise be considered when the principles in American Cynamid are applied." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [20].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-scientific-connections]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "For the reasons above, I am not satisfied that BSC has shown a ‘good arguable case’ that (a) the Non-Compete Clauses protect its legitimate interest in the trade and client connections with KOLs and medical associations (since BSC has not adduced sufficient evidence showing, on the standard of a good arguable case, that these trade and client connections even exist) and (b) the Non-Compete Clauses are reasonable in duration. I am therefore not satisfied that BSC has shown a ‘good arguable case’ that the Non-Compete Clauses are valid and enforceable." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [60].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-scientific-duration]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "I think the point here is not so much that BSC has failed to adduce objective evidence to support its case on the reasonableness of the 12-month Restricted Period. Rather, the point is that BSC has failed to provide any factual basis for the court to be satisfied on the standard of a good arguable case that the 12-month Restricted Period reasonable, such as by explaining or providing a justification for why that duration is necessary to protect its legitimate interest." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [59].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-scientific-sales-loss]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "Given the interest which the Non-Compete Clauses ultimately seek to protect, any losses arising from Mr Lee’s breach can be quantified with objective evidence because it is simply a matter of the lost sales of EP products which BSC has suffered or will likely suffer as a result of Mr Lee joining J&J." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [63].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-scientific-disposition]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "The parties have made significant and forceful arguments about the validity and enforceability of the Non-Compete Clauses, especially in relation to the point that the trade and client connections which BSC relies on falls outside of the paradigm category of trade connections which the common law has recognised as an employer’s legitimate interests. The public policy considerations underlying the restraint of trade doctrine in the employment context requires the court to scrutinise restrictive covenants in employment agreements strictly (see Guy Carpenter ([17] above) at [121]). However, based on the materials which the parties have put before me in this application, I do not think the court is in a position to grapple with these policy considerations and decide if BSC’s asserted trade and client connections constitute a legitimate interest. While BSC’s case passes the lower threshold of showing ‘serious questions to be tried’, its failure to adduce objective evidence to support its affidavit assertions regarding the existence of the trade and client connections which it relies on gives rise to reasonable doubts over its eventual success in the action, and when viewed against the irreversible hardship likely caused to Mr Lee if SUM 2702 were allowed, the balance of convenience weighs in favour maintaining the status quo. Further, the interim injunction should also not be granted because damages would be an adequate remedy for BSC if it succeeds at trial." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [66].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^boston-scientific-dismissal]: **Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another** — "For these reasons, I dismiss SUM 2702. The Consent Order (see [15] above) is also set aside with immediate effect." *Boston Scientific Asia Pacific Pte Ltd v Lee Elliot and another [2026] SGHCR 40, [67].* <https://www.elitigation.sg/gd/s/2026_SGHCR_40>
+
+[^q10-springboard]: **Goh Seng Heng v RSP Investments Pte Ltd** — "There was also no doubt that Quikglow still enjoyed the unfair advantage which it had obtained as a result of these wrongs." *Goh Seng Heng v RSP Investments Pte Ltd [2016] SGHC 275; [2017] 3 SLR 657.* <https://www.elitigation.sg/gd/s/2016_SGHC_275>
 
 [^rga-injunction]: **RGA Holdings International Inc v Loh Choon Phing Robin** — "When a defendant is about to breach, or has already breached, a negative covenant in a contract, an interim prohibitory injunction will readily be granted to restrain a prospective breach or a further breach, as the case may be." *RGA Holdings International Inc v Loh Choon Phing Robin [2017] SGCA 55.* <https://www.elitigation.sg/gd/s/2017_SGCA_55>
 
 [^tky-damages]: **Tan Kok Yong Steve v Itochu Singapore Pte Ltd** — "The Defendant has failed to produce any evidence to show the nexus between the Plaintiff's breach of the Non-Competition Undertaking and the loss, if any, suffered by the Defendant." *Tan Kok Yong Steve v Itochu Singapore Pte Ltd [2018] SGHC 85.* <https://www.elitigation.sg/gd/s/2018_SGHC_85>
-
-[^q10-springboard]: **Goh Seng Heng v RSP Investments Pte Ltd** — "There was also no doubt that Quikglow still enjoyed the unfair advantage which it had obtained as a result of these wrongs." *Goh Seng Heng v RSP Investments Pte Ltd [2016] SGHC 275; [2017] 3 SLR 657.* <https://www.elitigation.sg/gd/s/2016_SGHC_275>
 
 [^mom-cos]: **MOM SMS Speech at Committee of Supply 2026** — "We are discussing with tripartite partners on how and when restrictive clauses in employment contracts can and should be used, and the guidelines will be based on established principles that the Courts have articulated." *MOM, Speech by SMS for Manpower at the Committee of Supply 2026 (3 Mar 2026).* <https://www.mom.gov.sg/newsroom/speeches/2026/0303-sms-speech-for-cos-2026>
 

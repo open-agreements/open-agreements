@@ -2,7 +2,7 @@
 jurisdiction: "Arkansas"
 slug: arkansas
 countryCode: US
-content_packaged_at: "2026-12-10"
+content_packaged_at: "2026-12-11"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/arkansas · **Snapshot as of:** 2026-12-10 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/arkansas · **Snapshot as of:** 2026-12-11 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/arkansas.
@@ -34,7 +34,8 @@ Arkansas non-compete law under Ark. Code Ann. § 4-75-101, enacted by Act 921 of
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
 | **Bottom line** | Arkansas enforces an employee non-compete that is ancillary, protects a statutory business interest, and is no broader in time and scope than necessary, with overbroad covenants reformed by the court. |
 | **Main law or case** | Ark. Code Ann. § 4-75-101(a). |
-| **Main exceptions** | Physician practice restrictions void (§ 4-75-101(k), 2025); Title 17 Subtitle 3 licensees excluded; non-solicits/NDAs excluded |
+| **Main exceptions** | Physician practice restrictions within scope are void under § 4-75-101(k), effective August 5, 2025. Title 17, Subtitle 3 licensees are generally outside the statute, subject to subsection (k). Subsection (i) excludes agreements that do not concern competition or competitive work, including employee non-solicit, no-recruit and no-hire agreements, confidentiality agreements and NDAs. |
+| **When the ban took effect** | Physician rule: August 5, 2025 (Act 232). |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Open question — prospective injunctions allowed, contractual tolling unsettled |
@@ -95,6 +96,8 @@ The presumption is not a safe harbor for every two-year clause. The statute ties
 
 "The court shall enforce the covenant not to compete agreement under the reformed terms and conditions."[^q5-aca-reformation-enforce]
 
+In *Intenseye, Inc. v. Barnett*, the federal district court allowed claims involving an alleged one-year employment non-compete and a two-year customer non-solicit to proceed [^intenseye-covenant-lengths][^intenseye-breach-pleading]. It held that enforceability required factual development and cited § 4-75-101(f) in explaining why potential overbreadth did not warrant dismissal [^intenseye-factual-inquiries][^intenseye-court-reformation]. The ruling left breach and reformation for later determination. The request for injunctive relief also survived [^intenseye-injunction-request].
+
 That mandatory reformation rule is the watershed change from pre-Act Arkansas law. Under the old regime, the contract had to be valid as written, and the court would not narrow it to a reasonable version [^q5-bendinger-no-rewrite][^q5-nanomech-no-narrow].
 
 The temporal framing is important. *Bendinger* remains useful for the old all-or-nothing rule [^q5-bendinger-no-rewrite], as does *NanoMech* [^q5-nanomech-no-narrow], and *Box* noted that the statute arguably applied only to an agreement executed after Act 921 took effect, without deciding the question [^q5-box-effective-date]. Those decisions should not be cited as current authority against mandatory statutory reformation for a covered post-Act employment covenant [^q5-aca-reformation].
@@ -118,7 +121,7 @@ That means Arkansas does not require a separate bonus, promotion, equity grant, 
 
 "A covenant not to compete agreement that restricts the right of a physician to practice within the physician's scope of practice is void."[^q7-aca-physician-void]
 
-The physician ban was added by the 2025 amendment. The statute defines physician by reference to the Arkansas Medical Practices Act and osteopathy licensing provisions [^q7-aca-physician-definition].
+Act 232 contains no emergency clause or specified effective date, so it took effect August 5, 2025 [^arkansas-act-232-physician-ban][^arkansas-ag-act-effective-date]. The act does not specify how the amendment applies to agreements entered before the effective date [^arkansas-act-232-physician-ban]. The statute defines physician by reference to the Arkansas Medical Practices Act and osteopathy licensing provisions [^q7-aca-physician-definition].
 
 Older physician cases should be framed as pre-2025 public-policy and common-law context, not as the current statutory text. In *Mercy v. Bicak*, the Court of Appeals emphasized public access to physicians and affirmed summary judgment against enforcement of the physician non-compete [^q7-mercy-public-policy][^q7-mercy-affirm].
 
@@ -224,6 +227,16 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q5-aca-reformation-enforce]: **Ark. Code Ann. § 4-75-101** — "The court shall enforce the covenant not to compete agreement under the reformed terms and conditions." *Ark. Code Ann. § 4-75-101(f).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:6F8J-XPN0-R03K-P3X3-00008-00>
 
+[^intenseye-covenant-lengths]: **Intenseye, Inc. v. Barnett** — "The non-solicitation agreement restricts Barnett, for two years, from soliciting customers or business relationships from customers with whom he had personal contact while working for Intenseye. Id. ¶ 21. The non-compete agreement prohibits Barnett from working for a competitor of Intenseye for one year." *Intenseye, Inc. v. Barnett, No. 4:26-CV-00773-BSM, Dkt. 42, at 2 (E.D. Ark. Oct. 14, 2026).* <https://cases.justia.com/federal/district-courts/arkansas/aredce/4:2026cv00773/153638/42/0.pdf>
+
+[^intenseye-breach-pleading]: **Intenseye, Inc. v. Barnett** — "Defendants’ motion to dismiss Intenseye’s claim for breach of the non-solicitation and non-compete agreements is denied because Intenseye has pled the elements necessary to state a claim as to both agreements." *Intenseye, Inc. v. Barnett, No. 4:26-CV-00773-BSM, Dkt. 42, at 3 (E.D. Ark. Oct. 14, 2026).* <https://cases.justia.com/federal/district-courts/arkansas/aredce/4:2026cv00773/153638/42/0.pdf>
+
+[^intenseye-factual-inquiries]: **Intenseye, Inc. v. Barnett** — "Whether a restrictive covenant is enforceable involves fact-intensive inquiries that are not appropriate at the motion to dismiss stage." *Intenseye, Inc. v. Barnett, No. 4:26-CV-00773-BSM, Dkt. 42, at 4 (E.D. Ark. Oct. 14, 2026).* <https://cases.justia.com/federal/district-courts/arkansas/aredce/4:2026cv00773/153638/42/0.pdf>
+
+[^intenseye-court-reformation]: **Intenseye, Inc. v. Barnett** — "Further, if the covenants are unenforceable, the proper remedy is reformation, not dismissal. Ark. Code Ann. § 4-75-101(f)." *Intenseye, Inc. v. Barnett, No. 4:26-CV-00773-BSM, Dkt. 42, at 4 (E.D. Ark. Oct. 14, 2026).* <https://cases.justia.com/federal/district-courts/arkansas/aredce/4:2026cv00773/153638/42/0.pdf>
+
+[^intenseye-injunction-request]: **Intenseye, Inc. v. Barnett** — "Intenseye’s request for injunctive relief survives because its underlying claims remain active." *Intenseye, Inc. v. Barnett, No. 4:26-CV-00773-BSM, Dkt. 42, at 10 (E.D. Ark. Oct. 14, 2026).* <https://cases.justia.com/federal/district-courts/arkansas/aredce/4:2026cv00773/153638/42/0.pdf>
+
 [^q5-bendinger-no-rewrite]: **Bendinger v. Marshalltown Trowel Co.** — "The court has held that the contract must be valid as written, and the court will not apportion or enforce a contract to the extent that it might be considered reasonable." *Bendinger v. Marshalltown Trowel Co., 338 Ark. 410, 994 S.W.2d 468 (1999).* <https://www.courtlistener.com/opinion/2454655/bendinger-v-marshalltown-trowell-co/#:~:text=The%20court%20has%20held%20that,it%20might%20be%20considered%20reasonable.>
 
 [^q5-nanomech-no-narrow]: **NanoMech, Inc. v. Suresh** — "Under Arkansas law, a noncompete agreement must be valid as written; a court may not narrow it." *NanoMech, Inc. v. Suresh, 777 F.3d 1020 (8th Cir. 2015).* <https://www.courtlistener.com/opinion/2777573/nanomech-inc-v-arunya-suresh/#:~:text=Under%20Arkansas%20law%2C%20a%20noncompete,court%20may%20not%20narrow%20it.>
@@ -237,6 +250,10 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q7-aca-physician-void]: **Ark. Code Ann. § 4-75-101** — "A covenant not to compete agreement that restricts the right of a physician to practice within the physician's scope of practice is void." *Ark. Code Ann. § 4-75-101(k).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:6F8J-XPN0-R03K-P3X3-00008-00>
 
 [^q7-aca-title-17]: **Ark. Code Ann. § 4-75-101** — "Except as provided under subsection (k) of this section, this section shall not: (1) Be read to impair, limit, or change a party's protections and rights under the Arkansas Trade Secrets Act, § 4-75-601 et seq.; or (2) Apply to a person holding a professional license under Arkansas Code Title 17, Subtitle 3." *Ark. Code Ann. § 4-75-101(j).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:6F8J-XPN0-R03K-P3X3-00008-00>
+
+[^arkansas-act-232-physician-ban]: **Arkansas Act 232 of 2025** — "A covenant not to compete agreement that restricts the right of a physician to practice within the physician's scope of practice is void." *2025 Ark. Acts 232, § 3 (S.B. 139).* <https://www.arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2025R/Public/ACT232.pdf>
+
+[^arkansas-ag-act-effective-date]: **Arkansas Attorney General Opinion 2025-032** — "I am writing in response to your request for my opinion on the effective date of acts passed without an emergency clause or other specified effective date at the regular session of the 95th Arkansas General Assembly, which adjourned sine die May 5, 2025. As explained below, the effective date is August 5, 2025." *Ark. Att’y Gen. Op. 2025-032, at 1 (May 12, 2025).* <https://ag-opinions.s3.amazonaws.com/uploads/2025-032.pdf>
 
 [^q7-aca-physician-definition]: **Ark. Code Ann. § 4-75-101** — "As used in subdivision (k)(1) of this section, ‘physician’ means a person authorized or licensed to practice medicine under the Arkansas Medical Practices Act, § 17-95-201 et seq., § 17-95-301 et seq., and § 17-95-401 et seq., and a person authorized to practice osteopathy under § 17-91-101 et seq." *Ark. Code Ann. § 4-75-101(k).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:6F8J-XPN0-R03K-P3X3-00008-00>
 

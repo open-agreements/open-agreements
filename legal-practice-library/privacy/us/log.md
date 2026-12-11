@@ -1,12 +1,33 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Restore the direct answer and clarify the Missouri guidance (3a98009)
+* **Update**: Keep one complete list of sectoral actions and attribute the restitution commentary (69c5197)
+* **Update**: Verify sources and apply editorial decisions for missouri (81a37af)
+* **Update**: Cite the practitioner analysis behind the Missouri privacy guidance (c2ae4e0)
+
 ## 2026-12-10
+* **Update**: Apply the reviewed arizona summary corrections and verify the primary sources (0f8671f)
 * **Update**: Clarify Montana privacy rules for minors below the thresholds (14c562b)
+* **Update**: State the scope of the Arizona enforcement provisions (21d8fb9)
 * **Update**: Date the NIST revision for Tennessee’s privacy defense (24a849f)
 * **Update**: content(privacy): align three privacy-guide statements with the statute text (2aeb551)
+* **Update**: Resolve independent review of reader wording and downstream projections (3073dc3)
+* **Update**: Name the Arizona privacy statutes that authorize private suits (30fd109)
+* **Update**: Resolve independent review of reader wording and downstream projections (35d3ceb)
+* **Update**: Name the Arizona privacy statutes with public enforcement (6248f73)
 * **Update**: Clarify Tennessee and Nebraska privacy cure requirements (7567bdf)
+* **Update**: Preserve the full source language for the Arizona privacy notice discussion (7bbed58)
+* **Update**: Restore the COPPA age threshold and qualify the Arizona notice and deadline answers (9e5a296)
 * **Update**: Qualify South Carolina’s indexed privacy coverage threshold (b049285)
+* **Update**: Resolve independent review of reader wording and downstream projections (b475bec)
 * **Update**: Cite Tennessee framework updates, rights and penalties (be19d2b)
+* **Update**: Clarify reader references in privacy guides (c70d82e)
+* **Update**: Code Arizona’s limited consumer remedies and cite the scope of restitution (cdf594a)
+* **Update**: Resolve independent review of reader wording and downstream projections (d40b24d)
+* **Update**: Resolve independent review of reader wording and downstream projections (de9270a)
+* **Update**: State and support the limits on Arizona consumers’ private actions (f127a27)
+* **Update**: Resolve independent review of reader wording and downstream projections (ff3cb65)
 
 ## 2026-12-09
 * **Update**: Move survey pages to /law-surveys (edcfad5)

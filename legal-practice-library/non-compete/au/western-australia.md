@@ -40,11 +40,6 @@ This is the single most important practical point about Western Australian restr
 
 The Supreme Court has shown exactly where the limit bites. In *Emeco International Pty Ltd v O'Shea [No 2]*, a single overbroad defined term ran through several of the restraints, and the Court held that the definition could not be carved up internally to rescue them [^emeco-client-definition]. Striking words out of a shared definition is not deletion of a separate covenant — it is rewriting every restraint that depends on the definition [^emeco-rewrite-restraints]. And in *Bend-Tech Group (A Firm) v Beek*, where the employer asked the Court to cure over-reach by severing the unreasonably wide parts, the application failed at the threshold: the employer could not establish even a prima facie case that the restraint clause was valid and enforceable [^bendtech-no-prima-facie].
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Because a Western Australian court will not read an overbroad restraint down to a reasonable level — severance is strictly circumscribed and is not available just because a blue pencil could tidily remove the offending words [^bendtech-no-blue-pencil] — draft scope, area, and duration to the minimum the legitimate interest actually requires. Be especially careful with defined terms: breadth buried in a single definition that feeds several restraints cannot be internally severed, and the restraints that depend on it can all fail together [^emeco-client-definition].
-
 ## Are cascading or ladder restraint clauses valid in Western Australia? {#cascading-clauses}
 
 **Short answer.** Yes, within limits, and they are essential drafting in Western Australia precisely because a court cannot read an overbroad clause down. A cascading clause sets out progressively narrower combinations of period, area, and activity, each expressed as a separate, severable covenant, so that if the widest is unreasonable a narrower rung can still be enforced on its own. The Supreme Court has accepted that genuinely separate restraint covenants can be severed from one another at common law [^emeco-separate-covenants].
@@ -58,7 +53,7 @@ The doctrinal foundation is a classic statement on severance, which Western Aust
 > [!CAUTION]
 > **Drafting note.**
 >
-> A cascading clause is the practical answer to Western Australia's no-read-down rule, but only if each rung is a self-contained covenant that can stand after the wider rungs are deleted — the courts sever distinct covenants, not parts of a single one [^emeco-separate-covenants]. Do not bury the breadth in a defined term that runs through every rung: if the unreasonable element sits inside a single shared definition rather than in a separable covenant, a court cannot blue-pencil it out and every restraint built on that definition is at risk [^emeco-definition-not-severable].
+> A shared overbroad definition can defeat every restraint that uses it if a court cannot remove the offending words without rewriting those restraints. In *Emeco*, the Supreme Court of Western Australia declined to sever words from the shared definition of *Client* [^emeco-definition-not-severable].
 
 ## What legitimate interest must an employer show to enforce a Western Australian non-compete? {#legitimate-interest}
 
@@ -69,11 +64,6 @@ The dividing line drawn in *Lindner v Murdock's Garage* is between protecting an
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-face-competition]
 
 An employee's own general skill, experience, and know-how sit on the employee's side of the line. In *Bend-Tech Group (A Firm) v Beek* the Court emphasised that the non-competition clause would effectively stop the former employee from using skills accumulated over virtually the whole of his working life to earn a living in any similar business — exactly the kind of restriction the doctrine exists to prevent [^bendtech-working-life]. By contrast, where the interest is real, it will carry the clause: in *Emeco International Pty Ltd v O'Shea [No 2]* the employer's legitimate interest in its confidential information and customer connections was sufficient to show that the competitor restraint was reasonable [^emeco-interest-sufficient]. The practical point for drafters is that the interest has to be identified and genuine. An employer who cannot point to a real customer connection or confidential-information interest cannot enforce the clause whatever its scope.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause that simply bars a former employee from joining or starting a competing business, without tying the restraint to a specific protectable interest, is the weakest position, because an employer is not entitled to protection against competition as such [^lindner-face-competition]. Identify the actual interest — the customer connection or the confidential information — and draft the restraint around it; a properly targeted competitor restraint grounded in those interests has been held reasonable [^emeco-interest-sufficient].
 
 ## How long and how wide can a Western Australian non-compete be? {#reasonableness-factors}
 
@@ -109,11 +99,6 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Western Australian authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Validity is decided as at the date of the contract [^smith-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 
 Because validity is fixed at the date of contract, a drafting device that extends the period by the length of any breach pushes the effective duration beyond what was assessed as reasonable at the outset, and there is no clear Western Australian authority validating it. An employer that needs relief for an actual breach is on firmer ground seeking a tailored injunction or damages than relying on the clause itself to stretch the restraint. The safer assumption is that the stated period is the maximum the employer can rely on.
-
-> [!CAUTION]
-> **Drafting note.**
->
-> No clear Western Australian authority validates tolling of the restraint period. Because validity is decided as at the date of the contract, an automatic extension risks being treated as unreasonable [^smith-tested-at-contract-tolling]. The stated duration is the period assessed at contracting, while an actual breach may give rise to an injunction or damages claim.
 
 ## Do Western Australian restraint rules differ for contractors and business sales? {#contractors-and-sale}
 

@@ -38,7 +38,7 @@ Supporting case-law excerpt. Quoted across 2 document(s) in the OpenAgreements l
 
 > We therefore conclude that a party which acquires a manufacturing business and continues the output of its line of products under the circumstances here presented assumes strict tort liability for defects in units of the same product line previously manufactured and distributed by the entity from which the business was acquired.
 
-- supports: `small-business-apa-overview`, `successor-liability`
+- supports: `liabilities-at-closing`, `successor-liability`
 - source_cards: `p1-ray-product-line-example`, `ray-product-line-holding`
 - cited_by: [Small-Business Asset Purchase Agreements: Structure and Parties](../asset-purchase-structure-and-parties/us.md), [Negotiating and Drafting Small-Business Asset Purchase Agreements in the United States](../asset-purchase/us.md)
 - link_to_source: <https://www.courtlistener.com/opinion/1221982/ray-v-alad-corp/#:~:text=We%20therefore%20conclude%20that%20a,which%20the%20business%20was%20acquired.>

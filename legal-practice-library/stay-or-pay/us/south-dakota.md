@@ -6,8 +6,8 @@ description: >-
   53-9-5 void contract penalties and allow agreed damages only when actual
   damage would be impracticable or extremely difficult to fix, SDCL 60-2-6 bars
   enforcing a personal-service contract against the employee beyond two years,
-  and the wage-payment chapter lets an employer net from final wages only what
-  the employee concedes owing.
+  and the wage-payment chapter requires timely payment of the conceded balance
+  in disputes over cash wages.
 resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/south-dakota'
 timestamp: '2026-11-28'
 tags:
@@ -17,7 +17,7 @@ tags:
 
 # Stay-or-Pay and Employee Repayment in South Dakota[^about]
 
-South Dakota has no statute aimed at stay-or-pay terms, but SDCL 53-9-4 and 53-9-5 void contract penalties and allow agreed damages only when actual damage would be impracticable or extremely difficult to fix, SDCL 60-2-6 bars enforcing a personal-service contract against the employee beyond two years, and the wage-payment chapter lets an employer net from final wages only what the employee concedes owing.
+South Dakota has no statute aimed at stay-or-pay terms, but SDCL 53-9-4 and 53-9-5 void contract penalties and allow agreed damages only when actual damage would be impracticable or extremely difficult to fix, SDCL 60-2-6 bars enforcing a personal-service contract against the employee beyond two years, and the wage-payment chapter requires timely payment of the conceded balance in disputes over cash wages.
 
 ## Are repayment terms enforceable in South Dakota? {#repayment-enforceability}
 
@@ -41,7 +41,7 @@ For an employee covered by the federal Fair Labor Standards Act, federal wage ru
 
 ## Can a South Dakota employer take a repayment out of the final paycheck? {#final-pay-deduction}
 
-**Short answer.** No South Dakota statute located for this guide lists which deductions an employer may take from wages or expressly authorizes deducting a repayment from final pay. When an employer separates an employee, unpaid wages are due by the next regular payday for those hours, or as soon after that as the employee returns the employer's property [^sd-sop-60-11-10-final], and the same rule applies when an employee without a written contract for a definite period quits [^sd-sop-60-11-11-final]. When wages are in dispute, the employer must give the employee written notice of the wages due less whatever the employee concedes owing the employer, and pay that amount without condition by the usual deadline [^sd-sop-60-11-13-final]. The conservative inference is that an employer may net from final wages only a repayment the employee concedes, and must pay the rest on time while any disputed balance is resolved separately.
+**Short answer.** No South Dakota statute located for this guide lists which deductions an employer may take from wages or expressly authorizes deducting a repayment from final pay. When an employer separates an employee, unpaid wages are due by the next regular payday for those hours, or as soon after that as the employee returns the employer's property [^sd-sop-60-11-10-final], and the same rule applies when an employee without a written contract for a definite period quits [^sd-sop-60-11-11-final]. When cash wages are disputed, the employer must give the employee written notice of the wages due less any amount the employee acknowledges owing the employer, and pay that amount without condition by the statutory deadline. Accepting that payment does not release the rest of the wage claim [^sd-sop-60-11-13-final] [^sd-sop-cash-wages-only]. The provision supplies no express authority to deduct a separate repayment debt.
 
 "In case of a dispute over wages, the employer shall give written notice to the employee of the amount of wages less whatever the employee owes the employer which the employee concedes to be due."[^sd-sop-60-11-13-final]
 
@@ -74,7 +74,7 @@ Under federal law, an employer that fails to pay the minimum wage or overtime ge
 
 **Short answer.** The safest South Dakota repayment term sets an amount the employer can tie to its documented cost or likely loss. A stipulated sum is ordinarily sustained only if damages were very difficult to estimate, the parties reasonably tried to fix fair compensation, and the amount bears a reasonable relation to probable damages [^sd-sop-prentice-three-part-safest]. A sum the parties made no reasonable effort to relate to the likely loss risks being held a penalty [^sd-sop-safari-penalty-safest]. Keeping the service period at two years or less avoids the limit on enforcing a personal-service contract against the employee beyond two years [^sd-sop-60-2-6-safest].
 
-Limiting repayment to optional education or training, rather than training the employer directs for the employee's current duties, reduces the risk that the cost is one section 60-2-1 requires the employer to bear [^sd-sop-60-2-1-safest]. Section 53-9-8 voids contracts restraining a lawful profession, trade or business outside its listed exceptions [^sd-sop-53-9-8-safest]; as an inference, tying repayment to early departure rather than to competing may reduce that risk, though no South Dakota decision located for this guide decides whether a departure-triggered repayment is itself a restraint. If a repayment is taken from final wages, the employer should net only an amount the employee concedes and pay the rest on time [^sd-sop-60-11-13-safest], and should not let the deduction take wages below the federal minimum unless it recovers the principal of a genuine loan or advance [^sd-sop-tool-deductions-safest][^sd-sop-dol-loan-principal-safest]. That federal exception does not establish compliance with South Dakota's own minimum wage, which an employee may recover in full notwithstanding any agreement to work for less [^sd-sop-60-11-4-safest].
+Limiting repayment to optional education or training, rather than training the employer directs for the employee's current duties, reduces the risk that the cost is one section 60-2-1 requires the employer to bear [^sd-sop-60-2-1-safest]. Section 53-9-8 voids contracts restraining a lawful profession, trade or business outside its listed exceptions [^sd-sop-53-9-8-safest]; as an inference, tying repayment to early departure rather than to competing may reduce that risk, though no South Dakota decision located for this guide decides whether a departure-triggered repayment is itself a restraint. The employer should pay final wages when due and pursue a separate repayment outside payroll unless it has an independent lawful basis for deduction. The disputed-cash-wage rule does not supply that authority [^sd-sop-60-11-13-safest]. A deduction generally cannot take pay below the federal minimum. Federal guidance treats principal of a genuine loan or advance separately [^sd-sop-tool-deductions-safest][^sd-sop-dol-loan-principal-safest]. That federal exception does not establish compliance with South Dakota's own minimum wage, which an employee may recover in full notwithstanding any agreement to work for less [^sd-sop-60-11-4-safest].
 
 
 
@@ -113,6 +113,8 @@ Limiting repayment to optional education or training, rather than training the e
 [^sd-sop-60-11-11-final]: **S.D. Codified Laws § 60-11-11** — "Whenever an employee not having a written contract for a definite period quits or resigns that employment, the wages or compensation earned are due and payable not later than the next regular stated pay day for which those hours would have normally been paid or as soon thereafter as the employee returns to the employer all property of the employer in the employee's possession." *S.D. Codified Laws § 60-11-11* <https://sdlegislature.gov/Statutes/60-11-11>
 
 [^sd-sop-60-11-13-final]: **S.D. Codified Laws § 60-11-13** — "In case of a dispute over wages, the employer shall give written notice to the employee of the amount of wages less whatever the employee owes the employer which the employee concedes to be due. The employer shall pay such amount without condition within the time set by §§ 60-11-9 to 60-11-12, inclusive. Acceptance by the employee of any payment made pursuant to this section does not constitute a release as to the balance of the claim." *S.D. Codified Laws § 60-11-13* <https://sdlegislature.gov/Statutes/60-11-13>
+
+[^sd-sop-cash-wages-only]: **S.D. Codified Laws § 60-11-14** — "Sections 60-11-8 to 60-11-23, inclusive, do not apply to any form of compensation other than cash wages owing to any employee by or on behalf of any employer." *S.D. Codified Laws § 60-11-14* <https://sdlegislature.gov/Statutes/60-11-14>
 
 [^sd-sop-60-11-7-final]: **S.D. Codified Laws § 60-11-7** — "In any action for the breach of an obligation to pay wages, if a private employer has been oppressive, fraudulent, or malicious, in the employer's refusal to pay wages due to the employee, the measure of damages is double the amount of wages for which the employer is liable." *S.D. Codified Laws § 60-11-7* <https://sdlegislature.gov/Statutes/60-11-7>
 

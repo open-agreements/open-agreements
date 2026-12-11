@@ -1173,7 +1173,7 @@
         "sectionId": "colorado-statutory-gates",
         "itemNumber": "19.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#gate-non-compete-by-highly-compensated-worker-threshold",
-        "requirementGuidance": "A non-compete survives only against a worker whose annualized cash compensation meets the highly compensated worker threshold — at signing and again at enforcement — and only as a trade-secret protection drafted no broader than reasonably necessary. Check the worker's pay against the figure for the execution year (the labor department resets it annually, with $130,014 for a 2026 execution and $134,694 for a 2027 execution) and demand that the covenant identify the trade-secret interest it protects. Anything short of both is void, and presenting it is itself unlawful.",
+        "requirementGuidance": "A non-compete survives only against a worker whose annualized cash compensation meets the highly compensated worker threshold — at signing and again at enforcement — and only as a trade-secret protection drafted no broader than reasonably necessary. Check the worker's pay against the figure for the execution year (the labor department resets it annually, with $130,014 for a 2026 execution and $134,694 for a covenant executed while the 2027 PAY CALC Order applies, beginning January 1, 2027) and demand that the covenant identify the trade-secret interest it protects. Anything short of both is void, and presenting it is itself unlawful.",
         "variants": [],
         "sources": [
           {
@@ -1222,7 +1222,7 @@
         "sectionId": "colorado-statutory-gates",
         "itemNumber": "19.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/colorado#gate-customer-nonsolicit-by-sixty-percent-earnings-threshold",
-        "requirementGuidance": "The customer non-solicit gets its own gate at sixty percent of the highly compensated worker figure $78,008.40 for a 2026 execution and $80,816.40 for a 2027 execution, measured at signing and at enforcement, with the same requirement that the clause be no broader than reasonably necessary to protect trade secrets. Verify the worker's compensation clears the derived number for the execution year before reviewing anything else about the clause.",
+        "requirementGuidance": "The customer non-solicit gets its own gate at sixty percent of the highly compensated worker figure $78,008.40 for a 2026 execution and $80,816.40 for a covenant executed while the 2027 PAY CALC Order applies, beginning January 1, 2027, measured at signing and at enforcement, with the same requirement that the clause be no broader than reasonably necessary to protect trade secrets. Verify the worker's compensation clears the derived number for the execution year before reviewing anything else about the clause.",
         "variants": [],
         "sources": [
           {

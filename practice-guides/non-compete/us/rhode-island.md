@@ -100,21 +100,6 @@ The restraint in *Walls* was customer-focused. It barred solicitation and pest-c
 >
 > Consideration is one of the enforcement elements the employer must prove, so a covenant signed during employment stands on what the record shows moved in exchange for it. Rhode Island treats continued at-will employment, plus training and licensure support, as part of a lawful exchange that can support a restraint agreed mid-employment, and it enforced such a covenant even after an involuntary termination where the covenant applied on any termination without language tied to the reason for departure [^walls-continued-employment][^walls-involuntary-termination]. That signal is strong but not final: it came from the affirmance of a preliminary injunction reviewed for abuse of discretion, not a final judgment on validity, so a covenant that rests on a thin or unrecorded exchange is exposed once a fuller record is developed [^walls-pi-posture]. The restraint that carried was customer-scoped rather than a broad activity ban, which is the shape a mid-employment refresh is measured against [^walls-customer-scope].
 
-<a name="court-narrowing"></a>
-
-## Will Rhode Island courts narrow an overbroad non-compete? {#court-narrowing}
-
-**Short answer.** Usually yes if equitable. *Durapin* adopted partial enforcement rather than an all-or-nothing or mechanical blue-pencil rule, absent bad faith or deliberate overreaching [^durapin-partial-enforcement].
-
-Partial enforcement is not a drafting strategy. Even under *Durapin*, the court should go no further than reasonably necessary to protect the promisee's legitimate interests [^durapin-no-further-than-necessary]. Overbreadth still creates litigation risk and may leave the employer without meaningful relief if the employee did not jeopardize a protectable interest. For a clause-by-clause pass over a specific agreement against these limits, the [Rhode Island non-compete reviewer checklist](/checklists/non-compete/us/rhode-island) walks the full covenant suite item by item with each requirement's force level.
-
-RINAA also has a severability rule for contracts containing a non-compete that is unenforceable under § 28-59-3. That rule preserves the remainder of the contract and allows a court to impose a non-compete restriction as a remedy for breach of another agreement or duty [^rinaa-severability-remedy].
-
-> [!CAUTION]
-> **Drafting note.**
->
-> Statutory severability is not automatic enforcement. Rhode Island permits a court to modify and enforce an unreasonable restraint whether or not its terms are divisible, but that reformation still turns on reasonableness, legitimate interests, and equitable limits, and a court goes no further than is reasonably necessary to protect the promisee's legitimate interests [^durapin-partial-enforcement][^durapin-no-further-than-necessary]. Deliberate overreaching is the one posture that forfeits that modification, so a covenant drafted broad in reliance on judicial rescue is the covenant most likely to lose it. The act's severability layer runs the same way: where a non-compete is unenforceable against the worker, the remainder of the contract survives and a court may still impose a restriction as a remedy for breach of another agreement or duty, but that preserves the contract, not the banned covenant [^rinaa-severability-remedy].
-
 <a name="profession-specific-bans"></a>
 
 ## Which Rhode Island professions have special non-compete bans? {#profession-specific-bans}
@@ -147,22 +132,20 @@ RIUTSA also preserves contractual remedies, so a well-drafted NDA can operate al
 >
 > When a worker falls inside a non-compete ban or a broad activity restraint is hard to justify, the confidentiality and trade-secret terms carry the entire protective load, and Rhode Island preserves them for that role: the act expressly permits an agreement not to share employer trade-secret information after employment [^rinaa-trade-secret-preserved]. That fallback holds only while the confidentiality clause stays a confidentiality clause. An NDA written broadly enough to bar ordinary post-employment work functions as a hidden non-compete and invites reclassification under the very regime the drafter was avoiding, so reserving trade-secret treatment for information that meets the statutory definition, and keeping a written return-and-certification record, are what stand up when protected material later surfaces at a competitor [^riutsa-trade-secret-definition][^riutsa-contract-remedies].
 
-<a name="recent-developments"></a>
+<a name="court-narrowing"></a>
 
-## What recent Rhode Island and federal developments should employers monitor? {#recent-developments}
+## Will Rhode Island courts narrow an overbroad non-compete? {#court-narrowing}
 
-**Short answer.** As of June 2, 2026, Rhode Island's enacted baseline remains Chapter 28-59 plus profession-specific statutes and common law. Recent proposals and federal activity matter for monitoring, but they should not be treated as the current Rhode Island rule unless enacted or effective [^rinaa-current-baseline][^aprn-current-baseline].
+**Short answer.** Usually yes if equitable. *Durapin* adopted partial enforcement rather than an all-or-nothing or mechanical blue-pencil rule, absent bad faith or deliberate overreaching [^durapin-partial-enforcement].
 
-The 2024 Rhode Island broad-ban bill, H8059/S2436, passed both houses but was vetoed by Governor McKee in June 2024. The 2025 S0302 proposal would have added a $125,000 earnings threshold, but monitor the official General Assembly record before relying on any pending or prior-session bill as law.
+Partial enforcement is not a drafting strategy. Even under *Durapin*, the court should go no further than reasonably necessary to protect the promisee's legitimate interests [^durapin-no-further-than-necessary]. Overbreadth still creates litigation risk and may leave the employer without meaningful relief if the employee did not jeopardize a protectable interest. For a clause-by-clause pass over a specific agreement against these limits, the [Rhode Island non-compete reviewer checklist](/checklists/non-compete/us/rhode-island) walks the full covenant suite item by item with each requirement's force level.
 
-The Rhode Island Senate passed S 2160 on March 31, 2026 by a vote of 32–4 [^ri-s2160-vote]. The House referred the bill to its Labor Committee on April 1. The bill history shows no further action as of December 10, 2026 [^ri-s2160-history]. The bill did not become law.
+RINAA also has a severability rule for contracts containing a non-compete that is unenforceable under § 28-59-3. That rule preserves the remainder of the contract and allows a court to impose a non-compete restriction as a remedy for breach of another agreement or duty [^rinaa-severability-remedy].
 
-The federal FTC Non-Compete Rule is also background rather than an operative Rhode Island rule. The rule was challenged, blocked, and later treated by the FTC as not enforceable, so Rhode Island analysis still starts with state statutes, profession-specific statutes, common law, and trade-secret law.
-
-> [!NOTE]
-> **Practice note.**
+> [!CAUTION]
+> **Drafting note.**
 >
-> Rhode Island non-compete law may change through future legislation, but un-enacted bills do not replace the enacted worker-category statute. Check Chapter 28-59 and any active bill text before reusing a Rhode Island form [^rinaa-current-baseline].
+> Statutory severability is not automatic enforcement. Rhode Island permits a court to modify and enforce an unreasonable restraint whether or not its terms are divisible, but that reformation still turns on reasonableness, legitimate interests, and equitable limits, and a court goes no further than is reasonably necessary to protect the promisee's legitimate interests [^durapin-partial-enforcement][^durapin-no-further-than-necessary]. Deliberate overreaching is the one posture that forfeits that modification, so a covenant drafted broad in reliance on judicial rescue is the covenant most likely to lose it. The act's severability layer runs the same way: where a non-compete is unenforceable against the worker, the remainder of the contract survives and a court may still impose a restriction as a remedy for breach of another agreement or duty, but that preserves the contract, not the banned covenant [^rinaa-severability-remedy].
 
 <a name="federal-notices-and-pay-discussion"></a>
 
@@ -179,6 +162,23 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 > **Drafting note.**
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
+
+<a name="recent-developments"></a>
+
+## What recent Rhode Island and federal developments should employers monitor? {#recent-developments}
+
+**Short answer.** As of June 2, 2026, Rhode Island's enacted baseline remains Chapter 28-59 plus profession-specific statutes and common law. Recent proposals and federal activity matter for monitoring, but they should not be treated as the current Rhode Island rule unless enacted or effective [^rinaa-current-baseline][^aprn-current-baseline].
+
+The 2024 Rhode Island broad-ban bill, H8059/S2436, passed both houses but was vetoed by Governor McKee in June 2024. The 2025 S0302 proposal would have added a $125,000 earnings threshold, but monitor the official General Assembly record before relying on any pending or prior-session bill as law.
+
+The Rhode Island Senate passed S 2160 on March 31, 2026 by a vote of 32–4 [^ri-s2160-vote]. The House referred the bill to its Labor Committee on April 1. The bill history shows no further action as of December 10, 2026 [^ri-s2160-history]. The bill did not become law.
+
+The federal FTC Non-Compete Rule is also background rather than an operative Rhode Island rule. The rule was challenged, blocked, and later treated by the FTC as not enforceable, so Rhode Island analysis still starts with state statutes, profession-specific statutes, common law, and trade-secret law.
+
+> [!NOTE]
+> **Practice note.**
+>
+> Rhode Island non-compete law may change through future legislation, but un-enacted bills do not replace the enacted worker-category statute. Check Chapter 28-59 and any active bill text before reusing a Rhode Island form [^rinaa-current-baseline].
 
 
 
@@ -220,12 +220,6 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^walls-pi-posture]: **Griggs & Browne Pest Control Co. v. Walls** — "This Court reviews a trial justice’s decision to grant a preliminary injunction for an abuse of discretion." *Griggs & Browne Pest Control Co. v. Walls, 313 A.3d 616, 623 (R.I. 2024).* <https://www.courtlistener.com/opinion/9457984/griggs-browne-pest-control-co-inc-v-brian-walls/#:~:text=This%20Court%20reviews%20a%20trial,for%20an%20abuse%20of%20discretion.>
 
-[^durapin-partial-enforcement]: **Durapin, Inc. v. American Products, Inc.** — "We believe this is the appropriate time to choose the route that permits unreasonable restraints to be modified and enforced, whether or not their terms are divisible, unless the circumstances indicate bad faith or deliberate overreaching on the part of the promisee." *Durapin, Inc. v. Am. Prods., Inc., 559 A.2d 1051, 1058-59 (R.I. 1989).* <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=We%20believe%20this%20is%20the,the%20part%20of%20the%20promisee.>
-
-[^durapin-no-further-than-necessary]: **Durapin, Inc. v. American Products, Inc.** — "Even under this approach a court will go no further in granting relief than is reasonably necessary to protect a promisee’s legitimate interests." *Durapin, Inc. v. Am. Prods., Inc., 559 A.2d 1051, 1059 (R.I. 1989).* <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=Even%20under%20this%20approach%20a,protect%20a%20promisee%E2%80%99s%20legitimate%20interests.>
-
-[^rinaa-severability-remedy]: **R.I. Gen. Laws § 28-59-3** — "This section does not render void or unenforceable the remainder of a contract or agreement containing the unenforceable noncompetition agreement, nor does it preclude the imposition of a noncompetition restriction by a court, whether through preliminary or permanent injunctive relief or otherwise, as a remedy for a breach of another agreement or of a statutory or common law duty." *R.I. Gen. Laws § 28-59-3(b).* <https://webserver.rilegislature.gov/Statutes/TITLE28/28-59/28-59-3.htm>
-
 [^physician-restrictive-covenants]: **R.I. Gen. Laws § 5-37-33** — "Any contract or agreement that creates or establishes the terms of a partnership, employment, or any other form of professional relationship with a physician licensed to practice medicine pursuant to this chapter that includes any restriction of the right of such physician to practice medicine shall be void and unenforceable with respect to said restriction; provided, however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement." *R.I. Gen. Laws § 5-37-33(a).* <https://webserver.rilegislature.gov/Statutes/TITLE5/5-37/5-37-33.htm>
 
 [^aprn-restrictive-covenants]: **R.I. Gen. Laws § 5-34-50** — "Any contract or agreement that creates or establishes the terms of a partnership, employment, or any other form of professional relationship with an advanced practice registered nurse (‘APRN’) licensed to practice pursuant to § 5-34-45 that includes any restriction of the right of the APRN to practice shall be void and unenforceable with respect to said restriction; provided, however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement." *R.I. Gen. Laws § 5-34-50(a).* <https://webserver.rilegislature.gov/Statutes/TITLE5/5-34/5-34-50.htm>
@@ -238,13 +232,11 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^riutsa-contract-remedies]: **R.I. Gen. Laws § 6-41-7** — "This chapter does not affect:" *R.I. Gen. Laws § 6-41-7(b).* <https://webserver.rilegislature.gov/Statutes/TITLE6/6-41/6-41-7.htm>
 
-[^rinaa-current-baseline]: **R.I. Gen. Laws §§ 28-59-1 to 28-59-3** — "This chapter shall be known and may be cited as the ‘Rhode Island Noncompetition Agreement Act.’" *R.I. Gen. Laws § 28-59-1.* <https://webserver.rilegislature.gov/Statutes/TITLE28/28-59/28-59-1.htm>
+[^durapin-partial-enforcement]: **Durapin, Inc. v. American Products, Inc.** — "We believe this is the appropriate time to choose the route that permits unreasonable restraints to be modified and enforced, whether or not their terms are divisible, unless the circumstances indicate bad faith or deliberate overreaching on the part of the promisee." *Durapin, Inc. v. Am. Prods., Inc., 559 A.2d 1051, 1058-59 (R.I. 1989).* <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=We%20believe%20this%20is%20the,the%20part%20of%20the%20promisee.>
 
-[^aprn-current-baseline]: **R.I. Gen. Laws § 5-34-50** — "P.L. 2024, ch. 118, § 1, effective June 17, 2024; P.L. 2024, ch. 128, § 1, effective June 17, 2024." *R.I. Gen. Laws § 5-34-50, history.* <https://webserver.rilegislature.gov/Statutes/TITLE5/5-34/5-34-50.htm>
+[^durapin-no-further-than-necessary]: **Durapin, Inc. v. American Products, Inc.** — "Even under this approach a court will go no further in granting relief than is reasonably necessary to protect a promisee’s legitimate interests." *Durapin, Inc. v. Am. Prods., Inc., 559 A.2d 1051, 1059 (R.I. 1989).* <https://www.courtlistener.com/opinion/2334248/durapin-inc-v-american-products-inc/#:~:text=Even%20under%20this%20approach%20a,protect%20a%20promisee%E2%80%99s%20legitimate%20interests.>
 
-[^ri-s2160-vote]: **Rhode Island Senate Journal, March 31, 2026** — "2026-S 2160 BY LaMountain ENTITLED, AN ACT RELATING TO LABOR AND LABOR RELATIONS -RHODE ISLAND NONCOMPETITION AGREEMENT ACT Committee on Judiciary recommends passage. Senator Murray moves passage of the act, seconded by The Honorable President Valarie J. Lawson, Senators Acosta, Appollonio, Bell, Britto, Burke, Ciccone, Dimitri, DiPalma, Famiglietti, Felag, Gallo, Gu, Lauria, McKenney, Murray, Patalano, Pearson, Sosnowski, Thompson, Tikoian, Ujifusa, Urso, Vargas, and Zurier. The act is read and passed, upon a roll call vote, with 32 members voting in the affirmative and 4 members voting in the negative as follows: YEAS – 32: The Honorable President Valarie J. Lawson, Senators Acosta, Appollonio, Bell, Bissaillon, Britto, Burke, Ciccone, DiMario, Dimitri, DiPalma, Euer, Famiglietti, Felag, Gallo, Gu, Kallman, LaMountain, Lauria, Mack, McKenney, Murray, Patalano, Pearson, Quezada, Sosnowski, Thompson, Tikoian, Ujifusa, Urso, Vargas, and Zurier. NAYS – 4: Senators de la Cruz, Morgan, Paolino, and Rogers." *R.I. S. Journal, Mar. 31, 2026, at 19.* <https://www.rilegislature.gov/journals/senatejournals/2026%20Senate%20Journals/SJ%2003-31-2026.pdf#page=19>
-
-[^ri-s2160-history]: **Rhode Island General Assembly, bill history report for S 2160** — "BY LaMountain ENTITLED, AN ACT RELATING TO LABOR AND LABOR RELATIONS -- RHODE ISLAND NONCOMPETITION AGREEMENT ACT (Prohibits noncompete agreements except for noncompete agreements between a seller and buyer of a business; creates civil action for an employer for the violation of an agreement by employee regarding disclosure or wrongful utilization of trade secrets.) {LC4002/1} 01/16/2026 Introduced, referred to Senate Judiciary 03/12/2026 Committee recommended measure be held for further study 03/26/2026 Committee recommends passage 03/31/2026 Senate read and passed 04/01/2026 Referred to House Labor" *R.I. Gen. Assemb., S 2160 bill history (accessed Dec. 10, 2026).* <https://status.rilegislature.gov/bill_history_report.aspx?year=2026&bills=2160>
+[^rinaa-severability-remedy]: **R.I. Gen. Laws § 28-59-3** — "This section does not render void or unenforceable the remainder of a contract or agreement containing the unenforceable noncompetition agreement, nor does it preclude the imposition of a noncompetition restriction by a court, whether through preliminary or permanent injunctive relief or otherwise, as a remedy for a breach of another agreement or of a statutory or common law duty." *R.I. Gen. Laws § 28-59-3(b).* <https://webserver.rilegislature.gov/Statutes/TITLE28/28-59/28-59-3.htm>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 
@@ -259,3 +251,11 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^dtsa-immunity-scope]: **Defend Trade Secrets Act — whistleblower immunity, 18 U.S.C. § 1833(b)(1)** — "An individual shall not be held criminally or civilly liable under any Federal or State trade secret law for the disclosure of a trade secret that— (A) is made— (i) in confidence to a Federal, State, or local government official, either directly or indirectly, or to an attorney; and (ii) solely for the purpose of reporting or investigating a suspected violation of law; or (B) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal." *18 U.S.C. § 1833(b)(1).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20individual%20shall%20not%20be,filing%20is%20made%20under%20seal.>
 
 [^stericycle-work-rule-standard]: **NLRB news release on Stericycle, Inc., 372 NLRB No. 113 (2023) — work-rule standard** — "Under the new standard adopted in Stericycle, the General Counsel must prove that a challenged rule has a reasonable tendency to chill employees from exercising their rights. If the General Counsel does so, then the rule is presumptively unlawful. However, the employer may rebut the presumption by proving that the rule advances a legitimate and substantial business interest and that the employer is unable to advance that interest with a more narrowly tailored rule." *Stericycle, Inc., 372 NLRB No. 113 (2023); NLRB Office of Public Affairs, Board Adopts New Standard for Assessing Lawfulness of Work Rules (Aug. 2, 2023).* <https://www.nlrb.gov/news-outreach/news-story/board-adopts-new-standard-for-assessing-lawfulness-of-work-rules>
+
+[^rinaa-current-baseline]: **R.I. Gen. Laws §§ 28-59-1 to 28-59-3** — "This chapter shall be known and may be cited as the ‘Rhode Island Noncompetition Agreement Act.’" *R.I. Gen. Laws § 28-59-1.* <https://webserver.rilegislature.gov/Statutes/TITLE28/28-59/28-59-1.htm>
+
+[^aprn-current-baseline]: **R.I. Gen. Laws § 5-34-50** — "P.L. 2024, ch. 118, § 1, effective June 17, 2024; P.L. 2024, ch. 128, § 1, effective June 17, 2024." *R.I. Gen. Laws § 5-34-50, history.* <https://webserver.rilegislature.gov/Statutes/TITLE5/5-34/5-34-50.htm>
+
+[^ri-s2160-vote]: **Rhode Island Senate Journal, March 31, 2026** — "2026-S 2160 BY LaMountain ENTITLED, AN ACT RELATING TO LABOR AND LABOR RELATIONS -RHODE ISLAND NONCOMPETITION AGREEMENT ACT Committee on Judiciary recommends passage. Senator Murray moves passage of the act, seconded by The Honorable President Valarie J. Lawson, Senators Acosta, Appollonio, Bell, Britto, Burke, Ciccone, Dimitri, DiPalma, Famiglietti, Felag, Gallo, Gu, Lauria, McKenney, Murray, Patalano, Pearson, Sosnowski, Thompson, Tikoian, Ujifusa, Urso, Vargas, and Zurier. The act is read and passed, upon a roll call vote, with 32 members voting in the affirmative and 4 members voting in the negative as follows: YEAS – 32: The Honorable President Valarie J. Lawson, Senators Acosta, Appollonio, Bell, Bissaillon, Britto, Burke, Ciccone, DiMario, Dimitri, DiPalma, Euer, Famiglietti, Felag, Gallo, Gu, Kallman, LaMountain, Lauria, Mack, McKenney, Murray, Patalano, Pearson, Quezada, Sosnowski, Thompson, Tikoian, Ujifusa, Urso, Vargas, and Zurier. NAYS – 4: Senators de la Cruz, Morgan, Paolino, and Rogers." *R.I. S. Journal, Mar. 31, 2026, at 19.* <https://www.rilegislature.gov/journals/senatejournals/2026%20Senate%20Journals/SJ%2003-31-2026.pdf#page=19>
+
+[^ri-s2160-history]: **Rhode Island General Assembly, bill history report for S 2160** — "BY LaMountain ENTITLED, AN ACT RELATING TO LABOR AND LABOR RELATIONS -- RHODE ISLAND NONCOMPETITION AGREEMENT ACT (Prohibits noncompete agreements except for noncompete agreements between a seller and buyer of a business; creates civil action for an employer for the violation of an agreement by employee regarding disclosure or wrongful utilization of trade secrets.) {LC4002/1} 01/16/2026 Introduced, referred to Senate Judiciary 03/12/2026 Committee recommended measure be held for further study 03/26/2026 Committee recommends passage 03/31/2026 Senate read and passed 04/01/2026 Referred to House Labor" *R.I. Gen. Assemb., S 2160 bill history (accessed Dec. 10, 2026).* <https://status.rilegislature.gov/bill_history_report.aspx?year=2026&bills=2160>

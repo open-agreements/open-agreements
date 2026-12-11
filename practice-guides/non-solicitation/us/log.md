@@ -1,7 +1,12 @@
 # Us Update Log
 
 ## 2026-12-10
+* **Update**: Cite DC coverage and both Louisiana physician limits (546551c)
+* **Update**: Correct District of Columbia and Louisiana covenant scope (8f7c539)
+* **Update**: Distinguish the DC compensation threshold from covered-worker status (a856b6f)
+* **Update**: Cite the operative Utah veterinarian nonsolicitation section (b177188)
 * **Update**: Date Colorado customer non-solicitation benchmarks in the dedicated guide (c8563fe)
+* **Update**: Date Colorado’s execution-year compensation benchmarks (e7d6e6c)
 
 ## 2026-12-05
 * **Update**: Enable publication for the reviewed state guides (15018a0)

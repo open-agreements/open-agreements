@@ -28,7 +28,7 @@ Review every item below the way an Arizona court would: restrictive covenants ar
 
 - [ ] **Employee title** (Recommended) — The role selects the rulebook. A physician's covenant is strictly construed for reasonableness under a heightened public-interest lens, and a broadcast employee cannot be required to sign a non-compete at all — so record the title and duties, then route the review to the matching item before weighing any terms. [^farber-strict-cover] [#identify-employee-title]
 
-- [ ] **Governing law state named** (Recommended) — Check that a governing state is stated — and treat a out-of-state selection in an Arizona-centered employment relationship as a red flag rather than a fix. A federal court applying Arizona conflicts principles has refused to let a foreign choice-of-law clause import a friendlier non-compete regime, because Arizona law does not approve of broad non-compete provisions. [^pathway-policy-cover] [#identify-governing-law]
+- [ ] **Governing law state named** (Recommended) — Check that a governing state is stated — and treat a out-of-state selection in an Arizona-centered employment relationship as a red flag rather than a fix. At the temporary-restraining-order stage, a federal court applying Arizona conflicts principles declined to let a foreign choice-of-law clause import a friendlier non-compete regime, because Arizona law does not approve of broad non-compete provisions. [^pathway-policy-cover] [#identify-governing-law]
 
 ## Definitions {#definitions}
 
@@ -136,7 +136,7 @@ Review every item below the way an Arizona court would: restrictive covenants ar
 
 ## Governing law, venue, dispute process {#governing-law-venue-dispute-process}
 
-- [ ] **No borrowed law to loosen Arizona limits** (Avoid) — Flag a out-of-state choice-of-law clause in an Arizona-centered employment relationship as a strategy, not a setting — and one that has failed. A federal court refused to apply a foreign clause that would have imported a friendlier regime, including judicial rewriting of overbroad covenants, holding the selection likely unenforceable under the Restatement because Arizona law does not approve of broad non-compete provisions. The clause should still state governing law, venue, and process; just confirm the forum-selection benefit stays with the parties who signed, because the state supreme court has declined to let closely related non-signatories enforce it. [^pathway-policy-gov][^pathway-187-gov][^henderson-forum-gov] [#avoid-importing-foreign-law-to-escape-arizona-policy]
+- [ ] **No borrowed law to loosen Arizona limits** (Avoid) — Flag a out-of-state choice-of-law clause in an Arizona-centered employment relationship as a strategy, not a setting — and one that has failed. At the temporary-restraining-order stage, a federal court declined to apply a foreign clause that would have imported a friendlier regime, including judicial rewriting of overbroad covenants, holding the selection likely unenforceable under the Restatement because Arizona law does not approve of broad non-compete provisions. The clause should still state governing law, venue, and process; just confirm the forum-selection benefit stays with the parties who signed, because the state supreme court has declined to let closely related non-signatories enforce it. [^pathway-policy-gov][^pathway-187-gov][^henderson-forum-gov] [#avoid-importing-foreign-law-to-escape-arizona-policy]
 
 ## Entire agreement, amendment, waiver, e-signatures {#entire-agreement-amendment-waiver-e-signatures}
 
