@@ -1,6 +1,6 @@
 ---
 title: CLI Reference
-description: Commands and options for template discovery, filling, validation, field-selectors, scanning, and checklists.
+description: Commands and options for template discovery, filling, validation, field-selectors, and scanning.
 order: 2
 section: Reference
 ---
@@ -125,18 +125,3 @@ open-agreements scan source.docx --output-replacements replacements-draft.json
 
 Scanning reports bracketed placeholders and can create a starting replacement
 map. It does not alter the source document.
-
-## Manage a closing checklist
-
-```text
-open-agreements checklist create <deal-name>
-open-agreements checklist list
-open-agreements checklist show <name-or-id> [--json]
-open-agreements checklist update <name-or-id> --data patch.json
-open-agreements checklist render <name-or-id> --output checklist.docx
-open-agreements checklist history <name-or-id>
-```
-
-The lower-level `patch-validate` and `patch-apply` commands support validated,
-revision-aware integrations. Inspect their help before use because they require
-state and validation-artifact files.

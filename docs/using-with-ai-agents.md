@@ -56,11 +56,10 @@ See [Cursor setup](supported-tools.md#cursor) for the plugin manifest and MCP co
 
 ## Connect Gemini CLI
 
-For local processing, register the servers you use:
+For local processing, register the local server:
 
 ```bash
 gemini mcp add --scope user contract-templates-mcp npx -- -y @open-agreements/contract-templates-mcp
-gemini mcp add --scope user checklist-mcp npx -- -y @open-agreements/checklist-mcp
 ```
 
 For hosted template filling:

@@ -43,7 +43,7 @@ jobs:
           TAG_REF="${RELEASE_TAG:-$GITHUB_REF_NAME}"
           TAG_VERSION="${TAG_REF#v}"
 
-          for pkg in package.json packages/contract-templates-mcp/package.json packages/checklist-mcp/package.json; do
+          for pkg in package.json packages/contract-templates-mcp/package.json; do
             PKG_VERSION="$(node -p "require('./${pkg}').version")"
             if [ "$TAG_VERSION" != "$PKG_VERSION" ]; then
               echo "Tag version ($TAG_VERSION) must match ${pkg} version ($PKG_VERSION)."
@@ -87,7 +87,6 @@ jobs:
         run: |
           npm run build
           npm run build:contract-templates-mcp
-          npm run build:checklist-mcp
 
       - name: Validate templates
         run: npm run validate
@@ -136,7 +135,6 @@ jobs:
             console.log("OK: unscoped open-agreements bundles @usejunior/docx-core");
           '
           (cd packages/contract-templates-mcp && npm pack --dry-run)
-          (cd packages/checklist-mcp && npm pack --dry-run)
           SCOPED_DIR="$(mktemp -d)"
           cleanup_scoped_dir() {
             rm -rf "$SCOPED_DIR"
@@ -162,7 +160,7 @@ jobs:
           VERSION="${TAG_REF#v}"
           ALREADY=0
           TOTAL=0
-          for pkg in open-agreements @open-agreements/open-agreements @open-agreements/contract-templates-mcp @open-agreements/checklist-mcp; do
+          for pkg in open-agreements @open-agreements/open-agreements @open-agreements/contract-templates-mcp; do
             TOTAL=$((TOTAL + 1))
             if npm view "$pkg@$VERSION" version >/dev/null 2>&1; then
               echo "$pkg@$VERSION already published."
@@ -211,7 +209,6 @@ jobs:
         run: |
           npm run build
           npm run build:contract-templates-mcp
-          npm run build:checklist-mcp
 
       - name: Publish to npm (trusted publishing + provenance)
         shell: bash
@@ -263,7 +260,7 @@ jobs:
           fi
 
           # Publish workspace MCP packages
-          for entry in "@open-agreements/contract-templates-mcp:packages/contract-templates-mcp" "@open-agreements/checklist-mcp:packages/checklist-mcp"; do
+          for entry in "@open-agreements/contract-templates-mcp:packages/contract-templates-mcp"; do
             PKG_NAME="${entry%%:*}"
             PKG_DIR="${entry##*:}"
             if npm view "$PKG_NAME@$VERSION" version >/dev/null 2>&1; then
