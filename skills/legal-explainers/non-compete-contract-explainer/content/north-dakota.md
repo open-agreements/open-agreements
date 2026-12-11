@@ -24,7 +24,7 @@ stale: true
 
 # Non-Competes in North Dakota[^about]
 
-North Dakota voids employee non-competes under N.D. Cent. Code § 9-08-06, one of the strictest bans in the United States, with only sale-of-goodwill and dissociation exceptions.
+North Dakota voids employee non-competes under N.D. Cent. Code § 9-08-06, one of the strictest bans in the United States, with exceptions for goodwill sales and qualifying owner transactions.
 
 
 ## At a glance
@@ -32,9 +32,9 @@ North Dakota voids employee non-competes under N.D. Cent. Code § 9-08-06, one o
 | Question | North Dakota |
 | --- | --- |
 | **Are non-competes enforceable?** | Employee non-competes banned |
-| **Bottom line** | North Dakota voids employee non-competes by statute, with exceptions only for sale-of-goodwill and owner dissolution or dissociation covenants. |
+| **Bottom line** | North Dakota voids employee non-competes by statute, with exceptions for goodwill sales and qualifying owner dissolution, dissociation or ownership-interest sale covenants. |
 | **Main law or case** | N.D. Cent. Code § 9-08-06. |
-| **Main exceptions** | Sale of business goodwill; owner dissolution/dissociation; narrow employee anti-raiding non-solicits (Warner); customer non-solicits void |
+| **Main exceptions** | Sale of business goodwill; qualifying owner dissolution, dissociation, or ownership-interest sale; narrow employee anti-raiding non-solicits (Warner); customer non-solicits void |
 | **Can a court narrow it?** | No |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Not addressed by statute |
@@ -44,22 +44,22 @@ North Dakota voids employee non-competes under N.D. Cent. Code § 9-08-06, one o
 
 **Short answer.** No. North Dakota law makes a contract that restrains a lawful profession, trade, or business to that extent void[^north-dakota-business-restraint-void].
 
-For employees, that is a prohibition, not a reasonableness test. The two statutory exceptions cover sale-of-goodwill and owner dissociation settings; ordinary employment non-competes do not fit either exception. North Dakota cases apply the rule strictly, including to insurance agents and emergency-room physicians [^werlinger-employee-noncompete-void][^spectrum-physician-employment-void].
+For employees, that is a prohibition, not a reasonableness test. The two statutory exceptions cover goodwill sales and qualifying owner transactions; ordinary employment non-competes do not fit either exception. North Dakota cases apply the rule strictly, including to insurance agents and emergency-room physicians [^werlinger-employee-noncompete-void][^spectrum-physician-employment-void].
 
 That does not make every workplace covenant invalid. A confidentiality clause, trade-secret remedy, or during-employment loyalty claim may stand on different law. But a post-employment covenant that keeps a worker from practicing the same lawful trade is usually void. For a clause-by-clause pass over a specific agreement under these rules, the [North Dakota non-compete reviewer checklist](/checklists/non-compete/us/north-dakota) walks the surviving covenant suite item by item with each requirement's force level.
 
 ## What statutory exceptions permit North Dakota non-competes? {#statutory-exceptions}
 
-**Short answer.** Only two categories are built into § 9-08-06: sale of business goodwill and certain owner dissociation or dissolution covenants [^north-dakota-goodwill-exception].
+**Short answer.** Section 9-08-06 permits covenants tied to a goodwill sale or qualifying owner dissolution, dissociation, or ownership-interest sale [^north-dakota-goodwill-exception].
 
-The first exception lets a person who sells goodwill, together with that person's partners, members, or shareholders, agree with the buyer not to carry on a similar business within reasonable geographic and time limits. The second covers partners, LLC members, and shareholders in dissolution, dissociation, or ownership-sale settings.
+Subsection (1) permits a goodwill-sale covenant for a reasonable geographic area and a reasonable duration if the buyer or a successor carries on a like business in that area. Subsection (2) covers qualifying dissolution, dissociation, and ownership-interest transactions, and requires a reasonable geographic area where the entity did business or a specified part of that area. Subsection (2) sets no express duration limit [^north-dakota-goodwill-exception].
 
-A covenant inside an exception is not automatically enforceable. The exception keeps the covenant from the near-total ban only if the transaction is genuinely tied to goodwill or owner separation, and the restraint still must fit the statutory geography and time limits. North Dakota goodwill law also treats goodwill as transferable property and a warranty against drawing off customers [^north-dakota-goodwill-transfer][^earthworks-goodwill-connection].
+The covenant still has to fit the statutory exception it relies on. North Dakota goodwill law also treats goodwill as transferable property and a warranty against drawing off customers [^north-dakota-goodwill-transfer][^earthworks-goodwill-connection].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> A small equity repurchase or a routine employment exit does not qualify as a sale-of-goodwill covenant. *Warner* held that a sale of 1/200th of the company could not transfer business goodwill as a matter of law, so a covenant leaning on a token equity interest to reach the exception falls back under the general ban [^warner-small-stock-goodwill].
+> *Warner* held that a sale of 1/200th of a company could not transfer business goodwill. A covenant resting on that kind of token equity transfer cannot qualify under the goodwill exception [^warner-small-stock-goodwill]. The separate ownership-interest exception in the current subsection (2) has its own requirements [^north-dakota-goodwill-exception].
 
 ## Do North Dakota courts blue-pencil an overbroad non-compete? {#court-narrowing}
 
@@ -107,7 +107,7 @@ North Dakota also recognizes a separate duty during employment. An employee may 
 > [!CAUTION]
 > **Drafting note.**
 >
-> An employee non-solicitation covenant clears § 9-08-06 only in the narrow anti-raiding shape the North Dakota Supreme Court left standing: one that penalizes soliciting or influencing an employee to leave, reaches only colleagues the departing worker actually worked with, and leaves the worker free to compete [^warner-employee-nonsolicit-not-void]. A version that bars hiring without solicitation, sweeps in the whole workforce, or shades into competing for customers loses that shelter and falls back into the void rule as a restraint of trade. The shelter is also only as strong as the proof: even a lawful anti-raiding clause yields no injunction on a record devoid of competent evidence of actual solicitation [^pruco-no-clear-solicitation].
+> A clause that restricts hiring without proof of solicitation risks extending beyond the provision upheld in *Warner*. The court upheld a promise against soliciting or seeking to influence any company employee to leave for a competitor. Whether the employee had been induced to leave or had approached the departing worker independently remained in dispute [^warner-employee-nonsolicit-not-void]. Even a valid anti-raiding clause may yield no injunction without competent evidence of actual solicitation [^pruco-no-clear-solicitation].
 
 ## Are forfeiture-for-competition clauses enforceable in North Dakota? {#forfeiture-for-competition}
 
@@ -125,14 +125,14 @@ Section 43-17-42 supplies healthcare employment context: hospitals, nonprofits, 
 
 ## How did the 2019 amendment change North Dakota non-compete law? {#amendment-effects}
 
-**Short answer.** The current statute frames both exceptions around a reasonable geographic area and a reasonable length of time, and expressly covers partners, members, and shareholders in goodwill sales and in owner dissolution or dissociation [^north-dakota-current-owner-exceptions].
+**Short answer.** The current statute requires reasonable geography under both exceptions. It expressly requires a reasonable duration for a goodwill-sale covenant under subsection (1). Subsection (2) addresses qualifying dissolution, dissociation, or ownership-interest transactions without setting an express duration limit [^north-dakota-current-owner-exceptions].
 
 The core employee rule did not become a balancing test. The opening clause still voids contracts that restrain a lawful profession, trade, or business except for the listed categories. The current text now expressly refers to partners, members, and shareholders in the sale-of-goodwill exception, and to partnership, limited liability company, and corporation dissolution or dissociation settings in the owner-separation exception.
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> Reasonable geography and time now matter inside the statutory exceptions. They do not create a general safe harbor for employee non-competes outside those exceptions [^north-dakota-current-owner-exceptions].
+> The statute’s geographic and, for goodwill sales, duration requirements apply within the applicable exception. Ordinary employee non-competes still fall under the general prohibition [^north-dakota-current-owner-exceptions].
 
 ## What alternatives do North Dakota employers have? {#employer-alternatives}
 
@@ -193,7 +193,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^warner-trade-secret-rationale]: **Warner & Co. v. Solberg** — "Because of the plain language of the statute, the history of legislation in North Dakota concerning this issue, and because North Dakota has enacted trade-secrets legislation, we decline to do so." *Warner & Co. v. Solberg, 2001 ND 156, ¶ 18, 634 N.W.2d 65.* <https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=Because%20of%20the%20plain%20language,we%20decline%20to%20do%20so.>
 
-[^warner-employee-nonsolicit-not-void]: **Warner & Co. v. Solberg** — "This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade." *Warner & Co. v. Solberg, 2001 ND 156, ¶ 25, 634 N.W.2d 65.* <https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=This%20prohibition%20is%20narrowly%20drawn,as%20a%20restraint%20of%20trade.>
+[^warner-employee-nonsolicit-not-void]: **Warner & Co. v. Solberg** — "Paragraph 6(c) prohibits Solberg from soliciting or seeking to influence any employee of Warner to become the employee of Vaaler. This prohibition is narrowly drawn to penalize only Solberg’s actions of soliciting or influencing an employee to leave Warner and come to work for Vaaler and is not void as a restraint of trade. Warner alleges Sol-berg solicited Hilkerbaumer to leave Warner and come to work for her at Vaaler. Solberg maintains Hilkerbaumer contacted her about a possible position at Vaaler and independently decided to come to work for Vaaler. The fact question remains if Sol-berg solicited Hilkerbaumer in violation of Paragraph 6(c) of the agreement." *Warner & Co. v. Solberg, 2001 ND 156, ¶ 25, 634 N.W.2d 65.* <https://www.courtlistener.com/opinion/896854/warner-co-v-solberg/#:~:text=Paragraph%206(c)%20prohibits%20Solberg%20from,Paragraph%206(c)%20of%20the%20agreement.>
 
 [^pruco-reads-warner]: **Pruco Securities Corp. v. Montgomery** — "However, the North Dakota Supreme Court in Warner and Co. v. Solberg, 634 N.W.2d 65, 73 (N.D.2001), held that a provision which prohibits a former insurance agent from soliciting or influencing an employee to leave and come to work for him at a new insurance agency was not void as a restraint of trade." *Pruco Sec. Corp. v. Montgomery, 264 F. Supp. 2d 862, 869 (D.N.D. 2003).* <https://www.courtlistener.com/opinion/2507357/pruco-securities-corp-v-montgomery/#:~:text=However%2C%20the%20North%20Dakota%20Supreme,as%20a%20restraint%20of%20trade.>
 

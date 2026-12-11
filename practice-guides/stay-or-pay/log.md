@@ -1,5 +1,8 @@
 # Stay Or Pay Update Log
 
+## 2026-12-10
+* **Update**: Distinguish Texas breach damages from training reimbursement (2a13146)
+
 ## 2026-12-09
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 
