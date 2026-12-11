@@ -30174,7 +30174,7 @@
           "type": "date",
           "required": false,
           "section": "Timing",
-          "description": "Effective date of this agreement. The execution date does statutory work in New Mexico: for psychologists, physician assistants, and pharmacists, the health-care practitioner article applies only to agreements, renewals, or extensions executed on or after the effective date of the 2023 act.",
+          "description": "Effective date of this agreement. The execution date does statutory work in New Mexico: for psychologists, physician assistants, and pharmacists, the health-care practitioner article applies only to agreements, renewals, or extensions executed on or after April 4, 2023. Coverage turns on the date the parties actually executed the instrument.",
           "display_label": "Effective Date",
           "default": null,
           "default_value_rationale": null
