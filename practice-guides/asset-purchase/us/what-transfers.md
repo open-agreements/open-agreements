@@ -1,15 +1,16 @@
 ---
-type: Law Topic
+type: State Law Practice Guide
 title: 'Small-Business Asset Purchase Agreements: What Transfers'
 description: >-
   Which assets the buyer acquires and which liabilities stay with the seller,
   how specific the schedules should be, liens, ownership of code and content,
   work still owned by contributors, customer data, security representations and
   contractor licenses held by the selling owner.
-resource: 'https://openagreements.org/practice-guides/asset-purchase-what-transfers/us'
+resource: 'https://openagreements.org/practice-guides/asset-purchase/us/what-transfers'
 timestamp: '2026-11-14'
 tags:
-  - asset-purchase-what-transfers
+  - asset-purchase
+  - United States
 ---
 
 # Small-Business Asset Purchase Agreements: What Transfers[^about]
@@ -39,16 +40,16 @@ The following synthetic example illustrates choices for the purchase of a small 
 | Code and repositories | Which repositories and deployment configurations transfer, and whether any code belongs to a contractor or is licensed from a third party ([contractor-owned code](#copyright-transfer-formality), [website or app migration](/practice-guides/buying-an-app-business/us#website-migration)). |
 | Domains | Which domain names transfer and from which registrar account ([domain transfer](/practice-guides/buying-an-app-business/us#domain-closing)). |
 | App-store registrations | Which app listings transfer and whether the buyer's developer account can receive them ([app transfer](/practice-guides/buying-an-app-business/us#app-transfer)). |
-| Hosting, SaaS and provider accounts | Which accounts transfer whole, which are shared with the seller's other businesses and need separating, and which the buyer replaces ([account migration](/practice-guides/buying-an-app-business/us#migration-timing), [shared accounts](/practice-guides/selling-an-app-business/us#shared-accounts), [handover check](/practice-guides/asset-purchase-closing-and-handover/us#digital-handover)). |
-| Prepaid subscriptions and refunds | Whether the buyer serves annual plans paid before closing and who bears refunds and chargebacks ([customer obligations](/practice-guides/asset-purchase-after-closing/us#customer-obligation-cutoff)). |
+| Hosting, SaaS and provider accounts | Which accounts transfer whole, which are shared with the seller's other businesses and need separating, and which the buyer replaces ([account migration](/practice-guides/buying-an-app-business/us#migration-timing), [shared accounts](/practice-guides/selling-an-app-business/us#shared-accounts), [handover check](/practice-guides/asset-purchase/us/closing-and-handover#digital-handover)). |
+| Prepaid subscriptions and refunds | Whether the buyer serves annual plans paid before closing and who bears refunds and chargebacks ([customer obligations](/practice-guides/asset-purchase/us/after-closing#customer-obligation-cutoff)). |
 | Customer data and records | Which customer records transfer, subject to privacy-policy and data-use restrictions ([customer data](#data-transfer-review)). |
-| Supplier and customer contracts | Which agreements are included and which need a counterparty's consent to assignment ([contract consents](/practice-guides/asset-purchase-closing-and-handover/us#consent-failure)). |
+| Supplier and customer contracts | Which agreements are included and which need a counterparty's consent to assignment ([contract consents](/practice-guides/asset-purchase/us/closing-and-handover#consent-failure)). |
 
-A general grant of the seller's assets can miss an asset the business uses but the seller does not hold, such as intellectual property held by an owner or an affiliate; one filed agreement addresses that gap with a representation that no affiliate of the seller has an interest in intellectual property used in or necessary for the business, other than as scheduled. [^p2-luna-affiliate-ip] The [schedules question](#schedules) addresses how specific each list needs to be, [lien review](#liens-and-title) addresses encumbered assets, and [contract consents](/practice-guides/asset-purchase-closing-and-handover/us#consent-failure) addresses assets that cannot move without a third party.
+A general grant of the seller's assets can miss an asset the business uses but the seller does not hold, such as intellectual property held by an owner or an affiliate; one filed agreement addresses that gap with a representation that no affiliate of the seller has an interest in intellectual property used in or necessary for the business, other than as scheduled. [^p2-luna-affiliate-ip] The [schedules question](#schedules) addresses how specific each list needs to be, [lien review](#liens-and-title) addresses encumbered assets, and [contract consents](/practice-guides/asset-purchase/us/closing-and-handover#consent-failure) addresses assets that cannot move without a third party.
 
 For an app or other online software business, [Selling an App Business](/practice-guides/selling-an-app-business/us) and [Buying an App Business](/practice-guides/buying-an-app-business/us) follow these assets through a marketplace sale, escrow and the transfer of each account.
 
-A contractual allocation between buyer and seller does not by itself answer what rights a third party has, because the seller's creditors are not parties to the asset purchase agreement and, outside sales governed by bankruptcy-court orders and other judicial sales, are not bound by it. [^d1-hodson-creditors-not-bound] Third-party exposure is a separate review; this guide does not determine successor liability in any particular state, industry or transaction, and the [successor-liability question](/practice-guides/asset-purchase-structure-and-parties/us#successor-liability) describes the general rule and its recognized exceptions. [^hodson-contractual-liability-allocation]
+A contractual allocation between buyer and seller does not by itself answer what rights a third party has, because the seller's creditors are not parties to the asset purchase agreement and, outside sales governed by bankruptcy-court orders and other judicial sales, are not bound by it. [^d1-hodson-creditors-not-bound] Third-party exposure is a separate review; this guide does not determine successor liability in any particular state, industry or transaction, and the [successor-liability question](/practice-guides/asset-purchase/us/structure-and-parties#successor-liability) describes the general rule and its recognized exceptions. [^hodson-contractual-liability-allocation]
 
 ## Which schedules do we need, and how specific should they be? {#schedules}
 
@@ -164,7 +165,7 @@ This answer uses Florida as an example and is not a survey of other states, each
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-14. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for U.S. purchases of profitable businesses with $1 million or less of earnings before interest, taxes, depreciation and amortization (EBITDA), including online and software businesses; negotiation, drafting and closing of the asset purchase agreement and transfer of the assets; Delaware, California and New York law used as examples, and Florida contractor licensing as an example of a license held by the selling owner; other state, tax and industry rules require separate review coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Steven Obiajulu, an attorney admitted in New York, reviewed this guide on November 6, 2026. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Small-Business Asset Purchase Agreements: What Transfers*, OpenAgreements (last updated November 14, 2026), https://openagreements.org/practice-guides/asset-purchase-what-transfers/us.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-14. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for U.S. purchases of profitable businesses with $1 million or less of earnings before interest, taxes, depreciation and amortization (EBITDA), including online and software businesses; negotiation, drafting and closing of the asset purchase agreement and transfer of the assets; Delaware, California and New York law used as examples, and Florida contractor licensing as an example of a license held by the selling owner; other state, tax and industry rules require separate review coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Steven Obiajulu, an attorney admitted in New York, reviewed this guide on November 6, 2026. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Small-Business Asset Purchase Agreements: What Transfers*, OpenAgreements (last updated November 14, 2026), https://openagreements.org/practice-guides/asset-purchase/us/what-transfers.
 
 [^ratschko-clear-asset-inclusions-exclusions]: **Imke Ratschko: The Basics of an Asset Purchase Agreement (Ratschko PLLC)** — "So I recommend that the description makes it very clear which assets are included, and which are excluded." *Imke Ratschko, The Basics of an Asset Purchase Agreement, Ratschko PLLC (July 25, 2022; updated July 28, 2022).* <https://www.newyorksmallbusinesslaw.com/the-basics-of-an-asset-purchase-agreement/>
 

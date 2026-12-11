@@ -2,7 +2,10 @@
 
 ## 2026-12-11
 * **Update**: Illustrate proof of signing under Arkansas UETA (38f6369)
+* **Update**: Explain third-party retention of Florida electronic records (45a300b)
+* **Update**: Clarify the Florida cloud-storage retention example (b547a32)
 * **Update**: Match the Arkansas signing example to its practice source (b7490ab)
+* **Update**: Refresh Maine signing guide against current main (efc4e6f)
 
 ## 2026-12-10
 * **Update**: Clarify Arkansas execution rules and citation support (03505b7)
@@ -48,6 +51,7 @@
 * **Update**: Clarify Arizona execution rules and citation support (e1ec2cf)
 * **Update**: Add Arkansas electronic signatures practice guide (e3c27ec)
 * **Update**: Add Florida electronic signatures practice guide (e59453a)
+* **Update**: Add Maine electronic signatures practice guide (ee4b4c9)
 * **Update**: Clarify Arizona e-signature scope and statutory evidence (ef341d8)
 * **Update**: Refresh Alaska signing guide against current main (f075962)
 * **Update**: Use the guide schema's rationale role for the practice example (f5d69e9)

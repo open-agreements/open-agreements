@@ -15,10 +15,6 @@ const runFieldSelectorCommandMock = vi.fn();
 const runFieldSelectorCleanMock = vi.fn();
 const runFieldSelectorPatchMock = vi.fn();
 const runScanMock = vi.fn();
-const runChecklistCreateMock = vi.fn();
-const runChecklistRenderMock = vi.fn();
-const runChecklistPatchValidateMock = vi.fn();
-const runChecklistPatchApplyMock = vi.fn();
 
 vi.mock('../src/commands/fill.js', () => ({
   runFill: runFillMock,
@@ -40,13 +36,6 @@ vi.mock('../src/commands/field-selector.js', () => ({
 
 vi.mock('../src/commands/scan.js', () => ({
   runScan: runScanMock,
-}));
-
-vi.mock('../src/commands/checklist.js', () => ({
-  runChecklistCreate: runChecklistCreateMock,
-  runChecklistRender: runChecklistRenderMock,
-  runChecklistPatchValidate: runChecklistPatchValidateMock,
-  runChecklistPatchApply: runChecklistPatchApplyMock,
 }));
 
 const { createProgram, runCli } = await import('../src/cli/index.js');
@@ -276,35 +265,6 @@ describe('CLI program wiring', () => {
     });
   });
 
-  itPlatform('forwards checklist create command payload', async () => {
-    const checklistCreateArgv = [
-      'node',
-      'open-agreements',
-      'checklist',
-      'create',
-      'Project Atlas',
-      '--data',
-      'checklist.json',
-    ];
-
-    await allureStep('Given checklist create argv payload', async () => {
-      await allureJsonAttachment('cli-checklist-create-argv.json', checklistCreateArgv);
-    });
-
-    await allureStep('When checklist create is executed', async () => {
-      await runCli(checklistCreateArgv);
-    });
-
-    await allureJsonAttachment('cli-checklist-create-forwarded-call.json', runChecklistCreateMock.mock.calls[0]?.[0]);
-
-    await allureStep('Then checklist create forwards expected file paths', async () => {
-      expect(runChecklistCreateMock).toHaveBeenCalledWith({
-        dealName: 'Project Atlas',
-        data: 'checklist.json',
-      });
-    });
-  });
-
   itPlatform('forwards fieldSelector subcommands to fieldSelector command handlers', async () => {
     const fieldSelectorRunArgv = [
       'node',
@@ -399,79 +359,6 @@ describe('CLI program wiring', () => {
     });
   });
 
-  itPlatform('forwards checklist patch validate/apply subcommands', async () => {
-    const patchValidateArgv = [
-      'node',
-      'open-agreements',
-      'checklist',
-      'patch-validate',
-      '--state',
-      'state.json',
-      '--patch',
-      'patch.json',
-      '--output',
-      'validate-result.json',
-      '--validation-store',
-      '.tmp/validation-store.json',
-    ];
-
-    const patchApplyArgv = [
-      'node',
-      'open-agreements',
-      'checklist',
-      'patch-apply',
-      '--state',
-      'state.json',
-      '--request',
-      'apply-request.json',
-      '--output',
-      'apply-result.json',
-      '--validation-store',
-      '.tmp/validation-store.json',
-      '--applied-store',
-      '.tmp/applied-store.json',
-      '--proposed-store',
-      '.tmp/proposed-store.json',
-    ];
-
-    await allureStep('Given checklist patch validate/apply argv payloads', async () => {
-      await allureJsonAttachment('cli-checklist-patch-argv.json', {
-        patchValidateArgv,
-        patchApplyArgv,
-      });
-    });
-
-    await allureStep('When checklist patch subcommands are executed', async () => {
-      await runCli(patchValidateArgv);
-      await runCli(patchApplyArgv);
-    });
-
-    await allureJsonAttachment('cli-checklist-patch-forwarded-calls.json', {
-      patchValidate: runChecklistPatchValidateMock.mock.calls[0]?.[0],
-      patchApply: runChecklistPatchApplyMock.mock.calls[0]?.[0],
-    });
-
-    await allureStep('Then patch-validate forwards expected file paths', async () => {
-      expect(runChecklistPatchValidateMock).toHaveBeenCalledWith({
-        state: 'state.json',
-        patch: 'patch.json',
-        output: 'validate-result.json',
-        validationStore: '.tmp/validation-store.json',
-      });
-    });
-
-    await allureStep('And patch-apply forwards expected file paths', async () => {
-      expect(runChecklistPatchApplyMock).toHaveBeenCalledWith({
-        state: 'state.json',
-        request: 'apply-request.json',
-        output: 'apply-result.json',
-        validationStore: '.tmp/validation-store.json',
-        appliedStore: '.tmp/applied-store.json',
-        proposedStore: '.tmp/proposed-store.json',
-      });
-    });
-  });
-
   itPlatform('--values alias produces same result as --data on fill command', async () => {
     const tempDir = mkdtempSync(join(tmpdir(), 'oa-cli-values-'));
     const dataPath = join(tempDir, 'values.json');
@@ -519,20 +406,8 @@ describe('CLI program wiring', () => {
     expect(runFieldSelectorCommandMock.mock.calls[0]?.[0].data).toBe('values.json');
   });
 
-  itPlatform('--values alias works on checklist create command', async () => {
-    const argv = [
-      'node',
-      'open-agreements',
-      'checklist',
-      'create',
-      'Test Deal',
-      '--values',
-      'checklist.json',
-    ];
-
-    await runCli(argv);
-
-    expect(runChecklistCreateMock).toHaveBeenCalledTimes(1);
-    expect(runChecklistCreateMock.mock.calls[0]?.[0].data).toBe('checklist.json');
+  itPlatform('does not register the retired closing-checklist command group', async () => {
+    const names = createProgram().commands.map((command) => command.name());
+    expect(names).not.toContain('checklist');
   });
 });

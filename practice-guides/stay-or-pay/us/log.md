@@ -1,9 +1,18 @@
 # Us Update Log
 
 ## 2026-12-11
+* **Update**: Cite the Garcia nurse agreement, conflicting rulings and grant of review (0229c09)
 * **Update**: Cite the Texas penalty rule where each proposition appears (1c0d503)
 * **Update**: Distinguish California hospital training duties from the contract cutoff (232f208)
+* **Update**: State the Texas training repayment prediction and publish its basis (2739d08)
+* **Update**: State the Maryland partnership payment formula directly (497bec1)
 * **Update**: Limit Texas penalty summary to damages fixed for breach (5ab2eae)
+* **Update**: Explain the Texas appeals-court split in the repayment guide and survey (763fdbd)
+* **Update**: Document the Garcia training costs and identify the repayment promise in Rieves (97c6e04)
+* **Update**: Qualify the Texas training rule and avoid a duplicate Markdown explanation (ce5d58f)
+* **Update**: Anchor the Garcia order to its case and name the repayment promise in the Houston holding (e4a04ef)
+* **Update**: Cite Maryland practitioner commentary on the Credible tuition-loan schedule (f3613e1)
+* **Update**: Verify sources and apply editorial decisions for maryland (fbea308)
 
 ## 2026-12-10
 * **Update**: Restore the Texas damages qualification and cite the complete sentence (03fffcd)

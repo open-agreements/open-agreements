@@ -145,7 +145,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#identify-parties",
-        "requirementGuidance": "Name both sides precisely, then remember that in the District the employer's identity settles less than the employee's geography: the ban covers a worker who spends more than half their work time for the employer in the District, or whose District-based role involves substantial District work — wherever the company is headquartered. A clean party block is the anchor for that coverage analysis.",
+        "requirementGuidance": "Identify both parties, then check whether the worker meets the District-work test and falls outside the highly compensated employee category. For workers who have started, use actual work time. For a worker who has an offer and has yet to start, the employer must reasonably expect paid work in the District and either more than half the worker’s time for that employer there or a District-based job with substantial regular District work and at most half the time in any one other jurisdiction.",
         "variants": [],
         "sources": [
           {
@@ -153,10 +153,10 @@
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
             "title": "D.C. Code § 32-581.01",
-            "citation": "D.C. Code § 32-581.01(6)(A).",
+            "citation": "D.C. Code § 32-581.01(6), (7)(A).",
             "url": "https://code.dccouncil.gov/us/dc/council/code/sections/32-581.01",
-            "proposition": "Section 32-581.01(6) defines a covered employee as one who is not a highly compensated employee and who either spends more than 50% of work time for the employer in the District, or whose District-based employment regularly involves a substantial amount of District work and not more than 50% elsewhere.",
-            "verbatimQuote": "an employee who is not a highly compensated employee and: (A) If the employee has commenced work for the employer: (i) Spends more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer is based in the District and the employee regularly spends a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction",
+            "proposition": "The compensation threshold and District-work tests apply both after work starts and at the offer stage, when coverage uses reasonably expected paid work and work time.",
+            "verbatimQuote": "an employee who is not a highly compensated employee and: (A) If the employee has commenced work for the employer: (i) Spends more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer is based in the District and the employee regularly spends a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction; or (B) If not yet commenced work for the employer: (i) Has an employer that reasonably anticipates that the employee will spend more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer will be based in the District and the employer reasonably anticipates that the employee will regularly spend a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction. (7) \"Employee\": (A) Means: (i) An individual who performs work for pay in the District on behalf of an employer; or (ii) An individual to whom the employer has made an offer of employment and whom an employer reasonably anticipates will perform work for pay on behalf of the employer in the District.",
             "date": "2022-10-01",
             "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#src-dc-covered-def-parties"
           }
@@ -218,10 +218,10 @@
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
             "title": "D.C. Code § 32-581.01",
-            "citation": "D.C. Code § 32-581.01(6)(A).",
+            "citation": "D.C. Code § 32-581.01(6), (7)(A).",
             "url": "https://code.dccouncil.gov/us/dc/council/code/sections/32-581.01",
-            "proposition": "Section 32-581.01(6) defines a covered employee as one who is not a highly compensated employee and who either spends more than 50% of work time for the employer in the District, or whose District-based employment regularly involves a substantial amount of District work and not more than 50% elsewhere.",
-            "verbatimQuote": "an employee who is not a highly compensated employee and: (A) If the employee has commenced work for the employer: (i) Spends more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer is based in the District and the employee regularly spends a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction",
+            "proposition": "The compensation threshold and District-work tests apply both after work starts and at the offer stage, when coverage uses reasonably expected paid work and work time.",
+            "verbatimQuote": "an employee who is not a highly compensated employee and: (A) If the employee has commenced work for the employer: (i) Spends more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer is based in the District and the employee regularly spends a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction; or (B) If not yet commenced work for the employer: (i) Has an employer that reasonably anticipates that the employee will spend more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer will be based in the District and the employer reasonably anticipates that the employee will regularly spend a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction. (7) \"Employee\": (A) Means: (i) An individual who performs work for pay in the District on behalf of an employer; or (ii) An individual to whom the employer has made an offer of employment and whom an employer reasonably anticipates will perform work for pay on behalf of the employer in the District.",
             "date": "2022-10-01",
             "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#src-dc-covered-def-parties"
           }
@@ -1215,7 +1215,7 @@
         "sectionId": "governing-law-venue-dispute-process",
         "itemNumber": "17.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#specify-governing-law-and-venue",
-        "requirementGuidance": "Specify governing law, venue, and dispute process — and understand the limits of the selection for a District worker. Coverage under the ban follows the employee's work location, not the clause: a worker who spends most of their work time in the District is protected whatever law the agreement names, so the honest drafting choice for a District-based employee is District law with a District forum. Separately, confirm whether a collective bargaining agreement governs the relationship, because the chapter does not supersede a valid one.",
+        "requirementGuidance": "Specify governing law, venue, and dispute process. Coverage turns on the worker’s District work and highly compensated status regardless of the law the agreement names. For a worker who has an offer and has yet to start, the employer must reasonably expect paid work in the District and either more than half the worker’s time for that employer there or a District-based job with substantial regular District work and at most half the time in any one other jurisdiction. The chapter does not supersede a valid collective bargaining agreement.",
         "variants": [],
         "sources": [
           {
@@ -1223,10 +1223,10 @@
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
             "title": "D.C. Code § 32-581.01",
-            "citation": "D.C. Code § 32-581.01(6)(A).",
+            "citation": "D.C. Code § 32-581.01(6), (7)(A).",
             "url": "https://code.dccouncil.gov/us/dc/council/code/sections/32-581.01",
-            "proposition": "Section 32-581.01(6) keys covered-employee status to where the work happens — more than 50% of work time in the District, or a District-based role with substantial District work — rather than to the employer's location or the agreement's chosen law.",
-            "verbatimQuote": "an employee who is not a highly compensated employee and: (A) If the employee has commenced work for the employer: (i) Spends more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer is based in the District and the employee regularly spends a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction",
+            "proposition": "The compensation threshold and District-work tests apply both after work starts and at the offer stage, when coverage uses reasonably expected paid work and work time.",
+            "verbatimQuote": "an employee who is not a highly compensated employee and: (A) If the employee has commenced work for the employer: (i) Spends more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer is based in the District and the employee regularly spends a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction; or (B) If not yet commenced work for the employer: (i) Has an employer that reasonably anticipates that the employee will spend more than 50% of his or her work time for the employer working in the District; or (ii) Whose employment for the employer will be based in the District and the employer reasonably anticipates that the employee will regularly spend a substantial amount of his or her work time for the employer in the District and not more than 50% of his or her work time for that employer in another jurisdiction. (7) \"Employee\": (A) Means: (i) An individual who performs work for pay in the District on behalf of an employer; or (ii) An individual to whom the employer has made an offer of employment and whom an employer reasonably anticipates will perform work for pay on behalf of the employer in the District.",
             "date": "2022-10-01",
             "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#src-dc-covered-def-gov"
           },

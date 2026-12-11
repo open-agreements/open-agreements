@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Requote three source cards from the current statutory and court texts (6d90c52)
+* **Update**: Retain the syllabus attribution and verify the Ohio bill pinpoint (f773f0a)
+
 ## 2026-12-10
 * **Update**: Cite DC coverage and both Louisiana physician limits (546551c)
 * **Update**: Correct District of Columbia and Louisiana covenant scope (8f7c539)

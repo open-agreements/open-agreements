@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 * **Update**: Link Connecticut’s paid sick leave forms page (35554f9)
+* **Update**: Requote three source cards from the current statutory and court texts (6d90c52)
+* **Update**: Retain the syllabus attribution and verify the Ohio bill pinpoint (f773f0a)
 
 ## 2026-12-10
 * **Update**: Add Connecticut paid sick leave notices to school handbooks (112f3af)

@@ -1,5 +1,13 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Use the same practice guide title in directory and library results (145213c)
+* **Update**: Keep the title accent in the two renamed deed guides (373c640)
+* **Update**: Place deed scope in the guide descriptions and keep research dates on the sources (710a53e)
+* **Update**: Keep deed guide scope and source notes inside the opening answers (8353a73)
+* **Update**: Match deed guide headings and preserve directory link descriptions (8938b95)
+* **Update**: Set the deed family title accent and cover directory labels (e119fb4)
+
 ## 2026-12-09
 * **Update**: Add the California deed execution practice guide (2f241c8)
 * **Update**: Tie the recognition and recording answers to their precise statutory conditions (3f58b17)
