@@ -73,6 +73,7 @@
     "generate:claude-plugin": "node scripts/sync_claude_marketplace_plugin.mjs",
     "check:claude-plugin": "node scripts/sync_claude_marketplace_plugin.mjs --check",
     "check:quality-cards": "node scripts/check_quality_cards.mjs",
+    "check:selection-contract-live": "vitest run --config vitest.live.config.ts",
     "probe:published-schemas": "node scripts/probe_published_schemas.mjs",
     "render:docx-pages": "node scripts/render_docx_pages.mjs",
     "test": "npm run build && vitest",
