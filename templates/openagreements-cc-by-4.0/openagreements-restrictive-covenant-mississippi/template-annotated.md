@@ -225,7 +225,7 @@ A customer non-solicit built on the Solicit definition in the [OpenAgreements Mi
 
 ### Extension on breach
 
-A Mississippi court will not, on its own, add time to an expired covenant — under _Frierson_ it cannot. Pausing the clock during a breach depends on an explicit extension-on-breach clause tied to the actual period of breach, because that contractual route, not judicial tolling, is what Mississippi courts have enforced. Such a clause holds up where it extends each covenant only by the actual period of breach and caps the extension at that period, because an extension is itself a restraint that must stay reasonable rather than a lever that turns a fixed term into a perpetual one.
+A clause that omits an extension trigger and duration leaves the parties without a contractual basis to recover time lost to breach. In _Frierson_, the court held that it could not extend a restraint beyond its fixed two-year term from termination. An express extension provision can specify its trigger and limit added time to the period of actual breach. The restraint remains subject to Mississippi’s reasonableness inquiry, which considers the interests of the employer, employee, and public. _Southern Pipe_ supplies a contract-specific example of an injunction measured from entry of the order.
 
 ### Assignment before departure
 

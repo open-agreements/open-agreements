@@ -226,7 +226,7 @@ Drafting and enforceability considerations for this template, from the related p
 
 ### High-earner clinician one-year and ten-mile cap
 
-A Maryland high-earner clinician covenant that runs beyond one year or reaches more than ten miles from the primary practice site sits outside the ceiling § 3-716(b) sets, so a term or radius carried over from a longer general-purpose covenant is unenforceable to the extent it exceeds the cap. The statutory cap also carries a patient-notice process the covenant depends on.
+For a position requiring Health Occupations Article licensure, direct patient care, and more than $350,000 in total annual compensation, the covenant may not exceed one year from the last day of employment or ten miles from the primary place of employment. The covenant still must satisfy common-law reasonableness.
 
 ### Named competitors as evidence of tailoring
 

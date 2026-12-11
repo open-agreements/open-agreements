@@ -2,7 +2,7 @@
 type: Case Excerpt
 title: 'Communications Workers of America v. Beck, 487 U.S. 735 (1988)'
 description: >-
-  Communications Workers of America v. Beck, 487 U.S. 735 (1988) — quoted in 4
+  Communications Workers of America v. Beck, 487 U.S. 735 (1988) — quoted in 5
   document(s).
 citation: 'Communications Workers of America v. Beck, 487 U.S. 735 (1988)'
 resource: 'https://www.govinfo.gov/content/pkg/USREPORTS-487/pdf/USREPORTS-487-735.pdf'
@@ -10,6 +10,8 @@ timestamp: '2026-12-09'
 document_references:
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/right-to-work/us/alaska'
+  - type: State Law Practice Guide
+    resource: 'https://openagreements.org/practice-guides/right-to-work/us/arkansas'
   - type: State Law Practice Guide
     resource: 'https://openagreements.org/practice-guides/right-to-work/us/california'
   - type: State Law Practice Guide
@@ -25,7 +27,7 @@ tags:
 
 *Communications Workers of America v. Beck, 487 U.S. 735 (1988)*
 
-Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements legal practice library.
+Supporting case-law excerpt. Quoted across 5 document(s) in the OpenAgreements legal practice library.
 
 ## Quoted passages
 
@@ -52,8 +54,8 @@ Supporting case-law excerpt. Quoted across 4 document(s) in the OpenAgreements l
 > The statutory question presented in this case, then, is whether this “financial core” includes the obligation to support union activities beyond those germane to collective bargaining, contract administration, and grievance adjustment. We think it does not.
 
 - supports: `chargeable-union-expenses`
-- source_cards: `ca-beck-representational-costs`, `federal-representational-expenses`
-- cited_by: [Union membership and right-to-work in California](../right-to-work/us/california.md), [Union membership and right-to-work in New York](../right-to-work/us/new-york.md)
+- source_cards: `beck-representation-fee-limit`, `ca-beck-representational-costs`, `federal-representational-expenses`
+- cited_by: [Union membership and right-to-work in Arkansas](../right-to-work/us/arkansas.md), [Union membership and right-to-work in California](../right-to-work/us/california.md), [Union membership and right-to-work in New York](../right-to-work/us/new-york.md)
 - link_to_source: <https://www.govinfo.gov/content/pkg/USREPORTS-487/pdf/USREPORTS-487-735.pdf>
 
 [Directory index](index.md)

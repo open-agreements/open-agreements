@@ -8,11 +8,12 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 export const REPO_ROOT = resolve(__dirname, "../..");
 
-// The Legal Practice Library is a one-way OKF projection synced from
-// UseJunior/legal-explainer (see legal-practice-library/index.md + NOTICE). We
-// only READ it here. Directory navigation and provenance files are scaffolding,
-// never counted as content documents.
-export const LIBRARY_DIR = "legal-practice-library";
+// Practice guides, checklists, and surveys are one-way projections synced from
+// the upstream content source into their own top-level folders (see each
+// folder's index.md + NOTICE). We only READ them here. Directory navigation and
+// provenance files are scaffolding, never counted as content documents.
+export const PRACTICE_GUIDES_DIR = "practice-guides";
+export const CHECKLISTS_DIR = "checklists";
 const RESERVED_FILES = new Set(["README.md", "index.md", "log.md"]);
 
 // Curated section metadata. Labels, blurbs, and the live topic-landing URL are
@@ -21,7 +22,7 @@ const RESERVED_FILES = new Set(["README.md", "index.md", "log.md"]);
 // demand (Vercel log drain, 30d): non-compete >> privacy > AI. `kind`:
 // "jurisdictional" renders a "N states (+ international)" coverage label;
 // "topic" renders a plain practice-guide count. A section may span multiple `dirs` (the
-// collapsed AI & Workforce row); its Browse link then points at the library root.
+// collapsed AI & Workforce row); its Browse link then points at the practice-guides root.
 export const PRACTICE_GUIDE_SECTIONS = [
   {
     label: "Non-Compete & Restrictive Covenants",
@@ -89,7 +90,6 @@ export const CHECKLIST_SECTIONS = [
 ];
 
 export const SURVEYS_DIR = "surveys";
-export const CASE_EXCERPTS_DIR = "case-excerpts";
 
 // State-law guides carry a `STATE_TYPES` value; non-U.S.-state jurisdiction
 // guides (e.g. Australian states) carry a `NOTE_TYPES` value and signal
@@ -97,7 +97,7 @@ export const CASE_EXCERPTS_DIR = "case-excerpts";
 // they don't trigger it.
 //
 // These are the bundle's machine-readable `type` controlled vocabulary, written
-// verbatim into the projected `legal-practice-library/**` frontmatter by
+// verbatim into the projected practice-guide frontmatter by
 // legal-explainer's scripts/render-okf-bundle.ts and matched below by SET
 // membership. The vocabulary was renamed "… Practice Note" → "… Practice Guide"
 // under #1245, but the bundle is bot-projected from legal-explainer on its own
@@ -146,7 +146,7 @@ function tallyTypes(rootDir, dirs) {
   let stateCount = 0;
   let internationalCount = 0;
   for (const dir of dirs) {
-    for (const file of conceptFiles(resolve(rootDir, LIBRARY_DIR, dir))) {
+    for (const file of conceptFiles(resolve(rootDir, PRACTICE_GUIDES_DIR, dir))) {
       total += 1;
       const { type } = parseFrontmatter(readFileSync(file, "utf-8"));
       if (STATE_TYPES.includes(type)) {
@@ -169,7 +169,7 @@ function coverageLabel(kind, { total, stateCount, internationalCount }) {
 }
 
 /**
- * Pure read of the committed Legal Practice Library. Returns counts (from the
+ * Pure read of the committed practice guides, checklists, and surveys. Returns counts (from the
  * tree) plus curated section metadata; the renderer in generate_readme.mjs turns
  * this into README tables. No writes, no network.
  */
@@ -184,11 +184,11 @@ export function buildLibrary({ rootDir = REPO_ROOT } = {}) {
       live: section.live,
       coverage: coverageLabel(section.kind, tally),
       count: tally.total,
-      // Multi-dir (collapsed) rows link Browse at the library root index.
+      // Multi-dir (collapsed) rows link Browse at the practice-guides root.
       repoPath:
         section.dirs.length === 1
-          ? `${LIBRARY_DIR}/${section.dirs[0]}`
-          : LIBRARY_DIR,
+          ? `${PRACTICE_GUIDES_DIR}/${section.dirs[0]}`
+          : PRACTICE_GUIDES_DIR,
     };
   }).filter((section) => section.count > 0);
 
@@ -196,12 +196,12 @@ export function buildLibrary({ rootDir = REPO_ROOT } = {}) {
     label: section.label,
     blurb: section.blurb,
     live: section.live,
-    count: countConcept(rootDir, `checklists/${section.dir}`),
-    repoPath: `${LIBRARY_DIR}/checklists/${section.dir}`,
+    count: countConcept(rootDir, `${CHECKLISTS_DIR}/${section.dir}`),
+    repoPath: `${CHECKLISTS_DIR}/${section.dir}`,
   })).filter((section) => section.count > 0);
 
   // Surveys are self-describing — derive title + live URL from H1 + `resource:`.
-  const surveys = conceptFiles(resolve(rootDir, LIBRARY_DIR, SURVEYS_DIR))
+  const surveys = conceptFiles(resolve(rootDir, SURVEYS_DIR))
     .map((file) => {
       const raw = readFileSync(file, "utf-8");
       const frontmatter = parseFrontmatter(raw);
@@ -217,7 +217,6 @@ export function buildLibrary({ rootDir = REPO_ROOT } = {}) {
     (total, section) => total + section.count,
     0,
   );
-  const caseExcerptCount = countConcept(rootDir, CASE_EXCERPTS_DIR);
 
   return {
     practiceGuides,
@@ -225,11 +224,9 @@ export function buildLibrary({ rootDir = REPO_ROOT } = {}) {
     checklists,
     checklistCount,
     surveys,
-    caseExcerptCount,
-    repoPath: LIBRARY_DIR,
   };
 }
 
 function countConcept(rootDir, dir) {
-  return conceptFiles(resolve(rootDir, LIBRARY_DIR, dir)).length;
+  return conceptFiles(resolve(rootDir, dir)).length;
 }

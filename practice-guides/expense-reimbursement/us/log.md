@@ -1,5 +1,18 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Explain how the reimbursement agreement governs a missing receipt (0ada083)
+* **Update**: Tie the receipt rule to its authority and clarify the proof examples (e52390a)
+* **Update**: State the agreed-reimbursement rule in the opening sentence (efdc46a)
+* **Update**: Support the New York missing-receipt answer with state and IRS guidance (f5a0301)
+
+## 2026-12-09
+* **Update**: Link to the exact payroll withholding passage and clarify source IDs (5b7c811)
+* **Update**: Fill New York expense and payroll recovery guide gaps (800b014)
+* **Update**: Clarify New York wage-overpayment timing and statutory sunset (8e81ccf)
+* **Update**: Clarify reimbursement proof and the limits of New York payroll recovery (8f43285)
+* **Update**: Lead the held overpayment answer with the cited eight-week rule (b35e02c)
+
 ## 2026-12-07
 * **Update**: content(expense-reimbursement): Utah Utley peer review round 13 (pullQuoteLocator) (09a3674)
 * **Update**: content(expense-reimbursement): Utah offset timing under Utley v. Mill Man Steel; restore R610-3-19(C) (0ad8b3f)

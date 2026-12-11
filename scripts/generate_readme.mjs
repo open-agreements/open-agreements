@@ -110,6 +110,9 @@ function formatSourceCell(template) {
   return template.sourceLabel;
 }
 
+const CASE_EXCERPTS_DATASET_URL =
+  "https://huggingface.co/datasets/open-agreements/legal-practice-library";
+
 function libraryUrl(path) {
   return `${LEGAL_PRACTICE_LIBRARY_URL}${path}`;
 }
@@ -118,7 +121,7 @@ function renderLegalPracticeLibrary() {
   const library = buildLibrary({ rootDir: root });
   const lines = [];
   lines.push(
-    `Primary-source-backed legal practice guides, projected from openagreements.org as plain markdown under [\`legal-practice-library/\`](${githubTreeUrl("legal-practice-library")}). Each guide cites primary law and links to its canonical page. See [Use legal guidance and checklists](../workflows/use-legal-content.md) for the machine-readable formats.`,
+    `Primary-source-backed legal practice guides, projected from openagreements.org as plain markdown under [\`practice-guides/\`](${githubTreeUrl("practice-guides")}), with law surveys under [\`surveys/\`](${githubTreeUrl("surveys")}) and review checklists under [\`checklists/\`](${githubTreeUrl("checklists")}). Each guide cites primary law and links to its canonical page. See [Use legal guidance and checklists](../workflows/use-legal-content.md) for the machine-readable formats.`,
   );
   lines.push("");
   lines.push(
@@ -135,7 +138,7 @@ function renderLegalPracticeLibrary() {
   );
   lines.push("");
   lines.push(
-    `Backed by ${library.caseExcerptCount} verbatim [case excerpts](${githubTreeUrl("legal-practice-library/case-excerpts")}) — the passages our practice guides rely on, each linked to the full opinion on CourtListener. Supporting evidence, not a case database.`,
+    `The verbatim case excerpts cited by the guides are published as a [dataset on Hugging Face](${CASE_EXCERPTS_DATASET_URL}). They are supporting evidence, not a case database.`,
   );
   return lines.join("\n").trim();
 }

@@ -1,5 +1,13 @@
 # Us Update Log
 
+## 2026-12-10
+* **Update**: Clarify Montana privacy rules for minors below the thresholds (14c562b)
+* **Update**: Date the NIST revision for Tennessee’s privacy defense (24a849f)
+* **Update**: content(privacy): align three privacy-guide statements with the statute text (2aeb551)
+* **Update**: Clarify Tennessee and Nebraska privacy cure requirements (7567bdf)
+* **Update**: Qualify South Carolina’s indexed privacy coverage threshold (b049285)
+* **Update**: Cite Tennessee framework updates, rights and penalties (be19d2b)
+
 ## 2026-12-09
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 

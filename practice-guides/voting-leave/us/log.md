@@ -1,7 +1,11 @@
 # Us Update Log
 
 ## 2026-12-10
+* **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
+* **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
+* **Update**: Apply editorial review to Illinois employment guides (628b2e9)
+* **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
 
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
@@ -14,6 +18,7 @@
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
 * **Update**: Apply editorial review to California employment guides (46fb083)
+* **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
 * **Update**: Preserve employer discretion over Arizona voting leave hours (7a06177)
@@ -21,9 +26,11 @@
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: Clarify Illinois public works bargaining and voting leave (96f7670)
 * **Update**: State voting leave eligibility and advance application together (988b30e)
 * **Update**: Match Alaska voting and screening rules to their scope (9cba81c)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
+* **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
 * **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
@@ -37,6 +44,7 @@
 * **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Qualify leave and break claims on independent review (df21e73)
 * **Update**: Keep scoped absences alongside cited Arizona answers (e97666c)
+* **Update**: Correct Illinois employment answers and prepare eleven guide routes (f594ddc)
 * **Update**: Apply editorial review to New Jersey employment guides (fd5ac46)
 
 ## 2026-12-08
@@ -52,6 +60,7 @@
 * **Update**: Draft six Texas employment rights guides (92af810)
 * **Update**: Use semantic source IDs and Texas guide title accents (9f8260a)
 * **Update**: Record independent Alabama claim and evidence audits (b07d9b1)
+* **Update**: Add draft Illinois employee rights guides (b9df367)
 * **Update**: Enable the eleven New York employment guide routes (c40fddc)
 * **Update**: Draft Alabama employment rights guides (d91b631)
 * **Update**: Tighten Texas leave and voting source scope (ef19cbe)

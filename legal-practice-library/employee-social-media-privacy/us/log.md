@@ -1,7 +1,13 @@
 # Us Update Log
 
 ## 2026-12-10
+* **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
+* **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
+* **Update**: Apply editorial review to Illinois employment guides (628b2e9)
+* **Update**: Apply editorial review to Arkansas employment guides (841f31e)
+* **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Illinois employment guides (a936356)
 
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
@@ -9,6 +15,7 @@
 * **Update**: Verify additional Alaska municipal and federal coverage (0532539)
 * **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
+* **Update**: Clarify Arkansas exception scope and quotation context (1ed95b2)
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
 * **Update**: Limit social account conclusions to the cited federal provision (268463c)
 * **Update**: Apply editorial review to California employment guides (297d1e3)
@@ -21,11 +28,13 @@
 * **Update**: Tighten Arizona claims after independent review (6d578be)
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
+* **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
 * **Update**: Document Arizona at-will authority and review dispositions (96e09b5)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
+* **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
@@ -41,6 +50,7 @@
 * **Update**: Address California employee rights review findings (db7ebf3)
 * **Update**: Qualify leave and break claims on independent review (df21e73)
 * **Update**: Keep scoped absences alongside cited Arizona answers (e97666c)
+* **Update**: Correct Illinois employment answers and prepare eleven guide routes (f594ddc)
 
 ## 2026-12-08
 * **Update**: Align Alabama guide citations with the published authorities (00119da)
@@ -53,6 +63,7 @@
 * **Update**: Complete Alabama employment guidance and prepare eleven preview routes (7d06795)
 * **Update**: Use semantic source IDs and Texas guide title accents (9f8260a)
 * **Update**: Resolve Alabama employment guide follow-up review (a4be2f5)
+* **Update**: Add draft Illinois employee rights guides (b9df367)
 * **Update**: Enable the eleven New York employment guide routes (c40fddc)
 * **Update**: Draft Alabama employment rights guides (d91b631)
 * **Update**: Resolve Texas employment guide review findings (eeb2302)

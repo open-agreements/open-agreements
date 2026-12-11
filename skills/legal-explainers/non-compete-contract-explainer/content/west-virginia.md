@@ -32,7 +32,7 @@ West Virginia uses the common-law Reddy reasonableness test for employee non-com
 | **Bottom line** | West Virginia enforces employee non-competes under the common-law Reddy reasonableness test, but a facially unreasonable covenant is void with no judicial narrowing (only a facially reasonable one can be narrowed), and a physician statute caps medical covenants at one year and thirty miles. |
 | **Main law or case** | Common law governs, with a physician statute; Reddy v. Cmty. Health Found. of Man, 171 W. Va. 368, 298 S.E.2d 906 (1982). W. Va. Code § 47-11E-2. |
 | **Main exceptions** | Physician covenants capped at one year/30 road miles and void on employer termination (W. Va. Code § 47-11E); sale-of-business lesser scrutiny; non-piracy clauses less restrictive |
-| **Can a court narrow it?** | Yes — rewrites to reasonable |
+| **Can a court narrow it?** | Only if reasonable on its face; otherwise void |
 | **Applies to contractors?** | Unclear |
 | **Restriction extended during a breach?** | Open question |
 | **Maximum length set by law** | No general statutory limit; physician covenants capped at 1 year |

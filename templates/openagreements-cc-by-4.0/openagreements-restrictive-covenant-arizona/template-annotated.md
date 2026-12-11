@@ -245,7 +245,7 @@ A forum-selection clause binds only its parties. The Arizona Supreme Court has d
 
 ### Choice of law
 
-A sister-state choice-of-law clause does not reliably obtain a more lenient non-compete rule or judicial reformation for an Arizona-centered employment relationship. Where Arizona has the most significant relationship, a court may apply Arizona law — including its strict no-rewrite rule — regardless of the contract's chosen law. A Governing Law set to Arizona, with governing-law and venue choices matched to where the employee actually lives and works, aligns the agreement with that result: a clause selecting another state's more lenient regime is likely unenforceable under Restatement (Second) of Conflict of Laws § 187(2)(b) because Arizona does not approve of broad non-compete provisions.
+A governing-law clause that chooses another state to permit reformation of an overbroad Arizona employee covenant may be disregarded. Arizona’s rule would then leave any indivisible overbroad restraint unenforceable as written.
 
 ### Two-way statutory fee exposure
 
