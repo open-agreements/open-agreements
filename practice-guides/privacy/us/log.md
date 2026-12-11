@@ -4,7 +4,10 @@
 * **Update**: Restore the direct answer and clarify the Missouri guidance (3a98009)
 * **Update**: Keep one complete list of sectoral actions and attribute the restitution commentary (69c5197)
 * **Update**: Verify sources and apply editorial decisions for missouri (81a37af)
+* **Update**: Verify sources and apply editorial decisions for arizona (a81249b)
 * **Update**: Cite the practitioner analysis behind the Missouri privacy guidance (c2ae4e0)
+* **Update**: Separate Arizona’s newborn screening exception from the informed-consent rule (d7d188c)
+* **Update**: Quote Tennessee’s NIST defense from the official code bill (e0a3db6)
 
 ## 2026-12-10
 * **Update**: Apply the reviewed arizona summary corrections and verify the primary sources (0f8671f)

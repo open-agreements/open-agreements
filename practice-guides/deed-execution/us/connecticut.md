@@ -1,10 +1,11 @@
 ---
 type: State Law Practice Guide
-title: Notary and Deed-Execution Requirements Under Connecticut Law
+title: Deed Execution in Connecticut
 description: >-
   Who may take a Connecticut deed acknowledgment, when notaries and attorneys
   may act remotely, who may witness, how town clerks record, and which defects
-  the validating act cures.
+  the validating act cures. The guide covers execution of the instrument and
+  excludes title examination, conveyance tax and drafting the grant.
 resource: 'https://openagreements.org/practice-guides/deed-execution/us/connecticut'
 timestamp: '2026-10-06'
 tags:
@@ -12,11 +13,9 @@ tags:
   - Connecticut
 ---
 
-# Notary and Deed-Execution Requirements Under Connecticut Law[^about]
+# Deed Execution in Connecticut[^about]
 
-Who may take a Connecticut deed acknowledgment, when notaries and attorneys may act remotely, who may witness, how town clerks record, and which defects the validating act cures.
-
-This guide covers the formalities for signing a deed of Connecticut land: the acknowledgment, the two attesting witnesses, Connecticut's remote-acknowledgment statutes for notaries and attorneys, out-of-state online notarization, town-clerk recording and the statute that validates some defective recorded deeds. It addresses the execution of the instrument, not title examination, conveyance tax or the drafting of the deed's grant. The first question numbers the four statutory elements of execution, (i) through (iv), and later questions refer back to them.
+Who may take a Connecticut deed acknowledgment, when notaries and attorneys may act remotely, who may witness, how town clerks record, and which defects the validating act cures. The guide covers execution of the instrument and excludes title examination, conveyance tax and drafting the grant.
 
 ## What does Connecticut require for a deed of Connecticut land to be validly executed? {#execution-requirements}
 
@@ -161,12 +160,9 @@ The subsection no longer depends on the recording date. Public Act 25-136, effec
 Subsection (b) cures, rather than imposes, a list of insubstantial omissions, with no challenge window. A recorded deed that misstates or omits its execution date, contains no statement of consideration, or omits the grantee's mailing address is as valid as if it had been executed without that defect. [^cgs-47-36aa-insubstantial-defects] A statement of consideration is therefore not a condition of validity: it is not among elements (i) through (iv), and subsection (b) validates a recorded deed that lacks one. [^cgs-47-5-validating-elements] [^cgs-47-36aa-insubstantial-defects] The grantee's mailing address is different, because § 47-5(b) requires it, but subsection (b) still validates a recorded deed that omits it. [^cgs-47-5b-validating-address] [^cgs-47-36aa-insubstantial-defects] Acknowledgment and witness defects are not on subsection (b)'s list and fall under the two-year rule in subsection (a). [^cgs-47-36aa-conveyancing-defects]
 Whether § 47-36aa(a) reaches a remote acknowledgment that § 3-95b(i) or § 51-85a(g) declares ineffective for any purpose is not addressed by any of those statutes or by any Connecticut decision found in our review. [^cgs-3-95b-ineffective-cure-question] [^cgs-51-85a-ineffective-cure-question] Treating such an acknowledgment as no acknowledgment at all within § 47-36aa(a)(1) is a plausible reading, but it is our inference, and the cure would still be defeated by an action and a recorded lis pendens within two years after recording. [^cgs-47-36aa-conveyancing-defects]
 
-*Statutory and agency sources retrieved October 6, 2026, including the 2026 Supplement to the General Statutes for sections amended in 2025. Source-card dates identify retrieval of official text, or the publication date of dated guidance, not enactment dates.*
-
-Site-authored text: CC BY 4.0. Statutory quotations are government legal text.
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-06. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Notary and Deed-Execution Requirements Under Connecticut Law*, OpenAgreements (last updated October 6, 2026), https://openagreements.org/practice-guides/deed-execution/us/connecticut.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-06. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Deed Execution in Connecticut*, OpenAgreements (last updated October 6, 2026), https://openagreements.org/practice-guides/deed-execution/us/connecticut.
 
 [^cgs-47-5-four-formalities]: **Conn. Gen. Stat. § 47-5(a) — Requirements re conveyances of land** — "(a) All conveyances of land shall be: (1) In writing; (2) if the grantor is (A) a natural person, subscribed, with or without a seal, by the grantor with his own hand or with his mark with his name annexed to it or by his agent authorized for that purpose by a power (i) executed, acknowledged and witnessed in the manner provided for conveyances, or (ii) executed, acknowledged and witnessed in the same manner provided for in section 1-350d, and subsection (a) of section 1-350r; or (B) a corporation, limited liability company or partnership, subscribed by a duly authorized person; (3) acknowledged by the grantor, his agent or such duly authorized person (A) to be his free act and deed, or (B) in any manner permitted under chapter 6 or chapter 8; and (4) attested to by two witnesses with their own hands." *Conn. Gen. Stat. § 47-5(a) (2026).* <https://www.cga.ct.gov/current/pub/chap_821.htm#sec_47-5>
 

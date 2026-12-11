@@ -1,5 +1,8 @@
 # Buying An App Business Update Log
 
+## 2026-12-10
+* **Update**: Move the six APA stage guides beneath the U.S. hub (72adfb5)
+
 ## 2026-11-28
 * **Update**: content(buying-an-app-business): only the registered name holder can approve a domain transfer (bcdc7ae)
 

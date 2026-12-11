@@ -183,7 +183,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "1.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/iowa#identify-employee-title",
-        "requirementGuidance": "In Iowa the worker's role selects the rulebook before the balancing starts: licensed mental health professionals, health-care staffing agency workers, and the six UIHC clinical roles each trigger a statute, and the title also shapes the common-law analysis — the nature of the restrained occupation is one of the factors courts weigh. Record the title and the actual duties.",
+        "requirementGuidance": "In Iowa the worker's role selects the rulebook before the balancing starts: mental health professionals covered by Iowa Code § 147.161, health-care staffing agency workers, and the six UIHC clinical roles each trigger a statute, and the title also shapes the common-law analysis — the nature of the restrained occupation is one of the factors courts weigh. Record the title and the actual duties.",
         "variants": [],
         "sources": []
       },
@@ -1190,9 +1190,20 @@
         "sectionId": "iowa-statutory-gates",
         "itemNumber": "19.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/iowa#exclude-practice-restraints-for-licensed-mental-health-professionals",
-        "requirementGuidance": "An employer cannot make an agreement with a licensed mental health professional that limits where the licensee may practice, bars the licensee from contacting people previously treated, or puts a time restriction on the licensee's practice. The statute reaches backward as well as forward — a contrary provision in an agreement entered into prior to, on, or after June 1, 2023 is void and unenforceable — so an old covenant gets no grandfathering. Notice the breadth: the former-patient-contact bar also voids the patient-facing slice of a customer non-solicit as applied to these licensees.",
+        "requirementGuidance": "An employer cannot make an agreement with a licensed mental health professional that limits where the licensee may practice, bars the licensee from contacting people previously treated, or puts a time restriction on the licensee's practice. Section 147.161 uses the definition in § 228.1(7) and expressly includes people completing required supervision under a temporary license and licensed master social workers with a current, active supervision plan on file with the Iowa Board of Behavioral Health Professionals. The statute reaches backward as well as forward — a contrary provision in an agreement entered into prior to, on, or after June 1, 2023 is void and unenforceable — so an old covenant gets no grandfathering. Notice the breadth: the former-patient-contact bar also voids the patient-facing slice of a customer non-solicit as applied to these licensees.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "ia-mh-coverage",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Iowa Code § 147.161(1)(b)",
+            "citation": "Iowa Code § 147.161(1)(b) (2025, unchanged in 2026).",
+            "url": "https://www.legis.iowa.gov/docs/code/2025/147.161.pdf",
+            "proposition": "Iowa Code § 147.161 adopts the § 228.1 definition and expressly covers these two supervised groups.",
+            "verbatimQuote": "“Mental health professional” means the same as defined in section 228.1, and includes all of the following: (1) Individuals who are completing their supervisory requirement under a temporary license. (2) Licensed master social workers with a current and active supervision plan on file with the board of behavioral health professionals.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/iowa#src-ia-mh-coverage"
+          },
           {
             "sourceId": "ia-mh-restraints",
             "authorityType": "primary-law",

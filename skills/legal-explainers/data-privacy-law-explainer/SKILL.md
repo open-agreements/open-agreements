@@ -100,9 +100,9 @@ openagreements.org also publishes machine-readable twins you can fetch directly
   import). Surveys have no `/markdown` twin.
 - **Reviewer checklist** — `…/checklists/privacy-policy/us.json`.
 
-The full corpus is also browsable as plain markdown in the open-agreements repo
-under `legal-practice-library/` (`privacy/`, `surveys/privacy/`,
-`checklists/privacy-policy/`).
+The practice guides, law surveys and reviewer checklists are also browsable as
+plain markdown in the open-agreements repo under `practice-guides/privacy/`,
+`surveys/privacy/` and `checklists/privacy-policy/`.
 
 ## See also
 

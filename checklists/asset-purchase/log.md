@@ -1,5 +1,8 @@
 # Asset Purchase Update Log
 
+## 2026-12-10
+* **Update**: Move the six APA stage guides beneath the U.S. hub (72adfb5)
+
 ## 2026-11-06
 * **Update**: content(asset-purchase): cite filed agreements and practitioner sources in the checklists (#2319) (179e8a8)
 * **Update**: fix(checklists): cite or narrow the remaining legal boundary sentences (29e3c72)

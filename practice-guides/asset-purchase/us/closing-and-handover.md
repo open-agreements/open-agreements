@@ -1,15 +1,16 @@
 ---
-type: Law Topic
+type: State Law Practice Guide
 title: 'Small-Business Asset Purchase Agreements: Closing and Handover'
 description: >-
   What must be ready at signing and at closing, what happens when a contract or
   account cannot be transferred, keeping the seller's employees, and how the
   buyer confirms it has received every asset.
 resource: >-
-  https://openagreements.org/practice-guides/asset-purchase-closing-and-handover/us
+  https://openagreements.org/practice-guides/asset-purchase/us/closing-and-handover
 timestamp: '2026-09-28'
 tags:
-  - asset-purchase-closing-and-handover
+  - asset-purchase
+  - United States
 ---
 
 # Small-Business Asset Purchase Agreements: Closing and Handover[^about]
@@ -20,7 +21,7 @@ What must be ready at signing and at closing, what happens when a contract or ac
 
 **Short answer.** Filed asset purchase agreements have the parties deliver the signed agreement and their disclosure schedules at signing, and have the seller deliver transfer documents such as a bill of sale at closing. [^p3-bankrate-disclosure-schedules] [^p3-luna-bill-of-sale] The timetable also matters, because a sign-then-close arrangement lets the parties lock in the price and representations at signing and then have time to secure third-party consents and approvals. [^waylaw-closing-exchange-consents] The agreement can make those items conditions to closing, as one filed asset purchase agreement did for its material consents. [^consents-closing-exchange]
 
-In one filed agreement, the closing took place simultaneously with the execution and delivery of the agreement, so the deliverables that agreement required at closing were due when the parties signed. [^p3-grove-simultaneous] In a deferred closing, the [signing-to-closing question](/practice-guides/asset-purchase-signing-to-closing/us#between-signing-and-closing) covers the extra terms the gap needs.
+In one filed agreement, the closing took place simultaneously with the execution and delivery of the agreement, so the deliverables that agreement required at closing were due when the parties signed. [^p3-grove-simultaneous] In a deferred closing, the [signing-to-closing question](/practice-guides/asset-purchase/us/signing-to-closing#between-signing-and-closing) covers the extra terms the gap needs.
 
 The table lists deliverables that filed asset purchase agreements assign to each side and when each is due; each row cites one filed example. The [OpenAgreements Closing Checklist](/templates/openagreements-closing-checklist) can track each document, its responsible party and its status through signing and closing. In the [Online Business Asset Purchase Agreement](/templates/openagreements-online-business-asset-purchase-agreement), Schedule E (Closing Deliverables and Acceptance) classifies each item as a closing condition, an escrow-release condition or a post-closing obligation.
 
@@ -78,7 +79,7 @@ For an app business, the seller's steps for each asset are in [Selling an App Bu
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-09-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for U.S. purchases of profitable businesses with $1 million or less of earnings before interest, taxes, depreciation and amortization (EBITDA), including online and software businesses; negotiation, drafting and closing of the asset purchase agreement and transfer of the assets; Delaware, California and New York law used as examples; other state, tax and industry rules require separate review coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Steven Obiajulu, an attorney admitted in New York, reviewed this guide on November 6, 2026. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Small-Business Asset Purchase Agreements: Closing and Handover*, OpenAgreements (last updated September 28, 2026), https://openagreements.org/practice-guides/asset-purchase-closing-and-handover/us.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-09-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for U.S. purchases of profitable businesses with $1 million or less of earnings before interest, taxes, depreciation and amortization (EBITDA), including online and software businesses; negotiation, drafting and closing of the asset purchase agreement and transfer of the assets; Delaware, California and New York law used as examples; other state, tax and industry rules require separate review coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Steven Obiajulu, an attorney admitted in New York, reviewed this guide on November 6, 2026. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Small-Business Asset Purchase Agreements: Closing and Handover*, OpenAgreements (last updated September 28, 2026), https://openagreements.org/practice-guides/asset-purchase/us/closing-and-handover.
 
 [^p3-bankrate-disclosure-schedules]: **Bankrate–NextAdvisor asset purchase agreement (2016), disclosure schedules** — "‘Disclosure Schedules’ means the Disclosure Schedules with respect to the representations and warranties set forth in Articles 3, 4 and 5 delivered by Seller Parties and Buyer concurrently with the execution and delivery of this Agreement." *§1.1 (Disclosure Schedules)* <https://www.sec.gov/Archives/edgar/data/1518222/000151822216000088/rate-20160622xex2_1.htm#:~:text=%E2%80%9CDisclosure%20Schedules%E2%80%9D%20means%20the%20Disclosure,and%20delivery%20of%20this%20Agreement.>
 

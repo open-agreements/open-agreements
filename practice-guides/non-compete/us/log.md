@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Credit both Alaska practitioners and remove the duplicated Wenzell guidance (791e9fa)
+* **Update**: Fold the excess Alaska drafting notes into the noncompete guide (9d5e78d)
+* **Update**: Identify the Alaska sale facts and date the practitioner account (9e668c7)
+* **Update**: Join the Wenzell facts to the Alaska court’s holding (c71af74)
+
 ## 2026-12-10
 * **Update**: Distinguish amended New Jersey non-compete bill from Senate proposal (0a38fd5)
 * **Update**: Cite interim injunction hardship and Commonwealth tolling sources (0b07451)
