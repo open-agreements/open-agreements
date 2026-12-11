@@ -1,4 +1,4 @@
-<!-- This file is generated from README.template.md by scripts/generate_readme.mjs. Do not edit README.md directly. -->
+<!-- This file is generated from scripts/README.template.md by scripts/generate_readme.mjs. Do not edit README.md directly. -->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-agreements/open-agreements/main/docs/assets/oa-seal.svg" alt="OpenAgreements seal" width="140">

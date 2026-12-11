@@ -13,7 +13,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
 const rootPackage = readJson(resolve(root, "package.json"));
 
-const README_TEMPLATE_PATH = resolve(root, "README.template.md");
+const README_TEMPLATE_PATH = resolve(root, "scripts/README.template.md");
 const README_PATH = resolve(root, "README.md");
 const CATALOG_TEMPLATE_PATH = resolve(root, "scripts/templates/catalog.md");
 const CATALOG_PATH = resolve(root, "docs/reference/catalog.md");
@@ -340,7 +340,7 @@ export function buildReadme() {
   });
 
   return [
-    "<!-- This file is generated from README.template.md by scripts/generate_readme.mjs. Do not edit README.md directly. -->",
+    "<!-- This file is generated from scripts/README.template.md by scripts/generate_readme.mjs. Do not edit README.md directly. -->",
     "",
     rendered,
     "",
