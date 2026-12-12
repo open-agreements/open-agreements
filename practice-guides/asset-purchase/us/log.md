@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Derive practice-guide hierarchy from child-owned relationships (b4333cc)
+
 ## 2026-12-10
 * **Update**: Clarify the consent requirement and retain source attribution (0898260)
 * **Update**: Resolve independent review of reader wording and downstream projections (2d65ec1)

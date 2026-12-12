@@ -1,10 +1,19 @@
 # Us Update Log
 
 ## 2026-12-11
+* **Update**: Restore the approved Alabama training drafting conclusion (0f82596)
+* **Update**: Attribute Alabama training commentary and distinguish compliance from breach (11809db)
+* **Update**: Connect the Arizona practitioner example to the court’s narrowing rule (2c361ea)
+* **Update**: Link the Alabama extension and training conclusions to their specific sources (59c60f8)
+* **Update**: Pin the Alabama day-for-breach clause to the page where the opinion quotes it (5d59aa4)
+* **Update**: Identify the Alabama Act and state the consequence Patton attributes to the comments (7774f20)
 * **Update**: Credit both Alaska practitioners and remove the duplicated Wenzell guidance (791e9fa)
 * **Update**: Fold the excess Alaska drafting notes into the noncompete guide (9d5e78d)
 * **Update**: Identify the Alaska sale facts and date the practitioner account (9e668c7)
 * **Update**: Join the Wenzell facts to the Alaska court’s holding (c71af74)
+* **Update**: Correct Alabama’s noncompete extension and employee training answers (d97c1ab)
+* **Update**: Fold the excess Arizona drafting notes into the noncompete guide (e60fa7a)
+* **Update**: Fold the excess California drafting notes into the noncompete guide (ea2aca6)
 
 ## 2026-12-10
 * **Update**: Distinguish amended New Jersey non-compete bill from Senate proposal (0a38fd5)

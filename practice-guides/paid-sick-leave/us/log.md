@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
+* **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (0f926c4)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
@@ -9,6 +14,7 @@
 * **Update**: Apply editorial review to Illinois employment guides (6677a74)
 * **Update**: Apply editorial review to Arkansas employment guides (841f31e)
 * **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 * **Update**: Apply editorial review to Illinois employment guides (a936356)
 * **Update**: Apply editorial review to Arkansas employment guides (df7b1f8)
 
@@ -28,7 +34,9 @@
 * **Update**: Apply editorial review to California employment guides (297d1e3)
 * **Update**: Use a contiguous Illinois pregnancy accommodation excerpt (2a3f1e7)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
+* **Update**: Pin Colorado worker coverage and federal union-security limits (353db87)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
+* **Update**: Clarify Colorado leave coverage and source exceptions (3cc94e9)
 * **Update**: Tighten California coverage and entitlement conditions (45de824)
 * **Update**: State the federal contractor sick-leave coverage limit (49e7a79)
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
@@ -48,9 +56,13 @@
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Use single-sentence Arkansas audit conclusions (88e2d34)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
+* **Update**: Capture sick leave pay exceptions and notice rules (9293ac8)
+* **Update**: Tighten Colorado claim scopes and source excerpts (94bbe46)
 * **Update**: Preserve qualifications in Illinois leave and vacation citations (9f187f2)
 * **Update**: Scope Alaska youth breaks and combined leave statements (a10e6ba)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)

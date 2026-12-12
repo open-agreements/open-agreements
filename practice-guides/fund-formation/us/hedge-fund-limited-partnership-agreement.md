@@ -2,11 +2,13 @@
 type: State Law Practice Guide
 title: 'Hedge Fund Formation: The Limited Partnership Agreement'
 description: >-
-  A plain-language guide for hedge fund managers, and for the smaller investors
-  they admit, to a U.S. hedge fund's limited partnership agreement, covering its
-  purpose and parties, performance fees, hurdles and high-water marks, lock-ups
-  and withdrawals, capital accounts, manager duties and protections, expenses,
-  side letters, amendment, and dissolution.
+  This guide covers a U.S. hedge fund's limited partnership agreement, including
+  its purpose and parties, performance fees, hurdles and high-water marks,
+  lock-ups and withdrawals, capital accounts, manager duties and protections,
+  expenses, side letters, amendment, and dissolution. Emerging fund managers can
+  use these questions with fund counsel. Smaller investors reading without
+  counsel can check what managers can charge, change or withhold and which
+  rights depend on notice, a vote or the manager’s discretion.
 resource: >-
   https://openagreements.org/practice-guides/fund-formation/us/hedge-fund-limited-partnership-agreement
 timestamp: '2026-09-01'
@@ -17,17 +19,13 @@ tags:
 
 # Hedge Fund Formation: The Limited Partnership Agreement[^about]
 
-A plain-language guide for hedge fund managers, and for the smaller investors they admit, to a U.S. hedge fund's limited partnership agreement, covering its purpose and parties, performance fees, hurdles and high-water marks, lock-ups and withdrawals, capital accounts, manager duties and protections, expenses, side letters, amendment, and dissolution.
-
-Hedge fund formation combines entity law, securities law, adviser regulation, tax, and negotiated economics. A hedge fund is an open-end private fund: investors contribute capital when they subscribe and can withdraw it periodically. This guide covers U.S. hedge funds; private equity and other closed-end drawdown funds work differently and are not covered here. It is written first for the manager of an emerging or small hedge fund, who can use it to identify the questions the fund's documents must answer and then work with fund counsel on the answers for the particular fund. It is written second for a smaller investor who may not have counsel of their own: the same questions show what a hedge fund's documents let the manager charge, change, or withhold, and where an investor's rights depend on a notice period, a vote, or the manager's discretion.
-
-This guide covers the limited partnership agreement: its purpose and parties, performance fees, hurdles and high-water marks, lock-ups and withdrawals, capital accounts, the manager's duties and protections, expenses, side letters, amendment, and dissolution. It is part of the [hedge fund formation practice guide](/practice-guides/fund-formation/us/hedge-funds), which covers adviser registration, a manager outside the United States, who can be charged a performance fee, Rule 506(b) and Rule 506(c) offerings, Section 3(c)(1) and 3(c)(7) funds, the anti-fraud rules, and Form D; the [private placement memorandum](/practice-guides/fund-formation/us/hedge-fund-private-placement-memorandum) has its own guide.
+This guide covers a U.S. hedge fund's limited partnership agreement, including its purpose and parties, performance fees, hurdles and high-water marks, lock-ups and withdrawals, capital accounts, manager duties and protections, expenses, side letters, amendment, and dissolution. Emerging fund managers can use these questions with fund counsel. Smaller investors reading without counsel can check what managers can charge, change or withhold and which rights depend on notice, a vote or the manager’s discretion.
 
 ## What is the purpose of a hedge fund limited partnership agreement? {#hedge-fund-limited-partnership-agreement-purpose}
 
 **Short answer.** A hedge fund limited partnership agreement (LPA) is the contract that sets the fund's key legal terms and mechanics, including how profits are split between the general partner and the investors, what management fees are charged, and when investors may withdraw. [^sec-lpa]
 
-A hedge fund is a type of private fund. [^sec-hedge] [^inv-hedge] A private fund pools money from several investors without registering as an investment company. [^sec-private-definition] The SEC's staff describes the role of a limited partnership agreement this way: "if you structure your private fund as a limited partnership, a limited partnership agreement, or LPA, will document the fund’s key legal terms and mechanics."[^sec-lpa] [^sec-lpa] The [Hedge Fund Limited Partnership Agreement](/templates/openagreements-hedge-fund-limited-partnership-agreement) is one such agreement for a hedge fund.
+A hedge fund is a type of private fund. [^sec-hedge] [^inv-hedge] A private fund pools money from several investors without registering as an investment company. [^sec-private-definition] The SEC's staff describes the role of a limited partnership agreement this way: "if you structure your private fund as a limited partnership, a limited partnership agreement, or LPA, will document the fund’s key legal terms and mechanics."[^sec-lpa] [^sec-lpa] The [Hedge Fund Limited Partnership Agreement](/templates/openagreements-hedge-fund-limited-partnership-agreement) is one such agreement for a hedge fund. The [private placement memorandum guide](/practice-guides/fund-formation/us/hedge-fund-private-placement-memorandum#checking-a-hedge-fund-ppm-against-its-limited-partnership-agreement) explains how to compare the two documents.
 
 Delaware law gives maximum effect to freedom of contract, so the terms of a Delaware limited partnership agreement, rather than an assumed industry norm, largely govern the fund. [^delaware-lpa-contract-policy] A limited partnership agreement can expand, restrict, or eliminate the partners' duties, but it cannot eliminate the implied covenant of good faith and fair dealing. [^delaware-lpa-duty-terms]
 

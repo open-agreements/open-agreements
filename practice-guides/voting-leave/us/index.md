@@ -7,6 +7,7 @@
 * [Time off to vote in Arizona](arizona.md) - The regular shift and polling hours determine eligibility for paid time to vote in an Arizona primary or general election.
 * [Time off to vote in Arkansas](arkansas.md) - Arkansas requires election-day scheduling that gives employees a chance to vote. The law leaves the length and pay of any absence to other applicable rules or policies.
 * [Time off to vote in California](california.md) - Paid time to vote in statewide elections, shift timing and notice requirements.
+* [Time off to vote in Colorado](colorado.md) - Which schedules qualify for paid voting leave, when leave can be taken and when notice is due.
 * [Time off to vote in Illinois](illinois.md) - How an Illinois employee’s schedule and advance request affect time off and pay for voting on election day. Illinois and applicable federal law.
 * [Time off to vote in New Jersey](new-jersey.md) - New Jersey voting leave, polling hours, proposed paid leave and protections against interference.
 * [Time off to vote in New York](new-york.md) - A registered voter’s shift and the hours the polls are open determine eligibility for voting leave, the amount of paid time and the notice deadline.

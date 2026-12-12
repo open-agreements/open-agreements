@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
@@ -7,6 +11,7 @@
 * **Update**: Apply editorial review to Illinois employment guides (628b2e9)
 * **Update**: Apply editorial review to Illinois employment guides (6677a74)
 * **Update**: Clarify New York's 2027 Paid Family Leave weekly cap (8dc95f3)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 * **Update**: Apply editorial review to Illinois employment guides (a936356)
 
 ## 2026-12-09
@@ -21,9 +26,11 @@
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Clarify Arkansas exception scope and quotation context (1ed95b2)
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
+* **Update**: Align Colorado titles and legal qualifiers with review (233bdce)
 * **Update**: Explain Illinois pumping accommodation remedies and paid-leave bargaining coverage (27bdbb5)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
+* **Update**: Clarify Colorado leave coverage and source exceptions (3cc94e9)
 * **Update**: Pin Arizona FMLA notice and pilot coordination to governing rules (421572d)
 * **Update**: Tighten California coverage and entitlement conditions (45de824)
 * **Update**: Apply editorial review to California employment guides (46fb083)
@@ -38,9 +45,13 @@
 * **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
+* **Update**: Tighten Colorado claim scopes and source excerpts (94bbe46)
+* **Update**: Tighten Colorado guide claims after evidence audit (9651cf7)
 * **Update**: Clarify Illinois public works bargaining and voting leave (96f7670)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)

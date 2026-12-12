@@ -2,11 +2,13 @@
 type: State Law Practice Guide
 title: 'Hedge Fund Formation: The Private Placement Memorandum'
 description: >-
-  A plain-language guide for hedge fund managers, and for the smaller investors
-  they admit, to a U.S. hedge fund's private placement memorandum, covering what
-  the memorandum is, matching it to the limited partnership agreement, strategy,
-  risk factors, conflicts of interest, service providers, taxes, retirement-plan
-  investors, and subscriptions.
+  This guide covers a U.S. hedge fund's private placement memorandum, including
+  what the memorandum is, matching it to the limited partnership agreement,
+  strategy, risk factors, conflicts of interest, service providers, taxes,
+  retirement-plan investors, and subscriptions. Emerging fund managers can use
+  these questions with fund counsel. Smaller investors reading without counsel
+  can check what managers can charge, change or withhold and which rights depend
+  on notice, a vote or the manager’s discretion.
 resource: >-
   https://openagreements.org/practice-guides/fund-formation/us/hedge-fund-private-placement-memorandum
 timestamp: '2026-09-01'
@@ -17,11 +19,7 @@ tags:
 
 # Hedge Fund Formation: The Private Placement Memorandum[^about]
 
-A plain-language guide for hedge fund managers, and for the smaller investors they admit, to a U.S. hedge fund's private placement memorandum, covering what the memorandum is, matching it to the limited partnership agreement, strategy, risk factors, conflicts of interest, service providers, taxes, retirement-plan investors, and subscriptions.
-
-Hedge fund formation combines entity law, securities law, adviser regulation, tax, and negotiated economics. A hedge fund is an open-end private fund: investors contribute capital when they subscribe and can withdraw it periodically. This guide covers U.S. hedge funds; private equity and other closed-end drawdown funds work differently and are not covered here. It is written first for the manager of an emerging or small hedge fund, who can use it to identify the questions the fund's documents must answer and then work with fund counsel on the answers for the particular fund. It is written second for a smaller investor who may not have counsel of their own: the same questions show what a hedge fund's documents let the manager charge, change, or withhold, and where an investor's rights depend on a notice period, a vote, or the manager's discretion.
-
-This guide covers the private placement memorandum: what it is, matching it to the limited partnership agreement, strategy, risk factors, conflicts of interest, service providers, taxes, retirement-plan investors, and subscriptions. It is part of the [hedge fund formation practice guide](/practice-guides/fund-formation/us/hedge-funds), which covers adviser registration, a manager outside the United States, who can be charged a performance fee, Rule 506(b) and Rule 506(c) offerings, Section 3(c)(1) and 3(c)(7) funds, the anti-fraud rules, and Form D; the [limited partnership agreement](/practice-guides/fund-formation/us/hedge-fund-limited-partnership-agreement) has its own guide.
+This guide covers a U.S. hedge fund's private placement memorandum, including what the memorandum is, matching it to the limited partnership agreement, strategy, risk factors, conflicts of interest, service providers, taxes, retirement-plan investors, and subscriptions. Emerging fund managers can use these questions with fund counsel. Smaller investors reading without counsel can check what managers can charge, change or withhold and which rights depend on notice, a vote or the manager’s discretion.
 
 ## What is a private placement memorandum (PPM), and why do hedge funds use one? {#what-is-a-private-placement-memorandum}
 
@@ -33,7 +31,7 @@ A PPM explains the strategy, economics, liquidity, conflicts, and risks before a
 
 ## How can I check that a hedge fund's PPM and limited partnership agreement say the same thing? {#checking-a-hedge-fund-ppm-against-its-limited-partnership-agreement}
 
-**Short answer.** A hedge fund's PPM and limited partnership agreement match when the PPM's description of each material term matches the agreement provision that controls it. [^reconciliation-seidman-conflict] [^reconciliation-antifraud-rule]
+**Short answer.** A hedge fund's PPM and [limited partnership agreement](/practice-guides/fund-formation/us/hedge-fund-limited-partnership-agreement) match when the PPM's description of each material term matches the agreement provision that controls it. [^reconciliation-seidman-conflict] [^reconciliation-antifraud-rule]
 
 A comparison covers fees, allocations, expenses, eligibility, withdrawals, side letters, amendments, and dissolution. A limited partnership agreement filed with the SEC for Seidman Investment Partnership II makes the agreement control over a conflicting offering memorandum, but that clause does not change what the PPM told investors, and an adviser's statements in a PPM remain subject to the antifraud rule. [^reconciliation-seidman-conflict] [^reconciliation-antifraud-rule] The SEC examination staff describes Rule 206(4)-8 as prohibiting material misstatements and misleading omissions to investors and prospective investors. [^risk-rule]
 

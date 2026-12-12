@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "skill": "sell-side-transaction-readiness",
   "snapshotAsOf": "2026-12-11",
-  "sourceCommit": "8a9aa313499f8b455e63814e03c20d9296319db0",
+  "sourceCommit": "50c12f9cc51af32ce1024bacdf5dd5329f2e6ada",
   "canonicalUrl": "https://openagreements.org/practice-guides/sell-side-transaction-readiness/us",
   "sourcePath": "content/pillars/sell-side-transaction-readiness.mdoc",
   "content": "content/practice-guide.md"
