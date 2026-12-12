@@ -212,7 +212,7 @@ A covenant restricting the hire or employment of another party's workers fits Al
 
 ### Specialized training consideration
 
-Specialized training supports an Alabama covenant only on a specific drafting condition. Section 8-1-191 makes specialized training a protectable interest only when the training and its anticipated expense are specifically set forth in writing in the agreement as consideration for the restraint, so a covenant resting on a generic or boilerplate training recital protects no listed interest and fails on that element.
+Specialized training supports an Alabama covenant only on a specific drafting condition. Section 8-1-191(a)(5) counts specialized training as a protectable interest only when the employer spent substantially on training that particular worker and the training is specifically set forth in writing as the consideration for the restraint. The statute's text does not require the writing to state what the training cost. [Attorney James A. Patton, Jr.](https://ogletree.com/insights-resources/blog-posts/alabamas-restrictive-covenants-statute-new-insight-on-retroactivity-employee-training-and-the-blue-pencil-rule/) reports that the Act’s final committee comments call for the agreement to specify the exact training and its anticipated expense, and that generalized statements about training will not establish a protectable interest. Patton advises drafting the training provision for the individual employee. Stating both the training and its anticipated expense in the agreement is the safer drafting choice.
 
 ### Signature timing
 
