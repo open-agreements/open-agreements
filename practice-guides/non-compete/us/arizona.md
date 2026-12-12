@@ -51,16 +51,13 @@ Even where an interest exists, reasonableness is measured against the burden on 
 
 "Hardship to the employee, however, is one of the factors to be considered in determining reasonableness."[^q2-amex-hardship]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A non-compete, non-solicit, non-dealing, or non-investment covenant that reaches a customer, account, or activity in which the employer has no protectable interest risks going unenforced as to that relationship, as the covenant in *Hilb, Rogal & Hamilton* did for the account at issue [^q2-hilb-protectable][^q2-hilb-holding]. A covenant drawn broader than the interest behind it faces the same risk [^q2-amex-reasonable].
+A non-compete, non-solicit, non-dealing, or non-investment covenant that reaches a customer, account, or activity in which the employer has no protectable interest risks going unenforced as to that relationship, as the covenant in *Hilb, Rogal & Hamilton* did for the account at issue [^q2-hilb-protectable][^q2-hilb-holding]. A covenant drawn broader than the interest behind it faces the same risk [^q2-amex-reasonable].
 
 ## Will an Arizona court narrow or rewrite an overbroad non-compete? {#court-narrowing}
 
 **Short answer.** No — not by rewriting it. Arizona follows a strict blue-pencil rule: a court may eliminate a grammatically severable unreasonable term, but it may not add language or rewrite the covenant to make it reasonable. If the unreasonable portion is not severable, the whole restraint falls [^q3-varsity-bluepencil][^q3-bryceland-severable].
 
-This is the single most important drafting fact about Arizona non-competes. In *Varsity Gold, Inc. v. Porzio*, the Court of Appeals reversed a trial court that had narrowed an overbroad covenant to save it.
+This is the single most important drafting fact about Arizona non-competes. In *Varsity Gold, Inc. v. Porzio*, the Court of Appeals reversed a trial court that had narrowed an overbroad covenant to save it. As [Arizona attorney Nancy Giles explains](https://attorneyatlawmagazine.com/public-articles/employment-law/noncompetes-make-them-work-for-your-business), a court cannot save an overbroad one-year restriction by shortening the term to six months.
 
 "The court explained that, while Arizona courts may ‘blue pencil’ a restrictive covenant by eliminating grammatically sever-able, unreasonable terms, the court cannot add provisions or rewrite them."[^q3-varsity-bluepencil]
 
@@ -70,12 +67,9 @@ Where the unreasonable language cannot be cleanly struck, the covenant is unenfo
 
 "Neither the contract itself nor other evidence in the record indicates that this unreasonable portion of the contract was severable."[^q3-bryceland-severable]
 
-For a clause-by-clause pass over a specific agreement against these drafting rules, the [Arizona non-compete reviewer checklist](/checklists/non-compete/us/arizona) walks the full covenant suite item by item with each requirement's force level.
+A clause in which the parties authorize an Arizona court to modify an unreasonable restriction does not permit the court to rewrite the restriction [^varsity-party-authorization].
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Because an Arizona court will strike — not narrow — an overbroad covenant, a duration, geography, or prohibited-activity term drafted beyond the minimum the legitimate business interest actually requires puts the entire restraint at risk, while distinct, grammatically severable clauses keep a single defect from voiding the whole. An overbroad covenant is more likely to fall entirely than to be trimmed by the court [^q3-varsity-bluepencil][^q3-bryceland-severable]. A covenant drafted as a distinct, grammatically severable unit — with each duration, territory, and activity restriction within it likewise severable — survives the loss of a defective neighbor, and a savings or reformation clause does not rescue an overbroad term: a court may eliminate severable unreasonable terms but cannot add provisions or rewrite a covenant, and an appellate court reversed a trial court for doing exactly that [^q3-varsity-norewrite]. Each restraint that remains independently checkable lets a court preserve a sound covenant when it strikes a defective neighbor.
+For a clause-by-clause pass over a specific agreement against these drafting rules, the [Arizona non-compete reviewer checklist](/checklists/non-compete/us/arizona) walks the full covenant suite item by item with each requirement's force level.
 
 ## What non-compete rules apply to physicians in Arizona? {#physician-rules}
 
@@ -89,10 +83,7 @@ But *Farber* makes clear that the public's interest weighs heavily, and that clo
 
 "In light of the great public policy interest involved in covenants not to compete between physicians, each agreement will be strictly construed for reasonableness."[^q4-farber-strict]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A physician clause survives here only where the practice restraint is confined to a narrow radius and a short term, drawn to preserve patient access and continuity of care. Physician covenants are not categorically void — Arizona rejects the argument that all physician non-competes are unenforceable as against public policy [^q4-phoenix-notvoid] — but each one is strictly construed for reasonableness in light of the great public policy interest involved, and where the public interest in patients' ability to choose their doctor outweighs the employer's protectable interest, the covenant is not enforced [^q4-farber-strict][^q4-farber-publicpolicy]. No enacted Arizona statute bans health-care non-competes, so the reasonableness limit — not any statutory cap — controls the radius and term.
+A physician clause survives here only where the practice restraint is confined to a narrow radius and a short term, drawn to preserve patient access and continuity of care. Physician covenants are not categorically void — Arizona rejects the argument that all physician non-competes are unenforceable as against public policy [^q4-phoenix-notvoid] — but each one is strictly construed for reasonableness in light of the great public policy interest involved, and where the public interest in patients' ability to choose their doctor outweighs the employer's protectable interest, the covenant is not enforced [^q4-farber-strict][^q4-farber-publicpolicy]. No enacted Arizona statute bans health-care non-competes, so the reasonableness limit — not any statutory cap — controls the radius and term.
 
 ## Can Arizona broadcast employees be required to sign non-competes? {#broadcast-employees}
 
@@ -104,10 +95,7 @@ This is a categorical prohibition, not a reasonableness test. The statute define
 
 "‘Noncompete clause’ means a clause in an employment contract with a broadcast employer that prohibits an employee from working in a specific geographic area for a specific period of time after leaving employment with the broadcast employer."[^q5-ars-23-494-definition]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Any non-competition covenant depends first on whether the employer is a broadcast employer. Where the employer provides broadcasting services over a television or radio station or network, a required non-compete is unlawful: A.R.S. § 23-494 makes it unlawful, as a condition of employment, for a broadcast employer to require a current or prospective employee to agree to a noncompete clause, defined as a clause prohibiting work in a specific geographic area for a specific period after leaving the broadcast employer [^q5-ars-23-494-prohibition][^q5-ars-23-494-definition]. This is Arizona's one categorical statutory non-compete ban, and it settles the covenant before any reasonableness analysis reaches the remaining terms.
+Any non-competition covenant depends first on whether the employer is a broadcast employer. Where the employer provides broadcasting services over a television or radio station or network, a required non-compete is unlawful: A.R.S. § 23-494 makes it unlawful, as a condition of employment, for a broadcast employer to require a current or prospective employee to agree to a noncompete clause, defined as a clause prohibiting work in a specific geographic area for a specific period after leaving the broadcast employer [^q5-ars-23-494-prohibition][^q5-ars-23-494-definition]. This is Arizona's one categorical statutory non-compete ban, and it settles the covenant before any reasonableness analysis reaches the remaining terms.
 
 ## Is continued employment enough consideration for an Arizona non-compete? {#consideration}
 
@@ -121,10 +109,7 @@ A federal court applying Arizona law reached the same result in *Compass Bank v.
 
 "In addition, the promise of continued employment validates a covenant executed after the employment relationship has commenced, even where it continues to be on an at-will basis."[^q6-compass-continued]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A covenant an existing at-will employee signs after employment has commenced needs no separate payment, raise, or promotion — continued at-will employment is itself sufficient consideration [^q6-mattison-consideration][^q6-compass-continued]. Adequate consideration establishes only that the covenants are supported, not that they are reasonable; each covenant must still independently satisfy the reasonableness analysis on time, territory, and scope.
+A covenant an existing at-will employee signs after employment has commenced needs no separate payment, raise, or promotion — continued at-will employment is itself sufficient consideration [^q6-mattison-consideration][^q6-compass-continued]. Adequate consideration establishes only that the covenants are supported, not that they are reasonable; each covenant must still independently satisfy the reasonableness analysis on time, territory, and scope.
 
 ## Are confidentiality and non-solicitation covenants treated as non-competes in Arizona? {#nonsolicitation-confidentiality}
 
@@ -134,10 +119,7 @@ The risk is greatest where a confidentiality clause has no time or geographic li
 
 "Thus, the trial court did not err in finding that the confidentiality covenant is unenforceable as the equivalent of a geographically unrestricted non-competition agreement."[^q7-orca-defacto]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A non-solicit does not escape scrutiny because it is labeled something lighter than a non-compete. Arizona runs anti-piracy covenants through the same no-broader-than-necessary test, so even the employee non-solicit — the lightest restraint in the family — reaches only covered employees during the restricted period, and the customer non-solicit reaches only as far as the employer's protectable interest in the specific customer relationships extends [^q7-hilb-antipiracy]. Arizona also classifies covenants by functional effect rather than label, so the optional non-dealing clause — which bars serving covered customers even when the customer approaches first — draws the full reasonableness analysis and stands only when sized tightly to the goodwill it protects, because it sits closer to a non-compete than to a non-solicit [^q7-orca-defacto]. A tightly drawn customer non-solicit backstopped by the confidentiality and trade-secret protections is often a stronger and more readily enforceable protection than a broad non-compete.
+A non-solicit does not escape scrutiny because it is labeled something lighter than a non-compete. Arizona runs anti-piracy covenants through the same no-broader-than-necessary test, so even the employee non-solicit — the lightest restraint in the family — reaches only covered employees during the restricted period, and the customer non-solicit reaches only as far as the employer's protectable interest in the specific customer relationships extends [^q7-hilb-antipiracy]. Arizona also classifies covenants by functional effect rather than label, so a non-dealing clause — which bars serving covered customers even when the customer approaches first — draws the full reasonableness analysis and stands only when sized tightly to the goodwill it protects, because it sits closer to a non-compete than to a non-solicit [^q7-orca-defacto]. A tightly drawn customer non-solicit backstopped by the confidentiality and trade-secret protections is often a stronger and more readily enforceable protection than a broad non-compete.
 
 ## How does the Arizona Uniform Trade Secrets Act interact with non-competes? {#trade-secrets}
 
@@ -155,10 +137,7 @@ A misappropriation claim has a three-year limitations period.
 
 "An action for misappropriation must be brought within three years after the misappropriation is discovered or by the exercise of reasonable diligence should have been discovered."[^q8-ars-44-406-sol]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A confidentiality clause scoped to defined Confidential Information and Trade Secrets with the durations set in Cover Terms, backed by return, deletion, and certification steps, supplies the reasonable secrecy efforts AUTSA requires — a trade secret earns protection only through independent economic value from secrecy plus efforts reasonable under the circumstances to maintain it — so a dated, retained certification is part of what the protection rests on [^q8-ars-44-401-definition]. A misappropriation action must be brought within three years of when the misappropriation is or reasonably should have been discovered, another reason the dated certification matters [^q8-ars-44-406-sol]. The Act displaces conflicting civil remedies for trade-secret misappropriation but expressly preserves contractual remedies whether or not based on misappropriation, so the covenant claims run alongside any statutory claim and a tightly scoped clause loses nothing the law would otherwise give [^q8-ars-44-407-displacement][^q8-ars-44-407-contract].
+A confidentiality clause scoped to defined Confidential Information and Trade Secrets with stated durations, backed by return, deletion, and certification steps, supplies the reasonable secrecy efforts AUTSA requires — a trade secret earns protection only through independent economic value from secrecy plus efforts reasonable under the circumstances to maintain it — so a dated, retained certification is part of what the protection rests on [^q8-ars-44-401-definition]. A misappropriation action must be brought within three years of when the misappropriation is or reasonably should have been discovered, another reason the dated certification matters [^q8-ars-44-406-sol]. The Act displaces conflicting civil remedies for trade-secret misappropriation but expressly preserves contractual remedies whether or not based on misappropriation, so the covenant claims run alongside any statutory claim and a tightly scoped clause loses nothing the law would otherwise give [^q8-ars-44-407-displacement][^q8-ars-44-407-contract].
 
 ## Are sale-of-business non-competes treated differently in Arizona? {#sale-of-business}
 
@@ -174,10 +153,7 @@ More latitude is not a free pass. In *Berkadia Real Estate Advisors LLC v. Wadlu
 
 "The Court finds that the scope of activity, the geographic scope, and the duration of the TCRA restrictive covenants, singularly and in combination, are unreasonable."[^q9-berkadia-unreasonable]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A sale-of-business covenant stands or falls on whether its geography, duration, and scope of restricted activity track the goodwill actually being transferred. In *Berkadia* a nationwide covenant binding a seller who had only ever worked in Tucson was struck as unreasonable, and Arizona's no-rewrite rule meant the court would not pare it back [^q9-berkadia-unreasonable][^q9-gann-validity].
+A sale-of-business covenant stands or falls on whether its geography, duration, and scope of restricted activity track the goodwill actually being transferred. In *Berkadia* a nationwide covenant binding a seller who had only ever worked in Tucson was struck as unreasonable, and Arizona's no-rewrite rule meant the court would not pare it back [^q9-berkadia-unreasonable][^q9-gann-validity].
 
 ## Does an Arizona non-compete period extend while the employee is in breach or litigation is pending? {#extended-for-breach}
 
@@ -185,10 +161,7 @@ More latitude is not a free pass. In *Berkadia Real Estate Advisors LLC v. Wadlu
 
 The uncertainty is structural. Arizona has no statute on point and no controlling case directly addressing judicial or contractual tolling of restrictive covenants. Two general rules shape the risk. First, the covenant's total effective duration — including any extension — is measured for reasonableness [^q10-farber-reasonableness]. Second, because an Arizona court will strike rather than narrow an unreasonable term, an aggressive extension clause that makes the effective period unreasonable risks taking the covenant down with it rather than being trimmed [^q10-varsity-norewrite].
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A clause extending the restricted period for the time the employee is in breach stands only where the base period and the extension together remain reasonable on their own terms. Under Arizona's strict no-rewrite rule, a court that finds the extended period unreasonable is more likely to void the covenant than to shorten it [^q10-varsity-norewrite][^q10-farber-reasonableness]. A day-for-day extension carries less of that risk than an open-ended or indefinite one: no Arizona appellate decision has decided whether a covenant period tolls during breach or enforcement litigation, and any extension counts toward the covenant's total duration, which is measured for reasonableness [^q10-farber-reasonableness].
+A clause extending the restricted period for the time the employee is in breach stands only where the base period and the extension together remain reasonable on their own terms. Under Arizona's strict no-rewrite rule, a court that finds the extended period unreasonable is more likely to void the covenant than to shorten it [^q10-varsity-norewrite][^q10-farber-reasonableness]. A day-for-day extension carries less of that risk than an open-ended or indefinite one: no Arizona appellate decision has decided whether a covenant period tolls during breach or enforcement litigation, and any extension counts toward the covenant's total duration, which is measured for reasonableness [^q10-farber-reasonableness].
 
 ## Can a non-signatory enforce a forum-selection clause in an Arizona contract dispute? {#non-signatory-forum-clause}
 
@@ -215,10 +188,7 @@ The Washington authorities before the court in 2011 allowed courts to modify ove
 
 "the Agreement's choice of Washington law likely is not enforceable under Restatement section 187(2)(b)."[^qcol-pathway-187]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A governing-law clause that chooses another state to permit reformation of an overbroad Arizona employee covenant may be disregarded. Arizona’s rule would then leave any indivisible overbroad restraint unenforceable as written [^qcol-pathway-187][^pathway-arizona-severability-rule].
+A governing-law clause that chooses another state to permit reformation of an overbroad Arizona employee covenant may be disregarded. Arizona’s rule would then leave any indivisible overbroad restraint unenforceable as written [^qcol-pathway-187][^pathway-arizona-severability-rule].
 
 ## Who pays attorney fees in an Arizona non-compete lawsuit? {#attorney-fees}
 
@@ -226,10 +196,7 @@ The Washington authorities before the court in 2011 allowed courts to modify ove
 
 "In any contested action arising out of a contract, express or implied, the court may award the successful party reasonable attorney fees."[^q12-ars-12-341-fees]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A mutual, prevailing-party fee-shifting clause tracks the exposure Arizona already creates: in any contested action arising out of a contract, the court may award the successful party reasonable attorney fees, whether or not the agreement says anything about fees [^q12-ars-12-341-fees]. The award is discretionary and runs both ways — an employer that loses an overreaching enforcement action can be ordered to pay the former employee's fees — so a one-sided employer clause invites scrutiny without displacing the court's discretion.
+A mutual, prevailing-party fee-shifting clause tracks the exposure Arizona already creates: in any contested action arising out of a contract, the court may award the successful party reasonable attorney fees, whether or not the agreement says anything about fees [^q12-ars-12-341-fees]. The award is discretionary and runs both ways — an employer that loses an overreaching enforcement action can be ordered to pay the former employee's fees — so a one-sided employer clause invites scrutiny without displacing the court's discretion.
 
 ## What are the recent developments in Arizona non-compete law? {#recent-developments}
 
@@ -255,10 +222,7 @@ The notice describes a federal immunity: an individual cannot be held liable und
 
 Section 7 gives employees the National Labor Relations Act covers a statutory right to engage in concerted activity for mutual aid or protection, including joining together to improve pay and working conditions. For employees the Act covers, the Board's work-rule standard adopted in 2023 makes a rule presumptively unlawful if it has a reasonable tendency to chill employees from exercising their Section 7 rights; an employer can rebut that presumption only by showing a legitimate and substantial business interest it cannot serve with a more narrowly tailored rule.[^nlra-section-7-rights][^nlrb-wages-working-conditions][^stericycle-work-rule-standard] The 2023 standard may change, but the Section 7 right it enforces is statutory. State law may add its own requirements for the same clauses.
 
-> [!CAUTION]
-> **Drafting note.**
->
-> A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
+A confidentiality definition that covers pay and working conditions without a carve-out for protected activity can expose the employer to an unfair-labor-practice finding for employees the National Labor Relations Act covers. [^stericycle-work-rule-standard]
 
 
 
@@ -281,6 +245,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q3-bryceland-severable]: **Bryceland v. Northey** — "Neither the contract itself nor other evidence in the record indicates that this unreasonable portion of the contract was severable." *Bryceland v. Northey, 160 Ariz. 213, 772 P.2d 36 (Ct. App. 1989).* <https://www.courtlistener.com/opinion/1414072/bryceland-v-northey/#:~:text=Neither%20the%20contract%20itself%20nor,of%20the%20contract%20was%20severable.>
 
 [^q3-varsity-norewrite]: **Varsity Gold, Inc. v. Porzio** — "In summary, we decide that the trial court erred by rewriting the restrictive covenant to render it reasonable and enforceable." *Varsity Gold, Inc. v. Porzio, 202 Ariz. 355, 45 P.3d 352 (Ct. App. 2002).* <https://www.courtlistener.com/opinion/2638678/varsity-gold-inc-v-porzio/#:~:text=In%20summary%2C%20we%20decide%20that,render%20it%20reasonable%20and%20enforceable.>
+
+[^varsity-party-authorization]: **Varsity Gold, Inc. v. Porzio** — "Because this is precisely the result that the Farber court sought to avoid, we decide that the trial court was not authorized to rewrite the restrictive covenant merely because the parties had authorized such revisions." *Varsity Gold, Inc. v. Porzio, 202 Ariz. 355, 45 P.3d 352, ¶ 17 (Ct. App. 2002).* <https://www.courtlistener.com/opinion/2638678/varsity-gold-inc-v-porzio/#:~:text=Because%20this%20is%20precisely%20the,parties%20had%20authorized%20such%20revisions.>
 
 [^q4-farber-strict]: **Valley Medical Specialists v. Farber** — "In light of the great public policy interest involved in covenants not to compete between physicians, each agreement will be strictly construed for reasonableness." *Valley Medical Specialists v. Farber, 194 Ariz. 363, 982 P.2d 1277 (1999).* <https://www.courtlistener.com/opinion/1253291/valley-medical-specialists-v-farber/#:~:text=In%20light%20of%20the%20great,be%20strictly%20construed%20for%20reasonableness.>
 

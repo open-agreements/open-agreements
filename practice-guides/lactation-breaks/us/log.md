@@ -1,11 +1,17 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (31529c5)
+* **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
 * **Update**: Apply editorial review to Illinois employment guides (628b2e9)
 * **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 * **Update**: Apply editorial review to Illinois employment guides (a936356)
 
 ## 2026-12-09
@@ -16,6 +22,7 @@
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Clarify Arkansas exception scope and quotation context (1ed95b2)
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
+* **Update**: Align Colorado titles and legal qualifiers with review (233bdce)
 * **Update**: Explain Illinois pumping accommodation remedies and paid-leave bargaining coverage (27bdbb5)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
@@ -31,7 +38,11 @@
 * **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
+* **Update**: Capture sick leave pay exceptions and notice rules (9293ac8)
+* **Update**: Tighten Colorado claim scopes and source excerpts (94bbe46)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
@@ -39,6 +50,7 @@
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
 * **Update**: Address California employment guide review findings (b3ed92d)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Include controlling jury and pumping exceptions in source excerpts (c46e575)
 * **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Resolve Illinois employment guide follow-up review (cdeeaa8)
 * **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)

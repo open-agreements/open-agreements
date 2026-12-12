@@ -1,5 +1,8 @@
 # Asset Purchase Update Log
 
+## 2026-12-11
+* **Update**: Derive practice-guide hierarchy from child-owned relationships (b4333cc)
+
 ## 2026-12-10
 * **Update**: Name the corporation in the approval question (42825c4)
 * **Update**: Clarify answer openings and retain source qualifications after review (53e565c)

@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Keep fund guide audience, subscription scope and cross-document links (1b2870f)
+* **Update**: Validate scheduled parents and publish the reader's breadcrumb trail (6e88283)
+* **Update**: Derive practice-guide hierarchy from child-owned relationships (b4333cc)
+* **Update**: Keep fund-guide scope and links inside their opening questions (e41c947)
+
 ## 2026-11-28
 * **Update**: content(fund-formation): drop the K Alain disposition clause the card does not quote (157adee)
 * **Update**: content(fund-formation performance comp): add the Second Circuit's Soroban limited-partner decision (3c2e444)

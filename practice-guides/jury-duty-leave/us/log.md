@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
+* **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (0f926c4)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
@@ -11,6 +16,7 @@
 * **Update**: Apply editorial review to Arkansas employment guides (841f31e)
 * **Update**: Attach the New York court’s scheduled-day-off guidance (84dce1d)
 * **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 * **Update**: Apply editorial review to Illinois employment guides (a936356)
 * **Update**: Apply editorial review to Arkansas employment guides (df7b1f8)
 
@@ -21,14 +27,17 @@
 * **Update**: Identify Fairbanks agreement clauses by term and ordinance (0a8b7ca)
 * **Update**: Resolve Arizona authority findings and clarify coverage (0b3597f)
 * **Update**: Address California claim review and refine source excerpts (1054ec5)
+* **Update**: Record complete Colorado claim and evidence audit (10d4c4c)
 * **Update**: Clarify California duty-free breaks and fix the opinion deep link (13db1ff)
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
 * **Update**: Clarify Arkansas meal, rest and jury compensation rules (22ea085)
+* **Update**: Align Colorado titles and legal qualifiers with review (233bdce)
 * **Update**: Explain Illinois pumping accommodation remedies and paid-leave bargaining coverage (27bdbb5)
 * **Update**: Pin jury sick-leave timing and qualified accrued leave (27eb816)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
+* **Update**: Clarify Colorado leave coverage and source exceptions (3cc94e9)
 * **Update**: Apply editorial review to California employment guides (46fb083)
 * **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
@@ -40,8 +49,11 @@
 * **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: Tighten Colorado claim scopes and source excerpts (94bbe46)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Narrow Illinois openings and authority excerpts to their support (af77b06)
@@ -51,6 +63,7 @@
 * **Update**: Include complete statutory exceptions and jury service conditions (c068490)
 * **Update**: Carry material qualifications into California opening claims (c2309c0)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Include controlling jury and pumping exceptions in source excerpts (c46e575)
 * **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify Fairbanks employment coverage and repair audit findings (cc3d4c9)
 * **Update**: Resolve Illinois employment guide follow-up review (cdeeaa8)

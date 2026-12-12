@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (0f926c4)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
@@ -9,6 +13,7 @@
 * **Update**: Apply editorial review to Illinois employment guides (6677a74)
 * **Update**: Apply editorial review to Arkansas employment guides (841f31e)
 * **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 * **Update**: Apply editorial review to Illinois employment guides (a936356)
 
 ## 2026-12-09
@@ -20,9 +25,11 @@
 * **Update**: Address California claim review and refine source excerpts (1054ec5)
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Clarify Arkansas exception scope and quotation context (1ed95b2)
+* **Update**: Align Colorado titles and legal qualifiers with review (233bdce)
 * **Update**: Explain Illinois pumping accommodation remedies and paid-leave bargaining coverage (27bdbb5)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
+* **Update**: State Colorado election and transportation testing exceptions (43c2418)
 * **Update**: Tighten California coverage and entitlement conditions (45de824)
 * **Update**: Clarify Alaska vacation and union dues source limits (4b64211)
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
@@ -33,9 +40,11 @@
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
 * **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
 * **Update**: Match Alaska voting and screening rules to their scope (9cba81c)
 * **Update**: Preserve qualifications in Illinois leave and vacation citations (9f187f2)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Narrow Illinois openings and authority excerpts to their support (af77b06)

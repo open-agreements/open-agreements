@@ -1,11 +1,16 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
 * **Update**: Apply editorial review to Illinois employment guides (628b2e9)
 * **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 
 ## 2026-12-09
 * **Update**: Apply editorial review to Alaska employment guides (006437d)
@@ -17,6 +22,7 @@
 * **Update**: Apply editorial review to California employment guides (297d1e3)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
+* **Update**: State Colorado election and transportation testing exceptions (43c2418)
 * **Update**: Apply editorial review to California employment guides (46fb083)
 * **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
@@ -25,12 +31,15 @@
 * **Update**: Draft eleven California employee rights guides (7be7e89)
 * **Update**: Place each California opening in a standalone cited claim (7cab25f)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: Tighten Colorado claim scopes and source excerpts (94bbe46)
 * **Update**: Clarify Illinois public works bargaining and voting leave (96f7670)
 * **Update**: State voting leave eligibility and advance application together (988b30e)
 * **Update**: Match Alaska voting and screening rules to their scope (9cba81c)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)

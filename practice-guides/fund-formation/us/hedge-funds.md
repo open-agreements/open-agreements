@@ -4,12 +4,15 @@ title: >-
   Hedge Fund Formation: Adviser Registration, Offering Exemptions, and Fund
   Documents
 description: >-
-  A plain-language guide for hedge fund managers, and for the smaller investors
-  they admit, to forming a U.S. hedge fund, covering adviser registration,
+  This guide covers U.S. hedge fund formation, including adviser registration,
   managers outside the United States, who can be charged a performance fee, Rule
   506(b) and 506(c) offerings, the Section 3(c)(1) and 3(c)(7) exclusions,
-  anti-fraud rules, and Form D, with separate guides to the limited partnership
-  agreement and the private placement memorandum.
+  anti-fraud rules, Form D, subscription agreements and investor questionnaires,
+  with separate guides to the limited partnership agreement and the private
+  placement memorandum. Emerging fund managers can use these questions with fund
+  counsel. Smaller investors reading without counsel can check what managers can
+  charge, change or withhold and which rights depend on notice, a vote or the
+  manager’s discretion.
 resource: 'https://openagreements.org/practice-guides/fund-formation/us/hedge-funds'
 timestamp: '2026-09-01'
 tags:
@@ -19,11 +22,7 @@ tags:
 
 # Hedge Fund Formation: Adviser Registration, Offering Exemptions, and Fund Documents[^about]
 
-A plain-language guide for hedge fund managers, and for the smaller investors they admit, to forming a U.S. hedge fund, covering adviser registration, managers outside the United States, who can be charged a performance fee, Rule 506(b) and 506(c) offerings, the Section 3(c)(1) and 3(c)(7) exclusions, anti-fraud rules, and Form D, with separate guides to the limited partnership agreement and the private placement memorandum.
-
-Hedge fund formation combines entity law, securities law, adviser regulation, tax, and negotiated economics. A hedge fund is an open-end private fund: investors contribute capital when they subscribe and can withdraw it periodically. This guide covers U.S. hedge funds; private equity and other closed-end drawdown funds work differently and are not covered here. It is written first for the manager of an emerging or small hedge fund, who can use it to identify the questions the fund's documents must answer and then work with fund counsel on the answers for the particular fund. It is written second for a smaller investor who may not have counsel of their own: the same questions show what a hedge fund's documents let the manager charge, change, or withhold, and where an investor's rights depend on a notice period, a vote, or the manager's discretion.
-
-**Documents.** The limited partnership agreement and the private placement memorandum have their own guides: the [hedge fund limited partnership agreement guide](/practice-guides/fund-formation/us/hedge-fund-limited-partnership-agreement) and the [hedge fund private placement memorandum guide](/practice-guides/fund-formation/us/hedge-fund-private-placement-memorandum). The questions on this page cover the rules that apply across the fund's documents: adviser registration, a manager outside the United States, who can be charged a performance fee, Rule 506(b) and Rule 506(c) offerings, Section 3(c)(1) and 3(c)(7) funds, the anti-fraud rules, Form D, and what the subscription agreement and investor questionnaire should say.
+This guide covers U.S. hedge fund formation, including adviser registration, managers outside the United States, who can be charged a performance fee, Rule 506(b) and 506(c) offerings, the Section 3(c)(1) and 3(c)(7) exclusions, anti-fraud rules, Form D, subscription agreements and investor questionnaires, with separate guides to the limited partnership agreement and the private placement memorandum. Emerging fund managers can use these questions with fund counsel. Smaller investors reading without counsel can check what managers can charge, change or withhold and which rights depend on notice, a vote or the manager’s discretion.
 
 ## Does a hedge fund manager need to register as an investment adviser? {#hedge-fund-manager-investment-adviser-registration}
 

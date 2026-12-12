@@ -1,11 +1,17 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
+* **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
 * **Update**: Apply editorial review to Illinois employment guides (628b2e9)
 * **Update**: Source practice guide question indexes from authored Markdoc attributes (82c78a0)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 * **Update**: Apply editorial review to Illinois employment guides (a936356)
 
 ## 2026-12-09
@@ -34,10 +40,15 @@
 * **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: Capture sick leave pay exceptions and notice rules (9293ac8)
+* **Update**: Tighten Colorado claim scopes and source excerpts (94bbe46)
+* **Update**: Tighten Colorado guide claims after evidence audit (9651cf7)
 * **Update**: Clarify Illinois public works bargaining and voting leave (96f7670)
 * **Update**: Scope Alaska youth breaks and combined leave statements (a10e6ba)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Verify Arizona local protections and federal updates (a505004)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)

@@ -16,7 +16,7 @@ NVCA, and the Y Combinator SAFE are available here to read and download.
 
 ## What OpenAgreements does
 
-- 656 practice guides organized by topic and jurisdiction. Most link
+- 670 practice guides organized by topic and jurisdiction. Most link
   directly to statutes, regulations, or court opinions.
 - Law surveys that compare one rule across jurisdictions, in tables you can read
   or download.

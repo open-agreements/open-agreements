@@ -59,10 +59,7 @@ The one place a customer non-solicitation covenant can survive is where it is ge
 
 "In this case, when we read the two noncompetition covenants together, we hold that the noncompetition and nonsolicitation covenant contained in the employment agreement is void and unenforceable under California law."[^fillpoint-void]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Do not rely on a customer non-solicitation or *non-dealing* clause as a softer substitute for a non-compete in a California employment agreement. Courts analyze it as the same kind of restraint and void it; the durable protection for customer relationships is a properly scoped trade-secret and confidentiality program, addressed below [^q2-edwards-reject-narrow][^fillpoint-void].
+A *non-dealing* clause in a California employment agreement is likely void under section 16600 even when it is narrowly drawn, because *Edwards* rejected a narrow-restraint exception [^q2-edwards-reject-narrow]. A properly scoped [trade-secret and confidentiality program](#trade-secrets) offers more durable protection for customer relationships.
 
 ## Can a California employer restrict soliciting its employees? {#employee-nonsolicitation}
 
@@ -76,12 +73,9 @@ In 2018 the Court of Appeal in *AMN Healthcare* invalidated an employee non-soli
 
 "Turning to the instant case, we independently conclude that the nonsolicitation of employee provision in the CNDA is void under section 16600."[^amn-void]
 
-Federal district courts applying California law have largely followed *AMN* and extended it beyond the recruiting industry. Until the California Supreme Court speaks, treat a standard employee non-solicitation or *no-hire* clause as carrying a high risk of invalidation — and, as the next question explains, including a void clause now carries its own statutory exposure.
+Federal district courts applying California law have largely followed *AMN* and extended it beyond the recruiting industry. Until the California Supreme Court addresses the issue, a standard employee non-solicitation or *no-hire* clause carries a high risk of invalidation. Including a void clause also carries [statutory exposure](#employer-exposure).
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Do not assume *Loral* still protects a no-hire or anti-raiding clause. After *AMN Healthcare*, an employee non-solicitation provision is more likely void than enforceable, and a clause that bars *hiring* a former colleague who applies on their own initiative is weaker still. Protect the workforce through trade-secret and confidentiality measures rather than a raiding ban [^amn-void][^loral-slight].
+A no-hire clause that bars hiring a former colleague who applies independently reaches beyond solicitation, so under the reasoning in *AMN Healthcare* it is at least as exposed to invalidation as an employee non-solicitation clause [^amn-void]. Trade-secret and confidentiality measures offer a way to protect the workforce without a raiding ban.
 
 ## What is an employer's exposure for including or enforcing a void non-compete? {#employer-exposure}
 
@@ -95,7 +89,7 @@ A prevailing worker recovers fees on top of any damages or injunction, which mak
 
 "In addition to the remedies described in paragraph (1), a prevailing employee, former employee, or prospective employee in an action based on a violation of this chapter shall be entitled to recover reasonable attorney's fees and costs."[^stat-16600-5-fees]
 
-AB 1076 layered on a compliance duty: it is unlawful to include the clause at all, and a violation is folded into the Unfair Competition Law [^stat-16600-1-unlawful][^stat-16600-1-ucl].
+AB 1076 layered on a compliance duty: [it is unlawful to include the clause at all](https://www.littler.com/news-analysis/asap/californias-non-compete-shakeup), and a violation is folded into the Unfair Competition Law [^stat-16600-1-unlawful][^stat-16600-1-ucl].
 
 "It shall be unlawful to include a noncompete clause in an employment contract, or to require an employee to enter a noncompete agreement, that does not satisfy an exception in this chapter."[^stat-16600-1-unlawful]
 
@@ -118,7 +112,7 @@ Section 925 reaches contracts entered into, modified, or extended on or after Ja
 
 "Any contract that is void under this chapter is unenforceable regardless of where and when the contract was signed."[^stat-16600-5-anywhere]
 
-The limit appears when the dispute lands outside California. In *DraftKings Inc. v. Hermalyn*, the First Circuit applied Massachusetts law, enforced a Massachusetts non-compete against an executive who had moved to California, and let the injunction stand — declining to treat California's policy as overriding [^draftkings-stand].
+[The limit appears when the dispute lands outside California](https://www.foley.com/insights/publications/2026/05/51-imperfect-solutions-to-noncompete-law-enforcing-noncompete-agreements-after-employees-relocate). In *DraftKings Inc. v. Hermalyn*, the First Circuit applied Massachusetts law, enforced a Massachusetts non-compete against an executive who had moved to California, and let the injunction stand — declining to treat California's policy as overriding [^draftkings-stand].
 
 "Having considered the matter on an expedited basis, we let the challenged order stand."[^draftkings-stand]
 
@@ -141,10 +135,7 @@ For a *partial* sale — where the owner sells some interest but stays involved 
 
 "In context, section 16600 is best read not to render void per se all contractual restraints on business dealings, but rather to subject such restraints to a rule of reason."[^ixchel-rule-of-reason]
 
-> [!CAUTION]
-> **Drafting note.**
->
-> Tie a sale-of-business covenant to the goodwill actually sold and to the geographic area where the business operated, and keep it in the purchase agreement — not the employee's employment agreement. A covenant bootstrapped onto employment, or scoped beyond the acquired goodwill, falls outside sections 16601–16602.5 and is void [^stat-16601][^q6-fillpoint-void].
+A sale-of-business covenant belongs in the purchase agreement and should reach only the goodwill actually sold and the geographic area where the business operated. A covenant tied to the seller's employment rather than to the sale, as in *Fillpoint*, or scoped beyond the acquired goodwill, falls outside sections 16601–16602.5 and is void [^stat-16601][^q6-fillpoint-void].
 
 ## Can a non-compete bind an independent contractor or a startup advisor in California? {#independent-contractors}
 

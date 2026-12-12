@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-11
+* **Update**: Apply editorial review to Colorado employment guides (31529c5)
+* **Update**: Apply editorial review to Colorado employment guides (fd902f0)
+
 ## 2026-12-10
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
@@ -7,6 +11,7 @@
 * **Update**: Apply editorial review to Illinois employment guides (628b2e9)
 * **Update**: Apply editorial review to Arkansas employment guides (841f31e)
 * **Update**: Apply editorial review to Arkansas employment guides (858a0d3)
+* **Update**: Apply editorial review to Colorado employment guides (9d454d6)
 * **Update**: Apply editorial review to Illinois employment guides (a936356)
 
 ## 2026-12-09
@@ -17,10 +22,12 @@
 * **Update**: Apply editorial review to Texas employment guides (1bb53ec)
 * **Update**: Clarify Arkansas exception scope and quotation context (1ed95b2)
 * **Update**: Expand California source coverage and answer qualifications (1f244ff)
+* **Update**: Align Colorado titles and legal qualifiers with review (233bdce)
 * **Update**: Limit social account conclusions to the cited federal provision (268463c)
 * **Update**: Apply editorial review to California employment guides (297d1e3)
 * **Update**: Draft Alaska employee rights guides (31d4c07)
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
+* **Update**: Clarify Colorado leave coverage and source exceptions (3cc94e9)
 * **Update**: Apply editorial review to California employment guides (46fb083)
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
@@ -31,10 +38,13 @@
 * **Update**: Resolve Arkansas source scope and hosted title findings (7f06e1b)
 * **Update**: Address Arizona employment guide editorial findings (865cd71)
 * **Update**: Resolve scoped Alaska source and coverage findings (8aa0f43)
+* **Update**: Draft eleven Colorado employee rights guides (8c9ad74)
 * **Update**: Clarify Texas meal pay, election schedules and local bargaining rights (914aadf)
+* **Update**: Tighten Colorado guide claims after evidence audit (9651cf7)
 * **Update**: Document Arizona at-will authority and review dispositions (96e09b5)
 * **Update**: Tighten Alaska guide wording and statutory pinpoints (a264e82)
 * **Update**: Draft eleven Arkansas employment rights guides (a3ca77c)
+* **Update**: Address Colorado employment guide peer review (a4dd8e6)
 * **Update**: Resolve California evidence findings and add verified local coverage (a61e890)
 * **Update**: Bind Alaska guide claims to scoped source cards (ac56248)
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)

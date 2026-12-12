@@ -7,6 +7,7 @@
 * [Meal breaks in Arizona](arizona.md) - The lunch schedule and any duties performed during the break determine when lunch counts as paid time.
 * [Meal breaks in Arkansas](arkansas.md) - Arkansas meal breaks depend on the type of work and whether the employee must stay on duty while eating.
 * [Meal breaks in California](california.md) - California’s rules for meal breaks, waivers and pay when a meal is missed or interrupted.
+* [Meal breaks at work in Colorado](colorado.md) - Qualifying shifts, on-duty meals and which meal periods count as paid time.
 * [Meal breaks in Illinois](illinois.md) - Which Illinois shifts qualify for lunch, when a second meal comes due, and when time spent working through lunch is paid. Illinois and federal law, including the covered Cook County hotel rule.
 * [Meal breaks in New Jersey](new-jersey.md) - New Jersey meal breaks depend on age, the kind of work and whether the employee remains on duty during lunch.
 * [Meal breaks in New York](new-york.md) - A New York lunch break depends on when the shift starts and ends, where the employee works, and whether the employee stays on duty while eating.

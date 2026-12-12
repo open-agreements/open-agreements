@@ -13,6 +13,9 @@
 * [Electronic Signatures in Florida](florida.md) - When Florida recognizes electronic contracts, what proves who signed, and when a notice, will or other document needs additional steps.
 * [Electronic Signatures in Georgia](georgia.md) - When Georgia recognizes electronic signatures, what proves who signed, and which records still need special delivery, witnesses or notarization.
 * [Electronic Signatures in Hawaii](hawaii.md) - When Hawaii recognizes electronic signatures, what still needs paper or witnesses, and how electronic records and remote notarization work.
+* [Electronic Signatures in Illinois](illinois.md) - When Illinois recognizes electronic signatures, how to prove who signed, and which documents need separate signing, delivery or notarization steps.
+* [Electronic Signatures in Indiana](indiana.md) - When Indiana recognizes electronic contracts and notices, what proves who signed, and how electronic wills and online notarization work.
+* [Electronic Signatures in Louisiana](louisiana.md) - When Louisiana recognizes electronic contracts and notices, what proves who signed, and when an instrument still needs a notary and witnesses in person.
 * [Electronic Signatures in Maine](maine.md) - When Maine recognizes electronic contracts, what makes a written notice deliverable, and how Maine notarizes electronic and paper records remotely.
 * [Electronic Signatures in New York](new-york.md) - When New York recognizes electronic signatures, which documents have separate signing or delivery rules, and what records help prove an electronic agreement.
 * [Electronic Signatures in Texas](texas.md) - When Texas recognizes electronic signatures, what proves who signed, and which documents carry separate signing, delivery or notarization requirements.

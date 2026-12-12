@@ -7,6 +7,7 @@
 * [Workplace drug testing in Arizona](arizona.md) - The employer’s testing policy, the job and the reason for the test can affect employee rights. Medical cannabis has separate protections.
 * [Workplace drug testing in Arkansas](arkansas.md) - Arkansas distinguishes employer-required tests, medical cannabis status, safety-sensitive work and the procedures for challenging a result.
 * [Workplace drug testing in California](california.md) - California cannabis testing limits, safety-sensitive work and how to challenge a result.
+* [Workplace drug testing in Colorado](colorado.md) - Prehire and on-the-job testing, off-duty cannabis rules and the federal transportation retest procedure.
 * [Workplace drug testing in Illinois](illinois.md) - When Illinois employers may test, how off-duty cannabis and work impairment are treated, and which rules let workers challenge results. Illinois and applicable federal law.
 * [Workplace drug testing in New Jersey](new-jersey.md) - New Jersey cannabis law distinguishes when employers may test, what a result proves and how workers can respond.
 * [Workplace drug testing in New York](new-york.md) - The substance, the job and the reason for a test all matter. New York also treats evidence of cannabis use differently from impairment at work.
