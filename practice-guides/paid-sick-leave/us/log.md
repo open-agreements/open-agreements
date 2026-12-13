@@ -2,10 +2,12 @@
 
 ## 2026-12-11
 * **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
+* **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)
 * **Update**: Apply editorial review to Colorado employment guides (aa780ab)
 * **Update**: Apply editorial review to Colorado employment guides (fd902f0)
 
 ## 2026-12-10
+* **Update**: Resolve Connecticut employment guide review findings (0097ce3)
 * **Update**: Apply editorial review to Arkansas employment guides (0f926c4)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
@@ -42,6 +44,7 @@
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
 * **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
 * **Update**: Include full Arkansas audit context for leave and testing exceptions (56ce21b)
+* **Update**: Draft Connecticut employee rights guides (59593f4)
 * **Update**: Retain the qualifying-violence and negotiated PTO limits (5b92e75)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Clarify California authority scope and update freshness profiles (603a95d)
@@ -74,6 +77,7 @@
 * **Update**: Record Alaska coverage limits and freshness triggers (c1604b9)
 * **Update**: Carry material qualifications into California opening claims (c2309c0)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Clarify Connecticut employee guide authority and coverage (c43a396)
 * **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Document Arkansas verification limits and refine qualified excerpts (cab46e0)
 * **Update**: Verify Fairbanks employment coverage and repair audit findings (cc3d4c9)

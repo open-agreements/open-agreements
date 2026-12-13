@@ -2,10 +2,12 @@
 
 ## 2026-12-11
 * **Update**: Apply editorial review to Colorado employment guides (31529c5)
+* **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)
 * **Update**: Apply editorial review to Colorado employment guides (aa780ab)
 * **Update**: Apply editorial review to Colorado employment guides (fd902f0)
 
 ## 2026-12-10
+* **Update**: Resolve Connecticut employment guide review findings (0097ce3)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
@@ -28,6 +30,7 @@
 * **Update**: Correct Texas employment answers and prepare eleven guide routes (3c3a6ac)
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
 * **Update**: Include full Arkansas audit context for leave and testing exceptions (56ce21b)
+* **Update**: Draft Connecticut employee rights guides (59593f4)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Clarify California authority scope and update freshness profiles (603a95d)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
@@ -50,11 +53,14 @@
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
 * **Update**: Address California employment guide review findings (b3ed92d)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Clarify Connecticut employee guide authority and coverage (c43a396)
 * **Update**: Include controlling jury and pumping exceptions in source excerpts (c46e575)
 * **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Resolve Illinois employment guide follow-up review (cdeeaa8)
 * **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Address California employee rights review findings (db7ebf3)
+* **Update**: Match Connecticut guide titles to topic accents (e3839ff)
+* **Update**: Complete Connecticut employee guide audits (ebc195b)
 * **Update**: Correct Illinois employment answers and prepare eleven guide routes (f594ddc)
 
 ## 2026-12-08

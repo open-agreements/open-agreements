@@ -1,12 +1,17 @@
 # Us Update Log
 
 ## 2026-12-11
+* **Update**: Apply editorial review to Connecticut employment guides (08aff99)
 * **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
 * **Update**: Apply editorial review to Colorado employment guides (31529c5)
+* **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)
+* **Update**: Apply editorial review to Connecticut employment guides (a1a7f00)
 * **Update**: Apply editorial review to Colorado employment guides (aa780ab)
+* **Update**: Apply editorial review to Connecticut employment guides (d824f59)
 * **Update**: Apply editorial review to Colorado employment guides (fd902f0)
 
 ## 2026-12-10
+* **Update**: Resolve Connecticut employment guide review findings (0097ce3)
 * **Update**: Apply editorial review to Arkansas employment guides (0f926c4)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
@@ -38,6 +43,7 @@
 * **Update**: State Colorado election and transportation testing exceptions (43c2418)
 * **Update**: Clarify Alaska vacation and union dues source limits (4b64211)
 * **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
+* **Update**: Draft Connecticut employee rights guides (59593f4)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Keep each revised guide opening to a single sourced sentence (69d2038)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
@@ -60,10 +66,13 @@
 * **Update**: Prepare eleven Alaska employment guides for publication review (b236e3a)
 * **Update**: Address California employment guide review findings (b3ed92d)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Clarify Connecticut employee guide authority and coverage (c43a396)
 * **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Apply editorial review to Alaska employment guides (d44ab27)
 * **Update**: Address California employee rights review findings (db7ebf3)
+* **Update**: Match Connecticut guide titles to topic accents (e3839ff)
+* **Update**: Complete Connecticut employee guide audits (ebc195b)
 * **Update**: Correct Illinois employment answers and prepare eleven guide routes (f594ddc)
 
 ## 2026-12-08

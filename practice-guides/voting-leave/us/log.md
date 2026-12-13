@@ -1,10 +1,12 @@
 # Us Update Log
 
 ## 2026-12-11
+* **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)
 * **Update**: Apply editorial review to Colorado employment guides (aa780ab)
 * **Update**: Apply editorial review to Colorado employment guides (fd902f0)
 
 ## 2026-12-10
+* **Update**: Resolve Connecticut employment guide review findings (0097ce3)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
@@ -25,6 +27,7 @@
 * **Update**: State Colorado election and transportation testing exceptions (43c2418)
 * **Update**: Apply editorial review to California employment guides (46fb083)
 * **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
+* **Update**: Draft Connecticut employee rights guides (59593f4)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
 * **Update**: Preserve employer discretion over Arizona voting leave hours (7a06177)
@@ -47,12 +50,15 @@
 * **Update**: Address California employment guide review findings (b3ed92d)
 * **Update**: Carry material qualifications into California opening claims (c2309c0)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Clarify Connecticut employee guide authority and coverage (c43a396)
 * **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify Fairbanks employment coverage and repair audit findings (cc3d4c9)
 * **Update**: Document Texas state agency voting and parental leave pay and federal hemp test rules (cf665e8)
 * **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Qualify leave and break claims on independent review (df21e73)
+* **Update**: Match Connecticut guide titles to topic accents (e3839ff)
 * **Update**: Keep scoped absences alongside cited Arizona answers (e97666c)
+* **Update**: Complete Connecticut employee guide audits (ebc195b)
 * **Update**: Correct Illinois employment answers and prepare eleven guide routes (f594ddc)
 * **Update**: Apply editorial review to New Jersey employment guides (fd5ac46)
 
