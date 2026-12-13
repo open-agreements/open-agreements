@@ -18,5 +18,6 @@
 * [Electronic Signatures in Louisiana](louisiana.md) - When Louisiana recognizes electronic contracts and notices, what proves who signed, and when an instrument still needs a notary and witnesses in person.
 * [Electronic Signatures in Maine](maine.md) - When Maine recognizes electronic contracts, what makes a written notice deliverable, and how Maine notarizes electronic and paper records remotely.
 * [Electronic Signatures in New York](new-york.md) - When New York recognizes electronic signatures, which documents have separate signing or delivery rules, and what records help prove an electronic agreement.
+* [Electronic Signatures in Pennsylvania](pennsylvania.md) - When a Pennsylvania contract can be signed online, what a consumer must agree to, and why a will and a financial power of attorney have different signing rules.
 * [Electronic Signatures in Texas](texas.md) - When Texas recognizes electronic signatures, what proves who signed, and which documents carry separate signing, delivery or notarization requirements.
 * [Electronic Signatures in Washington](washington.md) - When Washington recognizes electronic signatures, what proves who signed, and when contracts, corporate records or notarizations require separate formalities.

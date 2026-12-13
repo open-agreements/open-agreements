@@ -3,10 +3,12 @@
 ## 2026-12-11
 * **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
 * **Update**: Apply editorial review to Colorado employment guides (31529c5)
+* **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)
 * **Update**: Apply editorial review to Colorado employment guides (aa780ab)
 * **Update**: Apply editorial review to Colorado employment guides (fd902f0)
 
 ## 2026-12-10
+* **Update**: Resolve Connecticut employment guide review findings (0097ce3)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
@@ -42,6 +44,7 @@
 * **Update**: Apply editorial review to Alabama employment guides (51cccda)
 * **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
 * **Update**: Include full Arkansas audit context for leave and testing exceptions (56ce21b)
+* **Update**: Draft Connecticut employee rights guides (59593f4)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Clarify California authority scope and update freshness profiles (603a95d)
 * **Update**: Keep each revised guide opening to a single sourced sentence (69d2038)
@@ -70,12 +73,14 @@
 * **Update**: Clarify Illinois local paid leave coverage and employee procedures (b614b6a)
 * **Update**: Specify written request for Alaska test results (c2ec01c)
 * **Update**: Resolve Alaska employment guide review findings (c3cd2a7)
+* **Update**: Clarify Connecticut employee guide authority and coverage (c43a396)
 * **Update**: Apply editorial review to Arizona employment guides (ca272d8)
 * **Update**: Verify the complete drug testing exceptions and remedies (cbc89f8)
 * **Update**: Resolve Illinois employment guide follow-up review (cdeeaa8)
 * **Update**: Document Texas state agency voting and parental leave pay and federal hemp test rules (cf665e8)
 * **Update**: Draft eleven Arizona employee rights guides (d1c6ec8)
 * **Update**: Address California employee rights review findings (db7ebf3)
+* **Update**: Complete Connecticut employee guide audits (ebc195b)
 * **Update**: Correct Illinois employment answers and prepare eleven guide routes (f594ddc)
 * **Update**: Apply editorial review to New Jersey employment guides (fd5ac46)
 

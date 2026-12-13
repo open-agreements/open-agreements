@@ -8,6 +8,7 @@
 * [Paid sick leave in Arkansas](arkansas.md) - Sick time in Arkansas depends on the employer’s leave policy, public-sector coverage and work on a covered federal contract.
 * [Paid sick leave in California](california.md) - How California workers earn and use paid sick time and when city rules apply.
 * [Paid sick leave in Colorado](colorado.md) - Accrual, permitted uses and treatment of unused sick time.
+* [Paid sick leave in Connecticut](connecticut.md) - Who earns Connecticut paid sick time, what it covers and what happens to unused hours.
 * [Paid sick leave in Illinois](illinois.md) - Which Illinois paid leave banks cover illness and appointments, and how Chicago, Cook County and state rules affect accrual and payout. Illinois, Chicago and covered municipalities in Cook County.
 * [Paid sick leave in New Jersey](new-jersey.md) - Most New Jersey workers earn paid sick time they can use for their own health, family needs and qualifying safety reasons.
 * [Paid sick leave in New York](new-york.md) - New York sick time depends on employer size and, at small employers, income. Prenatal appointments and some local needs have separate banks of protected time.

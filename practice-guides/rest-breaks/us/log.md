@@ -1,11 +1,14 @@
 # Us Update Log
 
 ## 2026-12-11
+* **Update**: Apply editorial review to Connecticut employment guides (08aff99)
 * **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
+* **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)
 * **Update**: Apply editorial review to Colorado employment guides (aa780ab)
 * **Update**: Apply editorial review to Colorado employment guides (fd902f0)
 
 ## 2026-12-10
+* **Update**: Resolve Connecticut employment guide review findings (0097ce3)
 * **Update**: Apply editorial review to Arkansas employment guides (1c136bf)
 * **Update**: Apply editorial corrections to Arkansas employment guides (23ad887)
 * **Update**: Apply editorial review to Arizona employment guides (41e5231)
@@ -41,6 +44,7 @@
 * **Update**: Apply editorial review to California employment guides (46fb083)
 * **Update**: Clarify Illinois employee rights and cite operative authorities (53f6d01)
 * **Update**: Include full Arkansas audit context for leave and testing exceptions (56ce21b)
+* **Update**: Draft Connecticut employee rights guides (59593f4)
 * **Update**: Apply editorial review to New Jersey employment guides (5b9e8e7)
 * **Update**: Keep each revised guide opening to a single sourced sentence (69d2038)
 * **Update**: Prepare California employment guides and resolve parent review findings (6b07609)
