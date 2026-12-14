@@ -92,10 +92,16 @@ describe('README generation', () => {
     expect(catalog).toContain('## Install an agent skill');
     expect(catalog).toContain('| Template | HTML | Source | License | Repo |');
     expect(catalog).toMatch(/https:\/\/openagreements\.org\/practice-guides\/non-compete/);
+    const repoOnlyId = 'openagreements-peoples-court-arbitration-clause';
     const templates = buildCatalog({ rootDir: ROOT }).templates;
+    const repoOnly = templates.find((template) => template.id === repoOnlyId)!;
+    expect(catalog).toContain(`/tree/main/${repoOnly.repoPath})`);
     const templateLinks = [...catalog.matchAll(/\[HTML\]\(([^)]+\/templates\/[^)]+)\)/g)];
     expect(templateLinks.map((match) => match[1]).sort()).toEqual(
-      templates.map((template) => `https://openagreements.org/templates/${template.id}`).sort(),
+      templates
+        .filter((template) => template.id !== repoOnlyId)
+        .map((template) => `https://openagreements.org/templates/${template.id}`)
+        .sort(),
     );
     expect(catalog).toBe(readRepoFile('docs/reference/catalog.md'));
   });

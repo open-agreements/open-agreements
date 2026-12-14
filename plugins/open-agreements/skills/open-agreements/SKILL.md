@@ -9,7 +9,7 @@ description: >-
   templates. Use when the user needs a practice guide, a review checklist, a law
   survey, to draft a legal agreement, create an NDA, fill a contract template, or
   generate a SAFE. Includes lawyer-reviewed practice guides; see
-  openagreements.org/editors.
+  openagreements.org/methodology.
 license: Apache-2.0
 homepage: https://github.com/open-agreements/open-agreements
 compatibility: >-
@@ -57,9 +57,9 @@ for mixed or ambiguous agreement work.
 
 ## Lawyer-reviewed practice guides
 
-OpenAgreements practice guides are lawyer-reviewed. Learn about the editors at
-<https://openagreements.org/editors>. Third-party standard forms retain their
-own authorship and license provenance.
+Read the [review methodology](https://openagreements.org/methodology) and see
+individual pages for attribution. Third-party standard forms retain their own
+authorship and license provenance.
 
 ## What's in OpenAgreements
 

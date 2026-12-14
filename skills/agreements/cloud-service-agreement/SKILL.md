@@ -7,7 +7,7 @@ description: >-
   standard forms. Use when user says "SaaS agreement," "cloud contract,"
   "MSA," "order form," "software license," "pilot agreement," or "design
   partner agreement." Includes lawyer-reviewed practice guides; see
-  openagreements.org/editors.
+  openagreements.org/methodology.
 license: Apache-2.0
 compatibility: >-
   Works with any agent. Remote MCP requires no local dependencies.

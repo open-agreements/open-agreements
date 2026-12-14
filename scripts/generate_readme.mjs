@@ -215,6 +215,9 @@ function makeTemplateLabel(template, duplicateCounts) {
   return `${template.sourceLabel} ${template.displayName}`;
 }
 
+// The catalog also includes templates that the public site has yet to publish.
+const REPO_ONLY_TEMPLATES = new Set(["openagreements-peoples-court-arbitration-clause"]);
+
 function renderTemplates() {
   const catalog = buildCatalog({ rootDir: root });
   const duplicateCounts = new Map();
@@ -248,7 +251,7 @@ function renderTemplates() {
           const websiteUrl = `${TEMPLATE_CATALOG_URL}/${template.id}`;
           return [
             makeTemplateLabel(template, duplicateCounts),
-            `[HTML](${websiteUrl})`,
+            REPO_ONLY_TEMPLATES.has(template.id) ? "—" : `[HTML](${websiteUrl})`,
             formatSourceCell(template),
             formatLicenseCell(template.license),
             // We publish NVCA fill fieldSelectors, not the forms themselves, so a
