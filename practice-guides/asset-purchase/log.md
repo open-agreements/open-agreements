@@ -1,6 +1,15 @@
 # Asset Purchase Update Log
 
 ## 2026-12-11
+* **Update**: Scope the asset tax rule and ground successor liability in the cited case (32edac0)
+* **Update**: Clarify APA hub answers and consolidate supporting passages (33c61af)
+* **Update**: Keep answer disclosures and link to the precise asset and debt provisions (49b0803)
+* **Update**: Tie each APA hub answer to a checked source-owning detail question (514f0c8)
+* **Update**: Tighten hub answers and attach the supporting deal evidence (542fa96)
+* **Update**: Distinguish permit guidance from the buyer’s verification step (6ce2245)
+* **Update**: Tie the allocation, license and price summaries to their cited passages (8a6a19e)
+* **Update**: Cite practitioner guidance directly on the APA overview (8b5c054)
+* **Update**: Ground the ownership answer directly in the cited agreement (afd2f52)
 * **Update**: Derive practice-guide hierarchy from child-owned relationships (b4333cc)
 
 ## 2026-12-10
