@@ -53,11 +53,13 @@ How the buyer and seller of a profitable small or online business negotiate, dra
 
 ## What should an APA cover when buying a small business? {#small-business-apa-overview}
 
-**Short answer.** An asset purchase agreement (APA) can identify acquired assets and assumed liabilities on separate schedules, as the Grove agreement did. [^hub-overview-grove-assets][^hub-overview-grove-liabilities] For an operating business, the U.S. Small Business Administration directs buyers to examine contracts, leases, cash flow and inventory. [^sba-operating-business-diligence]
+**Short answer.** An asset purchase agreement (APA) identifies the assets being sold and allocates responsibility for the seller’s obligations. [^hub-ratschko-asset-inclusions][^hub-hodson-allocated-obligations] The Grove agreement listed purchased assets and assumed liabilities on separate schedules. [^hub-overview-grove-assets][^hub-overview-grove-liabilities] The agreement also sets the price terms. The Grove agreement allowed a negative working-capital adjustment to reduce the balance on the convertible note. [^hub-overview-grove-price] The closing provisions specify what the seller delivers, including a signed bill of sale in the Grove deal. [^hub-overview-grove-handover] The U.S. Small Business Administration encourages buyers of operating businesses to ask about contracts, leases, cash flow and inventory. [^sba-operating-business-diligence]
 
 This guide covers profitable businesses with $1 million or less in earnings before interest, taxes, depreciation and amortization (EBITDA), including online businesses, local service businesses and restaurants. The earnings threshold defines the guide’s scope. Delaware, California and New York illustrate particular state-law issues. Pre-profit and venture-backed acquisitions fall outside that scope. The [due diligence request list](/templates/openagreements-due-diligence-request-list) covers the investigation before signing.
 
 The structure guide compares [asset and stock purchases](/practice-guides/asset-purchase/us/structure-and-parties#asset-or-stock-purchase). The [Online Business Asset Purchase Agreement](/templates/openagreements-online-business-asset-purchase-agreement) includes schedules and optional price, escrow, transition and indemnity terms. The [general APA checklist](/checklists/asset-purchase/us) and the [online-business checklist](/checklists/asset-purchase/online-business) identify provisions to check in a draft.
+
+[Detailed answer](/practice-guides/asset-purchase/us/what-transfers.md#asset-and-liability-perimeter)
 
 <a name="assets-and-exclusions"></a>
 
@@ -65,15 +67,19 @@ The structure guide compares [asset and stock purchases](/practice-guides/asset-
 
 **Short answer.** The asset description should identify what the buyer receives and what the seller keeps. [^hub-ratschko-clear-asset-inclusions-exclusions] In one online publishing sale, the asset schedule identified websites, domains and social-media accounts. The transfer also covered website content and software, subject to a shared-code exception. [^d1-salem-websites-overview]
 
-See [how to describe assets in schedules](/practice-guides/asset-purchase/us/what-transfers#schedules) and [how to check for liens](/practice-guides/asset-purchase/us/what-transfers#liens-and-title).
+The asset-transfer guide explains [how to describe assets in schedules](/practice-guides/asset-purchase/us/what-transfers#schedules) and [how to check for liens](/practice-guides/asset-purchase/us/what-transfers#liens-and-title).
+
+[Detailed answer](/practice-guides/asset-purchase/us/what-transfers.md#schedules)
 
 <a name="liabilities-at-closing"></a>
 
 ## Which debts does the buyer agree to take on? {#liabilities-at-closing}
 
-**Short answer.** An asset purchase agreement can leave every obligation outside the assumed-liabilities list with the seller, including undisclosed obligations, as the Grove agreement did. [^hub-p2-grove-retained-liabilities] The allocation governs the parties’ obligations to each other. State law can still give a third party a claim against the buyer. In *Ray v. Alad Corp.*, the California Supreme Court held that a buyer continuing a manufacturer’s product line assumed strict liability for defects in units of that line previously made and distributed by the predecessor, under the circumstances of the sale. [^p1-ray-product-line-example]
+**Short answer.** An asset purchase agreement can leave every obligation outside the assumed-liabilities list with the seller, including undisclosed obligations, as the Grove agreement did. [^hub-p2-grove-retained-liabilities] The agreement divides responsibility for those obligations between the buyer and seller. [^hub-liabilities-allocated-obligations] A third party may still have a claim against the buyer under state law. In *Ray v. Alad Corp.*, the California Supreme Court held that a buyer continuing a manufacturer’s product line assumed strict liability for defects in units of that line previously made and distributed by the predecessor, under the circumstances of the sale. [^p1-ray-product-line-example]
 
-See [assumed and excluded liabilities](/practice-guides/asset-purchase/us/what-transfers#asset-and-liability-perimeter), [successor liability](/practice-guides/asset-purchase/us/structure-and-parties#successor-liability) and [responsibility for prepaid orders and refunds](/practice-guides/asset-purchase/us/after-closing#customer-obligation-cutoff).
+The stage guides explain [assumed and excluded liabilities](/practice-guides/asset-purchase/us/what-transfers#asset-and-liability-perimeter), [successor liability](/practice-guides/asset-purchase/us/structure-and-parties#successor-liability) and [responsibility for prepaid orders and refunds](/practice-guides/asset-purchase/us/after-closing#customer-obligation-cutoff).
+
+[Detailed answer](/practice-guides/asset-purchase/us/what-transfers.md#asset-and-liability-perimeter)
 
 <a name="approving-the-sale"></a>
 
@@ -83,21 +89,27 @@ See [assumed and excluded liabilities](/practice-guides/asset-purchase/us/what-t
 
 The guide uses Delaware corporate law as an example. The Delaware Division of Corporations reports that more than two-thirds of Fortune 500 companies call Delaware their corporate home. [^p1-delaware-corporate-home] See [owner approval](/practice-guides/asset-purchase/us/structure-and-parties#owner-approval-of-asset-sale) and [when an owner signs personally](/practice-guides/asset-purchase/us/structure-and-parties#owner-signing-capacity).
 
+[Detailed answer](/practice-guides/asset-purchase/us/structure-and-parties.md#owner-approval-of-asset-sale)
+
 <a name="allocating-the-price"></a>
 
 ## How does the price allocation affect buyer and seller? {#allocating-the-price}
 
-**Short answer.** When a business sells its assets, the allocation determines the buyer’s tax basis and the seller’s gain or loss on each asset. [^p1-i8594-allocation-basis-gain] For purposes of determining gain or loss on a business sale, the IRS generally treats each asset as sold separately. [^p1-irs-sale-each-asset] Except for assets exchanged under nontaxable exchange rules, both parties must allocate the consideration among the transferred assets using the residual method. [^p1-irs-residual-method-both-parties]
+**Short answer.** When a business sells its assets, the allocation determines the buyer’s tax basis and the seller’s gain or loss on each asset. [^p1-i8594-allocation-basis-gain] For purposes of determining gain or loss on a business sale, the IRS generally treats each asset as sold separately. [^p1-irs-sale-each-asset] In an applicable asset acquisition, both parties use the residual method to allocate the price among the assets, except for assets exchanged under nontaxable exchange rules. [^p1-irs-residual-method-both-parties]
 
-See [how to allocate the purchase price](/practice-guides/asset-purchase/us/price-and-payment#purchase-price-allocation). The [acquisition financial-model guide](/practice-guides/transaction-workbooks/building-an-auditable-acquisition-workbook) separates price, financing, closing payments and operating cash.
+The price guide explains [how to allocate the purchase price](/practice-guides/asset-purchase/us/price-and-payment#purchase-price-allocation). The [acquisition financial-model guide](/practice-guides/transaction-workbooks/building-an-auditable-acquisition-workbook) separates price, financing, closing payments and operating cash.
+
+[Detailed answer](/practice-guides/asset-purchase/us/price-and-payment.md#purchase-price-allocation)
 
 <a name="signing-deposit"></a>
 
 ## When does the buyer get a signing deposit back? {#signing-deposit}
 
-**Short answer.** The buyer gets the deposit back if the buyer terminates on grounds that entitle the buyer to a refund under the agreement. [^hub-p5-wilkinson-deposit-returned] A deposit can protect the seller if the buyer walks away. [^hub-p5-wilkinson-walk-away]
+**Short answer.** The buyer gets the signing deposit back if its reason for terminating triggers a refund under the agreement. [^hub-p5-wilkinson-deposit-returned] A deposit can protect the seller if the buyer walks away. [^hub-p5-wilkinson-walk-away]
 
-See [who holds the deposit and when it is returned or applied to the price](/practice-guides/asset-purchase/us/price-and-payment#buyer-deposit).
+The price guide explains [who holds the deposit and when it is returned or applied to the price](/practice-guides/asset-purchase/us/price-and-payment#buyer-deposit).
+
+[Detailed answer](/practice-guides/asset-purchase/us/price-and-payment.md#buyer-deposit)
 
 <a name="securing-payment"></a>
 
@@ -107,45 +119,57 @@ See [who holds the deposit and when it is returned or applied to the price](/pra
 
 The price guide compares [escrow, holdbacks and deferred payments](/practice-guides/asset-purchase/us/price-and-payment#escrow-holdback-and-deferred-payment).
 
+[Detailed answer](/practice-guides/asset-purchase/us/price-and-payment.md#escrow-holdback-and-deferred-payment)
+
 <a name="adjusting-the-price"></a>
 
 ## How can inventory change the price at closing? {#adjusting-the-price}
 
 **Short answer.** The parties can set an assumed inventory value in the agreement and adjust the price for the difference between that amount and actual inventory value at closing. [^hub-barlow-inventory-baseline][^hub-barlow-inventory-trueup]
 
-See [closing adjustments](/practice-guides/asset-purchase/us/price-and-payment#closing-price-adjustment). For a payment tied to future performance, see [earnout calculations](/practice-guides/asset-purchase/us/price-and-payment#price-mechanisms).
+The price guide covers [closing adjustments](/practice-guides/asset-purchase/us/price-and-payment#closing-price-adjustment). For payments tied to future performance, the same guide explains [earnout calculations](/practice-guides/asset-purchase/us/price-and-payment#price-mechanisms).
+
+[Detailed answer](/practice-guides/asset-purchase/us/price-and-payment.md#closing-price-adjustment)
 
 <a name="ownership-representation"></a>
 
 ## What can the seller promise about ownership of code or content? {#ownership-representation}
 
-**Short answer.** The seller can represent that the seller owns the intellectual property being sold. In the Luna agreement, the seller represented sole ownership free of encumbrances and expressly excluded any assurance that the rights were enforceable. [^hub-p4-luna-ip-ownership]
+**Short answer.** A seller can promise that it owns the intellectual property free of encumbrances while excluding any promise that those rights are enforceable, as the Luna seller did. [^hub-p4-luna-ip-ownership]
 
-See [ownership representations](/practice-guides/asset-purchase/us/what-transfers#ip-title-and-dependencies) and [work still owned by a contributor](/practice-guides/asset-purchase/us/what-transfers#copyright-transfer-formality). Other representations address [revenue figures](/practice-guides/asset-purchase/us/price-and-payment#screenshots), [customer data](/practice-guides/asset-purchase/us/what-transfers#data-transfer-review) and [past security incidents](/practice-guides/asset-purchase/us/what-transfers#data-and-incidents).
+The stage guides cover [ownership representations](/practice-guides/asset-purchase/us/what-transfers#ip-title-and-dependencies) and [work still owned by a contributor](/practice-guides/asset-purchase/us/what-transfers#copyright-transfer-formality). Other representations address [revenue figures](/practice-guides/asset-purchase/us/price-and-payment#screenshots), [customer data](/practice-guides/asset-purchase/us/what-transfers#data-transfer-review) and [past security incidents](/practice-guides/asset-purchase/us/what-transfers#data-and-incidents).
+
+[Detailed answer](/practice-guides/asset-purchase/us/what-transfers.md#ip-title-and-dependencies)
 
 <a name="limits-on-recovery"></a>
 
 ## How do an indemnity threshold and cap limit recovery? {#limits-on-recovery}
 
-**Short answer.** A deductible leaves the buyer responsible for losses up to the threshold, and a cap limits the seller’s payment above it. [^hub-luna-indemnity-basket][^hub-luna-indemnity-cap]
+**Short answer.** A deductible leaves the buyer responsible for losses up to the threshold, and a cap limits the seller’s payment above it. [^hub-luna-indemnity-basket][^hub-luna-indemnity-cap] With a tipping basket, meeting the threshold makes all covered losses payable from the first dollar. [^hub-warf-tipping-basket]
 
 For specified claims, the Luna agreement made the buyer bear the first $50,000 of losses and capped the seller’s liability at the escrow amount. [^hub-luna-indemnity-basket][^hub-luna-indemnity-cap] The [guide to indemnity claims](/practice-guides/asset-purchase/us/after-closing#remedy-allocation) explains how the survival period, exceptions and exclusive-remedy clause affect recovery.
+
+[Detailed answer](/practice-guides/asset-purchase/us/after-closing.md#remedy-allocation)
 
 <a name="contract-assignment"></a>
 
 ## What if a contract requires consent to assignment? {#contract-assignment}
 
-**Short answer.** An assignment restriction can require the other party’s consent before a contract transfers to the buyer. [^potomac-asset-purchase-anti-assignment] The APA can make material consents a closing condition. [^hub-consents-consent-failure]
+**Short answer.** The APA can make the other party’s consent a condition of closing when a material contract requires consent to assignment. [^hub-consents-consent-failure] An assignment restriction can require the other party’s consent before a contract transfers to the buyer. [^potomac-asset-purchase-anti-assignment]
 
-The parties can also consider a lawful interim arrangement or exclude the asset and adjust the price. See [missing consents](/practice-guides/asset-purchase/us/closing-and-handover#consent-failure), [who runs the business before closing](/practice-guides/asset-purchase/us/signing-to-closing#seller-before-closing) and [interim operating covenants](/practice-guides/asset-purchase/us/signing-to-closing#between-signing-and-closing).
+The parties can also consider a lawful interim arrangement or exclude the asset and adjust the price. The closing guides cover [missing consents](/practice-guides/asset-purchase/us/closing-and-handover#consent-failure), [who runs the business before closing](/practice-guides/asset-purchase/us/signing-to-closing#seller-before-closing) and [interim operating covenants](/practice-guides/asset-purchase/us/signing-to-closing#between-signing-and-closing).
+
+[Detailed answer](/practice-guides/asset-purchase/us/closing-and-handover.md#consent-failure)
 
 <a name="transferring-permits"></a>
 
 ## Can the buyer use the seller’s licenses and permits? {#transferring-permits}
 
-**Short answer.** The buyer may need to obtain a permit from the seller or apply for a new one. [^p1-sba-licenses-from-owner] The U.S. Small Business Administration directs buyers to check federal, state and local requirements. [^p1-sba-permit-levels]
+**Short answer.** The buyer needs each required license or permit, either from the seller or by applying for its own. [^p1-sba-licenses-from-owner] The U.S. Small Business Administration advises checking which federal, state and local permits the business needs. [^p1-sba-permit-levels]
 
-See [what happens when the selling owner holds a contractor license](/practice-guides/asset-purchase/us/what-transfers#licensed-trades-qualifier).
+The asset-transfer guide explains [what happens when the selling owner holds a contractor license](/practice-guides/asset-purchase/us/what-transfers#licensed-trades-qualifier).
+
+[Detailed answer](/practice-guides/asset-purchase/us/what-transfers.md#licensed-trades-qualifier)
 
 <a name="bulk-sale-tax-clearance"></a>
 
@@ -153,7 +177,9 @@ See [what happens when the selling owner holds a contractor license](/practice-g
 
 **Short answer.** In New York, when a seller required to collect sales tax makes a bulk sale outside the ordinary course, the purchaser must notify the tax authority at least ten days before paying or taking possession, whichever comes first. [^p1-ny-bulk-sale-notice-example] In California, a purchaser subject to the sales-tax withholding rule can obtain release by securing a no-tax-due certificate. [^hub-p2-ca-reg1702-release]
 
-See [state-specific notices, withholding and release deadlines](/practice-guides/asset-purchase/us/structure-and-parties#successor-liability).
+The structure guide covers [state-specific notices, withholding and release deadlines](/practice-guides/asset-purchase/us/structure-and-parties#successor-liability).
+
+[Detailed answer](/practice-guides/asset-purchase/us/structure-and-parties.md#successor-liability)
 
 <a name="employee-records"></a>
 
@@ -161,7 +187,9 @@ See [state-specific notices, withholding and release deadlines](/practice-guides
 
 **Short answer.** When a related, successor or reorganized employer continues the seller’s workforce, U.S. Citizenship and Immigration Services permits the buyer to complete new Forms I-9 or retain the employees’ existing forms. [^hub-uscis-i9-successor-choice] A buyer that keeps existing forms accepts responsibility for errors or omissions in those forms. [^hub-uscis-i9-successor-errors]
 
-See [employee paperwork and workforce notice rules](/practice-guides/asset-purchase/us/closing-and-handover#employees-and-workforce).
+The closing guide covers [employee paperwork and workforce notice rules](/practice-guides/asset-purchase/us/closing-and-handover#employees-and-workforce).
+
+[Detailed answer](/practice-guides/asset-purchase/us/closing-and-handover.md#employees-and-workforce)
 
 <a name="documents-at-closing"></a>
 
@@ -169,15 +197,19 @@ See [employee paperwork and workforce notice rules](/practice-guides/asset-purch
 
 **Short answer.** The parties can exchange disclosure schedules at signing and deliver asset-transfer documents at closing. [^hub-p3-bankrate-disclosure-schedules][^hub-p3-luna-bill-of-sale] The Bankrate agreement called for schedules at signing. [^hub-p3-bankrate-disclosure-schedules] At closing, the Luna agreement required a bill of sale for tangible property and an assignment and assumption agreement for intangible assets. [^hub-p3-luna-bill-of-sale]
 
-See [signing and closing deliverables](/practice-guides/asset-purchase/us/closing-and-handover#closing-exchange) and [notice, governing law and other general terms](/practice-guides/asset-purchase/us/signing-to-closing#general-terms).
+The signing and closing guides cover [signing and closing deliverables](/practice-guides/asset-purchase/us/closing-and-handover#closing-exchange) and [notice, governing law and other general terms](/practice-guides/asset-purchase/us/signing-to-closing#general-terms).
+
+[Detailed answer](/practice-guides/asset-purchase/us/closing-and-handover.md#closing-exchange)
 
 <a name="online-asset-delivery"></a>
 
 ## How can the buyer check that online assets have arrived? {#online-asset-delivery}
 
-**Short answer.** A buyer can check each listed asset for delivery because transfers may continue after the agreement treats migration as complete, as one filed online-business agreement expressly allowed. [^hub-migration-digital-handover]
+**Short answer.** A buyer can check each listed asset for delivery because transfers may continue after the agreement treats migration as complete, as one filed online-business agreement anticipated. [^hub-migration-digital-handover]
 
 The [handover checks](/practice-guides/asset-purchase/us/closing-and-handover#digital-handover) cover verification asset by asset. [Buying an App Business](/practice-guides/buying-an-app-business/us) covers [domains](/practice-guides/buying-an-app-business/us#domain-closing), [provider accounts](/practice-guides/buying-an-app-business/us#migration-timing), [hosting and code](/practice-guides/buying-an-app-business/us#website-migration), [app-store listings](/practice-guides/buying-an-app-business/us#app-transfer) and the [marketplace agreement](/practice-guides/buying-an-app-business/us#marketplace-standard-form). [Selling an App Business](/practice-guides/selling-an-app-business/us) covers [shared accounts](/practice-guides/selling-an-app-business/us#shared-accounts) and [the marketplace sale process](/practice-guides/selling-an-app-business/us#marketplace-process).
+
+[Detailed answer](/practice-guides/asset-purchase/us/closing-and-handover.md#digital-handover)
 
 <a name="transition-services"></a>
 
@@ -185,7 +217,9 @@ The [handover checks](/practice-guides/asset-purchase/us/closing-and-handover#di
 
 **Short answer.** An asset purchase agreement can define the seller’s transition work and its duration, as the Sitestar agreement did by requiring help transferring customer accounts and billing for up to 90 days. [^hub-sitestar-transition-cap]
 
-See [how to define transition services and confirm completion](/practice-guides/asset-purchase/us/after-closing#transition-and-completion).
+The after-closing guide explains [how to define transition services and confirm completion](/practice-guides/asset-purchase/us/after-closing#transition-and-completion).
+
+[Detailed answer](/practice-guides/asset-purchase/us/after-closing.md#transition-and-completion)
 
 <a name="seller-noncompete"></a>
 
@@ -193,15 +227,24 @@ See [how to define transition services and confirm completion](/practice-guides/
 
 **Short answer.** In *Kodiak Building Partners v. Adams*, the Delaware Court of Chancery rejected restrictions on geography and activities that reached beyond the buyer’s legitimate economic interests, even though Delaware courts give sale covenants more latitude than employment covenants. [^hub-sale-covenant-seller-covenants][^hub-kodiak-sale-deference]
 
-See [seller non-competes under Delaware law](/practice-guides/asset-purchase/us/after-closing#seller-covenants) and [when to sign and when restrictions should start](/practice-guides/asset-purchase/us/after-closing#covenant-signing).
+The after-closing guide covers [seller non-competes under Delaware law](/practice-guides/asset-purchase/us/after-closing#seller-covenants) and [when to sign and when restrictions should start](/practice-guides/asset-purchase/us/after-closing#covenant-signing).
 
+[Detailed answer](/practice-guides/asset-purchase/us/after-closing.md#seller-covenants)
 
 
 [^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-09-28. License: CC BY 4.0. Steven Obiajulu, J.D. edits this topic article for U.S. purchases of profitable businesses with $1 million or less of earnings before interest, taxes, depreciation and amortization (EBITDA), including online and software businesses; negotiation, drafting and closing of the asset purchase agreement and transfer of the assets; Delaware, California and New York law used as examples; other state, tax and industry rules require separate review coverage. It synthesizes legal sources and is not legal advice. This article is for informational purposes only and does not create an attorney-client relationship. Steven Obiajulu, an attorney admitted in New York, reviewed this guide on November 6, 2026. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Negotiating and Drafting Small-Business Asset Purchase Agreements in the United States*, OpenAgreements (last updated September 28, 2026), https://openagreements.org/practice-guides/asset-purchase/us.
 
+[^hub-ratschko-asset-inclusions]: **Imke Ratschko: The Basics of an Asset Purchase Agreement (Ratschko PLLC)** — "So I recommend that the description makes it very clear which assets are included, and which are excluded." *Imke Ratschko, The Basics of an Asset Purchase Agreement, Ratschko PLLC (July 25, 2022; updated July 28, 2022).* <https://www.newyorksmallbusinesslaw.com/the-basics-of-an-asset-purchase-agreement/>
+
+[^hub-hodson-allocated-obligations]: **Samuel D. Hodson: Successor Liability Risks in Asset Purchase Agreements (Taft)** — "The asset purchase agreement assigns responsibility between the parties for the seller’s obligations." *Samuel D. Hodson, Successor Liability Risks in Asset Purchase Agreements, Taft Law Bulletins (June 26, 2020).* <https://www.taftlaw.com/news-events/law-bulletins/successor-liability-risks-in-asset-purchase-agreements/>
+
 [^hub-overview-grove-assets]: **Grove–VitaMedica asset purchase agreement (2021), acquired-assets schedule** — "The Acquired Assets include, without limitation, those set forth on Schedule 2.1(a) hereto." *§2.1(a)* <https://www.sec.gov/Archives/edgar/data/1775194/000147793221005211/grvi_ex21.htm#:~:text=The%20Acquired%20Assets%20include%2C%20without,forth%20on%20Schedule%202.1(a)%20hereto.>
 
 [^hub-overview-grove-liabilities]: **Grove–VitaMedica asset purchase agreement (2021), assumed-liabilities schedule** — "‘Assumed Liabilities’ means only those Liabilities of Seller set forth on Schedule 2.2(a), which includes a list of the assumed accounts payable of Seller." *§2.2(a)* <https://www.sec.gov/Archives/edgar/data/1775194/000147793221005211/grvi_ex21.htm#:~:text=%E2%80%9CAssumed%20Liabilities%E2%80%9D%20means%20only%20those,assumed%20accounts%20payable%20of%20Seller.>
+
+[^hub-overview-grove-price]: **Grove–VitaMedica asset purchase agreement (2021), offset against the convertible note** — "The Convertible Note shall be subject to offset for any amounts that Seller owes to Buyer arising from a reduction in Purchase Price due to a negative NWC Adjustment Amount." *§2.4(c)* <https://www.sec.gov/Archives/edgar/data/1775194/000147793221005211/grvi_ex21.htm#:~:text=The%20Convertible%20Note%20shall%20be,a%20negative%20NWC%20Adjustment%20Amount.>
+
+[^hub-overview-grove-handover]: **Grove–VitaMedica asset purchase agreement (2021), closing documents** — "The Selling Parties shall deliver to the Buyer: (i) A Bill of Sale and Assignment in the form of Exhibit E executed by Seller; and (ii) An Assignment of Patents, Assignment of Servicemarks and Trademarks and Assignment of Copyrights in the form of Exhibits F-1, F-2 and F-3 executed by Seller; and (iii) Non-Competition Agreements in the form of Exhibit G (the ‘Selling Parties’ Non-Competition Agreements’) executed by each of the Selling Parties;" *§2.5(a)* <https://www.sec.gov/Archives/edgar/data/1775194/000147793221005211/grvi_ex21.htm#:~:text=The%20Selling%20Parties%20shall%20deliver,each%20of%20the%20Selling%20Parties%3B>
 
 [^sba-operating-business-diligence]: **Plan your business, buy an existing business or franchise (U.S. Small Business Administration)** — "Don’t be afraid to ask questions about contracts, leases, existing cash flow, and inventory." *U.S. Small Business Administration, Plan your business, Buy an existing business or franchise (accessed Sept. 28, 2026).* <https://www.sba.gov/counseling/plan-your-business/>
 
@@ -210,6 +253,8 @@ See [seller non-competes under Delaware law](/practice-guides/asset-purchase/us/
 [^d1-salem-websites-overview]: **Salem asset purchase agreement (2023), websites, domains and software (overview)** — "(d) Internet Domains, Social Media Accounts. All websites, Internet domains, social media accounts, and their related Uniform Resource Locators (‘URLs’) used in the operation of the Business (‘Websites’, ‘Domain Names’ and ‘Social Media Accounts’, respectively) listed on Schedule 1.1(d); (e) Content and Software. All content on the Websites (including all rights and interests of Seller to content created by third parties which is not owned by Seller), including e-mail addresses of registered users, technology, and any master media files in Seller’s possession, as well as all functionality of the Websites, including content management systems, and software codes and enhancements, other than the Shared Code (defined in Section 8.9);" *§1.1(d)–(e)* <https://www.sec.gov/Archives/edgar/data/1050606/000119312523276229/d522783dex101.htm#:~:text=(d)%20Internet%20Domains%2C%20Social%20Media,Code%20(defined%20in%20Section%208.9)%3B>
 
 [^hub-p2-grove-retained-liabilities]: **Grove–VitaMedica asset purchase agreement (2021), retained liabilities** — "With the sole exception of the Assumed Liabilities, the Seller shall retain, and the Buyer shall not be obligated to pay, perform or otherwise discharge, any other Liabilities of Seller, whether arising prior to, on or after the Closing Date, whether or not related to the Business and whether or not disclosed to the Buyer (‘Retained Liabilities’)." *§2.2(b)(i)* <https://www.sec.gov/Archives/edgar/data/1775194/000147793221005211/grvi_ex21.htm#:~:text=With%20the%20sole%20exception%20of,to%20the%20Buyer%20(%E2%80%9CRetained%20Liabilities%E2%80%9D).>
+
+[^hub-liabilities-allocated-obligations]: **Samuel D. Hodson: Successor Liability Risks in Asset Purchase Agreements (Taft)** — "The asset purchase agreement assigns responsibility between the parties for the seller’s obligations." *Samuel D. Hodson, Successor Liability Risks in Asset Purchase Agreements, Taft Law Bulletins (June 26, 2020).* <https://www.taftlaw.com/news-events/law-bulletins/successor-liability-risks-in-asset-purchase-agreements/>
 
 [^p1-ray-product-line-example]: **Ray v. Alad Corp. (Cal. 1977), product-line holding** — "We therefore conclude that a party which acquires a manufacturing business and continues the output of its line of products under the circumstances here presented assumes strict tort liability for defects in units of the same product line previously manufactured and distributed by the entity from which the business was acquired." *Ray v. Alad Corp., 19 Cal. 3d 22 (1977).* <https://www.courtlistener.com/opinion/1221982/ray-v-alad-corp/#:~:text=We%20therefore%20conclude%20that%20a,which%20the%20business%20was%20acquired.>
 
@@ -243,9 +288,11 @@ See [seller non-competes under Delaware law](/practice-guides/asset-purchase/us/
 
 [^hub-luna-indemnity-cap]: **Luna–Micron asset purchase agreement (2018), cap** — "The aggregate amount of all Losses for which Seller shall be liable pursuant to Section 11.2(a) shall not exceed the Escrow Amount." *§11.4(a)* <https://www.sec.gov/Archives/edgar/data/1239819/000123981918000071/ex21-assetpurchaseagreement.htm#:~:text=The%20aggregate%20amount%20of%20all%20Losses%20for,not%20exceed%20the%20Escrow%20Amount.>
 
-[^potomac-asset-purchase-anti-assignment]: **Potomac Law Group — The Change of Control Problem Nobody Owns in M&A Until It's Too Late** — "In an asset purchase, the buyer acquires contracts by assignment, which typically triggers any anti-assignment clause and may require the counterparty’s consent to assignment as a matter of contract law." *Laurent Campo, The Change of Control Problem Nobody Owns in M&A Until It's Too Late, Potomac Law Group (Feb. 19, 2026).* <https://www.potomaclaw.com/news-Change-of-Control-Problem-Nobody-Owns-in-M-and-A-Until-Its-Too-Late>
+[^hub-warf-tipping-basket]: **Laura Warf: Purchase agreement indemnification provisions (Davis Wright Tremaine), tipping basket** — "A tipping basket requires the seller to pay for all covered damages suffered by the buyer once the pertinent trigger threshold is met, starting with the first dollar of damages." *Laura Warf, Purchase Agreement Indemnification Provisions, Davis Wright Tremaine Family Business Resource Center (Apr. 2021).* <https://www.dwt.com/blogs/family-business-resource-center/2021/04/purchase-agreement-indemnification-provisions>
 
 [^hub-consents-consent-failure]: **Luna–Micron asset purchase agreement (2018)** — "Each of the Material Consents shall have been obtained and shall be in full force and effect." *§7.3* <https://www.sec.gov/Archives/edgar/data/1239819/000123981918000071/ex21-assetpurchaseagreement.htm#:~:text=Each%20of%20the%20Material%20Consents,in%20full%20force%20and%20effect.>
+
+[^potomac-asset-purchase-anti-assignment]: **Potomac Law Group — The Change of Control Problem Nobody Owns in M&A Until It's Too Late** — "In an asset purchase, the buyer acquires contracts by assignment, which typically triggers any anti-assignment clause and may require the counterparty’s consent to assignment as a matter of contract law." *Laurent Campo, The Change of Control Problem Nobody Owns in M&A Until It's Too Late, Potomac Law Group (Feb. 19, 2026).* <https://www.potomaclaw.com/news-Change-of-Control-Problem-Nobody-Owns-in-M-and-A-Until-Its-Too-Late>
 
 [^p1-sba-licenses-from-owner]: **Plan your business, licenses and permits when buying a business (U.S. Small Business Administration)** — "You’ll need to get any needed licenses and permits from the current owner or apply for them yourself." *U.S. Small Business Administration, Plan your business, Buy an existing business or franchise, Licenses and permits (accessed Sept. 29, 2026).* <https://www.sba.gov/counseling/plan-your-business/>
 

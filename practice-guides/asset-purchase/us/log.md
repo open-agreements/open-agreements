@@ -1,7 +1,19 @@
 # Us Update Log
 
+## 2026-12-13
+* **Update**: Align APA payment and handover guidance with the cited passages (f664d17)
+
 ## 2026-12-11
+* **Update**: Identify the seller as the signatory in the Grove IP example (26164e8)
+* **Update**: Answer the earnout question directly and cite the consent rule at the claim (295a67c)
+* **Update**: Scope the asset tax rule and ground successor liability in the cited case (32edac0)
+* **Update**: Clarify APA hub answers and consolidate supporting passages (33c61af)
+* **Update**: Keep answer disclosures and link to the precise asset and debt provisions (49b0803)
+* **Update**: Tie each APA hub answer to a checked source-owning detail question (514f0c8)
+* **Update**: Keep supporting citations in the existing stage question format (8928d88)
 * **Update**: Derive practice-guide hierarchy from child-owned relationships (b4333cc)
+* **Update**: Clarify APA spoke claims against the cited primary sources (c3397ba)
+* **Update**: Cite the buyer payment clause in the closing exchange (ef59e3d)
 
 ## 2026-12-10
 * **Update**: Clarify the consent requirement and retain source attribution (0898260)
