@@ -47,7 +47,7 @@ for the rationale.
 - [Browse the full catalog](https://github.com/open-agreements/open-agreements/blob/main/docs/reference/catalog.md) — templates, guides, surveys, checklists, and skills.
 - [Contribute](https://github.com/open-agreements/open-agreements/blob/main/CONTRIBUTING.md) — report a content error or propose a template.
 
-**Links:** [Website](https://usejunior.com?utm_source=github&utm_medium=readme&utm_campaign=open-agreements) | [Template Catalog](https://usejunior.com/templates?utm_source=github&utm_medium=readme&utm_campaign=open-agreements) | [Docs](https://github.com/open-agreements/open-agreements/tree/main/docs)
+**Links:** [Website](https://openagreements.org) | [Template Catalog](https://openagreements.org/templates) | [Docs](https://github.com/open-agreements/open-agreements/tree/main/docs)
 
 ## Built With OpenAgreements
 
@@ -59,8 +59,10 @@ for the rationale.
 
 ## License
 
-Project code is licensed under [Apache License 2.0](LICENSE). Content retains its
-source-specific license. See the [licensing reference](https://github.com/open-agreements/open-agreements/blob/main/docs/licensing.md)
+Project code is licensed under [Apache License 2.0](LICENSE). OpenAgreements-authored
+practice guides, law surveys, and checklists are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Templates retain
+their source-specific licenses. See the [licensing reference](https://github.com/open-agreements/open-agreements/blob/main/docs/licensing.md)
 and each template's `metadata.yaml` before redistribution or modification.
 
 <!-- TODO(stage 5): point this passage to open-agreements/fill-templates. -->

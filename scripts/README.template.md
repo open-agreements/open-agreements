@@ -57,8 +57,10 @@ for the rationale.
 
 ## License
 
-Project code is licensed under [Apache License 2.0](LICENSE). Content retains its
-source-specific license. See the [licensing reference](https://github.com/open-agreements/open-agreements/blob/main/docs/licensing.md)
+Project code is licensed under [Apache License 2.0](LICENSE). OpenAgreements-authored
+practice guides, law surveys, and checklists are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Templates retain
+their source-specific licenses. See the [licensing reference](https://github.com/open-agreements/open-agreements/blob/main/docs/licensing.md)
 and each template's `metadata.yaml` before redistribution or modification.
 
 <!-- TODO(stage 5): point this passage to open-agreements/fill-templates. -->

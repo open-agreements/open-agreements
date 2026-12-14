@@ -32,9 +32,6 @@ const DOCUMENTATION_BASE_URL = normalizeUrl(
   README_CONFIG.documentationBaseUrl,
   "documentationBaseUrl",
 );
-// Content host for the Legal Practice Library. Deliberately separate from
-// websiteUrl/templateCatalogUrl (usejunior.com) — the practice guides, surveys,
-// and checklists live on openagreements.org.
 const LEGAL_PRACTICE_LIBRARY_URL = normalizeUrl(
   README_CONFIG.legalPracticeLibraryUrl,
   "legalPracticeLibraryUrl",
@@ -49,21 +46,6 @@ function normalizeUrl(value, key) {
     throw new Error(`package.json readmeConfig is missing '${key}'.`);
   }
   return value.replace(/\/$/, "");
-}
-
-// UTM-tag links to usejunior.com so README-driven traffic shows up as
-// utm_source=github (instead of collapsing into the GA4 Direct bucket).
-// Only tags usejunior.com hosts; pass-through for GitHub, Bonterms, CC, etc.
-const README_UTM_PARAMS = "utm_source=github&utm_medium=readme&utm_campaign=open-agreements";
-function withUtm(url) {
-  if (typeof url !== "string" || !/^https?:\/\/usejunior\.com(\/|$|\?|#)/.test(url)) {
-    return url;
-  }
-  const hashIndex = url.indexOf("#");
-  const base = hashIndex === -1 ? url : url.slice(0, hashIndex);
-  const hash = hashIndex === -1 ? "" : url.slice(hashIndex);
-  const sep = base.includes("?") ? "&" : "?";
-  return `${base}${sep}${README_UTM_PARAMS}${hash}`;
 }
 
 function githubTreeUrl(repoPath) {
@@ -263,7 +245,7 @@ function renderTemplates() {
       renderTable(
         ["Template", "HTML", "Source", "License", "Repo"],
         templates.map((template) => {
-          const websiteUrl = withUtm(`${TEMPLATE_CATALOG_URL}/${template.id}`);
+          const websiteUrl = `${TEMPLATE_CATALOG_URL}/${template.id}`;
           return [
             makeTemplateLabel(template, duplicateCounts),
             `[HTML](${websiteUrl})`,
@@ -312,7 +294,7 @@ function renderPackages() {
 }
 
 function renderLinks() {
-  return `**Links:** [Website](${withUtm(WEBSITE_URL)}) | [Template Catalog](${withUtm(TEMPLATE_CATALOG_URL)}) | [Docs](${DOCUMENTATION_INDEX_URL})`;
+  return `**Links:** [Website](${WEBSITE_URL}) | [Template Catalog](${TEMPLATE_CATALOG_URL}) | [Docs](${DOCUMENTATION_INDEX_URL})`;
 }
 
 function renderTemplate(template, replacements) {
