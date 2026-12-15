@@ -7,7 +7,7 @@ description: >-
   says "DPA," "data processing agreement," "HIPAA BAA," "business associate
   agreement," or "AI addendum." To understand a U.S. state's consumer privacy
   law (CCPA etc.) rather than draft, see data-privacy-law-explainer.
-  Includes lawyer-reviewed practice guides; see openagreements.org/editors.
+  Includes lawyer-reviewed practice guides; see openagreements.org/methodology.
 license: Apache-2.0
 compatibility: >-
   Works with any agent. Remote MCP requires no local dependencies.

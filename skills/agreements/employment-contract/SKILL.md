@@ -9,7 +9,7 @@ description: >-
   someone," "new hire paperwork," or "onboarding paperwork." To explain
   non-compete or restrictive-covenant law rather than draft a document, see the
   non-compete-contract-explainer skill. Includes lawyer-reviewed practice
-  guides; see openagreements.org/editors.
+  guides; see openagreements.org/methodology.
 license: Apache-2.0
 compatibility: >-
   Works with any agent. Remote MCP requires no local dependencies.

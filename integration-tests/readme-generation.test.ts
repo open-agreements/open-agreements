@@ -46,10 +46,8 @@ describe('README generation', () => {
       );
       expect(first).toContain('<!-- TODO(stage 5): point this passage to open-agreements/fill-templates. -->');
 
-      // Links row: Website, Template Catalog and Docs only.
-      const linksRow = first.split('\n').find((line) => line.startsWith('**Links:**'));
-      expect(linksRow).toMatch(
-        /^\*\*Links:\*\* \[Website\]\([^)]+\) \| \[Template Catalog\]\([^)]+\) \| \[Docs\]\([^)]+\)$/,
+      expect(first).toContain(
+        '**Links:** [Website](https://openagreements.org) | [Template Catalog](https://openagreements.org/templates) | [Docs](https://github.com/open-agreements/open-agreements/tree/main/docs)',
       );
 
       // The guide count is computed, not typed, and no per-guide citation claim is made.
@@ -94,6 +92,17 @@ describe('README generation', () => {
     expect(catalog).toContain('## Install an agent skill');
     expect(catalog).toContain('| Template | HTML | Source | License | Repo |');
     expect(catalog).toMatch(/https:\/\/openagreements\.org\/practice-guides\/non-compete/);
+    const repoOnlyId = 'openagreements-peoples-court-arbitration-clause';
+    const templates = buildCatalog({ rootDir: ROOT }).templates;
+    const repoOnly = templates.find((template) => template.id === repoOnlyId)!;
+    expect(catalog).toContain(`/tree/main/${repoOnly.repoPath})`);
+    const templateLinks = [...catalog.matchAll(/\[HTML\]\(([^)]+\/templates\/[^)]+)\)/g)];
+    expect(templateLinks.map((match) => match[1]).sort()).toEqual(
+      templates
+        .filter((template) => template.id !== repoOnlyId)
+        .map((template) => `https://openagreements.org/templates/${template.id}`)
+        .sort(),
+    );
     expect(catalog).toBe(readRepoFile('docs/reference/catalog.md'));
   });
 

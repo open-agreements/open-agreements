@@ -110,11 +110,11 @@ describe('skills directory layout', () => {
       expect(frontmatter.description, `${basename(dir)} lawyer-review signal`).toContain(
         'lawyer-reviewed practice guides',
       );
-      expect(frontmatter.description, `${basename(dir)} reviewer URL`).toContain(
-        'openagreements.org/editors',
+      expect(frontmatter.description, `${basename(dir)} methodology URL`).toContain(
+        'openagreements.org/methodology',
       );
-      expect(frontmatter.description, `${basename(dir)} shared reviewer URL`).not.toContain(
-        'openagreements.org/editors/',
+      expect(raw, `${basename(dir)} legacy editors link`).not.toContain(
+        'openagreements.org/editors',
       );
       if (basename(dir) !== 'open-agreements') {
         expect(raw, `${basename(dir)} hub backlink`).toContain('`open-agreements` hub');

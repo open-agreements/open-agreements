@@ -6,7 +6,7 @@ description: >-
   standard forms. Use when user says "NDA," "non-disclosure agreement,"
   "confidentiality contract," "confidentiality agreement," "mutual NDA," or
   "one-way NDA." Includes
-  lawyer-reviewed practice guides; see openagreements.org/editors.
+  lawyer-reviewed practice guides; see openagreements.org/methodology.
 license: Apache-2.0
 compatibility: >-
   Works with any agent. Remote MCP requires no local dependencies.
