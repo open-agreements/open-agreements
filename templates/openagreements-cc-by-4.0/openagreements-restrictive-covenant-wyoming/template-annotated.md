@@ -197,7 +197,7 @@ Drafting and enforceability considerations for this template, from the related p
 
 ### Tolling during a breach
 
-No published Wyoming authority addresses tolling a non-compete during a breach. Wyoming strictly construes restrictive covenants and puts the burden on the employer to justify the restraint. A tolling provision adds duration that faces the same reasonableness scrutiny as the original term — without judicial willingness to trim — so the realistic downside is voiding the covenant, not narrowing it.
+Section 1-23-108 does not specify whether a breach extends the restricted period. Wyoming strictly construes restrictive covenants and puts the burden on the employer to justify the restraint. A tolling provision adds duration that faces the same reasonableness scrutiny as the original term — without judicial willingness to trim — so the realistic downside is voiding the covenant, not narrowing it.
 
 ### Judicial reformation
 
@@ -217,7 +217,7 @@ A narrow customer-relationship restriction carries less risk than language that 
 
 ### Physician carveout language
 
-Wyoming voids physician-to-physician practice restraints and protects the departing physician's right to share continuing-practice information with rare-disorder patients. Mirroring that statutory protection in the clause itself reduces risk, and relying on the broader exec/management exception for physicians employed by non-physician entities is riskier — the between physicians language leaves that scope unsettled.
+Wyoming voids physician-to-physician practice restraints and allows continuing-practice disclosures to qualifying former patients. Mirroring that statutory protection in the clause itself reduces risk, and relying on the broader exec/management exception for physicians employed by non-physician entities is riskier — the between physicians language leaves that scope unsettled.
 
 ### Training-cost recovery
 
