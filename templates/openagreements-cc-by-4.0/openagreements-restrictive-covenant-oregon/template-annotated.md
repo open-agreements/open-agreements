@@ -224,7 +224,7 @@ The ORS 653.295(5)(b) carve-out reaches a covenant confined to customers with an
 
 ### Tolling against the 12-month-from-termination cap
 
-ORS 653.295(3) measures the 12-month maximum from the date of termination, not from the last day of compliance, and voids any term in excess of 12 months, so a tolling clause that pauses the non-compete during breach or litigation and pushes the effective restraint past 12 months after termination runs into the statutory cap and is void as to the excess. No Oregon statute or decision squarely approves or rejects such a clause, which leaves the fixed-from-termination cap as the controlling constraint on any tolling term.
+ORS 653.295(3) measures the 12-month maximum from the date of termination, not from the last day of compliance, and voids any term in excess of 12 months. A tolling clause that pauses the non-compete during breach or litigation and would extend enforcement past 12 months after termination risks being unenforceable as to the excess. No decision located for this guide resolves how the current cap applies to tolling.
 
 ### Reciprocal effect of a one-way fee clause
 
