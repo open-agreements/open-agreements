@@ -41,7 +41,7 @@ Consent date
 
 ### Certificate of Validation
 
-**RESOLVED FURTHER**, that if the Defective Corporate Act would have required the filing of a certificate under Section 103 of the DGCL, the officers of the Company be, and each of them hereby is, authorized and directed to prepare, execute and file a certificate of validation with respect to the Defective Corporate Act in accordance with Sections 204(e) and 103 of the DGCL;
+**RESOLVED FURTHER**, that, for each act comprising the Defective Corporate Act, if another section of the DGCL would have required the filing of a certificate in accordance with Section 103 of the DGCL and either (i) the certificate requires any change to give effect to that act in accordance with Section 204 of the DGCL (including a change to the date and time of the certificate's effectiveness) or (ii) no certificate was previously filed under Section 103 of the DGCL in respect of that act, the officers of the Company be, and each of them hereby is, authorized and directed to prepare, execute and file a certificate of validation with respect to that act in accordance with Sections 204(e) and 103 of the DGCL;
 
 ### Notice of Ratification
 
