@@ -18,7 +18,7 @@ tags:
 
 The Texas Data Privacy and Security Act gives Texas consumers rights over their personal data and imposes notice, consent, contracting, and security duties on businesses that are not small businesses. It has no revenue threshold, is enforced exclusively by the Attorney General, and provides no private right of action.
 
-## Does the Texas Data Privacy and Security Act apply to your business? {#does-tdpsa-apply}
+## Does the Texas Data Privacy and Security Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** Probably, if you handle Texans' personal data and are not a small business. Unlike California, Texas sets no revenue or data-volume threshold. The TDPSA applies to a person that does business in Texas or produces a product or service consumed by Texas residents, that processes or sells personal data, and that is not a small business as defined by the U.S. Small Business Administration [^stat-002-apply].
 

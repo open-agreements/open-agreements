@@ -1,5 +1,40 @@
 # Us Update Log
 
+## 2026-12-24
+* **Update**: content(wage-and-hour): fit Minnesota's federal overtime sentence to the 14-day health care option (2d49b51)
+* **Update**: content(wage-and-hour): add the federal overtime claim deadline and fix three state answers (3c6c688)
+* **Update**: content(wage-and-hour): state the federal 40-hour overtime rule in nine state answers (4bc6747)
+* **Update**: content(wage-and-hour): settle North Dakota's federal deadline and production-for-commerce coverage (579363b)
+* **Update**: content(wage-and-hour): say federal overtime can apply outside nine more state rules (f75edfc)
+
+## 2026-12-23
+* **Update**: content: correct live errors in New York wages, Connecticut and Colorado privacy, Florida and Pennsylvania non-competes (34359ca)
+* **Update**: content: review round 1 corrections for Maryland, Pennsylvania, Greenland and Australia (4615002)
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: content: Maryland geolocation, Pennsylvania overtime deadline, Greenland approval, Australia date (8dedac5)
+* **Update**: Claim check follow-through: automatic exercise, fee entitlement, controller duty, report scope and claim dates (ba955d4)
+* **Update**: Pay guides: Kansas remote costs, Minnesota relocation repayment, Nevada training time, Delaware and Pennsylvania liquidated damages (e4cde27)
+
+## 2026-12-22
+* **Update**: New Jersey description: separate the final-pay deadlines from the damages remedy (294142a)
+* **Update**: New Jersey final pay: put the 10-day starting point in the opening; quote the FAQ's advice (30ba597)
+* **Update**: New Jersey final pay: state the statutory deadline without the same-day claim (473b644)
+* **Update**: New Jersey final pay: state the nonwork-day rule with its bargaining-agreement exception (50c1f15)
+* **Update**: New Jersey final pay: name both deadlines first and explain why the dates can differ (5323f06)
+* **Update**: Stay-or-pay overview names the New York complaint route; Pennsylvania summary notes the good-faith limit (59270ec)
+* **Update**: New Jersey final pay: cite each sentence and lead with the deadline (69bf982)
+* **Update**: Correct four live rules: Pennsylvania late-pay damages, Connecticut medical cannabis protection, Delaware certificates of validation (70a8d81)
+* **Update**: New Jersey summary: rates are for most employees; scope the 10-day rule (78a26af)
+* **Update**: New Jersey wage statement: cite the opening sentence (78bc9f2)
+* **Update**: New Jersey wage statement: the statement is due when deductions are made (ca5c6db)
+* **Update**: New Jersey: final pay is also due within 10 days of the work period's end (d795890)
+* **Update**: New Jersey summary: twice-monthly pay and pay-statement rules as the statute states them (d994350)
+* **Update**: New Jersey final pay: name the work period the 10-day rule runs from (e6223bf)
+* **Update**: New Jersey final pay: the incentive-pay rule covers the amount, not the date (e7c5149)
+* **Update**: New Jersey final pay: a payday on a nonwork day moves to the preceding work day (ee61997)
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+* **Update**: New Jersey final pay: put the incentive-pay rule right after the deadlines (fb7eda2)
+
 ## 2026-12-11
 * **Update**: Flag the Illinois CNA act’s January effective date (2e10439)
 * **Update**: Separate Washington agricultural and motor-carrier overtime citations (5a35a14)
@@ -79,6 +114,7 @@
 * **Update**: Cite California’s chaptered agricultural wage statute (c671039)
 * **Update**: Anchor Virginia farm coverage and exemptions to exact published text (c68a16b)
 * **Update**: Clarify California wage deadlines and date the 2027 rates (dc94595)
+* **Update**: Retire Pennsylvania’s December 21 prevailing-wage upcoming marker (df56e5a)
 * **Update**: Date Colorado’s statewide wage and agricultural overtime rollover (df9ed09)
 * **Update**: Cite each final-pay rule at the point of use (e44d533)
 * **Update**: Cite Oregon’s enforcement effective date (e455eb7)

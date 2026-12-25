@@ -2,7 +2,7 @@
 jurisdiction: "Alabama"
 slug: alabama
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alabama · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alabama · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/alabama.
@@ -64,7 +64,7 @@ For a covenant by a seller of a business's goodwill, a restraint of one year or 
 
 A covenant restricting the hire or employment of another party's workers fits Ala. Code § 8-1-190(b)(1) only where the worker holds a position uniquely essential to the management, organization, or service of the business — a high bar few rank-and-file or mid-level employees meet [^ala-8-1-190-no-hire]. A workforce-wide no-hire or no-poach clause fits no § 8-1-190(b) category, so it is exposed to being voided in its entirety rather than narrowed, and a covenant confined to the uniquely-essential class at the outset is the one that survives.
 
-## What is a protectable interest under Alabama law? {#protectable-interest}
+## What is a protectable interest under Alabama law? {#protectable-interests}
 
 **Short answer.** Under Ala. Code § 8-1-191, a protectable interest is one of the interests the statute lists, such as commercial relationships with specific prospective or existing customers, and job skills by themselves are not a protectable interest [^ala-8-1-191-customers][^ala-8-1-191-jobskills]. The statute's list also includes specialized and unique training involving substantial business expenditure directed to the particular worker, provided the training is specifically set forth in writing as the consideration for the restraint [^ala-8-1-191-training].
 
@@ -306,7 +306,7 @@ For agreements entered into, executed, or amended on or after October 1, 2026, T
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

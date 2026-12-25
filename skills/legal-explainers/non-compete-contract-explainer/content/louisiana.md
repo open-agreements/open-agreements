@@ -2,7 +2,7 @@
 jurisdiction: "Louisiana"
 slug: louisiana
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/louisiana · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Louisiana[^about]
 
@@ -127,7 +127,7 @@ On consideration, Louisiana is a civil-law state, so the question is framed as l
 >
 > Do not have a candidate sign a Louisiana non-compete during the interview or application stage. *Rouses* held a pre-employment covenant unenforceable; if a prospective employee must sign before the start date, the agreement should state an effective date on or after the first day of work [^rouses-prospective][^annison-effective-date].
 
-## Are employee non-solicitation (anti-poaching) clauses governed by La. R.S. 23:921? {#employee-nonsolicitation}
+## Are employee non-solicitation (anti-poaching) clauses governed by La. R.S. 23:921? {#employee-no-poach}
 
 **Short answer.** No, but they still need a durational limit. A 2024 Louisiana appellate decision held that an employee non-solicitation, or anti-poaching, clause is not governed by the non-compete statute, yet must be reasonable in scope and duration, and a clause with no end date can fail [^farris-not-governed].
 
@@ -160,7 +160,7 @@ A common strategy for multistate employers is to choose the law of a more employ
 
 The ratification exception is rarely available in practice, because an employee almost never agrees, after a dispute has begun, to be governed by another state's more restrictive law. For a Louisiana resident, the realistic planning assumption is that Louisiana law will apply regardless of the contract's choice-of-law clause.
 
-## Do special rules apply to Louisiana physician non-competes? {#physician-noncompetes}
+## Do special rules apply to Louisiana physician non-competes? {#physician-non-competes}
 
 **Short answer.** Louisiana caps a covered physician's non-compete at three years for primary care physicians and five years for other physicians, measured from the initial contract's effective date, with a separate limit if the physician leaves early [^rs-23921-m][^rs-23921-n]. If the physician ends the contract before that initial term runs out, a restraint of up to two years from termination is allowed, limited to the parish of the physician's principal practice and no more than two contiguous parishes, named in the contract, in which the employer carries on a like business [^rs-23921-m][^rs-23921-n][^rs-23921-m2][^rs-23921-n2]. The caps do not reach physicians employed by or under contract with a qualifying rural hospital or a federally qualified healthcare center in a rural parish [^rs-23921-o-exempt].
 
@@ -179,7 +179,7 @@ The statute also narrows the geography for physician covenants and exempts certa
 >
 > Do not apply the ordinary two-year, post-termination model to a Louisiana physician covenant. Since January 1, 2025, the period runs from the contract's effective date and is capped at three years for primary care and five years for other physicians [^rs-23921-m][^rs-23921-n].
 
-## Which Louisiana professions have their own non-compete carve-outs? {#profession-carveouts}
+## Which Louisiana professions have their own non-compete carve-outs? {#professional-carveouts}
 
 **Short answer.** Louisiana bars restraints on automobile salesmen selling automobiles, gives real estate licensees a three-business-day rescission right, and since August 1, 2026 protects apprentices and qualifying student interns from restraints on engaging in a business or employment similar to the employer’s [^rs-23921-i][^rs-37-1448][^act150-intern].
 
@@ -221,6 +221,8 @@ Because non-competes are so hard to enforce, Louisiana employers frequently rely
 "Actual or threatened misappropriation may be enjoined."[^rs-51-1432]
 
 A confidentiality or non-disclosure agreement is not subject to the parish-naming and two-year limits of La. R.S. 23:921 because it restricts the use of information rather than the right to work. The important caveat is that an employer cannot use a confidentiality clause as a disguised non-compete; if an agreement is so broad that it effectively prevents the former employee from working in the field, a court is likely to treat it as a non-compete and apply the statute.
+
+A separate Louisiana statute voids a nondisclosure clause, whatever the date of the agreement, to the extent it bars a victim or alleged victim of sexual abuse against a minor from disclosing the abuse or related facts, or bars another person from disclosing related facts in support of, in furtherance of, or consistent with the right of a victim or alleged victim to disclose [^la-child-abuse-nda-void][^la-child-abuse-nda-any-date]. No one may enforce or attempt to enforce the clause to the extent it bars those disclosures [^la-child-abuse-nda-any-date].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -301,13 +303,17 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^rs-51-1432]: **La. R.S. 51:1432** — "Actual or threatened misappropriation may be enjoined." *La. R.S. 51:1432(A).* <https://legis.la.gov/Legis/Law.aspx?d=104049>
 
+[^la-child-abuse-nda-void]: **La. R.S. 9:2720.23** — "A. A nondisclosure clause shall be void and unenforceable as against public policy only to the extent that the nondisclosure clause prohibits the following: (1) A victim or alleged victim of sexual abuse against a minor from disclosing that act of sexual abuse, or facts related to that act of sexual abuse. (2) Any other person from disclosing facts related to sexual abuse against a minor in support of, in furtherance of, or consistent with the right of a victim or alleged victim to disclose under Paragraph (1) of this Subsection." *La. R.S. 9:2720.23(A).* <https://legis.la.gov/legis/Law.aspx?d=1483612>
+
+[^la-child-abuse-nda-any-date]: **La. R.S. 9:2720.23** — "C. No person may enforce or attempt to enforce a nondisclosure clause provided for in this Section, regardless of the date that the contract or agreement containing the nondisclosure clause was entered into. Acts 2026, No. 251, §1, eff. May 15, 2026." *La. R.S. 9:2720.23(C); 2026 La. Acts No. 251, § 1.* <https://legis.la.gov/legis/Law.aspx?d=1483612>
+
 [^q11-rs-23921-a1]: **La. R.S. 23:921** — "Every contract or agreement, or provision thereof, by which anyone is restrained from exercising a lawful profession, trade, or business of any kind, except as provided in this Section, shall be null and void." *La. R.S. 23:921(A)(1).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
 
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

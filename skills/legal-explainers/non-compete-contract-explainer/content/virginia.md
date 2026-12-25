@@ -2,7 +2,7 @@
 jurisdiction: "Virginia"
 slug: virginia
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-07-03"
 human_reviewed_at: null
 next_review_due: "2026-12-30"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virginia · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/virginia · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Virginia[^about]
 
@@ -91,7 +91,16 @@ Under § 40.1-28.7:8(I)(1), an employment agreement may require a departing cove
 >
 > The health care exclusion states the covered licenses as an objective condition rather than labeling the worker. It implements the SB 128 categorical ban, effective July 1, 2026, for persons licensed, registered, or certified by the Board of Medicine, Nursing, Counseling, Optometry, Psychology, or Social Work — and no earnings level restores an employment non-compete for a covered professional [^sb128-healthcare-ban][^sb128-healthcare-definition].
 
-The remedies have teeth. A covered worker may sue within the statutory limitations period; a court may void the covenant, enjoin conduct, award lost compensation, damages, liquidated damages, and attorney fees; DOLI may assess a $10,000 civil penalty for each violation; and employers must post the required notice [^statute-private-action-relief][^statute-fees][^statute-civil-penalty][^statute-posting].
+The remedies have teeth. An employee or health care professional may sue a former employer or other person that attempts to enforce a covenant in violation of the statute [^statute-private-action-relief]. Who can use that claim depends on the date of the covenant:
+
+- **Entered into, amended, or renewed on or after July 1, 2026:** any employee [^sb170-private-action-amendment][^sb170-private-action-prospective]. That includes an employee outside the low-wage group who was discharged without cause and without the [required severance or other payment](#employee-non-compete-enforceability).
+- **Entered into or renewed on or after July 1, 2026:** a health care professional, under a separate 2026 act that leaves earlier covenants alone [^sb128-healthcare-right-to-sue][^sb128-transition-healthcare].
+- **Entered into or renewed from July 1, 2025 through June 30, 2026, unless amended or renewed on or after July 1, 2026:** a low-wage employee, including one who counts as low-wage only because of overtime eligibility [^act-2025-overtime-definition][^sb170-private-action-amendment][^act-2025-covenant-cutoff][^sb170-private-action-prospective].
+- **Entered into from July 1, 2020 through June 30, 2025, unless renewed on or after July 1, 2025 or amended on or after July 1, 2026:** a low-wage employee under the original definition, which did not include overtime eligibility [^act-2020-low-wage-definition][^act-2020-right-to-sue][^act-2020-covenant-start-date][^act-2025-covenant-cutoff][^sb170-private-action-prospective].
+
+Under both low-wage definitions, employees paid wholly or mainly through sales commissions, incentives, or bonuses are left out [^statute-commission-exclusion][^act-2020-commission-exclusion]. A health care professional can also sue if they qualify under either low-wage entry or, as an employee, under the first entry.
+
+The suit must be filed within two years of the latest of four dates: when the covenant was signed, when the worker learned of it, when the employment ended, or when the employer took any step to enforce it [^statute-private-action-relief]. A court may void the covenant, enjoin conduct, and award lost compensation, damages and liquidated damages, and if it finds a violation the worker is entitled to reasonable costs and attorney fees; an employer that the Commissioner determines violated the ban on covenants with protected workers or the severance rule is subject to a $10,000 civil penalty for each violation; and employers must post the required notice [^statute-private-action-relief][^statute-fees][^statute-civil-penalty][^sb128-healthcare-ban][^statute-severance-condition][^statute-posting].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -221,7 +230,27 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^va-healthcare-repayment]: **Va. Code § 40.1-28.7:8** — "Include provisions in employment agreements, through a promissory note or otherwise, that require repayment for all or a prorated portion of recruitment-related costs, including relocation expenses, signing or retention bonuses, and other remuneration provided to induce relocation or establishment of a practice in a specified geographic area, as well as recruiting, education, or training expenses from a departing health care professional who has been employed for fewer than five years, and such provisions shall be valid and enforceable by law; or" *Va. Code § 40.1-28.7:8(I)(1).* <https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.7:8/>
 
+[^sb170-private-action-amendment]: **Virginia Acts of Assembly Ch. 883 (SB 170), enrolled text** — "D. A low-wage E. An employee may bring a civil action in a court of competent jurisdiction against any former employer or other person that attempts to enforce a covenant not to compete against such employee in violation of this section." *2026 Va. Acts ch. 883 (S.B. 170), cl. 1 (amending Va. Code Ann. § 40.1-28.7:8).* <https://lis.virginia.gov/bill-details/20261/SB170/text/CHAP0883>
+
+[^sb170-private-action-prospective]: **Virginia Acts of Assembly Ch. 883 (SB 170), enactment clause 2** — "That nothing in this act shall invalidate, alter, or otherwise affect any contract, covenant, or agreement entered into, amended, or renewed prior to July 1, 2026." *2026 Va. Acts ch. 883 (S.B. 170), cl. 2.* <https://lis.virginia.gov/bill-details/20261/SB170/text/CHAP0883>
+
+[^sb128-healthcare-right-to-sue]: **2026 Virginia Acts ch. 1114 (SB 128)** — "A low-wage employee or health care professional may bring a civil action in a court of competent jurisdiction against any former employer or other person that attempts to enforce a covenant not to compete against such employee in violation of this section." *2026 Va. Acts ch. 1114 (S.B. 128), cl. 1.* <https://lis.virginia.gov/bill-details/20261/SB128>
+
+[^act-2025-overtime-definition]: **Virginia Acts of Assembly Ch. 585 (2025)** — "‘Low-wage employee’ means an employee (i) whose average weekly earnings, calculated by dividing the employee's earnings during the period of 52 weeks immediately preceding the date of termination of employment by 52, or if an employee worked fewer than 52 weeks, by the number of weeks that the employee was actually paid during the 52-week period, are less than the average weekly wage of the Commonwealth as determined pursuant to subsection B of § 65.2-500 or (ii) who, regardless of his average weekly earnings, is entitled to overtime compensation under the provisions of 29 U.S.C. § 207 for any hours worked in excess of 40 hours in any one workweek." *2025 Va. Acts ch. 585, cl. 1 (amending Va. Code Ann. § 40.1-28.7:8(A)).* <https://lis.blob.core.windows.net/files/1077583.PDF>
+
+[^act-2025-covenant-cutoff]: **Virginia Acts of Assembly Ch. 585 (2025), enactment clause 2** — "That nothing in this act shall invalidate, alter, or otherwise affect any contracts, covenants, or agreements entered into or renewed prior to July 1, 2025." *2025 Va. Acts ch. 585, cl. 2.* <https://lis.blob.core.windows.net/files/1077583.PDF>
+
+[^act-2020-low-wage-definition]: **Virginia Acts of Assembly Ch. 948 (2020)** — "‘Low-wage employee’ means an employee whose average weekly earnings, calculated by dividing the employee's earnings during the period of 52 weeks immediately preceding the date of termination of employment by 52, or if an employee worked fewer than 52 weeks, by the number of weeks that the employee was actually paid during the 52-week period, are less than the average weekly wage of the Commonwealth as determined pursuant to subsection B of § 65.2-500." *2020 Va. Acts ch. 948, cl. 1 (enacting Va. Code Ann. § 40.1-28.7:8(A)).* <https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0948+pdf=>
+
+[^act-2020-right-to-sue]: **Virginia Acts of Assembly Ch. 948 (2020)** — "A low-wage employee may bring a civil action in a court of competent jurisdiction against any former employer or other person that attempts to enforce a covenant not to compete against such employee in violation of this section." *2020 Va. Acts ch. 948, cl. 1 (enacting Va. Code Ann. § 40.1-28.7:8).* <https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0948+pdf=>
+
+[^act-2020-covenant-start-date]: **Virginia Acts of Assembly Ch. 948 (2020), enactment clause 2** — "That the provisions of this act shall be applicable to covenants not to compete that are entered into on or after July 1, 2020." *2020 Va. Acts ch. 948, cl. 2.* <https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0948+pdf=>
+
+[^act-2020-commission-exclusion]: **Virginia Acts of Assembly Ch. 948 (2020)** — "For the purposes of this section, ‘low-wage employee’ shall not include any employee whose earnings are derived, in whole or in predominant part, from sales commissions, incentives, or bonuses paid to the employee by the employer." *2020 Va. Acts ch. 948, cl. 1 (enacting Va. Code Ann. § 40.1-28.7:8(A)).* <https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0948+pdf=>
+
 [^statute-fees]: **Va. Code § 40.1-28.7:8** — "If the court finds a violation of the provisions of this section, the plaintiff shall be entitled to recover reasonable costs, including costs and reasonable fees for expert witnesses, and attorney fees from the former employer or other person who attempts to enforce an unlawful covenant not to compete against such plaintiff." *Va. Code Ann. § 40.1-28.7:8(F).* <https://law.lis.virginia.gov/vacode/40.1-28.7:8/>
+
+[^statute-severance-condition]: **Va. Code § 40.1-28.7:8** — "No covenant not to compete between an employer and an employee is enforceable if such employer discharges such employee from employment without providing severance benefits or other monetary payment to such employee, unless such employer discharges such employee for cause." *Va. Code Ann. § 40.1-28.7:8(C).* <https://law.lis.virginia.gov/vacode/40.1-28.7:8/>
 
 [^statute-posting]: **Va. Code § 40.1-28.7:8** — "Every employer shall post a copy of this section or a summary approved by the Department in the same location where other employee notices required by state or federal law are posted." *Va. Code Ann. § 40.1-28.7:8(G).* <https://law.lis.virginia.gov/vacode/40.1-28.7:8/>
 
@@ -261,7 +290,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

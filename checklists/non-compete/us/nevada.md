@@ -67,7 +67,7 @@ Review every item below the way a Nevada court would: the statute voids any cove
 
 - [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term. Nevada's safe harbor for post-termination confidentiality agreements requires the agreement to be reasonable in scope and duration — a perpetual lid on non-secret information presses on exactly that condition, while the two-track structure keeps the status-bounded obligation where the trade-secret statute supports it. [^nv-nda-duration] [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — Give ordinary confidential information its own finite term. Nevada's safe harbor for post-termination confidentiality agreements requires the agreement to be reasonable in scope and duration — a perpetual lid on non-secret information presses on exactly that condition, while the two-track structure keeps the status-bounded obligation where the trade-secret statute supports it. [^nv-nda-duration] [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 

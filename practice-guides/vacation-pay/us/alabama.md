@@ -33,7 +33,7 @@ Under Alabama’s State Personnel Board annual leave rule, a covered employee ca
 
 **Short answer.** No Alabama statute generally requires a private employer to pay out unused vacation at separation. Covered state employees generally receive payment for accrued annual leave up to a 480-hour career limit with an exception for layoffs. [^state-vacation-separation]
 
-A private employee’s payout can depend on whether the agreement conditions payment on resignation notice, the reason for separation or reaching an anniversary. [^vacation-federal-policy-vacation-at-separation]
+In ordinary private employment, vacation pay is a matter of agreement between the employer and the employee or the employee's representative, so payout of unused vacation at separation depends on the terms of that agreement. On a covered federal contract, the wage determination can state separate vacation-benefit requirements. [^vacation-federal-policy-vacation-at-separation]
 
 For employees still earning leave at separation, the State Personnel Board rule uses their base hourly rate at separation for the payout. If they have stopped accruing, it uses the last rate at which they earned leave. [^state-annual-separation-rule]
 

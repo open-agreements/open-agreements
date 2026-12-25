@@ -1,5 +1,24 @@
 # Us Update Log
 
+## 2026-12-24
+* **Update**: Freshness profiles: track the newly cited non-solicit cases (005cf6b)
+* **Update**: Say confidentiality duration, not length (4b3fc9b)
+* **Update**: Confidentiality: narrow three reasons to what the cases decided (9480956)
+* **Update**: Non-compete: correct New Hampshire, Kentucky and Pennsylvania non-solicit answers (a2d8144)
+
+## 2026-12-23
+* **Update**: Tighten the last confidentiality wording from the second review (161e8c1)
+* **Update**: Name the court or statute behind the open-ended length in supported states (2e7cf86)
+* **Update**: Give both halves of Vermont's reasonableness test (3f991aa)
+* **Update**: Set each state's confidentiality length from the 52-place survey (5d818af)
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: Narrow the confidentiality reasons and checklist text to what the survey found (a49520e)
+* **Update**: State each court's ruling more precisely in eight supported states (cc0bea3)
+* **Update**: Maryland and Virginia non-compete: architect rule and renewed covenants (dce4a31)
+* **Update**: Virginia overtime rule: commission exclusion; Maryland architects: dates and definitions (f798002)
+* **Update**: content(non-compete): child sexual abuse confidentiality limits in GA and LA checklists (fb8dd21)
+* **Update**: Finish the confidentiality wording and bring three guides into line (fd6a33f)
+
 ## 2026-12-11
 * **Update**: Align Virginia and District non-compete checklists with the guides (48037e6)
 * **Update**: Align Iowa covenant materials with mental-health coverage (55af641)

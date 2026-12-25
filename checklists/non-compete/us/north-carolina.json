@@ -565,7 +565,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -574,11 +574,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#state-confidentiality-duration",
-        "requirementGuidance": "Give non-trade-secret confidential information its own stated end date. A perpetual lid on ordinary business information reads as overreach in a state that construes restraints strictly against the drafter and never trims them down to reasonable.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. North Carolina courts have said that a duty limited to protecting confidential information may run without an end date if it protects a legitimate business interest. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge.",
         "variants": [],
         "sources": []
       },
@@ -1098,7 +1098,7 @@
         "sectionId": "survival",
         "itemNumber": "15.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/north-carolina#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite everywhere else. The discipline also serves the severance strategy: the more clearly each covenant stands on its own, the more plausibly a court treats an overbroad one as distinctly separable from the rest.",
+        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. The discipline also serves the severance strategy: the more clearly each covenant stands on its own, the more plausibly a court treats an overbroad one as distinctly separable from the rest.",
         "variants": [],
         "sources": []
       },

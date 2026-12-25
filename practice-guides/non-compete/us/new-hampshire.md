@@ -30,7 +30,7 @@ New Hampshire also construes restraints narrowly. The court starts with the empl
 >
 > Do not summarize New Hampshire as either a total-ban state or a free-enforcement state. It is a reasonableness-test state with statutory traps layered on top [^foster-three-part-test][^hobert-reasonable-enforceable].
 
-## Is continued employment enough consideration for a New Hampshire non-compete? {#consideration-after-hire}
+## Is continued employment enough consideration for a New Hampshire non-compete? {#continued-employment-consideration}
 
 **Short answer.** Yes. New Hampshire recognizes continued employment after signing as consideration for a covenant not to compete [^foster-continued-employment].
 
@@ -41,7 +41,7 @@ That consideration rule does not cure statutory notice problems. If the worker i
 >
 > Consideration and timing are independent in New Hampshire. Continued employment after signing supplies consideration for the covenant, but a noncompete required of a new hire as a condition of employment is unenforceable if it was not delivered before the employee accepted the offer, and consideration does not cure that late delivery [^foster-continued-employment][^rsa-275-70-notice-gate].
 
-## What is a legitimate protectable interest for a New Hampshire non-compete? {#legitimate-interests}
+## What is a legitimate protectable interest for a New Hampshire non-compete? {#protectable-interests}
 
 **Short answer.** Protectable interests include trade secrets, confidential information, special customer influence, employment-developed contacts, goodwill, and a positive business image. Ordinary recruiting and hiring costs are not enough [^hobert-legitimate-interests][^olsten-recruiting-costs].
 
@@ -50,7 +50,7 @@ Goodwill is often the practical center of the analysis. New Hampshire cases allo
 > [!CAUTION]
 > **Drafting note.**
 >
-> A New Hampshire covenant carries only where it protects one of the interests the state recognizes — trade secrets, confidential information beyond trade secrets, an employee's special influence over the employer's customers, contacts developed during the employment, and the employer's goodwill and positive image [^hobert-legitimate-interests]. The mere cost of recruiting and hiring employees is not among them, so a covenant — including an employee anti-raiding clause — resting on training or replacement cost rather than a named employer asset fails the first prong, and the restraint falls with it [^olsten-recruiting-costs]. A recital reciting the interests protected is not self-proving; the covenant stands only where a concrete Protected Interest sits behind it and the restraint reaches no further than that interest requires.
+> A New Hampshire covenant carries only where it protects one of the interests the state recognizes — trade secrets, confidential information beyond trade secrets, an employee's special influence over the employer's customers, contacts developed during the employment, the employer's goodwill and positive image [^hobert-legitimate-interests], and the retention of current employees about whom the departing employee has become knowledgeable [^technical-aid-staff-interest]. The mere cost of recruiting and hiring employees is not among them, so a covenant — including an employee anti-raiding clause — resting on training or replacement cost rather than a named employer asset fails the first prong, and the restraint falls with it [^olsten-recruiting-costs]. A recital reciting the interests protected is not self-proving; the covenant stands only where a concrete Protected Interest sits behind it and the restraint reaches no further than that interest requires.
 
 ## How narrow must a New Hampshire non-compete's duration, geography, and customer scope be? {#duration-limits}
 
@@ -89,7 +89,7 @@ The statute preserves other provisions in the same agreement. A notice failure d
 >
 > A noncompete that reaches a new hire only during onboarding or later amendment paperwork, rather than with the offer materials, has missed the RSA 275:70 pre-acceptance delivery window. The statutory consequence is unenforceability of the noncompete itself, while the agreement's other provisions may survive [^rsa-275-70-preacceptance].
 
-## What is New Hampshire's low-wage employee non-compete ban? {#low-wage-employees}
+## What is New Hampshire's low-wage employee non-compete ban? {#low-wage-workers}
 
 **Short answer.** RSA 275:70-a prohibits employers from requiring low-wage employees to enter into noncompete agreements. A noncompete with a covered low-wage employee is void and unenforceable [^rsa-275-70-a-ban][^rsa-275-70-a-void].
 
@@ -100,7 +100,7 @@ The statute defines a low-wage employee by hourly rate, not job title. The thres
 >
 > The RSA 275:70-a exclusion turns on the worker's hourly rate against 200 percent of the federal minimum wage, not on job title, so the wage facts govern whether any New Hampshire noncompete can reach an hourly or lower-paid worker at all. Where the exclusion applies, the noncompete is void and unenforceable, and narrower wording does not save it [^rsa-275-70-a-ban][^rsa-275-70-a-void].
 
-## What special non-compete rules apply to New Hampshire healthcare practitioners? {#healthcare-practitioners}
+## What special non-compete rules apply to New Hampshire healthcare practitioners? {#health-care-providers}
 
 **Short answer.** New Hampshire statutes void certain post-termination geographic practice restrictions for physicians, nurses, advanced practice registered nurses, podiatrists, and physician associates. The APRN statute is effective August 23, 2025, and the physician-associate statute, RSA 328-D:20, applies to new contracts and renewals entered into on or after July 7, 2026 [^rsa-329-31-a-physicians][^rsa-326-b-45-a-nurses][^rsa-326-b-45-b-aprns][^rsa-315-18-podiatrists][^rsa-328-d-20-physician-associates][^rsa-2026-ch-55-effective-date].
 
@@ -126,7 +126,9 @@ That does not make sale covenants unlimited. The agreement still should tie the 
 
 ## How does New Hampshire treat employee non-solicitation covenants? {#employee-non-solicitation}
 
-**Short answer.** With no New Hampshire decision squarely on employee anti-raiding in our review, such a covenant would be judged under the same three-part *Foster* reasonableness test as a non-compete — no greater than necessary to protect a legitimate interest, no undue hardship, and no injury to the public [^nh-ens-foster] — and *Olsten* cautions that the mere cost of recruiting and hiring employees is not itself a protectable interest [^nh-ens-olsten].
+**Short answer.** They can be enforced if reasonable. In *Technical Aid*, the New Hampshire Supreme Court found a covenant against soliciting both staff and customers reasonable and enforceable, after reading it to reach only staff and customers of whom the employee gained significant knowledge through the job [^nh-ens-technical-aid][^nh-ens-technical-aid-scope]. The covenant is judged under the same three-part *Foster* reasonableness test as a non-compete — no greater than necessary to protect a legitimate interest, no undue hardship, and no injury to the public [^nh-ens-foster] — and *Olsten* cautions that the mere cost of recruiting and hiring employees is not itself a protectable interest [^nh-ens-olsten].
+
+The breach found in *Technical Aid* involved a customer account, not the recruiting of staff [^nh-ens-technical-aid-breach].
 
 RSA 275:70-a's low-wage ban does not reach an anti-raiding clause, because its noncompete-agreement definition is limited to restraints on the low-wage employee's own work for another employer [^nh-ens-rsa-definition].
 
@@ -199,6 +201,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^forbes-patient-goodwill]: **Concord Orthopaedics Professional Ass'n v. Forbes** — "COPA has a legitimate interest in preventing Forbes from appropriating the goodwill of its business, developed in part by Forbes’ contact with patients in his capacity as a COPA physician." *Concord Orthopaedics Professional Ass'n v. Forbes, 142 N.H. 440 (1997).* <https://www.courtlistener.com/opinion/8091834/concord-orthopaedics-professional-assn-v-forbes/#:~:text=COPA%20has%20a%20legitimate%20interest,capacity%20as%20a%20COPA%20physician.>
 
+[^technical-aid-staff-interest]: **Technical Aid Corp. v. Allen** — "As to the restrictions regarding its own staff, Technical Aid certainly has a legitimate interest in retaining the services of its current *14 employees about whom an ex-employee has become knowledgeable." *Technical Aid Corp. v. Allen, 134 N.H. 1, 13–14 (1991).* <https://www.courtlistener.com/opinion/8090744/technical-aid-corp-v-allen/#:~:text=As%20to%20the%20restrictions%20regarding,an%20ex%2Demployee%20has%20become%20knowledgeable.>
+
 [^near-customer-sphere]: **Merrimack Valley Wood Products, Inc. v. Near** — "Thus, the restrictive covenant goes far beyond the defendant’s sphere of customer goodwill, and was more restrictive than necessary to protect the plaintiffs’ legitimate interests." *Merrimack Valley Wood Products, Inc. v. Near, 152 N.H. 192 (2005).* <https://www.courtlistener.com/opinion/8093022/merrimack-valley-wood-products-inc-v-near/#:~:text=Thus%2C%20the%20restrictive%20covenant%20goes,protect%20the%20plaintiffs%E2%80%99%20legitimate%20interests.>
 
 [^forbes-duration-geography]: **Concord Orthopaedics Professional Ass'n v. Forbes** — "A restraint on competition must be narrowly tailored in both geography and duration to protect COPA’s legitimate interest in its goodwill." *Concord Orthopaedics Professional Ass'n v. Forbes, 142 N.H. 440 (1997).* <https://www.courtlistener.com/opinion/8091834/concord-orthopaedics-professional-assn-v-forbes/#:~:text=A%20restraint%20on%20competition%20must,legitimate%20interest%20in%20its%20goodwill.>
@@ -231,9 +235,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^atronix-assigned-covenant]: **Atronix, Inc. v. Morris** — "Because we conclude that Morris’s non-compete agreement was conveyed to the plaintiff under the plain language of section 2.02(a)(xii), we need not address either the plaintiff’s additional arguments or the defendants’ argument" *Atronix, Inc. v. Morris, 197 A.3d 79 (N.H. 2018).* <https://www.courtlistener.com/opinion/4546183/atronix-inc-v-kenneth-morris-a/#:~:text=Because%20we%20conclude%20that%20Morris%E2%80%99s,arguments%20or%20the%20defendants%E2%80%99%20argument>
 
+[^nh-ens-technical-aid]: **Technical Aid Corp. v. Allen** — "Because paragraph 8 passes all three prongs of the reasonableness test, we find it to be reasonable and, in itself, enforceable." *Technical Aid Corp. v. Allen, 134 N.H. 1, 12–18 (1991).* <https://www.courtlistener.com/opinion/8090744/technical-aid-corp-v-allen/#:~:text=Because%20paragraph%208%20passes%20all,reasonable%20and%2C%20in%20itself%2C%20enforceable.>
+
+[^nh-ens-technical-aid-scope]: **Technical Aid Corp. v. Allen** — "Therefore, we hold that the clause ‘which become known to him’ in paragraph 8 of the contract requires that Allen must have gained some kind of significant knowledge or understanding of the entity concerned beyond the mere knowledge of its existence." *Technical Aid Corp. v. Allen, 134 N.H. 1, 13 (1991).* <https://www.courtlistener.com/opinion/8090744/technical-aid-corp-v-allen/#:~:text=Therefore%2C%20we%20hold%20that%20the%20clause,mere%20knowledge%20of%20its%20existence.>
+
 [^nh-ens-foster]: **Smith, Batchelder & Rugg v. Foster** — "In scrutinizing restrictive covenants, this court employs the following three-pronged test: ‘[a] restraint on employment is reasonable only if it is no greater than necessary for the protection of the employer’s legitimate interest, does not impose undue hardship on the employee and is not injurious to the public interest.’" *Smith, Batchelder & Rugg v. Foster, 119 N.H. 679 (1979).* <https://www.courtlistener.com/opinion/2375592/smith-batchelder-rugg-v-foster/#:~:text=In%20scrutinizing%20restrictive%20covenants%2C%20this,injurious%20to%20the%20public%20interest.%E2%80%9D>
 
 [^nh-ens-olsten]: **National Employment Service Corp. v. Olsten Staffing Service, Inc.** — "Thus, we hold that although there may be valid reasons for restrictive covenants, the mere cost associated with recruiting and hiring employees is not a legitimate interest protectable by a restrictive covenant in an employment contract." *National Employment Service Corp. v. Olsten Staffing Service, Inc., 145 N.H. 158 (2000).* <https://www.courtlistener.com/opinion/8092147/national-employment-service-corp-v-olsten-staffing-service-inc/#:~:text=Thus%2C%20we%20hold%20that%20although,covenant%20in%20an%20employment%20contract.>
+
+[^nh-ens-technical-aid-breach]: **Technical Aid Corp. v. Allen** — "Therefore, because Seppala & Aho became known to Allen through his employment at Technical Aid, and because he competed for and successfully diverted its business, Allen violated paragraph 8 of the contract." *Technical Aid Corp. v. Allen, 134 N.H. 1, 21 (1991).* <https://www.courtlistener.com/opinion/8090744/technical-aid-corp-v-allen/#:~:text=Therefore%2C%20because%20Seppala%20%26%20Aho,paragraph%208%20of%20the%20contract.>
 
 [^nh-ens-rsa-definition]: **RSA 275:70-a** — "‘Noncompete agreement’ means an agreement between an employer and a low-wage employee that restricts such low-wage employee from performing: (1) Work for another employer for a specified period of time; (2) Work in a specified geographical area; or (3) Work for another employer that is similar to such low-wage employee’s work for the employer who is a party to the agreement." *RSA 275:70-a, I(c).* <https://gc.nh.gov/rsa/html/XXIII/275/275-70-a.htm>
 
@@ -259,7 +269,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

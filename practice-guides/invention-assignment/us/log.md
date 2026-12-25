@@ -1,5 +1,30 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: content: RSPA decides when the founder repurchase window starts; Virginia right to sue; Maryland § 3-716 worker groups (15441f8)
+* **Update**: Review fixes: privacy notice contents by state, Roark disposition, Maryland cross-reference, request list reasons (87863fe)
+* **Update**: Virginia, founder and Maryland wording: fixes from the review (e9fdef6)
+* **Update**: Virginia right to sue by covenant date; Maryland section 3-716 limits (ed54777)
+
+## 2026-12-22
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
+## 2026-12-17
+* **Update**: Practice guides: round 2 review, state only what each card quotes (091899e)
+* **Update**: Apply peer review round 4 to the board corrections (1f6b4ba)
+* **Update**: Invention-assignment guides: state holdover and case points conditionally, as the cards support (2c73108)
+* **Update**: content(invention-assignment): Oklahoma, state the section 217 limit with the Inergy rule-of-reason point (#4728) (5df4611)
+* **Update**: content(invention-assignment): Delaware, add Agilent v. Kirkland and cite the official code for section 805 (#5084) (7b172c2)
+* **Update**: content(invention-assignment): North Dakota, void to that extent, without the no-rewriting claim (#4727) (8cd119c)
+* **Update**: content(invention-assignment): Guam, drop the claim that California never applied the parent statute (#5107) (a1ed889)
+* **Update**: Board corrections: peer review round 7 wording (b3920a3)
+* **Update**: content(invention-assignment): Wisconsin, attribute the effect-over-label reasoning to the Lanning lead opinion (#4724) (b829dca)
+* **Update**: content(invention-assignment): Texas, present section 15.50 as an analogy for holdover clauses (#4721) (b9f9cae)
+* **Update**: Board corrections: Texas reformation threshold, freshness profiles, mirror manifest (c1f1749)
+* **Update**: Practice guides: apply the content advisory findings on changed text (c3b08e8)
+* **Update**: Practice guides: round 3 review, add coverage limits, starting points and conditions (e0ae092)
+* **Update**: Texas invention assignment: name the reformation threshold directly (ff35928)
+
 ## 2026-12-10
 * **Update**: Fold ordinary drafting guidance into invention assignment answers (05bf93e)
 * **Update**: Clarify reader references in invention assignment guides (0a7ef1e)

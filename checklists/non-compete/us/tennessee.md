@@ -66,9 +66,9 @@ A Tennessee court reviews each item below on two layers. Covenants not to compet
 
 - [ ] **Trade-secret duration tied to secrecy status** (Recommended) — Check how the trade-secret obligation's duration is bounded. Tying it to status — for so long as the information remains a trade secret — captures the full protection the law offers: federal law keys the right to continued secrecy, and Tennessee's own act confirms that a contractual secrecy duty is enforceable without any time or geographic limit. That status-bounded form is the ceiling the law will back, not a required one — a shorter fixed term is enforceable and simply gives up the tail of that protection, and a fixed term paired with a while-a-trade-secret tail (whichever is longer) preserves it. [^dtsa-trade-secret-definition][^tutsa-perpetual-secrecy] [#tie-trade-secret-duration-to-secrecy-status]
 
-- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
+- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term. The no-time-limit privilege belongs to trade secrets; a perpetual lid on everything else is the kind of breadth that gets a confidentiality clause examined as a restraint rather than as housekeeping. [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — State how long ordinary confidential information stays protected. We found no Tennessee case or statute that requires an end date. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 
@@ -128,7 +128,7 @@ A Tennessee court reviews each item below on two layers. Covenants not to compet
 
 ## Survival {#survival}
 
-- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite elsewhere. In Tennessee the discipline matters because different covenants face different statutory treatment after July 1, 2026: the non-compete answers to the threshold and the time presumptions while the preserved covenants do not, and a bundled survival clause hides which clock is which. [#address-survival-per-covenant]
+- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. In Tennessee the discipline matters because different covenants face different statutory treatment after July 1, 2026: the non-compete answers to the threshold and the time presumptions while the preserved covenants do not, and a bundled survival clause hides which clock is which. [#address-survival-per-covenant]
 
 ## Assignment and successors {#assignment-and-successors}
 

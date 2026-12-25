@@ -30,6 +30,30 @@ The New York Attorney General's public guidance describes the same framework, ad
 >
 > A non-compete that binds an employed physician is measured under the common-law reasonableness standard *BDO Seidman* describes for employee agreements not to compete [^bdo-reasonableness-standard]. Under that test, a restraint is reasonable only if, among other things, it is not injurious to the public [^natural-organics-three-prong-test]. A physician covenant whose radius or term would cut patients off from their physician invites the argument that it fails that public-injury prong, which the test treats as a separate ground for holding the restraint unreasonable [^natural-organics-three-prong-test].
 
+**Filed agreement terms.**
+
+| Non-compete: duration | Companies, of 46 |
+|---|---:|
+| 12 months | 30 |
+| 24 months | 9 |
+| 3 months | 1 |
+| 6 months | 1 |
+| 15 months | 1 |
+| 18 months | 1 |
+| Left blank in the form | 1 |
+| More than one period | 1 |
+| Up to 24 months | 1 |
+
+A common duration is not necessarily enforceable.
+
+- Companies read: 61, one agreement each under New York law
+- 24 months or longer: 9 of 46
+- Accuracy: 98 of 100 answers held up when checked, and 53 of the 55 from a second sample without near-copies
+
+- Source: Agreements that companies filed with the SEC, so they lean toward public companies and executives
+- Search: By confidentiality terms, not by these covenants
+- Sale of a business: None
+
 ## What legitimate business interests can support a New York non-compete? {#protectable-interests}
 
 **Short answer.** A New York covenant must guard against misappropriation of trade secrets or confidential customer lists, or against competition by a former employee whose services were unique or extraordinary, or against a former employee's exploitation of client goodwill created and maintained at the employer's expense [^gallagher-limited-interests][^bdo-goodwill-interest].
@@ -82,9 +106,11 @@ In *Lenel*, the Fourth Department let an employer pursue rescission of three sto
 
 If the employer discharges the employee involuntarily and without cause, the court reviews the forfeiture for reasonableness [^morris-without-cause]. A resignation counts as involuntary if the employer deliberately makes working conditions so intolerable that a reasonable person would feel compelled to resign [^morris-constructive-discharge].
 
+These cases do not decide whether equity promised as pay is also protected as wages. For lawsuits filed on or after December 19, 2026, New York counts as wages any employment compensation that is not payable at the employer's sole and absolute discretion. [^ny-ch-558-wages-definition-equity] [^ny-ch-558-actions-filed-date-equity] A worker who loses promised equity may therefore have a separate wage claim, and how that definition fits with employee choice is untested. If the equity was owed as wages and withholding it violated Labor Law Section 193, the worker can sue, and the lawsuit must be started within six years. [^ny-labor-law-193-nonpayment-liability-equity] [^ny-labor-law-198-six-year-deadline-equity]
+
 Employee choice applies to economic relief, such as loss of the options. An employer seeking an injunction to stop the employee from competing must show under *BDO Seidman* that the restraint is no broader than necessary to protect a legitimate interest, causes no undue hardship, and does no injury to the public [^morris-economic-relief][^natural-organics-injunction-reasonableness].
 
-## How does New York treat customer and employee non-solicitation covenants? {#nonsolicitation}
+## How does New York treat customer and employee non-solicitation covenants? {#non-solicitation}
 
 **Short answer.** In *OTG Management*, a New York trial court treated employee non-recruitment clauses as less restrictive than a full non-compete while still subjecting them to reasonableness scrutiny; in *Brown & Brown*, the Court of Appeals held a customer restraint overbroad under New York law to the extent it barred the employee from working with customers she had never met, did not know about, and had done no work for [^otg-nonrecruitment-less-restrictive][^brown-brown-overbroad-customers].
 
@@ -101,6 +127,46 @@ Customer non-solicitation fares differently when it sweeps too broadly. In *Brow
 > **Drafting note.**
 >
 > A customer non-solicit that reaches customers the employee never met, did not know about, and did no work for is overbroad. A restraint tied to customer relationships the employee actually developed or serviced through work for the employer avoids the overbreadth *Brown & Brown* found, and a preserved request for partial enforcement under *BDO Seidman* leaves a fallback if it is trimmed [^brown-brown-overbroad-customers][^q5-bdo-partial-enforcement].
+
+**Filed agreement terms.**
+
+| Customer non-solicit: duration | Companies, of 45 |
+|---|---:|
+| 12 months | 30 |
+| 24 months | 9 |
+| 6 months | 2 |
+| 15 months | 1 |
+| Left blank in the form | 1 |
+| More than one period | 1 |
+| Up to 24 months | 1 |
+
+A common duration is not necessarily enforceable.
+
+- Companies read: 61, one agreement each under New York law
+- 24 months or longer: 10 of 45
+- Accuracy: 96 of 100 answers held up when checked, and 52 of the 55 from a second sample without near-copies
+
+| Employee non-solicit: duration | Companies, of 52 |
+|---|---:|
+| 12 months | 33 |
+| 24 months | 10 |
+| 6 months | 3 |
+| Left blank in the form | 2 |
+| 18 months | 1 |
+| More than one period | 1 |
+| No end date | 1 |
+| Up to 24 months | 1 |
+
+A common duration is not necessarily enforceable.
+
+- Companies read: 61, one agreement each under New York law
+- 24 months or longer: 11 of 52
+- Advisers, not employees: 2 of 52
+- Accuracy: 97 of 100 answers held up when checked, and 54 of the 55 from a second sample without near-copies
+
+- Source: Agreements that companies filed with the SEC, so they lean toward public companies and executives
+- Search: By confidentiality terms, not by these covenants
+- Sale of a business: None
 
 ## How are sale-of-business and goodwill non-competes treated in New York? {#sale-of-business}
 
@@ -250,6 +316,14 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^morris-constructive-discharge]: **Morris v. Schroder Capital Management International** — "Constructive discharge occurs ‘when the employer, rather than acting directly, deliberately makes an employee’s working conditions so intolerable that the employee is forced into an involuntary resignation’ (Pena v Brattleboro Retreat, 702 F2d 322, 325 [2d Cir 1983] [internal quotation marks omitted]). In order to meet this threshold, ‘the trier of fact must be satisfied that the . . . working conditions [were] so difficult or unpleasant that a reasonable person in the employee’s shoes would have felt compelled to resign’ (Pena, 702 F2d at 325 [internal quotation marks omitted])." *Morris v. Schroder Cap. Mgmt. Intl., 7 N.Y.3d 616, 621–22 (2006).* <https://www.nycourts.gov/Reporter/3dseries/2006/2006_08638.htm>
 
+[^ny-ch-558-wages-definition-equity]: **N.Y. Laws of 2026, ch. 558, § 2 (Labor Law § 190(1))** — "The term ‘wages’ also includes any employment compensation that is not payable at the employer's sole and absolute discretion and benefits or wage supplements as defined in section one hundred ninety-eight-c of this article, except for the purposes of sections one hundred ninety-one and one hundred ninety-two of this article." *Wage Payment Integrity Act, L. 2026, ch. 558, § 2 (N.Y. S.2236-A).* <https://nyassembly.gov/leg/?bn=S02236&term=2025&Summary=Y&Actions=Y&Text=Y>
+
+[^ny-ch-558-actions-filed-date-equity]: **N.Y. Laws of 2026, ch. 558, § 5** — "This act shall take effect immediately and apply to all actions filed on or after such effective date." *Wage Payment Integrity Act, L. 2026, ch. 558, § 5 (N.Y. S.2236-A).* <https://nyassembly.gov/leg/?bn=S02236&term=2025&Summary=Y&Actions=Y&Text=Y>
+
+[^ny-labor-law-193-nonpayment-liability-equity]: **N.Y. Lab. Law § 193** — "There is no exception to liability under this section for the unauthorized failure to pay wages, benefits or wage supplements." *N.Y. Lab. Law § 193(5)* <https://www.nysenate.gov/legislation/laws/LAB/193>
+
+[^ny-labor-law-198-six-year-deadline-equity]: **N.Y. Lab. Law § 198** — "Notwithstanding any other provision of law, an action to recover upon a liability imposed by this article must be commenced within six years." *N.Y. Lab. Law § 198(3)* <https://www.nysenate.gov/legislation/laws/LAB/198>
+
 [^morris-economic-relief]: **Morris v. Schroder Capital Management International** — "The ‘employee choice’ doctrine is applicable in cases involving economic relief, rather than injunctive relief." *Morris v. Schroder Cap. Mgmt. Intl., 7 N.Y.3d 616, 621 n.2 (2006).* <https://www.nycourts.gov/Reporter/3dseries/2006/2006_08638.htm>
 
 [^natural-organics-injunction-reasonableness]: **Natural Organics, Inc. v. Kirkendall** — "‘A restraint is reasonable only if it: (1) is no greater than is required for the protection of the legitimate interest of the employer, (2) does not impose undue hardship on the employee, and (3) is not injurious to the public’ (id. at 388-389)." *Natural Organics, Inc. v. Kirkendall, 52 A.D.3d 488 (2d Dep't 2008).* <https://www.courtlistener.com/opinion/5897806/natural-organics-inc-v-kirkendall/#:~:text=%E2%80%9CA%20restraint%20is%20reasonable%20only,the%20public%E2%80%9D%20(id.%20at%20388%2D389).>
@@ -324,7 +398,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

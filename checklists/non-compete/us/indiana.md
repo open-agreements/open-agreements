@@ -67,7 +67,7 @@ Review every item below the way an Indiana court would: there is no general non-
 
 - [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term, separate from the status-bounded trade-secret track. A perpetual lid on non-secret information is the kind of unreasonable reach Indiana courts refuse to enforce — and the two-track structure is itself a severability play, keeping the defensible obligation divisible from the aggressive one. [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — Give ordinary confidential information its own finite term, separate from the status-bounded trade-secret track. A perpetual lid on non-secret information is the kind of unreasonable reach Indiana courts refuse to enforce — and the two-track structure is itself a severability play, keeping the defensible obligation divisible from the aggressive one. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 

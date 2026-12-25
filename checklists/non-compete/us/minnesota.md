@@ -33,7 +33,7 @@ Review a Minnesota agreement in a different order than most states: date-screen 
 
 - [ ] **Confidential information** (Recommended) — This definition anchors the part of the agreement Minnesota left fully intact: the statute expressly keeps nondisclosure agreements and trade-secret protections outside its definition of a covenant not to compete. A precise, business-specific definition is what makes that safe harbor worth having — a definition so broad it swallows everything the worker knows starts to read like a restraint on working at all. [^minn-definition-exclusions] [#define-confidential-information]
 
-- [ ] **Trade secrets** (Recommended) — Keep Trade Secrets defined separately from ordinary Confidential Information. The separate term is what lets trade-secret obligations run as long as secrecy lasts while everything else gets a finite term — and in a state where confidentiality tools carry the protective load a non-compete used to carry, that two-track structure is doing real work. [^minn-definition-exclusions] [#define-trade-secrets]
+- [ ] **Trade secrets** (Recommended) — Keep Trade Secrets defined separately from ordinary Confidential Information. The separate term is what lets trade-secret obligations run as long as secrecy lasts while everything else gets its own term. Minnesota's non-compete ban leaves nondisclosure agreements and agreements protecting trade secrets or confidential information outside its definition. [^minn-definition-exclusions] [#define-trade-secrets]
 
 - [ ] **Restricted period** (Recommended) — One umbrella defined term keeps every covenant clock auditable. In Minnesota the Restricted Period now belongs to the surviving covenants — the non-solicits and any non-dealing clause — since a post-ban non-compete has no lawful period to run. Confirm each surviving covenant points at the defined term rather than carrying its own loose duration language. [#define-restricted-period]
 
@@ -53,7 +53,7 @@ Review a Minnesota agreement in a different order than most states: date-screen 
 
 - [ ] **What counts as soliciting** (Recommended) — Pin the term to initiating contact. A solicitation definition that also captures passively receiving an inquiry, or serving anyone who follows the worker unprompted, widens a permitted non-solicit toward a clause that blocks the worker from doing the job anywhere — the functional line Minnesota commentary warns will get the provision treated as a banned non-compete. [^snell-functional-defs] [#define-solicit]
 
-- [ ] **Termination of employment** (Recommended) — Verify the trigger treats resignation, dismissal, and the end of a fixed term consistently. The clocks that still run in Minnesota — non-solicit periods, confidentiality terms with finite tails — all start at this event, and an ambiguous trigger turns every one of them into an argument. [#define-termination-of-employment]
+- [ ] **Termination of employment** (Recommended) — Verify the trigger treats resignation, dismissal, and the end of a fixed term consistently. The clocks that still run in Minnesota — non-solicit periods, any fixed confidentiality term — all start at this event, and an ambiguous trigger turns every one of them into an argument. [#define-termination-of-employment]
 
 ## Timing and execution acknowledgements {#timing-and-execution-acknowledgements}
 
@@ -65,9 +65,9 @@ Review a Minnesota agreement in a different order than most states: date-screen 
 
 - [ ] **Trade-secret duration tied to secrecy status** (Recommended) — Check how the trade-secret obligation's duration is bounded. Tying it to status — for so long as the information stays secret — captures the full protection federal trade-secret law gives, because the law keys the right to continued secrecy. That status-bounded form is the ceiling the law will back, not a required one: a shorter fixed term is enforceable and simply gives up the tail of the protection that, with Minnesota's non-compete ban in place, carries most of the employer's weight — and a fixed term paired with a while-a-trade-secret tail (whichever is longer) preserves it. [^dtsa-trade-secret-definition] [#tie-trade-secret-duration-to-secrecy-status]
 
-- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
+- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give non-trade-secret confidential information its own finite term. A perpetual lid on ordinary business information invites a court to read the clause as overreaching — and an overreaching confidentiality clause is the kind of provision that gets examined for whether it functions as a restraint on working rather than a protection of information. [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — State how long ordinary confidential information stays protected. The Minnesota Supreme Court upheld damages for breach of an employee confidentiality duty with no end date, without deciding whether one was required. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 
@@ -121,7 +121,7 @@ Review a Minnesota agreement in a different order than most states: date-screen 
 
 ## Survival {#survival}
 
-- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each obligation's tail independently visible: perpetual for trade secrets, finite for ordinary confidentiality, the Restricted Period for the non-solicits. In a Minnesota agreement the survival clause is also where a removed non-compete sometimes lingers by reference — confirm nothing survives that the body of the agreement no longer lawfully contains. [#address-survival-per-covenant]
+- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each obligation's tail independently visible: trade secrets for as long as they qualify as trade secrets, the agreed duration for ordinary confidentiality, the Restricted Period for the non-solicits. In a Minnesota agreement the survival clause is also where a removed non-compete sometimes lingers by reference — confirm nothing survives that the body of the agreement no longer lawfully contains. [#address-survival-per-covenant]
 
 ## Assignment and successors {#assignment-and-successors}
 

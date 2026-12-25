@@ -276,7 +276,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#define-trade-secrets",
-        "requirementGuidance": "Keep Trade Secrets defined separately from ordinary Confidential Information. The separate term is what lets trade-secret obligations run as long as secrecy lasts while everything else gets a finite term — and in a state where confidentiality tools carry the protective load a non-compete used to carry, that two-track structure is doing real work.",
+        "requirementGuidance": "Keep Trade Secrets defined separately from ordinary Confidential Information. The separate term is what lets trade-secret obligations run as long as secrecy lasts while everything else gets its own term. Minnesota's non-compete ban leaves nondisclosure agreements and agreements protecting trade secrets or confidential information outside its definition.",
         "variants": [],
         "sources": [
           {
@@ -467,7 +467,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.12",
         "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#define-termination-of-employment",
-        "requirementGuidance": "Verify the trigger treats resignation, dismissal, and the end of a fixed term consistently. The clocks that still run in Minnesota — non-solicit periods, confidentiality terms with finite tails — all start at this event, and an ambiguous trigger turns every one of them into an argument.",
+        "requirementGuidance": "Verify the trigger treats resignation, dismissal, and the end of a fixed term consistently. The clocks that still run in Minnesota — non-solicit periods, any fixed confidentiality term — all start at this event, and an ambiguous trigger turns every one of them into an argument.",
         "variants": [],
         "sources": []
       },
@@ -545,7 +545,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -554,11 +554,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#state-confidentiality-duration",
-        "requirementGuidance": "Give non-trade-secret confidential information its own finite term. A perpetual lid on ordinary business information invites a court to read the clause as overreaching — and an overreaching confidentiality clause is the kind of provision that gets examined for whether it functions as a restraint on working rather than a protection of information.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. The Minnesota Supreme Court upheld damages for breach of an employee confidentiality duty with no end date, without deciding whether one was required. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge.",
         "variants": [],
         "sources": []
       },
@@ -923,7 +923,7 @@
         "sectionId": "survival",
         "itemNumber": "14.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/minnesota#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each obligation's tail independently visible: perpetual for trade secrets, finite for ordinary confidentiality, the Restricted Period for the non-solicits. In a Minnesota agreement the survival clause is also where a removed non-compete sometimes lingers by reference — confirm nothing survives that the body of the agreement no longer lawfully contains.",
+        "requirementGuidance": "Per-covenant survival keeps each obligation's tail independently visible: trade secrets for as long as they qualify as trade secrets, the agreed duration for ordinary confidentiality, the Restricted Period for the non-solicits. In a Minnesota agreement the survival clause is also where a removed non-compete sometimes lingers by reference — confirm nothing survives that the body of the agreement no longer lawfully contains.",
         "variants": [],
         "sources": []
       },

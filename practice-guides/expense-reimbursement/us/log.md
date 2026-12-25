@@ -1,5 +1,27 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
+* **Update**: Six small follow-ups from the #5592 review: three citations, two Rhode Island openings, lookback notes (a1088ec)
+* **Update**: Pay guides: Kansas remote costs, Minnesota relocation repayment, Nevada training time, Delaware and Pennsylvania liquidated damages (e4cde27)
+
+## 2026-12-22
+* **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: Correct four live rules: Pennsylvania late-pay damages, Connecticut medical cannabis protection, Delaware certificates of validation (70a8d81)
+* **Update**: Pennsylvania expenses: source note lists every damages trigger (d09fde8)
+
+## 2026-12-17
+* **Update**: content(expense-reimbursement): Kentucky, add unpublished Sixth Circuit Vogel opinion on promised relocation expenses (#5063) (3587388)
+* **Update**: content(expense-reimbursement): Michigan, add Beard v. Bajco on phone and GPS costs at the pleading stage (#5044) (9adf81a)
+* **Update**: Practice guides: round 3 review, add coverage limits, starting points and conditions (e0ae092)
+* **Update**: Vacation, stay-or-pay, expense, privacy and subsidiary guides: narrow statements to cited support (e8e1edd)
+
+## 2026-12-14
+* **Update**: Anchor worker classifications and the Virginia discovery ruling in the opinions (3998efd)
+* **Update**: Document the limits of the rulings and use the Fifth Circuit filing stamp (52fefdc)
+* **Update**: Apply twelve CourtListener opinions to repayment and expense guides (7a907c4)
+* **Update**: Clarify retroactivity, evidentiary burdens and the limits of default judgments (a9eb3db)
+
 ## 2026-12-11
 * **Update**: Verify sources and apply editorial decisions for colorado (05afd85)
 * **Update**: Show the unpaid-wages award and the Colorado court’s holding in the remedies question (28f8344)

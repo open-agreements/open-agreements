@@ -18,7 +18,7 @@ tags:
 
 The Virginia Consumer Data Protection Act gives Virginia consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. The model for many state privacy laws, it is enforced exclusively by the Attorney General with a permanent 30-day cure period and provides no private right of action.
 
-## Does the Virginia Consumer Data Protection Act apply to your business? {#does-vcdpa-apply}
+## Does the Virginia Consumer Data Protection Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** It turns on consumer volume, not revenue. The VCDPA applies to persons that do business in Virginia or target its residents and that, in a calendar year, control or process the personal data of at least 100,000 consumers, or at least 25,000 consumers while deriving over 50% of gross revenue from selling personal data [^stat-576-apply].
 
@@ -36,7 +36,7 @@ For a template privacy policy, section 59.1-578 is the content checklist. Virgin
 
 Section 59.1-579 then specifies the required terms: processing instructions, the nature and purpose of processing, the type of data and duration, a duty of confidentiality, deletion or return of data at the controller's direction, the information needed to demonstrate compliance, cooperation with assessments, and a requirement to bind subcontractors by written contract to the same obligations [^stat-579-terms]. A compliant template DPA tracks each of these.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** Yes. A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead follow the federal Children's Online Privacy Protection Act [^stat-578-consent]. Sensitive data includes data revealing race or ethnicity, religious beliefs, a health diagnosis, sexual orientation, or citizenship or immigration status; genetic or biometric data; data from a known child; and precise geolocation. Consent does not unlock one use: a 2026 amendment added a flat ban, so a controller may not sell or offer for sale a consumer's precise geolocation data even with that consumer's opt-in consent [^stat-578-consent].
 

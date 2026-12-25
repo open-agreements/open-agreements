@@ -19,7 +19,7 @@ tags:
 
 In New South Wales a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only to the extent it is reasonable, but the Restraints of Trade Act 1976 (NSW) gives the Supreme Court a statutory power to enforce an overbroad clause to a reasonable extent rather than striking it down entirely.
 
-## Are employee non-competes enforceable in New South Wales? {#enforceability}
+## Are employee non-competes enforceable in New South Wales? {#employee-non-compete-enforceability}
 
 **Short answer.** Only to the extent they are reasonable. A post-employment non-compete is treated as a restraint of trade, which the courts presume is void and contrary to public policy unless the employer shows it goes no further than is reasonably necessary to protect a legitimate business interest [^lindner-prima-facie-void]. What makes New South Wales distinctive is that, even when a clause is drafted too broadly, the [Restraints of Trade Act 1976 (NSW)](https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-1976-067) lets the Supreme Court enforce the clause to a reasonable extent rather than striking it down outright [^rota-s4-1].
 
@@ -53,7 +53,7 @@ The certainty objection to cascading clauses is that the employee cannot tell wh
 
 The decision also explains why these clauses persist. Because the common law allows a court to delete severable words but not to read a clause down, employers draft multiple severable restraints so that, if the widest is unreasonable, a narrower one can still stand [^hanna-why-cascading]. The Court left open whether a sufficiently complex, repetitive cascading structure might be against public policy under s 4(1), but held that this particular deed was not [^hanna-not-against-policy].
 
-## What legitimate interest must an employer show to enforce a NSW non-compete? {#legitimate-interest}
+## What legitimate interest must an employer show to enforce a NSW non-compete? {#protectable-interests}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee just because the new employer is a rival [^lindner-not-competition-per-se]. The recognised interests are the employer's trade connection with its customers and the goodwill of the business, together with trade secrets and confidential information [^lindner-trade-connection], and, increasingly, the maintenance of a stable trained workforce, usually protected through a non-solicitation clause rather than a blanket non-compete.
 
@@ -94,7 +94,7 @@ The reasonableness analysis assumes a clause an employer is entitled to rely on,
 >
 > An employer that terminates abruptly — without giving contractual notice or paying in lieu — may risk losing the very non-compete it wants to rely on, because whether the restraint survives a termination that breaches the contract's notice or payment terms depends on the contract's construction [^richmond-survival-by-construction]. No NSW authority discussed here decides the point, so it remains a risk rather than a certainty for an employer whose termination did not comply with those terms.
 
-## Does a New South Wales non-compete pause or extend if the employee breaches? {#tolling}
+## Does a New South Wales non-compete pause or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled New South Wales authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Australian courts treat rolling or indefinite restraints with suspicion and generally prefer to address a breach through damages or a tailored injunction rather than by extending the restraint period [^lindner-prima-facie-void-tolling].
 

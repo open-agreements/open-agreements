@@ -20,7 +20,7 @@ tags:
 
 In Queensland a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Queensland has no statutory read-down power, so courts apply the common-law blue-pencil rule only. They can delete severable words but cannot rewrite an overbroad clause, and a clause that severance cannot save fails entirely.
 
-## Are employee non-competes enforceable in Queensland? {#enforceability}
+## Are employee non-competes enforceable in Queensland? {#employee-non-compete-enforceability}
 
 **Short answer.** Only so far as they are reasonable. A post-employment non-compete is treated as a restraint of trade, which the courts presume is void as contrary to public policy unless the employer shows it goes no further than is reasonably necessary to protect a legitimate business interest [^aeci-presumed-void]. The most recent appellate statement of the rule in Queensland puts it directly: a restraint stands only if it is proven reasonable between the parties and is not unreasonable in the public interest [^reims-invalid-unless-reasonable].
 
@@ -48,7 +48,7 @@ The reason cascading clauses are the standard route to survive blue-pencil sever
 
 A cascade only works if each rung is genuinely independent and severable. A provision can be cut out only where it is divisible and can be deleted without materially modifying what remains, and the parties should expressly state that each restraint operates independently [^autoparts-severance-cascade]. The opposite drafting choice is dangerous: where the breadth comes from a single definition woven through the operative words, the offending language cannot simply be struck out, and the whole restraint can fail [^maglis-sever-definition].
 
-## What legitimate interest must an employer show to enforce a Queensland non-compete? {#legitimate-interest}
+## What legitimate interest must an employer show to enforce a Queensland non-compete? {#protectable-interests}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The recognised interests are the employer's customer connection and goodwill and its confidential information and trade secrets [^aeci-confidential-restraint].
 
@@ -87,7 +87,7 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 >
 > An employer that terminates abruptly — without giving contractual notice or paying in lieu — may risk losing the very non-compete it wants to rely on, because whether the restraint survives a termination that breaches the contract's notice or payment terms depends on the contract's construction [^richmond-survival-by-construction]. No Queensland authority discussed here decides the point, so it remains a risk rather than a certainty for an employer whose termination did not comply with those terms.
 
-## Does a Queensland non-compete pause or extend if the employee breaches? {#tolling}
+## Does a Queensland non-compete pause or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Queensland authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Reasonableness is determined as at the date of the agreement [^autoparts-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 

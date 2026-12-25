@@ -2,10 +2,10 @@
 jurisdiction: "North Carolina"
 slug: north-carolina
 countryCode: US
-content_packaged_at: "2026-12-13"
-law_checked_through: "2026-11-28"
+content_packaged_at: "2026-12-24"
+law_checked_through: "2026-12-24"
 human_reviewed_at: null
-next_review_due: "2027-05-27"
+next_review_due: "2027-06-22"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/north-carolina
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-carolina · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-carolina · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in North Carolina[^about]
 
@@ -103,7 +103,7 @@ An overly broad restraint is not narrowed to a reasonable size; it is simply not
 >
 > Tie the geographic scope to the territory where the employee actually worked and built customer relationships, and keep the duration proportionate. Because the employer carries the burden of proving reasonableness as a matter of law, an unsupported nationwide or open-ended restraint invites a finding of unenforceability [^q3-hartman-territory][^q3-hartman-burden].
 
-## What counts as a legitimate business interest in North Carolina? {#legitimate-interest}
+## What counts as a legitimate business interest in North Carolina? {#protectable-interests}
 
 **Short answer.** A covenant must protect something more than the employer's general wish to avoid competition. Before a restraint can be reasonably necessary to protect a legitimate interest, the employee must have acquired intimate knowledge of the business that is not generally available to the public [^q4-kuykendall-interest]. And the restriction must track the employee's actual duties — a covenant that bars work distinct from what the employee actually did is unenforceable [^q4-ridgway-duties].
 
@@ -120,7 +120,7 @@ The restriction must also be limited to the kind of work the employee performed.
 >
 > A North Carolina covenant reaches a legitimate interest only where the employee acquired intimate knowledge of the business not generally available to the public, and only for work within the duties the employee actually performed; a covenant that bars any capacity at a competitor, including work the employee never did, reaches past that interest and is unenforceable [^q4-kuykendall-interest][^q4-ridgway-duties]. Restricted activities defined by the employee's real role, rather than every line of the company's business, stay inside that interest, and a covenant expressly limited to named competitors is stronger evidence still that it reaches no further than reasonably necessary [^q4-ridgway-duties].
 
-## How do North Carolina courts review a seller’s non-compete? {#seller-non-competes}
+## How do North Carolina courts review a seller’s non-compete? {#sale-of-business}
 
 **Short answer.** North Carolina courts review a seller’s non-compete less strictly than an employee’s [^seaboard-seller-latitude]. It must be reasonably necessary to protect a legitimate buyer interest such as purchased goodwill, reasonable in time and territory, and consistent with the public interest. There must be valid consideration and a writing signed by the seller [^beverage-seller-reasonableness][^jewel-box-seller-consideration][^nc-seller-signed-writing].
 
@@ -189,7 +189,7 @@ The Eastern District reached the same result, giving effect to a clause that tol
 >
 > A restricted period does not lengthen itself. North Carolina has no appellate decision recognizing equitable tolling of a covenant, so a restraint that runs while the former employee violates it simply expires on schedule unless the agreement provides otherwise. An express extension-on-breach clause fills that gap: federal courts applying North Carolina law have enforced clauses that toll or extend the period for the time spent in breach [^q7-philips-valid][^q7-southtech-tolls]. Any such extension is itself a restraint, so an open-ended or indefinite one draws the same reasonableness scrutiny as the covenant it lengthens, while a bounded day-for-day extension tracks the breach without overreaching.
 
-## Are physician and health-care non-competes enforceable in North Carolina? {#physicians}
+## Are physician and health-care non-competes enforceable in North Carolina? {#physician-non-competes}
 
 **Short answer.** Not categorically, and they face an extra public-policy hurdle. North Carolina courts will refuse to enforce a physician covenant when doing so would create a substantial question of potential harm to the public health, weighing factors such as the shortage of specialists in the restricted area, the risk of a local monopoly, emergency availability, and patient choice [^q8-zaldivar-balance][^q8-zaldivar-factors]. As of December 10, 2026, [SB 673](https://www.ncleg.gov/BillLookUp/2025/S673) remained in committee. It would ban non-competes for hospital-employed health-care professionals — defined as licensed physicians, physician assistants, advanced practice registered nurses, and registered nurses — outright [^q8-sb673][^q8-sb673-def].
 
@@ -208,7 +208,7 @@ The court applies a set of public-health factors to that question.
 > [!CAUTION]
 > **Drafting note.**
 >
-> A physician covenant carries a hurdle no recital removes. North Carolina courts refuse to enforce a covenant restraining the practice of medicine where enforcement would create a substantial question of potential harm to the public health, weighing the shortage of specialists in the restricted area, the risk of a local monopoly and its effect on future fees and emergency availability, and the public interest in patient choice of physician [^q8-zaldivar-balance][^q8-zaldivar-factors]. A physician covenant can fail on that public-policy ground even where its time and territory are otherwise reasonable, so a narrow radius and a short term tied to continuity of patient care are what survive the scrutiny; a broad medical restraint is the one that falls.
+> A physician covenant carries a hurdle no recital removes. North Carolina courts refuse to enforce a covenant restraining the practice of medicine where enforcement would create a substantial question of potential harm to the public health, weighing the shortage of specialists in the restricted area, the risk of a local monopoly and its effect on future fees and emergency availability, and the public interest in patient choice of physician [^q8-zaldivar-balance][^q8-zaldivar-factors]. A physician covenant can fail on that public-policy ground even where its time and territory are otherwise reasonable, and a narrow radius and a short term are not enough by themselves. In a divided July 2026 decision about two nurse practitioners, the Court of Appeals found one year, and 35 miles or one county, reasonable [^nc-scott-one-year-reasonable][^nc-scott-radius-reasonable]. It still refused to enforce either covenant, because a ban on the practice of medicine or similar services was too broad [^nc-scott-activity-ban-overbroad]. The work a clinician's covenant bars has to be narrow as well.
 
 ## Can an out-of-state employer force a North Carolina non-compete dispute into another state's courts? {#out-of-state-employers}
 
@@ -294,7 +294,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not North Carolina. This article synthesizes North Carolina primary law and is not legal advice from a North Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in North Carolina*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/north-carolina.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-24. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not North Carolina. This article synthesizes North Carolina primary law and is not legal advice from a North Carolina-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in North Carolina*, OpenAgreements (last updated December 24, 2026), https://openagreements.org/practice-guides/non-compete/us/north-carolina.
 
 [^q1-ridgway-five-factor]: **Medical Staffing Network, Inc. v. Ridgway** — "To be enforceable under North Carolina law, a non-competition agreement must be: (1) in writing; (2) part of an employment contract; (3) based on valuable consideration; (4) reasonable as to time and territory; and (5) designed to protect a legitimate business interest." *Med. Staffing Network, Inc. v. Ridgway, 194 N.C. App. 649 (2009).* <https://www.courtlistener.com/opinion/1156110/medical-staffing-network-inc-v-ridgway/#:~:text=To%20be%20enforceable%20under%20North,protect%20a%20legitimate%20business%20interest.>
 
@@ -370,6 +370,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q8-zaldivar-publicpolicy]: **Aesthetic Facial & Ocular Plastic Surgery Center, P.A. v. Zaldivar** — "After carefully reviewing the covenants, we find that they are unenforceable because they violate public policy and affirm the trial court’s grant of summary judgment for defendants." *Aesthetic Facial & Ocular Plastic Surgery Ctr., P.A. v. Zaldivar, 264 N.C. App. 260 (2019).* <https://www.courtlistener.com/opinion/4601038/aesthetic-facial-ocular-plastic-surgery-ctr-pa-v-zaldivar/#:~:text=After%20carefully%20reviewing%20the%20covenants%2C,of%20summary%20judgment%20for%20defendants.>
 
+[^nc-scott-one-year-reasonable]: **Southeastern Regional Physician Services v. Scott** — "Regarding the timing restriction, we agree a one-year restriction is reasonable." *Se. Reg'l Physician Servs. v. Scott, No. COA25-1046 (N.C. Ct. App. July 15, 2026).* <https://www.courtlistener.com/opinion/10928142/se-regl-physician-servs-v-scott/#:~:text=Regarding%20the%20timing%20restriction%2C%20we,a%20one%2Dyear%20restriction%20is%20reasonable.>
+
+[^nc-scott-radius-reasonable]: **Southeastern Regional Physician Services v. Scott** — "We also hold the geographical restrictions of 35 miles and ‘within Robeson County’ reasonable." *Se. Reg'l Physician Servs. v. Scott, No. COA25-1046 (N.C. Ct. App. July 15, 2026).* <https://www.courtlistener.com/opinion/10928142/se-regl-physician-servs-v-scott/#:~:text=We%20also%20hold%20the%20geographical,and%20%E2%80%9Cwithin%20Robeson%20County%E2%80%9D%20reasonable.>
+
+[^nc-scott-activity-ban-overbroad]: **Southeastern Regional Physician Services v. Scott** — "If Defendants were to comply with their covenants not to compete, they would both be required to stop any work remotely related to the practice of medicine or operation of a healthcare facility. This restriction is overbroad and unenforceable." *Se. Reg'l Physician Servs. v. Scott, No. COA25-1046 (N.C. Ct. App. July 15, 2026).* <https://www.courtlistener.com/opinion/10928142/se-regl-physician-servs-v-scott/#:~:text=If%20Defendants%20were%20to%20comply,restriction%20is%20overbroad%20and%20unenforceable.>
+
 [^q9-gs-22b-3]: **N.C. Gen. Stat. § 22B-3** — "Except as otherwise provided in this section, any provision in a contract entered into in North Carolina that requires the prosecution of any action or the arbitration of any dispute that arises from the contract to be instituted or heard in another state is against public policy and is void and unenforceable. This prohibition shall not apply to non-consumer loan transactions or to any action or arbitration of a dispute that is commenced in another state pursuant to a forum selection provision with the consent of all parties to the contract at the time that the dispute arises." *N.C. Gen. Stat. § 22B-3.* <https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22B/GS_22B-3.html>
 
 [^nc-earnhardt-faa-preempts-22b-3]: **Earnhardt Plumbing, LLC v. Thomas Builders, Inc.** — "We have previously resolved the conflict between N.C. Gen. Stat. § 22B-3 and this policy, holding when the FAA applies to a contract the forum-selection clause contained in that contract is enforceable even if the forum designation is against the law and public policy of North Carolina." *Earnhardt Plumbing, LLC v. Thomas Builders, Inc., No. COA25-36 (N.C. Ct. App. Nov. 19, 2025).* <https://www.courtlistener.com/opinion/10738678/earnhardt-plumbing-llc-v-thomas-builders-inc/#:~:text=We%20have%20previously%20resolved%20the,public%20policy%20of%20North%20Carolina.>
@@ -392,7 +398,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

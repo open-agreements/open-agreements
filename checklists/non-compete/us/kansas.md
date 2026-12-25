@@ -65,9 +65,9 @@ Review every item below the way a Kansas court would: the covenant must be ancil
 
 - [ ] **Trade-secret duration tied to secrecy status** (Recommended) — Check how the trade-secret obligation's duration is bounded. Tying it to status — for so long as the information stays secret — captures the full protection available, because the federal definition and the Kansas act are both built on the same secrecy-keyed structure. That status-bounded form is the ceiling the law will back, not a required one: a shorter fixed term is enforceable and simply gives up the tail of protection behind the strongest interest the covenant suite protects, and a fixed term paired with a while-a-trade-secret tail (whichever is longer) preserves it. [^dtsa-trade-secret-definition] [#tie-trade-secret-duration-to-secrecy-status]
 
-- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
+- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term. Kansas protects non-secret information through contract alone, and contracts are enforced only as far as they are reasonable — a perpetual lid on non-secret information is the kind of overreach a Kansas court trims to the minimum it considers necessary. [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — State how long ordinary confidential information stays protected. A federal court applying Kansas law rejected the argument that a confidentiality clause fails without a time limit, though it was unclear whether the person bound was an employee or whether the information was a trade secret. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 
@@ -127,7 +127,7 @@ Review every item below the way a Kansas court would: the covenant must be ancil
 
 ## Survival {#survival}
 
-- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite for everything else. Each Kansas covenant must also survive its own reasonableness analysis, and a single bundled survival clause obscures exactly the per-covenant timing a reviewer needs to test. [#address-survival-per-covenant]
+- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. Each Kansas covenant must also survive its own reasonableness analysis, and a single bundled survival clause obscures exactly the per-covenant timing a reviewer needs to test. [#address-survival-per-covenant]
 
 ## Assignment and successors {#assignment-and-successors}
 

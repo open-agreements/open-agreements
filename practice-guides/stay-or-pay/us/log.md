@@ -1,5 +1,29 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
+* **Update**: Guides: precise limits from the independent review (b585cef)
+* **Update**: Maryland and Virginia non-compete: architect rule and renewed covenants (dce4a31)
+* **Update**: Pay guides: Kansas remote costs, Minnesota relocation repayment, Nevada training time, Delaware and Pennsylvania liquidated damages (e4cde27)
+* **Update**: Virginia overtime rule: commission exclusion; Maryland architects: dates and definitions (f798002)
+
+## 2026-12-22
+* **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
+## 2026-12-17
+* **Update**: content(stay-or-pay): Indiana, Press-A-Dent is a covenant-breach penalty case, not a training-repayment case (#4828) (0bf25dd)
+* **Update**: Apply peer review round 4 to the board corrections (1f6b4ba)
+* **Update**: Practice guides: round 3 review, add coverage limits, starting points and conditions (e0ae092)
+* **Update**: Vacation, stay-or-pay, expense, privacy and subsidiary guides: narrow statements to cited support (e8e1edd)
+
+## 2026-12-14
+* **Update**: Anchor worker classifications and the Virginia discovery ruling in the opinions (3998efd)
+* **Update**: Document the limits of the rulings and use the Fifth Circuit filing stamp (52fefdc)
+* **Update**: Apply twelve CourtListener opinions to repayment and expense guides (7a907c4)
+* **Update**: Clarify retroactivity, evidentiary burdens and the limits of default judgments (a9eb3db)
+
 ## 2026-12-11
 * **Update**: Cite the Garcia nurse agreement, conflicting rulings and grant of review (0229c09)
 * **Update**: Cite the Texas penalty rule where each proposition appears (1c0d503)
@@ -30,14 +54,23 @@
 * **Update**: Verify sources and apply editorial decisions for texas (88f003e)
 * **Update**: Resolve independent review of reader wording and downstream projections (8b35a5d)
 * **Update**: Clarify Louisiana profits interests and final-pay deductions (8fbad3f)
+* **Update**: Keep Article 37 classifications tied to the New York effective date (9a2c31a)
 * **Update**: Resolve independent review of reader wording and downstream projections (aafade0)
+* **Update**: Promote New York Article 37 comparison fields at midnight (aaffb81)
 * **Update**: Resolve independent review of reader wording and downstream projections (b6ff68d)
 * **Update**: Resolve independent review of reader wording and downstream projections (c27853c)
 * **Update**: Cite Pennsylvania bill status and Texas agency guidance (c37049d)
 * **Update**: Use contiguous stay-or-pay citations and unique anchors (cb95bda)
+* **Update**: Check New York Article 37 against its local effective date (ceef341)
 * **Update**: Resolve independent review of reader wording and downstream projections (de36635)
 * **Update**: Clarify reader references in stay or pay guides (dff59af)
 * **Update**: Preserve the Texas wage distinction and support the damages comparison (e013909)
+* **Update**: Clarify New York Article 37 transition and repayment exceptions (f42f466)
+
+## 2026-12-09
+* **Update**: content(stay-or-pay): New York Article 37 is in force from December 19, 2026 (3914699)
+* **Update**: content(stay-or-pay): New York review round 2 (5335299)
+* **Update**: content(stay-or-pay): New York review round 1; update the classification fixture (5908764)
 
 ## 2026-12-06
 * **Update**: Add Virginia's 2027 minimum wage to the stay-or-pay guide (#4253) (5ce2e9b)

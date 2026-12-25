@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-17
+* **Update**: content(deed-execution): New York, add Anderson v. Anderson on curing a defective acknowledgment (#5222) (51a48ea)
+
 ## 2026-12-11
 * **Update**: Use the same practice guide title in directory and library results (145213c)
 * **Update**: Keep the title accent in the two renamed deed guides (373c640)

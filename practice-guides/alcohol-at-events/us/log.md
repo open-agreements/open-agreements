@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: content: New York fee-dispute limit and catering permits, Colorado automated-decision rules (17a4540)
+* **Update**: content: filing deadlines, new-trial route and human-review timing from review round 1 (84b15a0)
+* **Update**: content: advance-consent exception, winery sentence and reading-order quotes from review round 2 (f99477e)
+
 ## 2026-12-10
 * **Update**: Preserve the precise holdings in McGlynn and Schenectady (108e945)
 * **Update**: Keep the parents, court finding and basis together in the Lane paragraph (1643c9b)

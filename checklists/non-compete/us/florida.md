@@ -66,7 +66,7 @@ This checklist reads a restrictive covenant agreement against Florida's statutor
 
 - [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Ordinary confidential information gets its own finite term. The two-track structure also maps onto Florida's duration scheme, where only a covenant genuinely predicated on trade secrets earns the five-to-ten-year presumption window. [^q3-542335-tradesecret-presumption] [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — Ordinary confidential information gets its own finite term. The two-track structure also maps onto Florida's duration scheme, where only a covenant genuinely predicated on trade secrets earns the five-to-ten-year presumption window. [^q3-542335-tradesecret-presumption] [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 

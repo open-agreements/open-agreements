@@ -67,7 +67,7 @@ Every item below reads the agreement the way an Illinois court would — through
 
 - [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term, separate from the status-bounded trade-secret duty. A perpetual restraint over non-secret material reads as a working restriction wearing a confidentiality label — the kind of breadth that pulls a clause from the Act's confidentiality exclusion back into its covenant gates. [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — Give ordinary confidential information its own finite term, separate from the status-bounded trade-secret duty. A perpetual restraint over non-secret material reads as a working restriction wearing a confidentiality label — the kind of breadth that pulls a clause from the Act's confidentiality exclusion back into its covenant gates. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 

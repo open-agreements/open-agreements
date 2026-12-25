@@ -33,7 +33,7 @@ What an Oklahoma employer *can* protect instead is a defined slice: direct solic
 >
 > Do not paper an Oklahoma employee with an out-of-state non-compete form and assume a court will narrow it to something enforceable. Oklahoma treats a conventional employee non-compete as void rather than reforming it, so the realistic question is which permitted covenant — customer non-solicitation, anti-raiding, or confidentiality — actually protects the interest at stake [^stat-217-general-void][^howard-noncompete-void].
 
-## What customer non-solicitation restrictions does Oklahoma allow? {#customer-nonsolicitation}
+## What customer non-solicitation restrictions does Oklahoma allow? {#customer-non-solicitation}
 
 **Short answer.** Only a narrow one. Under 15 O.S. § 219A a former employee may compete, but the agreement may bar the employee from *directly* soliciting the *established customers* of the former employer. A clause that reaches further — indirect solicitation, or prospective and former customers — is void [^stat-219a-rule][^autry-no-sever].
 
@@ -52,7 +52,7 @@ Second, even a covenant that tracks the statutory language must still be reasona
 >
 > Limit a customer non-solicitation clause to *direct* solicitation of *established* customers, and do not add *indirectly*, *prospective customers*, or *former customers*. Oklahoma courts will void the whole provision rather than blue-pencil the extra words out of it [^autry-no-sever][^autry-void].
 
-## Can an Oklahoma employer restrict soliciting its employees? {#employee-nonsolicitation}
+## Can an Oklahoma employer restrict soliciting its employees? {#employee-non-solicitation}
 
 **Short answer.** Yes. Under 15 O.S. § 219B, an employee or independent contractor may agree to refrain from soliciting that person’s or business’s employees or independent contractors to become employees or contractors of another person or business. The provision covers direct or indirect and active or inactive solicitation [^stat-219b-antiraid].
 
@@ -188,7 +188,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

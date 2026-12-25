@@ -4,10 +4,11 @@ title: Employee Invention Assignment in Texas
 description: >-
   Texas has no employee-invention-assignment statute, so the inventor owns by
   default under federal patent law and a Texas employer must rely on precise
-  present-tense assignment language to take title; a post-employment "holdover"
-  clause that restrains future work is policed only as a covenant not to compete
-  under Tex. Bus. & Com. Code ch. 15, where Texas courts reform overbroad
-  restraints rather than void them.
+  present-tense assignment language to take title; no Texas decision found in
+  our review tests a post-employment holdover clause, so the closest analogy for
+  one that restrains future work is the covenant not to compete under Tex. Bus.
+  & Com. Code ch. 15, where a Texas court has authority to reform an overbroad
+  covenant that is ancillary to or part of an otherwise enforceable agreement.
 resource: 'https://openagreements.org/practice-guides/invention-assignment/us/texas'
 timestamp: '2026-06-30'
 tags:
@@ -17,7 +18,7 @@ tags:
 
 # Employee Invention Assignment in Texas[^about]
 
-Texas has no employee-invention-assignment statute, so the inventor owns by default under federal patent law and a Texas employer must rely on precise present-tense assignment language to take title; a post-employment "holdover" clause that restrains future work is policed only as a covenant not to compete under Tex. Bus. & Com. Code ch. 15, where Texas courts reform overbroad restraints rather than void them.
+Texas has no employee-invention-assignment statute, so the inventor owns by default under federal patent law and a Texas employer must rely on precise present-tense assignment language to take title; no Texas decision found in our review tests a post-employment holdover clause, so the closest analogy for one that restrains future work is the covenant not to compete under Tex. Bus. & Com. Code ch. 15, where a Texas court has authority to reform an overbroad covenant that is ancillary to or part of an otherwise enforceable agreement.
 
 ## Can a Texas employer require assignment of every invention? {#statutory-carve-out}
 
@@ -65,22 +66,22 @@ Both overlays are narrow and fact-intensive, which is why a Texas employer relie
 
 ## Are trailing-assignment (holdover) clauses enforceable in Texas? {#holdover-clause-limit}
 
-**Short answer.** Only to the extent they are reasonable. No Texas statute caps invention-assignment holdovers as such, but a post-employment trailing clause that forces an employee to hand over inventions made after they leave restrains future work, and a restraint on future work is analyzed as a covenant not to compete under Business and Commerce Code section 15.50: it is enforceable only to the extent its limitations on time, geographic area, and scope of activity are reasonable and impose no greater restraint than necessary to protect the employer's legitimate interest. And when a Texas restraint sweeps too broadly, the court reforms it to reasonable limits rather than voiding it. No Texas appellate decision found in our review squarely decides the precise post-employment reach a holdover invention-assignment clause may have [^tx-1550][^marsh-reformation].
+**Short answer.** Whether a post-employment trailing-assignment clause is enforceable is untested in Texas: no Texas statute caps invention-assignment holdovers as such, and no Texas decision found in our review applies Business and Commerce Code sections 15.50 through 15.52 to one. If a Texas court treats a post-employment trailing clause that reaches inventions made after the employee leaves as a restraint on future work, the closest Texas analogy is the covenant not to compete under section 15.50, which is enforceable only to the extent its limitations on time, geographic area, and scope of activity are reasonable and impose no greater restraint than necessary to protect the employer's legitimate interest [^tx-1550]. When a Texas covenant not to compete is ancillary to or part of an otherwise enforceable agreement but sweeps too broadly, the court has authority to reform it to reasonable limits, but whether that reformation remedy would reach a holdover invention-assignment clause is also untested [^tx-1550][^marsh-reformation].
 
-Start with the governing standard. Section 15.50(a) makes a covenant not to compete enforceable only on conditions of reasonableness, and a holdover clause reaching post-employment inventions is functionally a restraint on the departing employee's ability to work [^tx-1550].
+Start with the standard a court would most likely borrow. If a Texas court treats a post-employment invention-assignment clause as a covenant not to compete, section 15.50(a) requires that the covenant be ancillary to or part of an otherwise enforceable agreement and contain reasonable limits on time, geographical area, and scope of activity [^tx-1550]. No Texas decision located for this guide applies that framework to a holdover clause.
 
 "a covenant not to compete is enforceable if it is ancillary to or part of an otherwise enforceable agreement at the time the agreement is made to the extent that it contains limitations as to time, geographical area, and scope of activity to be restrained that are reasonable and do not impose a greater restraint than is necessary to protect the goodwill or other business interest of the promisee."[^tx-1550]
 
-The consequence of overbreadth in Texas is reformation, not invalidation. Where a restraint is broader than reasonable, *Marsh USA Inc. v. Cook* confirms that the trial court has the authority to reform the agreement and enforce it within reasonable limits rather than strike it down [^marsh-reformation].
+For a covenant not to compete that is ancillary to or part of an otherwise enforceable agreement, overbroad limits in Texas can be cured by reformation. Where a provision is unreasonable or overbroad, *Marsh USA Inc. v. Cook* confirms that the trial court has the authority to reform the agreement and enforce it by injunction with reasonable limitations [^marsh-reformation].
 
 "the trial court has the authority to reform the Agreement and enforce it by injunction with reasonable limitations."[^marsh-reformation]
 
-Two cautions follow for a drafter. First, the reasonableness analysis under section 15.50 is the operative ceiling on any aggressive post-employment trailing clause, so the question is not whether the clause is enforceable as written but how far a court will pare it back. Second, because no Texas appellate decision found in our review squarely decides the precise bound for an invention-assignment holdover specifically — the cases apply the section 15.50 framework to non-competes and non-solicits — a Texas employer should treat a long trailing-assignment tail as a clause that will be reformed to a reasonable scope, not enforced verbatim.
+Two cautions follow for a drafter. First, if a court borrows the reasonableness standard of section 15.50, an overbroad post-employment trailing clause risks being unenforceable as written, and whether a court would reform the clause remains open. Second, because no Texas decision found in our review applies the section 15.50 framework to an invention-assignment holdover (the cases apply it to non-competes and non-solicits), a Texas employer should not expect a long trailing-assignment tail to be enforced verbatim, and should not count on reformation to rescue it.
 
 > [!NOTE]
 > **Practice note.**
 >
-> Do not assume an out-of-state assign-everything form is automatically enforceable in Texas. Because Texas has no invention-assignment statute, title passes only if the clause is drafted to pass it: present-tense *does hereby assign* language transfers legal title automatically, while a bare promise to assign leaves the employer with only an equitable claim [^ddb-present-assignment-practice][^stanford-traceback-practice]. And an aggressive post-employment holdover tail will not be enforced as written — under section 15.50 it must be reasonable, and a Texas court will reform an overbroad restraint to a reasonable scope rather than void it [^tx-1550][^marsh-reformation].
+> An out-of-state assign-everything form is not automatically enforceable in Texas. Because Texas has no invention-assignment statute, title passes only if the clause is drafted to pass it: present-tense *does hereby assign* language transfers legal title automatically, while a bare promise to assign leaves the employer with only an equitable claim [^ddb-present-assignment-practice][^stanford-traceback-practice]. If a Texas court treats a post-employment assignment clause as a covenant not to compete, section 15.50 supplies the reasonableness standard. Our review found no Texas decision applying that framework or its reformation remedy to such a clause [^tx-1550][^marsh-reformation].
 
 ## What does federal law require a confidentiality and invention assignment agreement in Texas to say about whistleblowers and pay? {#federal-notices-and-pay-discussion}
 
@@ -128,7 +129,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

@@ -2,7 +2,7 @@
 jurisdiction: "Tennessee"
 slug: tennessee
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-06"
 human_reviewed_at: null
 next_review_due: "2026-12-03"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/tennessee · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/tennessee · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/tennessee.
@@ -43,7 +43,7 @@ The Tennessee Information Protection Act gives Tennessee consumers rights over t
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's |
 | **Who enforces it?** | Tennessee Attorney General and Reporter (exclusive) |
 
-## Does the Tennessee Information Protection Act apply to your business? {#does-tipa-apply}
+## Does the Tennessee Information Protection Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** Only if you clear a high entry bar. TIPA applies to persons doing business in Tennessee or targeting its residents that exceed $25 million in revenue and either process the information of at least 175,000 consumers in a calendar year, or at least 25,000 consumers while deriving over 50% of gross revenue from selling personal information [^stat-3303-apply]. Many federally regulated entities and whole categories of organizations are carved out entirely [^stat-3311-exempt].
 
@@ -61,7 +61,7 @@ For a template privacy policy, section 47-18-3305(c) is the content checklist. T
 
 Section 47-18-3306(b) then specifies the required terms: processing instructions, the nature and purpose of processing, the type of data and duration, a duty of confidentiality, deletion or return of data at the controller's direction, the information needed to demonstrate compliance, cooperation with assessments, and a requirement to bind subcontractors by written contract to the same obligations. A compliant template data processing agreement tracks each of these. Separately, section 47-18-3312 makes any contract term that waives or limits a consumer's TIPA rights void as against public policy.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** Yes. A controller may not process a consumer's sensitive data without obtaining consent, and for a known child it must instead process the data in accordance with the federal Children's Online Privacy Protection Act [^stat-3305-consent]. Sensitive data includes information revealing race or ethnicity, religious beliefs, a mental or physical health diagnosis, sexual orientation, or citizenship or immigration status; genetic or biometric data used to identify a person; information collected from a known child; and precise geolocation data [^stat-3302-sensitive].
 

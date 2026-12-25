@@ -249,7 +249,7 @@
         "sectionId": "virginia-statutory-gates",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#exclude-non-competes-for-overtime-eligible-employees",
-        "requirementGuidance": "For covenants signed from July 1, 2025, the protected class also includes every employee entitled to federal overtime pay — regardless of how much they earn. Check FLSA exemption status as its own gate: a well-paid non-exempt employee is protected even though their earnings clear the weekly threshold, and a misclassification mistake becomes a non-compete violation at the same time.",
+        "requirementGuidance": "For covenants entered into or renewed on or after July 1, 2025, the protected class also includes employees entitled to federal overtime pay, regardless of how much they earn, unless their earnings come wholly or mostly from sales commissions, incentives, or bonuses the employer pays. Check FLSA exemption status as its own gate: outside that exclusion, a well-paid non-exempt employee is protected even though their earnings clear the weekly threshold. If the employer has wrongly treated that employee as exempt, it still violates the statute by entering into, enforcing or threatening to enforce the covenant.",
         "variants": [],
         "sources": [
           {
@@ -274,6 +274,41 @@
             "proposition": "Virginia DOLI supports the July 1, 2025 effective date of the overtime-eligible expansion.",
             "verbatimQuote": "Effective July 1, 2025, a “low-wage employee” also includes an employee who, regardless of average weekly earnings, is entitled to overtime compensation under the provisions of the Fair Labor Standards Act for any hours worked in excess of 40 hours in any one workweek.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-doli-gate-flsa"
+          },
+          {
+            "sourceId": "doli-gate-enforcement-violates",
+            "authorityType": "agency-guidance",
+            "tier": "official-source-backed",
+            "title": "Virginia DOLI Notice of the Average Weekly Wage for 2026",
+            "citation": "Virginia Department of Workforce Development and Advancement, Notice of the Average Weekly Wage for 2026 (Jan. 6, 2026).",
+            "url": "https://doli.virginia.gov/2026/01/06/notice-of-the-average-weekly-wage-for-2026/",
+            "proposition": "An employer that enters into, enforces or threatens to enforce a covenant with a low-wage employee violates the statute.",
+            "verbatimQuote": "Any employer who enters into, enforces, or threatens to enforce a covenant not to compete with any low-wage employee as defined by the statute will be in violation of the statute, and subject to a suit for damages, attorneys’ fees, and liquidated damages, and civil monetary penalties assessed by the Commissioner.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-doli-gate-enforcement-violates"
+          },
+          {
+            "sourceId": "act-2025-overtime-covenant-cutoff",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Virginia Acts of Assembly Ch. 585 (2025), enactment clause 2",
+            "citation": "2025 Va. Acts ch. 585, cl. 2.",
+            "url": "https://lis.blob.core.windows.net/files/1077583.PDF",
+            "proposition": "The 2025 act that added overtime-eligible employees to the low-wage definition leaves covenants entered into or renewed before July 1, 2025 unaffected.",
+            "verbatimQuote": "That nothing in this act shall invalidate, alter, or otherwise affect any contracts, covenants, or agreements entered into or renewed prior to July 1, 2025.",
+            "date": "2025-07-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-act-2025-overtime-covenant-cutoff"
+          },
+          {
+            "sourceId": "va-gate-commission",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Va. Code § 40.1-28.7:8",
+            "citation": "Va. Code Ann. § 40.1-28.7:8(A).",
+            "enactedCitation": "2020 Va. Acts cc. 948, 949; 2025 Va. Acts c. 585; 2026 Va. Acts cc. 883, 1113, 1114.",
+            "url": "https://law.lis.virginia.gov/vacode/40.1-28.7:8/",
+            "proposition": "Va. Code § 40.1-28.7:8 supports the exclusion for employees paid mostly through sales commissions, incentives, or bonuses.",
+            "verbatimQuote": "does not include any employee whose earnings are derived, in whole or in predominant part, from sales commissions, incentives, or bonuses paid to the employee by the employer.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-va-gate-commission"
           }
         ]
       },
@@ -1087,7 +1122,7 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#state-confidentiality-duration",
@@ -1496,7 +1531,7 @@
         "sectionId": "parties-and-cover-term-identification",
         "itemNumber": "14.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#identify-effective-date",
-        "requirementGuidance": "The date picks the regime. Covenants signed from July 1, 2025 face a protected class that includes every overtime-eligible employee regardless of pay, and agreements entered into, amended, or renewed on or after July 1, 2026 fall inside the current severance rule and health-care-professional ban. An undated Virginia covenant leaves its own governing law indeterminate.",
+        "requirementGuidance": "The date picks the regime. Covenants entered into or renewed on or after July 1, 2025 face a protected class that includes overtime-eligible employees regardless of pay, other than those paid wholly or mostly through sales commissions, incentives, or bonuses the employer pays. Agreements entered into, amended, or renewed on or after July 1, 2026 fall inside the current severance rule. The health-care-professional ban covers agreements entered into or renewed on or after that date; an amendment alone is not on its list. An undated Virginia covenant leaves its own governing law indeterminate.",
         "variants": [],
         "sources": [
           {
@@ -1511,6 +1546,30 @@
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-va-flsa-expansion"
           },
           {
+            "sourceId": "act-2025-covenant-date-regime",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Virginia Acts of Assembly Ch. 585 (2025), enactment clause 2",
+            "citation": "2025 Va. Acts ch. 585, cl. 2.",
+            "url": "https://lis.blob.core.windows.net/files/1077583.PDF",
+            "proposition": "The 2025 act that added overtime-eligible employees to the low-wage definition leaves covenants entered into or renewed before July 1, 2025 unaffected.",
+            "verbatimQuote": "That nothing in this act shall invalidate, alter, or otherwise affect any contracts, covenants, or agreements entered into or renewed prior to July 1, 2025.",
+            "date": "2025-07-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-act-2025-covenant-date-regime"
+          },
+          {
+            "sourceId": "commission-earner-exclusion-date-regime",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Va. Code § 40.1-28.7:8",
+            "citation": "Va. Code Ann. § 40.1-28.7:8(A).",
+            "enactedCitation": "2020 Va. Acts cc. 948, 949; 2025 Va. Acts c. 585; 2026 Va. Acts cc. 883, 1113, 1114.",
+            "url": "https://law.lis.virginia.gov/vacode/40.1-28.7:8/",
+            "proposition": "Va. Code § 40.1-28.7:8 supports the exclusion for employees paid mostly through sales commissions, incentives, or bonuses.",
+            "verbatimQuote": "For the purposes of this section, “low-wage employee” does not include any employee whose earnings are derived, in whole or in predominant part, from sales commissions, incentives, or bonuses paid to the employee by the employer.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-commission-earner-exclusion-date-regime"
+          },
+          {
             "sourceId": "sb170-prospective-effdate",
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
@@ -1521,6 +1580,30 @@
             "verbatimQuote": "That nothing in this act shall invalidate, alter, or otherwise affect any contract, covenant, or agreement entered into, amended, or renewed prior to July 1, 2026.",
             "date": "2026-07-01",
             "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sb170-prospective-effdate"
+          },
+          {
+            "sourceId": "sb128-healthcare-ban-date-regime",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Virginia Acts of Assembly Ch. 1114 (SB 128)",
+            "citation": "2026 Va. Acts ch. 1114 (S.B. 128) (codified at Va. Code Ann. § 40.1-28.7:8(B), eff. July 1, 2026).",
+            "url": "https://lis.virginia.gov/bill-details/20261/SB128",
+            "proposition": "2026 Va. Acts ch. 1114 (SB 128) bars an employer from entering into, enforcing or threatening to enforce a non-compete with a health care professional.",
+            "verbatimQuote": "No employer shall enter into, enforce, or threaten to enforce a covenant not to compete with any low-wage employee or health care professional.",
+            "date": "2026-07-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sb128-healthcare-ban-date-regime"
+          },
+          {
+            "sourceId": "sb128-prospective-effdate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Virginia Acts of Assembly Ch. 1114 (SB 128), enactment clause 2",
+            "citation": "2026 Va. Acts ch. 1114 (S.B. 128), cl. 2.",
+            "url": "https://lis.virginia.gov/bill-details/20261/SB128",
+            "proposition": "2026 Va. Acts ch. 1114 (SB 128) leaves covenants entered into or renewed before July 1, 2026 outside the health care professional ban.",
+            "verbatimQuote": "That nothing in this act shall invalidate, alter, or otherwise affect any contracts, covenants, or agreements entered into or renewed prior to July 1, 2026.",
+            "date": "2026-07-01",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/virginia#src-sb128-prospective-effdate"
           }
         ]
       },

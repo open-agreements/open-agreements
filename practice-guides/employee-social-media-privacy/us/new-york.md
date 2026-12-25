@@ -33,7 +33,7 @@ A coworker whom the account holder admitted to a private conversation may volunt
 
 **Short answer.** A company phone does not give an employer permission to enter an employee's personal accounts [^new-york-personal-account-on-work-device].
 
-The employer may access an employer-paid device under the law's prior-notice and express-agreement conditions. Different rules apply to accounts known to be used for business and employer-provided business accounts with prior notice. A job applicant cannot be turned down for refusing a prohibited disclosure. A current worker cannot be threatened, disciplined or fired for that refusal. New York’s Department of Labor provides a fact sheet explaining the right to refuse during an interview or on the job. [^new-york-protected-refusal] [New York Division of Labor Standards](https://dol.ny.gov/system/files/documents/2024/03/p693-new-personal-account-privacy-law-factsheet.pdf)
+The employer may access an employer-paid device under the law's prior-notice and express-agreement conditions. Different rules apply to accounts known to be used for business and employer-provided business accounts with prior notice. A job applicant cannot be turned down for refusing a prohibited disclosure. A current worker cannot be threatened, disciplined or fired for that refusal. New York’s Department of Labor provides a fact sheet explaining the right to refuse during an interview or on the job. [^new-york-protected-refusal] [New York State Department of Labor, New Personal Account Privacy Law (P693)](https://dol.ny.gov/personal-account-privacy-law)
 
 
 

@@ -658,7 +658,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/maine#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -667,11 +667,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/maine#state-confidentiality-duration",
-        "requirementGuidance": "Give ordinary confidential information its own finite term. Maine enforces confidentiality covenants that protect specialized proprietary work while leaving general skill and knowledge free — a perpetual lid on everything the worker ever learned strains that line, and the two-track structure keeps the status-bounded obligation where the law actually supports it.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. Maine's highest court held that an employee confidentiality clause does not need a time limit, and it enforced a clause without one. The template's default lasts as long as the information remains confidential. Leave the employee free to use general skill and knowledge, as the clause in the leading Maine case did.",
         "variants": [],
         "sources": [
           {
@@ -1260,7 +1260,7 @@
         "sectionId": "survival",
         "itemNumber": "15.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/maine#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite elsewhere. Maine adds a front-end clock too: the non-compete may not even be operative yet when employment ends, so a survival clause that assumes every covenant was alive from day one misstates the agreement it sits in.",
+        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. Maine adds a front-end clock too: the non-compete may not even be operative yet when employment ends, so a survival clause that assumes every covenant was alive from day one misstates the agreement it sits in.",
         "variants": [],
         "sources": [
           {

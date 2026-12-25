@@ -69,7 +69,7 @@ A later federal decision describes *Heder*’s state-law training-repayment anal
 ## How are Illinois wage-payment and noncompete repayment rules enforced? {#enforcement}
 
 **Short answer.** An employee aggrieved by an Illinois Wage Payment and Collection Act violation may file an Illinois Department of Labor complaint or sue in circuit court without exhausting administrative remedies. [^il-administrative-deadline] [^il-civil-action]
-A Department complaint requires a signed completed wage-claim application and supporting documents within one year after the wages, final compensation, or wage supplements were due. [^il-administrative-deadline]
+A Department complaint requires a signed completed wage-claim application and supporting documents within one year after the wages, final compensation, or wage supplements were due. [^il-administrative-deadline] The [Department of Labor’s unpaid wages page](https://labor.illinois.gov/unpaidwages.html) has the online application and the printable form.
 The separate civil limitations period for an IWPCA action is ten years after accrual under section 13-206. [^il-civil-deadline]
 In *Prorok v. Hiben*, the Illinois Supreme Court applied that period to an IWPCA back-pay claim against a public employer rather than the Tort Immunity Act’s one-year period. [^il-prorok-opinion]
 An employee not timely paid may recover the underpayment and damages of 5% of that amount for each month it remains unpaid through a Department claim or a civil action, but not both. [^il-underpayment-remedy]

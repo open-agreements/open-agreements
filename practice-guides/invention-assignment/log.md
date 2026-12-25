@@ -1,5 +1,11 @@
 # Invention Assignment Update Log
 
+## 2026-12-23
+* **Update**: One way of browsing guides, templates and law surveys, grouped by subject (da76bd0)
+
+## 2026-12-22
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
 ## 2026-12-09
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 

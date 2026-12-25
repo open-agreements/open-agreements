@@ -1,5 +1,12 @@
 # Non Compete Update Log
 
+## 2026-12-24
+* **Update**: Say confidentiality duration, not length (4b3fc9b)
+
+## 2026-12-23
+* **Update**: Set each state's confidentiality length from the 52-place survey (5d818af)
+* **Update**: Narrow the confidentiality reasons and checklist text to what the survey found (a49520e)
+
 ## 2026-12-05
 * **Update**: content(checklists): reword 57 checklist descriptions without em dashes (3f983bf)
 

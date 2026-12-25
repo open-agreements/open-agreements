@@ -19,7 +19,7 @@ tags:
 
 In Tasmania a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; Tasmania has no statutory read-down power, so a court can sever covenants the parties themselves drafted as separate but cannot rewrite an overbroad clause, and a clause that severance cannot save fails entirely.
 
-## Are employee non-competes enforceable in Tasmania? {#enforceability}
+## Are employee non-competes enforceable in Tasmania? {#employee-non-compete-enforceability}
 
 **Short answer.** Only so far as they are reasonable. A post-employment non-compete is treated as a restraint of trade, which the common law presumes is unenforceable unless the employer shows it goes no further than is reasonably necessary to protect a legitimate business interest. The Supreme Court of Tasmania has stated the test in orthodox terms: to be reasonable, a covenant must afford no more than adequate protection to the party in whose favour it is imposed, judged at the time the covenant was entered into [^jeffress-adequate-protection]. The onus of justifying the restraint sits on the employer [^lindner-onus].
 
@@ -49,7 +49,7 @@ The case concerned the general manager of a food wholesaler's southern Tasmanian
 
 The outcome matters as much as the arithmetic. The point of the structure is that the clause stands or falls covenant by covenant: because each combination was an independent severable covenant, the clause was not void if any one of the 8,190 covenants was reasonable [^bulk-any-one-reasonable]. Blow CJ determined that the clause was not void for uncertainty and not wholly void for unreasonableness, while expressly leaving open whether some of the individual covenants were too wide [^bulk-outcome]. The determination resolved only that preliminary validity issue — no injunction was granted at that stage, and it was not a final ruling that every rung of the ladder could be enforced.
 
-## What legitimate interest must an employer show to enforce a Tasmanian non-compete? {#legitimate-interest}
+## What legitimate interest must an employer show to enforce a Tasmanian non-compete? {#protectable-interests}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The Supreme Court of Tasmania has put the requirement in property terms: a restraint of trade is only valid if the covenantee has some property or interest that can be protected, such as confidential information or trade secrets [^bulk-property-interest].
 
@@ -94,7 +94,7 @@ The implication is that a more serious employer breach — a repudiatory termina
 >
 > The employer already bears the onus of proving the restraint reasonable before any question of its own breach arises [^lindner-onus-breach]. On top of that, an employer that terminates abruptly should make sure the termination itself complies with the contract and any required notice: the discharge-by-breach argument failed in *Neville Jeffress Advertising Pty Ltd v Barlow (No 2)* only because the breach was insignificant and fully compensated [^jeffress-insignificant-breach], and a court could treat a more serious repudiation differently. Confirm that notice or payment in lieu was properly handled before suing to enforce a covenant.
 
-## Does a Tasmanian non-compete pause or extend if the employee breaches? {#tolling}
+## Does a Tasmanian non-compete pause or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Tasmanian authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Reasonableness is judged by reference to the circumstances at the time of the contract [^bulk-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 

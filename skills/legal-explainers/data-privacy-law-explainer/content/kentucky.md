@@ -2,7 +2,7 @@
 jurisdiction: "Kentucky"
 slug: kentucky
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-10-15"
 human_reviewed_at: null
 next_review_due: "2027-04-13"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/kentucky · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/kentucky · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Kentucky Consumer Privacy Law (KCDPA)[^about]
 
@@ -41,7 +41,7 @@ The Kentucky Consumer Data Protection Act, effective January 1, 2026, gives Kent
 | **Who enforces it?** | Kentucky Attorney General (exclusive) |
 | **Upcoming changes** | Consent to collect automatic content recognition data (2026 Ky. Acts ch. 118) [KRS 367.3617(1)(e)–(f) (eff. July 1, 2027). 2026 Ky. Acts ch. 118, § 3.], effective 2027-07-01 — From July 1, 2027, a controller needs consent to collect automatic content recognition data as defined in KRS 367.3611(3); no survey value changes. |
 
-## Does the Kentucky Consumer Data Protection Act apply to your business? {#does-kcdpa-apply}
+## Does the Kentucky Consumer Data Protection Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** It turns on consumer volume, not revenue. The KCDPA applies to persons that do business in Kentucky or target its residents and that, in a calendar year, control or process the personal data of at least 100,000 consumers, or at least 25,000 consumers while deriving over 50% of gross revenue from selling personal data [^stat-3613-apply].
 
@@ -59,7 +59,7 @@ For a template privacy policy, KRS 367.3617 is the content checklist. Kentucky a
 
 KRS 367.3619 then specifies the required terms: processing instructions, the nature and purpose of processing, the type of data and duration, a duty of confidentiality, deletion or return of data at the controller's direction, the information needed to demonstrate compliance, cooperation with reasonable assessments, and a requirement to bind subcontractors by written contract to the same obligations [^stat-3619-terms]. A compliant template DPA tracks each of these.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** Yes. A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead follow the federal Children's Online Privacy Protection Act [^stat-3617-consent]. Sensitive data includes data indicating race or ethnicity, religious beliefs, a mental or physical health diagnosis, sexual orientation, or citizenship or immigration status; genetic or biometric data processed to uniquely identify a person; data from a known child; and precise geolocation.
 

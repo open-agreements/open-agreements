@@ -226,11 +226,11 @@
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.authorize-certificate-of-validation",
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
-        "requirementLabel": "Certificate of validation authorized where a filing was required",
+        "requirementLabel": "Certificate of validation authorized where § 204(e) requires one",
         "sectionId": "setting-the-cure-in-motion",
         "itemNumber": "3.2",
         "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#authorize-certificate-of-validation",
-        "requirementGuidance": "Where the defective act would have required a certificate to be filed with the Delaware Secretary of State (a charter amendment, a certificate of designation, an authorized-share increase, a merger), confirm the consent authorizes filing a certificate of validation under DGCL § 204(e). The ratification is not effective as to that act until the certificate of validation is filed — so for a financing that turns on a cured charter, the filing sits on the critical path (it carries a fee and cannot be expedited). in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
+        "requirementGuidance": "Where the defective act would have required a certificate to be filed with the Delaware Secretary of State (a charter amendment, a certificate of designation, an authorized-share increase, a merger), the corporation must file a certificate of validation under DGCL § 204(e) if that certificate was never filed, or if it needs a change to give effect to the act, including a change to its effective date or time. A consent that does not authorize the filing leaves that step unaddressed. If the original certificate was filed and needs no change, § 204(e) does not require a new one. Where one is required, the ratification of that act takes effect no earlier than the certificate of validation does, so a financing that turns on a cured charter has to wait for the filing. and either (i) such certificate requires any change to give effect to the defective corporate act in accordance with this section (including a change to the date and time of the effectiveness of such certificate) or (ii) a certificate was not previously filed under § 103 of this title in respect of the defective corporate act, then, in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
         "variants": [],
         "sources": [
           {
@@ -240,9 +240,20 @@
             "title": "8 Del. C. § 204(e)",
             "citation": "8 Del. C. § 204(e)(1).",
             "url": "https://delcode.delaware.gov/title8/c001/sc06/index.html",
-            "proposition": "If the defective act would have required a certificate filed under § 103, the corporation must file a certificate of validation instead — the cure is not effective as to that act until it is filed.",
-            "verbatimQuote": "in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
+            "proposition": "If the defective act would have required a certificate filed under § 103, the corporation must file a certificate of validation when the original certificate was never filed or needs a change to give effect to the act.",
+            "verbatimQuote": "If a defective corporate act ratified pursuant to this section would have required under any other section of this title the filing of a certificate in accordance with § 103 of this title, and either (i) such certificate requires any change to give effect to the defective corporate act in accordance with this section (including a change to the date and time of the effectiveness of such certificate) or (ii) a certificate was not previously filed under § 103 of this title in respect of the defective corporate act, then, in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act in accordance with § 103 of this title.",
             "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#src-q3-204e"
+          },
+          {
+            "sourceId": "dgcl-204h-validation-effective-time",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 204(h)(6)",
+            "citation": "8 Del. C. § 204(h)(6).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc06/index.html",
+            "proposition": "The validation effective time of a ratified act is the latest of the listed times, one of which is the time a required certificate of validation becomes effective under § 103.",
+            "verbatimQuote": "“Validation effective time,” with respect to any defective corporate act ratified pursuant to this section, means the latest of: a. The time at which the defective corporate act submitted to the stockholders for approval pursuant to subsection (c) of this section is approved by such stockholders or if no such vote of stockholders is required to approve the ratification of the defective corporate act, immediately following the time at which the board of directors adopts the resolutions required by paragraph (b)(1) or (b)(2) of this section; b. Where no certificate of validation is required to be filed pursuant to subsection (e) of this section, the time, if any, specified by the board of directors in the resolutions adopted pursuant to paragraph (b)(1) or (b)(2) of this section, which time shall not precede the time at which such resolutions are adopted; and c. The time at which any certificate of validation filed pursuant to subsection (e) of this section shall become effective in accordance with § 103 of this title.",
+            "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#src-dgcl-204h-validation-effective-time"
           }
         ]
       },

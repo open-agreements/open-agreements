@@ -1,5 +1,42 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: content: correct live errors in New York wages, Connecticut and Colorado privacy, Florida and Pennsylvania non-competes (34359ca)
+* **Update**: content: review round 1 corrections for Maryland, Pennsylvania, Greenland and Australia (4615002)
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: content: Maryland geolocation, Pennsylvania overtime deadline, Greenland approval, Australia date (8dedac5)
+* **Update**: Six small follow-ups from the #5592 review: three citations, two Rhode Island openings, lookback notes (a1088ec)
+* **Update**: Privacy: Oregon and California disclosure duties, Rhode Island triggers, Nebraska exceptions, and spec citations (a892c0f)
+* **Update**: Guides: precise limits from the independent review (b585cef)
+* **Update**: Claim check follow-through: automatic exercise, fee entitlement, controller duty, report scope and claim dates (ba955d4)
+* **Update**: Rhode Island opening: name the controller; lookback note: business relationships (e09c62e)
+* **Update**: Colorado: restore the term-of-employment qualifier; Rhode Island: name the provider (ed9cd5a)
+* **Update**: Rhode Island: separate the controller duty from the disclosure duty; Colorado: state both good-faith conditions (fbc6c42)
+* **Update**: Rhode Island: limit the condition to the three listed disclosures; Colorado: good faith and reasonable grounds (fc8ea89)
+
+## 2026-12-22
+* **Update**: Rhode Island privacy: disclosure duty reaches sites with Rhode Island customers (0404659)
+* **Update**: Rhode Island privacy: coverage answer says who enforces the rights; two source summaries completed (0a3e372)
+* **Update**: Privacy: New Jersey and Nebraska require browser opt-out signals; Rhode Island and Nevada exceptions; per-law conditions in the policy spec (0a3e614)
+* **Update**: Privacy checklist: minors' notices are owed but not placed in the policy, so the item is a recommendation again; California's policy-placement rule for sales; Rhode Island triggers and rights (3418320)
+* **Update**: Privacy: full triggers for Rhode Island, Nevada and Florida duties (53d3540)
+* **Update**: Privacy checklist, spec and Rhode Island guide: key each duty to the law that imposes it; survey browser test matches the exact filter name (9300ffc)
+* **Update**: Rhode Island privacy: who is covered, in the statute's terms; Nevada exemption wording (e1102e1)
+* **Update**: Rhode Island privacy: coverage answer names the targeted-advertising disclosure (f14add5)
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
+## 2026-12-17
+* **Update**: Practice guides: round 2 review, state only what each card quotes (091899e)
+* **Update**: content(privacy): Ohio, add federal pleading-stage ruling on free platforms as consumer transactions (#5078) (a0cfea5)
+* **Update**: content(privacy): New Mexico, HB 214 set two effective dates and neither took effect (#5113) (a6aab7f)
+* **Update**: content(privacy): Wisconsin, data-breach claims under section 995.50 are no longer untested (#5223) (d58b6f7)
+* **Update**: Practice guides: round 3 review, add coverage limits, starting points and conditions (e0ae092)
+* **Update**: Vacation, stay-or-pay, expense, privacy and subsidiary guides: narrow statements to cited support (e8e1edd)
+* **Update**: content(privacy): Washington, HB 1671 substitute was not blanket opt-in; it stayed in Appropriations (#5111) (f3aaf9e)
+
+## 2026-12-14
+* **Update**: Preserve historical question IDs across guide and citation links (137d26e)
+
 ## 2026-12-11
 * **Update**: Restore the direct answer and clarify the Missouri guidance (3a98009)
 * **Update**: Keep one complete list of sectoral actions and attribute the restitution commentary (69c5197)

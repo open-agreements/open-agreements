@@ -2,7 +2,7 @@
 jurisdiction: "Delaware"
 slug: delaware
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/delaware · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/delaware · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/delaware.
@@ -52,7 +52,7 @@ Delaware reviews direct non-competes for reasonableness, treats some equity forf
 - [How are sale covenants treated?](#sale-of-business) — Lighter review, tied to purchased goodwill
 - [How are non-solicitation covenants treated?](#non-solicitation) — Overbroad restrictions can fail
 - [How does equity affect enforcement?](#forfeiture-for-competition) — Voluntary departure can trigger forfeiture
-- [Are physician non-competes allowed?](#physician-noncompetes) — Physician practice restrictions are void
+- [Are physician non-competes allowed?](#physician-non-competes) — Physician practice restrictions are void
 - [How do trade secrets fit in?](#trade-secrets-confidentiality) — Injunctions for actual or threatened misappropriation
 - [Are there other statutory bans?](#home-inspector-trainees) — Banned as a trainee qualification
 ### Enforcement and developments
@@ -143,9 +143,9 @@ In *Derge*, the record showed that the acquired business operated across the Uni
 
 **Stopping the work or recovering damages.** A Delaware court reviewing a promise against competition considers the restraint’s scope and duration, the interests it protects and the balance of equities [^ainslie-direct-restraint-test]. In *Fortiline, Inc. v. McCall*, the Delaware Court of Chancery applied this reasonableness test when the employers sought damages. The court granted summary judgment to the defendants because the court had already held the covenants overbroad and unenforceable [^fortiline-direct-restraint-review][^fortiline-summary-judgment]. The Delaware Supreme Court affirmed on the Delaware Court of Chancery’s reasoning [^fortiline-supreme-affirmance].
 
-<a name="physician-noncompetes"></a>
+<a name="physician-non-competes"></a>
 
-## Are physician non-competes allowed in Delaware? {#physician-noncompetes}
+## Are physician non-competes allowed in Delaware? {#physician-non-competes}
 
 **Short answer.** Delaware voids a non-compete between physicians that restricts a physician's right to practice medicine in a particular locale or for a defined period after the agreement ends [^delaware-physician-void].
 
@@ -395,7 +395,7 @@ The through-line is not that Delaware became anti-enforcement. It is that Delawa
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

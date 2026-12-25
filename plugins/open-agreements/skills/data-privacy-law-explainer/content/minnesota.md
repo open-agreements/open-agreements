@@ -2,7 +2,7 @@
 jurisdiction: "Minnesota"
 slug: minnesota
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-06"
 human_reviewed_at: null
 next_review_due: "2026-12-03"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/minnesota · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/minnesota · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/minnesota.
@@ -43,7 +43,7 @@ The Minnesota Consumer Data Privacy Act gives Minnesota consumers rights over th
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's |
 | **Who enforces it?** | Minnesota Attorney General (exclusive) |
 
-## Does the Minnesota Consumer Data Privacy Act apply to your business? {#does-mcdpa-apply}
+## Does the Minnesota Consumer Data Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** It turns on how much consumer data you handle. The MCDPA applies to entities that do business in Minnesota or target its residents and that, in a calendar year, control or process the personal data of at least 100,000 consumers (excluding data used only to complete a payment), or at least 25,000 consumers while deriving over 25% of gross revenue from selling personal data [^stat-12-scope]. A consumer means a Minnesota resident acting in an individual or household context, not someone acting in a commercial or employment role.
 
@@ -61,7 +61,7 @@ For a template privacy policy, section 325M.16 is the content checklist, and it 
 
 Section 325M.13 then specifies the required terms: a duty of confidentiality for everyone handling the data and subcontractor flow-down only after the controller has a chance to object [^stat-13-contract], plus deletion or return of data at the end of the engagement, the information needed to demonstrate compliance, and cooperation with assessments and inspections [^stat-13-terms]. As an alternative to direct inspections, a processor may arrange its own qualified independent assessor at least annually and at its own expense [^stat-13-terms]. A compliant template DPA tracks each of these, and no contract can sign away a party's statutory liability [^stat-13-liability].
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** Yes. Except as the Act otherwise allows, a controller may not process a consumer's sensitive data without obtaining consent, and for a known child it must instead follow the federal Children's Online Privacy Protection Act [^stat-16-consent]. Sensitive data includes personal data revealing race or ethnicity, religious beliefs, a mental or physical health condition or diagnosis, sexual orientation, or citizenship or immigration status; biometric or genetic information used to uniquely identify someone; the data of a known child; and specific geolocation data [^stat-11-sensitive].
 

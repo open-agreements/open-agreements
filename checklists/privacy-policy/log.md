@@ -1,5 +1,24 @@
 # Privacy Policy Update Log
 
+## 2026-12-23
+* **Update**: California request methods: align the source card summary (0261b7b)
+* **Update**: California request methods: online-only rule first, then the general rule (61c67af)
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: California request methods: state the minimum and the online-only exception (86a7216)
+* **Update**: Privacy: Oregon and California disclosure duties, Rhode Island triggers, Nebraska exceptions, and spec citations (a892c0f)
+* **Update**: Guides: precise limits from the independent review (b585cef)
+* **Update**: Claim check follow-through: automatic exercise, fee entitlement, controller duty, report scope and claim dates (ba955d4)
+
+## 2026-12-22
+* **Update**: Rhode Island privacy: coverage answer says who enforces the rights; two source summaries completed (0a3e372)
+* **Update**: Privacy: New Jersey and Nebraska require browser opt-out signals; Rhode Island and Nevada exceptions; per-law conditions in the policy spec (0a3e614)
+* **Update**: Privacy checklist: minors' notices are owed but not placed in the policy, so the item is a recommendation again; California's policy-placement rule for sales; Rhode Island triggers and rights (3418320)
+* **Update**: Privacy: full triggers for Rhode Island, Nevada and Florida duties (53d3540)
+* **Update**: Privacy checklist: California placement summary follows the statute's wording (841cd08)
+* **Update**: Privacy checklist, spec and Rhode Island guide: key each duty to the law that imposes it; survey browser test matches the exact filter name (9300ffc)
+* **Update**: Privacy checklist: Nevada's and New Jersey's effective-date and change terms belong to the required notice (c09bc75)
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
 ## 2026-11-28
 * **Update**: content(privacy): peer-review round 1 fixes (97f21a1)
 * **Update**: content(checklist/privacy-policy): Vermont Act 138 registration, opt-out page and direct relationship (ca67a48)

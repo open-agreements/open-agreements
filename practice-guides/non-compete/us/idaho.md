@@ -46,7 +46,7 @@ Independent contractors can be covered if they are key independent contractors. 
 >
 > Salary rank carries a covenant only so far: the highest-paid-five-percent presumption is rebuttable, and outside the top five percent it does not apply at all, so a covenant against a worker who is not demonstrably key holds only where the record shows the inside knowledge, public exposure, customer influence, or similar facts that make the worker key [^idaho-44-2702-key-worker-definition][^idaho-44-2704-top-five-presumption]. A covenant resting on pay rank alone stands exposed where the worker rebuts the presumption or falls outside it.
 
-## What counts as a legitimate business interest for an Idaho non-compete? {#legitimate-business-interests}
+## What counts as a legitimate business interest for an Idaho non-compete? {#protectable-interests}
 
 **Short answer.** Idaho defines legitimate business interests broadly. The statutory list includes goodwill, technologies, intellectual property, business plans, business processes, customers, customer lists and contacts, referral sources, vendors, financial and marketing information, and trade secrets [^idaho-44-2702-legitimate-interests].
 
@@ -98,7 +98,7 @@ That blue-pencil rule is strong, but it is not a license to omit essential terms
 >
 > Section 44-2703 directs a court to narrow unreasonable terms, but strict construction and the simple-and-accurate limit mean a court blue-pencils only what it can fix simply and accurately, so a covenant missing geography, missing work scope, or a protectable-interest theory gives the court nothing workable to modify and is materially riskier than one that supplies complete, severable terms [^idaho-44-2703-mandatory-modification][^intermountain-simple-blue-pencil]. A restraint the court would have to rewrite rather than trim is the one most likely to fall entirely.
 
-## Are customer non-solicitation clauses enforceable in Idaho, and what counts as solicitation? {#customer-nonsolicits}
+## Are customer non-solicitation clauses enforceable in Idaho, and what counts as solicitation? {#customer-non-solicitation}
 
 **Short answer.** Under *Insure Idaho, LLC v. Horn*, solicitation under an Idaho customer non-solicitation clause requires an overt act initiated by the restricted party seeking business and excludes the mere acceptance of business [^horn-overt-act][^horn-no-mere-acceptance].
 
@@ -111,7 +111,7 @@ That makes no-service or non-dealing clauses a drafting risk. A clause that bars
 >
 > Under *Horn*, solicitation requires an overt act seeking the customer's business, so a customer restriction built around affirmative solicitation stays inside the settled rule, while one that bars accepting unsolicited work reaches conduct *Horn* holds is not solicitation and functions as something broader [^horn-overt-act][^horn-no-mere-acceptance]. Idaho has not resolved whether a no-service or non-dealing restraint enforces as written, is analyzed as a direct-competition restraint under chapter 44-27 with the key-worker gate and eighteen-month cap, or fails, so a covenant confined to affirmative solicitation carries the least of that risk.
 
-## Are non-competes for Idaho healthcare providers enforceable? {#healthcare-providers}
+## Are non-competes for Idaho healthcare providers enforceable? {#health-care-providers}
 
 **Short answer.** An Idaho physician employer's interest in the patients it supplied to the physician is limited by those patients' interests in continuity of care and access to the provider of their choice, and a court may refuse to enforce a physician non-compete by an injunction that would seriously impair public welfare [^intermountain-patient-choice][^dick-public-welfare].
 
@@ -266,7 +266,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

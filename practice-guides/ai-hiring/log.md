@@ -1,5 +1,11 @@
 # AI Hiring Update Log
 
+## 2026-12-23
+* **Update**: content: New York fee-dispute limit and catering permits, Colorado automated-decision rules (17a4540)
+* **Update**: content: how to request human review in Colorado hiring, from review round 5 (7d46942)
+* **Update**: content: filing deadlines, new-trial route and human-review timing from review round 1 (84b15a0)
+* **Update**: content: cite the rule on how the Colorado notice explains requests (aaff521)
+
 ## 2026-11-28
 * **Update**: topics: narrow claims the peer reviewer found unsupported (031bc79)
 * **Update**: can-ai-make-hiring-decisions: quote Anthropic's revised Usage Policy; date the superseded version; Ogletree card describes the repealed SB24-205 (0458238)

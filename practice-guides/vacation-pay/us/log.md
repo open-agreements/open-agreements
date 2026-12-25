@@ -1,5 +1,15 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
+
+## 2026-12-17
+* **Update**: content(vacation-pay): Alabama, narrow the payout-condition examples to those the cases enforced (#4451) (91a2c75)
+* **Update**: content(vacation-pay): Connecticut, accrual caps and use-by dates are unsettled (#5127) (b02785f)
+* **Update**: Board corrections: peer review round 7 wording (b3920a3)
+* **Update**: Practice guides: apply the content advisory findings on changed text (c3b08e8)
+* **Update**: Vacation, stay-or-pay, expense, privacy and subsidiary guides: narrow statements to cited support (e8e1edd)
+
 ## 2026-12-11
 * **Update**: Apply editorial review to Connecticut employment guides (08aff99)
 * **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)

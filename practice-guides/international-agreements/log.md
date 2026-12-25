@@ -1,5 +1,9 @@
 # International Agreements Update Log
 
+## 2026-12-23
+* **Update**: content: review round 1 corrections for Maryland, Pennsylvania, Greenland and Australia (4615002)
+* **Update**: content: Maryland geolocation, Pennsylvania overtime deadline, Greenland approval, Australia date (8dedac5)
+
 ## 2026-09-27
 * **Update**: content(greenland): English paraphrases under the Danish press-release quotes (#2894) (18d240e)
 

@@ -29,7 +29,7 @@ For service in a federal court, federal law protects permanent employees from di
 
 The $72 daily state fee took effect June 8, 2025. [^new-york-jury-fee-increase] If the employer has ten or fewer employees and withholds wages, the state ordinarily pays the daily fee from day one. Starting on day four, the state ordinarily pays the fee when the employer withholds wages. A juror whose regular wages continue on a scheduled workday does not also receive the state fee for that day. [^new-york-no-duplicate-fee] [New York court fee information](https://www.nycourts.gov/juror/juror-questions-answers-faqs)
 
-For a salaried employee covered by the federal salary-basis exemption, an employer generally must maintain the salary for a week in which the employee performs some work, even if jury duty takes up the rest of that week. The employer can offset jury fees received. [^federal-juror-salary-offset] [29 CFR § 541.602(a), (b)(3)](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec541-602.pdf)
+For a salaried employee covered by the federal salary-basis exemption, an employer generally must maintain the salary for a week in which the employee performs some work, even if jury duty takes up the rest of that week. The employer can offset jury fees received for a particular week against the salary due for that same week. [^federal-juror-salary-offset] [29 CFR § 541.602(a), (b)(3)](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec541-602.pdf)
 
 A federal summons has its own fee schedule. [Federal juror pay under 28 USC § 1871](https://www.govinfo.gov/link/uscode/28/1871)
 

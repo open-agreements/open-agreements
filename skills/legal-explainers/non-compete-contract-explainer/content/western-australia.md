@@ -2,7 +2,7 @@
 jurisdiction: "Western Australia, Australia"
 slug: western-australia
 countryCode: AU
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/western-australia · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/western-australia · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in Western Australia[^about]
 
@@ -37,7 +37,7 @@ In Western Australia a post-employment non-compete is presumptively void as a re
 | **Restriction extended during a breach?** | Untested; reasonableness is fixed at the date of contract, and no Western Australian authority validates extending a restraint because of a breach. |
 | **Maximum length set by law** | No statutory cap; reasonableness is judged case by case (a six-month competitor restraint was upheld in Emeco International Pty Ltd v O'Shea [No 2], while a 12-month statewide restraint failed even to establish a prima facie case in Bend-Tech Group v Beek). |
 
-## Are employee non-competes enforceable in Western Australia? {#enforceability}
+## Are employee non-competes enforceable in Western Australia? {#employee-non-compete-enforceability}
 
 **Short answer.** Only so far as they are reasonable. A post-employment non-compete is treated as a restraint of trade, which the courts presume is void as contrary to public policy unless the employer shows it goes no further than is reasonably necessary to protect a legitimate business interest [^austal-presumed-void]. The working test is two-sided: the restraint must be necessary for the adequate protection of the employer, while preserving the fullest liberty of action for the former employee consistent with that protection [^bendtech-reasonableness-test].
 
@@ -72,7 +72,7 @@ The doctrinal foundation is a classic statement on severance, which Western Aust
 >
 > A shared overbroad definition can defeat every restraint that uses it if a court cannot remove the offending words without rewriting those restraints. In *Emeco*, the Supreme Court of Western Australia declined to sever words from the shared definition of *Client* [^emeco-definition-not-severable].
 
-## What legitimate interest must an employer show to enforce a Western Australian non-compete? {#legitimate-interest}
+## What legitimate interest must an employer show to enforce a Western Australian non-compete? {#protectable-interests}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The recognised interests are the employer's customer connection and its confidential information, and a single restraint may be justified as protecting more than one of them [^austal-recognised-interests].
 
@@ -111,7 +111,7 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 >
 > An employer that terminates abruptly — without giving contractual notice or paying in lieu — may risk losing the very non-compete it wants to rely on, because whether the restraint survives a termination that breaches the contract's notice or payment terms depends on the contract's construction [^richmond-survival-by-construction]. No Western Australian authority discussed here decides the point, so it remains a risk rather than a certainty for an employer whose termination did not comply with those terms.
 
-## Does a Western Australian non-compete pause or extend if the employee breaches? {#tolling}
+## Does a Western Australian non-compete pause or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Western Australian authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Validity is decided as at the date of the contract [^smith-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 

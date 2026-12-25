@@ -2,7 +2,7 @@
 jurisdiction: "Montana"
 slug: montana
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-05"
 human_reviewed_at: null
 next_review_due: "2026-12-02"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/montana · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/montana · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/montana.
@@ -43,7 +43,7 @@ Montana’s Consumer Data Privacy Act sets consumer-count thresholds for most pr
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's |
 | **Who enforces it?** | Montana Attorney General (exclusive) |
 
-## Does the MCDPA apply to your business? {#does-mcdpa-apply}
+## Does the MCDPA apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** Most provisions apply to persons that do business in Montana or produce products or services targeted to Montana residents if they control or process personal data of at least 25,000 consumers, excluding data used solely to complete a payment transaction, or if they control or process personal data of at least 15,000 consumers and derive more than 25% of gross revenue from personal-data sales [^stat-2803-apply][^stat-2803-revenue]. Sections 30-14-2811, 30-14-2818 and 30-14-2819 apply regardless of those thresholds to persons doing business in Montana or delivering commercial products or services intentionally targeted to its residents [^stat-2803-minors]. The statutory exemptions still apply [^stat-2804-exempt].
 
@@ -59,7 +59,7 @@ Processors must follow the controller’s instructions and help it meet these du
 
 Section 30-14-2812(5) is the content checklist for a Montana privacy notice. The notice must be posted online through a conspicuous hyperlink on the controller's website homepage or on a mobile device's application store page or download page, and a controller does not need a separate Montana-specific notice if its general notice already contains everything the section requires [^stat-2812-posting]. The MCDPA also requires data minimization — collection limited to what is adequate, relevant, and reasonably necessary to the disclosed purposes — and, where a controller sells personal data or processes it for targeted advertising, a clear and conspicuous opt-out method presented outside the notice itself [^stat-2812-minimize].
 
-## What must your contracts with vendors and processors include? {#vendor-processor-contracts}
+## What must your contracts with vendors and processors include? {#vendor-contracts}
 
 **Short answer.** A contract between a controller and a processor must govern the processor's data processing on the controller's behalf — so a written data processing agreement is a statutory requirement, not a best practice [^stat-2813-contract].
 

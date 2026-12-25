@@ -2,7 +2,7 @@
 jurisdiction: "Texas"
 slug: texas
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/texas · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/texas · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Texas[^about]
 
@@ -119,7 +119,7 @@ Because reformation is the default, the strategic calculus in Texas differs from
 >
 > Do not treat reformation as a free safety net for an intentionally overbroad covenant. Section 15.51(c) bars damages for any breach occurring before reformation and limits the employer to injunctive relief, and the same subsection separately lets an employer that knowingly over-enforced an overbroad covenant be charged with the employee's defense fees, as the attorney's-fee question explains [^bc-1551c-reform][^calhoun-pi-reform].
 
-## What remedies apply, and who bears the burden of proof? {#remedies-burden}
+## What remedies apply, and who bears the burden of proof? {#burden-remedies}
 
 **Short answer.** Damages and injunctive relief, but with limits, and the burden depends on the contract's purpose. A court may award the employer damages, injunctive relief, or both [^bc-1551a-remedies], yet no damages are available for a breach before an overbroad covenant is reformed [^q7-bc-1551c-damages]. In a personal-services contract, the employer bears the burden of proving the covenant meets the § 15.50 criteria [^bc-1551b-burden].
 
@@ -131,7 +131,7 @@ The burden of proof then turns on what the agreement is mainly for. Under § 15.
 
 That allocation matters because most employee covenants are ancillary to personal-services agreements, so the employer carries the burden. Where the agreement has a different primary purpose, such as a sale of a business, § 15.51(b) flips the burden: the promisor must establish that the covenant does not meet the statutory criteria [^bc-1551b-burden-flip].
 
-## Can a party recover attorney's fees in a Texas non-compete dispute? {#attorneys-fees}
+## Can a party recover attorney's fees in a Texas non-compete dispute? {#attorney-fees}
 
 **Short answer.** Partly, and only one way. The Act has no general prevailing-party fee rule, but § 15.51(c) lets a court award the employee defense costs and attorney's fees where the employer knew the covenant was overbroad and tried to over-enforce it [^bc-1551c-fee-shift]. Whether the general contract-fee statute can supply fees for enforcing a covenant despite § 15.52's exclusivity is unresolved on the authorities here [^q8-bc-1552-preempt], and a parallel trade-secret claim has its own fee path [^tutsa-fees].
 
@@ -139,7 +139,7 @@ The Act itself contains one express, one-directional fee rule. Under § 15.51(c)
 
 "the court may award the promisor the costs, including reasonable attorney's fees, actually and reasonably incurred by the promisor in defending the action to enforce the covenant."[^bc-1551c-fee-shift]
 
-What the Act does not supply is a general prevailing-party fee award for the employer that wins enforcement. Because § 15.52 makes the Act's remedies exclusive [^q8-bc-1552-preempt], whether the general breach-of-contract fee statute, Tex. Civ. Prac. & Rem. Code ch. 38, can fill that gap is contested and not resolved by the authorities collected here, so an employer should not count on recovering its fees.
+What the Act does not supply is a general prevailing-party fee award for the employer that wins enforcement. Because § 15.52 makes the Act's remedies exclusive [^q8-bc-1552-preempt], whether the general breach-of-contract fee statute, Tex. Civ. Prac. & Rem. Code ch. 38, can fill that gap is contested and not resolved by the authorities collected here, so an employer should not count on recovering its fees. The Texas Supreme Court has set *Garcia v. Dallas County Hospital District* for oral argument on February 9, 2027 [^garcia-set-for-oral-argument]. In that case the employer recovered its attorney's fees under chapter 38 [^garcia-fees-recovered-under-chapter-38], and the Dallas Court of Appeals concluded that the contract section at issue was not a covenant not to compete within the meaning of § 15.52, so that section did not apply [^garcia-fee-preemption-not-covenant]. The Supreme Court's decision may therefore not reach fees for enforcing a true non-compete.
 
 "The criteria for enforceability of a covenant not to compete provided by Sections 15.50 and 15.501 and the procedures and remedies in an action to enforce a covenant not to compete provided by Section 15.51 are exclusive and preempt other law, including common law."[^q8-bc-1552-preempt]
 
@@ -152,7 +152,7 @@ Employers often pair a non-compete claim with a trade-secret claim precisely bec
 >
 > Do not promise an employer client that it will recover its attorney's fees by winning enforcement of a Texas non-compete. The Act's only express fee rule under § 15.51(c) runs to the employee, and whether chapter 38 supplies fees for enforcement despite § 15.52's exclusivity is unresolved, so employer fee recovery should be treated as uncertain and, where possible, anchored to a separate claim such as trade-secret misappropriation [^bc-1551c-fee-shift][^q8-bc-1552-preempt][^tutsa-fees].
 
-## What special rules apply to Texas physician non-competes? {#physician-noncompetes}
+## What special rules apply to Texas physician non-competes? {#physician-non-competes}
 
 **Short answer.** A Texas physician non-compete is enforceable only if it meets § 15.50(b)'s conditions, including a buyout option [^bc-1550b-buyout]. For a covenant entered into or renewed on or after September 1, 2025, SB 1318 caps the buyout at the physician's total annual salary and wages, limits the covenant to one year and five miles, and makes it void if the physician is involuntarily discharged without good cause. An earlier covenant that has not been renewed stays under the prior law [^bc-1550b-buyout][^bc-1550b4-limits][^bc-1550d-goodcause][^sb1318-sec4-physician].
 
@@ -233,7 +233,7 @@ Because covenant enforcement carries the reformation and damages limits discusse
 
 "Actual or threatened misappropriation may be enjoined if the order does not prohibit a person from using general knowledge, skill, and experience that person acquired during employment."[^tutsa-injunction]
 
-That statutory carve-out for *general knowledge, skill, and experience* is important: a trade-secret injunction protects genuine secrets, not the ordinary expertise an employee carries to a new job [^tutsa-injunction]. Beyond an injunction, the Act also lets a claimant recover damages for misappropriation [^tutsa-damages]. A non-disclosure agreement complements these protections by contract, and the Act leaves contractual remedies in place whether or not they rest on trade-secret misappropriation [^tutsa-contract-remedies]. But an NDA is not a way around § 15.50: a confidentiality clause drafted so broadly that it effectively bars the former employee from working in the field invites a court to treat it as a non-compete and apply the Act's reasonableness test [^q13-bc-1550a-disguised].
+That statutory carve-out for *general knowledge, skill, and experience* is important: a trade-secret injunction protects genuine secrets, not the ordinary expertise an employee carries to a new job [^tutsa-injunction]. Beyond an injunction, the Act also lets a claimant recover damages for misappropriation [^tutsa-damages]. A non-disclosure agreement complements these protections by contract, and the Act leaves contractual remedies in place whether or not they rest on trade-secret misappropriation [^tutsa-contract-remedies]. But an NDA is not a way around § 15.50: a confidentiality clause drafted so broadly that it effectively bars the former employee from working in the field invites a court to treat it as a non-compete and apply the Act's reasonableness test [^q13-bc-1550a-disguised]. A separate statute voids any confidentiality or nondisclosure provision to the extent it prohibits a person from disclosing an act of sexual abuse, as the statute defines it, or related facts [^tx-cprc-129c-002-nda]. It reaches agreements signed before it took effect on September 1, 2025, unless a final declaratory judgment, no longer subject to appeal, declares the earlier provision enforceable [^tx-sb-835-earlier-nda].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -288,6 +288,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^tutsa-fees]: **Tex. Civ. Prac. & Rem. Code § 134A.005** — "The court may award reasonable attorney's fees to the prevailing party if: (1) a claim of misappropriation is made in bad faith; (2) a motion to terminate an injunction is made or resisted in bad faith; or (3) willful and malicious misappropriation exists." *Tex. Civ. Prac. & Rem. Code § 134A.005.* <https://statutes.capitol.texas.gov/Docs/CP/htm/CP.134A.htm>
 
+[^garcia-set-for-oral-argument]: **Supreme Court of Texas, docket for Garcia v. Dallas County Hospital District, No. 25-1077** — "This case has been set for oral argument at 9:00 a.m., February 9, 2027." *Supreme Court of Texas, No. 25-1077, Case Events (Sept. 4, 2026).* <https://search.txcourts.gov/Case.aspx?cn=25-1077&coa=cossup>
+
+[^garcia-fees-recovered-under-chapter-38]: **Garcia v. Dallas County Hospital District** — "Parkland sought and recovered its attorneys’ fees under Chapter 38 of the Texas Civil Practice and Remedies Code, which permits the recovery of attorneys’ fees in conjunction with a claim for breach of contract." *Garcia v. Dallas Cnty. Hosp. Dist., No. 05-23-01295-CV, slip op. at 31 (Tex. App. Dallas Oct. 28, 2025) (op. on reh’g).* <https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=72e41e3a-f396-4454-871f-fe5ead3b914c&coa=coa05&DT=Opinion&MediaID=df72e83a-9985-41af-9ac8-e60f162d4fe8>
+
+[^garcia-fee-preemption-not-covenant]: **Garcia v. Dallas County Hospital District** — "Accordingly, we conclude that Section VII is not a covenant not to compete within the meaning of section 15.52, so that section does not apply." *Garcia v. Dallas Cnty. Hosp. Dist., No. 05-23-01295-CV, slip op. at 31–32 (Tex. App. Dallas Oct. 28, 2025) (op. on reh’g), review granted, No. 25-1077 (Tex. Sept. 4, 2026).* <https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=72e41e3a-f396-4454-871f-fe5ead3b914c&coa=coa05&DT=Opinion&MediaID=df72e83a-9985-41af-9ac8-e60f162d4fe8>
+
 [^bc-1550b-buyout]: **Tex. Bus. & Com. Code § 15.50** — "the covenant must provide for a buyout of the covenant by the physician in an amount that is not greater than the physician's total annual salary and wages at the time of termination of the contract or employment;" *Tex. Bus. & Com. Code § 15.50(b)(2).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
 
 [^bc-1550b4-limits]: **Tex. Bus. & Com. Code § 15.50** — "(A) expire not later than the one-year anniversary of the date the contract or employment has been terminated; (B) limit the geographical area subject to the covenant to no more than a five-mile radius from the location at which the physician primarily practiced before the contract or employment terminated; and (C) have terms and conditions clearly and conspicuously stated in writing." *Tex. Bus. & Com. Code § 15.50(b)(4).* <https://statutes.capitol.texas.gov/Docs/BC/htm/BC.15.htm>
@@ -334,11 +340,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^tutsa-contract-remedies]: **Tex. Civ. Prac. & Rem. Code § 134A.007** — "This chapter does not affect: (1) contractual remedies, whether or not based upon misappropriation of a trade secret" *Tex. Civ. Prac. & Rem. Code § 134A.007(b).* <https://statutes.capitol.texas.gov/Docs/CP/htm/CP.134A.htm>
 
+[^tx-cprc-129c-002-nda]: **Tex. Civ. Prac. & Rem. Code § 129C.002** — "Any provision of a nondisclosure or confidentiality agreement or nondisclosure or confidentiality provision of an employment agreement, settlement agreement, or any other agreement is void and unenforceable as against the public policy of this state to the extent the provision prohibits a person, including a party, from disclosing an act of sexual abuse or facts related to an act of sexual abuse to any other person. Nothing in this section may be construed to prohibit a person, including a party, from agreeing to keep confidential any other provision of a settlement agreement, including the amount or payment terms of a settlement." *Tex. Civ. Prac. & Rem. Code § 129C.002.* <https://tcss.legis.texas.gov/resources/CP/htm/CP.129C.htm>
+
+[^tx-sb-835-earlier-nda]: **Tex. S.B. 835 (Trey's Law), § 3** — "(a) Subject to Subsection (b) of this section, the change in law made by this Act applies to an agreement entered into before, on, or after the effective date of this Act. (b) A person, including a party, may not enforce or attempt to enforce an agreement or a provision of an agreement described by Section 129C.002, Civil Practice and Remedies Code, as added by this Act, entered into before the effective date of this Act unless the person obtains a declaratory judgment under Chapter 37, Civil Practice and Remedies Code, that is final and not subject to appeal and declares that the agreement or provision is enforceable. SECTION 4. This Act takes effect September 1, 2025." *Act of May 26, 2025, 89th Leg., R.S., ch. 777 (S.B. 835), §§ 3–4.* <https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00835F.htm>
+
 [^dtsa-notice-duty]: **Defend Trade Secrets Act — employer notice requirement, 18 U.S.C. § 1833(b)(3)(A)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

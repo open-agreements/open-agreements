@@ -2,7 +2,7 @@
 jurisdiction: "Victoria, Australia"
 slug: victoria
 countryCode: AU
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/victoria · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/au/victoria · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Compete Enforceability in Victoria[^about]
 
@@ -37,7 +37,7 @@ In Victoria a post-employment non-compete is presumptively void as a restraint o
 | **Restriction extended during a breach?** | Untested; Australian courts treat rolling or indefinite restraints with suspicion and generally prefer damages over extending an injunction. |
 | **Maximum length set by law** | No statutory cap; reasonableness is judged case by case and tested as at the date of the contract, and longer periods and wider areas attract closer scrutiny. |
 
-## Are employee non-competes enforceable in Victoria? {#enforceability}
+## Are employee non-competes enforceable in Victoria? {#employee-non-compete-enforceability}
 
 **Short answer.** Only so far as they are reasonable. A post-employment non-compete is treated as a restraint of trade, which the courts presume is void as contrary to public policy unless the employer shows it goes no further than is reasonably necessary to protect a legitimate business interest [^just-presumed-void]. The starting point is presumptive invalidity, and the burden sits with the employer to justify the clause [^lindner-prima-facie].
 
@@ -67,7 +67,7 @@ Two parts have to be satisfied before a court will sever. The impugned part must
 
 *Just Group Ltd v Peck* shows that even a multi-limb restraint can fail this analysis: the Court of Appeal declined to sever the offending parts and dismissed the appeal, because severing the clause down to what the employer wanted would have amounted to making a new agreement for the parties [^just-no-new-agreement-cascade].
 
-## What legitimate interest must an employer show to enforce a Victorian non-compete? {#legitimate-interest}
+## What legitimate interest must an employer show to enforce a Victorian non-compete? {#protectable-interests}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because the new employer is a rival; it must be prepared to face that competition if it comes [^lindner-face-competition-interest]. The interests the law recognises are the employer's trade connection with its customers and the goodwill of the business — together with genuine trade secrets and confidential information. In *Wallis Nominees (Computing) Pty Ltd v Pickett* the Court of Appeal found that the employer did have a legitimate interest in its goodwill in its customers — its customer connections, which may include knowledge of and influence over its customers [^wallis-customer-connection] — even though it went on to hold the particular clause unreasonable. An employee's own general skill, experience, and know-how are the employee's to use.
 
@@ -104,7 +104,7 @@ This is grounded in equity as well as contract. A party seeking an injunction to
 >
 > The employer already bears the onus of proving the restraint reasonable before any question of its own breach arises [^lindner-onus-breach]. On top of that, an employer that terminates abruptly — without giving contractual notice or paying in lieu — or that otherwise repudiates the contract risks losing the very restraint it wants to rely on, because a restraint clause is not enforceable against an employee whose employment ends through the employer's wrongful conduct [^crowe-holding]. Before suing to enforce a covenant, confirm that the termination itself complied with the contract.
 
-## Does a Victorian non-compete pause or extend if the employee breaches? {#tolling}
+## Does a Victorian non-compete pause or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No settled Victorian authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Because the existence of a legitimate interest is assessed as at the date the contract was entered into [^wallis-assessed-at-time-tolling], and reasonableness is generally tested by reference to that date, a clause that automatically lengthens the restraint depending on the employee's later conduct may sit uneasily with the way Victorian courts test validity.
 

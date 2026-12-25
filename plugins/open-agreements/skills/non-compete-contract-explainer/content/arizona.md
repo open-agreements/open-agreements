@@ -2,7 +2,7 @@
 jurisdiction: "Arizona"
 slug: arizona
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/arizona · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/arizona · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/arizona.
@@ -91,7 +91,7 @@ A clause in which the parties authorize an Arizona court to modify an unreasonab
 
 For a clause-by-clause pass over a specific agreement against these drafting rules, the [Arizona non-compete reviewer checklist](/checklists/non-compete/us/arizona) walks the full covenant suite item by item with each requirement's force level.
 
-## What non-compete rules apply to physicians in Arizona? {#physician-rules}
+## What non-compete rules apply to physicians in Arizona? {#physician-non-competes}
 
 **Short answer.** Physician non-competes are not categorically void, but they face heightened scrutiny. In *Farber*, the Arizona Supreme Court held that physician covenants must be strictly construed for reasonableness because of the public interest in patients' ability to choose their doctor, and it refused to enforce the covenant before it on public-policy grounds [^q4-farber-strict][^q4-farber-publicpolicy].
 
@@ -105,7 +105,7 @@ But *Farber* makes clear that the public's interest weighs heavily, and that clo
 
 A physician clause survives here only where the practice restraint is confined to a narrow radius and a short term, drawn to preserve patient access and continuity of care. Physician covenants are not categorically void — Arizona rejects the argument that all physician non-competes are unenforceable as against public policy [^q4-phoenix-notvoid] — but each one is strictly construed for reasonableness in light of the great public policy interest involved, and where the public interest in patients' ability to choose their doctor outweighs the employer's protectable interest, the covenant is not enforced [^q4-farber-strict][^q4-farber-publicpolicy]. No enacted Arizona statute bans health-care non-competes, so the reasonableness limit — not any statutory cap — controls the radius and term.
 
-## Can Arizona broadcast employees be required to sign non-competes? {#broadcast-employees}
+## Can Arizona broadcast employees be required to sign non-competes? {#broadcast-industry}
 
 **Short answer.** No. Arizona has one statutory non-compete ban, and it covers broadcast employees. Under A.R.S. § 23-494, it is unlawful for a television or radio station or network to require a current or prospective employee to agree to a noncompete clause as a condition of employment [^q5-ars-23-494-prohibition].
 
@@ -131,7 +131,7 @@ A federal court applying Arizona law reached the same result in *Compass Bank v.
 
 A covenant an existing at-will employee signs after employment has commenced needs no separate payment, raise, or promotion — continued at-will employment is itself sufficient consideration [^q6-mattison-consideration][^q6-compass-continued]. Adequate consideration establishes only that the covenants are supported, not that they are reasonable; each covenant must still independently satisfy the reasonableness analysis on time, territory, and scope.
 
-## Are confidentiality and non-solicitation covenants treated as non-competes in Arizona? {#nonsolicitation-confidentiality}
+## Are confidentiality and non-solicitation covenants treated as non-competes in Arizona? {#non-solicitation-confidentiality}
 
 **Short answer.** They can be. Arizona looks at the functional effect of a restraint, not its label. A confidentiality or non-solicitation covenant that is broad enough to operate as a practical bar on competition is analyzed as a non-compete and judged for reasonableness. In *Orca Communications Unlimited, LLC v. Noder*, the Court of Appeals held that an unlimited confidentiality covenant was unenforceable as the equivalent of a geographically unrestricted non-compete [^q7-orca-defacto].
 
@@ -332,7 +332,7 @@ A confidentiality definition that covers pay and working conditions without a ca
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

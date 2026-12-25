@@ -2,7 +2,7 @@
 jurisdiction: "New York"
 slug: new-york
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-11"
 human_reviewed_at: null
 next_review_due: "2026-12-08"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-york · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-york · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/new-york.
@@ -73,7 +73,7 @@ The strictly-necessary lane is narrow by design: it covers providing a service t
 
 Enforcement belongs to the Attorney General, who may sue any person within or outside the state for injunctions, restitution, disgorgement — including destruction of unlawfully obtained data — damages, and civil penalties of up to five thousand dollars per violation [^q4-remedies]. The Attorney General published implementation guidance in 2025 signaling enforcement discretion for good-faith compliance while formal rules under the act remain outstanding, but the statute itself is in force and per-violation exposure across a youth user base scales quickly. Note the act's relationship to federal law: for under-13 users it harmonizes with COPPA rather than displacing it, so a COPPA-compliant program is the starting point, not the finish line, for a New York audience that includes teenagers.
 
-## What privacy rights and opt-outs do New York consumers have? {#consumer-rights-opt-outs}
+## What privacy rights and opt-outs do New York consumers have? {#consumer-rights}
 
 **Short answer.** New York does not give adult consumers a general state-law right to access, delete, correct, or port personal data, a general sale opt-out, or a general universal-opt-out-signal right. The state-specific choice regime is targeted to covered users under 18: for users 13 through 17, processing that is not strictly necessary requires informed consent collected through the CDPA's prescribed request or device-signal path [^q5-consent], and the sale of covered users' personal data is prohibited except as provided in § 899-jj [^q5-sale-ban].
 

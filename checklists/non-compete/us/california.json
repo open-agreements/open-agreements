@@ -280,7 +280,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#define-restricted-period",
-        "requirementGuidance": "The umbrella defined term has a shorter reach in California — the void covenants never get a clock — but it still disciplines whatever survives: a finite confidentiality term for non-secret information and, if the parties take the risk, an employee non-solicit. Confirm every surviving duration references one auditable definition instead of running on its own.",
+        "requirementGuidance": "The umbrella defined term has a shorter reach in California — the void covenants never get a clock — but it still disciplines whatever survives: a confidentiality term for non-secret information and, if the parties take the risk, an employee non-solicit. Confirm every surviving duration references one auditable definition instead of running on its own.",
         "variants": [],
         "sources": []
       },
@@ -423,7 +423,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.9",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#define-termination-of-employment",
-        "requirementGuidance": "Verify the trigger treats resignation, dismissal, and the end of a fixed term identically. The clocks that survive in California — the finite confidentiality term and any retained non-solicit — all start at this event, and an ambiguous trigger leaves the only enforceable durations on the page unanchored.",
+        "requirementGuidance": "Define termination of employment to include resignation, dismissal, and the end of a fixed employment term. Check that any clause measuring a period from termination uses that definition.",
         "variants": [],
         "sources": []
       },
@@ -512,7 +512,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -521,11 +521,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#state-confidentiality-duration",
-        "requirementGuidance": "Give ordinary, non-secret confidential information its own finite term. In California a perpetual lid on everything the worker ever learned is more than untidy drafting — paired with a broad definition, it is the pattern courts have condemned as a non-compete in disguise, voiding the provisions outright. The two-track structure keeps status-bounded protection where the law supports it and a sunset everywhere else.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. We found no California case or statute that requires an end date. The template's default lasts as long as the information remains confidential. Keep the definition narrow. A California court refused to enforce confidentiality provisions so broad that they barred the employee from working in his field.",
         "variants": [],
         "sources": [
           {
@@ -1004,7 +1004,7 @@
         "sectionId": "survival",
         "itemNumber": "14.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/california#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each post-separation clock checkable on its own: perpetual for trade secrets, finite for other confidential information, and whatever the parties dared for a retained non-solicit. In California a bundled survival clause has one extra failure mode worth scanning for — quietly extending obligations that were void from the start, which keeps dead clauses looking alive to the next reader of the file.",
+        "requirementGuidance": "Per-covenant survival keeps each post-separation clock checkable on its own: trade secrets for as long as they qualify as trade secrets, the agreed duration for other confidential information, and whatever the parties dared for a retained non-solicit. In California a bundled survival clause has one extra failure mode worth scanning for — quietly extending obligations that were void from the start, which keeps dead clauses looking alive to the next reader of the file.",
         "variants": [],
         "sources": []
       },

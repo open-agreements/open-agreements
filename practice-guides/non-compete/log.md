@@ -1,5 +1,11 @@
 # Non Compete Update Log
 
+## 2026-12-23
+* **Update**: One way of browsing guides, templates and law surveys, grouped by subject (da76bd0)
+
+## 2026-12-14
+* **Update**: Preserve historical question IDs across guide and citation links (137d26e)
+
 ## 2026-12-10
 * **Update**: Resolve independent review of reader wording and downstream projections (026c4a2)
 * **Update**: Cite interim injunction hardship and Commonwealth tolling sources (0b07451)

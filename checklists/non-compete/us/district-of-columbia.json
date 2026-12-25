@@ -586,7 +586,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -595,11 +595,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#state-confidentiality-duration",
-        "requirementGuidance": "Give non-trade-secret confidential information its own finite term. The two-track structure also protects the clause's statutory footing in the District: the carve-out shelters restrictions on the employer's confidential and proprietary information, and a perpetual lid on everything the worker knows is the drafting pattern most likely to be read as preventing competitive employment altogether — taking the clause outside the carve-out it depends on.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. We found no D.C. case or statute that requires an end date. The template's default lasts as long as the information remains confidential. Keep the definition to the employer's confidential or proprietary information, which the non-compete statute lets an employer protect.",
         "variants": [],
         "sources": [
           {
@@ -1176,7 +1176,7 @@
         "sectionId": "survival",
         "itemNumber": "15.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/district-of-columbia#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps every post-separation clock independently checkable: perpetual for trade secrets, finite for other confidential information, and a calendar-day count from separation for any lawful non-compete. In the District a bundled survival clause has a specific failure mode worth scanning for — quietly carrying a void covenant forward so it keeps casting a shadow over a worker the statute freed.",
+        "requirementGuidance": "Per-covenant survival keeps every post-separation clock independently checkable: trade secrets for as long as they qualify as trade secrets, the agreed duration for other confidential information, and a calendar-day count from separation for any lawful non-compete. In the District a bundled survival clause has a specific failure mode worth scanning for — quietly carrying a void covenant forward so it keeps casting a shadow over a worker the statute freed.",
         "variants": [],
         "sources": []
       },

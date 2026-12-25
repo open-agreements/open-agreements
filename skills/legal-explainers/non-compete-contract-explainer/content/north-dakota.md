@@ -2,7 +2,7 @@
 jurisdiction: "North Dakota"
 slug: north-dakota
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-dakota · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/north-dakota · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/north-dakota.
@@ -85,7 +85,7 @@ North Dakota's jurisdiction-by-agreement statute also gives a court room to refu
 >
 > For an employee who primarily lives and works in North Dakota, a foreign choice-of-law or forum-selection clause does not survive where its natural result is enforcing a non-compete against North Dakota work: the North Dakota Supreme Court refused to honor exactly that South Dakota clause because it would route around § 9-08-06 [^osborne-choice-forum-unenforceable]. The foreign-forum statute independently lets a North Dakota court decline an exclusive out-of-state forum whose enforcement would be unfair or unreasonable, so an out-of-state law-and-forum pair copied from a national form is measured against a public policy it cannot contract past [^north-dakota-foreign-forum-unreasonable].
 
-## Are customer non-solicitation covenants enforceable in North Dakota? {#customer-nonsolicits}
+## Are customer non-solicitation covenants enforceable in North Dakota? {#customer-non-solicitation}
 
 **Short answer.** Usually no. North Dakota treats post-employment customer non-solicitation and customer-replacement clauses as restraints on trade when they restrict the worker's lawful business [^warner-customer-restriction-void].
 
@@ -96,7 +96,7 @@ North Dakota's jurisdiction-by-agreement statute also gives a court room to refu
 >
 > A North Dakota customer covenant drafted as a substitute non-compete carries the same exposure as the ban it stands in for: where the real concern is confidential customer information, trade-secret and confidentiality tools reach it, while a post-employment ban on doing business with customers is a restraint the statute voids [^warner-trade-secret-rationale].
 
-## Are employee or anti-raiding non-solicits enforceable in North Dakota? {#employee-nonsolicits}
+## Are employee or anti-raiding non-solicits enforceable in North Dakota? {#employee-non-solicitation}
 
 **Short answer.** A narrow anti-raiding covenant can be enforceable. *Warner* upheld the possibility of a clause barring a former agent from soliciting or influencing another employee to leave for the new agency [^warner-employee-nonsolicit-not-void].
 
@@ -115,7 +115,7 @@ North Dakota also recognizes a separate duty during employment. An employee may 
 
 The rule matters for bonus, deferred compensation, termination pay, and liquidated-damages drafting. North Dakota looks at practical restraint, not only whether the clause expressly forbids the work. If the clause imposes a penalty for competing after employment, it is vulnerable under § 9-08-06 [^earthworks-penalty-restraint].
 
-## How are physician and healthcare non-competes treated in North Dakota? {#physician-healthcare-noncompetes}
+## How are physician and healthcare non-competes treated in North Dakota? {#health-care-providers}
 
 **Short answer.** Section 9-08-06 applies to physician and healthcare restraints. *Spectrum* voided restraints that blocked physicians from future hospital employment and contracting [^spectrum-physician-negotiation-protected].
 
@@ -134,7 +134,7 @@ The core employee rule did not become a balancing test. The opening clause still
 >
 > The statute’s geographic and, for goodwill sales, duration requirements apply within the applicable exception. Ordinary employee non-competes still fall under the general prohibition [^north-dakota-current-owner-exceptions].
 
-## What alternatives do North Dakota employers have? {#employer-alternatives}
+## What alternatives do North Dakota employers have? {#alternatives}
 
 **Short answer.** Employers should use trade-secret, confidentiality, invention-assignment, return-of-property, and during-employment loyalty tools instead of post-employment competition bans [^north-dakota-trade-secret-injunction].
 
@@ -223,7 +223,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

@@ -2,7 +2,7 @@
 jurisdiction: "New Jersey"
 slug: new-jersey
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-jersey · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-jersey · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # New Jersey Consumer Privacy Law (NJDPA)[^about]
 
@@ -36,11 +36,11 @@ The New Jersey Data Privacy Act gives New Jersey consumers rights over their per
 | **Can consumers sue?** | No |
 | **Privacy policy rule** | Policy contents fixed by law |
 | **Consent for sensitive data?** | Consent required first |
-| **Browser opt-out signals?** | Not required |
+| **Browser opt-out signals?** | Must be honored |
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's |
 | **Who enforces it?** | New Jersey Attorney General, through the Division of Consumer Affairs (exclusive) |
 
-## Does the New Jersey Data Privacy Act apply to your business? {#does-njdpa-apply}
+## Does the New Jersey Data Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** It turns on consumer volume, not overall revenue. The NJDPA applies to controllers that do business in New Jersey or target its residents and that, in a calendar year, control or process the personal data of at least 100,000 consumers (setting aside data used only to complete a payment), or at least 25,000 consumers while deriving any revenue or a discount from selling personal data [^stat-166-5-apply]. Several categories of regulated data and entities — including GLBA-regulated financial institutions and HIPAA-covered health information — fall outside the law entirely [^stat-166-13-exempt]. One duty reaches below those thresholds: since June 30, 2026, the ban on selling sensitive data applies to every individual or entity, whatever the number of consumers whose data it handles [^stat-166-12-sale-any-volume].
 
@@ -58,7 +58,7 @@ For a template privacy policy, section 56:8-166.6 is the content checklist. The 
 
 Section 56:8-166.16 specifies the required terms: the processing instructions the processor is bound by, including the nature and purpose of processing; the type of data and the duration; a duty of confidentiality for everyone handling the data; deletion or return of data at the controller's direction when services end; the information needed to demonstrate compliance; cooperation with the controller's assessments and inspections (or an annual independent audit at the processor's expense); and a requirement that any subcontractor be bound by written contract to the same obligations. A separate provision (section 56:8-166.15) sets out the exceptions that let a controller or processor still comply with other laws, respond to legal process, and run ordinary internal operations. A compliant template DPA tracks each of these. The statute is also blunt about who bears the risk: a person that processes outside the controller's instructions is treated as a controller for that processing, and no contract can shift the liabilities the law assigns by role.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** Yes. A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead handle the data in accordance with the federal Children's Online Privacy Protection Act [^stat-166-12-consent]. Consent does not permit a sale: since June 30, 2026, a controller may not sell sensitive data at all, and that ban applies to every individual or entity regardless of how many consumers' data it handles [^stat-166-12-sale]. Sensitive data includes data revealing race or ethnicity, religious beliefs, a health condition or diagnosis, financial account credentials, sex life or sexual orientation, citizenship or immigration status, or status as transgender or non-binary; genetic or biometric data used to identify a person; data collected from a known child; and precise geolocation [^stat-166-4-sensitive].
 
@@ -74,7 +74,7 @@ What makes New Jersey distinctive is the enforcement channel: rather than a free
 
 [^stat-166-5-apply]: **N.J.S.A. 56:8-166.5** — "the provisions of P.L.2023, c.266 (C.56:8-166.4 et seq.) shall only apply to controllers that conduct business in the State or produce products or services that are targeted to residents of the State, and that during a calendar year either: a. control or process the personal data of at least 100,000 consumers, excluding personal data processed solely for the purpose of completing a payment transaction; or b. control or process the personal data of at least 25,000 consumers and the controller derives revenue, or receives a discount on the price of any goods or services, from the sale of personal data." *N.J.S.A. 56:8-166.5.* <https://pub.njleg.gov/bills/2022/PL23/266_.PDF>
 
-[^stat-166-13-exempt]: **N.J.S.A. 56:8-166.13** — "a financial institution, data, or an affiliate of a financial institution that is subject to Title V of the federal ‘Gramm-Leach-Bliley Act,’ 15 U.S.C. s.6801 et seq., and the rules and implementing regulations promulgated thereunder;" *N.J.S.A. 56:8-166.13(b).* <https://pub.njleg.gov/bills/2022/PL23/266_.PDF>
+[^stat-166-13-exempt]: **N.J.S.A. 56:8-166.13** — "10. Nothing in P.L.2023, c.266 (C.56:8-166.4 et seq.) shall apply to: a. protected health information collected by a covered entity or business associate subject to the privacy, security, and breach notification rules issued by the United States Department of Health and Human Services, Parts 160 and 164 of Title 45 of the Code of Federal Regulations, established pursuant to the ‘Health Insurance Portability and Accountability Act of 1996,’ Pub.L.104-191, and the ‘Health Information Technology for Economic and Clinical Health Act,’42 U.S.C. s.17921 et seq.; b. a financial institution, data, or an affiliate of a financial institution that is subject to Title V of the federal ‘Gramm-Leach-Bliley Act,’ 15 U.S.C. s.6801 et seq., and the rules and implementing regulations promulgated thereunder; c. the secondary market institutions identified in 15 U.S.C. s.6809(3)(D) and 12 C.F.R. s.1016.3(l)(3)(iii); d. an insurance institution subject to P.L.1985, c.179 (C.17:23A-1 et seq.); e. the sale of a consumer’s personal data by the New Jersey Motor Vehicle Commission that is permitted by the federal ‘Drivers' Privacy Protection Act of 1994,’ 18 U.S.C. s.2721 et seq.; f. personal data collected, processed, sold, or disclosed by a consumer reporting agency, as defined in 15 U.S.C. s.1681a(f), if the collection, processing, sale, or disclosure of the personal data is limited, governed, and collected, maintained, disclosed, sold, communicated, or used only as authorized by the federal ‘Fair Credit Reporting Act,’ 15 U.S.C. s.1681 et seq., and implementing regulations; g. any State agency as defined in section 2 of P.L.1971, c.182 (C.52:13D-13), any political subdivision, and any division, board, bureau, office, commission, or other instrumentality created by a political subdivision;" *N.J.S.A. 56:8-166.13(a)–(g).* <https://pub.njleg.gov/bills/2022/PL23/266_.PDF>
 
 [^stat-166-12-sale-any-volume]: **N.J.S.A. 56:8-166.12(a)(6), as amended by P.L.2026, c.25 (approved and effective June 30, 2026)** — "(4) not process sensitive data concerning a consumer without first obtaining the consumer's consent, or, in the case of the processing of personal data concerning a known child, without processing such data in accordance with COPPA; (5) not process personal data in violation of the laws of this State and federal laws that prohibit unlawful discrimination against consumers; (6) not sell sensitive data, which shall apply to all individuals or legal entities regardless of the number of consumers whose data the individual or entity controls or processes;" *N.J.S.A. 56:8-166.12(a)(4)–(6), as amended by P.L.2026, c.25, § 1.* <https://pub.njleg.state.nj.us/Bills/2026/AL26/25_.HTM>
 

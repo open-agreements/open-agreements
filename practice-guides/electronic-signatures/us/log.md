@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-13
+* **Update**: Clarify signature guide openings, Guam status and the CNMI mandamus citation (91b8b62)
+* **Update**: Batch electronic signature guides for DC and five territories with canonical URL validation (b2adc60)
+* **Update**: Use legislative originals and opinion text in territorial signature guides (c5207e6)
+* **Update**: Clarify proof of Puerto Rico consumer consent and identify CNMI case authority (d0bff16)
+
 ## 2026-12-11
 * **Update**: Refresh Indiana signing guide against current main (0347b66)
 * **Update**: Refresh Pennsylvania signing guide against current main (05db627)

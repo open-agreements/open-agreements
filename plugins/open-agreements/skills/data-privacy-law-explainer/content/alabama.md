@@ -2,7 +2,7 @@
 jurisdiction: "Alabama"
 slug: alabama
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-11"
 human_reviewed_at: null
 next_review_due: "2026-12-08"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/alabama · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/alabama · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/alabama.
@@ -52,7 +52,7 @@ The APDPA is currently citable as the session law, Ala. Act No. 2026-552. Two st
 
 For the period before May 1, 2027, an Alabama-facing privacy program looks like a no-comprehensive-statute state: the breach act sets the security and notification duties, the Deceptive Trade Practices Act reaches false or misleading privacy statements, and the rest rides federal law — FTC Act § 5 for deceptive or unfair practices generally, the Gramm-Leach-Bliley Act for financial institutions, HIPAA for covered health entities, and COPPA for services directed to children under 13. A program built to that overlay now upgrades, rather than restarts, when the APDPA arrives.
 
-## Will Alabama's new privacy law apply to your business? {#does-apdpa-apply}
+## Will Alabama's new privacy law apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** Starting May 1, 2027 — only if you clear an unusual two-part gate. The APDPA applies to persons that conduct business in Alabama or target products or services to its residents and that either control or process the personal data of more than 25,000 consumers (excluding data processed solely to complete a payment transaction) or derive more than 25 percent of gross revenue from the sale of personal data [^apdpa-thresholds]. But an entity-level exemption then removes any business with fewer than 500 employees — and any nonprofit with fewer than 100 — provided it does not engage in the sale of personal data [^apdpa-small-business].
 

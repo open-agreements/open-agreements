@@ -2,7 +2,7 @@
 jurisdiction: "Georgia"
 slug: georgia
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/georgia · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/georgia · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Georgia[^about]
 
@@ -92,7 +92,7 @@ The seller category reaches further than a classic sale of a company. The Act co
 
 Because these presumptions are rebuttable, a covenant within the safe harbor can still be attacked as unreasonable in geography or scope, and a covenant beyond it can still be defended — but the burden flips with the time period.
 
-## Does a Georgia non-compete need an express geographic territory? {#geography}
+## Does a Georgia non-compete need an express geographic territory? {#express-geographic-limit}
 
 **Short answer.** No. In *North American Senior Benefits, LLC v. Wimmer*, decided September 4, 2024, the Supreme Court of Georgia held that O.C.G.A. § 13-8-53(a) does not require an express geographic term and reversed the Court of Appeals' contrary rule; geographic reasonableness is instead assessed in context [^q4-wimmer-no-express-term][^q4-grca-13-8-56-geography].
 
@@ -109,7 +109,7 @@ The statute supports an implied-geography approach. O.C.G.A. § 13-8-56 supplies
 >
 > A Georgia covenant does not fail merely for lack of an express territory, and one that states a territory is not automatically safe. After *Wimmer*, geographic scope is judged for overall reasonableness under O.C.G.A. § 13-8-56, so an unreasonably broad express territory remains vulnerable, and a covenant with no stated territory stands or falls on whether its actual reach is reasonable [^q4-wimmer-no-express-term][^q4-grca-13-8-56-geography].
 
-## Are customer non-solicitation covenants treated differently in Georgia? {#customer-nonsolicit}
+## Are customer non-solicitation covenants treated differently in Georgia? {#customer-non-solicitation}
 
 **Short answer.** Yes. O.C.G.A. § 13-8-53(b) lets an employer restrict solicitation of customers with whom the employee had material contact, and it expressly says no geographic term is required. The Act defines material contact narrowly, focusing on customers the employee actually dealt with or learned about [^q5-grca-13-8-53b-customer][^q5-grca-13-8-51-material-contact].
 
@@ -126,7 +126,7 @@ The leverage in a customer non-solicit is the definition of *material contact*. 
 >
 > A Georgia customer non-solicitation covenant reaches only material-contact customers, not the employer's entire customer base. O.C.G.A. § 13-8-53(b) confines these covenants to customers the employee actually dealt with and to competitive products or services, so a clause sweeping in the whole customer list is measured against the Act's reasonableness standard and exposed as overbroad [^q5-grca-13-8-53b-customer][^q5-grca-13-8-51-material-contact].
 
-## Are employee non-recruitment and no-hire covenants governed by the GRCA? {#employee-nonsolicit}
+## Are employee non-recruitment and no-hire covenants governed by the GRCA? {#employee-non-solicitation}
 
 **Short answer.** Yes. In *Belt Power, LLC v. Reed*, the Court of Appeals held that the covenants at issue fell within the GRCA, and in *Wimmer* the Supreme Court applied § 13-8-53(a) to a two-year employee non-recruitment provision — so these covenants are analyzed under the Act and, after *Wimmer*, do not require an express geographic term [^q6-beltpower-grca][^q6-wimmer-nonrecruit].
 
@@ -217,7 +217,7 @@ That said, the GRCA's broad remedies provision lets courts enforce a covenant by
 >
 > A Georgia covenant that banks on time added after its stated end date is on uncertain ground. In *Daneshgari v. Patriot Towing Services*, the Court of Appeals reversed a trial court for extending an injunction past the contractual expiration of a non-compete — even against a party violating the injunction — because Georgia precedent rejects equitable extension of a covenant's period [^q10-daneshgari-no-extend][^q10-daneshgari-equity]. Whether a self-executing contractual tolling clause fares any better is undecided, so the stated end date functions as the real one, and the protection that holds comes from prompt enforcement inside the term rather than from a clause purporting to stretch the restraint past its expiration.
 
-## How do confidentiality and trade-secret protections compare to a Georgia non-compete? {#confidentiality-trade-secrets}
+## How do confidentiality and trade-secret protections compare to a Georgia non-compete? {#trade-secrets-confidentiality}
 
 **Short answer.** They are available and not subject to the non-compete limits. O.C.G.A. § 13-8-53(e) provides that confidentiality and trade-secret obligations are not limited in time or geography for as long as the information stays confidential or qualifies as a trade secret, and § 13-8-53(a) treats a nondisclosure-of-confidential-information provision as distinct from a post-employment competition restraint, so it sits outside the employee-category gate [^q11-grca-13-8-53e-confidentiality][^q11-grca-13-8-53a-carveout].
 
@@ -227,12 +227,14 @@ For information-protection interests, a confidentiality covenant is often the be
 
 The Act also recognizes trade secrets and valuable confidential information as legitimate business interests in their own right, which means a well-drafted confidentiality program can protect the same competitive concerns a non-compete addresses, while remaining enforceable against rank-and-file employees who could not be bound by a non-compete.
 
+A separate Georgia statute voids a confidentiality term in any agreement, whatever its date, to the extent it bars a person from disclosing childhood sexual abuse, as O.C.G.A. § 9-3-33.1 defines it, or related facts [^ga-child-abuse-nda-void][^ga-child-abuse-nda-any-date]. No one may enforce or attempt to enforce such a term without first obtaining a declaratory judgment, final and no longer subject to appeal, that it is enforceable [^ga-child-abuse-nda-judgment].
+
 > [!CAUTION]
 > **Drafting note.**
 >
 > Confidentiality and trade-secret covenants protect information interests even against employees outside the non-compete categories. O.C.G.A. § 13-8-53(e) lets these obligations run for as long as the information stays confidential, without the durational or category limits that apply to non-competes, so an information interest a non-compete cannot reach is still protectable through a confidentiality covenant [^q11-grca-13-8-53e-confidentiality].
 
-## Are physician and other healthcare non-competes enforceable in Georgia? {#healthcare-physicians}
+## Are physician and other healthcare non-competes enforceable in Georgia? {#physician-non-competes}
 
 **Short answer.** Yes, under the same GRCA rules. Georgia has no special statutory ban on physician non-competes; a physician is typically a *professional* under O.C.G.A. § 13-8-51, so a reasonable covenant is enforceable on the ordinary reasonableness terms. Because the legislature could change this, the area is worth monitoring [^q12-grca-13-8-51-professional][^q12-grca-13-8-53a-physician].
 
@@ -342,6 +344,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q11-grca-13-8-53a-carveout]: **O.C.G.A. § 13-8-53** — "However, enforcement of contracts that restrict competition after the term of employment, as distinguished from a customer nonsolicitation provision, as described in subsection (b) of this Code section, or a nondisclosure of confidential information provision, as described in subsection (e) of this Code section, shall not be permitted against any employee who does not, in the course of his or her employment:" *O.C.G.A. § 13-8-53(a).* <https://www.legis.ga.gov/api/legislation/document/20112012/116863>
 
+[^ga-child-abuse-nda-void]: **O.C.G.A. § 9-11-63 (Ga. HB 1187, Act 448)** — "(a) Any provision of a nondisclosure or confidentiality agreement or nondisclosure or confidentiality provision of an employment agreement, settlement agreement, or any other agreement is void and unenforceable as against the public policy of this state to the extent the provision prohibits a person, including a party, from disclosing an act of childhood sexual abuse, as defined by subsections (a) and (b) of Code Section 9-3-33.1, or facts related to an act of childhood sexual abuse to any other person. Nothing in this Code section may be construed to prohibit a person, including a party, from agreeing to keep confidential any other provision of a settlement agreement, including the amount or payment terms of a settlement." *O.C.G.A. § 9-11-63(a), as enacted by 2026 Ga. HB 1187, § 2.* <https://gov.georgia.gov/document/2026-signed-legislation/hb-1187/download>
+
+[^ga-child-abuse-nda-any-date]: **O.C.G.A. § 9-11-63 (Ga. HB 1187, Act 448)** — "(b) Subject to subsection (c) of this Code section, the change in law made by this Code section applies to an agreement entered into before, on, or after the effective date of this Code section." *O.C.G.A. § 9-11-63(b), as enacted by 2026 Ga. HB 1187, § 2.* <https://gov.georgia.gov/document/2026-signed-legislation/hb-1187/download>
+
+[^ga-child-abuse-nda-judgment]: **O.C.G.A. § 9-11-63 (Ga. HB 1187, Act 448)** — "(c) A person, including a party, may not enforce or attempt to enforce an agreement or a provision of an agreement that prevents disclosure of an act of childhood sexual abuse or facts related to an act of childhood sexual abuse to any other person unless the person obtains a declaratory judgment that is final and not subject to appeal and declares that the agreement or provision is enforceable." *O.C.G.A. § 9-11-63(c), as enacted by 2026 Ga. HB 1187, § 2.* <https://gov.georgia.gov/document/2026-signed-legislation/hb-1187/download>
+
 [^q12-grca-13-8-51-professional]: **O.C.G.A. § 13-8-51** — "'Professional' means an employee who has as a primary duty the performance of work requiring knowledge of an advanced type in a field of science or learning customarily acquired by a prolonged course of specialized intellectual instruction or requiring invention, imagination, originality, or talent in a recognized field of artistic or creative endeavor." *O.C.G.A. § 13-8-51(14).* <https://www.legis.ga.gov/api/legislation/document/20112012/116863>
 
 [^q12-grca-13-8-53a-physician]: **O.C.G.A. § 13-8-53** — "Notwithstanding any other provision of this chapter, enforcement of contracts that restrict competition during the term of a restrictive covenant, so long as such restrictions are reasonable in time, geographic area, and scope of prohibited activities, shall be permitted." *O.C.G.A. § 13-8-53(a).* <https://www.legis.ga.gov/api/legislation/document/20112012/116863>
@@ -354,7 +362,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

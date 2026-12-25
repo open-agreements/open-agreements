@@ -248,7 +248,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#define-trade-secrets",
-        "requirementGuidance": "Keep trade secrets defined separately from ordinary confidential information. The separate term lets trade-secret protection run as long as secrecy lasts while everything else gets a finite term, and it anchors the strongest protectable interest available to support the covenants — the specialized methods Pennsylvania courts have protected since the 1950s.",
+        "requirementGuidance": "Keep trade secrets defined separately from ordinary confidential information. The separate term lets trade-secret protection run as long as secrecy lasts while everything else gets its own term. Carefully guarded business methods can qualify as trade secrets.",
         "variants": [],
         "sources": [
           {
@@ -448,7 +448,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.11",
         "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#define-solicit-as-affirmative-conduct",
-        "requirementGuidance": "Pennsylvania reads solicitation as something the employee does, not something that happens to them. A 2026 Superior Court memorandum held that the verbs solicit, divert, and entice each require an affirmative act — so a worker who merely accepts business from clients who seek him out has not breached — and found a non-solicitation clause unenforceable as written because it had no geographic scope. The decision is non-precedential, but it applies settled reasonableness principles: define soliciting as affirmative outreach directed at covered customers, give the clause a geographic limit, and do not write a definition that quietly converts the clause into a ban on accepting work.",
+        "requirementGuidance": "Treat solicitation as something the employee does, not something that happens to them. A 2026 Superior Court memorandum held that the verbs solicit, divert, and entice each require an affirmative act — so a worker who merely accepts business from clients who seek him out has not solicited them — and found a non-solicitation clause unenforceable as written because it had no geographic scope. That decision is non-precedential, and the published Bell Fuel decision implied a territory for a customer clause that barred only solicitation. Do not rely on a court to supply the limit: define soliciting as affirmative outreach directed at covered customers, give the clause a geographic limit, and do not write a definition that quietly converts the clause into a ban on accepting work.",
         "variants": [],
         "sources": [
           {
@@ -468,12 +468,25 @@
             "authorityType": "case-law",
             "tier": "primary-source-backed",
             "title": "First National Trust Co. v. English",
-            "citation": "First National Trust Co. v. English, No. 1109 WDA 2025 (Pa. Super. Feb. 18, 2026) (non-precedential).",
+            "citation": "First National Trust Co. v. English, No. 1109 WDA 2025, slip op. at 33 (Pa. Super. Feb. 18, 2026) (non-precedential).",
             "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A02018-26m%20-%20106684106347494370.pdf",
-            "proposition": "English supports that a non-solicitation clause lacking any geographic scope is unenforceable as written.",
-            "verbatimQuote": "Thus, the non-solicitation clause is unenforceable as written.",
+            "proposition": "English finds the non-solicitation clause before it, which also barred accepting business, unenforceable as written after finding that it lacked any geographic scope.",
+            "verbatimQuote": "Initially, our review of the non-solicitation clause of Appellant’s employment agreements with English and Elliott confirms the lack of any geographic scope. See Complaint, 2/18/25, exh. 1. Thus, the non-solicitation clause is unenforceable as written.",
             "date": "2026-02-18",
             "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#src-pa-english-no-geo-defs"
+          },
+          {
+            "sourceId": "pa-bell-fuel-territory-defs",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Bell Fuel Corp. v. Cattolico",
+            "citation": "Bell Fuel Corp. v. Cattolico, 544 A.2d 450, 458 (Pa. Super. Ct. 1988).",
+            "url": "https://www.courtlistener.com/opinion/2180739/bell-fuel-corp-v-cattolico/",
+            "deepLink": "https://www.courtlistener.com/opinion/2180739/bell-fuel-corp-v-cattolico/#:~:text=Since%20the%20covenant%20only%20prohibits,Bell's%20actual%20customers%20are%20located.",
+            "proposition": "Bell Fuel reads an implied geographic limit, the territory of the employer's actual customers, into a customer covenant that barred soliciting customers but not competing generally.",
+            "verbatimQuote": "Since the covenant only prohibits Cattolico from soliciting customers (its prohibition of employee solicitation not being at issue here), and does not generally restrain Cattolico from engaging in any other activity or in any business that is competitive with Bell, the actual geographic scope of the covenant is easily determined to be the territory in which Bell's actual customers are located.",
+            "date": "1988-06-10",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#src-pa-bell-fuel-territory-defs"
           }
         ]
       },
@@ -631,7 +644,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -640,11 +653,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#state-confidentiality-duration",
-        "requirementGuidance": "Give ordinary confidential information its own finite term. Pennsylvania measures every restraint against what is reasonably necessary, and a perpetual lid on non-secret material is exactly the kind of unbounded obligation that draws an overbreadth attack — the two-track structure keeps the status-bounded duty where it belongs.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. A Pennsylvania appeals court rejected an employee's argument that a confidentiality duty was unenforceable because it had no time limit. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge.",
         "variants": [],
         "sources": []
       },
@@ -1086,7 +1099,7 @@
         "sectionId": "survival",
         "itemNumber": "15.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/pennsylvania#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite elsewhere. The discipline matters in Pennsylvania because each surviving restraint is measured on its own footing against the four-part test: a defensible customer non-solicit should not have its fate bundled with a shakier market-wide ban inside one undifferentiated survival clause.",
+        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. The discipline matters in Pennsylvania because each surviving restraint is measured on its own footing against the four-part test: a defensible customer non-solicit should not have its fate bundled with a shakier market-wide ban inside one undifferentiated survival clause.",
         "variants": [],
         "sources": []
       },

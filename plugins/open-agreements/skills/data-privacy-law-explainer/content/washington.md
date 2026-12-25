@@ -2,13 +2,13 @@
 jurisdiction: "Washington"
 slug: washington
 countryCode: US
-content_packaged_at: "2026-12-13"
-law_checked_through: "2026-06-11"
+content_packaged_at: "2026-12-24"
+law_checked_through: "2026-12-17"
 human_reviewed_at: null
-next_review_due: "2026-12-08"
+next_review_due: "2027-06-15"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/washington
 license: CC BY 4.0
-stale: true
+stale: false
 ---
 
 > [!IMPORTANT]
@@ -17,10 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/washington · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
-
-> [!WARNING]
-> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/washington.
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/washington · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Washington Consumer Privacy Law (My Health My Data Act)[^about]
 
@@ -53,7 +50,7 @@ There is no revenue floor. A *small business* — one that handles consumer heal
 
 Two older statutes round out the state framework. Chapter 19.375 RCW restricts enrolling a *biometric identifier* in a database for a commercial purpose without notice, consent, or an opt-out mechanism [^q1-biometric-enroll], and chapter 19.255 RCW requires any person or business doing business in Washington to notify residents when unsecured personal information is breached [^q1-breach-duty]. The breach statute is covered below; chapter 19.375 matters chiefly as an AG-only biometric contrast. Washington has no standalone direct-to-consumer genetic-testing privacy statute; genetic data is instead regulated as *consumer health data* under the MHMDA's definition [^q1-chd-definition].
 
-Washington came close to flipping to a comprehensive regime: the People's Privacy Act (House Bill 1671) would have imposed data-minimization duties and opt-in consent across all personal data, but it died in the House Appropriations Committee when the Legislature adjourned sine die on March 12, 2026. Sponsors are expected to try again, so the MHMDA-centered framework described here is what governs for now — and a program built to the MHMDA's consent-first architecture would already satisfy much of what a future omnibus law would likely ask.
+Washington has not enacted a comprehensive consumer-privacy statute, so the MHMDA-centered framework described here is what governs for now.
 
 ## What must your Washington consumer health data privacy policy contain? {#privacy-policy-contents}
 
@@ -119,7 +116,7 @@ The central open question for private suits is the CPA's injury element: plainti
 
 The breach statute carries its own, separate consumer remedy: an action to enforce chapter 19.255 may not be brought through the CPA's private-action section, but any consumer injured by a violation of that chapter may institute a civil action for damages directly under it [^q8-breach-pra]. So a notification failure adds direct consumer-suit exposure on top of the Attorney General's parens patriae authority.
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Washington. This article synthesizes Washington primary law and is not legal advice from a Washington-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Washington Consumer Privacy Law (My Health My Data Act)*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/practice-guides/privacy/us/washington.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-17. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Washington. This article synthesizes Washington primary law and is not legal advice from a Washington-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Washington Consumer Privacy Law (My Health My Data Act)*, OpenAgreements (last updated December 17, 2026), https://openagreements.org/practice-guides/privacy/us/washington.
 
 [^q1-regulated-entity]: **RCW 19.373.010(23)** — "‘Regulated entity’ means any legal entity that: (a) Conducts business in Washington, or produces or provides products or services that are targeted to consumers in Washington; and (b) alone or jointly with others, determines the purpose and means of collecting, processing, sharing, or selling of consumer health data." *Wash. Rev. Code § 19.373.010(23).* <https://app.leg.wa.gov/RCW/default.aspx?cite=19.373.010>
 

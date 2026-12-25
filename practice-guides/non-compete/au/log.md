@@ -1,5 +1,8 @@
 # Au Update Log
 
+## 2026-12-14
+* **Update**: Preserve historical question IDs across guide and citation links (137d26e)
+
 ## 2026-12-10
 * **Update**: Resolve independent review of reader wording and downstream projections (026c4a2)
 * **Update**: Resolve independent review of reader wording and downstream projections (2a3102f)

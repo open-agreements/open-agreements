@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
+
 ## 2026-12-10
 * **Update**: Fold ordinary drafting guidance into employment offer letter answers (3e8586b)
 * **Update**: Remove the obsolete pointer to the folded drafting note (ab9fa73)

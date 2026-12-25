@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-22
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (2edd444)
+* **Update**: fix(employment): correct federal and Illinois statements on live guides (5cc7a91)
+
 ## 2026-12-11
 * **Update**: Apply editorial review to Connecticut employment guides (08aff99)
 * **Update**: Apply editorial review to Colorado employment guides (2ec5aea)

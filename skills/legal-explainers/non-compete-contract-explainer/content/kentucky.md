@@ -2,7 +2,7 @@
 jurisdiction: "Kentucky"
 slug: kentucky
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kentucky · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/kentucky · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Kentucky[^about]
 
@@ -34,7 +34,7 @@ Kentucky enforces non-competes only when the restraint is reasonable under commo
 | **Main exceptions** | Temporary health-care staffing ban (KRS 216.724) |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
-| **Restriction extended during a breach?** | Unsettled |
+| **Restriction extended during a breach?** | Express extension clause applied where its validity was not challenged on appeal (Brown & Brown v. Walker); otherwise unsettled |
 | **Maximum length set by law** | No statutory cap |
 
 ## Are employee non-compete agreements enforceable in Kentucky? {#employee-non-compete-enforceability}
@@ -104,22 +104,22 @@ That equitable power is not a license to overreach. Reformation is discretionary
 
 ## How does Kentucky treat employee non-solicitation covenants? {#employee-non-solicitation}
 
-**Short answer.** Kentucky has no on-point employee non-solicit decision in our review, so the covenant would be treated as an ordinary restrictive covenant judged under the same *Kegel* reasonableness test [^ky-ens-kegel] and supported by valid consideration under *Creech* [^ky-ens-creech].
+**Short answer.** Reasonable employee non-solicits are likely enforceable, but no Kentucky appellate decision in our review squarely decides the point. A federal trial court applying Kentucky law stated in *Stockton Mortgage* that reasonable restrictions on soliciting employees are enforceable [^ky-ens-stockton], but the defendants did not dispute enforceability [^ky-ens-stockton-undisputed] and the court denied a preliminary injunction [^ky-ens-stockton-denied]. Expect the covenant to be treated as an ordinary restrictive covenant judged under the same *Kegel* reasonableness test [^ky-ens-kegel] and supported by valid consideration under *Creech* [^ky-ens-creech].
 
 Under *Kegel*, the restraint must afford only fair protection to the employer's interest without harming the public or imposing undue hardship on the employee [^ky-ens-kegel]; under *Creech*, a covenant fails for lack of consideration when the employer gives up no legal right [^ky-ens-creech].
 
 ## Does a Kentucky non-compete toll or extend during breach or litigation? {#extended-for-breach}
 
-**Short answer.** This is an open Kentucky question. No identified Kentucky statute or appellate decision squarely endorses automatically tolling or extending the restricted period while the former employee is in breach or while litigation is pending [^q6-kegel-reasonableness-backdrop][^q6-kegel-blue-pencil].
+**Short answer.** In *Brown & Brown of Kentucky, Inc. v. Walker*, a published decision, the Kentucky Court of Appeals enforced an express clause extending a restrictive covenant by the period of the violation [^brown-walker-extension-clause-enforced]; the validity of the agreement was not challenged on appeal [^brown-walker-validity-not-raised]. Without such a clause, no identified Kentucky statute or appellate decision squarely endorses automatically tolling or extending the restricted period while the former employee is in breach or while litigation is pending [^q6-kegel-reasonableness-backdrop][^q6-kegel-blue-pencil].
 
 Kentucky law gives two signals rather than a rule. First, any clause that extends the restricted period must still satisfy the ordinary reasonableness standard, so an extension that turns a fixed covenant into an open-ended restraint risks being found unreasonable [^q6-kegel-reasonableness-backdrop]. Second, Kentucky courts reform restraints toward reasonableness rather than mechanically enlarging them, which cuts against assuming a court will tack on extra time for a breach [^q6-kegel-blue-pencil].
 
-A contractual extension-on-breach clause is therefore unsettled and fact-dependent in Kentucky. It is most defensible when it is tied to the duration of an actual breach and a legitimate interest, rather than written as an automatic, indefinite extension.
+A contractual extension-on-breach clause has therefore been enforced once, on its unambiguous terms and without a challenge to its validity, and its reasonableness remains fact-dependent in Kentucky. A federal district court in Kentucky has described a former employer's request for an equitable-extension remedy [^hutson-equitable-extension-remedy-sought] as too doubtful to earn a temporary injunction [^hutson-equitable-extension-too-doubtful]. An extension clause is most defensible when it is tied to the duration of an actual breach and a legitimate interest, rather than written as an automatic, indefinite extension.
 
 > [!NOTE]
 > **Practice note.**
 >
-> Open question: Kentucky law is unsettled on whether an extension-on-breach or tolling clause is enforceable after the original restricted period expires. Draft any such clause as a separate, reasonable restraint tied to the breach, and do not assume a Kentucky court will automatically extend an expired covenant [^q6-kegel-reasonableness-backdrop][^q6-kegel-blue-pencil].
+> Kentucky law is not settled on extension after the original restricted period expires. The Court of Appeals has enforced an unambiguous extension-for-breach clause whose validity was not challenged [^brown-walker-extension-clause-enforced][^brown-walker-validity-not-raised], and no identified decision extends a covenant without one. Draft any such clause as a separate, reasonable restraint tied to the breach, and do not assume a Kentucky court will automatically extend an expired covenant [^q6-kegel-reasonableness-backdrop][^q6-kegel-blue-pencil].
 
 ## Which Kentucky workers have special non-compete limits? {#industry-specific-limits}
 
@@ -208,13 +208,27 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^hodges-reformation-geography]: **Hodges v. Todd** — "we hold that the trial court had the authority to enforce the covenant by establishing a reasonable geographical limitation based on the intention of the parties at the time the contract was executed." *Hodges v. Todd, 698 S.W.2d 317 (Ky. App. 1985).* <https://www.courtlistener.com/opinion/1781513/hodges-v-todd/#:~:text=we%20hold%20that%20the%20trial,time%20the%20contract%20was%20executed.>
 
+[^ky-ens-stockton]: **Stockton Mortgage Corp. v. Bland** — "Certainly, reasonable restrictions on the solicitation of employees are also enforceable." *Stockton Mortgage Corp. v. Bland, No. 3:22-cv-00036-GFVT-EBA, ECF No. 39, at 6, 8–11, 16 (E.D. Ky. Dec. 21, 2022).* <https://www.govinfo.gov/content/pkg/USCOURTS-kyed-3_22-cv-00036/pdf/USCOURTS-kyed-3_22-cv-00036-1.pdf>
+
+[^ky-ens-stockton-undisputed]: **Stockton Mortgage Corp. v. Bland** — "Mr. Bland and Mr. Paeth’s employment contracts include the same relevant clauses, and the Defendants do not dispute the enforceability of the contract provisions." *Stockton Mortgage Corp. v. Bland, No. 3:22-cv-00036-GFVT-EBA, ECF No. 39, at 5 (E.D. Ky. Dec. 21, 2022).* <https://www.govinfo.gov/content/pkg/USCOURTS-kyed-3_22-cv-00036/pdf/USCOURTS-kyed-3_22-cv-00036-1.pdf>
+
+[^ky-ens-stockton-denied]: **Stockton Mortgage Corp. v. Bland** — "For each claim, Stockton fails to show a strong likelihood of success or that the claim will cause irreparable harm. Accordingly, a preliminary injunction is improper." *Stockton Mortgage Corp. v. Bland, No. 3:22-cv-00036-GFVT-EBA, ECF No. 39, at 5, 16 (E.D. Ky. Dec. 21, 2022).* <https://www.govinfo.gov/content/pkg/USCOURTS-kyed-3_22-cv-00036/pdf/USCOURTS-kyed-3_22-cv-00036-1.pdf>
+
 [^ky-ens-kegel]: **Kegel v. Tillotson** — "agreements on restraint of trade are reasonable if, ‘on consideration of the subject, nature of the business, situation of the parties and circumstances of the particular case, the restriction is such only as to afford fair protection to the interests of the covenan-tee and is not so large as to interfere with the public interests or impose undue hardship on the party restricted." *Kegel v. Tillotson, 297 S.W.3d 908 (Ky. App. 2009).* <https://www.courtlistener.com/opinion/2169063/kegel-v-tillotson/#:~:text=agreements%20on%20restraint%20of%20trade,hardship%20on%20the%20party%20restricted.>
 
 [^ky-ens-creech]: **Charles T. Creech, Inc. v. Brown** — "Because the Agreement did not require Creech to forbear the exercise of some legal right or otherwise result in some detriment to Creech, there was no consideration." *Charles T. Creech, Inc. v. Brown, 433 S.W.3d 345 (Ky. 2014).* <https://www.courtlistener.com/opinion/5444327/charles-t-creech-inc-v-brown/#:~:text=Because%20the%20Agreement%20did%20not,Creech%2C%20there%20was%20no%20consideration.>
 
+[^brown-walker-extension-clause-enforced]: **Brown & Brown of Kentucky, Inc. v. Walker** — "As the terms of Section 5(c)(iii) are unambiguous, the restrictive covenant must be extended for a time period equal to the period of time Walker violated the covenant." *Brown & Brown of Kentucky, Inc. v. Walker, 652 S.W.3d 624, 639–40 (Ky. App. 2022).* <https://www.courtlistener.com/opinion/6462001/brown-brown-of-kentucky-inc-v-david-c-walker/#:~:text=As%20the%20terms%20of%20Section,time%20Walker%20violated%20the%20covenant.>
+
+[^brown-walker-validity-not-raised]: **Brown & Brown of Kentucky, Inc. v. Walker** — "The validity of the Employment Agreement is not raised by the parties as an issue of error in either appeal." *Brown & Brown of Kentucky, Inc. v. Walker, 652 S.W.3d 624, 640 n.3 (Ky. App. 2022).* <https://www.courtlistener.com/opinion/6462001/brown-brown-of-kentucky-inc-v-david-c-walker/#:~:text=The%20validity%20of%20the%20Employment,of%20error%20in%20either%20appeal.>
+
 [^q6-kegel-reasonableness-backdrop]: **Kegel v. Tillotson** — "agreements on restraint of trade are reasonable if, ‘on consideration of the subject, nature of the business, situation of the parties and circumstances of the particular case, the restriction is such only as to afford fair protection to the interests of the covenan-tee and is not so large as to interfere with the public interests or impose undue hardship on the party restricted." *Kegel v. Tillotson, 297 S.W.3d 908 (Ky. App. 2009).* <https://www.courtlistener.com/opinion/2169063/kegel-v-tillotson/#:~:text=agreements%20on%20restraint%20of%20trade,hardship%20on%20the%20party%20restricted.>
 
 [^q6-kegel-blue-pencil]: **Kegel v. Tillotson** — "our courts have adopted a ‘blue pencil’ rule, whereby we are empowered to reform or amend restrictions in a non-compete clause if the initial restrictions are overly broad or burdensome." *Kegel v. Tillotson, 297 S.W.3d 908 (Ky. App. 2009).* <https://www.courtlistener.com/opinion/2169063/kegel-v-tillotson/#:~:text=our%20courts%20have%20adopted%20a,are%20overly%20broad%20or%20burdensome.>
+
+[^hutson-equitable-extension-remedy-sought]: **Hutson, Inc. v. Waggener** — "First, on Hutson’s telling, the equitable-extension remedy it seeks is not a remedy for mere breach of contract; Hutson instead asks the Court to take that step thanks to Waggener’s alleged ‘dilatory tactics’ during discovery." *Hutson, Inc. v. Waggener, No. 5:25-cv-47-BJB, slip op. at 14 (W.D. Ky. Aug. 27, 2026).* <https://www.govinfo.gov/content/pkg/USCOURTS-kywd-5_25-cv-00047/pdf/USCOURTS-kywd-5_25-cv-00047-1.pdf>
+
+[^hutson-equitable-extension-too-doubtful]: **Hutson, Inc. v. Waggener** — "Although this theory of relief isn’t necessarily foreclosed should Hutson earn a final merits judgment, it’s currently too doubtful to earn a temporary injunction." *Hutson, Inc. v. Waggener, No. 5:25-cv-47-BJB, slip op. at 13 (W.D. Ky. Aug. 27, 2026).* <https://www.govinfo.gov/content/pkg/USCOURTS-kywd-5_25-cv-00047/pdf/USCOURTS-kywd-5_25-cv-00047-1.pdf>
 
 [^krs-216-724-healthcare-ban]: **Ky. Rev. Stat. § 216.724** — "Restrict in any manner the employment opportunities of any temporary direct care staff that is contracted with or employed by the agency, including but not limited to contract buy-out provisions or contract non-compete clauses;" *Ky. Rev. Stat. § 216.724(1)(a).* <https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53778>
 
@@ -242,7 +256,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

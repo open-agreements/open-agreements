@@ -2,7 +2,7 @@
 jurisdiction: "Maryland"
 slug: maryland
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/maryland · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/maryland · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Maryland Consumer Privacy Law (MODPA)[^about]
 
@@ -40,7 +40,7 @@ The Maryland Online Data Privacy Act gives Maryland consumers rights over their 
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's Consumer Protection Division |
 | **Who enforces it?** | Maryland Attorney General, Consumer Protection Division (exclusive) |
 
-## Does the Maryland Online Data Privacy Act apply to your business? {#does-modpa-apply}
+## Does the Maryland Online Data Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** It turns mostly on consumer volume, and the bar is low. MODPA applies to persons that do business in Maryland or target its residents and that, in the prior calendar year, controlled or processed the personal data of at least 35,000 consumers, or at least 10,000 consumers while deriving more than 20% of gross revenue from selling personal data [^stat-4702-apply].
 
@@ -60,7 +60,7 @@ Section 14-4708 then specifies the required terms: processing instructions, the 
 
 ## What are the rules for sensitive data? {#sensitive-data}
 
-**Short answer.** Maryland is stricter than the opt-in model used elsewhere. A controller may not collect, process, or share sensitive data unless doing so is strictly necessary to provide or maintain a specific product or service the consumer requested, and it may not sell sensitive data at all [^stat-4707-sensitive]. Consent does not unlock either limit. Sensitive data is defined broadly to include data revealing racial or ethnic origin, religious beliefs, consumer health data, sex life, sexual orientation, transgender or nonbinary status, national origin, or citizenship or immigration status; genetic or biometric data; a known child's data; and precise geolocation. Since July 1, 2026, sensitive data also includes data a controller infers from personal data, alone or combined with other data, to indicate any of those categories [^stat-4701-sensitive-inferred].
+**Short answer.** Maryland is stricter than the opt-in model used elsewhere. A controller may not collect, process, or share sensitive data unless doing so is strictly necessary to provide or maintain a specific product or service the consumer requested, and it may not sell sensitive data at all [^stat-4707-sensitive]. Consent does not unlock either limit. Sensitive data is defined broadly to include data revealing racial or ethnic origin, religious beliefs, consumer health data, sex life, sexual orientation, transgender or nonbinary status, national origin, or citizenship or immigration status; genetic or biometric data; a known child's data; and precise geolocation. Since July 1, 2026, sensitive data also includes data a controller infers from personal data, alone or combined with other data, to indicate any of those categories [^stat-4701-sensitive-inferred]. Since the same date, precise geolocation data means information derived from technology that can pinpoint a consumer, a mobile device or a vehicle within a radius of 1,750 feet [^md-ch-874-precise-geolocation-device-vehicle]. It does not include the content of communications or data from advanced utility meters or a utility company's equipment [^md-ch-874-precise-geolocation-exclusions].
 
 This strictly necessary ceiling is the headline difference from the consent-based approach in most states: a consumer clicking I agree cannot authorize collecting sensitive data that is not needed to deliver the requested service, nor can it authorize a sale. The sale ban is categorical rather than an opt-out. MODPA layers on a parallel ban for minors — a controller may not sell the personal data of a consumer it knew or should have known is under 18, nor target advertising to them [^stat-4707-minors-immigration]. Since July 1, 2026, a controller also may not knowingly sell a consumer's personal data to a federal, state, or local governmental unit that, in the six months before the sale, engaged in or supported civil immigration enforcement through personnel or material resources [^stat-4707-minors-immigration]. For a multi-state program, a Maryland-compliant posture generally means turning off sensitive-data sales and most secondary uses of sensitive data for Maryland residents, not relying on a consent banner.
 
@@ -83,6 +83,10 @@ There is no standalone private right of action — consumers cannot sue controll
 [^stat-4707-sensitive]: **Md. Code Ann., Com. Law § 14-4707** — "A controller may not: (1) Except where the collection or processing is strictly necessary to provide or maintain a specific product or service requested by the consumer to whom the personal data pertains, collect, process, or share sensitive data concerning a consumer; (2) Sell sensitive data;" *Md. Code Ann., Com. Law § 14-4707(a).* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4707>
 
 [^stat-4701-sensitive-inferred]: **2026 Md. Laws ch. 874 (HB 711), § 1, amending Com. Law § 14-4701(gg) (eff. July 1, 2026)** — "‘SENSITIVE DATA’ INCLUDES DATA INFERRED BY A CONTROLLER BASED ON PERSONAL DATA THAT, ALONE OR IN COMBINATION WITH OTHER DATA, IS USED TO INDICATE ANY DATA DESCRIBED UNDER PARAGRAPH (1)(I) THROUGH (IV) OF THIS SUBSECTION." *Md. Code Ann., Com. Law § 14-4701(gg)(2), added by 2026 Md. Laws ch. 874, § 1.* <https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_874_hb0711t.pdf>
+
+[^md-ch-874-precise-geolocation-device-vehicle]: **2026 Md. Laws ch. 874 (HB 711), § 1, amending Com. Law § 14-4701(x) (eff. July 1, 2026)** — "‘Precise geolocation data’ means information derived from technology that can precisely and accurately identify, WITHIN A RADIUS OF 1,750 FEET, the specific location of a consumer [within a radius of 1,750 feet], A MOBILE DEVICE, OR A VEHICLE." *Md. Code Ann., Com. Law § 14-4701(x)(1), as amended by 2026 Md. Laws ch. 874, § 1.* <https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_874_hb0711t.pdf>
+
+[^md-ch-874-precise-geolocation-exclusions]: **2026 Md. Laws ch. 874 (HB 711), § 1, Com. Law § 14-4701(x)(3)** — "‘Precise geolocation data’ does not include: (i) The content of communications; (ii) Data generated by or connected to an advanced utility metering infrastructure system; or (iii) Data generated by equipment used by a utility company." *Md. Code Ann., Com. Law § 14-4701(x)(3).* <https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_874_hb0711t.pdf>
 
 [^stat-4707-minors-immigration]: **Md. Code Ann., Com. Law § 14-4707(a)(4)–(6), as amended by 2026 Md. Laws ch. 874 (eff. July 1, 2026)** — "(4) Process the personal data of a consumer for the purposes of targeted advertising if the controller knew or should have known that the consumer is under the age of 18 years; (5) Sell the personal data of a consumer if the controller knew or should have known that the consumer is under the age of 18 years; (6) Knowingly sell the personal data of a consumer to a federal, State, or local governmental unit that, within the 6 months that immediately precede the sale of the personal data, has engaged in or supported civil immigration enforcement through the provision of personnel or material resources;" *Md. Code Ann., Com. Law § 14-4707(a)(4)–(6), as amended by 2026 Md. Laws ch. 874.* <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4707>
 

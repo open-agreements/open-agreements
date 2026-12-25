@@ -7,7 +7,7 @@ description: >-
   time-reasonableness presumptions and voids non-competes against employees
   earning under $70,000 a year.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/tennessee'
-timestamp: '2026-11-28'
+timestamp: '2026-12-17'
 tags:
   - non-compete
   - Tennessee
@@ -42,7 +42,7 @@ Once a protectable interest exists, reasonableness is fact-specific and turns on
 
 "An employer, however, cannot by contract restrain ordinary competition."[^hasty-no-ordinary-competition]
 
-## Can a Tennessee employer use a non-compete against an employee earning under $70,000? {#income-threshold}
+## Can a Tennessee employer use a non-compete against an employee earning under $70,000? {#earnings-thresholds}
 
 **Short answer.** No, for enforcement proceedings occurring on or after July 1, 2026 and for agreements entered into, renewed, or amended on or after that date. New Tenn. Code Ann. § 50-1-211 prohibits an employer from requiring, requesting, or enforcing a non-compete against an employee whose annualized compensation is less than $70,000, and a non-compete signed in violation is void as a matter of public policy [^threshold-rule][^threshold-void].
 
@@ -109,7 +109,7 @@ Before the statute, Tennessee voided physician non-competes outright as contrary
 
 **Short answer.** Yes. The 2026 statute that regulates non-competes expressly preserves an employer's ability to enforce a confidentiality or nondisclosure agreement, a customer non-solicitation agreement, and an employee non-solicitation agreement [^s50-1-210-carveouts].
 
-Section 50-1-210(c) preserves these covenants from the time-presumption rules, and the $70,000 bar in § 50-1-211 applies only to *noncompete* agreements — so a true non-solicit or confidentiality clause sits outside both [^s50-1-210-carveouts][^threshold-rule-nonsolicit]. They are not automatically enforceable, though: a non-solicit or confidentiality clause that operates as a de facto non-compete can still be attacked as an unreasonable restraint, and a confidentiality clause that protects trade secrets is backed by the Tennessee Uniform Trade Secrets Act.
+Section 50-1-210(c) says the section does not prohibit an employer from enforcing these covenants, and the $70,000 bar in § 50-1-211 applies only to *noncompete* agreements [^s50-1-210-carveouts][^threshold-rule-nonsolicit]. Whether the rebuttable duration presumptions in § 50-1-210(a) and (b) apply to these covenants is unsettled, so two years or less is a conservative drafting starting point, not a safe harbor. They are not automatically enforceable, though: a non-solicit or confidentiality clause that operates as a de facto non-compete can still be attacked as an unreasonable restraint, and a confidentiality clause that protects trade secrets is backed by the Tennessee Uniform Trade Secrets Act.
 
 > [!CAUTION]
 > **Drafting note.**
@@ -181,7 +181,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Tennessee. This article synthesizes Tennessee primary law and is not legal advice from a Tennessee-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Tennessee*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/tennessee.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-17. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Tennessee. This article synthesizes Tennessee primary law and is not legal advice from a Tennessee-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Tennessee*, OpenAgreements (last updated December 17, 2026), https://openagreements.org/practice-guides/non-compete/us/tennessee.
 
 [^hasty-disfavored]: **Hasty v. Rent-A-Driver, Inc.** — "They are not, however, invalid per se and may be enforced, provided, they are reasonable under the particular circumstances." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=They%20are%20not%2C%20however%2C%20invalid,reasonable%20under%20the%20particular%20circumstances.>
 
@@ -275,7 +275,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

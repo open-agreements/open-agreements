@@ -68,7 +68,7 @@ Review every item below the way an Arizona court would: restrictive covenants ar
 
 - [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term. In Arizona this split is load-bearing: a confidentiality clause with no time limit reaching non-secret information has been struck as the equivalent of a geographically unrestricted non-compete, so the status-bounded tier should hold trade secrets only, with everything else on a clock. [^orca-defacto-conf] [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — Give ordinary confidential information its own finite term. In Arizona this split is load-bearing: a confidentiality clause with no time limit reaching non-secret information has been struck as the equivalent of a geographically unrestricted non-compete, so the status-bounded tier should hold trade secrets only, with everything else on a clock. [^orca-defacto-conf] [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 
