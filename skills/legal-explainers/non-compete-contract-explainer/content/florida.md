@@ -2,7 +2,7 @@
 jurisdiction: "Florida"
 slug: florida
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/florida · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/florida · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Florida[^about]
 
@@ -34,7 +34,7 @@ Florida enforces non-competes by statute and is among the most employer-friendly
 | **Main exceptions** | Specialist-physician ban in monopolized counties (§ 542.336) |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Yes |
-| **Restriction extended during a breach?** | Not addressed by statute |
+| **Restriction extended during a breach?** | Not addressed by statute; a 1966 decision approved a two-year injunction running from after the decree (Capelouto) |
 | **Maximum length set by law** | No hard cap; over 2 years presumed unreasonable for employees |
 | **Must the employer pay to enforce?** | Only on the optional paid track |
 
@@ -44,14 +44,14 @@ Florida enforces non-competes by statute and is among the most employer-friendly
 
 Florida courts treat section 542.335 as a comprehensive statutory framework for restrictive covenants. As the Fifth District put it, the statute is built on an unfair-competition approach, rather than the older common-law hostility to restraints [^q1-henao-framework].
 
-Since July 2025, Florida has run two parallel tracks. Most agreements are governed by the traditional section 542.335 standard described throughout this note. A second, even more employer-favorable track — the CHOICE Act, sections 542.41 through 542.45 — applies only to defined high-earning *covered employees*; covenants that do not fit the CHOICE Act definitions fall back to section 542.335 [^q1-choice-fallback]. Reviewers working through a specific draft can apply this framework clause by clause with the [Florida non-compete reviewer checklist](/checklists/non-compete/us/florida).
+Since August 15, 2025, Florida has run two parallel tracks [^fl-choice-constitutional-effective-date-overview]. Most agreements are governed by the traditional section 542.335 standard described throughout this note. A second, even more employer-favorable track — the CHOICE Act, sections 542.41 through 542.45 — applies only to defined high-earning *covered employees*; covenants that do not fit the CHOICE Act definitions fall back to section 542.335 [^q1-choice-fallback]. Reviewers working through a specific draft can apply this framework clause by clause with the [Florida non-compete reviewer checklist](/checklists/non-compete/us/florida).
 
 > [!NOTE]
 > **Practice note.**
 >
 > Do not assume an agreement is *unenforceable* just because it looks broad. Florida starts from the opposite presumption of most states: tie the restraint to a pleaded legitimate business interest and reasonable terms, and a court is directed to enforce it [^q1-542335-intro][^q1-henao-framework].
 
-## What legitimate business interests can support a Florida non-compete? {#legitimate-business-interest}
+## What legitimate business interests can support a Florida non-compete? {#protectable-interests}
 
 **Short answer.** The enforcing party must plead and prove a legitimate business interest, and a covenant supported by none is void. The statute lists trade secrets, other valuable confidential information, substantial relationships with specific customers or patients, customer goodwill, and extraordinary or specialized training — but the list is illustrative, not exhaustive [^q2-542335-lbi-list][^q2-white-referral].
 
@@ -115,7 +115,7 @@ The Act's closing section named July 1, 2025 as its effective date [^q6-effectiv
 >
 > The CHOICE Act is new and largely untested in court. Treat the four-year duration and mandatory-injunction mechanics as the statute's design, not yet as settled judicial practice, and confirm the current threshold before relying on coverage — it is measured by the statutory *salary* definition and the annual mean wage of the employer's principal-place-of-business county (or the employee's residence county if the employer is out of state) [^q6-543-covered-employee][^fl-choice-constitutional-effective-date].
 
-## Are physician and health care non-competes treated differently in Florida? {#physician-healthcare}
+## Are physician and health care non-competes treated differently in Florida? {#physician-non-competes}
 
 **Short answer.** Yes, in two ways. Section 542.336 voids a specialist physician's non-compete in any county where a single entity employs or contracts with *all* physicians in that specialty, and keeps it void for three years after a second entity enters the market. Separately, the CHOICE Act's high-earner track excludes health care practitioners entirely, so their covenants stay under the ordinary section 542.335 standard [^q7-542336-trigger][^q7-542336-physician][^q7-543-healthcare-exclusion].
 
@@ -144,14 +144,14 @@ In *Open Magnetic Imaging v. Nieves-Garcia*, the Third District found no Florida
 
 ## Does a Florida non-compete period pause or extend if the employee breaches or litigates? {#extended-for-breach}
 
-**Short answer.** Section 542.335 does not expressly address tolling — it neither requires nor forbids extending the restricted period for the time a former employee was in breach. What the statute does provide is a strong enforcement remedy: a violation creates a presumption of irreparable injury, and courts enforce covenants by injunction [^q10-542335-injunction].
+**Short answer.** Section 542.335 does not expressly address tolling: it neither requires nor forbids extending the restricted period for the time a former employee was in breach. What the statute does provide is that the violation of an enforceable restrictive covenant creates a presumption of irreparable injury to the party seeking enforcement [^q10-542335-injunction]. Two appellate decisions bear on the question without settling it under the current statute. In *Capelouto v. Orkin Exterminating Co. of Florida*, decided in 1966 before section 542.335 was enacted, the chancellor enjoined the former employee for two years beginning about 30 days after the final decree [^capelouto-injunction-two-years-after-decree], and the Florida Supreme Court found no fault with that result where the former employee had competed continuously since resigning [^capelouto-two-competition-free-years]. In *Anarkali Boutique, Inc. v. Ortiz*, the Fourth District Court of Appeal reasoned that it would be unfair for a valid non-compete clause to be nullified because the period was used up by the time it took to appeal an erroneous ruling [^anarkali-period-not-nullified-by-appeal], and it reversed an order denying a temporary injunction and remanded for findings [^anarkali-remand-for-enforceability-findings].
 
-Because the statute is silent, whether a court will extend a covenant by the period of breach — or honor a contractual *tolling* clause that does so — is not settled by section 542.335 itself. Employers who want the clock to pause during a violation should say so expressly in the agreement and be prepared to argue for it as equitable relief, rather than assume Florida law supplies it automatically [^q10-542335-injunction].
+Because the statute is silent, whether a court will extend a covenant by the period of breach, or honor a contractual *tolling* clause that does so, is not settled by section 542.335 itself. In *Anarkali*, the court remanded for the trial court to determine whether the employer proved section 542.335's requirements or the elements of a temporary injunction [^anarkali-remand-for-enforceability-findings]. Employers who want the clock to pause during a violation should say so expressly in the agreement and be prepared to argue for it as equitable relief, rather than assume Florida law supplies it automatically [^q10-542335-injunction].
 
 > [!NOTE]
 > **Practice note.**
 >
-> Do not assume the non-compete period automatically tolls while an employee competes in breach. Section 542.335 does not provide for it, so build any extension-on-breach mechanism into the contract and treat its enforceability as an open question under Florida law [^q10-542335-injunction].
+> Section 542.335 does not provide for automatic tolling while an employee competes in breach [^q10-542335-injunction]. Before that statute, *Capelouto* found no fault with a two-year injunction that began after the decree [^capelouto-injunction-two-years-after-decree][^capelouto-two-competition-free-years]. *Anarkali* reasoned that a valid clause should not be nullified because the period ran out during an appeal, and it reversed the denial of a temporary injunction and remanded for findings [^anarkali-period-not-nullified-by-appeal][^anarkali-remand-for-enforceability-findings]. Florida law leaves open whether a court applying section 542.335 would extend the restricted period for breach and whether it would enforce an express extension-on-breach clause.
 
 ## How do Florida courts enforce non-competes, and who pays attorney's fees? {#injunctions-fees}
 
@@ -171,7 +171,7 @@ In *Brown & Brown v. Johnson*, New York's highest court declined to apply Florid
 
 **Short answer.** Trade secrets are both a listed legitimate business interest under section 542.335 and independently protectable under the Florida Uniform Trade Secrets Act (FUTSA). FUTSA defines a trade secret, authorizes injunctions for actual or threatened misappropriation, and — importantly — preserves contractual remedies even though it displaces conflicting tort law [^q13-688002-def][^q13-688003-injunction][^q13-688008-contract].
 
-Because FUTSA expressly does not affect contractual remedies, employers commonly pursue parallel claims — breach of a non-compete or non-disclosure agreement and statutory misappropriation — for the same conduct [^q13-688008-contract]. FUTSA allows an injunction against *threatened* misappropriation [^q13-688003-injunction], but whether that reaches the *inevitable disclosure* doctrine — enjoining a worker from a new job on the theory they will inevitably use trade secrets, with no written non-compete — is unsettled in Florida, so do not rely on it in place of a properly drafted covenant.
+FUTSA expressly does not affect contractual remedies, whether or not they are based on misappropriation of a trade secret [^q13-688008-contract]. FUTSA allows an injunction against *threatened* misappropriation [^q13-688003-injunction]. Florida's state courts have left open whether that remedy extends to barring a worker from a new job under the *inevitable disclosure* doctrine when there is no written non-compete. In our review we found no Florida decision accepting the doctrine where there was no covenant. The Fourth District Court of Appeal in *Hatfield v. AutoNation, Inc.* did not reach it because the employee had actually taken trade secrets [^hatfield-inevitable-disclosure-not-reached]. In *Del Monte Fresh Produce Co. v. Dole Food Co.*, a federal district court said Florida had not adopted inevitable disclosure and rejected relief on that theory [^del-monte-florida-not-adopted-inevitable-disclosure]. In *Bote, LLC v. iRocker Inc.*, another federal district court rejected reliance on the theory in an order addressing personal jurisdiction [^bote-no-inevitable-disclosure-theory]. On the authorities found in our review, the doctrine is not a substitute for a written covenant in Florida.
 
 ## Does the FTC non-compete ban affect Florida? {#federal-ftc-overlay}
 
@@ -206,6 +206,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q1-542335-necessary]: **Fla. Stat. § 542.335** — "A person seeking enforcement of a restrictive covenant also shall plead and prove that the contractually specified restraint is reasonably necessary to protect the legitimate business interest or interests justifying the restriction." *Fla. Stat. § 542.335(1)(c) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.335>
 
 [^q1-henao-framework]: **Henao v. Professional Shoe Repair, Inc.** — "Section 542.335 contains a comprehensive framework for analyzing, evaluating and enforcing restrictive covenants in Florida based on an ‘unfair competition’ analysis." *Henao v. Prof'l Shoe Repair, Inc., 929 So. 2d 723 (Fla. 5th DCA 2006).* <https://www.courtlistener.com/opinion/1825627/henao-v-professional-shoe-repair-inc/#:~:text=Section%20542.335%20contains%20a%20comprehensive,on%20an%20%22unfair%20competition%22%20analysis.>
+
+[^fl-choice-constitutional-effective-date-overview]: **Fla. Stat. ch. 542 (2025), note to §§ 542.41–542.45** — "Created by s. 2, ch. 2025-213, effective July 1, 2025, per s. 22, ch. 2025-213. Chapter 2025-213 became law without the Governor’s signature on July 3, 2025, per s. 8(a), Art. III of the State Constitution. In Re Advisory Opinion to the Governor Request of June 29, 1979, 374 So. 2d 959 (Fla. 1979), specifies the constitutional effective date in s. 9, Art. III of the State Constitution in this situation. The constitutional effective date is August 15, 2025, for ch. 2025-213." *Fla. Stat. § 542.45 (2025) (note).* <https://www.flsenate.gov/Laws/Statutes/2025/Chapter542/All>
 
 [^q1-choice-fallback]: **Fla. Stat. § 542.45** — "Any action regarding a restrictive covenant that does not meet the definition of a covered garden leave agreement or a covered noncompete agreement as provided in this part is governed by s. 542.335." *Fla. Stat. § 542.45(5)(e) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.45>
 
@@ -277,6 +279,14 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q10-542335-injunction]: **Fla. Stat. § 542.335** — "The violation of an enforceable restrictive covenant creates a presumption of irreparable injury to the person seeking enforcement of a restrictive covenant." *Fla. Stat. § 542.335(1)(j) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.335>
 
+[^capelouto-injunction-two-years-after-decree]: **Capelouto v. Orkin Exterminating Co. of Florida** — "The chancellor rejected both arguments and enjoined appellant from competing with appellee for a period of two years beginning February 15, 1965, which date was about 30 days after entry of the final decree and some nine months after the filing of the suit." *Capelouto v. Orkin Exterminating Co. of Fla., 183 So. 2d 532, 533 (Fla. 1966).* <https://www.courtlistener.com/opinion/1910477/capelouto-v-orkin-exterminating-co-of-florida/#:~:text=The%20chancellor%20rejected%20both%20arguments,the%20filing%20of%20the%20suit.>
+
+[^capelouto-two-competition-free-years]: **Capelouto v. Orkin Exterminating Co. of Florida** — "Inasmuch as the appellant had been in competition with the appellee continuously since his resignation, the chancellor must have determined that this was the only way to give the appellee its two competition-free years. We can find no fault with this theory or with the result of its application." *Capelouto v. Orkin Exterminating Co. of Fla., 183 So. 2d 532, 534 (Fla. 1966).* <https://www.courtlistener.com/opinion/1910477/capelouto-v-orkin-exterminating-co-of-florida/#:~:text=Inasmuch%20as%20the%20appellant%20had,the%20result%20of%20its%20application.>
+
+[^anarkali-period-not-nullified-by-appeal]: **Anarkali Boutique, Inc. v. Ortiz** — "It would be stunningly unfair if the law held that a valid non-compete clause could be nullified because the non-compete period was devoured by the time it took to appeal an erroneous ruling on the interpretation of the clause." *Anarkali Boutique, Inc. v. Ortiz, 152 So. 3d 107, 109 (Fla. 4th DCA 2014).* <https://www.courtlistener.com/opinion/2755635/anakarli-boutique-inc-v-nahomi-ortiz/#:~:text=It%20would%20be%20stunningly%20unfair,the%20interpretation%20of%20the%20clause.>
+
+[^anarkali-remand-for-enforceability-findings]: **Anarkali Boutique, Inc. v. Ortiz** — "Once again, we reverse the circuit court’s order denying a temporary injunction and remand for a determination of ‘whether the company proved section 542.335’s requirements or the elements of a temporary injunction.’" *Anarkali Boutique, Inc. v. Ortiz, 152 So. 3d 107, 109 (Fla. 4th DCA 2014).* <https://www.courtlistener.com/opinion/2755635/anakarli-boutique-inc-v-nahomi-ortiz/#:~:text=Once%20again%2C%20we%20reverse%20the,elements%20of%20a%20temporary%20injunction.%E2%80%9D>
+
 [^q11-542335-injunction]: **Fla. Stat. § 542.335** — "The violation of an enforceable restrictive covenant creates a presumption of irreparable injury to the person seeking enforcement of a restrictive covenant." *Fla. Stat. § 542.335(1)(j) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.335>
 
 [^q11-542335-fees]: **Fla. Stat. § 542.335** — "a court may award attorney’s fees and costs to the prevailing party in any action seeking enforcement of, or challenging the enforceability of, a restrictive covenant." *Fla. Stat. § 542.335(1)(k) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/542.335>
@@ -293,7 +303,13 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q13-688003-injunction]: **Fla. Stat. § 688.003** — "Actual or threatened misappropriation may be enjoined." *Fla. Stat. § 688.003(1) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/688.003>
 
-[^q13-688008-contract]: **Fla. Stat. § 688.008** — "Contractual remedies, whether or not based upon misappropriation of a trade secret" *Fla. Stat. § 688.008(2)(a) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/688.008>
+[^q13-688008-contract]: **Fla. Stat. § 688.008** — "Except as provided in subsection (2), ss. 688.001-688.009 displace conflicting tort, restitutory, and other law of this state providing civil remedies for misappropriation of a trade secret. (2) This act does not affect: (a) Contractual remedies, whether or not based upon misappropriation of a trade secret; (b) Other civil remedies that are not based upon misappropriation of a trade secret; or (c) Criminal remedies, whether or not based upon misappropriation of a trade secret." *Fla. Stat. § 688.008(2)(a) (2025).* <https://www.flsenate.gov/Laws/Statutes/2025/688.008>
+
+[^hatfield-inevitable-disclosure-not-reached]: **Hatfield v. AutoNation, Inc.** — "Questions of inevitable disclosure need not be addressed in this case as, here, there was actual misappropriation." *Hatfield v. AutoNation, Inc., 939 So. 2d 155 (Fla. 4th DCA 2006).* <https://www.courtlistener.com/opinion/1614112/hatfield-v-autonation-inc/#:~:text=Questions%20of%20inevitable%20disclosure%20need,here%2C%20there%20was%20actual%20misappropriation.>
+
+[^del-monte-florida-not-adopted-inevitable-disclosure]: **Del Monte Fresh Produce Co. v. Dole Food Co., Inc.** — "Because neither Florida nor California have adopted the inevitable disclosure doctrine, that theory cannot afford Del Monte relief." *Del Monte Fresh Produce Co. v. Dole Food Co., 148 F. Supp. 2d 1326, 1335–39 (S.D. Fla. 2001).* <https://www.courtlistener.com/opinion/2567823/del-monte-fresh-produce-co-v-dole-food-co-inc/#:~:text=Because%20neither%20Florida%20nor%20California,cannot%20afford%20Del%20Monte%20relief.>
+
+[^bote-no-inevitable-disclosure-theory]: **Bote, LLC v. iRocker Inc.** — "A plaintiff may not rely on a theory of ‘inevitable disclosure’ to prevail on a trade secrets misappropriation claim." *Bote, LLC v. iRocker Inc., No. 3:25-cv-376-MMH-MCR, ECF No. 116, at 27 (M.D. Fla. Mar. 13, 2026).* <https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-00376-116-3-cv>
 
 [^q14-fr-removal]: **Removal of the Non-Compete Rule (16 CFR Part 910)** — "In the third case, the court held that the Non-Compete Rule was unlawful and set it aside." *Removal of the Non-Compete Rule, 91 Fed. Reg. 6507 (Feb. 12, 2026).* <https://www.federalregister.gov/documents/2026/02/12/2026-02866/revision-of-the-negative-option-rule-withdrawal-of-the-cars-rule-removal-of-the-non-compete-rule-to>
 
@@ -301,7 +317,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

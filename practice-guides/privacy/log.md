@@ -1,5 +1,15 @@
 # Privacy Update Log
 
+## 2026-12-23
+* **Update**: Review fixes: privacy notice contents by state, Roark disposition, Maryland cross-reference, request list reasons (87863fe)
+* **Update**: Privacy: Oregon and California disclosure duties, Rhode Island triggers, Nebraska exceptions, and spec citations (a892c0f)
+* **Update**: Guides: precise limits from the independent review (b585cef)
+* **Update**: One way of browsing guides, templates and law surveys, grouped by subject (da76bd0)
+
+## 2026-12-22
+* **Update**: Privacy: New Jersey and Nebraska require browser opt-out signals; Rhode Island and Nevada exceptions; per-law conditions in the policy spec (0a3e614)
+* **Update**: Privacy overview: point to the page's own list of opt-out signal states (5ab6962)
+
 ## 2026-12-09
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 

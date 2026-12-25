@@ -51,7 +51,7 @@ Recent application points the same way. In *Special Services Bureau*, the court 
 >
 > A grasping West Virginia covenant does not survive on the assumption that a judge will fix it. Facial overbreadth can make the covenant void rather than merely editable, so the restraint that holds is the narrow one the employer can defend at signing [^reddy-facially-unreasonable-void][^huntington-eye-no-partial-enforcement]. Duration and territory are measured against what the employer could defend in court on day one — a short term, a tight territory, a purpose tied to a proven protectable interest — and anything beyond that is exposed. A savings or reformation clause imported from a general-purpose form does not rescue it: a savings clause cannot move a facially unreasonable covenant from the void column to the tailorable one, because judicial tailoring is reserved for the minor overbreadth to which a facially reasonable covenant is naturally prone [^huntington-eye-no-partial-enforcement]. A covenant drafted to be severable and independently readable lets a sound customer non-solicit or confidentiality term outlive a failed non-compete.
 
-## Does a West Virginia non-compete signed after employment starts need new consideration? {#mid-employment-consideration}
+## Does a West Virginia non-compete signed after employment starts need new consideration? {#post-hire-consideration}
 
 **Short answer.** Yes. If employment began without a non-compete, a later covenant needs new, independent consideration; continued at-will employment alone is not enough under West Virginia law [^environmental-products-new-consideration].
 
@@ -64,7 +64,7 @@ Recent application points the same way. In *Special Services Bureau*, the court 
 >
 > A covenant signed after employment began whose only consideration is continued employment matches the covenant *Environmental Products* held to lack the required new consideration, because it imposed limitations without altering any benefit [^environmental-products-new-consideration][^environmental-products-only-limitations]. A blank New Consideration (if signed after hire) cover term in the [OpenAgreements West Virginia restrictive covenant form](/templates/openagreements-restrictive-covenant-west-virginia) leaves any new benefit undocumented, and a non-compete added after the employee was hired without one must be a new contract supported by new consideration [^pemco-new-contract-new-consideration].
 
-## Are customer non-solicitation clauses enforceable in West Virginia? {#customer-nonsolicits}
+## Are customer non-solicitation clauses enforceable in West Virginia? {#customer-non-solicitation}
 
 **Short answer.** Yes, if they are true non-piracy provisions and not disguised non-competes. *Wood v. Acordia* treats customer non-solicits as less restrictive than non-competes because they restrict solicitation or use of confidential information while allowing general competition [^wood-nonpiracy-definition].
 
@@ -86,7 +86,7 @@ Validity still depends on a three-factor test: a protectable business interest, 
 >
 > Treat tolling as unresolved and draft cautiously. *Reddy* says a facially unreasonable covenant is void [^reddy-tolling-facially-unreasonable], and *Huntington Eye* restates that courts should not undertake even partial enforcement of facially unreasonable employee covenants [^huntington-eye-tolling-no-partial-enforcement]. Those rules do not decide tolling, but they make judicially lengthening an expired restraint risky: a court that refuses to rewrite a grasping covenant may also resist adding time the parties did not validly supply. An express extension-on-breach clause is likewise a longer restraint, so it should independently satisfy *Reddy* reasonableness rather than being treated as automatic [^reddy-tolling-reasonableness-test].
 
-## What non-compete rules apply to West Virginia physicians? {#physician-rules}
+## What non-compete rules apply to West Virginia physicians? {#physician-non-competes}
 
 **Short answer.** West Virginia has a physician-specific statute. A physician employment non-compete is capped at one year and thirty road miles from the physician's primary practice location, and it is void and unenforceable if the employer terminates the physician's employment [^wv-47-11e-2-physician-limits][^wv-47-11e-2-employer-termination].
 
@@ -115,7 +115,7 @@ The policy is different from employment. A sale covenant helps transfer goodwill
 
 That means income level is not a standalone statutory cutoff the way it is in some states. It still matters factually. A restraint that makes an employee unable to earn a livelihood, while doing little to protect trade secrets, customer goodwill, or employer-funded training, is vulnerable under the same common-law reasonableness framework that governs other West Virginia employee covenants [^reddy-low-wage-undue-hardship][^helms-low-wage-general-skills].
 
-## Are trade-secret, NDA, and confidentiality tools available in West Virginia? {#trade-secrets-ndas}
+## Are trade-secret, NDA, and confidentiality tools available in West Virginia? {#trade-secrets-confidentiality}
 
 **Short answer.** Yes. West Virginia's Uniform Trade Secrets Act provides trade-secret remedies, allows attorney's fees in specified bad-faith or willful-malicious cases, and preserves contractual remedies while displacing conflicting tort, restitutionary, and other civil law for trade-secret misappropriation [^wv-47-22-4-attorney-fees][^wv-47-22-7-preserved-contract-remedies].
 
@@ -216,7 +216,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

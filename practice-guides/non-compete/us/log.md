@@ -1,5 +1,77 @@
 # Us Update Log
 
+## 2026-12-24
+* **Update**: Freshness profiles: track the newly cited non-solicit cases (005cf6b)
+* **Update**: content(non-compete): correct North Carolina's clinician covenant note after Scott (July 2026) (403ff83)
+* **Update**: Non-compete: correct New Hampshire, Kentucky and Pennsylvania non-solicit answers (a2d8144)
+* **Update**: Technical Aid card: point the deep link at the quoted sentence (f2864a7)
+
+## 2026-12-23
+* **Update**: Virginia health care claim route and founder source note: last review wording (00ec897)
+* **Update**: Georgia and Louisiana: confidentiality terms cannot hide child sexual abuse (09fda05)
+* **Update**: content: RSPA decides when the founder repurchase window starts; Virginia right to sue; Maryland § 3-716 worker groups (15441f8)
+* **Update**: content: correct live errors in New York wages, Connecticut and Colorado privacy, Florida and Pennsylvania non-competes (34359ca)
+* **Update**: Give both halves of Vermont's reasonableness test (3f991aa)
+* **Update**: Colorado private action and Maine 2019 start date (443900f)
+* **Update**: Colorado: penalty per worker or prospective worker, with both good-faith conditions in the next sentence (56e46b7)
+* **Update**: Data pages: covenant durations, not ban lengths (5f0dbd5)
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: Review fixes: privacy notice contents by state, Roark disposition, Maryland cross-reference, request list reasons (87863fe)
+* **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
+* **Update**: Six small follow-ups from the #5592 review: three citations, two Rhode Island openings, lookback notes (a1088ec)
+* **Update**: Guides: precise limits from the independent review (b585cef)
+* **Update**: Claim check follow-through: automatic exercise, fee entitlement, controller duty, report scope and claim dates (ba955d4)
+* **Update**: Non-compete: Maine practitioner ban, Maryland architects, Colorado Huset, California Roark, Pennsylvania expired bills (c7333eb)
+* **Update**: Virginia right to sue: exact cutoffs for older covenants (caa84b9)
+* **Update**: Texas: earlier agreements under Trey's Law, the 48-hour report, and the arbitration law's start date (cc67cae)
+* **Update**: Texas: the arbitration election applies to a filed case; earlier provisions need a nonappealable judgment (dcc800a)
+* **Update**: Maryland and Virginia non-compete: architect rule and renewed covenants (dce4a31)
+* **Update**: Virginia, founder and Maryland wording: fixes from the review (e9fdef6)
+* **Update**: Virginia right to sue by covenant date; Maryland section 3-716 limits (ed54777)
+* **Update**: Colorado: restore the term-of-employment qualifier; Rhode Island: name the provider (ed9cd5a)
+* **Update**: Texas: agreements that suppress information about sexual abuse are void (Trey's Law, Tex. Civ. Prac. & Rem. Code ch. 129C) (f3aef40)
+* **Update**: Virginia overtime rule: commission exclusion; Maryland architects: dates and definitions (f798002)
+* **Update**: State how long bans last from one count of 473 companies (f8b692b)
+* **Update**: content(non-compete): child sexual abuse confidentiality limits in GA and LA checklists (fb8dd21)
+* **Update**: Rhode Island: separate the controller duty from the disclosure duty; Colorado: state both good-faith conditions (fbc6c42)
+* **Update**: Rhode Island: limit the condition to the three listed disclosures; Colorado: good faith and reasonable grounds (fc8ea89)
+* **Update**: Finish the confidentiality wording and bring three guides into line (fd6a33f)
+* **Update**: Virginia right to sue: end dates for older covenants, commission exclusion (ffa4a80)
+
+## 2026-12-22
+* **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
+## 2026-12-17
+* **Update**: content(non-compete): Tennessee, whether the duration presumptions reach non-solicits and NDAs is unsettled (#5117) (03f0e7a)
+* **Update**: Non-compete guides: narrow tolling and inevitable-disclosure statements to what the cards quote (06396d2)
+* **Update**: Practice guides: round 2 review, state only what each card quotes (091899e)
+* **Update**: Apply peer review round 4 to the board corrections (1f6b4ba)
+* **Update**: Oregon non-compete guide: tolling is untested under the current cap, not silent (#5284) (3174854)
+* **Update**: Michigan non-compete guide: add Thermatool on equitable extension (#4818) (639c1f0)
+* **Update**: Kentucky non-compete guide: Brown & Brown enforced an express extension clause (#5299) (6a3e2dc)
+* **Update**: Virgin Islands non-compete: state the antimonopoly finding as the review found it (7e5345d)
+* **Update**: Washington non-compete: quote a contiguous Emerick sentence (8de6314)
+* **Update**: Illinois non-compete guide: add Prairie Eye and Stenstrom on extension clauses (#4820) (a1468c6)
+* **Update**: Virgin Islands non-compete guide: Williamson rejected an Antimonopoly Law attack (#5285) (a472e50)
+* **Update**: Board corrections: peer review round 7 wording (b3920a3)
+* **Update**: Texas non-compete guide: Supreme Court granted review in Garcia (#5159) (b9fb78d)
+* **Update**: Practice guides: apply the content advisory findings on changed text (c3b08e8)
+* **Update**: Iowa non-compete guide: Presto-X extended a restraint period in equity (#4819) (c7538f3)
+* **Update**: Florida non-compete guide: courts run the full period from the injunction; inevitable disclosure (#4822, #5060) (cb56e70)
+* **Update**: Washington non-compete guide: note Emerick upheld equitable tolling (#5206) (cc18004)
+* **Update**: Practice guides: round 3 review, add coverage limits, starting points and conditions (e0ae092)
+
+## 2026-12-15
+* **Update**: Update the Wyoming non-compete guide through December 14, 2026 (11ce5c5)
+* **Update**: Synchronize Wyoming citations, annotated agreement and snapshot checks (23cc59a)
+
+## 2026-12-14
+* **Update**: Preserve historical question IDs across guide and citation links (137d26e)
+
+## 2026-12-12
+* **Update**: Separate US employee and seller non-compete surveys and link field evidence (6d268a9)
+
 ## 2026-12-11
 * **Update**: Restore the approved Alabama training drafting conclusion (0f82596)
 * **Update**: Attribute Alabama training commentary and distinguish compliance from breach (11809db)

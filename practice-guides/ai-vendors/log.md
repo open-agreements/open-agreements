@@ -1,5 +1,9 @@
 # AI Vendors Update Log
 
+## 2026-12-23
+* **Update**: content: review round 1 corrections for Maryland, Pennsylvania, Greenland and Australia (4615002)
+* **Update**: content: Maryland geolocation, Pennsylvania overtime deadline, Greenland approval, Australia date (8dedac5)
+
 ## 2026-12-10
 * **Update**: Use contiguous vendor and statutory source excerpts (49b188b)
 * **Update**: Clarify AI-vendor waiver and Anthropic plan scope (506e1f0)

@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-17
+* **Update**: content(nonprofit-subsidiaries): New York, show First Department veil-piercing choice-of-law decisions in both directions (#5240) (a3a9345)
+* **Update**: Practice guides: round 3 review, add coverage limits, starting points and conditions (e0ae092)
+* **Update**: Vacation, stay-or-pay, expense, privacy and subsidiary guides: narrow statements to cited support (e8e1edd)
+
 ## 2026-11-06
 * **Update**: content: record Steven Obiajulu's review of the 12 AI-draft pages (5190c83)
 

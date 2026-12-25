@@ -1,5 +1,21 @@
 # Us Update Log
 
+## 2026-12-24
+* **Update**: content(school-policy): state Texas's October 2026 opioid antagonist minimums (f482955)
+* **Update**: content(school-policy): keep the statutory staffing term and widen the Texas reporting duty (f4bc7ac)
+
+## 2026-12-23
+* **Update**: Georgia and Louisiana: confidentiality terms cannot hide child sexual abuse (09fda05)
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: content(school-policy): child sexual abuse confidentiality limits in MO, TN and CA (87704e4)
+* **Update**: Claim check follow-through: automatic exercise, fee entitlement, controller duty, report scope and claim dates (ba955d4)
+* **Update**: content(school-policy-compliance): Texas Chapter 121 and religious schools (c75d42e)
+* **Update**: Texas: earlier agreements under Trey's Law, the 48-hour report, and the arbitration law's start date (cc67cae)
+* **Update**: Texas: the arbitration election applies to a filed case; earlier provisions need a nonappealable judgment (dcc800a)
+* **Update**: content(school-policy-compliance): add Silguero's own reach beyond the ADA (e60bf4b)
+* **Update**: Texas: agreements that suppress information about sexual abuse are void (Trey's Law, Tex. Civ. Prac. & Rem. Code ch. 129C) (f3aef40)
+* **Update**: content(non-compete): child sexual abuse confidentiality limits in GA and LA checklists (fb8dd21)
+
 ## 2026-12-11
 * **Update**: Link Connecticut’s paid sick leave forms page (35554f9)
 * **Update**: Requote three source cards from the current statutory and court texts (6d90c52)

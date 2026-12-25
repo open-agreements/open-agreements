@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
+* **Update**: Citations: Connecticut effective date, New York Anthone cross-reference, Delaware ratification timing, 3(c)(1) card summaries (6948dbe)
+* **Update**: Six small follow-ups from the #5592 review: three citations, two Rhode Island openings, lookback notes (a1088ec)
+* **Update**: Guides: precise limits from the independent review (b585cef)
+
 ## 2026-10-15
 * **Update**: fix(asset-protection-trusts): scope four absence claims to our review (peer review round 4) (093a59f)
 * **Update**: fix(asset-protection-trusts): peer-review round 2 (CT support debts, scoped absence, opening length) (13cf8aa)

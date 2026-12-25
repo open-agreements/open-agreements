@@ -1,9 +1,20 @@
 # Stay Or Pay Update Log
 
+## 2026-12-23
+* **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
+* **Update**: One way of browsing guides, templates and law surveys, grouped by subject (da76bd0)
+
+## 2026-12-22
+* **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: Stay-or-pay overview names the New York complaint route; Pennsylvania summary notes the good-faith limit (59270ec)
+
 ## 2026-12-10
 * **Update**: Distinguish Texas breach damages from training reimbursement (2a13146)
+* **Update**: Keep Article 37 classifications tied to the New York effective date (9a2c31a)
+* **Update**: Clarify New York Article 37 transition and repayment exceptions (f42f466)
 
 ## 2026-12-09
+* **Update**: content(stay-or-pay): New York Article 37 is in force from December 19, 2026 (3914699)
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 
 ## 2026-12-05

@@ -2,7 +2,7 @@
 jurisdiction: "Delaware"
 slug: delaware
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/delaware · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/delaware · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Delaware Consumer Privacy Law (DPDPA)[^about]
 
@@ -41,7 +41,7 @@ The Delaware Personal Data Privacy Act gives Delaware residents rights over thei
 | **Who enforces it?** | Delaware Department of Justice (exclusive) |
 | **Upcoming changes** | Delaware Personal Data Privacy Act amendments (HB 380) [Del. Code tit. 6 § 12D-103(a) (as amended by 85 Del. Laws c. 463, eff. Jan. 1, 2027). Del. Code tit. 6 § 12D-102(33) (as amended by 85 Del. Laws c. 463, eff. Jan. 1, 2027). Del. Code tit. 6 § 12D-106(c) (as amended by 85 Del. Laws c. 463, eff. Jan. 1, 2027).], effective 2027-01-01 — From January 1, 2027, the coverage thresholds fall to 10,000 consumers, still excluding payment-only data (or 5,000 with more than 20% of gross revenue from selling personal data), sensitive data gains new categories such as neural data, financial account credentials, and government identification numbers, and the privacy notice gains three required items. |
 
-## Does the Delaware Personal Data Privacy Act apply to your business? {#does-dpdpa-apply}
+## Does the Delaware Personal Data Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** The Delaware Personal Data Privacy Act (DPDPA) applies to a person doing business in Delaware or targeting its residents only if, in the prior calendar year, it met one of two consumer-count thresholds [^stat-103-apply]. Those thresholds are controlling or processing the personal data of at least 35,000 consumers, not counting data processed solely to complete a payment transaction, or of at least 10,000 consumers while deriving more than 20% of gross revenue from selling personal data [^stat-103-apply]. From January 1, 2027, amendments enacted in 2026 (85 Del. Laws c. 463) lower those thresholds to 10,000 consumers, still excluding payment-only data, or 5,000 consumers while deriving more than 20% of gross revenue from selling personal data, and bring within the law's scope third parties that acquire personal data from a controller [^dpdpa-2027-applicability-thresholds].
 
@@ -69,7 +69,7 @@ Amendments enacted in 2026 (85 Del. Laws c. 463) expand these rights from Januar
 
 From the same date, a controller that discloses a report to a third party for use in a decision with legal or similarly significant effects on a resident must bind that third party by contract to give the resident notice of any adverse action based on the report, describe the personal data relied on, tell the resident that more information is available from the controller, and tell the resident that a human review of the adverse action may be requested where technically feasible, unless that review is not in the resident's best interest [^dpdpa-2027-adverse-decision-reports]. On the resident's request, the controller must, within 30 days, provide the personal data it holds about the resident, the source of the personal data used in profiling, and every third party that obtained a report about the resident in the previous 24 months, and it must give the resident an opportunity to correct incorrect personal data [^dpdpa-2027-adverse-decision-reports]. These report duties do not apply to a score, model, algorithm, or similar output that is a consumer report, or would be one if furnished to a third party, and is furnished or disclosed in compliance with the Fair Credit Reporting Act [^dpdpa-2027-adverse-decision-reports].
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead obtain a parent's or guardian's consent and otherwise comply with Delaware's children's-data provisions [^stat-106-consent]. Sensitive data covers data revealing race or ethnicity, religious beliefs, a mental or physical health condition or diagnosis, sex life, sexual orientation, transgender or nonbinary status, or citizenship or immigration status; genetic or biometric data; the personal data of a known child; and precise geolocation [^stat-102-sensitive]. From January 1, 2027, the definition will also reach national origin, health treatment or status, neural data, financial account numbers or log-in credentials that would allow access to an account, government-issued identification numbers that the law does not require to be publicly displayed, and inferences used to reveal or identify any listed category [^dpdpa-2027-sensitive-data-definition].
 

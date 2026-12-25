@@ -55,7 +55,7 @@
       "description": "Review a U.S. privacy policy against identity and contact disclosures, data uses, consumer rights, opt-outs, consent, and maintenance; pair it with the applicable state law, including California CCPA/CPRA requirements.",
       "eyebrow": "Reviewer Checklist",
       "coverage": "Jurisdiction-neutral (US)",
-      "lastReviewed": "2026-11-28",
+      "lastReviewed": "2026-12-22",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -110,7 +110,7 @@
             "title": "Real-world exemplars labeled conforming / partial / non-conforming"
           }
         ],
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -121,7 +121,7 @@
         "sectionId": "identity-scope-and-contact",
         "itemNumber": "1.1",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#identify-business",
-        "requirementGuidance": "The policy should give consumers a working way to reach the business behind it — the comprehensive-act notice must carry an active email address or other online mechanism the consumer can use to contact the controller. A policy that offers no reachable contact point fails the most basic disclosure test before any substantive question is reached.",
+        "requirementGuidance": "When a governing state privacy act requires contact details in the notice, the policy must give consumers a working way to reach the business. New Jersey requires an active email address or other online mechanism. Oregon also requires the notice to identify the controller, including the business names it uses in the state.",
         "variants": [],
         "sources": [
           {
@@ -134,13 +134,25 @@
             "proposition": "A controller's privacy notice must include an active electronic mail address or other online mechanism the consumer may use to contact the controller.",
             "verbatimQuote": "(7) an active electronic mail address or other online mechanism that the consumer may use to contact the controller.",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-nj-notice-contact"
+          },
+          {
+            "sourceId": "or-notice-controller-identity",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Or. Rev. Stat. § 646A.578(4)",
+            "citation": "Or. Rev. Stat. § 646A.578(4)(f)–(g).",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
+            "proposition": "An Oregon privacy notice must give an email address or other online contact method the controller actively monitors, and identify the controller, including its registered and assumed business names in the state.",
+            "verbatimQuote": "(f) Specifies an electronic mail address or other online method by which a consumer can contact the controller that the controller actively monitors; (g) Identifies the controller, including any business name under which the controller registered with the Secretary of State and any assumed business name that the controller uses in this state; (h) Provides a clear and conspicuous description of any processing of personal data in which the controller engages for the purpose of targeted advertising or for the purpose of profiling the consumer in furtherance of decisions that produce legal effects or effects of similar significance, and a procedure by which the consumer may opt out of this type of processing;",
+            "date": "2023-07-01",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-or-notice-controller-identity"
           }
         ]
       },
       {
         "requirementId": "state-effective-date",
         "specRequirementId": "REQ-privacy-law.privacy-policy.state-effective-date",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -151,9 +163,20 @@
         "sectionId": "identity-scope-and-contact",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#state-effective-date",
-        "requirementGuidance": "The policy should carry an effective date. It is a fixed element of the website-operator notice and the anchor for the change-notification and refresh items below — without it, a reader cannot tell which version of the policy governs.",
+        "requirementGuidance": "When New Jersey's privacy act or Nevada's website-operator law requires a notice from the business, that notice must state its effective date. The date also anchors the change-notification and refresh items below, because without it a reader cannot tell which version of the policy governs.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "nj-notice-change-process-and-date",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "N.J.S.A. 56:8-166.6",
+            "citation": "N.J.S.A. 56:8-166.6(a)(6).",
+            "url": "https://pub.njleg.gov/bills/2022/PL23/266_.PDF",
+            "proposition": "A New Jersey privacy notice must state its effective date and the process by which the controller notifies consumers of material changes.",
+            "verbatimQuote": "A controller shall provide to a consumer a reasonably accessible, clear, and meaningful privacy notice that shall include, but may not be limited to: (1) the categories of the personal data that the controller processes; (2) the purpose for processing personal data; (3) the categories of all third parties to which the controller may disclose a consumer’s personal data; (4) the categories of personal data that the controller shares with third parties, if any; (5) how consumers may exercise their consumer rights, including the controller’s contact information and how a consumer may appeal a controller’s decision with regard to the consumer’s request; (6) the process by which the controller notifies consumers of material changes to the notification required to be made available pursuant to this subsection, along with the effective date of the notice; and (7) an active electronic mail address or other online mechanism that the consumer may use to contact the controller.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-nj-notice-change-process-and-date"
+          },
           {
             "sourceId": "nv-operator-notice",
             "authorityType": "primary-law",
@@ -170,7 +193,7 @@
       {
         "requirementId": "disclose-personal-data-categories",
         "specRequirementId": "REQ-privacy-law.privacy-policy.disclose-personal-data-categories",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -181,7 +204,7 @@
         "sectionId": "data-collection-and-use-disclosures",
         "itemNumber": "2.1",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#disclose-personal-data-categories",
-        "requirementGuidance": "The policy should list the categories of personal data the business processes, calling out any sensitive-data categories separately. The comprehensive-act notice lists open with exactly this element, so an omission here is a substantive gap, not a stylistic one.",
+        "requirementGuidance": "When the governing state act requires it, as Texas's does, the policy must list the categories of personal data the business processes, including any sensitive data.",
         "variants": [],
         "sources": [
           {
@@ -200,7 +223,7 @@
       {
         "requirementId": "disclose-processing-purposes",
         "specRequirementId": "REQ-privacy-law.privacy-policy.disclose-processing-purposes",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -211,7 +234,7 @@
         "sectionId": "data-collection-and-use-disclosures",
         "itemNumber": "2.2",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#disclose-processing-purposes",
-        "requirementGuidance": "The policy should state the purposes for which it processes personal data. The purpose statement sits alongside the data categories in the statutory notice list, and a vague or missing purpose is the disclosure most often challenged as inadequate.",
+        "requirementGuidance": "When a comprehensive state privacy act that lists processing purposes as a notice element covers the business, as the Texas act does, the policy must state the purposes for which it processes personal data.",
         "variants": [],
         "sources": [
           {
@@ -230,7 +253,7 @@
       {
         "requirementId": "describe-third-party-recipients",
         "specRequirementId": "REQ-privacy-law.privacy-policy.describe-third-party-recipients",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -241,7 +264,7 @@
         "sectionId": "data-collection-and-use-disclosures",
         "itemNumber": "2.3",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#describe-third-party-recipients",
-        "requirementGuidance": "The policy should list the categories of personal data shared with third parties and describe the categories of recipients at a level of detail that lets a consumer understand what type of entity each one is. A bare statement that data may be shared with partners does not meet this bar.",
+        "requirementGuidance": "When Oregon's privacy act governs, the policy must list all categories of personal data shared with third parties, including the categories of sensitive data, and describe all categories of those third parties. The description needs enough detail for a consumer to understand what type of entity each third party is and, to the extent possible, how each may process personal data. A bare statement that data may be shared with partners does not meet that standard.",
         "variants": [],
         "sources": [
           {
@@ -251,7 +274,7 @@
             "title": "Or. Rev. Stat. § 646A.578",
             "citation": "Or. Rev. Stat. § 646A.578(4).",
             "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
-            "proposition": "The privacy notice must also explain how consumers exercise and appeal their rights, list all categories of personal data shared with third parties, and describe the categories of recipient third parties at a level of detail that lets the consumer understand what type of entity each one is.",
+            "proposition": "The privacy notice must also explain how consumers exercise and appeal their rights, list all categories of personal data shared with third parties, including sensitive data, and describe the categories of recipient third parties at a level of detail that lets the consumer understand what type of entity each one is and, to the extent possible, how each may process personal data.",
             "verbatimQuote": "(c) Describes how a consumer may exercise the consumer’s rights under ORS 646A.570 to 646A.589, including how a consumer may appeal a controller’s denial of a consumer’s request under ORS 646A.576; (d) Lists all categories of personal data, including the categories of sensitive data, that the controller shares with third parties; (e) Describes all categories of third parties with which the controller shares personal data at a level of detail that enables the consumer to understand what type of entity each third party is and, to the extent possible, how each third party may process personal data;",
             "date": "2023-07-01",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-or-ocpa-notice-detail"
@@ -275,7 +298,7 @@
             "title": "Real-world exemplars labeled conforming / partial / non-conforming"
           }
         ],
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -286,9 +309,43 @@
         "sectionId": "consumer-rights-and-request-handling",
         "itemNumber": "3.1",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#disclose-rights-catalog",
-        "requirementGuidance": "When a comprehensive state privacy act covers the business, the policy should describe the rights that act grants consumers — to confirm processing and access the data, to correct inaccuracies, to delete personal data, to obtain a portable copy, and to opt out of targeted advertising, the sale of personal data, and profiling that drives significant decisions. The catalog is consistent across the acts, with some states adding opt-outs for sensitive-data collection and for voice- and facial-recognition features, so confirm the governing state's list before signing off on the rights section.",
+        "requirementGuidance": "When the CCPA covers the business, the policy must describe the consumer rights the statute lists. Other state acts grant similar rights, and Oregon's and Florida's require the notice to explain how consumers exercise them. Florida's list, for example, applies to authenticated requests and covers confirming processing and accessing the data, correcting inaccuracies in light of the nature of the data and the purposes of processing it, deleting personal data, obtaining a portable copy of data held in digital format, and opting out of targeted advertising, sale, significant-effect profiling, the collection or processing of sensitive data, and collection through voice- or facial-recognition features. The rights differ by state, so the governing state's list controls the final wording.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "ca-ccpa-rights-description",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Cal. Civ. Code § 1798.130",
+            "citation": "Cal. Civ. Code § 1798.130(a)(5)(A).",
+            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.130",
+            "proposition": "A business's online privacy policy must describe the consumer rights the CCPA grants under the listed sections and designate methods for submitting requests.",
+            "verbatimQuote": "(A) A description of a consumer’s rights pursuant to Sections 1798.100, 1798.105, 1798.106, 1798.110, 1798.115, and 1798.125 and two or more designated methods for submitting requests, except as provided in subparagraph (A) of paragraph (1) of subdivision (a).",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-rights-description"
+          },
+          {
+            "sourceId": "or-ocpa-notice-detail-2",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Or. Rev. Stat. § 646A.578",
+            "citation": "Or. Rev. Stat. § 646A.578(4).",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
+            "proposition": "The privacy notice must also explain how consumers exercise and appeal their rights, list all categories of personal data shared with third parties, including sensitive data, and describe the categories of recipient third parties at a level of detail that lets the consumer understand what type of entity each one is and, to the extent possible, how each may process personal data.",
+            "verbatimQuote": "(c) Describes how a consumer may exercise the consumer’s rights under ORS 646A.570 to 646A.589, including how a consumer may appeal a controller’s denial of a consumer’s request under ORS 646A.576; (d) Lists all categories of personal data, including the categories of sensitive data, that the controller shares with third parties; (e) Describes all categories of third parties with which the controller shares personal data at a level of detail that enables the consumer to understand what type of entity each third party is and, to the extent possible, how each third party may process personal data;",
+            "date": "2023-07-01",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-or-ocpa-notice-detail-2"
+          },
+          {
+            "sourceId": "fl-notice-rights-and-appeal",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Fla. Stat. § 501.711(1)",
+            "citation": "Fla. Stat. § 501.711(1)(a)–(c).",
+            "url": "https://www.flsenate.gov/Laws/Statutes/2025/501.711",
+            "proposition": "A Florida controller's privacy notice must include how consumers may exercise their rights and the process for appealing a decision on a request.",
+            "verbatimQuote": "(1) A controller shall provide consumers with a reasonably accessible and clear privacy notice, updated at least annually, that includes all of the following information: (a) The categories of personal data processed by the controller, including, if applicable, any sensitive data processed by the controller. (b) The purpose of processing personal data. (c) How consumers may exercise their rights under s. 501.705(2), including the process by which a consumer may appeal a controller’s decision with regard to the consumer’s request.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-fl-notice-rights-and-appeal"
+          },
           {
             "sourceId": "fl-fdbr-rights",
             "authorityType": "primary-law",
@@ -305,7 +362,7 @@
       {
         "requirementId": "provide-rights-request-method",
         "specRequirementId": "REQ-privacy-law.privacy-policy.provide-rights-request-method",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -316,7 +373,7 @@
         "sectionId": "consumer-rights-and-request-handling",
         "itemNumber": "3.2",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#provide-rights-request-method",
-        "requirementGuidance": "The policy should describe how a consumer exercises each disclosed right and give the request channel. The notice lists pair the rights catalog with the mechanics for using it, so a rights section that names the rights but not the route to use them is incomplete.",
+        "requirementGuidance": "When a state privacy act that requires it covers the business, as Oregon's and Florida's do, the privacy notice must describe how consumers exercise their rights under that act. California's act requires the policy to list the methods for requests to know, delete or correct. A business that operates exclusively online and has a direct relationship with the consumer whose personal information it collects may list only an email address. Any other covered business must list at least two methods, including a toll-free number, and must also take requests through its website if it has one. A rights section that names the rights without the route to use them is incomplete.",
         "variants": [],
         "sources": [
           {
@@ -326,10 +383,43 @@
             "title": "Or. Rev. Stat. § 646A.578",
             "citation": "Or. Rev. Stat. § 646A.578(4).",
             "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
-            "proposition": "The privacy notice must also explain how consumers exercise and appeal their rights, list all categories of personal data shared with third parties, and describe the categories of recipient third parties at a level of detail that lets the consumer understand what type of entity each one is.",
+            "proposition": "The privacy notice must also explain how consumers exercise and appeal their rights, list all categories of personal data shared with third parties, including sensitive data, and describe the categories of recipient third parties at a level of detail that lets the consumer understand what type of entity each one is and, to the extent possible, how each may process personal data.",
             "verbatimQuote": "(c) Describes how a consumer may exercise the consumer’s rights under ORS 646A.570 to 646A.589, including how a consumer may appeal a controller’s denial of a consumer’s request under ORS 646A.576; (d) Lists all categories of personal data, including the categories of sensitive data, that the controller shares with third parties; (e) Describes all categories of third parties with which the controller shares personal data at a level of detail that enables the consumer to understand what type of entity each third party is and, to the extent possible, how each third party may process personal data;",
             "date": "2023-07-01",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-or-ocpa-notice-detail-2"
+          },
+          {
+            "sourceId": "fl-notice-rights-and-appeal",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Fla. Stat. § 501.711(1)",
+            "citation": "Fla. Stat. § 501.711(1)(a)–(c).",
+            "url": "https://www.flsenate.gov/Laws/Statutes/2025/501.711",
+            "proposition": "A Florida controller's privacy notice must include how consumers may exercise their rights and the process for appealing a decision on a request.",
+            "verbatimQuote": "(1) A controller shall provide consumers with a reasonably accessible and clear privacy notice, updated at least annually, that includes all of the following information: (a) The categories of personal data processed by the controller, including, if applicable, any sensitive data processed by the controller. (b) The purpose of processing personal data. (c) How consumers may exercise their rights under s. 501.705(2), including the process by which a consumer may appeal a controller’s decision with regard to the consumer’s request.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-fl-notice-rights-and-appeal"
+          },
+          {
+            "sourceId": "ca-ccpa-rights-description",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Cal. Civ. Code § 1798.130",
+            "citation": "Cal. Civ. Code § 1798.130(a)(5)(A).",
+            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.130",
+            "proposition": "A business's online privacy policy must describe the consumer rights the CCPA grants under the listed sections and designate methods for submitting requests.",
+            "verbatimQuote": "(A) A description of a consumer’s rights pursuant to Sections 1798.100, 1798.105, 1798.106, 1798.110, 1798.115, and 1798.125 and two or more designated methods for submitting requests, except as provided in subparagraph (A) of paragraph (1) of subdivision (a).",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-rights-description"
+          },
+          {
+            "sourceId": "ca-ccpa-request-methods-minimum",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Cal. Civ. Code § 1798.130",
+            "citation": "Cal. Civ. Code § 1798.130(a)(1)(A)-(B).",
+            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.130",
+            "proposition": "For requests to know, delete or correct, a business that operates exclusively online and has a direct relationship with the consumer from whom it collects personal information need only provide an email address. Other covered businesses must offer at least two designated methods, including a toll-free number, and must take requests through their website if they have one.",
+            "verbatimQuote": "(1) (A) Make available to consumers two or more designated methods for submitting requests for information required to be disclosed pursuant to Sections 1798.110 and 1798.115, or requests for deletion or correction pursuant to Sections 1798.105 and 1798.106, respectively, including, at a minimum, a toll-free telephone number. A business that operates exclusively online and has a direct relationship with a consumer from whom it collects personal information shall only be required to provide an email address for submitting requests for information required to be disclosed pursuant to Sections 1798.110 and 1798.115, or for requests for deletion or correction pursuant to Sections 1798.105 and 1798.106, respectively. (B) If the business maintains an internet website, make the internet website available to consumers to submit requests for information required to be disclosed pursuant to Sections 1798.110 and 1798.115, or requests for deletion or correction pursuant to Sections 1798.105 and 1798.106, respectively.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-request-methods-minimum"
           }
         ]
       },
@@ -347,7 +437,7 @@
         "sectionId": "consumer-rights-and-request-handling",
         "itemNumber": "3.3",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#state-response-timeline",
-        "requirementGuidance": "The policy should state the response timeline — a response without undue delay and no later than the statutory window, extendable once with in-window notice and a reason. Many states set an initial 45-day window; the cited Florida act allows a single 15-day extension, while several other states allow a longer (often 45-day) extension, so confirm the governing state's clock.",
+        "requirementGuidance": "The policy should state the response timeline. State acts fix the deadline for the response; stating it in the policy is good practice. In Florida the controller must respond without undue delay and within 45 days after receiving the request. It may extend that period once, by 15 days, when reasonably necessary, if it tells the consumer about the extension and the reason within the first 45 days. Other state acts set their own periods and extensions, so the governing act controls the stated timeline.",
         "variants": [],
         "sources": [
           {
@@ -366,7 +456,7 @@
       {
         "requirementId": "provide-appeal-process",
         "specRequirementId": "REQ-privacy-law.privacy-policy.provide-appeal-process",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -377,9 +467,32 @@
         "sectionId": "consumer-rights-and-request-handling",
         "itemNumber": "3.4",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#provide-appeal-process",
-        "requirementGuidance": "The policy should describe a conspicuously available process to appeal a refused request, answered in writing with reasons within the statutory window. A refusal is not the end of the road, and an appeal route that is missing or buried is itself a compliance gap.",
+        "requirementGuidance": "When a state privacy act that requires it covers the business, as Oregon's and Florida's do, the privacy notice must describe how a consumer may appeal a refused request. In Florida the consumer may appeal within a reasonable period after receiving the refusal. The appeal process must be conspicuously available and similar to the process for the first request, and the controller must answer in writing, with reasons, within 60 days after receiving the appeal.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "or-ocpa-notice-detail-2",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Or. Rev. Stat. § 646A.578",
+            "citation": "Or. Rev. Stat. § 646A.578(4).",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
+            "proposition": "The privacy notice must also explain how consumers exercise and appeal their rights, list all categories of personal data shared with third parties, including sensitive data, and describe the categories of recipient third parties at a level of detail that lets the consumer understand what type of entity each one is and, to the extent possible, how each may process personal data.",
+            "verbatimQuote": "(c) Describes how a consumer may exercise the consumer’s rights under ORS 646A.570 to 646A.589, including how a consumer may appeal a controller’s denial of a consumer’s request under ORS 646A.576; (d) Lists all categories of personal data, including the categories of sensitive data, that the controller shares with third parties; (e) Describes all categories of third parties with which the controller shares personal data at a level of detail that enables the consumer to understand what type of entity each third party is and, to the extent possible, how each third party may process personal data;",
+            "date": "2023-07-01",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-or-ocpa-notice-detail-2"
+          },
+          {
+            "sourceId": "fl-notice-rights-and-appeal",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Fla. Stat. § 501.711(1)",
+            "citation": "Fla. Stat. § 501.711(1)(a)–(c).",
+            "url": "https://www.flsenate.gov/Laws/Statutes/2025/501.711",
+            "proposition": "A Florida controller's privacy notice must include how consumers may exercise their rights and the process for appealing a decision on a request.",
+            "verbatimQuote": "(1) A controller shall provide consumers with a reasonably accessible and clear privacy notice, updated at least annually, that includes all of the following information: (a) The categories of personal data processed by the controller, including, if applicable, any sensitive data processed by the controller. (b) The purpose of processing personal data. (c) How consumers may exercise their rights under s. 501.705(2), including the process by which a consumer may appeal a controller’s decision with regard to the consumer’s request.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-fl-notice-rights-and-appeal"
+          },
           {
             "sourceId": "fl-fdbr-appeal",
             "authorityType": "primary-law",
@@ -396,7 +509,7 @@
       {
         "requirementId": "disclose-sale-and-targeted-ad-opt-out",
         "specRequirementId": "REQ-privacy-law.privacy-policy.disclose-sale-and-targeted-ad-opt-out",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -407,9 +520,31 @@
         "sectionId": "sale-targeted-advertising-and-opt-out-signals",
         "itemNumber": "4.1",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#disclose-sale-and-targeted-ad-opt-out",
-        "requirementGuidance": "When a state privacy regime covers the business and it sells personal data or processes it for targeted advertising, the policy should clearly and conspicuously disclose that activity and how the consumer opts out. This gate is not comprehensive-act-only: a covered website operator or commercial site can owe the disclosure under a limited-scope regime too.",
+        "requirementGuidance": "When the CCPA covers the business, its online privacy policy, or its website if it has no such policy, must list the categories of personal information it sold or shared in the preceding 12 months, or prominently state that it sold or shared none. The same disclosure must appear in any California-specific description of consumers' privacy rights. Under other state privacy laws that require it, such as Iowa's, a business that sells personal data to third parties or engages in targeted advertising must clearly and conspicuously disclose that activity and how the consumer opts out. The policy is a common place for that disclosure. Oregon requires the privacy notice itself to describe targeted advertising and give an opt-out procedure. Some disclosure duties have no customer-count threshold: a Rhode Island commercial site that collects, stores and sells customers' personally identifiable information must identify, in its customer agreement or another conspicuous location on its site, the third parties it has sold or may sell that information to.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "ca-ccpa-policy-placement",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Cal. Civ. Code § 1798.130",
+            "citation": "Cal. Civ. Code § 1798.130(a)(5).",
+            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.130",
+            "proposition": "A business must make the listed CCPA disclosures in its online privacy policy or policies, if it has any, and in any California-specific description of consumers' privacy rights, or on its website if it does not maintain those policies, and must update them at least once every 12 months.",
+            "verbatimQuote": "Disclose the following information in its online privacy policy or policies if the business has an online privacy policy or policies and in any California-specific description of consumers’ privacy rights, or if the business does not maintain those policies, on its internet website, and update that information at least once every 12 months: (A) A description of a consumer’s rights pursuant to Sections 1798.100, 1798.105, 1798.106, 1798.110, 1798.115, and 1798.125 and two or more designated methods for submitting requests, except as provided in subparagraph (A) of paragraph (1) of subdivision (a).",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-policy-placement"
+          },
+          {
+            "sourceId": "ca-ccpa-sold-or-shared-list",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Cal. Civ. Code § 1798.130",
+            "citation": "Cal. Civ. Code § 1798.130(a)(5)(C)(i).",
+            "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.130",
+            "proposition": "The CCPA disclosures include a list of the categories of personal information the business sold or shared in the preceding 12 months, or a prominent statement in its privacy policy that it sold or shared none.",
+            "verbatimQuote": "(i) A list of the categories of personal information it has sold or shared about consumers in the preceding 12 months by reference to the enumerated category or categories in subdivision (c) that most closely describe the personal information sold or shared, or if the business has not sold or shared consumers’ personal information in the preceding 12 months, the business shall prominently disclose that fact in its privacy policy.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-sold-or-shared-list"
+          },
           {
             "sourceId": "ia-icdpa-sale-disclosure",
             "authorityType": "primary-law",
@@ -421,13 +556,36 @@
             "verbatimQuote": "If a controller sells a consumer’s personal data to third parties or engages in targeted advertising, the controller shall clearly and conspicuously disclose such activity, as well as the manner in which a consumer may exercise the right to opt out of such activity.",
             "date": "2025-01-01",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ia-icdpa-sale-disclosure"
+          },
+          {
+            "sourceId": "or-notice-profiling-opt-out",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Or. Rev. Stat. § 646A.578(4)",
+            "citation": "Or. Rev. Stat. § 646A.578(4)(h).",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
+            "proposition": "An Oregon privacy notice must clearly and conspicuously describe processing for targeted advertising or significant-effect profiling and give a procedure for opting out.",
+            "verbatimQuote": "(h) Provides a clear and conspicuous description of any processing of personal data in which the controller engages for the purpose of targeted advertising or for the purpose of profiling the consumer in furtherance of decisions that produce legal effects or effects of similar significance, and a procedure by which the consumer may opt out of this type of processing; and (i) Describes the method or methods the controller has established for a consumer to submit a request under ORS 646A.576 (1).",
+            "date": "2023-07-01",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-or-notice-profiling-opt-out"
+          },
+          {
+            "sourceId": "ri-commercial-site-sale-disclosure",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 6-48.1-3",
+            "citation": "R.I. Gen. Laws § 6-48.1-3(a).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/6-48.1-3.htm",
+            "proposition": "If a commercial website or internet service provider collects, stores, and sells customers' personally identifiable information, its controller must identify the data it collects, the third parties it has sold or may sell the information to, and an online contact method, in the customer agreement or another conspicuous location.",
+            "verbatimQuote": "If a commercial website or internet service provider collects, stores, and sells customers’ personally identifiable information, then the controller shall, in its customer agreement or incorporated addendum, or in another conspicuous location on its website or online service platform where similar notices are customarily posted: (1) Identify all categories of personal data that the controller collects through the website or online service about customers; (2) Identify all third parties to whom the controller has sold or may sell customers’ personally identifiable information; and (3) Identify an active electronic mail address or other online mechanism that the customer may use to contact the controller.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ri-commercial-site-sale-disclosure"
           }
         ]
       },
       {
         "requirementId": "disclose-profiling-opt-out",
         "specRequirementId": "REQ-privacy-law.privacy-policy.disclose-profiling-opt-out",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -438,9 +596,21 @@
         "sectionId": "sale-targeted-advertising-and-opt-out-signals",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#disclose-profiling-opt-out",
-        "requirementGuidance": "When the business profiles consumers to make decisions that carry legal or similarly significant effects, the policy should disclose the right to opt out of that profiling.",
+        "requirementGuidance": "When a governing state act requires a profiling disclosure, as Oregon's does, and the business profiles consumers to make decisions with legal or similarly significant effects, the policy must describe that profiling and how the consumer opts out. Florida also gives consumers the right to opt out of such profiling.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "or-notice-profiling-opt-out",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Or. Rev. Stat. § 646A.578(4)",
+            "citation": "Or. Rev. Stat. § 646A.578(4)(h).",
+            "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
+            "proposition": "An Oregon privacy notice must clearly and conspicuously describe processing for targeted advertising or significant-effect profiling and give a procedure for opting out.",
+            "verbatimQuote": "(h) Provides a clear and conspicuous description of any processing of personal data in which the controller engages for the purpose of targeted advertising or for the purpose of profiling the consumer in furtherance of decisions that produce legal effects or effects of similar significance, and a procedure by which the consumer may opt out of this type of processing; and (i) Describes the method or methods the controller has established for a consumer to submit a request under ORS 646A.576 (1).",
+            "date": "2023-07-01",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-or-notice-profiling-opt-out"
+          },
           {
             "sourceId": "fl-fdbr-rights-2",
             "authorityType": "primary-law",
@@ -457,7 +627,7 @@
       {
         "requirementId": "honor-universal-opt-out-signal",
         "specRequirementId": "REQ-privacy-law.privacy-policy.honor-universal-opt-out-signal",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -468,7 +638,7 @@
         "sectionId": "sale-targeted-advertising-and-opt-out-signals",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#honor-universal-opt-out-signal",
-        "requirementGuidance": "When the governing comprehensive act requires a universal opt-out mechanism, the policy should state that it treats a user-selected signal — such as Global Privacy Control — as a valid opt-out from targeted advertising and the sale of personal data. A growing minority of states makes honoring the signal mandatory, and the duty attaches to what the site actually does, not just to what the policy says.",
+        "requirementGuidance": "When the governing act requires a universal opt-out mechanism, as Colorado's does, the business must let consumers opt out of targeted advertising and the sale of personal data through a user-selected signal that meets the Attorney General's technical specifications. The duty attaches to what the site does, and a policy statement about the signal must match it.",
         "variants": [],
         "sources": [
           {
@@ -571,7 +741,7 @@
       {
         "requirementId": "keep-policy-current",
         "specRequirementId": "REQ-privacy-law.privacy-policy.keep-policy-current",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -582,7 +752,7 @@
         "sectionId": "maintenance-and-accuracy",
         "itemNumber": "6.1",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#keep-policy-current",
-        "requirementGuidance": "The policy should be reviewed and updated, and should carry a current effective or last-updated date, because laws such as the CCPA require a business to update its disclosures at least once every 12 months. A stale policy that no longer matches practice is both a contents gap and an accuracy exposure.",
+        "requirementGuidance": "When the CCPA covers the business, it must update the required disclosures at least once every 12 months, wherever they appear: in its online privacy policy or, if it has none, on its website, and in any California-specific description of consumers' privacy rights. A current last-updated date shows that the review took place. A stale policy that no longer matches practice is also an accuracy exposure.",
         "variants": [],
         "sources": [
           {
@@ -592,7 +762,7 @@
             "title": "Cal. Civ. Code § 1798.130",
             "citation": "Cal. Civ. Code § 1798.130(a)(5).",
             "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.130",
-            "proposition": "A business must disclose the CCPA-required information in its online privacy policy — or on its website if it maintains no policy — and update that information at least once every 12 months.",
+            "proposition": "A business must disclose the CCPA-required information in its online privacy policy, or on its website if it has no such policy, and in any California-specific description of consumers' privacy rights, and update that information at least once every 12 months.",
             "verbatimQuote": "Disclose the following information in its online privacy policy or policies if the business has an online privacy policy or policies and in any California-specific description of consumers’ privacy rights, or if the business does not maintain those policies, on its internet website, and update that information at least once every 12 months:",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-policy-contents"
           }
@@ -601,7 +771,7 @@
       {
         "requirementId": "describe-material-change-process",
         "specRequirementId": "REQ-privacy-law.privacy-policy.describe-material-change-process",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -612,9 +782,20 @@
         "sectionId": "maintenance-and-accuracy",
         "itemNumber": "6.2",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#describe-material-change-process",
-        "requirementGuidance": "The policy should describe how the business notifies consumers of material changes to it. This is a fixed element of the website-operator notice.",
+        "requirementGuidance": "When New Jersey's privacy act or Nevada's website-operator law requires a notice from the business, that notice must describe how the business notifies consumers of material changes to it.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "nj-notice-material-change-process",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "N.J.S.A. 56:8-166.6",
+            "citation": "N.J.S.A. 56:8-166.6(a)(6).",
+            "url": "https://pub.njleg.gov/bills/2022/PL23/266_.PDF",
+            "proposition": "A New Jersey privacy notice must state its effective date and the process by which the controller notifies consumers of material changes.",
+            "verbatimQuote": "A controller shall provide to a consumer a reasonably accessible, clear, and meaningful privacy notice that shall include, but may not be limited to: (1) the categories of the personal data that the controller processes; (2) the purpose for processing personal data; (3) the categories of all third parties to which the controller may disclose a consumer’s personal data; (4) the categories of personal data that the controller shares with third parties, if any; (5) how consumers may exercise their consumer rights, including the controller’s contact information and how a consumer may appeal a controller’s decision with regard to the consumer’s request; (6) the process by which the controller notifies consumers of material changes to the notification required to be made available pursuant to this subsection, along with the effective date of the notice; and (7) an active electronic mail address or other online mechanism that the consumer may use to contact the controller.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-nj-notice-material-change-process"
+          },
           {
             "sourceId": "nv-operator-notice-2",
             "authorityType": "primary-law",
@@ -813,7 +994,7 @@
       {
         "requirementId": "provide-website-operator-notice",
         "specRequirementId": "REQ-privacy-law.privacy-policy.provide-website-operator-notice",
-        "requirementLevel": "SHOULD",
+        "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "clauseBinding": {
           "conformanceClass": "implemented",
@@ -824,7 +1005,7 @@
         "sectionId": "data-type-and-status-modules-conditional",
         "itemNumber": "7.6",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#provide-website-operator-notice",
-        "requirementGuidance": "When the business is a covered website operator, the policy should make available the five-element accessible notice: categories of covered information and of third-party recipients, the review-and-change process if any, the material-change notification process, third-party cross-site collection, and the effective date.",
+        "requirementGuidance": "When Nevada's website-operator law requires a notice from the business, the business must make available an accessible notice with five elements: the categories of covered information and of third-party recipients, the review-and-change process if any, the material-change notification process, third-party cross-site collection, and the effective date. The notice duty does not apply to an operator that is located in Nevada, earns its revenue primarily from something other than online sales or leases of goods, services or credit, and has fewer than 20,000 unique visitors a year.",
         "variants": [],
         "sources": [
           {
@@ -837,6 +1018,17 @@
             "proposition": "An operator must make available an accessible notice with five fixed elements: categories of covered information collected and categories of third parties it may be shared with, any review-and-change process, the material-change notification process, third-party cross-site collection, and the effective date.",
             "verbatimQuote": "Except as otherwise provided in subsection 2, an operator shall make available, in a manner reasonably calculated to be accessible by consumers whose covered information the operator collects through its Internet website or online service, a notice that: (a) Identifies the categories of covered information that the operator collects through its Internet website or online service about consumers who use or visit the Internet website or online service and the categories of third parties with whom the operator may share such covered information; (b) Provides a description of the process, if any such process exists, for an individual consumer who uses or visits the Internet website or online service to review and request changes to any of his or her covered information that is collected through the Internet website or online service; (c) Describes the process by which the operator notifies consumers who use or visit the Internet website or online service of material changes to the notice required to be made available by this subsection; (d) Discloses whether a third party may collect covered information about an individual consumer’s online activities over time and across different Internet websites or online services when the consumer uses the Internet website or online service of the operator; and (e) States the effective date of the notice.",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-nv-operator-notice-3"
+          },
+          {
+            "sourceId": "nv-small-operator-exemption",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "NRS 603A.340",
+            "citation": "NRS 603A.340(2).",
+            "url": "https://www.leg.state.nv.us/nrs/NRS-603A.html",
+            "proposition": "The operator notice duty does not apply to an operator located in Nevada whose revenue comes primarily from sources other than online sales or leases of goods, services or credit and whose website or online service has fewer than 20,000 unique visitors per year.",
+            "verbatimQuote": "The provisions of subsection 1 do not apply to an operator: (a) Who is located in this State; (b) Whose revenue is derived primarily from a source other than the sale or lease of goods, services or credit on Internet websites or online services; and (c) Whose Internet website or online service has fewer than 20,000 unique visitors per year.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-nv-small-operator-exemption"
           }
         ]
       },
@@ -854,9 +1046,21 @@
         "sectionId": "data-type-and-status-modules-conditional",
         "itemNumber": "7.7",
         "anchor": "https://openagreements.org/checklists/privacy-policy/us#provide-minor-user-disclosures",
-        "requirementGuidance": "When the business directs services to, or has actual knowledge of, minor users, the policy should provide the applicable states' minors'-disclosure duties. These components activate on staggered effective dates, so confirm the precise per-state contents and timing in the governing states' notes before drafting this section.",
+        "requirementGuidance": "When a state law on minors' data covers the business, the policy should carry the notices that law requires. The law may require a notice without saying that it belongs in the privacy policy, which is a common place for it. In Arkansas, an operator with actual knowledge that it collects personal information from children or teens must give clear and conspicuous notice. South Carolina and Vermont set their own triggers, contents, placement and effective dates.",
         "variants": [],
-        "sources": []
+        "sources": [
+          {
+            "sourceId": "ar-act-952-minors-notice",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "H.B. 1717 (Act 952 of 2025)",
+            "citation": "Act 952, 2025 Ark. Acts (H.B. 1717), § 1.",
+            "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2025R%2FPublic%2FHB1717.pdf",
+            "proposition": "Since July 1, 2026, an operator with actual knowledge that it is collecting personal information from children or teens must provide clear and conspicuous notice.",
+            "verbatimQuote": "(2) Neither an operator nor the operator’s agent shall be liable for a disclosure made in good faith and following reasonable procedures in responding to a request for disclosure of personal information under subdivision (b)(3)(A) of this section to the parent of a child or to a teen under subdivision (b)(4)(A) of this section. (b) An operator of a website, online service, online application, or mobile application that has actual knowledge that it is collecting personal information from children or teens shall: (1) Provide clear and conspicuous notice of:",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ar-act-952-minors-notice"
+          }
+        ]
       },
       {
         "requirementId": "disclose-data-broker-opt-out",

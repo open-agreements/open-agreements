@@ -19,7 +19,7 @@ tags:
 
 The Utah Consumer Privacy Act gives Utah consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on larger businesses. It requires both a revenue threshold and a consumer-volume threshold, treats sensitive data as notice-and-opt-out rather than opt-in, is enforced exclusively by the Attorney General after a 30-day cure, and provides no private right of action.
 
-## Does the Utah Consumer Privacy Act apply to your business? {#does-ucpa-apply}
+## Does the Utah Consumer Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** The UCPA covers controllers and processors doing business in Utah or targeting Utah residents that have at least $25 million in annual revenue and meet a statutory consumer-volume threshold [^stat-102-apply]. The volume threshold is met by processing the data of 100,000 or more consumers a year, or of 25,000 or more while deriving over 50% of gross revenue from selling personal data [^stat-102-apply]. Starting January 1, 2027, the act also reaches any motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, regardless of revenue or volume [^stat-102-apply-2027-vehicles].
 
@@ -37,7 +37,7 @@ For a template privacy policy, section 13-61-302 is the content checklist. Utah'
 
 Section 13-61-301 adds the rest: the processor must keep personnel under a duty of confidentiality, and must bind any subcontractor by a written contract to the same obligations. A compliant template DPA carries each of these terms.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** No — and this is where Utah is notably more permissive than other states. Rather than requiring opt-in consent, the UCPA lets a controller process an adult's sensitive data as long as it first presents the consumer with clear notice and an opportunity to opt out; for a known child, it must instead follow the federal Children's Online Privacy Protection Act [^stat-302-sensitive].
 

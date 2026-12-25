@@ -65,9 +65,9 @@ Review every item below the way a North Carolina court would: the covenant is a 
 
 - [ ] **Trade-secret duration tied to secrecy status** (Recommended) — Check how the trade-secret obligation's duration is bounded. Tying it to status — for so long as the information remains a trade secret — captures the full protection federal law gives, because the right is keyed to continued secrecy. That status-bounded form is the ceiling the law will back, not a required one: a shorter fixed term is enforceable and simply gives up the tail of the trade-secret claim that survives a failed covenant in North Carolina, while a fixed term paired with a while-a-trade-secret tail (whichever is longer) preserves it. [^dtsa-trade-secret-definition] [#tie-trade-secret-duration-to-secrecy-status]
 
-- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
+- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give non-trade-secret confidential information its own stated end date. A perpetual lid on ordinary business information reads as overreach in a state that construes restraints strictly against the drafter and never trims them down to reasonable. [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — State how long ordinary confidential information stays protected. North Carolina courts have said that a duty limited to protecting confidential information may run without an end date if it protects a legitimate business interest. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 
@@ -127,7 +127,7 @@ Review every item below the way a North Carolina court would: the covenant is a 
 
 ## Survival {#survival}
 
-- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite everywhere else. The discipline also serves the severance strategy: the more clearly each covenant stands on its own, the more plausibly a court treats an overbroad one as distinctly separable from the rest. [#address-survival-per-covenant]
+- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. The discipline also serves the severance strategy: the more clearly each covenant stands on its own, the more plausibly a court treats an overbroad one as distinctly separable from the rest. [#address-survival-per-covenant]
 
 ## Assignment and successors {#assignment-and-successors}
 

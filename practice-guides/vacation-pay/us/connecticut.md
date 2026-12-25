@@ -5,7 +5,7 @@ description: >-
   How to read a Connecticut vacation policy and check what happens to earned
   time when a job ends.
 resource: 'https://openagreements.org/practice-guides/vacation-pay/us/connecticut'
-timestamp: '2026-12-09'
+timestamp: '2026-12-17'
 tags:
   - vacation-pay
   - Connecticut
@@ -26,7 +26,7 @@ For a covered Connecticut domestic worker, the written notice at hiring must sta
 
 ## Can unused vacation expire or stop growing? {#carryover-and-caps}
 
-**Short answer.** In Connecticut, an employer may cap the hours of standalone vacation you accrue, and a policy requiring you to use that vacation by a set date is likely permissible [^ct-carryover-and-caps-plan-limits].
+**Short answer.** One commentary says an employer may cap accrual of standalone vacation and likely may require employees to use it by a set date. Our review found no Connecticut statute or appellate decision squarely deciding whether either limit is permissible [^ct-carryover-and-caps-plan-limits].
 Connecticut requires employers to make vacation-pay policies and changes available in writing or through an accessible posted notice [^ct-carryover-and-caps-vacpolicy].
 
 A vacation or PTO bank satisfies Connecticut’s sick-leave accrual section if it accrues at least as fast as statutory sick leave and can be used for the same purposes and under the same conditions as statutory sick leave [^ct-carryover-and-caps-sickpto].
@@ -47,7 +47,7 @@ Employees can report unpaid wages through the Connecticut Department of Labor’
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-09. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Vacation accrual and payout in Connecticut*, OpenAgreements (last updated December 9, 2026), https://openagreements.org/practice-guides/vacation-pay/us/connecticut.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-17. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Connecticut. This article synthesizes Connecticut primary law and is not legal advice from a Connecticut-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Vacation accrual and payout in Connecticut*, OpenAgreements (last updated December 17, 2026), https://openagreements.org/practice-guides/vacation-pay/us/connecticut.
 
 [^ct-earning-vacation-vacation-offer]: **Littler, From Beach Days to Final Paychecks** — "Under Connecticut law, private employers are not required to offer vacation or PTO." *Littler, From Beach Days to Final Paychecks* <https://www.littler.com/news-analysis/asap/beach-days-final-paychecks-when-unused-vacation-time-must-be-paid-out>
 

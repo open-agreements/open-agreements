@@ -19,7 +19,7 @@ tags:
 
 The New Hampshire Privacy Act gives New Hampshire consumers rights over their personal data and imposes notice, contracting, and consent duties on controllers above defined thresholds. A member of the Virginia/Connecticut family of state privacy laws, it is enforced exclusively by the Attorney General with no private right of action and a cure period that became discretionary after 2025.
 
-## Does the New Hampshire Privacy Act apply to your business? {#does-nhpa-apply}
+## Does the New Hampshire Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** It turns on consumer volume, not revenue. The Act applies to persons that conduct business in New Hampshire or target its residents and that, in a one-year period, control or process the personal data of at least 35,000 unique consumers (excluding data handled solely to complete a payment transaction), or at least 10,000 consumers while deriving more than 25% of gross revenue from selling personal data [^stat-507h2-apply].
 
@@ -37,7 +37,7 @@ Chapter 507-H is unusually useful for drafting because it states the required co
 
 Section 507-H:7 then specifies the required terms: instructions for processing, the nature and purpose of processing, the type of data and duration, and both parties' rights and obligations [^stat-507h7-setforth]. The contract must also require the processor to keep its personnel under a duty of confidentiality, delete or return personal data at the controller's direction when services end, make available the information needed to demonstrate compliance, bind subcontractors by written contract to the same obligations after giving the controller a chance to object, and cooperate with assessments [^stat-507h7-terms]. A compliant template DPA tracks each of these.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** Yes. A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead process the data in accordance with the federal Children's Online Privacy Protection Act [^stat-507h6-consent]. Sensitive data includes data revealing racial or ethnic origin, religious beliefs, a mental or physical health condition or diagnosis, sex life, sexual orientation, or citizenship or immigration status; genetic or biometric data processed to uniquely identify an individual; personal data collected from a known child; and precise geolocation data.
 

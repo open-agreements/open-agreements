@@ -2,7 +2,7 @@
 jurisdiction: "Florida"
 slug: florida
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/florida · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/florida · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Florida Consumer Privacy Law (FDBR & FIPA)[^about]
 
@@ -111,7 +111,7 @@ There is a risk-of-harm off-ramp, but it is paperwork-heavy: individual notice i
 >
 > Florida's *unauthorized access* trigger can start the 30-day clock even when forensics cannot show data was actually taken — access to the data is the statutory event, and only a documented written determination of no likely identity theft or financial harm, filed with the Department of Legal Affairs, excuses individual notice [^q6-trigger] [^q6-waiver]. Build the written-determination step into the incident-response plan rather than treating no proof of exfiltration as the end of the analysis.
 
-## What special rules protect children and teens online in Florida? {#childrens-online-rules}
+## What special rules protect children and teens online in Florida? {#children-teens-online-privacy}
 
 **Short answer.** Two statutes, with different targets. Section 501.1735 governs *online platforms* — social media platforms, online games, and gaming platforms — whose services are likely to be predominantly accessed by children (anyone under 18), and bars them from processing children's personal information when the platform knows or willfully disregards that the processing may result in substantial harm or privacy risk to children [^q7-1735-prohibitions]. Section 501.1736, the 2024 social media law known as HB 3, goes further for younger users: a covered platform must bar minors under 14 from holding accounts [^q7-1736-under14] and may open accounts for 14- and 15-year-olds only with a parent's or guardian's consent [^q7-1736-teens].
 

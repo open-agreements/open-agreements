@@ -2,7 +2,7 @@
 jurisdiction: "New Hampshire"
 slug: new-hampshire
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-10-15"
 human_reviewed_at: null
 next_review_due: "2027-04-13"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-hampshire · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-hampshire · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # New Hampshire Consumer Privacy Law (NHPA)[^about]
 
@@ -41,7 +41,7 @@ The New Hampshire Privacy Act gives New Hampshire consumers rights over their pe
 | **Who enforces it?** | New Hampshire Attorney General (exclusive) |
 | **Upcoming changes** | Ban on selling a child's personal data (RSA 507-H:6, I(e-1)) [2026 N.H. Laws ch. 168, §§ 168:1–168:2 (adding RSA 507-H:6, I(e-1)).], effective 2027-01-01 — From January 1, 2027, a controller may not sell a child's personal data; no survey value changes. |
 
-## Does the New Hampshire Privacy Act apply to your business? {#does-nhpa-apply}
+## Does the New Hampshire Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** It turns on consumer volume, not revenue. The Act applies to persons that conduct business in New Hampshire or target its residents and that, in a one-year period, control or process the personal data of at least 35,000 unique consumers (excluding data handled solely to complete a payment transaction), or at least 10,000 consumers while deriving more than 25% of gross revenue from selling personal data [^stat-507h2-apply].
 
@@ -59,7 +59,7 @@ Chapter 507-H is unusually useful for drafting because it states the required co
 
 Section 507-H:7 then specifies the required terms: instructions for processing, the nature and purpose of processing, the type of data and duration, and both parties' rights and obligations [^stat-507h7-setforth]. The contract must also require the processor to keep its personnel under a duty of confidentiality, delete or return personal data at the controller's direction when services end, make available the information needed to demonstrate compliance, bind subcontractors by written contract to the same obligations after giving the controller a chance to object, and cooperate with assessments [^stat-507h7-terms]. A compliant template DPA tracks each of these.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** Yes. A controller may not process a consumer's sensitive data without first obtaining consent, and for a known child it must instead process the data in accordance with the federal Children's Online Privacy Protection Act [^stat-507h6-consent]. Sensitive data includes data revealing racial or ethnic origin, religious beliefs, a mental or physical health condition or diagnosis, sex life, sexual orientation, or citizenship or immigration status; genetic or biometric data processed to uniquely identify an individual; personal data collected from a known child; and precise geolocation data.
 

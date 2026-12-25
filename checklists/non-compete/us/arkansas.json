@@ -596,7 +596,7 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/arkansas#state-confidentiality-duration",

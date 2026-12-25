@@ -1,5 +1,14 @@
 # AI Policies Update Log
 
+## 2026-12-23
+* **Update**: content: New York fee-dispute limit and catering permits, Colorado automated-decision rules (17a4540)
+* **Update**: content: Part 137 New York connection, from review round 7 (4467972)
+* **Update**: content: accurate Part 137 card statements and notice trigger from review round 4 (60429fb)
+* **Update**: content: filing route, notice timing and refusal explanation from review round 3 (71fea02)
+* **Update**: content: filing deadlines, new-trial route and human-review timing from review round 1 (84b15a0)
+* **Update**: content: cite the rule on how the Colorado notice explains requests (aaff521)
+* **Update**: content: advance-consent exception, winery sentence and reading-order quotes from review round 2 (f99477e)
+
 ## 2026-12-10
 * **Update**: Match the worker testimony and Washington directive to their wording (11afb2d)
 * **Update**: Clarify public employee protections and proposed refusal rights (1d11e3b)

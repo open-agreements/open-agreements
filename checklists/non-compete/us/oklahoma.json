@@ -513,7 +513,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/oklahoma#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -522,11 +522,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/oklahoma#state-confidentiality-duration",
-        "requirementGuidance": "Give ordinary confidential information its own finite term. The two-track structure keeps the status-bounded obligation tied to genuine trade secrets — and a confidentiality clause that locks up everything forever starts to look like the indirect restraint on working that Oklahoma law refuses to enforce.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. We found no Oklahoma case or statute that requires an end date. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge.",
         "variants": [],
         "sources": []
       },
@@ -946,7 +946,7 @@
         "sectionId": "survival",
         "itemNumber": "14.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/oklahoma#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each obligation's lifespan independently checkable: perpetual for trade secrets, finite for ordinary confidential information and the non-solicits. In a state where some covenants in the document may be void from the start, a bundled survival clause also obscures which obligations are actually left running.",
+        "requirementGuidance": "Per-covenant survival keeps each obligation's lifespan independently checkable: trade secrets for as long as they qualify as trade secrets, the agreed duration for ordinary confidential information and the non-solicits. In a state where some covenants in the document may be void from the start, a bundled survival clause also obscures which obligations are actually left running.",
         "variants": [],
         "sources": []
       },

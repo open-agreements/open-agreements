@@ -1,5 +1,12 @@
 # Us Update Log
 
+## 2026-12-23
+* **Update**: Citations: Connecticut effective date, New York Anthone cross-reference, Delaware ratification timing, 3(c)(1) card summaries (6948dbe)
+
+## 2026-12-22
+* **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: Correct four live rules: Pennsylvania late-pay damages, Connecticut medical cannabis protection, Delaware certificates of validation (70a8d81)
+
 ## 2026-12-11
 * **Update**: Apply editorial review to Colorado employment guides (2ec5aea)
 * **Update**: Apply editorial review to Colorado employment guides (31529c5)

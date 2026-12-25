@@ -49,7 +49,7 @@ A covenant does not need to limit *both* time and place to survive; a reasonable
 
 The practical takeaway is that a defensible Philippine covenant looks narrow: a year or two, confined to the employer's actual line of business, and tied to a market where the employer competes — not an open-ended bar on working anywhere for anyone.
 
-## What interest must a Philippine non-compete protect? {#legitimate-interest}
+## What interest must a Philippine non-compete protect? {#protectable-interests}
 
 **Short answer.** A legitimate business interest — typically confidential strategies, trade secrets, or goodwill the employee was trusted with. The first *Rivera* factor asks exactly that: whether the covenant protects a legitimate business interest of the employer [^q4-rivera-interest]. *Tiu* shows what qualifies: the clause there was upheld because the employee was a senior executive who would otherwise carry the employer's sensitive, industry-specific knowledge straight to a direct competitor [^q4-tiu-trade].
 
@@ -92,7 +92,7 @@ A court would probably ask whether the covenant is reasonable and no greater tha
 
 For a covenant given by the seller of a business there is no Section 16601-style statutory carve-out: the same Article 1306 standard applies, so a restraint reasonably limited as to time or place is valid [^ph-sob-delcastillo], while a restraint that sweeps too broadly — for example, one limited as to time and place but not as to trade — is void as against public policy [^ph-sob-ferrazzini].
 
-## Do non-competes apply to independent contractors in the Philippines? {#contractors}
+## Do non-competes apply to independent contractors in the Philippines? {#independent-contractors}
 
 **Short answer.** Yes. When the restrained party is an independent contractor rather than an employee, the dispute is handled as an ordinary civil action under the freedom-to-contract principle rather than as a labor case. In *Consulta v. Court of Appeals*, once the Supreme Court found that the managing associate was an independent agent and not an employee, it upheld her one-year exclusivity restriction as a reasonable restriction designed to protect the company's business interest [^consulta-reasonable].
 

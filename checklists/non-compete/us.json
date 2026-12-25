@@ -270,7 +270,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us#define-trade-secrets",
-        "requirementGuidance": "Trade secrets should not be folded into the general confidentiality definition. Trade-secret protection lasts as long as secrecy does, while ordinary confidential information usually carries a stated end date — the duration analysis depends on keeping the two apart.",
+        "requirementGuidance": "Trade secrets should not be folded into the general confidentiality definition. Trade-secret protection lasts as long as secrecy does, while ordinary confidential information may need its own stated duration, so keep the two apart.",
         "variants": [],
         "sources": [
           {
@@ -620,7 +620,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": [
           {
@@ -657,11 +657,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us#state-confidentiality-duration",
-        "requirementGuidance": "Ordinary confidential information should carry its own finite term, separate from the status-bounded trade-secret obligation. Courts are skeptical of perpetual restraints on information that never qualified as a trade secret, and the two-track duration structure is the standard cure.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected, separately from trade secrets. In most states we found no rule that requires an end date. There, the template's default lasts as long as the information remains confidential. In the other states a missing end date or a long duration adds real risk, so the default is a fixed term. Check the state's own checklist.",
         "variants": [],
         "sources": []
       },

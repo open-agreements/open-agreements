@@ -553,7 +553,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/michigan#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -562,11 +562,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/michigan#state-confidentiality-duration",
-        "requirementGuidance": "Give ordinary confidential information its own finite term. Michigan enforces confidentiality-based restraints only to the extent of reasonable protection, and a perpetual lid on non-secret information is the kind of further reach the enforceability line cuts off.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. In two preliminary rulings, a federal district court in Michigan treated employee confidentiality clauses with no fixed end date as reasonable or valid, though nobody contested the duration. The template's default lasts as long as the information remains confidential. Keep the definition to the employer's confidential information. Michigan enforces these agreements to the extent they provide reasonable protection for it.",
         "variants": [],
         "sources": [
           {
@@ -1035,7 +1035,7 @@
         "sectionId": "survival",
         "itemNumber": "15.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/michigan#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite elsewhere. A bundled survival clause is where an unexamined duration hides, and in Michigan every duration that survives is one the reasonableness test will eventually measure.",
+        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. A bundled survival clause is where an unexamined duration hides, and in Michigan every duration that survives is one the reasonableness test will eventually measure.",
         "variants": [],
         "sources": []
       },

@@ -2,7 +2,7 @@
 jurisdiction: "South Dakota"
 slug: south-dakota
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/south-dakota · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in South Dakota[^about]
 
@@ -50,7 +50,7 @@ For employees, the core drafting limits are two years or less, a specified count
 >
 > A covenant that restrains work but fits no exception in SDCL chapter 53-9 is void to that extent under the baseline statute, which starts from voidness rather than a free-floating reasonableness test [^sdcl-53-9-8-void-baseline]. The exceptions are construed narrowly to promote the proscription against general restraints on trade, so a covenant drawn past the exception it invokes is not read charitably back into bounds, and a restraint the chapter voids gives the employer no enforceable covenant to assert [^american-rim-narrow-exception][^dolly-narrow-exception].
 
-## Are customer non-solicitation agreements enforceable in South Dakota? {#customer-nonsolicits}
+## Are customer non-solicitation agreements enforceable in South Dakota? {#customer-non-solicitation}
 
 **Short answer.** Yes, if they are true solicitation restrictions within SDCL 53-9-11. They cannot be expanded into a ban on accepting unsolicited business from former customers [^miller-unsolicited-business].
 
@@ -87,7 +87,7 @@ In *Densmore*, a company tried to keep a departing worker in place by relying on
 >
 > A no-poach or no-hire clause in a customer, vendor, or services agreement does not restrain a South Dakota worker who has signed no valid SDCL 53-9-11 covenant: an employer may not bind its own employee through an agreement with a third party, and a court treats the no-recruit clause as a variation on the covenant not to compete governed by section 53-9-11 and the section 53-9-8 baseline [^densmore-third-party-restraint]. A third-party clause can supplement a valid employee covenant, but it cannot substitute for one.
 
-## What special non-compete rules apply to South Dakota healthcare practitioners? {#healthcare-practitioners}
+## What special non-compete rules apply to South Dakota healthcare practitioners? {#health-care-providers}
 
 **Short answer.** For contracts entered into on or after July 1, 2023, covered practitioner restrictions are voidable if they restrict the practitioner from practicing or otherwise providing professional services after the relationship ends [^sdcl-53-9-11-2-practitioner-voidable]. For contracts entered into on or after July 1, 2026, the same section also makes voidable a provision restricting a community services provider, as defined in SDCL 27B-1-17, from employment in, or otherwise providing services to, individuals with developmental disabilities after the relationship ends [^sdcl-53-9-11-2-community-provider-voidable].
 
@@ -156,7 +156,7 @@ For drafting, that means a South Dakota worker, South Dakota restricted territor
 >
 > An out-of-state choice-of-law clause does not save a covenant that chapter 53-9 would condemn. South Dakota courts honor a contractual choice of law only until it contravenes South Dakota public policy, and section 53-9-8 is a legislative public-policy expression rather than a private default, so a South Dakota worker, a South Dakota restricted territory, or a South Dakota customer base is measured under chapter 53-9 whatever law the agreement names [^miller-choice-law-public-policy]. A covenant built to satisfy another state's looser rule but not the South Dakota exception stays exposed on the covenant that matters.
 
-## Are trade-secret and confidentiality protections still available in South Dakota? {#trade-secrets-ndas}
+## Are trade-secret and confidentiality protections still available in South Dakota? {#trade-secrets-confidentiality}
 
 **Short answer.** Yes. South Dakota non-compete limits do not eliminate confidentiality and trade-secret tools, and the South Dakota Uniform Trade Secrets Act includes fee-shifting and a three-year limitations period [^rezatto-confidentiality-public-policy][^sdcl-37-29-4-fees][^sdcl-37-29-6-limitations].
 
@@ -262,7 +262,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

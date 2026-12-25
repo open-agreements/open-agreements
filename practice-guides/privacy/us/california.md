@@ -16,7 +16,7 @@ tags:
 
 California data privacy law explained for businesses: who the CCPA and CPRA cover, what a privacy policy and notice at collection must say, consumer rights, vendor contracts, and enforcement.
 
-## Which businesses does the CCPA cover? {#does-ccpa-apply}
+## Which businesses does the CCPA cover? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** The CCPA, as amended by the CPRA, generally covers a for-profit entity that does business in California, determines the purposes and means of processing consumers' personal information, and meets at least one statutory threshold. [^stat-140-business] The definition also covers certain commonly branded entities that control or are controlled by a covered business and with which that business shares consumers' personal information, qualifying joint ventures or partnerships, and entities that voluntarily certify compliance. [^stat-140-affiliates][^stat-140-joint-ventures][^stat-140-voluntary] For the revenue threshold, the [CPPA adjustment effective January 1, 2025](https://www.cppa.ca.gov/regulations/cpi_adjustment.html) sets $26,625,000.
 
@@ -30,7 +30,7 @@ For a covered business preparing its online notice, the [privacy policy reviewer
 
 ## What must your California privacy policy contain? {#privacy-policy-contents}
 
-**Short answer.** A CCPA-covered business must describe consumer rights and request methods in its online privacy policy or, without one, on its website [^stat-130-policy]. It must update that information at least once every 12 months [^stat-130-policy]. The implementing regulation specifies the policy's required contents [^reg-7011-policy]. At or before collection, the business must separately identify the personal information categories collected and their purposes [^stat-100-notice].
+**Short answer.** A CCPA-covered business must describe consumer rights and request methods in its online privacy policy or, without one, on its website, and in any California-specific description of consumers' privacy rights [^stat-130-policy]. It must update that information at least once every 12 months [^stat-130-policy]. The implementing regulation specifies the policy's required contents [^reg-7011-policy]. At or before collection, the business must separately identify the personal information categories collected and their purposes [^stat-100-notice].
 
 For a template privacy policy, that means the document is not a static disclaimer — it is a dated, annually-updated instrument that must, at minimum: (1) describe each consumer right under sections 1798.100, 1798.105, 1798.106, 1798.110, 1798.115, and 1798.125; (2) list the categories of personal information collected, the sources, the business or commercial purposes, and the categories of third parties to whom information is disclosed or sold; and (3) state at least two methods for exercising rights. The notice at collection is a distinct, just-in-time disclosure given at the point of collection, not a substitute for the policy.
 

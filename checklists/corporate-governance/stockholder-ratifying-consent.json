@@ -198,13 +198,24 @@
         "specRequirementId": "REQ-corporate-governance.stockholder-ratifying-consent.approve-related-filing-when-required",
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
-        "requirementLabel": "Any charter amendment / certificate of validation also approved",
+        "requirementLabel": "Any charter amendment that needs stockholder approval also approved",
         "sectionId": "notice-and-related-filings",
         "itemNumber": "3.2",
         "anchor": "https://openagreements.org/checklists/corporate-governance/stockholder-ratifying-consent#approve-related-filing-when-required",
-        "requirementGuidance": "Where the cure requires a Delaware filing that itself needs stockholder approval — most often a charter amendment ratified together with the act — confirm the consent approves that amendment and the related certificate of validation under DGCL § 204(e) (and § 242 for the charter change). Approving the ratification but not the charter change it depends on leaves the authorized-share increase (or other charter act) uncured even after the vote. in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
+        "requirementGuidance": "Where the cure depends on a charter amendment that itself needs stockholder approval under DGCL § 242, the amendment takes effect only after the required vote in its favor and the filing of a certificate. The consent therefore has to approve that amendment as well as the ratification. Section 204(e) puts any required certificate of validation on the corporation to file, and it does not call for a separate stockholder vote on the certificate. Approving the ratification but not the charter change it depends on leaves the authorized-share increase (or other charter act) uncured even after the vote. and either (i) such certificate requires any change to give effect to the defective corporate act in accordance with this section (including a change to the date and time of the effectiveness of such certificate) or (ii) a certificate was not previously filed under § 103 of this title in respect of the defective corporate act, then, in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "dgcl-242b-amendment-vote",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 242(b)(1)",
+            "citation": "8 Del. C. § 242(b)(1).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc08/index.html",
+            "proposition": "Under § 242(b)(1), a charter amendment that needs a stockholder vote is certified and filed after the required vote, generally a majority of the outstanding stock entitled to vote and of each class entitled to vote as a class.",
+            "verbatimQuote": "If no vote of stockholders is required to effect such amendment, or if a majority of the outstanding stock entitled to vote thereon, and a majority of the outstanding stock of each class entitled to vote thereon as a class has been voted in favor of the amendment, a certificate setting forth the amendment and certifying that such amendment has been duly adopted in accordance with this section shall be executed, acknowledged and filed and shall become effective in accordance with § 103 of this title.",
+            "anchor": "https://openagreements.org/checklists/corporate-governance/stockholder-ratifying-consent#src-dgcl-242b-amendment-vote"
+          },
           {
             "sourceId": "q3-204e",
             "authorityType": "primary-law",
@@ -212,8 +223,8 @@
             "title": "8 Del. C. § 204(e)",
             "citation": "8 Del. C. § 204(e)(1).",
             "url": "https://delcode.delaware.gov/title8/c001/sc06/index.html",
-            "proposition": "If the defective act would have required a certificate filed under § 103, the corporation must file a certificate of validation — a related charter amendment ratified with the act needs stockholder approval too.",
-            "verbatimQuote": "in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
+            "proposition": "If the defective act would have required a certificate filed under § 103, the corporation must file a certificate of validation when the original certificate was never filed or needs a change to give effect to the act.",
+            "verbatimQuote": "If a defective corporate act ratified pursuant to this section would have required under any other section of this title the filing of a certificate in accordance with § 103 of this title, and either (i) such certificate requires any change to give effect to the defective corporate act in accordance with this section (including a change to the date and time of the effectiveness of such certificate) or (ii) a certificate was not previously filed under § 103 of this title in respect of the defective corporate act, then, in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act in accordance with § 103 of this title.",
             "anchor": "https://openagreements.org/checklists/corporate-governance/stockholder-ratifying-consent#src-q3-204e"
           }
         ]

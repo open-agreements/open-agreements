@@ -93,7 +93,7 @@ The practical risk is indirect collection. The statute reaches requests made thr
 >
 > Strip family-medical-history questions out of Illinois hiring and occupational-health paperwork, including forms administered by third-party clinics on your behalf. The statutory prohibition reaches *indirect* solicitation and requests made as a condition of a preemployment application [^stat-gipa-25-employment], so routing the questionnaire through an outside examiner does not take the inquiry outside GIPA — and each affected applicant carries $2,500-to-$15,000 liquidated-damages exposure [^stat-gipa-40-damages].
 
-## Do Illinois residents have rights to access, delete, or opt out of the sale of their data? {#consumer-rights-opt-outs}
+## Do Illinois residents have rights to access, delete, or opt out of the sale of their data? {#consumer-rights}
 
 **Short answer.** Not as general rights — Illinois has no omnibus statute granting access, correction, deletion, portability, or sale opt-outs across all personal data, and no Illinois law requires businesses to honor universal opt-out preference signals such as Global Privacy Control. What Illinois residents have instead are targeted, data-type-specific controls with unusual force: biometric data cannot be collected at all without prior written notice and a written release [^q7-stat-15b-consent], and it must be destroyed when the collection purpose is satisfied or within 3 years of the person's last interaction with the business [^q7-stat-15a-destruction]; genetic test results cannot be disclosed in identifiable form except to the tested person and those the person authorizes [^q7-stat-gipa-30-disclosure].
 

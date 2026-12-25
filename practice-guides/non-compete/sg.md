@@ -51,7 +51,7 @@ This is the single most important trap in Singapore non-compete drafting. The re
 
 Two High Court decisions in 2024 applied this directly against employers. In *Shopee Singapore Pte Ltd v Lim Teck Yong*, the court found serious doubt that the employer could rely on the protection of confidential information to validate a non-compete when an employment confidentiality agreement already covered that very interest [^shopee-serious-doubts]. In *MoneySmart Singapore Pte Ltd v Artem Musienko*, the court made the same observation — any confidentiality concern was already addressed and protected by the contract's separate confidentiality clause [^ms-confidentiality]. The lesson reinforces a related point from *Stratech*: an employer must *particularise* the confidential information it claims to protect, not gesture at it in the abstract [^stratech-particularise].
 
-## How long and how wide can a Singapore non-compete be? {#reasonableness}
+## How long and how wide can a Singapore non-compete be? {#reasonableness-factors}
 
 **Short answer.** There is no fixed limit. Reasonableness is decided case by case on the activity restrained, the geographic area, the duration, and the employee's seniority and actual influence. A restraint of *indefinite* duration is void [^smile-indefinite], but a bounded restraint tied to a real interest can be upheld even across multiple countries [^tky-reasonable].
 
@@ -114,7 +114,7 @@ The *springboard* injunction, set out in *Goh Seng Heng v RSP Investments Pte Lt
 
 "The facts showed that the AM group had more than made out a prima facie case that confidential information had been misused by Dr Goh and Michelle to give an unfair advantage to Quikglow."[^springboard-goh]
 
-## How is a Singapore non-compete enforced? {#enforcement-remedies}
+## How is a Singapore non-compete enforced? {#remedies}
 
 **Short answer.** An employer seeking an ordinary interim injunction must raise serious questions about the covenant’s validity, enforceability and breach. The court then asks whether damages would adequately compensate the employer and, if damages would be inadequate or their adequacy is doubtful, where the balance of convenience lies [^boston-ordinary-interim][^boston-scientific-doubtful-damages].
 Under the approach in *RGA Holdings* that *MoneySmart* applied to employment covenants, the employer must show a good arguable case that the covenant is valid and enforceable and has been or is likely to be breached. Under that approach the court may grant prohibitory relief unless the respondent shows hardship beyond what compliance with the contract entails [^boston-rga-threshold][^boston-rga-hardship].

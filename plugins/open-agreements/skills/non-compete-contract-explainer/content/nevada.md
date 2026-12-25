@@ -2,7 +2,7 @@
 jurisdiction: "Nevada"
 slug: nevada
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/nevada · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/nevada · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/nevada.
@@ -197,7 +197,7 @@ Nevada also has a separate sale-of-business antitrust carve-out. Restrictive cov
 >
 > *Traffic Control Services* treats employee covenants not to compete and not to solicit as personal in nature, so they do not pass to an asset purchaser absent the employee's express consent, obtained through arm's-length negotiation and supported by valuable consideration beyond that supporting the underlying covenant [^q10-traffic-control-consent]. A bare successors-and-assigns clause does not carry the covenant through an asset sale, so an asset buyer relying on general assignment language holds an unenforceable covenant against the transferred employee. A statutory merger is the exception: under *HD Supply*, the nonassignability rule does not apply where the covenants pass to a successor by operation of law [^q10-hd-supply-merger].
 
-## Are Nevada physician and healthcare non-competes enforceable? {#healthcare-physicians}
+## Are Nevada physician and healthcare non-competes enforceable? {#health-care-providers}
 
 **Short answer.** No healthcare-specific ban appears in Nevada's non-compete statute, so a physician or healthcare covenant is not automatically void — but it is not automatically enforceable either. It is judged case by case under the general NRS 613.195 requirements: valuable consideration, no excessive restraint, no undue hardship, and proportional restrictions [^q11-nrs-613-195-healthcare].
 
@@ -212,7 +212,7 @@ Current enforceability therefore returns to the ordinary Nevada framework. A phy
 >
 > Do not treat the AB 11 veto as permission to use broad healthcare covenants. The current statute still requires narrow, consideration-linked restrictions that do not impose undue hardship [^q11-nrs-613-195-healthcare].
 
-## How do Nevada trade-secret protections and NDAs compare to non-competes? {#trade-secrets-ndas}
+## How do Nevada trade-secret protections and NDAs compare to non-competes? {#trade-secrets-confidentiality}
 
 **Short answer.** They remain available and often narrower. Nevada has adopted the Uniform Trade Secrets Act, and NRS 613.200 expressly allows reasonable, consideration-supported confidentiality agreements covering trade secrets and confidential business information [^q12-nrs-600a-010-utsa][^q12-nrs-613-200-nda].
 
@@ -313,7 +313,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

@@ -587,7 +587,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/georgia#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -600,7 +600,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/georgia#allow-confidentiality-to-run-while-information-remains-protected",
-        "requirementGuidance": "Georgia removes the usual pressure for a finite confidentiality term: the Act says nothing in it limits how long, or where, a party may agree to keep information confidential, for as long as the information actually remains confidential. So an open-ended obligation keyed to continued confidentiality is statutorily sound here — what to verify instead is the conditional itself, meaning the clause releases information once it stops being confidential rather than promising secrecy forever regardless. A stated finite term for ordinary business information remains a perfectly acceptable choice.",
+        "requirementGuidance": "Georgia removes the usual pressure for a finite confidentiality term: the Act says nothing in it limits how long, or where, a party may agree to keep information confidential, for as long as the information actually remains confidential. So an open-ended duration keyed to continued confidentiality is statutorily sound here — what to verify instead is the conditional itself, meaning the clause releases information once it stops being confidential rather than promising secrecy forever regardless. A stated finite term for ordinary business information remains a perfectly acceptable choice. Whatever its duration, the clause is void to the extent it bars protected disclosures about childhood sexual abuse.",
         "variants": [],
         "sources": [
           {
@@ -879,7 +879,7 @@
         "sectionId": "non-disparagement",
         "itemNumber": "8.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/georgia#require-non-disparagement",
-        "requirementGuidance": "Reasonable to include with a stated term, but audit the carve-outs rather than the prohibition: truthful testimony, statements to government agencies, and protected workplace speech must stay outside the clause. Georgia law adds no covenant-specific restriction here, so the governing risk is federal — the Board treats employee agreements that broadly waive protected speech as unlawful in every state.",
+        "requirementGuidance": "Reasonable to include with a stated term, but audit the carve-outs rather than the prohibition: truthful testimony, statements to government agencies, and protected workplace speech must stay outside the clause. The National Labor Relations Board held that offering employees covered by the National Labor Relations Act a severance agreement that broadly waives their Section 7 rights violates federal labor law, which applies in every state. Where the clause also works as a nondisclosure clause, check that it leaves room for the disclosures about childhood sexual abuse that Georgia law protects.",
         "variants": [],
         "sources": [
           {

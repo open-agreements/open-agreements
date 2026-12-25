@@ -2,7 +2,7 @@
 jurisdiction: "Texas"
 slug: texas
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/texas · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/texas · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Texas Consumer Privacy Law (TDPSA)[^about]
 
@@ -40,7 +40,7 @@ The Texas Data Privacy and Security Act gives Texas consumers rights over their 
 | **Lawsuit detail** | No — the statute bars any private right of action |
 | **Who enforces it?** | Texas Attorney General (exclusive) |
 
-## Does the Texas Data Privacy and Security Act apply to your business? {#does-tdpsa-apply}
+## Does the Texas Data Privacy and Security Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** Probably, if you handle Texans' personal data and are not a small business. Unlike California, Texas sets no revenue or data-volume threshold. The TDPSA applies to a person that does business in Texas or produces a product or service consumed by Texas residents, that processes or sells personal data, and that is not a small business as defined by the U.S. Small Business Administration [^stat-002-apply].
 

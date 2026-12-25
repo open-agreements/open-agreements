@@ -37,7 +37,7 @@ The central distinction is between protecting an asset and suppressing a rival. 
 
 "An employer must be prepared to face the competition of a former employee if it comes."[^lindner-not-competition-per-se]
 
-## How long and how wide can it be? {#reasonableness}
+## How long and how wide can it be? {#reasonableness-factors}
 
 **Short answer.** There is no Australian statutory maximum. Reasonableness is fact-specific and turns on the activity restrained, the geographic area, the period, the worker's role, the employer's business footprint, and the interest being protected. A restraint is reasonable only so far as it is necessary to protect that interest while preserving the worker's fullest liberty of action consistent with that protection [^bendtech-reasonableness-test], and the question is tested as at contract formation [^olson-tested-at-contract-reasonableness].
 

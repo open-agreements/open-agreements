@@ -1,5 +1,8 @@
 # AI Layoffs Update Log
 
+## 2026-12-23
+* **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
+
 ## 2026-12-10
 * **Update**: Update the Rollins consent order and Wisconsin training repayment (31482b3)
 

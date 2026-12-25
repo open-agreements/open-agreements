@@ -1,5 +1,16 @@
 # Outside Counsel Update Log
 
+## 2026-12-23
+* **Update**: content: New York fee-dispute limit and catering permits, Colorado automated-decision rules (17a4540)
+* **Update**: content: Part 137 excludes malpractice and damages claims, from review round 6 (2fda887)
+* **Update**: content: Part 137 New York connection, from review round 7 (4467972)
+* **Update**: content: accurate Part 137 card statements and notice trigger from review round 4 (60429fb)
+* **Update**: content: filing route, notice timing and refusal explanation from review round 3 (71fea02)
+* **Update**: content: the New York arbitration notice is required before suit (768cdeb)
+* **Update**: content: how to request human review in Colorado hiring, from review round 5 (7d46942)
+* **Update**: content: filing deadlines, new-trial route and human-review timing from review round 1 (84b15a0)
+* **Update**: content: advance-consent exception, winery sentence and reading-order quotes from review round 2 (f99477e)
+
 ## 2026-11-28
 * **Update**: content(fee-dispute): peer-review round 2 (NY fee quote carries the schedule; California variation sentence rests on the fee cards) (07823d9)
 * **Update**: content(switching-counsel): Texas termination rule is now 1.16(d); re-card Virginia's file-return rule (2cb1142)

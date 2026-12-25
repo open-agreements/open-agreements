@@ -1,5 +1,15 @@
 # Us Update Log
 
+## 2026-12-22
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (2edd444)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (3c8cfe2)
+* **Update**: fix(employment): correct federal and Illinois statements on live guides (5cc7a91)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (6ca9243)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (839cf9e)
+* **Update**: content(employment): apply each circuit's meal-period test and fix rail, bonding and jury-pay wording (a74586f)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (e50a75a)
+* **Update**: content(employment): add claim routes and correct the second round of live points (f0a1a77)
+
 ## 2026-12-11
 * **Update**: Apply editorial review to Connecticut employment guides (4fc5bf9)
 * **Update**: Apply editorial review to Colorado employment guides (aa780ab)

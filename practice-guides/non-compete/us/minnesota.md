@@ -50,7 +50,7 @@ Those exceptions keep transaction-related restraints available, but they do not 
 >
 > Draft sale-of-business and dissolution covenants as transaction restraints, not ordinary employee non-competes repackaged in a purchase agreement or operating-company document. The statutory exception still uses reasonableness limits for geography and time [^minn-181-988-sale-business-exception][^taft-minn-181-988-exception-reasonableness].
 
-## How does Minnesota's non-compete statute treat non-solicitation agreements, customer non-solicits, and NDAs? {#nonsolicits-ndas}
+## How does Minnesota's non-compete statute treat non-solicitation agreements, customer non-solicits, and NDAs? {#non-solicitation-confidentiality}
 
 **Short answer.** Minn. Stat. § 181.988 does not define NDAs, trade-secret agreements, customer non-solicits, client-list restrictions, or customer-solicitation restrictions as covenants not to compete.
 
@@ -63,7 +63,7 @@ That does not mean labels control. A clause called a customer non-solicit can st
 >
 > For Minnesota agreements after July 1, 2023, separate permitted confidentiality, trade-secret, customer-list, and nonsolicitation language from any ban on working for a competitor. A nonsolicit that functions like a work ban may be treated as non-compete risk even if the label is different [^snell-minn-181-988-functional-noncompete].
 
-## Can choice-of-law or forum-selection clauses avoid Minnesota's non-compete statute? {#choice-of-law-venue}
+## Can choice-of-law or forum-selection clauses avoid Minnesota's non-compete statute? {#choice-of-law-forum}
 
 **Short answer.** Usually no for employees who primarily reside and work in Minnesota, for claims arising under Minn. Stat. § 181.988.
 
@@ -180,7 +180,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

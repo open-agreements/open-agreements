@@ -2,7 +2,7 @@
 jurisdiction: "Ohio"
 slug: ohio
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/ohio · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/ohio · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Ohio Consumer Privacy Law[^about]
 
@@ -141,7 +141,7 @@ A violator must also pay the Attorney General's costs of investigating and suing
 
 **Privacy claims under the Act.** We found no earlier Ohio rule or published decision that declares a specific data-privacy or data-security practice deceptive, as the triple-damages and class-action limit requires.
 
-The Act also covers only a consumer transaction: a sale or other transfer of goods, a service, a franchise, or an intangible to an individual for mainly personal, family, or household purposes, or a solicitation to supply any of these [^q6-consumer-transaction]. We found no Ohio appellate decision that settles whether a free, ad-supported online service fits that definition.
+The Act also covers only a consumer transaction: a sale or other transfer of goods, a service, a franchise, or an intangible to an individual for mainly personal, family, or household purposes, or a solicitation to supply any of these [^q6-consumer-transaction]. We found no Ohio appellate decision that settles whether a free, ad-supported online service fits that definition. A federal district court in California, ruling on a motion to dismiss in multistate litigation against a social media company, held that the States and personal injury plaintiffs had adequately alleged claims in connection with a consumer transaction under Ohio law [^social-media-ohio-transaction-alleged]. The court reasoned that the company gave access to its platform in exchange for users' personal data and time spent viewing advertisements, which it called an exchange for valuable consideration [^social-media-data-time-consideration]. That ruling is persuasive authority only: it tested the pleadings, it does not bind Ohio courts, and it does not hold that advertiser funding alone makes a free service a consumer transaction.
 
 [^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Ohio. This article synthesizes Ohio primary law and is not legal advice from an Ohio-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Ohio Consumer Privacy Law*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/privacy/us/ohio.
 
@@ -262,3 +262,7 @@ The Act also covers only a consumer transaction: a sale or other transfer of goo
 [^q6-ag-cspa-class]: **Ohio Rev. Code § 1345.07** — "A class action under Civil Rule 23, as amended, on behalf of consumers who have engaged in consumer transactions in this state for damage caused by:(a) An act or practice enumerated in division (B), (D), or (G) of section 1345.02 of the Revised Code;(b) Violation of a rule adopted under division (B)(2) of section 1345.05 of the Revised Code before the consumer transaction on which the action is based;(c) An act or practice determined by a court of this state to violate section 1345.02, 1345.03, or 1345.031 of the Revised Code and committed after the decision containing the determination has been made available for public inspection under division (A)(3) of section 1345.05 of the Revised Code." *Ohio Rev. Code § 1345.07(A)(3).* <https://codes.ohio.gov/ohio-revised-code/section-1345.07>
 
 [^q6-consumer-transaction]: **Ohio Rev. Code § 1345.01** — "‘Consumer transaction’ means a sale, lease, assignment, award by chance, or other transfer of an item of goods, a service, a franchise, or an intangible, to an individual for purposes that are primarily personal, family, or household, or solicitation to supply any of these things." *Ohio Rev. Code § 1345.01(A).* <https://codes.ohio.gov/ohio-revised-code/section-1345.01>
+
+[^social-media-ohio-transaction-alleged]: **In re Social Media Adolescent Addiction/Personal Injury Products Liability Litigation, 753 F. Supp. 3d 849 (N.D. Cal. 2024)** — "The Court agrees with the analysis of both cases discussed and holds that the States and personal injury plaintiffs have adequately alleged consumer-protection claims ‘in connection with a consumer transaction’ under Indiana, Kansas, Ohio, and Virginia law, and likewise for Maryland." *In re Social Media Adolescent Addiction/Personal Injury Products Liability Litigation, 753 F. Supp. 3d 849, 910 (N.D. Cal. 2024).* <https://www.courtlistener.com/opinion/11236550/in-re-social-media-adolescent-addictionpersonal-injury-products-liability/#:~:text=The%20Court%20agrees%20with%20the,law%2C%20and%20likewise%20for%20Maryland.>
+
+[^social-media-data-time-consideration]: **In re Social Media Adolescent Addiction/Personal Injury Products Liability Litigation, 753 F. Supp. 3d 849 (N.D. Cal. 2024)** — "Here, Meta provides access to its platform in exchange for its users' personal data and time spent viewing, among other content, advertisements which generate profit for Meta. This is an exchange for valuable consideration." *In re Social Media Adolescent Addiction/Personal Injury Products Liability Litigation, 753 F. Supp. 3d 849, 909 (N.D. Cal. 2024).* <https://www.courtlistener.com/opinion/11236550/in-re-social-media-adolescent-addictionpersonal-injury-products-liability/#:~:text=Here%2C%20Meta%20provides%20access%20to,an%20exchange%20for%20valuable%20consideration.>

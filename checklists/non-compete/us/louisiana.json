@@ -617,7 +617,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -626,11 +626,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#state-confidentiality-duration",
-        "requirementGuidance": "Give ordinary confidential information its own finite term. An everything-forever confidentiality lid edges toward functioning as a restraint on working in the field — and a clause that operates that way gets tested under the statute the drafter was trying to stay out of.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. On appeal from a preliminary injunction, a Louisiana appeals court held that the state's non-compete statute did not invalidate an employee confidentiality clause with no end date. The template's default lasts as long as the information remains confidential. Keep the clause from barring work in the field, because Louisiana voids restraints on a lawful profession outside the statute's exceptions.",
         "variants": [],
         "sources": [
           {
@@ -911,7 +911,7 @@
         "sectionId": "non-disparagement",
         "itemNumber": "8.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#require-non-disparagement",
-        "requirementGuidance": "Fine to include with a stated duration; the audit is in the carve-outs. Truthful testimony, statements to government agencies, and protected workplace speech must sit outside the clause — the Board treats overbroad non-disparagement as unlawful no matter which state's law governs the covenant.",
+        "requirementGuidance": "Fine to include with a stated duration; the audit is in the carve-outs. Truthful testimony, statements to government agencies, and protected workplace speech must sit outside the clause — the Board treats overbroad non-disparagement as unlawful no matter which state's law governs the covenant. Where the clause also works as a nondisclosure clause, check that it leaves room for the disclosures about sexual abuse against a minor that Louisiana law protects.",
         "variants": [],
         "sources": [
           {
@@ -1115,7 +1115,7 @@
         "sectionId": "survival",
         "itemNumber": "15.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/louisiana#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable: perpetual for trade secrets, finite for ordinary confidentiality, never past two years from termination for the statutory covenants, and burn-off-based for physicians. A bundled survival clause is where an over-long duration hides from review.",
+        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable: trade secrets for as long as they qualify as trade secrets, the agreed duration for ordinary confidentiality, never past two years from termination for the statutory covenants, and burn-off-based for physicians. A bundled survival clause is where an over-long duration hides from review.",
         "variants": [],
         "sources": []
       },

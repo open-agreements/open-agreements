@@ -2,7 +2,7 @@
 jurisdiction: "Illinois"
 slug: illinois
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/illinois · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/illinois · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Illinois[^about]
 
@@ -35,7 +35,7 @@ A question-by-question summary of Illinois non-compete law under the Illinois Fr
 | **When the ban took effect** | Jan 1, 2022 (Public Act 102-358) |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Unclear |
-| **Restriction extended during a breach?** | Not addressed by statute — open question |
+| **Restriction extended during a breach?** | Not addressed by statute; one earlier appellate decision said the trial court simply enforced an express extension clause (Prairie Eye), and another kept the start date where the agreement had none (Stenstrom) |
 | **Maximum length set by law** | No statutory maximum (duration judged for reasonableness) |
 
 ## Are employee non-compete agreements enforceable in Illinois? {#employee-non-compete-enforceability}
@@ -65,7 +65,7 @@ The non-solicit threshold is lower but works the same way [^ifwa-10-nonsolicit-t
 >
 > Do not assume a covenant is enforceable just because the worker is salaried. Under 820 ILCS 90/10 a non-compete is void below $75,000 and a non-solicit below $45,000 in annualized earnings, and those floors rise in 2027, so confirm the worker clears the current threshold — counting bonuses, commissions, and elective deferrals — before relying on the covenant [^ifwa-10-noncompete-threshold][^ifwa-10-nonsolicit-threshold].
 
-## What counts as adequate consideration for an Illinois non-compete? {#adequate-consideration}
+## What counts as adequate consideration for an Illinois non-compete? {#consideration}
 
 **Short answer.** Either two years of continued employment after signing, or other professional or financial benefits adequate to support the restraint. Illinois codified the *Fifield* two-year rule, but a financial benefit relied on as consideration must be expressly tied to the covenant — a *Midwest Lending* trap [^ifwa-5-consideration][^fifield-2yr][^midwest-delineation].
 
@@ -82,7 +82,7 @@ The statute offers an alternative to the two-year clock — a shorter period of 
 >
 > An Illinois covenant supported by a benefit rather than two years of employment stands only where the covenant document itself identifies that benefit — a bonus, equity grant, or other professional or financial benefit — as given in exchange for the restraint. In *Midwest Lending Corp. v. Horton*, a signing bonus mentioned only in an offer letter did not support a later, integrated nonsolicitation agreement that never identified the bonus as consideration for the covenant, so a benefit described elsewhere and left out of the integrated covenant leaves the restraint unsupported and exposed to being held void for want of consideration [^midwest-delineation].
 
-## Must an Illinois employer give advance notice before a non-compete is signed? {#notice-requirement}
+## Must an Illinois employer give advance notice before a non-compete is signed? {#notice-requirements}
 
 **Short answer.** Yes. The covenant is void unless the employer advises the employee in writing to consult an attorney and either provides a copy of the covenant at least 14 calendar days before employment begins or otherwise gives the employee at least 14 calendar days to review it [^ifwa-20-notice].
 
@@ -97,7 +97,7 @@ The statute gives two ways to satisfy the timing prong — a copy at least 14 da
 >
 > Build a 14-day review window and a written instruction to consult counsel into your Illinois onboarding workflow. Under 820 ILCS 90/20 a covenant is void if either step is missing, so give the employee the covenant with the written advisement and at least 14 calendar days to review it, and document both — an employee's early signature does not excuse offering the full period [^ifwa-20-notice].
 
-## How do Illinois courts judge whether a non-compete is reasonable? {#reasonableness}
+## How do Illinois courts judge whether a non-compete is reasonable? {#reasonableness-test}
 
 **Short answer.** By the totality of the circumstances, not a rigid formula. A legitimate business interest exists based on all the facts of the case, and the same restraint can be reasonable in one situation and unreasonable in another [^ifwa-7-lbi][^reliable-fire-totality].
 
@@ -111,7 +111,7 @@ That codification tracks *Reliable Fire*, where the Illinois Supreme Court rejec
 
 The statutory factors include the employee's exposure to customer relationships, the near-permanence of those relationships, access to confidential information, and the time, place, and scope of the restriction — but no factor is decisive, and reasonableness is gauged by all of the circumstances together.
 
-## Which Illinois workers are categorically off-limits for non-competes? {#industry-bans}
+## Which Illinois workers are categorically off-limits for non-competes? {#industry-specific-bans}
 
 **Short answer.** Several, though they differ in kind. Construction workers, broadcasters, and temporary agency nurses face flat bans; covenants against public-sector collective-bargaining-covered employees, COVID-19-related layoffs, and mental-health professionals treating veterans and first responders are voided or unenforceable on narrower, conditional terms [^ifwa-10-construction][^broadcast-ban][^nurse-ban].
 
@@ -147,7 +147,7 @@ Courts weigh factors such as the fairness of the restraints as originally writte
 
 ## Does a tolling or extension-during-breach clause extend an Illinois non-compete? {#extended-for-breach}
 
-**Short answer.** Illinois law does not squarely answer this. No IFWA provision addresses a clause that pauses or extends the restricted period during breach or litigation, and an extension that pushes the effective restraint past a reasonable duration is exposed under the statute's reasonableness requirement and its limits on reformation [^q8-ifwa-15][^q8-ifwa-35].
+**Short answer.** No provision of the Illinois Freedom to Work Act (IFWA) addresses a clause that extends the restricted period for breach, and the Illinois appellate decisions found in our review were decided before the Act's current provisions took effect. In *Prairie Eye Center, Ltd. v. Butler*, the Fourth District noted that the agreement itself provided for an extension of the restriction on proof of breach [^prairie-eye-agreement-provides-extension], and said the trial court had simply enforced the parties' agreement [^prairie-eye-trial-court-enforced-agreement]. In *Stenstrom Petroleum Services Group, Inc. v. Mesch*, the Second District rejected the argument that the trial court erred in starting the injunction on the employee's last day of employment [^stenstrom-commencement-date-argument-rejected], noting that the agreement had no provision extending the period or modifying its start date [^stenstrom-no-extension-provision]. No IFWA provision addresses a clause that pauses or extends the restricted period during breach or litigation, and an extension that pushes the effective restraint past a reasonable duration is exposed under the statute's reasonableness requirement and its limits on reformation [^q8-ifwa-15][^q8-ifwa-35].
 
 Many non-compete forms add a tolling or extension clause so the employer gets the full restricted period even if the former employee competes during it. The IFWA neither authorizes nor prohibits such clauses, and no Illinois decision under the Act has squarely ruled on one, so this is an open question that calls for caution rather than confidence.
 
@@ -267,6 +267,14 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^assured-overbroad]: **AssuredPartners, Inc. v. Schmitt** — "We decline to rescue a draftor from the risks of crafting a restrictive covenant that is patently overbroad." *AssuredPartners, Inc. v. Schmitt, 2015 IL App (1st) 141863.* <https://www.courtlistener.com/opinion/3173530/assuredpartners-inc-v-schmitt/#:~:text=We%20decline%20to%20rescue%20a,covenant%20that%20is%20patently%20overbroad.>
 
+[^prairie-eye-agreement-provides-extension]: **Prairie Eye Center, Ltd. v. Butler** — "Thus, the agreement itself provides for an extension of the restriction upon proof of its breach." *Prairie Eye Center, Ltd. v. Butler, 329 Ill. App. 3d 293, 304–05 (4th Dist. 2002).* <https://www.courtlistener.com/opinion/2089704/prairie-eye-center-ltd-v-butler/#:~:text=Thus%2C%20the%20agreement%20itself%20provides,upon%20proof%20of%20its%20breach.>
+
+[^prairie-eye-trial-court-enforced-agreement]: **Prairie Eye Center, Ltd. v. Butler** — "Thus, Butler agreed to pay damages if assessed as well as to an extension of the noncompetition period upon his breach of the agreement. The trial court simply enforced the parties’ agreement." *Prairie Eye Center, Ltd. v. Butler, 329 Ill. App. 3d 293, 305 (4th Dist. 2002).* <https://www.courtlistener.com/opinion/2089704/prairie-eye-center-ltd-v-butler/#:~:text=Thus%2C%20Butler%20agreed%20to%20pay,simply%20enforced%20the%20parties%E2%80%99%20agreement.>
+
+[^stenstrom-commencement-date-argument-rejected]: **Stenstrom Petroleum Services Group, Inc. v. Mesch** — "In summary, we reject Stenstrom’s argument that the trial court erred in enjoining Mesch with the commencement date as his last day of employment with Stenstrom." *Stenstrom Petroleum Services Group, Inc. v. Mesch, 375 Ill. App. 3d 1077, 1088 (2d Dist. 2007).* <https://www.courtlistener.com/opinion/2118641/stenstrom-petroleum-services-group-inc-v-mesch/#:~:text=In%20summary%2C%20we%20reject%20Stenstrom%E2%80%99s,day%20of%20employment%20with%20Stenstrom.>
+
+[^stenstrom-no-extension-provision]: **Stenstrom Petroleum Services Group, Inc. v. Mesch** — "There is no provision in the agreement for an extension of this period or any modification of the commencement date." *Stenstrom Petroleum Services Group, Inc. v. Mesch, 375 Ill. App. 3d 1077, 1087–88 (2d Dist. 2007).* <https://www.courtlistener.com/opinion/2118641/stenstrom-petroleum-services-group-inc-v-mesch/#:~:text=There%20is%20no%20provision%20in,modification%20of%20the%20commencement%20date.>
+
 [^q8-ifwa-15]: **820 ILCS 90/15** — "A covenant not to compete or a covenant not to solicit is illegal and void unless (1) the employee receives adequate consideration, (2) the covenant is ancillary to a valid employment relationship, (3) the covenant is no greater than is required for the protection of a legitimate business interest of the employer, (4) the covenant does not impose undue hardship on the employee, and (5) the covenant is not injurious to the public." *820 ILCS 90/15.* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K15.htm>
 
 [^q8-ifwa-35]: **820 ILCS 90/35** — "Extensive judicial reformation of a covenant not to compete or a covenant not to solicit may be against the public policy of this State and a court may refrain from wholly rewriting contracts." *820 ILCS 90/35(a).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K35.htm>
@@ -289,7 +297,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

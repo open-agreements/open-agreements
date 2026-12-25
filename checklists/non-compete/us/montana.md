@@ -67,7 +67,7 @@ Review every item below the way a Montana court would: the restraint-of-trade st
 
 - [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term. Montana's framework rewards narrow confidentiality covenants; a perpetual lid on non-secret information stretches the clause toward operating as a restraint on the trade itself, and the two-track structure keeps the status-bounded obligation where the trade-secret statutes actually support it. [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — Give ordinary confidential information its own finite term. Montana's framework rewards narrow confidentiality covenants; a perpetual lid on non-secret information stretches the clause toward operating as a restraint on the trade itself, and the two-track structure keeps the status-bounded obligation where the trade-secret statutes actually support it. [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 

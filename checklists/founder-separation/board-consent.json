@@ -130,7 +130,7 @@
         "sectionId": "resignation-offices-and-the-vacated-seat",
         "itemNumber": "2.1",
         "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#recite-resignation",
-        "requirementGuidance": "Confirm the consent recites and accepts the founder's written resignation, including its explicit effective date. A resignation is effective on delivery unless it names a later date, and the effective date is load-bearing: it starts the contractual repurchase-option window in the founder's RSPA, so a consent that accepts an undated or oral resignation leaves the actual termination date — and the repurchase window it anchors — a triable question. A resignation is effective when the resignation is delivered unless the resignation specifies a later effective date or an effective date determined upon the happening of an event or events.",
+        "requirementGuidance": "Confirm the consent recites and accepts the founder's written resignation, including its explicit effective date. A director's resignation is effective on delivery unless it names a later date or an event that sets the date. The effective date settles when each office ends. It does not by itself start the repurchase window: the founder's RSPA defines the event that does. An RSPA can start the window from a termination date the board determines by whether the founder still renders substantial services as an officer, employee, advisor, consultant or independent contractor. Under terms like those, continued substantial services can keep the window from starting after a title ends, and the board fixes the termination date if it is disputed. An RSPA can treat the repurchase as exercised when the window ends unless the company notifies the founder within the window that it declines to repurchase some or all of the unvested shares. Where the RSPA instead requires timely notice, a count from the wrong date can cost the company its repurchase right. Where the consent also authorizes a repurchase, confirm it states the date of the event the RSPA names separately from the resignation date if the two differ. A resignation is effective when the resignation is delivered unless the resignation specifies a later effective date or an effective date determined upon the happening of an event or events.",
         "variants": [],
         "sources": [
           {
@@ -143,6 +143,46 @@
             "proposition": "A director's resignation takes effect on delivery unless it names a later effective date, which is why the consent must recite an explicit effective date.",
             "verbatimQuote": "A resignation is effective when the resignation is delivered unless the resignation specifies a later effective date or an effective date determined upon the happening of an event or events.",
             "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-bc2-dgcl-141b"
+          },
+          {
+            "sourceId": "consent-filed-rspa-termination-date",
+            "authorityType": "sec-filing",
+            "tier": "market-benchmark-backed",
+            "title": "Restricted Stock Purchase Agreement (Biond Photonics, Inc.), filed as Exhibit 10.9 by Aeluma, Inc.",
+            "citation": "Biond Photonics, Inc., Restricted Stock Purchase Agreement §§ 6.1, 6.4 (Dec. 2020), filed as Ex. 10.9 to Aeluma, Inc. SEC filing (Oct. 15, 2021).",
+            "url": "https://www.sec.gov/Archives/edgar/data/1828805/000121390021053066/ea148824ex10-9_aelumainc.htm",
+            "deepLink": "https://www.sec.gov/Archives/edgar/data/1828805/000121390021053066/ea148824ex10-9_aelumainc.htm#:~:text=For%20purposes%20of%20this%20Agreement%2C,employment%20terminated%20(the%20%E2%80%9CTermination%20Date%E2%80%9D).",
+            "proposition": "Section 6.1 of this filed restricted stock purchase agreement treats the holder as employed while the board determines the holder is rendering substantial services, and gives the board sole discretion to determine whether and when employment ended if that is disputed.",
+            "verbatimQuote": "For purposes of this Agreement, Purchaser will be considered to be “employed by the Company” if the Board of Directors of the Company (the “Board”) determines that Purchaser is rendering substantial services as an officer, employee, advisor, consultant or independent contractor to the Company or to any Affiliate of the Company. In case of any dispute as to whether Purchaser is employed by the Company, the Board shall have sole discretion to determine whether Purchaser has ceased to be employed by the Company or any Affiliate and the effective date on which Purchaser’s employment terminated (the “Termination Date”).",
+            "date": "2021-10-15",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-filed-rspa-termination-date"
+          },
+          {
+            "sourceId": "consent-filed-rspa-repurchase-window",
+            "authorityType": "sec-filing",
+            "tier": "market-benchmark-backed",
+            "title": "Restricted Stock Purchase Agreement (Biond Photonics, Inc.), filed as Exhibit 10.9 by Aeluma, Inc.",
+            "citation": "Biond Photonics, Inc., Restricted Stock Purchase Agreement § 6.4 (Dec. 2020), filed as Ex. 10.9 to Aeluma, Inc. SEC filing (Oct. 15, 2021).",
+            "url": "https://www.sec.gov/Archives/edgar/data/1828805/000121390021053066/ea148824ex10-9_aelumainc.htm",
+            "deepLink": "https://www.sec.gov/Archives/edgar/data/1828805/000121390021053066/ea148824ex10-9_aelumainc.htm#:~:text=At%20any%20time%20within%20ninety,exercise%20of%20the%20Repurchase%20Option.",
+            "proposition": "Section 6.4 of this filed restricted stock purchase agreement lets the company elect to repurchase unvested shares within 90 days after the Termination Date.",
+            "verbatimQuote": "At any time within ninety (90) days after the Termination Date, the Company may elect to repurchase any or all of the Unvested Shares by giving Purchaser written notice of exercise of the Repurchase Option.",
+            "date": "2021-10-15",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-filed-rspa-repurchase-window"
+          },
+          {
+            "sourceId": "consent-filed-rspa-automatic-exercise",
+            "authorityType": "sec-filing",
+            "tier": "market-benchmark-backed",
+            "title": "Restricted Stock Purchase Agreement (Biond Photonics, Inc.), filed as Exhibit 10.9 by Aeluma, Inc.",
+            "citation": "Biond Photonics, Inc., Restricted Stock Purchase Agreement § 6.4 (Dec. 2020), filed as Ex. 10.9 to Aeluma, Inc. SEC filing (Oct. 15, 2021).",
+            "url": "https://www.sec.gov/Archives/edgar/data/1828805/000121390021053066/ea148824ex10-9_aelumainc.htm",
+            "deepLink": "https://www.sec.gov/Archives/edgar/data/1828805/000121390021053066/ea148824ex10-9_aelumainc.htm#:~:text=Notwithstanding%20anything%20to%20the%20contrary%20in%20the,Option%20applies%20(the%20%E2%80%9CDeemed%20Notice%E2%80%9D).",
+            "proposition": "Section 6.4 of this filed restricted stock purchase agreement treats the repurchase option as exercised at the end of the 90 days unless the company gives notice that it does not intend to exercise it.",
+            "verbatimQuote": "Notwithstanding anything to the contrary in the foregoing, unless the Company notifies the Purchaser within ninety (90) days from the Termination Date that it does not intend to exercise its Repurchase Option with respect to some or all of the Unvested Shares, the Repurchase Option shall be deemed automatically exercised by the Company at the end of such ninety (90) day period from the Termination Date and the execution of this Agreement shall constitute deemed notice of the Company’s intention to exercise its Repurchase Option with respect to all Unvested Shares to which its Repurchase Option applies (the “Deemed Notice”).",
+            "date": "2021-10-15",
+            "pullQuoteLocator": "Notwithstanding anything to the contrary in the|Option applies (the “Deemed Notice”).",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-filed-rspa-automatic-exercise"
           }
         ]
       },

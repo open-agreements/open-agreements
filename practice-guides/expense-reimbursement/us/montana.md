@@ -16,8 +16,6 @@ tags:
 
 Mont. Code Ann. § 39-2-701 covers necessary job expenses, ordinary business risks, employer-caused losses, remote-work costs, and the limits of the statutory text on waiver.
 
-This note addresses employee business expenses in Montana. It covers the state statute and the separate federal wage floor. For the broader topic, see the [expense reimbursement practice guide](/practice-guides/expense-reimbursement).
-
 ## Must an employer in Montana reimburse employee business expenses? {#reimbursement-duty}
 
 **Short answer.** Montana employers must cover what employees necessarily spend or lose as a direct consequence of their job duties or employer directions, subject to the statutory exception for ordinary business risks. [^mt-39-2-701-1-duty][^mt-39-2-701-2-duty] The statute also requires employers to cover losses caused by their own lack of ordinary care. [^mt-39-2-701-3-duty]
@@ -27,6 +25,8 @@ This note addresses employee business expenses in Montana. It covers the state s
 ## Which business expenses must a Montana employer reimburse? {#covered-expenses}
 
 **Short answer.** Montana employers must cover necessary expenditures or losses directly caused by employee duties or employer directions. [^mt-39-2-701-1-covered] They need not cover losses caused by ordinary business risks. [^mt-39-2-701-2-covered] They must cover losses caused by their own lack of ordinary care in all cases. [^mt-39-2-701-3-covered] The text does not condition coverage on advance authorization or approval. [^mt-39-2-701-1-covered]
+
+In *Christiansen v. Taylor Brothers, Inc.*, the Montana Supreme Court distinguished deductions for the employer’s expenses from a savings arrangement the employee requested. It explained that § 39-3-204(1) prevents an employer from deducting its own expenses from wages [^mt-christiansen-expenses], and it upheld the employee’s voluntary savings arrangement [^mt-christiansen-savings].
 
 ## Must a Montana employer reimburse remote-work costs such as home internet or a personal phone? {#remote-work-costs}
 
@@ -57,6 +57,10 @@ The federal rule is a floor, not a general duty to reimburse. It is breached onl
 [^mt-39-2-701-2-covered]: **Mont. Code Ann. § 39-2-701** — "(2) An employer is not bound to indemnify an employee for losses suffered by the employee in consequence of the ordinary risks of the business in which the employee is employed." *Mont. Code Ann. § 39-2-701(2)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0070/section_0010/0390-0020-0070-0010.html>
 
 [^mt-39-2-701-3-covered]: **Mont. Code Ann. § 39-2-701** — "(3) An employer shall in all cases indemnify an employee for losses caused by the employer's want of ordinary care." *Mont. Code Ann. § 39-2-701(3)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0070/section_0010/0390-0020-0070-0010.html>
+
+[^mt-christiansen-expenses]: **Christiansen v. Taylor Brothers, Inc., 225 Mont. 318 (1987)** — "Section 39-3-204(1), MCA, is designed to prevent an employer from depriving an employee of wages at the employer’s instigation, or for the benefit of the employer. Employers cannot deduct an employee’s wages to cover expenses incurred by the employer." *Christiansen v. Taylor Brothers, Inc., 225 Mont. 318 (1987).* <https://www.courtlistener.com/opinion/879678/christiansen-v-taylor-brothers-inc/#:~:text=Section%2039%2D3%2D204(1)%2C%20MCA%2C%20is%20designed,expenses%20incurred%20by%20the%20employer.>
+
+[^mt-christiansen-savings]: **Christiansen v. Taylor Brothers, Inc., 225 Mont. 318 (1987)** — "There is no public policy against allowing an employee to voluntarily request that a certain percentage of his wages be set aside for payment at a later date, a type of self-imposed savings plan. Therefore, the contract provisions providing for the deductions at issue are valid." *Christiansen v. Taylor Brothers, Inc., 225 Mont. 318 (1987).* <https://www.courtlistener.com/opinion/879678/christiansen-v-taylor-brothers-inc/#:~:text=There%20is%20no%20public%20policy,deductions%20at%20issue%20are%20valid.>
 
 [^mt-39-2-701-1-remote]: **Mont. Code Ann. § 39-2-701** — "(1) An employer shall indemnify an employee, except as prescribed in subsection (2), for all that the employee necessarily expends or loses in direct consequence of the discharge of duties as an employee or of the employee's obedience to the directions of the employer, even though unlawful, unless the employee at the time of obeying the directions believed them to be unlawful." *Mont. Code Ann. § 39-2-701(1)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0070/section_0010/0390-0020-0070-0010.html>
 

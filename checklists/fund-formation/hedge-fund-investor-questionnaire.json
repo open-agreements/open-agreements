@@ -359,7 +359,7 @@
             "title": "15 U.S.C. § 80a-3(c)(1): Private-fund exclusion",
             "citation": "15 U.S.C. § 80a-3(c)(1).",
             "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2D-subchapI-sec80a-3.htm",
-            "proposition": "Investment Company Act section 3(c)(1) excludes an issuer whose outstanding securities are beneficially owned by not more than one hundred persons and which is not making a public offering.",
+            "proposition": "Investment Company Act section 3(c)(1) excludes an issuer whose outstanding securities, other than short-term paper, are beneficially owned by not more than one hundred persons (250 for a qualifying venture capital fund) and which is not making and does not presently propose to make a public offering of its securities.",
             "verbatimQuote": "Notwithstanding subsection (a), none of the following persons is an investment company within the meaning of this subchapter: (1) Any issuer whose outstanding securities (other than short-term paper) are beneficially owned by not more than one hundred persons (or, in the case of a qualifying venture capital fund, 250 persons) and which is not making and does not presently propose to make a public offering of its securities.",
             "anchor": "https://openagreements.org/checklists/fund-formation/hedge-fund-investor-questionnaire#src-section-3c1-owner-limit"
           },

@@ -28,7 +28,7 @@ Oregon's ORS 653.295 starts from a default of unenforceability. An employer must
 
 Because the statute treats a nonconforming covenant as void rather than merely voidable, missed notice or post-termination delivery can defeat the non-compete [^q1-ors-653-295-void-unless]. Income below the threshold defeats the ordinary route, though the employer may qualify under the separate written payment route [^q1-ors-653-295-paid-route]. The sections below walk through each requirement and its drafting consequences.
 
-## What must a valid Oregon non-compete satisfy? {#valid-requirements}
+## What must a valid Oregon non-compete satisfy? {#valid-covenant-requirements}
 
 **Short answer.** Four more conditions beyond the notice rule. The employee must be a salaried exempt worker, the employer must have a statutory protectable interest, the employer must deliver a signed copy of the terms within 30 days after termination, and the employee's annual gross salary and commissions must exceed an inflation-indexed threshold [^q2-ors-653-295-conditions].
 
@@ -43,7 +43,7 @@ The 30-day post-termination copy requirement in subsection (1)(d) is easy to ove
 >
 > The signed-copy delivery under ORS 653.295(1)(d) is an independent condition of validity that falls due within 30 days after termination — after the employment relationship has already ended — so a covenant compliant in every other respect is still void where that post-termination copy is not delivered [^q2-ors-653-295-conditions][^q2-boli-conditions].
 
-## Which Oregon employees earn enough to be bound by a non-compete? {#salary-threshold}
+## Which Oregon employees earn enough to be bound by a non-compete? {#earnings-thresholds}
 
 **Short answer.** Oregon’s ordinary employee non-compete route requires an exempt salaried employee whose annual gross salary and commissions at termination exceed the inflation-indexed threshold [^q3-ors-653-295-threshold][^q3-boli-exempt-status]. The baseline set when the 2021 amendments took effect was $100,533, adjusted each year for inflation; for 2026 the pay must exceed $119,541 [^q3-ors-653-295-threshold][^q3-boli-threshold]. Subsection (7) separately lets an employer replace the exempt-status and pay gates with a written restriction-period payment commitment [^q3-ors-653-295-threshold][^q3-boli-threshold][^q3-ors-653-295-paid-route].
 
@@ -102,7 +102,7 @@ In *Nike v. McCarthy*, the court analyzed whether a non-compete an executive sig
 >
 > A mid-employment non-compete rests on the ORS 653.295(1)(a) formation gateway — a written offer received at least two weeks before the first day of employment, or a subsequent bona fide advancement — and continued employment alone is not a qualifying trigger, so a covenant bolted on during employment without a genuine advancement is void. *Nike v. McCarthy* tested that timing requirement before the covenant was enforced [^q6-ors-653-295-timing][^q6-nike-timing].
 
-## What counts as a protectable interest under Oregon's non-compete statute? {#protectable-interest}
+## What counts as a protectable interest under Oregon's non-compete statute? {#protectable-interests}
 
 **Short answer.** Access to trade secrets or to competitively sensitive confidential information. ORS 653.295(2) defines the protectable interest as access to trade secrets or to confidential business or professional information that would not qualify as a trade secret, and the Ninth Circuit in *Nike, Inc. v. McCarthy* treated highly confidential strategic information as a legitimate interest supporting enforcement [^q7-ors-653-295-interest][^q7-nike-interest].
 
@@ -140,7 +140,7 @@ The 2021 amendments changed the default to void. A covenant that misses a statut
 >
 > For agreements entered on or after January 1, 2022, a non-conforming employee non-compete is void rather than merely voidable — unenforceable from the start, with no act by the employee required — so a savings or reformation clause does not move it back into the enforceable column. ORS 653.295(3) supplies the only built-in repair: it severs the portion of a term beyond 12 months and voids the excess, which is not a license for a court to rewrite an otherwise non-conforming covenant, and the pre-2022 voidable rule from *Bernard v. S.B., Inc.* no longer applies. A covenant drawn to the ORS 653.295 checklist at the outset is the one that survives; a covenant built to be narrowed later is void as written [^q8-ors-653-295-void][^q8-bernard-voidable].
 
-## Are non-solicitation covenants treated differently in Oregon? {#nonsolicitation}
+## Are non-solicitation covenants treated differently in Oregon? {#non-solicitation}
 
 **Short answer.** Yes. ORS 653.295(5) excludes covenants not to solicit the employer's employees or customers from the non-compete checklist, so they are governed by common-law reasonableness instead. In *Oregon Psychiatric Partners, LLP v. Henry*, the Court of Appeals narrowed *customers of the employer* to those with an active or ongoing relationship and held the covenant at least partly enforceable as a non-solicitation agreement [^q9-ors-653-295-carveout][^q9-henry-partial][^q9-henry-customers].
 
@@ -182,20 +182,20 @@ Because the checklist and the 12-month limit do not reach non-employment covenan
 
 ## Does an Oregon non-compete toll or extend during breach or litigation? {#extended-for-breach}
 
-**Short answer.** Oregon authority is silent, and the statute's fixed cap cuts against tolling. ORS 653.295(3) measures the maximum 12-month term from the date of termination and voids any term in excess of 12 months, so a clause that purports to pause and extend the restriction past 12 months from termination risks running into that hard cap. No Oregon statute or case squarely approves or rejects a tolling clause [^q10-ors-653-295-cap].
+**Short answer.** ORS 653.295(3) measures the maximum 12-month term of an Oregon non-compete from the date of termination and voids the remainder of a term in excess of 12 months [^q10-ors-653-295-cap], so a clause that purports to pause and extend the restriction past 12 months from termination risks running into that cap. No decision found in our review resolves tolling under the current cap, and no Oregon statute or state-court case found squarely approves or rejects a tolling clause. Two federal decisions applying Oregon law before the 12-month cap touch the question. In one, the district court noted that the agreement provided for the period to be tolled during a violation [^olsten-sommers-tolled-during-violation]. In the other, the Ninth Circuit predicted that Oregon equity law permits relief beyond the agreed term when necessary to make the injured party whole [^ocean-beauty-equitable-extension].
 
-Many covenants include a clause stating that the restricted period pauses while the employee is in breach or while litigation is pending, so the employer receives the full period of compliance. Oregon's identified statutes and cases do not contain a holding that approves or rejects that kind of judicial or contractual tolling.
+Many covenants include a clause stating that the restricted period pauses while the employee is in breach or while litigation is pending, so the employer receives the full period of compliance. Two federal decisions applying Oregon law discuss the point, but not under the current cap. In *Olsten Corp. v. Sommers*, a 1982 District of Oregon decision, the court noted that the agreement provided for the six-month period to be tolled during a violation [^olsten-sommers-tolled-during-violation]. In *Ocean Beauty Seafoods, LLC v. Pacific Seafood Group Acquisition Co.*, an unpublished 2016 Ninth Circuit memorandum, the court predicted that Oregon law lets a court sitting in equity devise a remedy that extends beyond the terms of the agreement when necessary to make the injured party whole [^ocean-beauty-equitable-extension]. Neither decision construes the 12-month-from-termination cap, and Oregon's identified statutes and state cases do not contain a holding that approves or rejects judicial or contractual tolling under it.
 
 The complication is the way the statute measures the term. The 12-month maximum runs from termination, not from the last day of compliance, and the excess is void by statute.
 
 "The term of a noncompetition agreement may not exceed 12 months from the date of the employee's termination. The remainder of a term of a noncompetition agreement in excess of 12 months is void and may not be enforced by a court of this state."[^q10-ors-653-295-cap]
 
-A tolling clause that extends the effective restraint beyond 12 months after termination is therefore in tension with the statutory cap, even though no Oregon decision has tested such a clause directly. Treat the question as open and draft conservatively.
+A tolling clause that extends the effective restraint beyond 12 months after termination is therefore in tension with the statutory cap, and no decision found has tested such a clause against that cap. The question is open in Oregon.
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> ORS 653.295(3) measures the 12-month maximum from the date of termination, not from the last day of compliance, and voids any term in excess of 12 months, so a tolling clause that pauses the non-compete during breach or litigation and pushes the effective restraint past 12 months after termination runs into the statutory cap and is void as to the excess. No Oregon statute or decision squarely approves or rejects such a clause, which leaves the fixed-from-termination cap as the controlling constraint on any tolling term [^q10-ors-653-295-cap].
+> ORS 653.295(3) measures the 12-month maximum from the date of termination, not from the last day of compliance, and voids any term in excess of 12 months [^q10-ors-653-295-cap]. A tolling clause that pauses the non-compete during breach or litigation and would extend enforcement past 12 months after termination risks being unenforceable as to the excess. No decision located for this guide resolves how the current cap applies to tolling.
 
 ## Are physician and other medical non-competes enforceable in Oregon? {#healthcare-licensees}
 
@@ -256,7 +256,7 @@ The fee statute then changes the litigation calculus. A contractual fee clause t
 >
 > ORS 15.320(3) applies Oregon law to a contract of employment for services rendered primarily in Oregon by an Oregon resident, so an out-of-state choice-of-law clause does not carry a non-compete around ORS 653.295 for that employee. And ORS 20.096(1) gives a one-sided contractual attorney-fee clause reciprocal effect, so a prevailing employee recovers reasonable fees even under a provision the employer wrote to run only in its own favor [^q13-ors-15-320][^q13-ors-20-096].
 
-## How do Oregon trade-secret protections and NDAs compare to non-competes? {#trade-secrets-ndas}
+## How do Oregon trade-secret protections and NDAs compare to non-competes? {#trade-secrets-confidentiality}
 
 **Short answer.** They remain available and are often the better tool. Oregon has adopted the Uniform Trade Secrets Act, and ORS 653.295 preserves the right to protect trade secrets and proprietary information by other lawful means; but the Workplace Fairness Act limits using nondisclosure and nondisparagement provisions to suppress discrimination or harassment complaints [^q14-ors-646-461-trade-secret][^q14-ors-653-295-preserve][^q14-ors-659a-370-wfa].
 
@@ -353,6 +353,10 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q10-ors-653-295-cap]: **ORS 653.295** — "The term of a noncompetition agreement may not exceed 12 months from the date of the employee's termination. The remainder of a term of a noncompetition agreement in excess of 12 months is void and may not be enforced by a court of this state." *ORS 653.295(3).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
 
+[^olsten-sommers-tolled-during-violation]: **Olsten Corp. v. Sommers** — "The agreement provides that the six month period shall be tolled during a violation." *Olsten Corp. v. Sommers, 534 F. Supp. 395, 399 (D. Or. 1982).* <https://www.courtlistener.com/opinion/1443672/olsten-corp-v-sommers/#:~:text=The%20agreement%20provides%20that%20the,be%20tolled%20during%20a%20violation.>
+
+[^ocean-beauty-equitable-extension]: **Ocean Beauty Seafoods, LLC v. Pacific Seafood Group Acquisition Co.** — "We infer from this that Oregon law follows the rule — explicitly recognized in many other jurisdictions — that a court sitting in equity ‘may devise a remedy that extends or exceeds the terms of a prior agreement between the parties if it is necessary to make the injured parties whole.’" *Ocean Beauty Seafoods, LLC v. Pacific Seafood Group Acquisition Co., 648 F. App'x 709, 712 (9th Cir. 2016) (unpublished).* <https://www.courtlistener.com/opinion/8696888/ocean-beauty-seafoods-llc-v-pacific-seafood-group-acquisition-co/#:~:text=We%20infer%20from%20this%20that,make%20the%20injured%20parties%20whole.%E2%80%9D>
+
 [^q11-ors-653-297-ban]: **ORS 653.297** — "a noncompetition agreement that restricts the practice of medicine or the practice of nursing is void and unenforceable between a medical licensee and: (A) A person, as defined in ORS 442.015; (B) A management services organization; or (C) A hospital, as defined in ORS 442.015, or a hospital-affiliated clinic, as defined in ORS 442.612." *ORS 653.297(2)(a).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
 
 [^q11-ors-653-297-equity]: **ORS 653.297** — "A noncompetition agreement between a medical licensee and another person that restricts the practice of medicine or the practice of nursing is valid and enforceable to the extent and under the terms provided in ORS 653.295 if: (A) The medical licensee is a shareholder or member of the other person or otherwise owns or controls an ownership or membership interest and the medical licensee's ownership or membership interest in the other person is equivalent to 1.5 percent or more of the entire ownership or membership interest that exists in the other person" *ORS 653.297(2)(b)(A).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
@@ -385,7 +389,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

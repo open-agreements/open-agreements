@@ -1,5 +1,17 @@
 # Us Update Log
 
+## 2026-12-22
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (2edd444)
+* **Update**: fix(employment): correct federal and Illinois statements on live guides (5cc7a91)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (6ca9243)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (839cf9e)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (96f67bf)
+* **Update**: content(employment): add federal deadlines and complaint routes to the corrected guides (e50a75a)
+* **Update**: content(employment): add claim routes and correct the second round of live points (f0a1a77)
+
+## 2026-12-14
+* **Update**: Fix NY employee privacy guide link to NYSDOL fact sheet P693 (d1638d0)
+
 ## 2026-12-11
 * **Update**: Apply editorial review to Connecticut employment guides (08aff99)
 * **Update**: Apply editorial review to Colorado employment guides (31529c5)

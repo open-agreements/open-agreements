@@ -2,7 +2,7 @@
 jurisdiction: "Utah"
 slug: utah
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/utah · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/utah · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Utah Consumer Privacy Law (UCPA)[^about]
 
@@ -41,7 +41,7 @@ The Utah Consumer Privacy Act gives Utah consumers rights over their personal da
 | **Who enforces it?** | Utah Attorney General (after Division of Consumer Protection investigation) |
 | **Upcoming changes** | Motor vehicle manufacturer coverage (Laws 2026, ch. 193) [Utah Code § 13-61-102(1) (as amended by Laws 2026, ch. 193, eff. Jan. 1, 2027).], effective 2027-01-01 — From January 1, 2027, the UCPA also covers a motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, with no revenue or volume threshold. |
 
-## Does the Utah Consumer Privacy Act apply to your business? {#does-ucpa-apply}
+## Does the Utah Consumer Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** The UCPA covers controllers and processors doing business in Utah or targeting Utah residents that have at least $25 million in annual revenue and meet a statutory consumer-volume threshold [^stat-102-apply]. The volume threshold is met by processing the data of 100,000 or more consumers a year, or of 25,000 or more while deriving over 50% of gross revenue from selling personal data [^stat-102-apply]. Starting January 1, 2027, the act also reaches any motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, regardless of revenue or volume [^stat-102-apply-2027-vehicles].
 
@@ -59,7 +59,7 @@ For a template privacy policy, section 13-61-302 is the content checklist. Utah'
 
 Section 13-61-301 adds the rest: the processor must keep personnel under a duty of confidentiality, and must bind any subcontractor by a written contract to the same obligations. A compliant template DPA carries each of these terms.
 
-## Do you need consent to process sensitive data? {#sensitive-data}
+## Do you need consent to process sensitive data? {#sensitive-data-consent}
 
 **Short answer.** No — and this is where Utah is notably more permissive than other states. Rather than requiring opt-in consent, the UCPA lets a controller process an adult's sensitive data as long as it first presents the consumer with clear notice and an opportunity to opt out; for a known child, it must instead follow the federal Children's Online Privacy Protection Act [^stat-302-sensitive].
 

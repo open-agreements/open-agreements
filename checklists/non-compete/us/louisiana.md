@@ -65,11 +65,13 @@ Review every item below the way a Louisiana court would: the statute opens by de
 
 - [ ] **Trade-secret duration tied to secrecy status** (Recommended) — Check how the trade-secret obligation's duration is bounded. Tying it to status — for so long as the information stays secret — captures the full protection federal trade-secret law gives, because the law keys the right to continued secrecy, and in Louisiana that framework is the workhorse protection when the covenant itself fails. That status-bounded form is the ceiling the law will back, not a required one: a shorter fixed term is enforceable and simply gives up the tail of that protection, and a fixed term paired with a while-a-trade-secret tail (whichever is longer) preserves it. [^dtsa-trade-secret-definition] [#tie-trade-secret-duration-to-secrecy-status]
 
-- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
+- [ ] **No unbounded confidentiality obligation** (Prohibited) — Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form. [#avoid-untethered-indefinite-confidentiality]
 
-- [ ] **Confidentiality end date** (Recommended) — Give ordinary confidential information its own finite term. An everything-forever confidentiality lid edges toward functioning as a restraint on working in the field — and a clause that operates that way gets tested under the statute the drafter was trying to stay out of. [^la-a1-confidentiality] [#state-confidentiality-duration]
+- [ ] **Confidentiality duration** (Recommended) — State how long ordinary confidential information stays protected. On appeal from a preliminary injunction, a Louisiana appeals court held that the state's non-compete statute did not invalidate an employee confidentiality clause with no end date. The template's default lasts as long as the information remains confidential. Keep the clause from barring work in the field, because Louisiana voids restraints on a lawful profession outside the statute's exceptions. [^la-a1-confidentiality] [#state-confidentiality-duration]
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
+
+Louisiana law voids a nondisclosure clause, whatever the date of the agreement, to the extent it bars a victim or alleged victim of sexual abuse against a minor from disclosing the abuse or related facts, or bars another person from disclosing related facts in support of, in furtherance of, or consistent with the right of a victim or alleged victim to disclose [^la-child-abuse-nda-void][^la-child-abuse-nda-any-date]. No one may enforce or attempt to enforce the clause to the extent it bars those disclosures [^la-child-abuse-nda-any-date].
 
 - [ ] **DTSA whistleblower notice** (Required) — Federal law, fully applicable in Louisiana: omit the immunity notice and the employer forfeits exemplary damages and attorney fees in a later trade-secret action against the worker. In a state that pushes employers toward trade-secret remedies instead of covenants, giving those remedies a haircut is an unforced error. [^dtsa-immunity-notice] [#disclose-dtsa-notice]
 
@@ -97,7 +99,7 @@ Review every item below the way a Louisiana court would: the statute opens by de
 
 ## Non-disparagement {#non-disparagement}
 
-- [ ] **Non-disparagement** (Recommended) — Fine to include with a stated duration; the audit is in the carve-outs. Truthful testimony, statements to government agencies, and protected workplace speech must sit outside the clause — the Board treats overbroad non-disparagement as unlawful no matter which state's law governs the covenant. [^mclaren-macomb-nondisparagement] [#require-non-disparagement]
+- [ ] **Non-disparagement** (Recommended) — Fine to include with a stated duration; the audit is in the carve-outs. Truthful testimony, statements to government agencies, and protected workplace speech must sit outside the clause — the Board treats overbroad non-disparagement as unlawful no matter which state's law governs the covenant. [^mclaren-macomb-nondisparagement] Where the clause also works as a nondisclosure clause, check that it leaves room for the disclosures about [sexual abuse against a minor](#permitted-disclosures-and-protected-conduct) that Louisiana law protects. [#require-non-disparagement]
 
 ## Physician-specific notices and carve-outs {#physician-specific-notices-and-carve-outs}
 
@@ -127,7 +129,7 @@ Review every item below the way a Louisiana court would: the statute opens by de
 
 ## Survival {#survival}
 
-- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable: perpetual for trade secrets, finite for ordinary confidentiality, never past two years from termination for the statutory covenants, and burn-off-based for physicians. A bundled survival clause is where an over-long duration hides from review. [#address-survival-per-covenant]
+- [ ] **Survival after the agreement ends** (Recommended) — Per-covenant survival keeps each clock independently checkable: trade secrets for as long as they qualify as trade secrets, the agreed duration for ordinary confidentiality, never past two years from termination for the statutory covenants, and burn-off-based for physicians. A bundled survival clause is where an over-long duration hides from review. [#address-survival-per-covenant]
 
 ## Assignment and successors {#assignment-and-successors}
 
@@ -194,6 +196,10 @@ The eight items below exist only on this Louisiana page: they implement the stat
 [^dtsa-trade-secret-definition]: **Defend Trade Secrets Act — definition of a trade secret, 18 U.S.C. § 1839** — "the information derives independent economic value, actual or potential, from not being generally known to, and not being readily ascertainable through proper means by, another person who can obtain economic value from the disclosure or use of the information" *18 U.S.C. § 1839(3)(B) (2018).* <https://www.law.cornell.edu/uscode/text/18/1839#:~:text=the%20information%20derives%20independent%20economic,or%20use%20of%20the%20information>
 
 [^la-a1-confidentiality]: **La. R.S. 23:921** — "Every contract or agreement, or provision thereof, by which anyone is restrained from exercising a lawful profession, trade, or business of any kind, except as provided in this Section, shall be null and void." *La. R.S. 23:921(A)(1).* <https://legis.la.gov/Legis/Law.aspx?d=84015>
+
+[^la-child-abuse-nda-void]: **La. R.S. 9:2720.23** — "A. A nondisclosure clause shall be void and unenforceable as against public policy only to the extent that the nondisclosure clause prohibits the following: (1) A victim or alleged victim of sexual abuse against a minor from disclosing that act of sexual abuse, or facts related to that act of sexual abuse. (2) Any other person from disclosing facts related to sexual abuse against a minor in support of, in furtherance of, or consistent with the right of a victim or alleged victim to disclose under Paragraph (1) of this Subsection." *La. R.S. 9:2720.23(A).* <https://legis.la.gov/legis/Law.aspx?d=1483612>
+
+[^la-child-abuse-nda-any-date]: **La. R.S. 9:2720.23** — "C. No person may enforce or attempt to enforce a nondisclosure clause provided for in this Section, regardless of the date that the contract or agreement containing the nondisclosure clause was entered into. Acts 2026, No. 251, §1, eff. May 15, 2026." *La. R.S. 9:2720.23(C); 2026 La. Acts No. 251, § 1.* <https://legis.la.gov/legis/Law.aspx?d=1483612>
 
 [^dtsa-immunity-notice]: **Defend Trade Secrets Act — employer immunity-notice requirement, 18 U.S.C. § 1833(b)** — "An employer shall provide notice of the immunity set forth in this subsection in any contract or agreement with an employee that governs the use of a trade secret or other confidential information." *18 U.S.C. § 1833(b)(3)(A) (2018).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20provide%20notice,secret%20or%20other%20confidential%20information.>
 

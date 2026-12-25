@@ -575,7 +575,7 @@
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/maryland#avoid-untethered-indefinite-confidentiality",
-        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or otherwise protected information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An indefinite obligation expressly limited to information that remains protected under applicable law is bounded by that status and is not the disfavored form.",
+        "requirementGuidance": "Flag a confidentiality obligation that runs indefinitely with no bound of either kind — no fixed term and no tie to the information's continued status as a trade secret or as confidential information. Courts read that untethered form, sweeping past genuine trade secrets, as an unbounded restraint operating as a de facto non-compete. An obligation limited to information that remains a trade secret or remains confidential is bounded by that status and is not the disfavored form.",
         "variants": [],
         "sources": []
       },
@@ -584,11 +584,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
-        "requirementLabel": "Confidentiality end date",
+        "requirementLabel": "Confidentiality duration",
         "sectionId": "confidentiality-and-trade-secret-treatment",
         "itemNumber": "4.3",
         "anchor": "https://openagreements.org/checklists/non-compete/us/maryland#state-confidentiality-duration",
-        "requirementGuidance": "Give ordinary confidential information its own finite term. A perpetual lid on non-secret information is the confidentiality version of overbreadth, and the two-track structure — status-bounded for trade secrets, finite for the rest — keeps each obligation sized to the interest behind it.",
+        "requirementGuidance": "State how long ordinary confidential information stays protected. We found no Maryland case or statute that requires an end date. The template's default lasts as long as the information remains confidential. Keep the definition to information that is actually confidential, and leave out general skill and knowledge.",
         "variants": [],
         "sources": []
       },
@@ -1080,7 +1080,7 @@
         "sectionId": "survival",
         "itemNumber": "15.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/maryland#address-survival-per-covenant",
-        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — perpetual for trade secrets, finite elsewhere. The discipline matters in Maryland because different clauses face different fates: the confidentiality and client-list terms may be doing all the work for a statutorily protected worker, and a bundled survival clause is where an unexamined duration hides.",
+        "requirementGuidance": "Per-covenant survival keeps each clock independently checkable — trade secrets for as long as they qualify as trade secrets, the agreed duration elsewhere. The discipline matters in Maryland because different clauses face different fates: the confidentiality and client-list terms may be doing all the work for a statutorily protected worker, and a bundled survival clause is where an unexamined duration hides.",
         "variants": [],
         "sources": []
       },
@@ -1371,11 +1371,11 @@
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.maryland.void-non-compete-for-relocated-architect-employees",
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
-        "requirementLabel": "Licensed architects whose employer is no longer Maryland-based",
+        "requirementLabel": "Licensed architects whose employer lacks a Maryland majority or principal place of business",
         "sectionId": "maryland-statutory-gates",
         "itemNumber": "19.7",
         "anchor": "https://openagreements.org/checklists/non-compete/us/maryland#void-non-compete-for-relocated-architect-employees",
-        "requirementGuidance": "Chapter 301 took effect October 1, 2026. For agreements executed on or after that date, the void rule extends to a licensed architect who is employed by an employer that, on the first day of that architect's employment, employed more than 30 people a majority of whom reported to a Maryland work site or worked remotely from within Maryland, and that, on the enforcement date, no longer has that Maryland majority or no longer has its Maryland principal place of business. The chapter's execution-date section names § 3-716(a)(1)(i)3, not the (a)(2)(i)3 where the architect category sits, so applying the October 1, 2026 execution-date limit to architects is the apparent intended reading rather than the literal text. Two traps. The protected worker is the architect, not an architect's staff — the enrolled chapter strikes the words employees of and substitutes licensed architects employed by. And nothing has to relocate: the chapter strikes relocates, reorganizes, or otherwise ceases to and substitutes a status test taken on the enforcement date, which it defines as the earliest date the employer sues, starts arbitration, or demands written compliance. The same act also inserted a definitions paragraph at (a)(1), pushing the applies-to paragraph to (a)(2), so the current code puts the architect category at (a)(2)(i)3 and veterinary at (a)(2)(i)4; older covenants and pre-October 2026 sources cite the earlier numbers.",
+        "requirementGuidance": "Chapter 301 took effect October 1, 2026. For agreements executed on or after that date, the void rule extends to a licensed architect who is employed by an employer that, on the first day of that architect's employment, employed more than 30 people a majority of whom reported to a primary work site in Maryland or worked remotely from within Maryland, and that, on the enforcement date, does not have that Maryland majority or does not have its principal place of business in Maryland. The chapter's execution-date section names § 3-716(a)(1)(i)3, not the (a)(2)(i)3 where the architect category sits, so applying the October 1, 2026 execution-date limit to architects is the apparent intended reading rather than the literal text. Two traps. The protected worker is the architect, not an architect's staff — the enrolled chapter strikes the words employees of and substitutes licensed architects employed by. And nothing has to relocate: the chapter strikes relocates, reorganizes, or otherwise ceases to and substitutes a status test taken on the enforcement date, which it defines as the earliest date the employer sues or otherwise seeks judicial enforcement, starts arbitration or another formal dispute process, or demands compliance in writing. The same act also inserted a definitions paragraph at (a)(1), pushing the applies-to paragraph to (a)(2), so the current code puts the architect category at (a)(2)(i)3 and veterinary at (a)(2)(i)4; older covenants and pre-October 2026 sources cite the earlier numbers.",
         "variants": [],
         "sources": [
           {
@@ -1397,9 +1397,20 @@
             "title": "Md. Code, Lab. & Empl. § 3-716(a)(2)(i)3-4",
             "citation": "Md. Code, Lab. & Empl. § 3-716(a)(2)(i)3-4.",
             "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-716",
-            "proposition": "The current code's applies-to paragraph covers a licensed architect whose employer had more than 30 employees, mostly Maryland-based, on the first day of employment and, on the enforcement date, no longer has that Maryland majority or its principal place of business in Maryland; the veterinary category follows as item 4.",
+            "proposition": "The current code's applies-to paragraph covers a licensed architect whose employer had more than 30 employees, mostly Maryland-based, on the first day of employment and, on the enforcement date, does not have that Maryland majority or does not have its principal place of business in Maryland; the veterinary category follows as item 4.",
             "verbatimQuote": "3. a licensed architect who is employed by an employer that: A. on the first day of the employee’s employment employs more than 30 employees, the majority of whom report to a primary work site located in the State or perform work remotely from within the State; and B. on the enforcement date, does not have the majority of its employees report to a primary work site located in the State or perform work remotely from within the State, or does not have its principal place of business located in the State; or 4. an employee licensed as a veterinary practitioner or veterinary technician under Title 2, Subtitle 3 of the Agriculture Article; and",
             "anchor": "https://openagreements.org/checklists/non-compete/us/maryland#src-md-3716-architect-category"
+          },
+          {
+            "sourceId": "md-3716-architect-void-rule",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Md. Code, Lab. & Empl. § 3-716",
+            "citation": "Md. Code, Lab. & Empl. § 3-716(a)(4).",
+            "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-716",
+            "proposition": "Section 3-716 makes a covered noncompete or conflict-of-interest provision null and void as against Maryland public policy.",
+            "verbatimQuote": "A noncompete or conflict of interest provision in an employment contract or a similar document or agreement that restricts the ability of an employee to enter into employment with a new employer or to become self–employed in the same or similar business or trade shall be null and void as being against the public policy of the State.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/maryland#src-md-3716-architect-void-rule"
           },
           {
             "sourceId": "md-hb1016-architect-gate",

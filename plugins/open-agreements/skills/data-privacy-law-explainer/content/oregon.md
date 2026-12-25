@@ -2,7 +2,7 @@
 jurisdiction: "Oregon"
 slug: oregon
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/oregon · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/oregon · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 # Oregon Consumer Privacy Law (OCPA)[^about]
 
@@ -40,7 +40,7 @@ The Oregon Consumer Privacy Act gives Oregon consumers rights over their persona
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's |
 | **Who enforces it?** | Oregon Attorney General (exclusive) |
 
-## Does the OCPA apply to your business? {#does-ocpa-apply}
+## Does the OCPA apply to your business? {#comprehensive-privacy-law-coverage}
 
 **Short answer.** For most businesses, Oregon Consumer Privacy Act coverage depends on consumer-volume thresholds rather than a minimum dollar amount of revenue. The OCPA applies to a person that conducts business in Oregon or provides products or services to its residents and that, during a calendar year, controls or processes the personal data of 100,000 or more consumers, or 25,000 or more consumers while deriving 25 percent or more of annual gross revenue from selling personal data [^stat-572-apply]. Separately, the OCPA applies, regardless of those thresholds, to a motor vehicle manufacturer and any affiliate of one that controls or processes personal data obtained from a consumer's use of a motor vehicle or a vehicle component [^stat-572-vehicle].
 
@@ -50,9 +50,9 @@ There is no dollar revenue floor for the 100,000-consumer trigger. A consumer is
 
 **Short answer.** A controller must provide a reasonably accessible, clear and meaningful privacy notice that lists the categories of personal data it processes, describes the purposes for processing, explains how a consumer may exercise and appeal rights, lists the categories of personal data shared with third parties, and describes the categories of those third parties [^stat-578-notice].
 
-Section 646A.578(4) is the content checklist for an Oregon privacy policy, and it is prescriptive. Beyond the items above, the notice must specify an actively monitored email address or other online contact method, identify the controller by its registered and assumed business names, give a clear and conspicuous description of any targeted advertising or qualifying profiling along with how to opt out, and describe the methods for submitting requests [^stat-578-notice-detail]. The controller must also limit collection to data that is adequate, relevant and reasonably necessary for the disclosed purposes [^stat-578-minimize]. A generic multistate notice that omits the appeal route, the third-party-sharing detail, or the request mechanics is the most common Oregon notice gap, so the policy should track section 646A.578(4) item by item.
+Section 646A.578(4) is the content checklist for an Oregon privacy policy, and it is prescriptive. The third-party categories must be described in enough detail for the consumer to understand what type of entity each third party is and, to the extent possible, how each may process personal data [^stat-578-notice-detail]. Beyond the items above, the notice must specify an actively monitored email address or other online contact method, identify the controller by its registered and assumed business names, give a clear and conspicuous description of any targeted advertising or qualifying profiling along with how to opt out, and describe the methods for submitting requests [^stat-578-notice-detail]. The controller must also limit collection to data that is adequate, relevant and reasonably necessary for the disclosed purposes [^stat-578-minimize]. A generic multistate notice may omit the appeal route, the third-party-sharing detail or the request mechanics, so an Oregon policy is safer when it tracks section 646A.578(4) item by item.
 
-## What must your contracts with vendors and processors include? {#vendor-processor-contracts}
+## What must your contracts with vendors and processors include? {#vendor-contracts}
 
 **Short answer.** A processor must enter into a contract with the controller that governs how the processor processes personal data on the controller's behalf — so a data processing agreement is a statutory requirement, not a best practice [^stat-581-contract].
 

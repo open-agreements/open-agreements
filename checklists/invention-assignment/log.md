@@ -1,5 +1,8 @@
 # Invention Assignment Update Log
 
+## 2026-12-22
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
 ## 2026-10-01
 * **Update**: Make three checklists easier to find and apply (72ce862)
 * **Update**: Clarify checklist orientation and federal COPPA coverage (778549b)

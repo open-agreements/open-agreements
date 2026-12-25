@@ -21,7 +21,7 @@ tags:
 
 In the Australian Capital Territory a post-employment non-compete is enforceable only so far as it is reasonable to protect a legitimate business interest; the Territory has no statutory read-down power, so a court cannot rewrite an overbroad clause. In the Territory's leading case a 24-month restraint on a general manager was upheld while a parallel restraint failed entirely because an overbroad defined term could not be severed or read down.
 
-## Are employee non-competes enforceable in the Australian Capital Territory? {#enforceability}
+## Are employee non-competes enforceable in the Australian Capital Territory? {#employee-non-compete-enforceability}
 
 **Short answer.** Only so far as they are reasonable. A post-employment non-compete is treated as a restraint of trade, which is presumed unenforceable as contrary to public policy unless the employer shows it goes no further than is reasonably necessary to protect a legitimate business interest, and the onus of proving reasonableness sits on the employer [^lindner-onus]. The Territory's leading modern decision shows both sides of the test in a single case: a 24-month restraint on a general manager was held reasonable and its breach established [^steadfast-24-month-upheld], while a parallel restraint on a more junior employee failed entirely because its breadth made it unreasonable [^steadfast-unreasonable-invalid].
 
@@ -53,7 +53,7 @@ The cascade matters in the Territory for the same reason the embedded-definition
 
 Mossop J's own conclusion was that the 24-month period was reasonable having regard to the limited restraint area and the restraint's limitation to clients with whom the employee had direct dealings in the final 12 months of his employment [^steadfast-cascade-top-rung] — the length of the longest rung was tolerable precisely because the other dimensions of the clause were tightly drawn [^steadfast-duration-qualified]. The contrast with the failed restraint in the same case is the drafting lesson: a cascade of periods cannot rescue a clause whose unreasonable breadth sits inside an embedded definition, because that defect infects every rung and cannot be severed or read down [^steadfast-no-severance-cascade].
 
-## What legitimate interest must an employer show to enforce an Australian Capital Territory non-compete? {#legitimate-interest}
+## What legitimate interest must an employer show to enforce an Australian Capital Territory non-compete? {#protectable-interests}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The recognised interests are the employer's client connection and goodwill and its confidential information, and both did real work in the Territory's leading case: the restraint upheld there was anchored to clients with whom the employee had direct dealings in his final year [^steadfast-direct-dealings], and the employee's misuse of confidential information was separately established [^steadfast-confidential-breach].
 
@@ -94,7 +94,7 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 >
 > An employer that terminates abruptly — without giving contractual notice or paying in lieu — may risk losing the very non-compete it wants to rely on, because whether the restraint survives a termination that breaches the contract's notice or payment terms depends on the contract's construction. No Territory authority discussed here decides the point, so it remains a risk rather than a certainty for an employer whose termination did not comply with those terms [^richmond-survival-by-construction].
 
-## Does an Australian Capital Territory non-compete pause or extend if the employee breaches? {#tolling}
+## Does an Australian Capital Territory non-compete pause or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No identified Territory authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. The validity of a restraint is assessed at the time the contract is made [^steadfast-tested-at-contract-tolling], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 

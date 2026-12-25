@@ -1572,7 +1572,7 @@
             "title": "Investment Company Act of 1940 § 3(c)(1), 15 U.S.C. § 80a-3(c)(1)",
             "citation": "15 U.S.C. § 80a-3(c)(1).",
             "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section80a-3&num=0&edition=prelim",
-            "proposition": "An issuer whose outstanding securities are beneficially owned by not more than one hundred persons and which is not making and does not presently propose to make a public offering is excepted from the definition of investment company.",
+            "proposition": "Investment Company Act section 3(c)(1) excludes an issuer whose outstanding securities, other than short-term paper, are beneficially owned by not more than one hundred persons (250 for a qualifying venture capital fund) and which is not making and does not presently propose to make a public offering of its securities.",
             "verbatimQuote": "Any issuer whose outstanding securities (other than short-term paper) are beneficially owned by not more than one hundred persons (or, in the case of a qualifying venture capital fund, 250 persons) and which is not making and does not presently propose to make a public offering of its securities.",
             "anchor": "https://openagreements.org/checklists/fund-formation/hedge-fund-limited-partnership-agreement#src-ica-3c1"
           }

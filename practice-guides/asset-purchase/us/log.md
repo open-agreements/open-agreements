@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-17
+* **Update**: content(asset-purchase): a stock buyer bears the company's liabilities indirectly, as owner (#4817) (06135f8)
+
 ## 2026-12-13
 * **Update**: Align APA payment and handover guidance with the cited passages (f664d17)
 

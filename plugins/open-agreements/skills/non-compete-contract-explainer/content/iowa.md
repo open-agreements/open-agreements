@@ -2,7 +2,7 @@
 jurisdiction: "Iowa"
 slug: iowa
 countryCode: US
-content_packaged_at: "2026-12-13"
+content_packaged_at: "2026-12-24"
 law_checked_through: "2026-06-02"
 human_reviewed_at: null
 next_review_due: "2026-11-29"
@@ -17,14 +17,14 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/iowa · **Snapshot as of:** 2026-12-13 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/iowa · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/iowa.
 
 # Non-Competes in Iowa[^about]
 
-Iowa non-compete law uses a three-prong common-law reasonableness test, lets a court partially enforce an overbroad covenant rather than void it, leaves tolling unresolved, carves out narrow industry bans for mental health, health-care staffing, franchise, and UIHC clinical roles, and preserves trade-secret alternatives under chapter 550.
+Iowa non-compete law uses a three-prong common-law reasonableness test, lets a court partially enforce an overbroad covenant rather than void it, allows a court to extend a restraint period as equitable relief without an automatic tolling rule, carves out narrow industry bans for mental health, health-care staffing, franchise, and UIHC clinical roles, and preserves trade-secret alternatives under chapter 550.
 
 
 ## At a glance
@@ -37,7 +37,7 @@ Iowa non-compete law uses a three-prong common-law reasonableness test, lets a c
 | **Main exceptions** | Mental-health professionals, including temporary licensees completing required supervision and licensed master social workers with current, active supervision plans on file with the board (§ 147.161); health-care staffing workers, with a narrow work-authorization placement exception (§ 135Q.2); certain health-care platform agreements (§ 135Q.3); franchise nonrenewal (§ 537A.10); covered UIHC clinical contracts entered into, extended or renewed from June 2, 2026 |
 | **Can a court narrow it?** | Yes — rewrites to reasonable |
 | **Applies to contractors?** | Yes |
-| **Restriction extended during a breach?** | Unsettled |
+| **Restriction extended during a breach?** | Court may extend as equitable relief (Presto-X); no automatic tolling rule |
 | **Maximum length set by law** | No statutory safe harbor (case by case) |
 
 ## Are employee non-compete agreements enforceable in Iowa? {#employee-non-compete-enforceability}
@@ -60,7 +60,7 @@ The Iowa Supreme Court stated the test directly in *Lamp v. American Prosthetics
 
 The burden does not shift to the former employee. *Iowa Glass Depot* places reasonableness on the party seeking enforcement, and it also frames the analysis as a balance between fair protection for the employer and unnecessary interference with the employee [^q2-iowa-glass-burden].
 
-## What legitimate business interests can an Iowa non-compete protect? {#legitimate-business-interest}
+## What legitimate business interests can an Iowa non-compete protect? {#protectable-interests}
 
 **Short answer.** Customer relationships, employer-specific information, and specialized training can matter, but ordinary competition is not enough. Iowa courts look at customer proximity, information peculiar to the employer, the nature of the business, and the restrained occupation [^q3-revere-factors].
 
@@ -111,7 +111,7 @@ In *Ehlers*, the Iowa Supreme Court rejected the prior all-or-nothing rule and a
 
 ## Does an Iowa non-compete period toll or extend during breach or litigation? {#extended-for-breach}
 
-**Short answer.** Iowa has no controlling appellate authority squarely deciding that a non-compete period tolls during breach or enforcement litigation. The closest Iowa doctrine is reformation, which reshapes an overbroad covenant to a reasonable scope; it is not a tolling rule [^q6-ehlers-reform].
+**Short answer.** The Iowa Supreme Court has used its equitable powers to extend a restraint period [^presto-equitable-extension-restraint-period], but no Iowa authority found in our review makes tolling automatic or enforces an express tolling clause. In *Presto-X-Co. v. Ewing*, the covenant's two-year period of restraint, if measured from the employee's termination, was due to end shortly after the appeal [^presto-two-year-period-ends-after-appeal], and the court used its equitable powers to extend the restraint period [^presto-equitable-extension-restraint-period], ordering an injunction effective for one year from the date of its opinion [^presto-injunction-one-year-from-opinion]. Reformation is a separate Iowa doctrine, which reshapes an overbroad covenant to a reasonable scope; it is not a tolling rule [^q6-ehlers-reform].
 
 A drafted extension-on-breach clause would still have to survive Iowa's ordinary reasonableness test. That means the clause should be analyzed as part of the restraint's duration and practical burden, not assumed valid because Iowa courts can narrow overbroad covenants.
 
@@ -241,6 +241,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^q5-ehlers-bad-faith]: **Ehlers v. Iowa Warehouse Co.** — "No covenant placed in the contract for reasons other than an attempt to protect the employer's legitimate interests should be enforced in equity." *Ehlers v. Iowa Warehouse Co., 188 N.W.2d 368 (Iowa 1971).* <https://www.courtlistener.com/opinion/2117830/ehlers-v-iowa-warehouse-company/#:~:text=No%20covenant%20placed%20in%20the,should%20be%20enforced%20in%20equity.>
 
+[^presto-equitable-extension-restraint-period]: **Presto-X-Co. v. Ewing** — "We think it is necessary in such circumstances to use our equitable powers to extend the restraint period, so as to accomplish full and complete justice between the parties." *Presto-X-Co. v. Ewing, 442 N.W.2d 85, 89–90 (Iowa 1989).* <https://www.courtlistener.com/opinion/1237982/presto-x-co-v-ewing/#:~:text=We%20think%20it%20is%20necessary,complete%20justice%20between%20the%20parties.>
+
+[^presto-two-year-period-ends-after-appeal]: **Presto-X-Co. v. Ewing** — "In the present case, however, the two-year period of restraint, if measured from the time Ewing was terminated, will end shortly after this appeal is completed." *Presto-X-Co. v. Ewing, 442 N.W.2d 85, 89 (Iowa 1989).* <https://www.courtlistener.com/opinion/1237982/presto-x-co-v-ewing/#:~:text=In%20the%20present%20case%2C%20however%2C,after%20this%20appeal%20is%20completed.>
+
+[^presto-injunction-one-year-from-opinion]: **Presto-X-Co. v. Ewing** — "Applying these principles, we hold that the injunction against Ewing shall be effective for one year from the date of this opinion." *Presto-X-Co. v. Ewing, 442 N.W.2d 85, 90 (Iowa 1989).* <https://www.courtlistener.com/opinion/1237982/presto-x-co-v-ewing/#:~:text=Applying%20these%20principles%2C%20we%20hold,the%20date%20of%20this%20opinion.>
+
 [^q6-ehlers-reform]: **Ehlers v. Iowa Warehouse Co.** — "I. In view of the position we take here, it is unnecessary to discuss these propositions separately. We now overrule Brecher v. Brown (1945), 235 Iowa 627 , 17 N.W.2d 377 , and adopt the rule that unless the facts and circumstances indicate bad faith on the part of the employer, we will enforce noncompetitive covenants to the extent they are reasonably necessary to protect his legitimate interests without imposing undue hardship on the employee when the public interest is not adversely affected." *Ehlers v. Iowa Warehouse Co., 188 N.W.2d 368 (Iowa 1971).* <https://www.courtlistener.com/opinion/2117830/ehlers-v-iowa-warehouse-company/#:~:text=I.%20In%20view%20of%20the,interest%20is%20not%20adversely%20affected.>
 
 [^q6-farm-bureau-fixed-period]: **Farm Bureau Serv. Co. of Maynard v. Kohls** — "The cause is remanded for entry of a decree properly restraining the defendant from competing with plaintiff as provided herein. Said injunction shall restrain defendant from activity competitive to plaintiff in the six townships he served in plaintiff’s employment, shall embrace only the activities defendant undertook in plaintiff’s employment and shall be for a period of two years from the date that employment was terminated." *Farm Bureau Serv. Co. of Maynard v. Kohls, 203 N.W.2d 209 (Iowa 1972).* <https://www.courtlistener.com/opinion/1935888/farm-bureau-service-co-of-maynard-v-kohls/#:~:text=The%20cause%20is%20remanded%20for,date%20that%20employment%20was%20terminated.>
@@ -289,7 +295,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^nlra-section-7-rights]: **NLRA Section 7 — protected concerted activity, 29 U.S.C. § 157** — "Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title." *29 U.S.C. § 157 (NLRA § 7).* <https://www.law.cornell.edu/uscode/text/29/157#:~:text=Employees%20shall%20have%20the%20right,section%20158(a)(3)%20of%20this%20title.>
 
-[^nlrb-wages-working-conditions]: **National Labor Relations Board, statement of the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
+[^nlrb-wages-working-conditions]: **NLRB news release on severance agreements (Feb. 21, 2023), describing the agency's mission** — "Established in 1935, the National Labor Relations Board is an independent federal agency that protects employees from unfair labor practices and protects the right of private sector employees to join together, with or without a union, to improve wages, benefits and working conditions." *NLRB Office of Public Affairs, news release of Feb. 21, 2023 (agency mission statement).* <https://www.nlrb.gov/news-outreach/news-story/board-rules-that-employers-may-not-offer-severance-agreements-requiring>
 
 [^dtsa-notice-policy-cross-reference]: **Defend Trade Secrets Act — policy-document alternative, 18 U.S.C. § 1833(b)(3)(B)** — "An employer shall be considered to be in compliance with the notice requirement in subparagraph (A) if the employer provides a cross-reference to a policy document provided to the employee that sets forth the employer's reporting policy for a suspected violation of law." *18 U.S.C. § 1833(b)(3)(B).* <https://www.law.cornell.edu/uscode/text/18/1833#:~:text=An%20employer%20shall%20be%20considered,a%20suspected%20violation%20of%20law.>
 

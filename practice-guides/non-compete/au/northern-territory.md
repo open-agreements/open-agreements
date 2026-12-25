@@ -20,7 +20,7 @@ tags:
 
 In the Northern Territory a post-employment non-compete is presumptively void as a restraint of trade and binds a former employee only so far as it is reasonable; the Territory has no statutory read-down power, and in the leading Supreme Court employment case an eighteen-month restraint failed entirely because it was longer than necessary, even though the court considered fifteen months at most would have been reasonable.
 
-## Are employee non-competes enforceable in the Northern Territory? {#enforceability}
+## Are employee non-competes enforceable in the Northern Territory? {#employee-non-compete-enforceability}
 
 **Short answer.** Only so far as they are reasonable. A post-employment non-compete is treated as a restraint of trade, which the courts presume is invalid as contrary to public policy [^henderson-presumed-invalid]. The Supreme Court of the Northern Territory has stated the rule directly: contractual provisions that amount to an unreasonable restraint of trade are void and unenforceable [^oamps-void-unenforceable], and the onus of proving that a restraint is reasonable falls on the party relying on it [^oamps-onus].
 
@@ -50,7 +50,7 @@ A cascading clause sets out a menu of progressively narrower combinations of per
 
 What the franchise case shows is a Territory court working comfortably within a graduated structure: faced with a ladder running to three years and a submission for two, the Court selected one year as the appropriate and sufficient period [^henderson-one-year] and declared the restraint valid and enforceable for twelve months from termination [^henderson-twelve-months]. What it does not supply is a holding on the validity questions that cascading clauses can raise — whether a particular ladder is so wide or so uncertain that it fails as a whole. That question remains open in the Territory.
 
-## What legitimate interest must an employer show to enforce a Northern Territory non-compete? {#legitimate-interest}
+## What legitimate interest must an employer show to enforce a Northern Territory non-compete? {#protectable-interests}
 
 **Short answer.** A protectable business interest — not a mere wish to avoid competition. An employer cannot restrain a former employee simply because a rival might benefit; an employer must be prepared to face the competition of a former employee if it comes [^lindner-face-competition]. The recognised interests in the Territory cases are the employer's customer connection and goodwill [^oamps-customer-connection] and, in the franchise setting, the franchise business itself and the confidential information provided within it [^henderson-franchisor-interest].
 
@@ -89,7 +89,7 @@ The reasonableness analysis assumes a clause the employer is entitled to rely on
 >
 > An employer that terminates abruptly — without giving contractual notice or paying in lieu — may risk losing the very restraint it wants to rely on if, on the contract's construction, the restraint does not survive a termination that breaches the notice or payment terms [^richmond-survival-by-construction]; no Northern Territory authority has yet had to decide the point.
 
-## Does a Northern Territory non-compete pause or extend if the employee breaches? {#tolling}
+## Does a Northern Territory non-compete pause or extend if the employee breaches? {#extended-for-breach}
 
 **Short answer.** This is an open question, and an employer should not assume the clock stops. No Northern Territory authority holds that a restraint period tolls — pauses and then resumes — while a former employee is in breach or while litigation runs. Validity is decided as at the date of the agreement [^henderson-tested-at-date], which sits uneasily with a clause that purports to lengthen the restraint automatically depending on the employee's later conduct.
 

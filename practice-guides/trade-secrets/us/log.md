@@ -1,5 +1,14 @@
 # Us Update Log
 
+## 2026-12-24
+* **Update**: Confidentiality: narrow three reasons to what the cases decided (9480956)
+
+## 2026-12-23
+* **Update**: Finish the confidentiality wording and bring three guides into line (fd6a33f)
+
+## 2026-12-22
+* **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
+
 ## 2026-12-09
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 

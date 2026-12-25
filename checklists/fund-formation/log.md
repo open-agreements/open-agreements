@@ -1,5 +1,9 @@
 # Fund Formation Update Log
 
+## 2026-12-23
+* **Update**: Citations: Connecticut effective date, New York Anthone cross-reference, Delaware ratification timing, 3(c)(1) card summaries (6948dbe)
+* **Update**: Guides: precise limits from the independent review (b585cef)
+
 ## 2026-12-05
 * **Update**: Remove em dashes from titles, SEO titles and code-owned titles; add check:title-dashes (a34b7d7)
 

@@ -3,14 +3,16 @@ type: State Law Practice Guide
 title: Wage and Hour Law in New Jersey
 description: >-
   A question-by-question summary of New Jersey wage and hour law, covering the
-  CPI-indexed minimum wage that reaches $15.92 an hour in 2026 with a $6.05
-  tipped cash wage, weekly-only overtime at one-and-one-half times the regular
-  rate, the absence of any general adult meal-or-rest-break mandate (apart from
-  domestic workers), a next-regular-payday final-pay rule backed by up to 200
-  percent liquidated damages under the 2019 Wage Theft Act, a twice-a-month
-  pay-frequency floor, the itemized wage statement required of larger employers,
-  and the statutory ABC test that presumes employee status under Hargrove v.
-  Sleepy's.
+  CPI-indexed minimum wage that reaches $15.92 an hour for most employees in
+  2026 with a $6.05 tipped cash wage, weekly-only overtime at one-and-one-half
+  times the regular rate, the absence of any general adult meal-or-rest-break
+  mandate (apart from domestic workers), final-pay deadlines set by the regular
+  payday and, after termination or voluntary departure, by a 10-day rule that
+  runs from the end of the work period for which the wages were earned,
+  liquidated damages of up to 200 percent of wages found owed under the 2019
+  Wage Theft Act, a general requirement to pay wages at least twice a month, the
+  itemized wage statement required of larger employers, and the statutory ABC
+  test that presumes employee status under Hargrove v. Sleepy's.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/new-jersey'
 timestamp: '2026-11-28'
 tags:
@@ -20,7 +22,7 @@ tags:
 
 # Wage and Hour Law in New Jersey[^about]
 
-A question-by-question summary of New Jersey wage and hour law, covering the CPI-indexed minimum wage that reaches $15.92 an hour in 2026 with a $6.05 tipped cash wage, weekly-only overtime at one-and-one-half times the regular rate, the absence of any general adult meal-or-rest-break mandate (apart from domestic workers), a next-regular-payday final-pay rule backed by up to 200 percent liquidated damages under the 2019 Wage Theft Act, a twice-a-month pay-frequency floor, the itemized wage statement required of larger employers, and the statutory ABC test that presumes employee status under Hargrove v. Sleepy's.
+A question-by-question summary of New Jersey wage and hour law, covering the CPI-indexed minimum wage that reaches $15.92 an hour for most employees in 2026 with a $6.05 tipped cash wage, weekly-only overtime at one-and-one-half times the regular rate, the absence of any general adult meal-or-rest-break mandate (apart from domestic workers), final-pay deadlines set by the regular payday and, after termination or voluntary departure, by a 10-day rule that runs from the end of the work period for which the wages were earned, liquidated damages of up to 200 percent of wages found owed under the 2019 Wage Theft Act, a general requirement to pay wages at least twice a month, the itemized wage statement required of larger employers, and the statutory ABC test that presumes employee status under Hargrove v. Sleepy's.
 
 ## What is the minimum wage? {#minimum-wage}
 
@@ -40,7 +42,7 @@ The indexing mechanism lives in the minimum-wage statute itself, which ties each
 
 ## When is overtime owed? {#overtime}
 
-**Short answer.** Overtime in New Jersey is a weekly-only rule that tracks the federal standard. The Wage and Hour Law requires one-and-one-half times an employee's regular hourly rate for each hour worked over 40 in a week, with no daily-overtime or double-time tier [^nj-whl-56a4-ot]. The statute then carves out familiar exemptions — bona fide executive, administrative, and professional employees, along with farm labor, hotel workers, certain motorbus and limousine drivers, and livestock work — so the practical question for most employers is simply whether an employee is exempt, not whether a daily-overtime premium applies.
+**Short answer.** Overtime in New Jersey is a weekly-only rule that tracks the federal standard. The Wage and Hour Law requires one-and-one-half times an employee's regular hourly rate for each hour worked over 40 in a week, with no daily-overtime or double-time tier [^nj-whl-56a4-ot]. The statute then carves out familiar exemptions — bona fide executive, administrative, and professional employees, along with farm labor, hotel workers, certain motorbus and limousine drivers, and livestock work — so the practical question for most employers is simply whether an employee is exempt, not whether a daily-overtime premium applies. An employee outside the New Jersey rule, including a hotel worker, may still be owed overtime under the federal Fair Labor Standards Act, which generally requires at least one and one-half times the regular rate for hours worked over 40 in a workweek [^nj-federal-overtime-forty-hours]. An employee can generally sue in federal or state court for unpaid federal overtime within two years after the claim arises, or within three years if the violation was willful [^nj-federal-suit-any-court][^nj-federal-two-year-limit].
 
 There is no hours-in-a-day trigger: an employee can work twelve hours in a single day without earning an overtime premium, so long as the week stays at or under 40 hours.
 
@@ -64,9 +66,7 @@ For the general adult workforce, break compensation is a matter of federal law: 
 
 ## When is final pay due? {#final-pay}
 
-**Short answer.** New Jersey does not accelerate final pay to the day of discharge. Under the Wage Payment Law, whether an employee is fired, laid off, or quits, the employer must pay all wages due no later than the regular payday for the pay period in which the separation occurred [^nj-wpl-43]. There is no separate same-day or fixed-number-of-days deadline; the manner of separation does not change the timing, so a discharge and a voluntary quit are treated the same.
-
-The rule keys the deadline to the ordinary pay cycle rather than the event of separation, which is why final pay is due on the next scheduled payday, not immediately.
+**Short answer.** New Jersey generally requires final wages by the regular payday for the pay period in which employment ended, and a Department rule requires final payment after discharge or voluntary departure within 10 days after the end of the work period for which the wages were earned [^nj-wpl-43][^nj-njac-1255-24-final-pay]. For employees paid in whole or in part under an incentive system, N.J.S.A. 34:11-4.3 lets the employer pay a reasonable approximation of the wages due until the exact amount can be computed [^nj-wpl-43]. The regular payday may be no more than 10 working days after the pay period ends [^nj-wpl-payday-ten-working-days]. If it falls on a day when the employee’s workplace is not open for business, payment is due on the preceding work day, except where a collective bargaining agreement provides otherwise [^nj-wpl-payday-ten-working-days]. The payday rule applies whether the employee is fired, laid off, or quits [^nj-wpl-43]. The Department’s final-pay FAQ says employers may wait until the next regular payday designated for the pay period, whether the employee quit or was fired, and does not discuss the 10-day limit [^nj-dol-final-pay-faq]. For an ordinary discharge or quit, the conservative course is to meet all of these deadlines [^nj-wpl-43][^nj-wpl-payday-ten-working-days][^nj-njac-1255-24-final-pay]. If employees are suspended because of a labor dispute involving the staff who prepare payroll, the employer may have an additional 10 days to pay [^nj-wpl-43].
 
 "Whenever an employer discharges an employee, or when the work of an employee is suspended as a result of a labor dispute, or when an employee for any reason whatsoever is laid off, or whenever an employee quits, resigns, or leaves employment for any reason, the employer shall pay the employee all wages due not later than the regular payday for the pay period during which the employee's termination, suspension or cessation of employment (whether temporary or permanent) took place"[^nj-wpl-43]
 
@@ -99,7 +99,7 @@ The obligation is both a frequency rule and a predictability rule: the payday mu
 
 ## What must a pay statement show? {#wage-statement}
 
-**Short answer.** Larger employers must give an itemized pay statement. The Wage Payment Law requires an employer with 10 or more employees to include, in the statement furnished with each payment of wages, the employee's gross wages, net wages, rate of pay, and — where relevant to the calculation — the hours worked in the pay period [^nj-wpl-46]. The statement may be provided electronically, subject to an employee's request for a paper copy. Employers below the 10-employee threshold must still furnish a statement for each pay period in which deductions are made, but the itemized gross/net/rate/hours list is keyed to the 10-employee threshold.
+**Short answer.** In New Jersey, every employer must furnish a statement of deductions for each pay period in which it makes deductions, and an employer with 10 or more employees must include additional pay details in it [^nj-wpl-46]. Those details are the employee's gross wages, net wages, rate of pay, and — where relevant to the calculation — the hours worked in the pay period [^nj-wpl-46]. The statement may be provided electronically, subject to an employee's request for a paper copy [^nj-wpl-46].
 
 The itemization requirement is what lets an employee — and, later, a court — check the math on a wage claim, which is why the content is specified by statute rather than left to the employer.
 
@@ -150,11 +150,23 @@ The regulation spells out exactly what the employee must be told before the cred
 
 [^nj-whl-56a4-ot]: **N.J.S.A. 34:11-56a4** — "An employer shall also pay each employee not less than 1 1/2 times such employee's regular hourly rate for each hour of working time in excess of 40 hours in any week, except that this overtime rate shall not apply: to any individual employed in a bona fide executive, administrative, or professional capacity; or to employees engaged to labor on a farm or employed in a hotel; or to an employee of a common carrier of passengers by motor bus; or to a limousine driver who is an employee of an employer engaged in the business of operating limousines; or to employees engaged in labor relative to the raising or care of livestock." *N.J.S.A. 34:11-56a4(b)(1).* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/wageandhourlaws.shtml>
 
+[^nj-federal-overtime-forty-hours]: **29 U.S.C. § 207** — "Except as otherwise provided in this section, no employer shall employ any of his employees who in any workweek is engaged in commerce or in the production of goods for commerce, or is employed in an enterprise engaged in commerce or in the production of goods for commerce, for a workweek longer than forty hours unless such employee receives compensation for his employment in excess of the hours above specified at a rate not less than one and one-half times the regular rate at which he is employed." *29 U.S.C. § 207(a)(1)* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section207&edition=prelim>
+
+[^nj-federal-suit-any-court]: **29 U.S.C. § 216(b)** — "An action to recover the liability prescribed in the preceding sentences may be maintained against any employer (including a public agency) in any Federal or State court of competent jurisdiction by any one or more employees for and in behalf of himself or themselves and other employees similarly situated." *29 U.S.C. § 216(b)* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section216&edition=prelim>
+
+[^nj-federal-two-year-limit]: **29 U.S.C. § 255(a)** — "(a) if the cause of action accrues on or after May 14, 1947-may be commenced within two years after the cause of action accrued, and every such action shall be forever barred unless commenced within two years after the cause of action accrued, except that a cause of action arising out of a willful violation may be commenced within three years after the cause of action accrued; (b) if the cause of action accrued prior to May 14, 1947-may be commenced within whichever of the following periods is the shorter: (1) two years after the cause of action accrued, or (2) the period prescribed by the applicable State statute of limitations;" *29 U.S.C. § 255(a)* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section255&edition=prelim>
+
 [^nj-dw-72]: **N.J.S.A. 34:11-72** — "The employer shall allow an uninterrupted 30-minute meal break after more than five consecutive hours worked." *N.J.S.A. 34:11-72.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/domesticworkersprotections.shtml>
 
 [^nj-child-2214]: **N.J.S.A. 34:2-21.4** — "No minor under eighteen years of age shall be employed or permitted to work for more than six hours continuously without an interval of at least thirty minutes for a lunch period, and no period of less than thirty minutes shall be deemed to interrupt a continuous period of work." *N.J.S.A. 34:2-21.4.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/childlaborlaws.shtml>
 
-[^nj-wpl-43]: **N.J.S.A. 34:11-4.3** — "Whenever an employer discharges an employee, or when the work of an employee is suspended as a result of a labor dispute, or when an employee for any reason whatsoever is laid off, or whenever an employee quits, resigns, or leaves employment for any reason, the employer shall pay the employee all wages due not later than the regular payday for the pay period during which the employee's termination, suspension or cessation of employment (whether temporary or permanent) took place" *N.J.S.A. 34:11-4.3.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/selectedstatelaborlaws.shtml>
+[^nj-wpl-43]: **N.J.S.A. 34:11-4.3** — "Whenever an employer discharges an employee, or when the work of an employee is suspended as a result of a labor dispute, or when an employee for any reason whatsoever is laid off, or whenever an employee quits, resigns, or leaves employment for any reason, the employer shall pay the employee all wages due not later than the regular payday for the pay period during which the employee's termination, suspension or cessation of employment (whether temporary or permanent) took place, as established in accordance with section 2 of this act; or, in the case of employees compensated in part or in full by an incentive system, a reasonable approximation of all wages due, until the exact amounts due can be computed; provided, however, that when any employee is suspended as a result of a labor dispute and such labor dispute involves those employees who make up payrolls, the employer may have an additional 10 days in which to pay such wages." *N.J.S.A. 34:11-4.3.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/selectedstatelaborlaws.shtml>
+
+[^nj-njac-1255-24-final-pay]: **N.J.A.C. 12:55-2.4** — "(a) All final payment of wages following the termination or voluntary leaving of employment shall be completed within 10 days from the end of the work period for which such wages are earned, in compliance with N.J.S.A. 34:11-4.2." *N.J.A.C. 12:55-2.4(a).* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/selectedstatelaborlaws.shtml>
+
+[^nj-wpl-payday-ten-working-days]: **N.J.S.A. 34:11-4.2** — "If a regular payday falls on a nonwork day, that is, a day on which the workplace of an employee is not open for business, payment shall be made on the immediately preceding work day, except where it is otherwise provided for in a collective bargaining agreement. The end of the pay period for which payment is made on a regular payday shall be not more than 10 working days before such regular payday, provided that if the regular payday falls on a nonwork day payment shall be made on the preceding work day." *N.J.S.A. 34:11-4.2.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/selectedstatelaborlaws.shtml>
+
+[^nj-dol-final-pay-faq]: **NJDOL employer FAQs, final wages** — "You may wait until the next regular payday designated for the pay period regardless of whether the employee quit or was fired." *N.J. Dep't of Labor & Workforce Dev., Wage and Hour Compliance FAQs (for Employers).* <https://www.nj.gov/labor/wageandhour/support/faqs/wageandhouremployerfaqs.shtml>
 
 [^nj-whl-56a25]: **N.J.S.A. 34:11-56a25** — "the employee may recover in a civil action the full amount of that minimum wage less any amount actually paid to him or her by the employer, or any wages lost due to the retaliatory action, and an additional amount equal to not more than 200 percent of the amount of the unpaid minimum wage or wages lost due to retaliatory action as liquidated damages" *N.J.S.A. 34:11-56a25.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/wageandhourlaws.shtml>
 
@@ -162,7 +174,7 @@ The regulation spells out exactly what the employee must be told before the cred
 
 [^nj-wpl-42]: **N.J.S.A. 34:11-4.2** — "Except as otherwise provided by law, every employer shall pay the full amount of wages due to his employees at least twice during each calendar month, on regular pay days designated in advance by the employer" *N.J.S.A. 34:11-4.2.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/selectedstatelaborlaws.shtml>
 
-[^nj-wpl-46]: **N.J.S.A. 34:11-4.6** — "Every employer with 10 or more employees, including public employees, shall include in that statement: 1. the employee's gross wages; 2. the employee's net wages; 3. the employee's rate of pay; and 4. if relevant to the wage calculation, the number of hours worked by the employee during the pay period." *N.J.S.A. 34:11-4.6.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/selectedstatelaborlaws.shtml>
+[^nj-wpl-46]: **N.J.S.A. 34:11-4.6** — "c. Furnish each employee with a statement of deductions made from his wages in accordance with section 4 of P.L. 1965. C. 173 (C 34:11-4.4) for each pay period those deductions are made. Every employer with 10 or more employees, including public employees, shall include in that statement: 1. the employee's gross wages; 2. the employee's net wages; 3. the employee's rate of pay; and 4. if relevant to the wage calculation, the number of hours worked by the employee during the pay period. An employer may provide the statement required pursuant to this section electronically, unless the employee requests that the statement be provided in a paper format." *N.J.S.A. 34:11-4.6.* <https://www.nj.gov/labor/wageandhour/tools-resources/laws/selectedstatelaborlaws.shtml>
 
 [^nj-hargrove-held]: **Hargrove v. Sleepy's, LLC** — "The ‘ABC’ test derived from the New Jersey Unemployment Compensation Act, N.J.S.A. 43:21-19(i)(6), governs whether a plaintiff is an employee or an independent contractor for purposes of resolving a wage-payment or wage-and-hour claim." *Hargrove v. Sleepy's, LLC, 220 N.J. 289 (2015).* <https://www.courtlistener.com/opinion/2769785/sam-hargrove-v-sleepys-llc-072742/#:~:text=The%20%E2%80%9CABC%E2%80%9D%20test%20derived%20from,a%20wage%2Dpayment%20or%20wage%2Dand%2Dhour%20claim.>
 
