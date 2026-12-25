@@ -34,7 +34,7 @@ Other Confidential Information Duration
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Covered Employee Lookback
 : 12 months
@@ -173,7 +173,7 @@ Employee acknowledges that a breach of an enforceable covenant in this agreement
 
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant survives termination of Employee's employment for its Restricted Period and expires on its own schedule. Obligations under the Confidential Information and Trade Secret Protection section survive to the extent, and for as long as, the information remains a Trade Secret. All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant survives termination of Employee's employment for its Restricted Period and expires on its own schedule. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. All other provisions survive to the extent necessary to enforce rights that arose during employment.
 
 ### Assignment and Successors
 

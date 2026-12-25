@@ -66,8 +66,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
+    default_value_rationale: We found no North Dakota case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: nondisparagement_duration
     type: string
     description: Duration of the non-disparagement covenant
@@ -78,11 +80,11 @@ fields:
     type: string
     description: Duration of the employee non-solicitation (anti-raiding) restriction, measured from the end of employment. Keep it finite and workforce-relationship-protective, not a substitute restraint on the employee's own work; North Dakota treats only a narrow anti-raiding formulation as outside the void restraint rule.
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
-    default_value_rationale: 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative. North Dakota's law-backed limit is the narrow anti-raiding shape of the covenant, not a specific duration, so either finite term rides on keeping that shape.
+    default_value_rationale: 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common. North Dakota's law-backed limit is the narrow anti-raiding shape of the covenant, not a specific duration, so counsel should keep that shape and size the term to the workforce interest protected.
   - name: covered_employee_period
     type: string
     description: Look-back window before termination used to bound the class of Covered Employees to colleagues the employee actually worked with or supervised. A workforce-wide class adds nothing protective and pushes a lawful anti-raiding clause toward the kind of restraint North Dakota voids.

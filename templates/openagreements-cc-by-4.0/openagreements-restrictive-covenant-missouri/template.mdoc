@@ -114,11 +114,15 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
     default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements.
+      A federal appeals court applying Missouri law rejected a challenge to
+      employee confidentiality agreements with no time limit because it found no
+      Missouri rule requiring one. The default therefore lasts as long as the
+      information remains confidential. Keep the definition of Confidential
+      Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -150,8 +154,8 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -168,13 +172,12 @@ fields:
     default_value_rationale: >-
       Missouri sets no statutory cap on a customer non-solicit, and the employee
       no-hire safe harbor does not reach customer restrictions, so the covenant
-      is judged under the common-law reasonableness test. 12 months is the
-      lighter side of the near-even 12/24-month split observed in benchmarked,
-      publicly-filed employee agreements — a conservative duration counsel
-      should size to the actual customer relationships protected; the covered
-      class matters more than the number, because customer restrictions should
-      be limited to customers the employee actually serviced or had substantial
-      contact with.
+      is judged under the common-law reasonableness test. 12 months is the most
+      common customer non-solicit term in the publicly filed employee agreements
+      we collected — a conservative duration counsel should size to the actual
+      customer relationships protected; the covered class matters more than the
+      number, because customer restrictions should be limited to customers the
+      employee actually serviced or had substantial contact with.
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
   - name: covered_customer_period
@@ -186,8 +189,8 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -283,7 +286,7 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives).
+      percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -303,7 +306,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: worker_is_physician
     type: boolean
     description: >-

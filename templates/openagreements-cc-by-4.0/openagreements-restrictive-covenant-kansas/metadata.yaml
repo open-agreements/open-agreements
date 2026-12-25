@@ -1,6 +1,6 @@
 name: Employee Restrictive Covenant (Kansas)
 category: non-compete
-description: 'Kansas-specific employee restrictive covenant agreement built for Kansas''s common-law reasonableness regime: an employee non-compete is enforceable only as an adjunct to a lawful employment contract, when reasonable under the four-factor common-law test (legitimate business interest, no undue burden on the employee, no injury to the public welfare, and reasonable time and territory), with the employer carrying the burden and Kansas appellate courts reviewing enforceability without deference. It provides confidentiality and trade-secret protection alongside the Kansas Uniform Trade Secrets Act (K.S.A. 60-3320, 60-3326), a continued-at-will-employment consideration recital, a customer non-solicitation covenant drawn to the K.S.A. 50-163(c)(5) two-year material-contact-customer safe harbor, an employee non-solicitation covenant on ordinary reasonableness, an optional non-compete tied to identified protectable interests and sized to the actual footprint, a fixed-term no-open-ended-tolling clause, equitable narrowing that the drafting does not rely on (a court reduces an overbroad restraint but does not rewrite an already-reasonable term, and the K.S.A. 50-163(b) reformation command does not reach non-competes, which the Act excludes at § 50-163(e)(6)), and a physician covenant on the ordinary reasonableness test (no Kansas healthcare non-compete ban). Drafted as a starting point for licensed counsel review.'
+description: 'Kansas-specific employee restrictive covenant agreement built for Kansas''s common-law reasonableness regime: an employee non-compete is enforceable only as an adjunct to a lawful employment contract, when reasonable under the four-factor common-law test (legitimate business interest, no undue burden on the employee, no injury to the public welfare, and reasonable time and territory), with the employer carrying the burden and Kansas appellate courts reviewing enforceability without deference. It provides confidentiality and trade-secret protection alongside the Kansas Uniform Trade Secrets Act (K.S.A. 60-3320, 60-3326), a continued-at-will-employment consideration recital, a customer non-solicitation covenant drawn to the K.S.A. 50-163(c)(5) two-year material-contact-customer safe harbor, an employee non-solicitation covenant within the two years K.S.A. 50-163(c)(4) presumes enforceable, an optional non-compete tied to identified protectable interests and sized to the actual footprint, a fixed-term no-open-ended-tolling clause, equitable narrowing that the drafting does not rely on (a court reduces an overbroad restraint but does not rewrite an already-reasonable term, and the K.S.A. 50-163(b) reformation command does not reach non-competes, which the Act excludes at § 50-163(e)(6)), and a physician covenant on the ordinary reasonableness test (no Kansas healthcare non-compete ban). Drafted as a starting point for licensed counsel review.'
 source_url: https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-kansas
 version: 0.1.0
 stability: experimental
@@ -55,9 +55,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. Kansas protects non-trade-secret information by contract alone (K.S.A. 60-3326(b)(1)), and a contract term is enforced only as far as it is reasonable, so a finite period is easier to defend than a perpetual lid on ordinary confidential information.
+    rationale_source: editorial
+    default_value_rationale: A federal court applying Kansas law rejected the argument that a confidentiality clause fails without a time limit, though it was unclear whether the person bound was an employee or whether the information was a trade secret. The default therefore lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -69,18 +70,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
-    default_value_rationale: The Kansas statutory safe harbors run to customer solicitation and owner covenants; they do not create a safe harbor for an employer-employee coworker no-recruit covenant, so this clause stands on the statute's general reasonableness baseline. 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative, sized to the employer's actual interest in workforce stability.
+    default_value_rationale: Kansas conclusively presumes an employee's written promise not to recruit coworkers enforceable if it lasts no more than two years after employment, so 12 months qualifies. 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -103,7 +104,7 @@ fields:
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. Kansas enforces an employee non-compete only to the extent it is ancillary to a lawful employment contract and satisfies the four-factor reasonableness test; the Kansas Restraint of Trade Act excludes covenants not to compete, so the statutory presumptions and reformation command do not support it. This template recites the protectable-interest basis and sizes the restraint to the employer's actual footprint.
@@ -164,7 +165,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives).
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -184,7 +185,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: worker_is_physician
     type: boolean
     description: Whether Employee is a physician. Set this explicitly from Employee's licensed role to include physician-specific terms.

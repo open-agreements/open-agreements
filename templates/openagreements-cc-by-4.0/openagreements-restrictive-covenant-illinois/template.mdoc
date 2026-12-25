@@ -101,9 +101,13 @@ fields:
     display_label: Other Confidential Information Duration
     default: 24 months
     section: Confidentiality
+    rationale_source: editorial
     default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements.
+      An Illinois court refused to enforce a confidentiality clause that had no
+      limit on time or place for information that was not a trade secret. Other
+      Illinois authority points the other way, so the default is a fixed term.
+      We found no Illinois decision approving a specific duration; 24 months is
+      our starting point.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -115,16 +119,16 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      24 months matches the modal employee non-solicit term observed in
-      benchmarked, publicly-filed employee agreements; 12 months is the common
-      lighter alternative. Either term is weighed under Illinois'
-      totality-of-the-circumstances reasonableness test, under which duration is
-      one factor balanced against Employer's legitimate business interests.
+      12 months is the most common employee non-solicit term in the publicly
+      filed employee agreements we collected, and 24 months is the second most
+      common. The term is weighed under Illinois' totality-of-the-circumstances
+      reasonableness test, under which duration is one factor balanced against
+      Employer's legitimate business interests.
   - name: covered_employee_period
     type: string
     description: >-
@@ -134,8 +138,8 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -152,10 +156,9 @@ fields:
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the lighter side of the near-even 12/24-month split observed
-      in benchmarked, publicly-filed employee agreements and a conservative
-      starting point under Illinois' totality-of-the-circumstances
-      reasonableness test.
+      12 months is the most common customer non-solicit term in the publicly
+      filed employee agreements we collected and a conservative starting point
+      under Illinois' totality-of-the-circumstances reasonableness test.
   - name: covered_customer_period
     type: string
     description: >-
@@ -165,8 +168,8 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -287,7 +290,7 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives).
+      percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -307,7 +310,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
 omitted_clauses: drop
 priority_fields:
   - employer_name

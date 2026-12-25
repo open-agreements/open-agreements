@@ -66,7 +66,7 @@ fields:
     section: Signatures
   - name: party_1_signatory_company
     type: string
-    description: Company of the signatory for Party 1 (defaults to party_1_name)
+    description: Company of the signatory for Party 1 (defaults to Party 1's name)
     section: Signatures
   - name: party_1_email
     type: string
@@ -92,7 +92,7 @@ fields:
     section: Signatures
   - name: party_2_signatory_company
     type: string
-    description: Company of the signatory for Party 2 (defaults to party_2_name)
+    description: Company of the signatory for Party 2 (defaults to Party 2's name)
     section: Signatures
   - name: party_2_email
     type: string

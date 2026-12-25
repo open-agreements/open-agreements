@@ -62,7 +62,7 @@ fields:
     default: severance equal to the Employee's base salary for the length of the Restricted Period, paid over that period
     rationale_source: editorial
     section: Virginia Statutory Gates
-    default_value_rationale: A base-salary continuation running the length of the restricted period is a common way to satisfy the SB 170 requirement that the covenant be paired with disclosed severance or other monetary payment; the figure is a counsel-judgment starting point because the statute fixes no amount.
+    default_value_rationale: A base-salary continuation running the length of the restricted period is one way to satisfy the SB 170 requirement that the covenant be paired with disclosed severance or other monetary payment; the figure is a counsel-judgment starting point because the statute fixes no amount.
   - name: confidentiality_trade_secret_duration
     type: string
     description: Duration of confidentiality obligations for trade secrets
@@ -75,7 +75,8 @@ fields:
     display_label: Other Confidential Information Duration
     default: 24 months
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. A finite term keeps the residual clause from reading as an indefinite restraint on working with what the employee knows, which matters in a state that strictly construes restraints.
+    rationale_source: editorial
+    default_value_rationale: A Virginia court held a perpetual confidentiality clause unenforceable and the whole employment agreement invalid, so the default is a fixed term. We found no Virginia decision approving a specific duration; 24 months is our starting point.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee non-solicitation covenant is included. An unpublished 2026 Virginia appellate decision read the state non-compete statute to prevent enforcing an employee non-solicit against a protected worker, so this covenant is presumptively unenforceable for a low-wage or overtime-eligible employee and defaults off.
@@ -89,18 +90,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
-    default_value_rationale: 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative. Virginia weighs function, geography, and duration together, so the longer market term is defensible only where the other elements are tightly drawn.
+    default_value_rationale: 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common. Virginia weighs function, geography, and duration together, so counsel should tailor all three to the interest being protected.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -116,14 +117,14 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the lighter side of the near-even 12/24-month split observed in benchmarked, publicly-filed employee agreements and is a common enforceable duration here. Because Virginia assesses function, geography, and duration together, a shorter term reduces the room for a court to find the covenant broader than the employer's legitimate interest requires.
+    default_value_rationale: 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected. Because Virginia assesses function, geography, and duration together, a shorter term reduces the room for a court to find the covenant broader than the employer's legitimate interest requires.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation and non-dealing restrictions.
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. Virginia law bars an employer from entering into, enforcing, or even threatening to enforce a non-compete with a low-wage employee — a class that since July 1, 2025 also covers every FLSA-overtime-eligible worker regardless of pay, and that from July 1, 2026 also covers any health care professional. For a worker outside those classes the employer must still carry Virginia's three-part reasonableness burden, and Virginia courts will not rewrite an overbroad covenant. This template recites those gates when the covenant is included.
@@ -141,7 +142,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/non-compete-duration
     section: Non-Competition
-    default_value_rationale: 12 months matches the modal non-compete term observed in benchmarked, publicly-filed employee agreements — a common, conservative pick rather than a Virginia ceiling (Virginia sets no fixed duration). Virginia never reads duration in isolation; it weighs function, geography, and duration together, so a modest period cannot redeem an immodest function or territory.
+    default_value_rationale: 12 months matches the modal non-compete term observed in benchmarked, publicly-filed employee agreements — a conservative pick rather than a Virginia ceiling (Virginia sets no fixed duration). Virginia never reads duration in isolation; it weighs function, geography, and duration together, so a modest period cannot redeem an immodest function or territory.
   - name: territory
     type: string
     description: Geographic scope of the non-competition restriction
@@ -183,7 +184,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives), and a de minimis floor avoids treating minor passive stock ownership as a meaningful restraint on the employee's ability to earn a living.
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives), and a de minimis floor avoids treating minor passive stock ownership as a meaningful restraint on the employee's ability to earn a living.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -203,7 +204,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
 omitted_clauses: drop
 priority_fields:
   - employer_name

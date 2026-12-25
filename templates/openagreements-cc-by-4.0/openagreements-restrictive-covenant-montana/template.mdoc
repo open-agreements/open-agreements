@@ -107,11 +107,10 @@ fields:
     section: Confidentiality
     rationale_source: editorial
     default_value_rationale: >-
-      A finite term keeps ordinary confidential information from operating as a
-      perpetual restraint on the trade itself; Montana's framework rewards
-      narrow confidentiality covenants and reserves perpetual protection for
-      trade secrets. The 24-month default is a conservative drafting choice
-      rather than a statutory duration.
+      The Montana Supreme Court held an employee nondisclosure agreement void
+      because it had no limit on time or place, so the default is a fixed term.
+      We found no Montana decision approving a specific duration; 24 months is our
+      starting point.
   - name: montana_consideration
     type: string
     description: >-
@@ -155,18 +154,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
     default_value_rationale: >-
       No Montana Supreme Court decision fixes a permissible duration for a
-      stand-alone non-solicit, so the covenant rides the Dobbins
-      partial-restraint analysis; a stated, finite period keeps the time limb of
-      that test beyond argument. 24 months matches the modal employee
-      non-solicit term observed in benchmarked, publicly-filed employee
-      agreements; 12 months is the common lighter alternative, and counsel
-      should confirm the duration against the worker's actual market.
+      stand-alone employee non-solicit, and published Montana decisions do not
+      settle whether workforce stability alone justifies one. 12 months is the
+      most common employee non-solicit term in the publicly filed employee
+      agreements we collected, and 24 months is the second most common. A stated
+      period makes the limit explicit, and counsel should tie it to a documented
+      risk.
   - name: covered_employee_period
     type: string
     description: >-
@@ -196,10 +195,10 @@ fields:
     default_value_rationale: >-
       No Montana decision fixes a permissible non-solicit duration; an enforced
       Montana customer-restraint pattern used a one-year window keyed to the
-      firm's existing clients. 12 months is the lighter side of the near-even
-      12/24-month split observed in benchmarked, publicly-filed employee
-      agreements, and a stated, modest period keeps the reasonableness analysis
-      focused on a limited time period.
+      firm's existing clients. 12 months is the most common customer non-solicit
+      term in the publicly filed employee agreements we collected, and a stated,
+      modest period keeps the reasonableness analysis focused on a limited time
+      period.
   - name: covered_customer_period
     type: string
     description: >-
@@ -307,9 +306,9 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives); a clause that
-      forbids ordinary public shares restricts more than any protectable
-      interest requires and pushes a Montana covenant toward the void column.
+      percent thresholds are tighter alternatives); a clause that forbids
+      ordinary public shares restricts more than any protectable interest
+      requires and pushes a Montana covenant toward the void column.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -336,7 +335,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: healthcare_provider
     type: boolean
     description: >-

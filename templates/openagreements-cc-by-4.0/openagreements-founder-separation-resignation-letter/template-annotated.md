@@ -4,7 +4,7 @@
 
 # Founder Resignation Letter
 
-[The explicit effective date of the resignation. This date is load-bearing: it fixes the founder's termination date and starts the repurchase-option window under the founder's Restricted Stock Purchase Agreement.]
+[The date the resignation from all positions covered by the letter takes effect. The form also prints it as the date under the signature. The founder's Restricted Stock Purchase Agreement decides what starts the company's repurchase window, which can be a different date.]
 
 To the Board of Directors of [Full legal name of the Delaware corporation], a Delaware corporation (the "Company"):
 
@@ -17,7 +17,7 @@ Founder
 : [Full name of the departing founder]
 
 Effective Date
-: [The explicit effective date of the resignation. This date is load-bearing: it fixes the founder's termination date and starts the repurchase-option window under the founder's Restricted Stock Purchase Agreement.]
+: [The date the resignation from all positions covered by the letter takes effect. The form also prints it as the date under the signature. The founder's Restricted Stock Purchase Agreement decides what starts the company's repurchase window, which can be a different date.]
 
 Positions Resigned
 : [Every officer and director position from which the founder is resigning (for example, "Chief Executive Officer, Secretary, and member of the Board of Directors")]
@@ -26,7 +26,7 @@ Positions Resigned
 
 ### Resignation
 
-I, [Full name of the departing founder] (the "Founder"), hereby resign from all positions I hold with the Company, including [Every officer and director position from which the founder is resigning (for example, "Chief Executive Officer, Secretary, and member of the Board of Directors")], effective as of [The explicit effective date of the resignation. This date is load-bearing: it fixes the founder's termination date and starts the repurchase-option window under the founder's Restricted Stock Purchase Agreement.] (the "Effective Date").
+I, [Full name of the departing founder] (the "Founder"), hereby resign from all positions I hold with the Company, including [Every officer and director position from which the founder is resigning (for example, "Chief Executive Officer, Secretary, and member of the Board of Directors")], effective as of [The date the resignation from all positions covered by the letter takes effect. The form also prints it as the date under the signature. The founder's Restricted Stock Purchase Agreement decides what starts the company's repurchase window, which can be a different date.] (the "Effective Date").
 
 My resignation from the Board of Directors and each officer position is effective on the Effective Date. From and after the Effective Date, I will hold no officer or director position with the Company and will have no authority to act for or bind the Company.
 
@@ -46,4 +46,4 @@ Signature: _______________
 
 Print Name: [Full name of the departing founder]
 
-Date: [The explicit effective date of the resignation. This date is load-bearing: it fixes the founder's termination date and starts the repurchase-option window under the founder's Restricted Stock Purchase Agreement.]
+Date: [The date the resignation from all positions covered by the letter takes effect. The form also prints it as the date under the signature. The founder's Restricted Stock Purchase Agreement decides what starts the company's repurchase window, which can be a different date.]

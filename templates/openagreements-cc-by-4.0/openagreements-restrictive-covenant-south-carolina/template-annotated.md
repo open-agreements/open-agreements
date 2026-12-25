@@ -37,12 +37,12 @@ Trade Secrets Duration
 : Perpetual
 
 Other Confidential Information Duration
-: 24 months
+: 3 years
 
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Customer Non-Solicitation
 
@@ -180,7 +180,7 @@ The covenants in this agreement are given in connection with Employee's employme
 
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms and expires on its own stated end date. Each covenant is self-contained and is read and enforced on its own terms. Obligations under the Confidential Information and Trade Secret Protection section survive to the extent they relate to Trade Secrets, for as long as the information remains a trade secret. All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms and expires on its own stated end date. Each covenant is self-contained and is read and enforced on its own terms. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. All other provisions survive to the extent necessary to enforce rights that arose during employment.
 
 ### Assignment and Successors
 

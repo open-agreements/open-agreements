@@ -32,12 +32,12 @@ Trade Secrets Duration
 : Perpetual
 
 Other Confidential Information Duration
-: 24 months
+: For as long as the information remains confidential
 
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Covered Employee Period
 : 12 months
@@ -245,7 +245,7 @@ A restricted period does not lengthen itself. North Carolina has no appellate de
 
 ### Physician public-health scrutiny
 
-A physician covenant carries a hurdle no recital removes. North Carolina courts refuse to enforce a covenant restraining the practice of medicine where enforcement would create a substantial question of potential harm to the public health, weighing the shortage of specialists in the restricted area, the risk of a local monopoly and its effect on future fees and emergency availability, and the public interest in patient choice of physician. A physician covenant can fail on that public-policy ground even where its time and territory are otherwise reasonable, so a narrow radius and a short term tied to continuity of patient care are what survive the scrutiny; a broad medical restraint is the one that falls.
+A physician covenant carries a hurdle no recital removes. North Carolina courts refuse to enforce a covenant restraining the practice of medicine where enforcement would create a substantial question of potential harm to the public health, weighing the shortage of specialists in the restricted area, the risk of a local monopoly and its effect on future fees and emergency availability, and the public interest in patient choice of physician. A physician covenant can fail on that public-policy ground even where its time and territory are otherwise reasonable, and a narrow radius and a short term are not enough by themselves. In a divided July 2026 decision about two nurse practitioners, the Court of Appeals found one year, and 35 miles or one county, reasonable. It still refused to enforce either covenant, because a ban on the practice of medicine or similar services was too broad. The work a clinician's covenant bars has to be narrow as well.
 
 ### The § 22B-3 forum bar
 

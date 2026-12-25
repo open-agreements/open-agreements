@@ -18,7 +18,7 @@ Restricted Stock Purchase Agreement
 : [Reference to the founder's existing Restricted Stock Purchase Agreement (for example, "Restricted Stock Purchase Agreement dated January 1, 2022")]
 
 Termination Date
-: [Date the founder's service terminated, which starts the RSPA exercise window]
+: [Date the founder's service terminated as the RSPA defines it. This form fits only an RSPA that counts its exercise window from the end of service. The date a founder resigns a title can be different.]
 
 Unvested Shares
 : [Number of unvested shares subject to repurchase (for example, "125,000 shares of Common Stock")]
@@ -36,7 +36,7 @@ Closing Date
 
 ### Election to Repurchase
 
-The Founder's service with the Company terminated on [Date the founder's service terminated, which starts the RSPA exercise window]. Under the RSPA, the Company has the right to repurchase the Founder's unvested shares by electing to do so within [Number of days after the termination date within which the RSPA permits the company to elect the repurchase (commonly 60, 90, or 120 days)] days after the termination date. By this notice, delivered within that window, the Company elects to exercise that repurchase right in full.
+The Founder's service with the Company terminated on [Date the founder's service terminated as the RSPA defines it. This form fits only an RSPA that counts its exercise window from the end of service. The date a founder resigns a title can be different.]. Under the RSPA, the Company has the right to repurchase the Founder's unvested shares by electing to do so within [Number of days after the termination date within which the RSPA permits the company to elect the repurchase (commonly 60, 90, or 120 days)] days after the termination date. By this notice, delivered within that window, the Company elects to exercise that repurchase right in full.
 
 The Company hereby elects to repurchase [Number of unvested shares subject to repurchase (for example, "125,000 shares of Common Stock")] (the "Repurchased Shares"), constituting all of the Founder's unvested shares subject to repurchase under the RSPA, at the per-share price of [Per-share repurchase price set by the RSPA (for example, "$0.0001 per share")] set by the RSPA, for an aggregate repurchase price of [Total repurchase price payable for the unvested shares (for example, "$12.50")]. The number of Repurchased Shares, the per-share price, and the aggregate price are determined by the RSPA and are not restated or modified by this notice; any conflict between this notice and the RSPA is resolved in favor of the RSPA.
 

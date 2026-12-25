@@ -55,9 +55,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements.
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
+    default_value_rationale: We found no Puerto Rico case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -72,14 +73,14 @@ fields:
     default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
-    default_value_rationale: 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative. Puerto Rico judges the covenant on common-law reasonableness, so counsel should size the term to the employer's actual protectable interest.
+    default_value_rationale: 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected; 24 months is the second most common. Puerto Rico judges the covenant on common-law reasonableness, so counsel should size the term to the employer's actual protectable interest.
     section: Employee Non-Solicitation
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
     section: Employee Non-Solicitation
   - name: customer_nonsolicit_included
     type: boolean
@@ -95,14 +96,14 @@ fields:
     default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
-    default_value_rationale: 12 months is the most common customer non-solicit term in benchmarked, publicly-filed employee agreements, edging out 24 months by only a narrow margin — a conservative pick counsel should size to the customer relationships actually protected.
+    default_value_rationale: 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected — a conservative pick counsel should size to the customer relationships actually protected.
     section: Customer Non-Solicitation
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation and non-dealing restrictions.
     display_label: Covered Customer Period
     default: 12 months
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
     section: Customer Non-Solicitation
   - name: noncompete_included
     type: boolean
@@ -159,7 +160,7 @@ fields:
     default: five percent
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives).
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives).
     section: Definitions
   - name: noninvestment_included
     type: boolean
@@ -179,7 +180,7 @@ fields:
     description: Duration of non-disparagement obligation (measured from termination)
     display_label: Non-Disparagement Duration
     default: 24 months
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
     section: Non-Disparagement
 omitted_clauses: drop
 priority_fields:

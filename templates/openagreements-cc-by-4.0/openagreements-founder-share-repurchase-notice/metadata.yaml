@@ -24,7 +24,7 @@ fields:
     section: Terms
   - name: termination_date
     type: date
-    description: Date the founder's service terminated, which starts the RSPA exercise window
+    description: Date the founder's service terminated as the RSPA defines it. This form fits only an RSPA that counts its exercise window from the end of service. The date a founder resigns a title can be different.
     section: Terms
   - name: repurchase_window_days
     type: number

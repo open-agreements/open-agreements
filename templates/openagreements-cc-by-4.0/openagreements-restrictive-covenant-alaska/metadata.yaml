@@ -51,7 +51,7 @@ fields:
     display_label: Covenant Relationship Type
     default: employment
     section: Legal
-    default_value_rationale: Most restrictive covenants in this template arise from ordinary employment. Set to sale_of_business only where the restraint is tied to a business sale, which triggers the Wenzell public-injury weighing in the Sale-of-Business Covenants section.
+    default_value_rationale: The starting point is ordinary employment. Set to sale_of_business only where the restraint is tied to a business sale, which triggers the Wenzell public-injury weighing in the Sale-of-Business Covenants section.
   - name: confidentiality_trade_secret_duration
     type: string
     description: Duration of confidentiality obligations for trade secrets
@@ -62,9 +62,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. Alaska sets no statutory term; counsel should size it to the actual sensitivity of the information.
+    rationale_source: editorial
+    default_value_rationale: We found no Alaska case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -76,18 +77,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
-    default_value_rationale: Alaska sets no statutory cap on duration; enforceability turns on the fact-bound Data Management reasonableness factors rather than a fixed number. 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative, and counsel should size the term to the employer's actual protectable interest.
+    default_value_rationale: Alaska sets no statutory cap on duration; enforceability turns on the fact-bound Data Management reasonableness factors rather than a fixed number. 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common; counsel should size the term to the employer's actual protectable interest.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -103,14 +104,14 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: Alaska sets no statutory cap. Metcalfe upheld a narrow customer-list restraint even without a stated durational limit, but a stated period is easier to defend; 12 months is the lighter side of the near-even 12/24-month split observed in benchmarked, publicly-filed employee agreements — a conservative duration counsel should size to the actual customer relationships protected.
+    default_value_rationale: Alaska sets no statutory cap. Metcalfe upheld a narrow customer-list restraint even without a stated durational limit, but a stated period is easier to defend; 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected — a conservative duration counsel should size to the actual customer relationships protected.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation and non-dealing restrictions.
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. Alaska has no general non-compete statute; a non-compete is enforceable only to the extent it is reasonably necessary to protect a legitimate business interest and no broader than needed under the Data Management reasonableness factors, and it is strictly construed. This template recites the protectable-interest basis and sizes the restraint to the employer's actual footprint.
@@ -166,7 +167,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives).
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -186,7 +187,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: worker_is_physician
     type: boolean
     description: Whether Employee is a physician. Set this explicitly from Employee's licensed role to include physician-specific terms.

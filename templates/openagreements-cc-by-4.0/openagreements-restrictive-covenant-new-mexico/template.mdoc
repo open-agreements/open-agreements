@@ -156,14 +156,14 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
-    default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements. A finite term keeps the non-secret obligation from
-      operating as an indirect restraint on the general skills and knowledge New
-      Mexico refuses to protect.
     rationale_source: editorial
+    default_value_rationale: >-
+      We found no New Mexico case or statute that requires an end date for a
+      duty to protect ordinary confidential information, so the default lasts as
+      long as the information remains confidential. Keep the definition of
+      Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -178,10 +178,9 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is a common enforceable duration and stays within the one-year
-      ceiling the health-care practitioner statute preserves for employee
-      non-solicits, so the same term is safe whether or not the worker is a
-      covered practitioner.
+      12 months stays within the one-year ceiling the health-care practitioner
+      statute preserves for employee non-solicits, so the same term is safe
+      whether or not the worker is a covered practitioner.
     rationale_source: legislation
     requirement_id: >-
       REQ-labor-and-employment-law.restrictive-covenant-agreement.new-mexico.limit-preserved-practitioner-provisions-to-statutory-bounds
@@ -194,8 +193,8 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -210,9 +209,8 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is a common enforceable duration and stays within the one-year
-      ceiling the health-care practitioner statute preserves for patient
-      non-solicits.
+      12 months stays within the one-year ceiling the health-care practitioner
+      statute preserves for patient non-solicits.
     rationale_source: legislation
     requirement_id: >-
       REQ-labor-and-employment-law.restrictive-covenant-agreement.new-mexico.limit-preserved-practitioner-provisions-to-statutory-bounds
@@ -225,8 +223,8 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -255,10 +253,10 @@ fields:
     section: Non-Competition
     default_value_rationale: >-
       12 months matches the modal non-compete term observed in benchmarked,
-      publicly-filed employee agreements and is a common enforceable duration
-      here. New Mexico tests duration on the facts of the particular case with
-      no fixed cap and no safe harbor so the period should be connected to the
-      interest it protects rather than copied from a form.
+      publicly-filed employee agreements. New Mexico tests duration on the facts
+      of the particular case with no fixed cap and no safe harbor so the period
+      should be connected to the interest it protects rather than copied from a
+      form.
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/non-compete-duration
   - name: territory
@@ -321,7 +319,7 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives).
+      percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -341,7 +339,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: healthcare_provider
     type: boolean
     description: >-
@@ -531,7 +529,7 @@ Employee acknowledges that a breach of this agreement may cause Employer irrepar
 {% clause id="survival-and-expiration-of-each-covenant" %}
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive as long as the relevant information remains a trade secret. For a covered health-care practitioner, the surviving patient and employee non-solicitation obligations do not exceed one year after the last date of employment (NMSA 1978, § 24A-4-3(C)). All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. For a covered health-care practitioner, the surviving patient and employee non-solicitation obligations do not exceed one year after the last date of employment (NMSA 1978, § 24A-4-3(C)). All other provisions survive to the extent necessary to enforce rights that arose during employment.
 {% /clause %}
 
 {% clause id="assignment-and-successors" %}

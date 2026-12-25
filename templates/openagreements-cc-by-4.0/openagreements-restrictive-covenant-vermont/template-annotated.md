@@ -29,12 +29,12 @@ Trade Secrets Duration
 : Perpetual
 
 Other Confidential Information Duration
-: 24 months
+: For as long as the information remains confidential
 
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Customer Non-Solicitation
 
@@ -229,4 +229,4 @@ Narrowing a non-compete radius or term in a Vermont health care provider agreeme
 
 ### Trade-secret protection and confidentiality duration
 
-Trade-secret protection and ordinary confidentiality carry different durations: a trade-secret obligation runs for as long as the information remains a trade secret, but a perpetual lid on non-secret information operates as an indirect restraint that inherits the same reasonableness scrutiny as a non-compete, so ordinary confidential information holds up only under a finite term tied to actual confidential information. The Vermont Trade Secrets Act supplies a remedy that stands independent of any covenant, but not an automatic one: a court may enjoin actual or threatened misappropriation of a trade secret and continue the injunction only for a reasonable period to eliminate the resulting commercial advantage, which calls for conduct- or threat-specific proof rather than the bare fact that a former employee has taken a new position.
+Protect trade secrets for as long as they remain trade secrets, and limit the ordinary confidentiality duty to information that remains confidential. If a confidentiality clause works as a non-compete, Vermont asks whether it restrains the employee more than the employer’s legitimate interest requires, or whether that interest is outweighed by the hardship to the employee and the likely harm to the public. The Vermont Trade Secrets Act supplies a remedy that stands independent of any covenant, but not an automatic one: a court may enjoin actual or threatened misappropriation of a trade secret and continue the injunction only for a reasonable period to eliminate the resulting commercial advantage, which calls for conduct- or threat-specific proof rather than the bare fact that a former employee has taken a new position.

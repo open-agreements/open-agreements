@@ -55,9 +55,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements, and it tracks Oregon's protectable-interest line between trade secrets (perpetual) and competitively sensitive confidential information that would not qualify as a trade secret under ORS 653.295(2).
+    rationale_source: editorial
+    default_value_rationale: We found no Oregon case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -69,18 +70,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
-    default_value_rationale: 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative. Oregon carves employee non-solicits out of the statutory non-compete checklist entirely, so the duration is judged under common-law reasonableness rather than the 12-month statutory cap that governs the non-compete.
+    default_value_rationale: 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common. Oregon carves employee non-solicits out of the statutory non-compete checklist entirely, so the duration is judged under common-law reasonableness rather than the 12-month statutory cap that governs the non-compete.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -96,7 +97,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the lighter side of the near-even 12/24-month split observed in benchmarked, publicly-filed employee agreements. Oregon carves customer non-solicits out of the statutory non-compete checklist, so the clause is judged under common-law reasonableness.
+    default_value_rationale: 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected. Oregon carves customer non-solicits out of the statutory non-compete checklist, so the clause is judged under common-law reasonableness.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation and non-dealing restrictions.
@@ -104,7 +105,7 @@ fields:
     default: 12 months
     rationale_source: editorial
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope, and it keeps the covered class tied to active, ongoing customer relationships.
+    default_value_rationale: 12 months is a starting point for the lookback period, and it keeps the covered class tied to active, ongoing customer relationships.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. Under ORS 653.295 an Oregon employee non-compete is void and unenforceable unless every statutory condition is met — a two-week written-offer notice or a bona fide advancement, exempt-salaried status above the inflation-indexed threshold (or the garden-leave alternative), a statutory protectable interest, a term no longer than 12 months from termination, and delivery of a signed copy within 30 days after termination.
@@ -159,7 +160,7 @@ fields:
     display_label: No Business with Covered Customers Duration
     default: 12 months
     section: No Business with Covered Customers
-    default_value_rationale: 12 months is a common enforceable duration. ORS 653.295(5)(b) exempts covenants not to solicit or transact business with customers of the employer from the non-compete checklist, so the non-dealing form is judged under common-law reasonableness.
+    default_value_rationale: 12 months is a starting point to adjust. ORS 653.295(5)(b) exempts covenants not to solicit or transact business with customers of the employer from the non-compete checklist, so the non-dealing form is judged under common-law reasonableness.
   - name: passive_public_holdings_threshold
     type: string
     description: Maximum ownership percentage of publicly traded securities permitted under the Passive Public Holdings carveout.
@@ -168,7 +169,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives).
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -189,7 +190,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: healthcare_provider
     type: boolean
     description: Whether Employee is a healthcare provider whose covenant implicates profession-specific restrictions, patient access, or continuity-of-care requirements. Set this explicitly from Employee's licensed role; do not infer it from the agreement's jurisdiction.

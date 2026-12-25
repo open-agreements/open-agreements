@@ -59,19 +59,19 @@ fields:
     type: string
     description: Dollar floor for material-contracts requests. Stored as a pre-formatted string (e.g., "$100,000") because the fill engine has no currency formatter. Adjust upward for larger deals, downward for early-stage targets.
     default: $100,000
-    default_value_rationale: $100,000 is the consensus dollar floor for mid-market deals across public DDRLs (Cooley, Skadden, Bloomberg). Tune up for larger targets (e.g., "$1,000,000" for $100M+ deals) or down for early-stage.
+    default_value_rationale: $100,000 is a starting point for a mid-market deal. A buyer may use a higher figure for a larger target (e.g., "$1,000,000" for $100M+ deals) or a lower one for an early-stage target.
     section: Materiality and Lookback
   - name: materiality_threshold_revenue_pct
     type: string
     description: Relative materiality threshold expressed as a percentage of gross revenue. The lower of dollar floor and revenue percentage governs. Stored as a pre-formatted string for consistency with the dollar threshold.
     default: 5%
-    default_value_rationale: 5% of gross revenue is the consensus relative-materiality qualifier in BigLaw practice. Tune down for asset-light targets where individual contract size is small but each one is operationally critical.
+    default_value_rationale: 5% of gross revenue is a starting point for relative materiality. A lower figure may suit an asset-light target whose contracts are small but operationally critical.
     section: Materiality and Lookback
   - name: lookback_years
     type: number
     description: Lookback window in years applied across litigation, compliance, and operational history. A few sections state their own fixed period in the prose (tax is 6 years; regulatory investigations, settlements, and consent decrees are open-ended).
     default: 3
-    default_value_rationale: 3 years is consensus baseline for litigation, compliance, and operational history. Tax often warrants 6+ to track the IRS statute of limitations; regulatory correspondence is conventionally open-ended.
+    default_value_rationale: 3 years is a starting point for litigation, compliance, and operational history. Some requests set their own period. For example, tax returns go back six years, and correspondence with regulators about investigations, inquiries, settlements or consent decrees is requested regardless of date.
     section: Materiality and Lookback
   - name: tech_rider_enabled
     type: boolean

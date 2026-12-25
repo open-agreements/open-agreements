@@ -139,7 +139,7 @@ Employer may disclose the existence and terms of this agreement to any prospecti
 
 ### Tolling During Breach
 
-If Employee breaches a nonsolicitation, confidentiality, or non-disparagement covenant in this agreement, the Restricted Period for that covenant is extended by one day for each day of the breach, so that the full duration of the restriction runs from the date the breach ends. This tolling does not apply to the non-competition covenant, which expires no later than one year after the day Employee's employment ends regardless of any breach, and no extension may push it past that date.
+If Employee breaches a nonsolicitation or non-disparagement covenant in this agreement, the Restricted Period for that covenant is extended by one day for each day of the breach, so that the full duration of the restriction runs from the date the breach ends. This tolling does not apply to the non-competition covenant, which expires no later than one year after the day Employee's employment ends regardless of any breach, and no extension may push it past that date.
 
 ### Remedies
 

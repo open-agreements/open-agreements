@@ -29,12 +29,12 @@ Trade Secrets Duration
 : Perpetual
 
 Other Confidential Information Duration
-: 24 months
+: For as long as the information remains confidential
 
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Customer Non-Solicitation
 
@@ -167,7 +167,7 @@ If any provision of this agreement is found to be unenforceable, the remaining p
 
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive for as long as the information remains a trade secret. All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. All other provisions survive to the extent necessary to enforce rights that arose during employment.
 
 ### Assignment and Successors
 
@@ -208,7 +208,7 @@ Consideration and timing are independent in New Hampshire. Continued employment 
 
 ### The recognized protectable-interest catalog
 
-A New Hampshire covenant carries only where it protects one of the interests the state recognizes — trade secrets, confidential information beyond trade secrets, an employee's special influence over the employer's customers, contacts developed during the employment, and the employer's goodwill and positive image. The mere cost of recruiting and hiring employees is not among them, so a covenant — including an employee anti-raiding clause — resting on training or replacement cost rather than a named employer asset fails the first prong, and the restraint falls with it. A recital reciting the interests protected is not self-proving; the covenant stands only where a concrete Protected Interest sits behind it and the restraint reaches no further than that interest requires.
+A New Hampshire covenant carries only where it protects one of the interests the state recognizes — trade secrets, confidential information beyond trade secrets, an employee's special influence over the employer's customers, contacts developed during the employment, the employer's goodwill and positive image, and the retention of current employees about whom the departing employee has become knowledgeable. The mere cost of recruiting and hiring employees is not among them, so a covenant — including an employee anti-raiding clause — resting on training or replacement cost rather than a named employer asset fails the first prong, and the restraint falls with it. A recital reciting the interests protected is not self-proving; the covenant stands only where a concrete Protected Interest sits behind it and the restraint reaches no further than that interest requires.
 
 ### The sphere of customer goodwill
 

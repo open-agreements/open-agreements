@@ -1,6 +1,6 @@
 name: Founder Resignation Letter
 category: corporate-governance
-description: 'A short letter from a departing founder to the board of directors of a Delaware corporation resigning from every officer and director position held, with an explicit effective date. The effective date is load-bearing: it fixes the termination date that starts the repurchase-option window under the founder''s existing Restricted Stock Purchase Agreement. Drafted as a starting point for licensed counsel review.'
+description: A short letter from a departing founder to the board of directors of a Delaware corporation resigning from every officer and director position held, with an explicit effective date. The letter's wording covers all positions held with the company, so a founder who will stay on in another role needs it revised before signing. The founder's existing Restricted Stock Purchase Agreement decides what starts the company's repurchase window. Drafted as a starting point for licensed counsel review.
 source_url: https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-founder-separation-resignation-letter
 version: 0.1.0
 stability: experimental
@@ -20,7 +20,7 @@ fields:
     section: Parties
   - name: resignation_effective_date
     type: date
-    description: 'The explicit effective date of the resignation. This date is load-bearing: it fixes the founder''s termination date and starts the repurchase-option window under the founder''s Restricted Stock Purchase Agreement.'
+    description: The date the resignation from all positions covered by the letter takes effect. The form also prints it as the date under the signature. The founder's Restricted Stock Purchase Agreement decides what starts the company's repurchase window, which can be a different date.
     section: Terms
   - name: resigned_positions
     type: string
