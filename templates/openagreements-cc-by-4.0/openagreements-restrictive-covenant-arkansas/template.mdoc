@@ -108,11 +108,10 @@ fields:
     section: Confidentiality
     rationale_source: editorial
     default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements. Arkansas keeps confidentiality agreements on a
-      different track from covenants about competition or competitive work, so a
-      finite term on non-secret information is a common-law reasonableness
-      choice.
+      A court applying Arkansas law counted the missing end date against a broad
+      confidentiality clause, so the default is a fixed term. We found no
+      Arkansas decision approving a specific duration; 24 months is our starting
+      point.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -124,15 +123,15 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     default_value_rationale: >-
-      24 months matches the modal employee non-solicit term observed in
-      benchmarked, publicly-filed employee agreements; 12 months is the common
-      lighter alternative. Arkansas places agreements not to solicit, recruit,
-      or hire employees outside the non-compete statute when they do not concern
+      12 months is the most common employee non-solicit term in the publicly
+      filed employee agreements we collected, and 24 months is the second most
+      common. Arkansas places agreements not to solicit, recruit, or hire
+      employees outside the non-compete statute when they do not concern
       competition or competitive work, so this covenant is judged under
       common-law reasonableness and cannot borrow the statutory reformation or
       consideration rules.
@@ -145,8 +144,8 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -177,9 +176,9 @@ fields:
     section: Customer Non-Solicitation
     rationale_source: editorial
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope, and a specific customer group tied to the employee's contacts is an
-      Arkansas reasonableness factor for tailoring a customer-facing restraint.
+      12 months is a starting point for the lookback period, and a specific
+      customer group tied to the employee's contacts is an Arkansas
+      reasonableness factor for tailoring a customer-facing restraint.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -289,10 +288,9 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives). A clause that
-      forbids ordinary public shares restrains conduct that threatens no
-      protectable interest, exactly the excess width an Arkansas court would
-      trim.
+      percent thresholds are tighter alternatives). A clause that forbids
+      ordinary public shares restrains conduct that threatens no protectable
+      interest, exactly the excess width an Arkansas court would trim.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -319,7 +317,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: worker_is_physician
     type: boolean
     description: >-

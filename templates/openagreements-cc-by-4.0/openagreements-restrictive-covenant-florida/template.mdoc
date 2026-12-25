@@ -92,7 +92,7 @@ fields:
     display_label: Employer Parent Entity
     default: ''
     default_value_rationale: >-
-      Blank is the conservative default because many employers do not have a
+      Blank is the conservative default because the employer may not have a
       separate parent entity that should be named individually. Add the parent
       only when a real parent beneficiary should be expressly identified.
     rationale_source: editorial
@@ -111,7 +111,7 @@ fields:
     display_label: Operating / Service-Recipient Affiliate
     default: ''
     default_value_rationale: >-
-      Blank is the conservative default because the named Employer is often also
+      Blank is the conservative default because the named Employer may also be
       the operating business. Add a separate operating affiliate only when the
       service recipient or owner of the Protected Interests is a distinct
       commonly controlled entity.
@@ -258,9 +258,8 @@ fields:
       - trade_secret_predicated
     default: employee
     default_value_rationale: >-
-      employee is the most common and most strictly scrutinized window
-      (presumptively reasonable at <=6 months, presumptively unreasonable above
-      2 years).
+      employee is the most strictly scrutinized window (presumptively reasonable
+      at <=6 months, presumptively unreasonable above 2 years).
     rationale_source: editorial
     section: AI Analysis
     ai_only: true
@@ -289,10 +288,14 @@ fields:
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
     default: 24 months
-    default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements.
     section: Confidentiality
+    rationale_source: editorial
+    default_value_rationale: >-
+      Florida's restrictive covenant statute presumes that a covered restraint
+      on a former employee is unreasonable if it lasts longer than two years,
+      unless it protects trade secrets or comes from the sale of a business. The
+      presumption can be rebutted. Whether the statute covers a stand-alone
+      confidentiality duty is unsettled, so the default stays within two years.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -304,13 +307,15 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     default_value_rationale: >-
-      24 months matches the modal employee non-solicit term observed in
-      benchmarked, publicly-filed employee agreements; 12 months is the common
-      lighter alternative. For former-employee covenants, 24 months does not
-      exceed the 2-year presumptively-unreasonable threshold, though it sits
-      above the 6-month presumptively-reasonable window.
+      12 months is the most common employee non-solicit term in the publicly
+      filed employee agreements we collected, and 24 months is the second most
+      common. For a former employee, where the covenant is not based on
+      protecting trade secrets or tied to the sale of a business, Florida
+      presumes a restraint of six months or less reasonable and one of more than
+      two years unreasonable. There, 12 months falls between the two
+      presumptions.
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
@@ -322,8 +327,8 @@ fields:
     display_label: Covered Employee Period
     default: 12 months
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
     section: Employee Non-Solicitation
   - name: customer_nonsolicit_included
     type: boolean
@@ -340,11 +345,10 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     default_value_rationale: >-
-      12 months is the most common customer non-solicit term in benchmarked,
-      publicly-filed employee agreements, edging out 24 months by only a narrow
-      margin. It also remains below the 2-year presumptively unreasonable
-      threshold for former-employee covenants, although it is above the 6-month
-      presumptively reasonable threshold.
+      12 months is the most common customer non-solicit term in the publicly
+      filed employee agreements we collected. It also remains below the 2-year
+      presumptively unreasonable threshold for former-employee covenants,
+      although it is above the 6-month presumptively reasonable threshold.
     section: Customer Non-Solicitation
   - name: covered_customer_period
     type: string
@@ -354,8 +358,8 @@ fields:
     display_label: Covered Customer Period
     default: 12 months
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which business relationships the clause should cover.
     section: Customer Non-Solicitation
   - name: noncompete_included
     type: boolean
@@ -383,8 +387,8 @@ fields:
     benchmark_ref: restrictive-covenant/non-compete-duration
     default_value_rationale: >-
       12 months matches the modal non-compete term observed in benchmarked,
-      publicly-filed employee agreements — a common, conservative pick that also
-      remains below the 2-year presumptively unreasonable threshold for a
+      publicly-filed employee agreements — a conservative pick that also remains
+      below the 2-year presumptively unreasonable threshold for a
       former-employee non-compete, although it is above the 6-month
       presumptively reasonable threshold. The tool should not default to a
       presumptively-unreasonable term.
@@ -441,7 +445,7 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives).
+      percent thresholds are tighter alternatives).
     section: Definitions
   - name: noninvestment_included
     type: boolean
@@ -461,7 +465,7 @@ fields:
     description: Duration of non-disparagement obligation (measured from termination)
     display_label: Non-Disparagement Duration
     default: 24 months
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
     section: Non-Disparagement
   - name: cloud_drive_id
     type: string

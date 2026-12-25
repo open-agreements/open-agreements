@@ -57,7 +57,8 @@ fields:
     display_label: Other Confidential Information Duration
     default: 24 months
     section: Confidentiality
-    default_value_rationale: A finite term for non-trade-secret information helps keep the post-termination confidentiality covenant reasonable in scope and duration, as the NRS 613.200(4) safe harbor requires. 24 months is common for non-trade-secret confidentiality obligations in employment agreements.
+    rationale_source: editorial
+    default_value_rationale: Nevada's statute requires a reasonable duration for the confidentiality agreements it covers after employment ends, so the default is a fixed term. We found no Nevada decision approving a specific duration; 24 months is our starting point.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -69,18 +70,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
-    default_value_rationale: Nevada does not fix a statutory duration for employee non-solicitation, so the covenant is judged on ordinary reasonableness. 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative that a court has little reason to revise down.
+    default_value_rationale: Nevada does not fix a statutory duration for employee non-solicitation, so the covenant is judged on ordinary reasonableness. 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common. Whether a court must narrow an overbroad stand-alone non-solicit is unsettled, so the term should be one that can stand as written.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -96,14 +97,14 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: No Nevada statute fixes a duration for customer non-solicitation; 12 months is the lighter side of the near-even 12/24-month split observed in benchmarked, publicly-filed employee agreements, drawn to the employer's actual customer relationships, and the volunteer-customer carve-out limits its reach regardless of duration.
+    default_value_rationale: No Nevada statute fixes a duration for customer non-solicitation; 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected. The covenant is drawn to the employer's actual customer relationships, and the volunteer-customer carve-out limits its reach regardless of duration.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation and non-dealing restrictions.
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. Under NRS 613.195(1) a Nevada non-compete is void and unenforceable unless it is supported by valuable consideration, imposes no restraint greater than required for the employer's protection, imposes no undue hardship on the employee, and imposes restrictions appropriate in relation to the consideration; it may not apply at all to a worker paid solely on an hourly wage basis (NRS 613.195(3)).
@@ -119,7 +120,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/non-compete-duration
     section: Non-Competition
-    default_value_rationale: Nevada fixes no statutory duration ceiling; the statute authorizes a court to revise an unreasonable time limit down to reasonableness, so the duration should be drawn within the enforceable range at the outset. 12 months matches the modal non-compete term observed in benchmarked, publicly-filed employee agreements and is a common enforceable term for a former-employee non-compete.
+    default_value_rationale: Nevada fixes no statutory duration ceiling; the statute authorizes a court to revise an unreasonable time limit down to reasonableness, so the duration should be drawn within the enforceable range at the outset. 12 months matches the modal non-compete term observed in benchmarked, publicly-filed employee agreements.
   - name: territory
     type: string
     description: Geographic scope of the non-competition restriction
@@ -168,7 +169,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives), and keeps ordinary public-share ownership off Nevada's undue-hardship scale.
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives), and keeps ordinary public-share ownership off Nevada's undue-hardship scale.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -188,7 +189,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
 omitted_clauses: drop
 priority_fields:
   - employer_name

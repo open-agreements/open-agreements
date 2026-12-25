@@ -72,10 +72,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. A finite term keeps the non-secret obligation from functioning as a bar on competitive employment, which would risk recharacterization as a banned non-compete provision.
     rationale_source: editorial
+    default_value_rationale: We found no D.C. case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -87,9 +87,9 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative. The District's ban does not speak to employee non-solicits, so the clause is judged under common-law reasonableness; a shorter term supports treating it as a limited restraint on active solicitation.
+    default_value_rationale: 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common. The District's ban does not speak to employee non-solicits, so the clause is judged under common-law reasonableness; a shorter term supports treating it as a limited restraint on active solicitation.
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
   - name: covered_employee_period
@@ -98,7 +98,7 @@ fields:
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -114,14 +114,14 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the lighter side of the near-even 12/24-month split observed in benchmarked, publicly-filed employee agreements and is a common enforceable duration here. A District customer non-solicit sits outside the statutory ban but is still a restraint of trade judged for reasonableness under common law (Ellis), and a shorter term supports that characterization.
+    default_value_rationale: 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected. A District customer non-solicit sits outside the statutory ban but is still a restraint of trade judged for reasonableness under common law (Ellis), and a shorter term supports that characterization.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation restriction.
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: 'Whether the non-competition covenant is included. Beginning October 1, 2022 an employer may not require or request that a covered employee — a District-based worker below the minimum qualifying annual compensation — sign or comply with a non-compete provision, and such a provision entered into on or after that date is void as a matter of law. A non-compete survives only against a highly compensated employee and only if it clears every statutory validity gate: a stated functional scope and geographic limits, a term of no more than 365 calendar days from separation (730 for a medical specialist), and 14-day advance written delivery. This template recites those gates when the covenant is included.'
@@ -166,7 +166,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
 omitted_clauses: drop
 priority_fields:
   - employer_name

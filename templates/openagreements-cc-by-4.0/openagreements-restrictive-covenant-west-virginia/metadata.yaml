@@ -58,7 +58,8 @@ fields:
     display_label: Other Confidential Information Duration
     default: 24 months
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. In West Virginia a perpetual lid on non-secret information can operate as a practical non-compete, so ordinary confidential information carries its own finite term.
+    rationale_source: editorial
+    default_value_rationale: A federal court applying West Virginia law found broad confidentiality covenants unlikely to be enforceable because they had no time limit and worked as non-competes. West Virginia's highest court will not rewrite a restrictive covenant that is unreasonable on its face, so the default is a fixed term. We found no West Virginia decision approving a specific duration; 24 months is our starting point.
   - name: mid_employment_consideration
     type: string
     description: If this agreement is signed after employment has already begun, the specific new consideration exchanged for the covenants (a raise, bonus, promotion, equity grant, or term extension). Leave blank if the agreement is signed at the outset of employment.
@@ -79,18 +80,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
-    default_value_rationale: West Virginia sets no statutory cap on duration for a general-employment covenant; enforceability turns on the Reddy reasonableness inquiry rather than a fixed number, and no identified West Virginia case sets a separate standard for employee non-solicits. 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative, and counsel should size the term to the employer's actual workforce-stability interest and keep it a modest restraint rather than a de facto hiring ban.
+    default_value_rationale: West Virginia sets no statutory cap on duration for a general-employment covenant; enforceability turns on the Reddy reasonableness inquiry rather than a fixed number, and no identified West Virginia case sets a separate standard for employee non-solicits. 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common; counsel should size the term to the employer's actual workforce-stability interest and keep it a modest restraint rather than a de facto hiring ban.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -106,14 +107,14 @@ fields:
     section: Customer Non-Solicitation
     rationale_source: case_law
     requirement_id: REQ-labor-and-employment-law.restrictive-covenant-agreement.west-virginia.keep-customer-restrictions-as-true-non-piracy-provisions
-    default_value_rationale: West Virginia sets no statutory cap; a customer restriction earns its lighter non-piracy treatment only while it follows customers and confidential information rather than a map, and ordinarily carries no territorial limit. 12 months is a common, conservative duration counsel should size to the actual customer relationships protected.
+    default_value_rationale: West Virginia sets no statutory cap; a customer restriction earns its lighter non-piracy treatment only while it follows customers and confidential information rather than a map, and ordinarily carries no territorial limit. 12 months is a conservative duration counsel should size to the actual customer relationships protected.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation and non-dealing restrictions.
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. West Virginia has no general non-compete statute; a non-compete is enforceable only where the employer first shows an interest requiring protection and the restraint satisfies the three-part Reddy reasonableness inquiry. A covenant unreasonable on its face — excessively broad time or area, or an apparent purpose of intimidation — is utterly void with no partial enforcement, so this template sizes the restraint to the employer's actual footprint at signing rather than relying on judicial narrowing.
@@ -129,7 +130,7 @@ fields:
     section: Non-Competition
     rationale_source: legislation
     requirement_id: REQ-labor-and-employment-law.restrictive-covenant-agreement.west-virginia.cap-physician-covenants-at-one-year-and-thirty-road-miles
-    default_value_rationale: West Virginia imposes no statutory cap on duration for a general-employment non-compete; time and territory are weighed together against the employer's real protectable interest under the common-law reasonableness test, and an excessively broad time limit can make the whole covenant void on its face rather than be trimmed. 12 months is a common, conservative default counsel should size to the actual role and market. A physician covenant is separately capped at one year.
+    default_value_rationale: West Virginia imposes no statutory cap on duration for a general-employment non-compete; time and territory are weighed together against the employer's real protectable interest under the common-law reasonableness test, and an excessively broad time limit can make the whole covenant void on its face rather than be trimmed. 12 months is a conservative default counsel should size to the actual role and market. A physician covenant is separately capped at one year.
   - name: territory
     type: string
     description: Geographic scope of the non-competition restriction
@@ -171,7 +172,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives). A clause that forbids ordinary index funds and public shares reads as gratuitous overbreadth — the kind of grasping detail that can make a covenant look designed to intimidate rather than protect.
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives). A clause that forbids ordinary index funds and public shares reads as gratuitous overbreadth — the kind of grasping detail that can make a covenant look designed to intimidate rather than protect.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -199,7 +200,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: worker_is_physician
     type: boolean
     description: Whether Employee is a physician. Set this explicitly from Employee's licensed role to include physician-specific terms.

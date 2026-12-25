@@ -103,16 +103,14 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
-    rationale_source: editorial
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
     default_value_rationale: >-
-      Utah leaves confidentiality agreements outside the Noncompetition
-      Agreement Act's non-compete definition and one-year cap, but a
-      confidentiality obligation on non-trade-secret information still should be
-      reasonable. A finite term such as 24 months is defensible; a perpetual lid
-      on non-secret information invites recharacterization as a disguised
-      restraint on working.
+      We found no Utah case or statute that requires an end date for a duty to
+      protect ordinary confidential information, so the default lasts as long as
+      the information remains confidential. Keep the definition of Confidential
+      Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -124,17 +122,17 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
     default_value_rationale: >-
       A nonsolicitation agreement is expressly excluded from the Noncompetition
       Agreement Act's non-compete definition and one-year cap, so no statute
-      fixes its length; it answers to common-law reasonableness. 24 months
-      matches the modal employee non-solicit term observed in benchmarked,
-      publicly-filed employee agreements; 12 months is the common lighter
-      alternative, sized to the actual protectable interest.
+      fixes its length; it answers to common-law reasonableness. 12 months is
+      the most common employee non-solicit term in the publicly filed employee
+      agreements we collected, and 24 months is the second most common; counsel
+      should size the term to the actual protectable interest.
   - name: covered_employee_period
     type: string
     description: >-
@@ -145,8 +143,8 @@ fields:
     section: Employee Non-Solicitation
     default_value_rationale: >-
       No Utah statute fixes the lookback for a covered-employee class; 12 months
-      is the most common window and keeps the no-poach class tied to colleagues
-      the departing worker actually worked with, consistent with common-law
+      is a starting point and keeps the no-poach class tied to colleagues the
+      departing worker actually worked with, consistent with common-law
       reasonableness.
   - name: customer_nonsolicit_included
     type: boolean
@@ -167,8 +165,8 @@ fields:
       A nonsolicitation agreement sits outside the Noncompetition Agreement
       Act's non-compete definition and one-year cap; its length is governed by
       common-law reasonableness rather than a statutory figure. 12 months is the
-      lighter side of the near-even 12/24-month split observed in benchmarked,
-      publicly-filed employee agreements and a common, defensible term.
+      most common customer non-solicit term in the publicly filed employee
+      agreements we collected, and it is a defensible term.
   - name: covered_customer_period
     type: string
     description: >-
@@ -178,9 +176,9 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      No Utah statute fixes the customer lookback; 12 months is the most common
-      window and keeps the covered-customer class tied to relationships the
-      worker could actually carry away, which is what Utah common law protects.
+      No Utah statute fixes the customer lookback; 12 months is a starting point
+      and keeps the covered-customer class tied to relationships the worker
+      could actually carry away, which is what Utah common law protects.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -262,9 +260,8 @@ fields:
       class of publicly traded securities is the modal passive-investment
       carve-out threshold observed in benchmarked, publicly-filed employee
       agreements that include the carve-out (lower 1-3 percent thresholds are
-      the common tighter alternatives), and the carve-out keeps the restraint
-      from reaching index funds or a few public shares that no goodwill interest
-      justifies.
+      tighter alternatives), and the carve-out keeps the restraint from reaching
+      index funds or a few public shares that no goodwill interest justifies.
   - name: nondisparagement_duration
     type: string
     description: Duration of non-disparagement obligation (measured from termination)
@@ -273,9 +270,9 @@ fields:
     section: Non-Disparagement
     default_value_rationale: >-
       Non-disparagement is not a statutory non-compete and is not governed by a
-      Utah statutory figure; 24 months is common for employment
-      non-disparagement provisions. Carve out truthful testimony, government
-      reporting, and protected workplace speech regardless of the term.
+      Utah statutory figure. 24 months is a starting point; adjust it to the
+      facts. Carve out truthful testimony, government reporting, and protected
+      workplace speech regardless of the term.
 omitted_clauses: drop
 priority_fields:
   - employer_name
@@ -418,7 +415,7 @@ Employer may disclose the existence and terms of this agreement to any prospecti
 {% clause id="tolling-during-breach" %}
 ### Tolling During Breach
 
-If Employee breaches a nonsolicitation, confidentiality, or non-disparagement covenant in this agreement, the Restricted Period for that covenant is extended by one day for each day of the breach, so that the full duration of the restriction runs from the date the breach ends. This tolling does not apply to the non-competition covenant, which expires no later than one year after the day Employee's employment ends regardless of any breach, and no extension may push it past that date.
+If Employee breaches a nonsolicitation or non-disparagement covenant in this agreement, the Restricted Period for that covenant is extended by one day for each day of the breach, so that the full duration of the restriction runs from the date the breach ends. This tolling does not apply to the non-competition covenant, which expires no later than one year after the day Employee's employment ends regardless of any breach, and no extension may push it past that date.
 {% /clause %}
 
 {% clause id="remedies" %}

@@ -32,12 +32,12 @@ Trade Secrets Duration
 : Perpetual
 
 Other Confidential Information Duration
-: 24 months
+: For as long as the information remains confidential
 
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Customer Non-Solicitation
 
@@ -167,7 +167,7 @@ If any provision of this agreement is found to be unenforceable, the remaining p
 
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms for that covenant, independently of every other covenant. Obligations under the Confidential Information and Trade Secret Protection section survive for as long as the relevant information remains a Trade Secret. All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms for that covenant, independently of every other covenant. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. All other provisions survive to the extent necessary to enforce rights that arose during employment.
 
 ### Assignment and Successors
 
@@ -224,7 +224,7 @@ A non-compete's duration and territory hold up only when sized to the employee's
 
 ### Affirmative outreach and a geographic limit
 
-A customer non-solicit reaches only affirmative outreach — solicit, divert, and entice each require an affirmative act, so a clause that reaches merely accepting business from a customer who seeks the employee out sweeps in conduct that is not a breach. A clause with no geographic scope has been held unenforceable as written, which makes the geographic limit load-bearing, and a clause extended to customers whose relationships predated the employment reaches conduct held unreasonable. A customer non-solicit scoped this way, backed by the confidentiality and trade-secret protections, is often a stronger and more readily enforceable protection than a broad non-compete. The optional no-business covenant reaches the passive acceptance of business that the affirmative-act reading leaves free, so it presses harder on the reasonableness elements and needs its own justification, sized tightly to the goodwill it protects — a considered risk decision rather than a default.
+Write a customer non-solicit to reach affirmative outreach. _English_ read solicit, divert, and entice each to require an affirmative act, so those verbs do not reach merely accepting business from a customer who seeks the employee out. State a geographic limit: _English_ found a clause without one unenforceable as written, although _Bell Fuel_ implied one for a customer clause limited to solicitation. On its record, _English_ also found it unreasonable to cover customers whose relationships predated the employment. A customer non-solicit scoped this way, backed by the confidentiality and trade-secret protections, is often a stronger and more readily enforceable protection than a broad non-compete. The optional no-business covenant reaches the passive acceptance of business that the affirmative-act reading leaves free, so it presses harder on the reasonableness elements and needs its own justification, sized tightly to the goodwill it protects — a considered risk decision rather than a default.
 
 ### A bounded, breach-tied extension
 

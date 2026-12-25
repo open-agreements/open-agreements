@@ -32,7 +32,7 @@ Trade Secrets Duration
 : Perpetual
 
 Other Confidential Information Duration
-: 24 months
+: For as long as the information remains confidential
 
 Customer Non-Solicitation
 
@@ -45,7 +45,7 @@ Covered Customer Look-Back
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Covered Employee Look-Back
 : 12 months

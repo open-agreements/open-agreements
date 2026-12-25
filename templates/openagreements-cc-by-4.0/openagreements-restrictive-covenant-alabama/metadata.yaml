@@ -56,10 +56,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
     rationale_source: editorial
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. A finite term keeps the ordinary-confidentiality obligation from reading as an indefinite restraint on using general experience; job skills alone are not a protectable interest.
+    default_value_rationale: We found no Alabama case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -71,18 +71,18 @@ fields:
     type: string
     description: Duration of employee no-hire / non-solicitation restriction
     display_label: Employee No-Hire Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
-    default_value_rationale: 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative. The Act sets no express duration presumption for the no-hire category, so the uniquely-essential scope limit does the primary category work; counsel should size the term to the workforce interest actually protected.
+    default_value_rationale: 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common. The Act sets no express duration presumption for the no-hire category, so the uniquely-essential scope limit does the primary category work; counsel should size the term to the workforce interest actually protected.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the no-hire restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee no-hire scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -106,7 +106,7 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     rationale_source: editorial
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope. Alabama's category reaches only current customers, so the covered class is bounded to that group.
+    default_value_rationale: 12 months is a starting point for the lookback period. Alabama's category reaches only current customers, so the covered class is bounded to that group.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. Under Alabama law an employee may agree to a geographically limited non-compete; this template recites the employee-exception basis, ties the covenant to a listed protectable interest, and biases the duration into the two-year presumptively reasonable window.
@@ -176,7 +176,7 @@ fields:
     section: Definitions
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives). In a state whose law voids restraints except as it specifically provides, a clause forbidding ordinary public shares is gratuitous overbreadth serving no listed interest.
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives). In a state whose law voids restraints except as it specifically provides, a clause forbidding ordinary public shares is gratuitous overbreadth serving no listed interest.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -198,7 +198,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
 omitted_clauses: drop
 priority_fields:
   - employer_name

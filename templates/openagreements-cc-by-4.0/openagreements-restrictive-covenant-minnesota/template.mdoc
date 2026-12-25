@@ -128,8 +128,15 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
+    default_value_rationale: >-
+      The Minnesota Supreme Court upheld damages for breach of an employee
+      confidentiality duty with no end date, without deciding whether one was
+      required. The default therefore lasts as long as the information remains
+      confidential. Keep the definition of Confidential Information to what is
+      genuinely confidential.
   - name: nondisparagement_duration
     type: string
     description: Duration of the non-disparagement covenant
@@ -149,12 +156,12 @@ fields:
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common customer non-solicit term in benchmarked,
-      publicly-filed employee agreements, edging out 24 months by only a narrow
-      margin. Minnesota law permits customer-solicitation restrictions only when
-      they remain relationship-protective rather than operating as a substitute
-      restraint on competition, so counsel should shorten or narrow the term if
-      the protected relationships do not justify a full year.
+      12 months is the most common customer non-solicit term in the publicly
+      filed employee agreements we collected. Minnesota law permits
+      customer-solicitation restrictions only when they remain
+      relationship-protective rather than operating as a substitute restraint on
+      competition, so counsel should shorten or narrow the term if the protected
+      relationships do not justify a full year.
   - name: covered_customer_period
     type: string
     description: >-
@@ -182,17 +189,16 @@ fields:
       workforce-relationship-protective, not a substitute restraint on the
       employee's own work.
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     default_value_rationale: >-
-      24 months matches the modal employee non-solicit term observed in
-      benchmarked, publicly-filed employee agreements; 12 months is the common
-      lighter alternative. Minnesota law does not set a fixed duration, so
-      counsel should size the period to the workforce relationships being
-      protected and avoid using it as a substitute restraint on the employee's
-      own work.
+      12 months is the most common employee non-solicit term in the publicly
+      filed employee agreements we collected, and 24 months is the second most
+      common. Minnesota law does not set a fixed duration, so counsel should
+      size the period to the workforce relationships being protected and avoid
+      using it as a substitute restraint on the employee's own work.
   - name: covered_employee_period
     type: string
     description: >-

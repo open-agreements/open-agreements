@@ -57,10 +57,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. Washington excludes confidentiality agreements from the non-compete definition, so a finite, information-shaped term keeps the clause inside that exclusion.
     rationale_source: editorial
+    default_value_rationale: We found no Washington case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -72,9 +72,9 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative. Washington excludes an agreement not to solicit the employer's employees to leave from the non-compete definition entirely, so this covenant is not subject to the eighteen-month presumption that governs non-competes; the exclusion turns on the solicitation-only shape of the clause, not its length.
+    default_value_rationale: 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common. Washington excludes an agreement not to solicit the employer's employees to leave from the non-compete definition entirely, so this covenant is not subject to the eighteen-month presumption that governs non-competes; the exclusion turns on the solicitation-only shape of the clause, not its length.
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
   - name: covered_employee_period
@@ -83,7 +83,7 @@ fields:
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -99,14 +99,14 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the lighter side of the near-even 12/24-month split observed in benchmarked, publicly-filed employee agreements, and it sits below the eighteen-month ceiling that will govern the surviving customer non-solicitation exclusion effective June 30, 2027, so the clause remains within the narrowed exclusion after that date.
+    default_value_rationale: 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected, and it sits below the eighteen-month ceiling that will govern the surviving customer non-solicitation exclusion effective June 30, 2027, so the clause remains within the narrowed exclusion after that date.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation restriction.
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: 'Whether the non-competition covenant is included. Under Washington State law, an employee non-compete is void and unenforceable unless the employer clears every statutory condition: timely written disclosure or independent consideration, the inflation-adjusted earnings threshold, and layoff garden-leave pay. Washington also presumes any term over eighteen months unreasonable. ESHB 1155 (chapter 149, Laws of 2026) amends Washington''s non-compete statute effective June 30, 2027: it deletes the eighteen-month presumption and makes all non-competition covenants void and unenforceable regardless of when they were signed. By October 1, 2027, the employer must make reasonable efforts to give written notice to all current and former employees and independent contractors whose non-compete is still within its effective time period that the covenant is void and unenforceable.'
@@ -175,7 +175,7 @@ fields:
     display_label: Passive Public Holdings Threshold
     default: five percent
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives). A carve-out that technically barred index funds and ordinary public shares would restrain more than any legitimate interest requires, inviting the statutory reformation penalty, which applies until ESHB 1155 deletes it effective June 30, 2027.
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives). A carve-out that technically barred index funds and ordinary public shares would restrain more than any legitimate interest requires, inviting the statutory reformation penalty, which applies until ESHB 1155 deletes it effective June 30, 2027.
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
   - name: noninvestment_included
@@ -200,7 +200,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
 omitted_clauses: drop
 priority_fields:
   - employer_name

@@ -196,15 +196,14 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
     rationale_source: editorial
     default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements. Maine enforces confidentiality covenants that
-      protect specialized proprietary work while leaving general skill and
-      knowledge free, so a finite term keeps the non-secret obligation within
-      that line.
+      Maine's highest court held that an employee confidentiality clause does
+      not need a time limit, and it enforced a clause without one. The default
+      therefore lasts as long as the information remains confidential. Keep the
+      definition of Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -216,17 +215,17 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     default_value_rationale: >-
-      24 months matches the modal employee non-solicit term observed in
-      benchmarked, publicly-filed employee agreements; 12 months is the common
-      lighter alternative. Maine names non-solicitation agreements among the
-      lighter alternatives its non-compete framework prefers, so a term sized to
-      the actual workforce interest keeps the clause the lighter tool rather
-      than a de facto hiring ban.
+      12 months is the most common employee non-solicit term in the publicly
+      filed employee agreements we collected, and 24 months is the second most
+      common. Maine names non-solicitation agreements among the lighter
+      alternatives its non-compete framework prefers, so a term sized to the
+      actual workforce interest keeps the clause the lighter tool rather than a
+      de facto hiring ban.
   - name: covered_employee_period
     type: string
     description: >-
@@ -236,8 +235,8 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -254,12 +253,11 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     default_value_rationale: >-
-      12 months is the lighter side of the near-even 12/24-month split observed
-      in benchmarked, publicly-filed employee agreements and is a common
-      enforceable duration here. A Maine customer non-solicit is one of the
-      statute's preferred alternatives but must still serve goodwill or
-      confidential information and sweep no wider than that interest requires,
-      and a shorter term supports that reasonableness showing.
+      12 months is the most common customer non-solicit term in the publicly
+      filed employee agreements we collected. A Maine customer non-solicit is
+      one of the statute's preferred alternatives but must still serve goodwill
+      or confidential information and sweep no wider than that interest
+      requires, and a shorter term supports that reasonableness showing.
   - name: covered_customer_period
     type: string
     description: >-
@@ -269,8 +267,8 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -306,12 +304,11 @@ fields:
     benchmark_ref: restrictive-covenant/non-compete-duration
     default_value_rationale: >-
       12 months matches the modal non-compete term observed in benchmarked,
-      publicly-filed employee agreements and is a common enforceable duration
-      here. Maine sets no statutory maximum; duration is judged as a
-      fact-intensive reasonableness question considering duration, geographic
-      scope, and the nature of the protected interest, so a modest term supports
-      that showing. The clock also does not begin until the Maine
-      delayed-effectiveness period runs.
+      publicly-filed employee agreements. Maine sets no statutory maximum;
+      duration is judged as a fact-intensive reasonableness question considering
+      duration, geographic scope, and the nature of the protected interest, so a
+      modest term supports that showing. The clock also does not begin until the
+      Maine delayed-effectiveness period runs.
   - name: territory
     type: string
     description: Geographic scope of the non-competition restriction
@@ -374,7 +371,7 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives).
+      percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -394,7 +391,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: healthcare_provider
     type: boolean
     description: >-
@@ -590,7 +587,7 @@ If any provision of this agreement is found to be unenforceable, the remaining p
 {% clause id="survival-and-expiration-of-each-covenant" %}
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms, subject to its applicable effectiveness date. Obligations under the Confidential Information and Trade Secret Protection section survive as long as the relevant information remains a trade secret. All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms, subject to its applicable effectiveness date. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. All other provisions survive to the extent necessary to enforce rights that arose during employment.
 {% /clause %}
 
 {% clause id="assignment-and-successors" %}

@@ -177,7 +177,7 @@ Employee acknowledges that a breach of this agreement may cause Employer irrepar
 
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive as long as the relevant information remains a trade secret. For a covered health-care practitioner, the surviving patient and employee non-solicitation obligations do not exceed one year after the last date of employment (NMSA 1978, § 24A-4-3(C)). All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. For a covered health-care practitioner, the surviving patient and employee non-solicitation obligations do not exceed one year after the last date of employment (NMSA 1978, § 24A-4-3(C)). All other provisions survive to the extent necessary to enforce rights that arose during employment.
 
 ### Assignment and Successors
 

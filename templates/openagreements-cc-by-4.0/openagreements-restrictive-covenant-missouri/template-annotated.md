@@ -32,7 +32,7 @@ Trade Secrets Duration
 : Perpetual
 
 Other Confidential Information Duration
-: 24 months
+: For as long as the information remains confidential
 
 Employee Non-Solicitation
 

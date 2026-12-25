@@ -102,14 +102,14 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
     default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements. Keeping ordinary confidential information on a
-      finite, separate track from the perpetual trade-secret obligation avoids a
-      perpetual lid on non-secret information that an Idaho court could treat as
-      a disguised restraint.
+      We found no Idaho case or statute that requires an end date for a duty to
+      protect ordinary confidential information, so the default lasts as long as
+      the information remains confidential. Keep the definition of Confidential
+      Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -121,16 +121,16 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      24 months matches the modal employee non-solicit term observed in
-      benchmarked, publicly-filed employee agreements; 12 months is the common
-      lighter alternative. No Idaho statute or appellate decision addresses
-      employee non-solicits, so the clause has no statutory shelter and a
-      tightly-sized duration is its best defense.
+      12 months is the most common employee non-solicit term in the publicly
+      filed employee agreements we collected, and 24 months is the second most
+      common. No Idaho statute or appellate decision addresses employee
+      non-solicits, so the clause has no statutory shelter and a tightly-sized
+      duration is its best defense.
   - name: covered_employee_period
     type: string
     description: >-
@@ -140,8 +140,8 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -158,10 +158,10 @@ fields:
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the lighter side of the near-even 12/24-month split observed
-      in benchmarked, publicly-filed employee agreements and sits comfortably
-      inside the eighteen-month duration presumption if a court analyzes the
-      restraint like a direct-competition covenant.
+      12 months is the most common customer non-solicit term in the publicly
+      filed employee agreements we collected and sits comfortably inside the
+      eighteen-month duration presumption if a court analyzes the restraint like
+      a direct-competition covenant.
   - name: covered_customer_period
     type: string
     description: >-
@@ -171,8 +171,8 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope, bounding the class to relationships the worker actually held.
+      12 months is a starting point for the lookback period, bounding the class
+      to relationships the worker actually held.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -305,8 +305,8 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives), and it helps keep
-      the covenant from restraining more than reasonably necessary.
+      percent thresholds are tighter alternatives), and it helps keep the
+      covenant from restraining more than reasonably necessary.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -330,7 +330,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: healthcare_provider
     type: boolean
     description: >-
@@ -512,7 +512,7 @@ Employee acknowledges that a breach of this agreement may cause Employer irrepar
 {% clause id="survival-and-expiration-of-each-covenant" %}
 ### Survival and Expiration of Each Covenant
 
-Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive to the extent they relate to trade secrets, for as long as the information remains a trade secret. All other provisions survive to the extent necessary to enforce rights that arose during employment.
+Each restrictive covenant in this agreement survives the termination of Employee's employment for the Restricted Period specified in Cover Terms. Obligations under the Confidential Information and Trade Secret Protection section survive for the Trade Secrets Duration specified in Cover Terms to the extent they relate to trade secrets, and for the Other Confidential Information Duration specified in Cover Terms for other Confidential Information. All other provisions survive to the extent necessary to enforce rights that arose during employment.
 {% /clause %}
 
 {% clause id="assignment-and-successors" %}

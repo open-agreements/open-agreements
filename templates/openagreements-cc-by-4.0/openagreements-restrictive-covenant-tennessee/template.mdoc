@@ -110,11 +110,14 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
     default_value_rationale: >-
-      24 months is common for non-trade-secret confidentiality obligations in
-      employment agreements.
+      We found no Tennessee case or statute that requires an end date for a duty
+      to protect ordinary confidential information, so the default lasts as long
+      as the information remains confidential. Keep the definition of
+      Confidential Information to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -126,17 +129,17 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     default_value_rationale: >-
       An employee non-solicitation agreement is expressly preserved from the
       2026 Tennessee non-compete statute's rules, so it sits outside the
-      statutory time presumptions and the $70,000 threshold. 24 months matches
-      the modal employee non-solicit term observed in benchmarked,
-      publicly-filed employee agreements; 12 months is the common lighter
-      alternative, sized to the workforce actually protected.
+      statutory time presumptions and the $70,000 threshold. 12 months is the
+      most common employee non-solicit term in the publicly filed employee
+      agreements we collected, and 24 months is the second most common; counsel
+      should size the term to the workforce actually protected.
   - name: covered_employee_period
     type: string
     description: >-
@@ -146,8 +149,8 @@ fields:
     default: 12 months
     section: Employee Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for employee non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -165,12 +168,11 @@ fields:
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     default_value_rationale: >-
       A client or customer non-solicitation agreement is expressly preserved
-      from the 2026 Tennessee non-compete statute's rules. 12 months is the
-      lighter side of the near-even 12/24-month split observed in benchmarked,
-      publicly-filed employee agreements — a conservative duration counsel
-      should size to the actual customer relationships protected so the covenant
-      stays within the preserved category rather than functioning as a
-      non-compete.
+      from the 2026 Tennessee non-compete statute's rules. 12 months is the most
+      common customer non-solicit term in the publicly filed employee agreements
+      we collected — a conservative duration counsel should size to the actual
+      customer relationships protected so the covenant stays within the
+      preserved category rather than functioning as a non-compete.
   - name: covered_customer_period
     type: string
     description: >-
@@ -180,8 +182,8 @@ fields:
     default: 12 months
     section: Customer Non-Solicitation
     default_value_rationale: >-
-      12 months is the most common lookback period for customer non-solicitation
-      scope.
+      12 months is a starting point for the lookback period. The appropriate
+      period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
     description: >-
@@ -280,7 +282,7 @@ fields:
       Five percent of any class of publicly traded securities is the modal
       passive-investment carve-out threshold observed in benchmarked,
       publicly-filed employee agreements that include the carve-out (lower 1-3
-      percent thresholds are the common tighter alternatives).
+      percent thresholds are tighter alternatives).
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -300,7 +302,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: worker_is_physician
     type: boolean
     description: >-

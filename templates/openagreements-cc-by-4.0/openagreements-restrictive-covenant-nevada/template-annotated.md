@@ -34,7 +34,7 @@ Other Confidential Information Duration
 Employee Non-Solicitation
 
 Duration
-: 24 months
+: 12 months
 
 Customer Non-Solicitation
 

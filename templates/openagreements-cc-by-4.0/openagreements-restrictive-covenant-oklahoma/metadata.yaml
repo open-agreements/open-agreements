@@ -67,8 +67,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
+    rationale_source: editorial
+    default_value_rationale: We found no Oklahoma case or statute that requires an end date for a duty to protect ordinary confidential information, so the default lasts as long as the information remains confidential. Keep the definition of Confidential Information to what is genuinely confidential.
   - name: nondisparagement_duration
     type: string
     description: Duration of the non-disparagement covenant
@@ -83,7 +85,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common customer non-solicit term in benchmarked, publicly-filed employee agreements, edging out 24 months by only a narrow margin. Oklahoma supplies no statutory maximum, but the term should remain reasonable and comfortably within the commonly used two-years-or-less drafting range.
+    default_value_rationale: 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected. Oklahoma supplies no statutory maximum, but the term should remain reasonable and comfortably within the commonly used two-years-or-less drafting range.
   - name: covered_customer_period
     type: string
     description: Look-back window before termination used to bound the class of Covered Customers to the established customers of the employer the employee actually dealt with. Section 219A(A) ties the permitted restriction to the established customers of the former employer, so the class is tied to a stated look-back window rather than reaching prospective or former customers.
@@ -94,11 +96,11 @@ fields:
     type: string
     description: Duration of the employee anti-raiding (no-poach) restriction, measured from the end of employment. Oklahoma removes an employee-solicitation covenant from the restraint-of-trade prohibition; keep it finite and workforce-relationship-protective and measure its length against the rule of reason.
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     section: Employee Non-Solicitation
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
-    default_value_rationale: Oklahoma permits the solicitation-focused covenant shape but does not set a duration. 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative, and counsel should shorten or justify the period based on the workforce relationship being protected.
+    default_value_rationale: Oklahoma permits the solicitation-focused covenant shape but does not set a duration. 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common; counsel should shorten or justify the period based on the workforce relationship being protected.
   - name: covered_employee_period
     type: string
     description: Look-back window before termination used to bound the class of Covered Employees to colleagues the employee actually worked with or supervised. A workforce-wide class adds nothing protective; Oklahoma protects against soliciting the business's employees and independent contractors.

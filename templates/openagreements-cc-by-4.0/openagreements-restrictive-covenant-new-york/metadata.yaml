@@ -55,9 +55,10 @@ fields:
     type: string
     description: Duration of confidentiality obligations for non-trade-secret information
     display_label: Other Confidential Information Duration
-    default: 24 months
+    default: For as long as the information remains confidential
     section: Confidentiality
-    default_value_rationale: 24 months is common for non-trade-secret confidentiality obligations in employment agreements. New York declines to protect general knowledge and routine operational information, so a finite term on ordinary confidential material avoids the appearance of overreach.
+    rationale_source: editorial
+    default_value_rationale: A New York appeals court held that a missing end date does not by itself make a confidentiality agreement unenforceable, so the default lasts as long as the information remains confidential. A federal court later counted a missing end date against a clause that also covered too much, so keep the definition to what is genuinely confidential.
   - name: employee_nonsolicit_included
     type: boolean
     description: Whether the employee no-hire / non-solicitation covenant is included.
@@ -69,18 +70,18 @@ fields:
     type: string
     description: Duration of employee non-solicitation restriction
     display_label: Employee Non-Solicitation Duration
-    default: 24 months
+    default: 12 months
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/employee-non-solicit-duration
     section: Employee Non-Solicitation
-    default_value_rationale: New York sets no statutory cap on duration; enforceability turns on the holistic BDO Seidman reasonableness test rather than a fixed number, and New York treats employee non-recruitment clauses as inherently more reasonable and less restrictive than non-competes. 24 months matches the modal employee non-solicit term observed in benchmarked, publicly-filed employee agreements; 12 months is the common lighter alternative, sized to the employer's actual protectable interest.
+    default_value_rationale: New York sets no statutory cap on duration; enforceability turns on the holistic BDO Seidman reasonableness test rather than a fixed number, and New York treats employee non-recruitment clauses as inherently more reasonable and less restrictive than non-competes. 12 months is the most common employee non-solicit term in the publicly filed employee agreements we collected, and 24 months is the second most common; counsel should size the term to the employer's actual protectable interest.
   - name: covered_employee_period
     type: string
     description: Lookback period for determining which employees are covered by the non-solicitation restriction.
     display_label: Covered Employee Period
     default: 12 months
     section: Employee Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for employee non-solicitation scope.
+    default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which working relationships the clause should cover.
   - name: customer_nonsolicit_included
     type: boolean
     description: Whether the current-customer non-solicitation covenant is included.
@@ -96,14 +97,14 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/customer-non-solicit-duration
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common customer non-solicit term in benchmarked, publicly-filed employee agreements, edging out 24 months by only a narrow margin. New York sets no statutory cap; a customer non-solicit maps directly onto the client-goodwill interest BDO Seidman recognizes and is often the better instrument than a full non-compete, so counsel should size the term to the actual customer relationships protected.
+    default_value_rationale: 12 months is the most common customer non-solicit term in the publicly filed employee agreements we collected. New York sets no statutory cap; a customer non-solicit maps directly onto the client-goodwill interest BDO Seidman recognizes and is often the better instrument than a full non-compete, so counsel should size the term to the actual customer relationships protected.
   - name: covered_customer_period
     type: string
     description: Lookback period for determining which customers are covered by the non-solicitation and non-dealing restrictions.
     display_label: Covered Customer Period
     default: 12 months
     section: Customer Non-Solicitation
-    default_value_rationale: 12 months is the most common lookback period for customer non-solicitation scope. Under Brown & Brown, the class must reach only customers the employee actually developed or serviced, so the lookback pairs with a material-contact limit rather than sweeping in the entire book of business.
+    default_value_rationale: 12 months is a starting point for the lookback period. Under Brown & Brown, the class must reach only customers the employee actually developed or serviced, so the lookback pairs with a material-contact limit rather than sweeping in the entire book of business.
   - name: noncompete_included
     type: boolean
     description: Whether the non-competition covenant is included. New York has no general non-compete statute; a non-compete is enforceable only to the extent it satisfies every prong of the common-law reasonableness test and is tied to a recognized protectable interest rather than ordinary competition. This template recites the protectable-interest basis and sizes the restraint to the employer's actual footprint.
@@ -120,7 +121,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/non-compete-duration
     section: Non-Competition
-    default_value_rationale: 12 months matches the modal non-compete term observed in benchmarked, publicly-filed employee agreements — a common, conservative pick rather than a New York ceiling (New York imposes no statutory cap on duration). Courts weigh time and territory together against the employer's real protectable interest under BDO Seidman, so there is no safe-harbor number; counsel should size the default to the actual role and market. The pending S4641A bill would cap any permissible non-compete at one year if it ever becomes law (pending only; not law).
+    default_value_rationale: 12 months matches the modal non-compete term observed in benchmarked, publicly-filed employee agreements — a conservative pick rather than a New York ceiling (New York imposes no statutory cap on duration). Courts weigh time and territory together against the employer's real protectable interest under BDO Seidman, so there is no safe-harbor number; counsel should size the default to the actual role and market. The pending S4641A bill would cap any permissible non-compete at one year if it ever becomes law (pending only; not law).
   - name: territory
     type: string
     description: Geographic scope of the non-competition restriction
@@ -160,7 +161,7 @@ fields:
     rationale_source: benchmark
     benchmark_ref: restrictive-covenant/passive-ownership-carveout
     section: Definitions
-    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are the common tighter alternatives). A carve-out below a stated threshold keeps a passive index-fund holding from adding hardship on the undue-hardship prong without protecting any recognized interest.
+    default_value_rationale: Five percent of any class of publicly traded securities is the modal passive-investment carve-out threshold observed in benchmarked, publicly-filed employee agreements that include the carve-out (lower 1-3 percent thresholds are tighter alternatives). A carve-out below a stated threshold keeps a passive index-fund holding from adding hardship on the undue-hardship prong without protecting any recognized interest.
   - name: noninvestment_included
     type: boolean
     description: Whether the non-investment covenant is included.
@@ -180,7 +181,7 @@ fields:
     display_label: Non-Disparagement Duration
     default: 24 months
     section: Non-Disparagement
-    default_value_rationale: 24 months is common for employment non-disparagement provisions.
+    default_value_rationale: 24 months is a starting point; adjust it to the facts.
   - name: worker_is_physician
     type: boolean
     description: Whether Employee is a physician. Set this explicitly from Employee's licensed role to include physician-specific terms.
