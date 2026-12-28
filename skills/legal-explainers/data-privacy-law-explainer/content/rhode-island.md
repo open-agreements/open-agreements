@@ -2,7 +2,7 @@
 jurisdiction: "Rhode Island"
 slug: rhode-island
 countryCode: US
-content_packaged_at: "2026-12-24"
+content_packaged_at: "2026-12-27"
 law_checked_through: "2026-12-22"
 human_reviewed_at: null
 next_review_due: "2027-06-20"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/rhode-island · **Snapshot as of:** 2026-12-24 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/rhode-island · **Snapshot as of:** 2026-12-27 · License: CC BY 4.0 · © openagreements.org
 
 # Rhode Island Consumer Privacy Law (RIDTPPA)[^about]
 
