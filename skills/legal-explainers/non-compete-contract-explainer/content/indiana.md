@@ -2,13 +2,13 @@
 jurisdiction: "Indiana"
 slug: indiana
 countryCode: US
-content_packaged_at: "2026-12-27"
-law_checked_through: "2026-06-03"
+content_packaged_at: "2026-12-28"
+law_checked_through: "2026-12-28"
 human_reviewed_at: null
-next_review_due: "2026-11-30"
+next_review_due: "2027-06-26"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/indiana
 license: CC BY 4.0
-stale: true
+stale: false
 ---
 
 > [!IMPORTANT]
@@ -17,10 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/indiana · **Snapshot as of:** 2026-12-27 · License: CC BY 4.0 · © openagreements.org
-
-> [!WARNING]
-> This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/indiana.
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/indiana · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Indiana[^about]
 
@@ -187,7 +184,9 @@ The statute preserves NDAs protecting confidential business information or trade
 
 ## Do low-wage or hourly Indiana workers have a special non-compete exemption? {#other-workers}
 
-**Short answer.** No. Indiana has not enacted any wage-threshold or hourly-worker exemption. Outside the physician statutes, every employee — regardless of income — is governed by the common-law reasonableness and protectable-interest analysis [^q11-dicen-common-law].
+**Short answer.** No. Indiana has not enacted any wage-threshold or hourly-worker exemption. Outside the physician statutes and a separate rule for temporary health care staffing agencies, an employee at any income level is governed by the common-law reasonableness and protectable-interest analysis [^q11-dicen-common-law][^in-staffing-agency-restriction-ban].
+
+A temporary health care services agency may not restrict in any manner the employment opportunities of health care personnel [^in-staffing-agency-restriction-ban]. The rule covers businesses that provide or procure temporary staff for health care facilities, but not an individual who only offers their own services [^in-staffing-agency-definition]. It protects nurses, nurse aides, home health aides and other licensed staff, but not licensed physicians [^in-staffing-agency-physicians-excluded]. The rule does not mention non-competes by name, but a clause that stops covered staff from taking other work restricts their employment opportunities.
 
 A persistent online myth claims that Indiana Code 22-5-8-1 exempts low-wage workers from non-competes. That is false: section 22-5-8-1 is part of the chapter prohibiting the forced implantation of devices (microchips) in employees and has nothing to do with restrictive covenants. No enacted Indiana law protects low-wage workers from non-competes [^q11-dicen-common-law].
 
@@ -220,7 +219,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Indiana. This article synthesizes Indiana primary law and is not legal advice from an Indiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Indiana*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/indiana.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Indiana. This article synthesizes Indiana primary law and is not legal advice from an Indiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Indiana*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/non-compete/us/indiana.
 
 [^krueger-strict-construction]: **Central Indiana Podiatry, P.C. v. Krueger** — "We construe these covenants strictly against the employer and will not enforce an unreasonable restriction." *Central Indiana Podiatry, P.C. v. Krueger, 882 N.E.2d 723 (Ind. 2008).* <https://www.courtlistener.com/opinion/852486/central-indiana-podiatry-pc-v-krueger/#:~:text=We%20construe%20these%20covenants%20strictly,not%20enforce%20an%20unreasonable%20restriction.>
 
@@ -287,6 +286,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^sea475-preserved-covenants]: **Indiana Senate Enrolled Act 475 (2025)** — "(b) The term does not include the following: (1) A nondisclosure agreement that protects confidential business information or trade secrets. (2) A nonsolicitation agreement that prohibits solicitation of current employees for a period not exceeding one (1) year after the physician's employment ends. However, the nonsolicitation agreement may not restrict: (A) patient interactions; (B) patient referrals; (C) clinical collaboration; or (D) the physician's professional relationships. (3) An agreement made in connection with the bona fide sale of a business entity when the physician owns more than fifty percent (50%) of the business entity at the time of sale." *Ind. S.E.A. 475, P.L. 207-2025, § 4.* <https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0475/SB0475.04.ENRH.pdf>
 
 [^q11-dicen-common-law]: **Dicen v. New Sesco, Inc.** — "Covenants not to compete are not favored in the law." *Dicen v. New Sesco, Inc., 839 N.E.2d 684 (Ind. 2005).* <https://www.courtlistener.com/opinion/852724/dicen-v-new-sesco-inc/#:~:text=Covenants%20not%20to%20compete%20are,not%20favored%20in%20the%20law.>
+
+[^in-staffing-agency-restriction-ban]: **Ind. Code § 16-52-3-1** — "(b) A temporary health care services agency may not do the following: (1) Restrict in any manner the employment opportunities of health care personnel." *Ind. Code § 16-52-3-1(b)(1).* <https://iga.in.gov/ic/2026/Title_16/Article_52/Chapter_3.pdf>
+
+[^in-staffing-agency-definition]: **Ind. Code § 16-52-1-5** — "The term does not include an individual who only engages on the individual's own behalf to provide services on a temporary basis to health care facilities." *Ind. Code § 16-52-1-5(a), (b).* <https://iga.in.gov/ic/2026/Title_16/Article_52/Chapter_1.pdf>
+
+[^in-staffing-agency-physicians-excluded]: **Ind. Code § 16-52-1-4** — "The term does not include a physician licensed under IC 25-22.5." *Ind. Code § 16-52-1-4(b).* <https://iga.in.gov/ic/2026/Title_16/Article_52/Chapter_1.pdf>
 
 [^ryan-ftc-set-aside]: **Ryan LLC v. Federal Trade Commission** — "The Non-Compete Rule, 16 C.F.R. § 910.1–.6, is hereby SET ASIDE and shall not be enforced or otherwise take effect on September 4, 2024, or thereafter." *Ryan LLC v. Fed. Trade Comm'n, 746 F. Supp. 3d 369 (N.D. Tex. 2024).* <https://www.courtlistener.com/opinion/10205745/ryan-llc-v-federal-trade-commission/#:~:text=The%20Non%2DCompete%20Rule%2C%2016%20C.F.R.,September%204%2C%202024%2C%20or%20thereafter.>
 

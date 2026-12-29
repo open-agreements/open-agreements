@@ -139,6 +139,14 @@
       {
         "requirementId": "identify-parties",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-parties",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Parties identified by name",
@@ -152,6 +160,14 @@
       {
         "requirementId": "identify-effective-date",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-effective-date",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Effective date",
@@ -165,6 +181,14 @@
       {
         "requirementId": "identify-employee-title",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-employee-title",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Employee title",
@@ -205,6 +229,26 @@
       {
         "requirementId": "identify-governing-law",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-governing-law",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-governing-law-venue-and-dispute-process",
+            "type": "text/html",
+            "title": "Governing Law, Venue, and Dispute Process"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=governing-law-clause",
+            "type": "text/html",
+            "title": "Governing law"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Governing law state named",
@@ -232,6 +276,14 @@
       {
         "requirementId": "define-confidential-information",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-confidential-information",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Confidential information",
@@ -257,6 +309,14 @@
       {
         "requirementId": "define-trade-secrets",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-trade-secrets",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Trade secrets",
@@ -282,6 +342,14 @@
       {
         "requirementId": "define-restricted-period",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-restricted-period",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Restricted period",
@@ -295,6 +363,14 @@
       {
         "requirementId": "define-covered-employees",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-covered-employees",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Covered employees",
@@ -322,6 +398,14 @@
       {
         "requirementId": "define-protected-interests",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-protected-interests",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Protected business interests",
@@ -376,6 +460,14 @@
       {
         "requirementId": "define-passive-public-holdings",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-passive-public-holdings",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Passive public holdings",
@@ -389,6 +481,14 @@
       {
         "requirementId": "define-solicit",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-solicit",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "What counts as soliciting",
@@ -429,6 +529,14 @@
       {
         "requirementId": "define-termination-of-employment",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-termination-of-employment",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Termination of employment",
@@ -442,6 +550,14 @@
       {
         "requirementId": "acknowledge-timing",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.acknowledge-timing",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-timing-and-employee-acknowledgements",
+            "type": "text/html",
+            "title": "Timing and Employee Acknowledgements"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "When the agreement was signed",
@@ -455,6 +571,14 @@
       {
         "requirementId": "acknowledge-opportunity-to-consult-counsel",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.acknowledge-opportunity-to-consult-counsel",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-timing-and-employee-acknowledgements",
+            "type": "text/html",
+            "title": "Timing and Employee Acknowledgements"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Chance to consult a lawyer",
@@ -468,6 +592,14 @@
       {
         "requirementId": "tie-trade-secret-duration-to-secrecy-status",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.tie-trade-secret-duration-to-secrecy-status",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Trade-secret duration tied to secrecy status",
@@ -505,6 +637,14 @@
       {
         "requirementId": "avoid-untethered-indefinite-confidentiality",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.avoid-untethered-indefinite-confidentiality",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "No unbounded confidentiality obligation",
@@ -518,6 +658,14 @@
       {
         "requirementId": "state-confidentiality-duration",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Confidentiality duration",
@@ -531,6 +679,20 @@
       {
         "requirementId": "disclose-dtsa-notice",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.disclose-dtsa-notice",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-permitted-disclosures-and-protected-conduct",
+            "type": "text/html",
+            "title": "Permitted Disclosures and Protected Conduct"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=dtsa-immunity-notice",
+            "type": "text/html",
+            "title": "DTSA whistleblower-immunity notice"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "DTSA whistleblower notice",
@@ -557,6 +719,20 @@
       {
         "requirementId": "carve-out-nlra-protected-discussion",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.carve-out-nlra-protected-discussion",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-permitted-disclosures-and-protected-conduct",
+            "type": "text/html",
+            "title": "Permitted Disclosures and Protected Conduct"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-non-disparagement",
+            "type": "text/html",
+            "title": "Non-Disparagement"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Wage-discussion carve-out",
@@ -595,6 +771,14 @@
       {
         "requirementId": "permit-compelled-disclosure",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-compelled-disclosure",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-permitted-disclosures-and-protected-conduct",
+            "type": "text/html",
+            "title": "Permitted Disclosures and Protected Conduct"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Court-ordered disclosure allowed",
@@ -608,6 +792,14 @@
       {
         "requirementId": "require-property-return-and-certification",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-property-return-and-certification",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-return-deletion-and-certification-of-company-property",
+            "type": "text/html",
+            "title": "Return, Deletion, and Certification of Company Property"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Property return and sign-off",
@@ -633,6 +825,14 @@
       {
         "requirementId": "narrow-employee-nonsolicit-to-anti-raiding",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.north-dakota.narrow-employee-nonsolicit-to-anti-raiding",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-non-solicitation-of-employees",
+            "type": "text/html",
+            "title": "Non-Solicitation of Employees"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Employee non-solicit kept to anti-raiding",
@@ -805,6 +1005,14 @@
       {
         "requirementId": "require-non-disparagement",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-non-disparagement",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-non-disparagement",
+            "type": "text/html",
+            "title": "Non-Disparagement"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Non-disparagement",
@@ -869,6 +1077,14 @@
       {
         "requirementId": "require-no-conflicting-obligations-representation",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-no-conflicting-obligations-representation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-no-conflicting-obligations",
+            "type": "text/html",
+            "title": "No Conflicting Obligations"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "No conflicting obligations",
@@ -882,6 +1098,14 @@
       {
         "requirementId": "address-notice-to-future-employers",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-notice-to-future-employers",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-notice-to-future-employers-and-other-third-parties",
+            "type": "text/html",
+            "title": "Notice to Future Employers and Other Third Parties"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Notice to future employers",
@@ -895,6 +1119,14 @@
       {
         "requirementId": "address-tolling-during-breach",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-tolling-during-breach",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=tolling-during-breach",
+            "type": "text/html",
+            "title": "Tolling during breach"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Restriction extended during a breach",
@@ -922,6 +1154,14 @@
       {
         "requirementId": "require-injunctive-relief-availability",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-injunctive-relief-availability",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-remedies",
+            "type": "text/html",
+            "title": "Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Injunction availability",
@@ -949,6 +1189,14 @@
       {
         "requirementId": "address-attorneys-fees-and-costs",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-attorneys-fees-and-costs",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-remedies",
+            "type": "text/html",
+            "title": "Remedies"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Attorney fees and costs",
@@ -976,6 +1224,14 @@
       {
         "requirementId": "draft-for-striking-not-judicial-rescue",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.north-dakota.draft-for-striking-not-judicial-rescue",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-enforceability-and-severability",
+            "type": "text/html",
+            "title": "Enforceability and Severability"
+          }
+        ],
         "requirementLevel": "SHOULD NOT",
         "sourceFootnotes": [],
         "requirementLabel": "No reliance on court narrowing",
@@ -1014,6 +1270,14 @@
       {
         "requirementId": "address-survival-per-covenant",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-survival-per-covenant",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-survival-and-expiration-of-each-covenant",
+            "type": "text/html",
+            "title": "Survival and Expiration of Each Covenant"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Survival after the agreement ends",
@@ -1027,6 +1291,14 @@
       {
         "requirementId": "address-assignment-and-successors",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-assignment-and-successors",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-assignment-and-successors",
+            "type": "text/html",
+            "title": "Assignment and Successors"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Assignment and successors",
@@ -1040,6 +1312,14 @@
       {
         "requirementId": "keep-north-dakota-law-and-forum-for-north-dakota-workers",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.north-dakota.keep-north-dakota-law-and-forum-for-north-dakota-workers",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-governing-law-venue-and-dispute-process",
+            "type": "text/html",
+            "title": "Governing Law, Venue, and Dispute Process"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "North Dakota law and forum for North Dakota workers",
@@ -1078,6 +1358,14 @@
       {
         "requirementId": "address-entire-agreement-amendment-waiver-and-e-signatures",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-entire-agreement-amendment-waiver-and-e-signatures",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-entire-agreement-amendment-waiver-and-electronic-signatures",
+            "type": "text/html",
+            "title": "Entire Agreement, Amendment, Waiver, and Electronic Signatures"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Entire agreement, amendments, e-signatures",
@@ -1182,6 +1470,14 @@
       {
         "requirementId": "keep-confidentiality-targeted-at-protected-information",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.north-dakota.keep-confidentiality-targeted-at-protected-information",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "Confidentiality not a disguised non-compete",
@@ -1220,6 +1516,14 @@
       {
         "requirementId": "route-protection-through-trade-secret-and-loyalty-tools",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.north-dakota.route-protection-through-trade-secret-and-loyalty-tools",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-north-dakota#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Protection built on trade-secret and loyalty tools",

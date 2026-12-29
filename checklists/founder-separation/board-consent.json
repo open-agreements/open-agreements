@@ -74,6 +74,14 @@
       {
         "requirementId": "unanimous-director-signatures",
         "specRequirementId": "REQ-founder-separation.board-consent.unanimous-director-signatures",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Signed by every director then in office",
@@ -99,6 +107,14 @@
       {
         "requirementId": "file-with-minutes",
         "specRequirementId": "REQ-founder-separation.board-consent.file-with-minutes",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#clause-general-authorizing-resolution",
+            "type": "text/html",
+            "title": "General Authorizing Resolution"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Filing with the board minutes provided for",
@@ -124,6 +140,14 @@
       {
         "requirementId": "recite-resignation",
         "specRequirementId": "REQ-founder-separation.board-consent.recite-resignation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#clause-accept-resignation",
+            "type": "text/html",
+            "title": "Acceptance of Resignation"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Resignation recited and accepted with its effective date",
@@ -189,6 +213,14 @@
       {
         "requirementId": "remove-officer-titles",
         "specRequirementId": "REQ-founder-separation.board-consent.remove-officer-titles",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#clause-remove-officer",
+            "type": "text/html",
+            "title": "Removal from Offices"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Residual officer titles and authority expressly ended",
@@ -239,6 +271,14 @@
       {
         "requirementId": "address-board-vacancy",
         "specRequirementId": "REQ-founder-separation.board-consent.address-board-vacancy",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#clause-manage-board-vacancy",
+            "type": "text/html",
+            "title": "Management of Board Vacancy"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Vacated seat addressed by exactly one path",
@@ -275,6 +315,14 @@
       {
         "requirementId": "authorize-repurchase",
         "specRequirementId": "REQ-founder-separation.board-consent.authorize-repurchase",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#clause-authorize-repurchase",
+            "type": "text/html",
+            "title": "Authorization of Share Repurchase"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Repurchase authorized with scope matching the transaction",
@@ -300,6 +348,14 @@
       {
         "requirementId": "state-share-disposition",
         "specRequirementId": "REQ-founder-separation.board-consent.state-share-disposition",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#clause-authorize-repurchase",
+            "type": "text/html",
+            "title": "Authorization of Share Repurchase"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Board's disposition election stated (retire or treasury)",

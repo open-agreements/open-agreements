@@ -76,6 +76,14 @@
       {
         "requirementId": "state-the-current-qualified-client-thresholds",
         "specRequirementId": "REQ-fund-formation.hedge-fund-investor-questionnaire.state-the-current-qualified-client-thresholds",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-investor-questionnaire#clause-qualified-client-status",
+            "type": "text/html",
+            "title": "Qualified Client Status"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Qualified-client dollar thresholds taken from the most recent Commission order",
@@ -343,6 +351,14 @@
       {
         "requirementId": "collect-the-section-3c1-look-through-facts",
         "specRequirementId": "REQ-fund-formation.hedge-fund-investor-questionnaire.collect-the-section-3c1-look-through-facts",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-investor-questionnaire#clause-investment-company-act-status",
+            "type": "text/html",
+            "title": "Beneficial Owners for Investment Company Act Purposes"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Section 3(c)(1) beneficial-owner questions for entity investors",
@@ -463,6 +479,14 @@
       {
         "requirementId": "identify-beneficial-owners-and-a-control-person",
         "specRequirementId": "REQ-fund-formation.hedge-fund-investor-questionnaire.identify-beneficial-owners-and-a-control-person",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-investor-questionnaire#clause-beneficial-ownership-and-control",
+            "type": "text/html",
+            "title": "Beneficial Ownership and Control"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Beneficial owners and one control person identified for entity investors",
@@ -512,6 +536,14 @@
       {
         "requirementId": "ask-benefit-plan-status-as-facts",
         "specRequirementId": "REQ-fund-formation.hedge-fund-investor-questionnaire.ask-benefit-plan-status-as-facts",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-investor-questionnaire#clause-benefit-plan-investor-status",
+            "type": "text/html",
+            "title": "Benefit Plan Investor Status"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Benefit plan status asked by type of plan, with the plan-investor share of an entity",
@@ -599,6 +631,14 @@
       {
         "requirementId": "ask-rule-506d-questions-of-large-holders",
         "specRequirementId": "REQ-fund-formation.hedge-fund-investor-questionnaire.ask-rule-506d-questions-of-large-holders",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-investor-questionnaire#clause-bad-actor-status",
+            "type": "text/html",
+            "title": "Rule 506(d) Bad Actor Status"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Rule 506(d) disqualification questions for a prospective 20% holder",
@@ -776,6 +816,14 @@
       {
         "requirementId": "ask-public-records-status",
         "specRequirementId": "REQ-fund-formation.hedge-fund-investor-questionnaire.ask-public-records-status",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-investor-questionnaire#clause-public-disclosure-status",
+            "type": "text/html",
+            "title": "Public Records Laws"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Public-records law status and the laws involved",
@@ -815,6 +863,14 @@
       {
         "requirementId": "ask-for-facts-the-investor-knows",
         "specRequirementId": "REQ-fund-formation.hedge-fund-investor-questionnaire.ask-for-facts-the-investor-knows",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-investor-questionnaire#clause-instructions",
+            "type": "text/html",
+            "title": "Instructions"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Questions about facts, with the general partner applying the definitions",

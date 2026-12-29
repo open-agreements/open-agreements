@@ -139,6 +139,14 @@
       {
         "requirementId": "identify-parties",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-parties",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Parties identified by name",
@@ -152,6 +160,14 @@
       {
         "requirementId": "identify-effective-date",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-effective-date",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Effective date",
@@ -177,6 +193,14 @@
       {
         "requirementId": "identify-employee-title",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-employee-title",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Employee title",
@@ -190,6 +214,26 @@
       {
         "requirementId": "identify-governing-law",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-governing-law",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-governing-law-venue-and-dispute-process",
+            "type": "text/html",
+            "title": "Governing Law, Venue, and Dispute Process"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=governing-law-clause",
+            "type": "text/html",
+            "title": "Governing law"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Governing law state named",
@@ -203,6 +247,14 @@
       {
         "requirementId": "define-confidential-information",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-confidential-information",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Confidential information",
@@ -230,6 +282,14 @@
       {
         "requirementId": "define-trade-secrets",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-trade-secrets",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Trade secrets",
@@ -255,6 +315,32 @@
       {
         "requirementId": "define-restricted-period",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-restricted-period",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=non-compete-duration",
+            "type": "text/html",
+            "title": "Non-compete duration"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=employee-non-solicit-duration",
+            "type": "text/html",
+            "title": "Employee non-solicit duration"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=customer-non-solicit-duration",
+            "type": "text/html",
+            "title": "Customer non-solicit duration"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Restricted period",
@@ -282,6 +368,14 @@
       {
         "requirementId": "define-restricted-territory",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-restricted-territory",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Restricted territory",
@@ -309,6 +403,14 @@
       {
         "requirementId": "define-covered-customers",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-covered-customers",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Covered customers",
@@ -336,6 +438,14 @@
       {
         "requirementId": "define-covered-employees",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-covered-employees",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Covered employees",
@@ -349,6 +459,14 @@
       {
         "requirementId": "define-protected-interests",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-protected-interests",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Protected business interests",
@@ -376,6 +494,14 @@
       {
         "requirementId": "define-competitive-business",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-competitive-business",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Competitive business",
@@ -403,6 +529,26 @@
       {
         "requirementId": "permit-de-minimis-passive-public-investment-carveout",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-de-minimis-passive-public-investment-carveout",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-competition",
+            "type": "text/html",
+            "title": "Non-Competition"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-investment",
+            "type": "text/html",
+            "title": "Non-Investment"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=passive-ownership-carveout",
+            "type": "text/html",
+            "title": "Passive-investment carve-out (max stake)"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Small public-stock carve-out",
@@ -416,6 +562,14 @@
       {
         "requirementId": "define-passive-public-holdings",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-passive-public-holdings",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Passive public holdings",
@@ -429,6 +583,14 @@
       {
         "requirementId": "define-solicit",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-solicit",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "What counts as soliciting",
@@ -442,6 +604,14 @@
       {
         "requirementId": "define-termination-of-employment",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-termination-of-employment",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-defined-terms",
+            "type": "text/html",
+            "title": "Defined Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Termination of employment",
@@ -469,6 +639,14 @@
       {
         "requirementId": "record-continued-employment-consideration",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.record-continued-employment-consideration",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-timing-and-employee-acknowledgements",
+            "type": "text/html",
+            "title": "Timing, Consideration, and Employee Acknowledgements"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Timing and consideration recorded",
@@ -509,6 +687,14 @@
       {
         "requirementId": "acknowledge-opportunity-to-consult-counsel",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.acknowledge-opportunity-to-consult-counsel",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-timing-and-employee-acknowledgements",
+            "type": "text/html",
+            "title": "Timing, Consideration, and Employee Acknowledgements"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Chance to consult a lawyer",
@@ -522,6 +708,14 @@
       {
         "requirementId": "tie-trade-secret-duration-to-secrecy-status",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.tie-trade-secret-duration-to-secrecy-status",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Trade-secret duration tied to secrecy status",
@@ -548,6 +742,14 @@
       {
         "requirementId": "avoid-untethered-indefinite-confidentiality",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.avoid-untethered-indefinite-confidentiality",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "No unbounded confidentiality obligation",
@@ -561,6 +763,14 @@
       {
         "requirementId": "state-confidentiality-duration",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.state-confidentiality-duration",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Confidentiality duration",
@@ -574,6 +784,20 @@
       {
         "requirementId": "disclose-dtsa-notice",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.disclose-dtsa-notice",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-permitted-disclosures-and-protected-conduct",
+            "type": "text/html",
+            "title": "Permitted Disclosures and Protected Conduct"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=dtsa-immunity-notice",
+            "type": "text/html",
+            "title": "DTSA whistleblower-immunity notice"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "DTSA whistleblower notice",
@@ -600,6 +824,20 @@
       {
         "requirementId": "carve-out-nlra-protected-discussion",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.carve-out-nlra-protected-discussion",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-permitted-disclosures-and-protected-conduct",
+            "type": "text/html",
+            "title": "Permitted Disclosures and Protected Conduct"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-disparagement",
+            "type": "text/html",
+            "title": "Non-Disparagement"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Wage-discussion carve-out",
@@ -638,6 +876,14 @@
       {
         "requirementId": "permit-compelled-disclosure",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-compelled-disclosure",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-permitted-disclosures-and-protected-conduct",
+            "type": "text/html",
+            "title": "Permitted Disclosures and Protected Conduct"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Court-ordered disclosure allowed",
@@ -651,6 +897,14 @@
       {
         "requirementId": "require-property-return-and-certification",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-property-return-and-certification",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-return-deletion-and-certification-of-company-property",
+            "type": "text/html",
+            "title": "Return, Deletion, and Certification of Company Property"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Property return and sign-off",
@@ -676,6 +930,20 @@
       {
         "requirementId": "permit-employee-nonsolicit",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-employee-nonsolicit",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-solicitation-of-employees",
+            "type": "text/html",
+            "title": "Non-Solicitation of Employees"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=employee-non-solicit-present",
+            "type": "text/html",
+            "title": "Employee non-solicitation / no-hire"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Employee non-solicit",
@@ -689,6 +957,20 @@
       {
         "requirementId": "permit-customer-nonsolicit",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-customer-nonsolicit",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-solicitation-of-customers-vendors-referral-sources-and-business-partners",
+            "type": "text/html",
+            "title": "Non-Solicitation of Customers, Vendors, Referral Sources, and Business Partners"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=customer-non-solicit-present",
+            "type": "text/html",
+            "title": "Customer non-solicitation"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Customer non-solicit",
@@ -716,6 +998,14 @@
       {
         "requirementId": "permit-non-dealing",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-non-dealing",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-no-business-with-covered-customers",
+            "type": "text/html",
+            "title": "No Business with Covered Customers"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Non-dealing covenant",
@@ -743,6 +1033,20 @@
       {
         "requirementId": "permit-non-compete",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-non-compete",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-competition",
+            "type": "text/html",
+            "title": "Non-Competition"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=non-compete-present",
+            "type": "text/html",
+            "title": "Post-employment non-compete"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Non-compete covenant",
@@ -783,6 +1087,14 @@
       {
         "requirementId": "narrow-non-compete-by-specified-competitors-when-provided",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.narrow-non-compete-by-specified-competitors-when-provided",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-competition",
+            "type": "text/html",
+            "title": "Non-Competition"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Named-competitor narrowing",
@@ -796,6 +1108,14 @@
       {
         "requirementId": "permit-non-investment",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-non-investment",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-investment",
+            "type": "text/html",
+            "title": "Non-Investment"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Non-investment covenant",
@@ -809,6 +1129,14 @@
       {
         "requirementId": "require-non-disparagement",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-non-disparagement",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-disparagement",
+            "type": "text/html",
+            "title": "Non-Disparagement"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Non-disparagement",
@@ -835,6 +1163,14 @@
       {
         "requirementId": "address-physician-specific-rights",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-physician-specific-rights",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-physician-specific-rights-and-notices",
+            "type": "text/html",
+            "title": "Occupation- and Sector-Specific Rights and Notices"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Physician rights and notices",
@@ -871,6 +1207,14 @@
       {
         "requirementId": "require-no-conflicting-obligations-representation",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-no-conflicting-obligations-representation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-no-conflicting-obligations",
+            "type": "text/html",
+            "title": "No Conflicting Obligations"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "No conflicting obligations",
@@ -884,6 +1228,14 @@
       {
         "requirementId": "address-notice-to-future-employers",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-notice-to-future-employers",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-notice-to-future-employers-and-other-third-parties",
+            "type": "text/html",
+            "title": "Notice to Future Employers and Other Third Parties"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Notice to future employers",
@@ -897,6 +1249,20 @@
       {
         "requirementId": "address-tolling-during-breach",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-tolling-during-breach",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-tolling-during-breach",
+            "type": "text/html",
+            "title": "Tolling During Breach"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=tolling-during-breach",
+            "type": "text/html",
+            "title": "Tolling during breach"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Restriction extended during a breach",
@@ -937,6 +1303,14 @@
       {
         "requirementId": "require-injunctive-relief-availability",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.require-injunctive-relief-availability",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-remedies",
+            "type": "text/html",
+            "title": "Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Injunction availability",
@@ -962,6 +1336,14 @@
       {
         "requirementId": "address-attorneys-fees-and-costs",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-attorneys-fees-and-costs",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-remedies",
+            "type": "text/html",
+            "title": "Remedies"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Attorney fees and costs",
@@ -1040,6 +1422,14 @@
       {
         "requirementId": "address-survival-per-covenant",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-survival-per-covenant",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-survival-and-expiration-of-each-covenant",
+            "type": "text/html",
+            "title": "Survival and Expiration of Each Covenant"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Survival after the agreement ends",
@@ -1053,6 +1443,14 @@
       {
         "requirementId": "address-assignment-and-successors",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-assignment-and-successors",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-assignment-and-successors",
+            "type": "text/html",
+            "title": "Assignment and Successors"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Assignment and successors",
@@ -1066,6 +1464,20 @@
       {
         "requirementId": "specify-governing-law-and-venue",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.specify-governing-law-and-venue",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-governing-law-venue-and-dispute-process",
+            "type": "text/html",
+            "title": "Governing Law, Venue, and Dispute Process"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Governing law, venue, dispute process",
@@ -1079,6 +1491,14 @@
       {
         "requirementId": "address-entire-agreement-amendment-waiver-and-e-signatures",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-entire-agreement-amendment-waiver-and-e-signatures",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-entire-agreement-amendment-waiver-and-electronic-signatures",
+            "type": "text/html",
+            "title": "Entire Agreement, Amendment, Waiver, and Electronic Signatures"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Entire agreement, amendments, e-signatures",
@@ -1104,6 +1524,14 @@
       {
         "requirementId": "keep-covenants-within-the-three-prong-reasonableness-test",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.keep-covenants-within-the-three-prong-reasonableness-test",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-recitals-and-legitimate-business-interest",
+            "type": "text/html",
+            "title": "Recitals and Protectable Interests"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Reasonableness on all three prongs",
@@ -1144,6 +1572,14 @@
       {
         "requirementId": "review-independent-contractor-covenants-under-the-same-test",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.review-independent-contractor-covenants-under-the-same-test",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-recitals-and-legitimate-business-interest",
+            "type": "text/html",
+            "title": "Recitals and Protectable Interests"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Contractor covenants get the same review",
@@ -1184,6 +1620,14 @@
       {
         "requirementId": "exclude-practice-restraints-for-licensed-mental-health-professionals",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.exclude-practice-restraints-for-licensed-mental-health-professionals",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-mental-health-practice-protections",
+            "type": "text/html",
+            "title": "Mental Health Practice Protections"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "No practice restraints on mental-health professionals",
@@ -1231,6 +1675,14 @@
       {
         "requirementId": "exclude-noncompetes-and-conversion-fees-in-health-care-staffing-contracts",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.exclude-noncompetes-and-conversion-fees-in-health-care-staffing-contracts",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-physician-specific-rights-and-notices",
+            "type": "text/html",
+            "title": "Occupation- and Sector-Specific Rights and Notices"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "No staffing-agency non-competes or conversion fees",
@@ -1256,6 +1708,14 @@
       {
         "requirementId": "disclaim-enforcement-against-a-nonrenewed-franchisee-on-market-withdrawal",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.disclaim-enforcement-against-a-nonrenewed-franchisee-on-market-withdrawal",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-non-competition",
+            "type": "text/html",
+            "title": "Non-Competition"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Franchise nonrenewal gives up the non-compete",
@@ -1281,6 +1741,14 @@
       {
         "requirementId": "exclude-noncompetes-from-uihc-clinical-employment-contracts",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.exclude-noncompetes-from-uihc-clinical-employment-contracts",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-physician-specific-rights-and-notices",
+            "type": "text/html",
+            "title": "Occupation- and Sector-Specific Rights and Notices"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "No non-competes in UIHC clinical contracts",
@@ -1317,6 +1785,14 @@
       {
         "requirementId": "anchor-secrecy-protection-in-chapter-550-remedies",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.iowa.anchor-secrecy-protection-in-chapter-550-remedies",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-restrictive-covenant-iowa#clause-confidential-information-and-trade-secret-protection",
+            "type": "text/html",
+            "title": "Confidential Information and Trade Secret Protection"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Chapter 550 carries the secrecy load",

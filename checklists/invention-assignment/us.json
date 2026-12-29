@@ -90,6 +90,14 @@
       {
         "requirementId": "use-present-assignment-language",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.use-present-assignment-language",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-assignment-of-inventions",
+            "type": "text/html",
+            "title": "Assignment of Inventions"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Present assignment language used",
@@ -103,6 +111,26 @@
       {
         "requirementId": "limit-assignment-to-lawful-scope",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.limit-assignment-to-lawful-scope",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-assignment-of-inventions",
+            "type": "text/html",
+            "title": "Assignment of Inventions"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-state-specific-invention-notice",
+            "type": "text/html",
+            "title": "State-Specific Notice of Inventor Rights"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-survival-and-limited-scope",
+            "type": "text/html",
+            "title": "Survival and Limited Scope"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "Assignment does not reach employee-owned inventions",
@@ -204,6 +232,14 @@
       {
         "requirementId": "provide-own-time-carve-out-by-contract",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.provide-own-time-carve-out-by-contract",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-prior-and-excluded-inventions",
+            "type": "text/html",
+            "title": "Prior and Excluded Inventions"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Own-time invention carve-out included",
@@ -229,6 +265,14 @@
       {
         "requirementId": "provide-prior-inventions-disclosure-mechanism",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.provide-prior-inventions-disclosure-mechanism",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-prior-and-excluded-inventions",
+            "type": "text/html",
+            "title": "Prior and Excluded Inventions"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Prior inventions disclosure mechanism provided",
@@ -242,6 +286,14 @@
       {
         "requirementId": "give-statutory-carve-out-notice",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.give-statutory-carve-out-notice",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-state-specific-invention-notice",
+            "type": "text/html",
+            "title": "State-Specific Notice of Inventor Rights"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Statutory carve-out notice delivered in writing",
@@ -267,6 +319,14 @@
       {
         "requirementId": "disclose-inventions-for-carve-out-review",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.disclose-inventions-for-carve-out-review",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-disclosure-and-documentation",
+            "type": "text/html",
+            "title": "Disclosure and Documentation"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Review disclosure duty calibrated",
@@ -357,6 +417,14 @@
       {
         "requirementId": "disclose-dtsa-notice",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.disclose-dtsa-notice",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-protected-disclosures-and-protected-activity",
+            "type": "text/html",
+            "title": "Protected Disclosures and Protected Activity"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Federal trade-secret whistleblower notice",
@@ -407,6 +475,14 @@
       {
         "requirementId": "carve-out-nlra-protected-discussion",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.carve-out-nlra-protected-discussion",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-protected-disclosures-and-protected-activity",
+            "type": "text/html",
+            "title": "Protected Disclosures and Protected Activity"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Pay-discussion carve-out",
@@ -457,6 +533,14 @@
       {
         "requirementId": "avoid-holdover-assignment-beyond-lawful-limits",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.avoid-holdover-assignment-beyond-lawful-limits",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-assignment-of-inventions",
+            "type": "text/html",
+            "title": "Assignment of Inventions"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "No unlawful post-employment holdover assignment",
@@ -484,6 +568,14 @@
       {
         "requirementId": "bound-post-termination-assistance",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.bound-post-termination-assistance",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-records-cooperation-and-post-termination-assistance",
+            "type": "text/html",
+            "title": "Records, Cooperation, and Post-Termination Assistance"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Post-termination assistance reasonably bounded",
@@ -497,6 +589,20 @@
       {
         "requirementId": "include-further-assurances-and-attorney-in-fact",
         "specRequirementId": "REQ-labor-and-employment-law.confidentiality-invention-assignment-agreement.include-further-assurances-and-attorney-in-fact",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-work-made-for-hire-and-further-assurances",
+            "type": "text/html",
+            "title": "Work Made for Hire and Further Assurances"
+          },
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-confidentiality-invention-assignment-agreement#clause-appointment-as-attorney-in-fact",
+            "type": "text/html",
+            "title": "Appointment as Attorney-in-Fact"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Further assurances and attorney-in-fact mechanics included",

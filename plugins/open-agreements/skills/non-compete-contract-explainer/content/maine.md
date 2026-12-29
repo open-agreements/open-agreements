@@ -2,10 +2,10 @@
 jurisdiction: "Maine"
 slug: maine
 countryCode: US
-content_packaged_at: "2026-12-27"
-law_checked_through: "2026-11-28"
+content_packaged_at: "2026-12-28"
+law_checked_through: "2026-12-28"
 human_reviewed_at: null
-next_review_due: "2027-05-27"
+next_review_due: "2027-06-26"
 canonicalUrl: https://openagreements.org/practice-guides/non-compete/us/maine
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maine · **Snapshot as of:** 2026-12-27 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maine · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Maine[^about]
 
@@ -163,7 +163,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 >
 > A form carried over without the immunity notice, or a cross-reference to a reporting policy the employee never received, leaves the confidentiality clause without a valid notice, so the Act's exemplary damages and attorney fees are unavailable against that employee.[^dtsa-notice-noncompliance][^dtsa-notice-policy-cross-reference] A Confidential Information definition that sweeps in pay and working conditions with no carve-out exposes the employer to an unfair-labor-practice finding for employees the Act covers.[^stericycle-work-rule-standard]
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Maine. This article synthesizes Maine primary law and is not legal advice from a Maine-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Maine*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/maine.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Maine. This article synthesizes Maine primary law and is not legal advice from a Maine-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Maine*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/non-compete/us/maine.
 
 [^maine-599a-public-policy-narrow-interests]: **26 M.R.S. § 599-A — Noncompete agreements** — "Noncompete agreements are contrary to public policy and are enforceable only to the extent that they are reasonable and are no broader than necessary to protect one or more of the following legitimate business interests of the employer:" *26 M.R.S. § 599-A(2).* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 
@@ -175,15 +175,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^maine-599a-application-date]: **26 M.R.S. § 599-A — Noncompete agreements** — "This section applies to all noncompete agreements entered into or renewed after the effective date of this section." *26 M.R.S. § 599-A(7).* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 
-[^maine-599a-2019-effective-date]: **Laws of the State of Maine, 129th Legislature, Volume 1** — "The general effective date of nonemergency laws passed at the Second Special Session of the 128th Legislature is December 13, 2018 and the general effective date of nonemergency laws passed at the First Regular Session of the 129th Legislature is September 19, 2019." *Laws of the State of Maine, 129th Legislature, vol. 1, Preface ¶ 8 (p. v).* <https://legislature.maine.gov/doc/3233>
+[^maine-599a-2019-effective-date]: **Laws of the State of Maine, 129th Legislature, Volume 1** — "The general effective date of nonemergency laws passed at the Second Special Session of the 128th Legislature is December 13, 2018 and the general effective date of nonemergency laws passed at the First Regular Session of the 129th Legislature is September 19, 2019." *Laws of the State of Maine, 129th Legislature, vol. 1, Preface ¶ 8 (p. v); P.L. 2019, ch. 513.* <https://legislature.maine.gov/doc/3233>
 
 [^maine-599a-veterinarian-prior-agreements]: **26 M.R.S. § 599-A — Noncompete agreements** — "A court may not enforce a noncompete agreement entered into or renewed with an employee who is a veterinarian licensed under Title 32, chapter 71‑A before the effective date of this paragraph unless the employee is working in a veterinary facility in which the employee has an ownership interest." *26 M.R.S. § 599-A(3).* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 
-[^maine-ld2200-enacted]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Sec. 3. 26 MRSA §599-A, sub-§3, ¶C is enacted to read: C. The employee is a health care practitioner who is employed by an entity in which that health care practitioner does not have an ownership interest." *P.L. 2025, ch. 718, §§ 1–5 (approved Apr. 15, 2026).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
+[^maine-ld2200-enacted]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Sec. 3. 26 MRSA §599-A, sub-§3, ¶C is enacted to read: C. The employee is a health care practitioner who is employed by an entity in which that health care practitioner does not have an ownership interest." *P.L. 2025, ch. 718, § 3 (approved Apr. 15, 2026).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
 
 [^maine-ld2200-application]: **P.L. 2025, ch. 718 (L.D. 2200)** — "This Act applies to all noncompete agreements entered into or renewed on or after the effective date of this Act." *P.L. 2025, ch. 718, § 5.* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
 
-[^maine-2026-effective-protected]: **Maine Laws, 132nd Legislature, Second Regular Session** — "The general effective date of the nonemergency laws passed at the Second Regular Session of the 132nd Legislature is July 29, 2026." *Laws of Maine, 132nd Legislature, Second Regular Session, cover.* <https://legislature.maine.gov/doc/12627>
+[^maine-2026-effective-protected]: **Maine Laws, 132nd Legislature, Second Regular Session** — "The general effective date of the nonemergency laws passed at the Second Regular Session of the 132nd Legislature is July 29, 2026." *Laws of Maine, 132nd Legislature, Second Regular Session, Preface ¶ 8.* <https://legislature.maine.gov/doc/12627>
 
 [^foley-2025-maine-threshold]: **Noncompete Agreements: Updated Income Thresholds for 2025** — "Accordingly, Maine is updating its $60,240 threshold from 2024 to $62,600 in 2025." *Foley & Lardner, Noncompete Agreements: Updated Income Thresholds for 2025 (2025).* <https://www.foley.com/insights/publications/2025/01/noncompete-agreements-updated-income-thresholds-for-2025/>
 
@@ -203,7 +203,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^maine-599a-timing-prohibition]: **26 M.R.S. § 599-A — Noncompete agreements** — "3. Prohibited for certain workers. Notwithstanding subsection 2, an employer may not require or permit an employee to enter into a noncompete agreement with the employer if: A. The employee is earning wages at or below 400% of the federal poverty level; or [PL 2023, c. 118, §1 (NEW).] B. The employee is a veterinarian licensed under Title 32, chapter 71‑A and is employed in a veterinary facility in which the employee does not have an ownership interest. [PL 2023, c. 118, §1 (AMD).] A court may not enforce a noncompete agreement entered into or renewed with an employee who is a veterinarian licensed under Title 32, chapter 71‑A before the effective date of this paragraph unless the employee is working in a veterinary facility in which the employee has an ownership interest. [PL 2023, c. 118, §1 (NEW).]" *26 M.R.S. § 599-A(3); read with P.L. 2025, ch. 718, § 3.* <https://legislature.maine.gov/statutes/26/title26sec599-A.html>
 
-[^maine-ld2200-timing-eligibility]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Sec. 3. 26 MRSA §599-A, sub-§3, ¶C is enacted to read: C. The employee is a health care practitioner who is employed by an entity in which that health care practitioner does not have an ownership interest." *P.L. 2025, ch. 718, §§ 1–5 (approved Apr. 15, 2026).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
+[^maine-ld2200-timing-eligibility]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Sec. 3. 26 MRSA §599-A, sub-§3, ¶C is enacted to read: C. The employee is a health care practitioner who is employed by an entity in which that health care practitioner does not have an ownership interest." *P.L. 2025, ch. 718, § 3 (approved Apr. 15, 2026).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
 
 [^maine-pl738-timing-amendment]: **P.L. 2025, ch. 738 (L.D. 2233)** — "Sec. C-39. 26 MRSA §599-A, sub-§5, as enacted by PL 2019, c. 513, §1, is amended to read: 5. Effective date of a noncompete agreement. Except for a noncompete agreement between an employer and an allopathic physician or an osteopathic physician licensed under Title 32, chapter 48 or chapter 36, respectively 153, the terms of a noncompete agreement do not take effect until after one year of the employee's employment with the employer or a period of 6 months from the date the agreement was signed, whichever is later." *P.L. 2025, ch. 738, Pt. C, § 39 (amending 26 M.R.S. § 599-A(5)).* <https://legislature.maine.gov/bills/getPDF.asp?paper=HP1509&item=5&snum=132>
 
@@ -247,7 +247,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^maine-ld2200-recent]: **P.L. 2025, ch. 718 (L.D. 2200)** — "This Act applies to all noncompete agreements entered into or renewed on or after the effective date of this Act." *P.L. 2025, ch. 718, §§ 3, 5.* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
 
-[^maine-2026-session-effective-date]: **Maine Laws, 132nd Legislature, Second Regular Session** — "The general effective date of the nonemergency laws passed at the Second Regular Session of the 132nd Legislature is July 29, 2026." *Laws of Maine, 132nd Legislature, Second Regular Session, cover; P.L. 2025, ch. 718, § 5.* <https://legislature.maine.gov/doc/12627>
+[^maine-2026-session-effective-date]: **Maine Laws, 132nd Legislature, Second Regular Session** — "The general effective date of the nonemergency laws passed at the Second Regular Session of the 132nd Legislature is July 29, 2026." *Laws of Maine, 132nd Legislature, Second Regular Session, Preface ¶ 8; P.L. 2025, ch. 718, § 5.* <https://legislature.maine.gov/doc/12627>
 
 [^maine-ld2200-timing-amendment-recent]: **P.L. 2025, ch. 718 (L.D. 2200)** — "Except for a noncompete agreement between an employer and an allopathic physician or an osteopathic physician licensed under Title 32, chapter 48 or chapter 36, respectively a health care practitioner, the terms of a noncompete agreement do not take effect until after one year of the employee's employment with the employer or a period of 6 months from the date the agreement was signed, whichever is later." *P.L. 2025, ch. 718, § 4 (amending 26 M.R.S. § 599-A(5)).* <https://legislature.maine.gov/bills/getPDF.asp?item=7&paper=HP1479&snum=132>
 

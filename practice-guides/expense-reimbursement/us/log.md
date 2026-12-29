@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: WIP: second January batch (4f0ad6d)
+* **Update**: WIP: second-batch review fixes (9cea8c3)
+
 ## 2026-12-23
 * **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
 * **Update**: Six small follow-ups from the #5592 review: three citations, two Rhode Island openings, lookback notes (a1088ec)

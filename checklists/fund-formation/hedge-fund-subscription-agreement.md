@@ -26,13 +26,16 @@ The investor questionnaire has its own [investor questionnaire review checklist]
   Examples: [^sa-persimmon-reject] [^sa-cifc-reject] [^sa-sage-irrevocable] [#reserve-acceptance-and-rejection]
 
 - [ ] **Admission and joinder to the partnership agreement, which governs conflicts** (Recommended) — Confirm the time of admission matches the partnership agreement's admission clause, the investor becomes bound by the partnership agreement when admitted, and the partnership agreement controls if the two documents conflict. [^delaware-admission-of-limited-partners] [^sa-ilpa-accept]
-  Examples: [^sa-bhm-admission] [^sa-sage-admission] [^sa-persimmon-lpa-governs] [#join-the-partnership-agreement-on-admission]
+  Examples: [^sa-bhm-admission] [^sa-sage-admission] [^sa-persimmon-lpa-governs]
+  Related template clause: [Admission and the Partnership Agreement](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-admission-and-partnership-agreement). [#join-the-partnership-agreement-on-admission]
 
 - [ ] **Document and funding deadlines stated, with funds from the investor's own account** (Recommended) — Confirm the agreement states when completed documents and cleared funds must arrive before each subscription date, how funds are sent, that they come from an account at a financial institution where the investor is the customer, and what happens to funds received early, consistently with the memorandum. [^sa-mfa-wired-funds]
-  Examples: [^sa-persimmon-deadline] [^sa-cifc-deadline] [^sa-sage-funds-held] [#state-the-subscription-deadlines-and-funding]
+  Examples: [^sa-persimmon-deadline] [^sa-cifc-deadline] [^sa-sage-funds-held]
+  Related template clause: [Delivery and Payment](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-delivery-and-payment). [#state-the-subscription-deadlines-and-funding]
 
 - [ ] **Shared deal terms taken from the partnership agreement** (Recommended) — Confirm the fund name, general partner, manager, minimum investment, and subscription date match the partnership agreement and memorandum, and that the agreement refers to the partnership agreement for withdrawal rights, fees, transfers, and dispute resolution rather than restating them.
-  Examples: [^sa-bhm-admission] [^sa-sage-admission] [#use-the-partnership-agreement-terms]
+  Examples: [^sa-bhm-admission] [^sa-sage-admission]
+  Related template clause: [Definitions](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-definitions). [#use-the-partnership-agreement-terms]
 
 ## Eligibility representations {#eligibility-representations}
 
@@ -42,10 +45,12 @@ The investor questionnaire has its own [investor questionnaire review checklist]
   Examples: [^sa-hatteras-eligibility-purpose] [^sa-tcw-qualified-client] [#limit-performance-compensation-to-qualified-clients]
 
 - [ ] **Every admission condition in the partnership agreement has a matching representation** (Recommended) — Confirm the subscription agreement and questionnaire ask for the facts behind every admission condition in the limited partnership agreement, such as accredited-investor status or another route the offering exemption allows, qualified-client status, and qualified-purchaser status in a Section 3(c)(7) fund. They may limit the questions to the partnership agreement's own conditions and offer no waiver of a condition it makes non-waivable. [Practice Guide (Subscription eligibility)](/practice-guides/fund-formation/us/hedge-funds#hedge-fund-subscription-documents-investor-eligibility)
-  Examples: [^sa-constitution-qualifications] [^sa-hatteras-eligibility-purpose] [#match-the-partnership-agreement-eligibility-screens]
+  Examples: [^sa-constitution-qualifications] [^sa-hatteras-eligibility-purpose]
+  Related template clause: [Eligibility and the Questionnaire](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-eligibility-and-questionnaire). [#match-the-partnership-agreement-eligibility-screens]
 
 - [ ] **Facts needed to count beneficial owners under Section 3(c)(1)** (Recommended) — In a Section 3(c)(1) fund, confirm the agreement requires the investor to answer the questionnaire's beneficial-ownership questions and report changes, looking through a company investor that holds 10% or more of the fund's voting securities and is, or but for Section 3(c)(1) or 3(c)(7) would be, an investment company. [^section-3c1-limit] [^section-3c1-look-through] [Practice Guide (3(c)(1) and 3(c)(7) funds)](/practice-guides/fund-formation/us/hedge-funds#section-3c1-vs-section-3c7-funds)
-  Examples: [^sa-persimmon-beneficial-owners] [^sa-tcw-beneficial-owners] [#collect-beneficial-owner-count-information]
+  Examples: [^sa-persimmon-beneficial-owners] [^sa-tcw-beneficial-owners]
+  Related template clause: [Accuracy and Updates](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-accuracy-and-updates). [#collect-beneficial-owner-count-information]
 
 - [ ] **Representations about facts the investor knows, not legal conclusions** (Recommended) — Confirm each representation that turns on a legal definition, such as restricted person or benefit plan investor, asks the investor to confirm facts it knows or can determine, such as its net worth, its owners, the forms it filed, or events in its history, and leaves the general partner to apply the definition. [^sa-ilpa-factual-reps] [^sa-ilpa-objective-facts] [Practice Guide (Subscription eligibility)](/practice-guides/fund-formation/us/hedge-funds#hedge-fund-subscription-documents-investor-eligibility) [#ask-for-facts-not-legal-conclusions]
 
@@ -55,10 +60,12 @@ The investor questionnaire has its own [investor questionnaire review checklist]
   Examples: [^sa-cifc-rule-506d] [^sa-tcw-bad-actor] [#make-factual-inquiry-for-rule-506d]
 
 - [ ] **Identity, beneficial ownership, sanctions, and source-of-funds information** (Recommended) — Confirm the agreement obtains the identity, beneficial-ownership, sanctions, and source-of-funds information and representations the fund's onboarding procedures call for, and lets the general partner reject, block, or compel withdrawal of an investment when the law requires it. [^sa-mfa-subscription-docs] It should describe the fund's actual practice, not FinCEN's investment-adviser program rule, whose effective date is January 1, 2028. [^fincen-adviser-aml-postponement] [Practice Guide (Subscriptions)](/practice-guides/fund-formation/us/hedge-fund-private-placement-memorandum#hedge-fund-ppm-subscriptions)
-  Examples: [^sa-persimmon-aml] [^sa-persimmon-block] [^sa-cifc-shell-bank] [#collect-anti-money-laundering-information]
+  Examples: [^sa-persimmon-aml] [^sa-persimmon-block] [^sa-cifc-shell-bank]
+  Related template clause: [Anti-Money Laundering and Sanctions](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-anti-money-laundering-and-sanctions). [#collect-anti-money-laundering-information]
 
 - [ ] **IPO eligibility: FINRA Rule 5130 and 5131 status collected before the fund buys IPO shares** (Recommended) — If the fund may buy shares in IPOs (FINRA Rules 5130 and 5131), confirm the agreement relies on the questionnaire's IPO-eligibility answers, requires updates, and lets the general partner treat an investor as ineligible until it answers, consistently with the partnership agreement's new-issue allocation clause. [^finra-5130-restriction] [^finra-5131-spinning] [Practice Guide (Subscription compliance information)](/practice-guides/fund-formation/us/hedge-funds#hedge-fund-subscription-documents-compliance-information)
-  Examples: [^sa-persimmon-new-issue] [^sa-tcw-new-issue] [#collect-new-issue-status]
+  Examples: [^sa-persimmon-new-issue] [^sa-tcw-new-issue]
+  Related template clause: [New Issue Eligibility](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-new-issue-eligibility). [#collect-new-issue-status]
 
 - [ ] **Benefit plan status collected to monitor the 25% test** (Recommended) — Confirm the agreement and questionnaire collect each investor's benefit plan status and, for an investing entity, the share of its equity held by benefit plan investors, and that a plan investor represents an independent fiduciary made the decision to invest. [^plan-asset-25-percent-test] [Practice Guide (Retirement-plan investors)](/practice-guides/fund-formation/us/hedge-fund-private-placement-memorandum#hedge-fund-ppm-retirement-plan-investors)
   Examples: [^sa-persimmon-plan-fiduciary] [^sa-cifc-plan-percentage] [#collect-benefit-plan-status]
@@ -73,17 +80,20 @@ The investor questionnaire has its own [investor questionnaire review checklist]
 
 [Practice Guide (Power of attorney and indemnity)](/practice-guides/fund-formation/us/hedge-funds#hedge-fund-subscription-agreement-power-of-attorney-and-indemnity)
 
-- [ ] **Investor indemnity limited to untrue representations and capped** (Recommended) — Confirm any investor indemnity is limited to losses from representations that were untrue when made and capped at the amount subscribed. [^sa-ilpa-indemnity] [#cap-the-investor-indemnity]
+- [ ] **Investor indemnity limited to untrue representations and capped** (Recommended) — Confirm any investor indemnity is limited to losses from representations that were untrue when made and capped at the amount subscribed. [^sa-ilpa-indemnity]
+  Related template clause: [Limited Indemnity](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-limited-indemnity). [#cap-the-investor-indemnity]
 
 - [ ] **Power of attorney limited to signing the partnership agreement** (Recommended) — Confirm any power of attorney is limited to executing a counterpart signature page to the partnership agreement, and neither expands nor narrows the partnership agreement's own power of attorney. [^sa-ilpa-poa] [^sa-ilpa-poa-note] [#limit-the-power-of-attorney]
 
 - [ ] **Fund-side representations and investor-specific terms left to side letters** (Optional) — A form may omit representations by the fund or general partner, most-favored-nation rights, and other investor-specific terms, leaving them to side letters; if it does, confirm the memorandum and partnership agreement say what the investor needs to rely on.
-  Examples: [^sa-thirdpoint-side-letters] [#leave-investor-concessions-to-side-letters]
+  Examples: [^sa-thirdpoint-side-letters]
+  Related template clause: [General Provisions](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-general-provisions). [#leave-investor-concessions-to-side-letters]
 
 ## Investment manager outside the United States {#investment-manager-outside-the-united-states}
 
 - [ ] **Manager outside the United States: documents reflect its adviser status** (Recommended) — If the investment manager's principal office and place of business is outside the United States, the subscription documents should reflect its Investment Advisers Act status, as registered, exempt as a non-U.S. private fund adviser, or a foreign private adviser, and its home-country requirements. [^foreign-private-adviser-exemption] [^foreign-private-adviser-definition] [^non-us-private-fund-adviser-exemption] The [Hedge Fund Subscription Agreement (Manager Outside the U.S.)](/templates/openagreements-hedge-fund-subscription-agreement-non-us-manager) makes these changes. [Practice Guide (Manager outside the United States)](/practice-guides/fund-formation/us/hedge-funds#hedge-fund-subscription-documents-non-us-manager)
-  Examples: [^sa-grantpark-home-regulator] [^sa-patria-foreign-private-adviser] [#adjust-for-a-non-us-investment-manager]
+  Examples: [^sa-grantpark-home-regulator] [^sa-patria-foreign-private-adviser]
+  Related template clause: [Offering Documents and Information](https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-offering-documents-and-information). [#adjust-for-a-non-us-investment-manager]
 
 
 

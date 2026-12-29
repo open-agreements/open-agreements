@@ -1,5 +1,8 @@
 # Privacy Policy Update Log
 
+## 2026-12-28
+* **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
+
 ## 2026-12-23
 * **Update**: California request methods: align the source card summary (0261b7b)
 * **Update**: California request methods: online-only rule first, then the general rule (61c67af)

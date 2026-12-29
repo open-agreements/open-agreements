@@ -76,7 +76,7 @@ California recognizes two narrow common-law overlays that can give an employer r
 
 ## Are trailing-assignment (holdover) clauses enforceable in California? {#holdover-clause-limit}
 
-**Short answer.** Under *Whitewater West Industries v. Alleshouse*, California law voids a trailing-assignment clause reaching post-employment inventions made without the former employer's trade secrets or confidential information [^whitewater-void][^whitewater-16600][^whitewater-notrade]. The Federal Circuit applied Business and Professions Code section 16600 and held that sections 2870–2872 did not rescue that clause.
+**Short answer.** Under *Whitewater West Industries v. Alleshouse*, California law voids a trailing-assignment clause reaching post-employment inventions made without the former employer's trade secrets or confidential information [^whitewater-void][^whitewater-16600][^whitewater-notrade]. The Federal Circuit applied Business and Professions Code section 16600 and held that sections 2870–2872 did not rescue that clause. Since January 1, 2024, trying to enforce a contract that section 16600 voids is itself a civil violation, and the employee or former employee can sue [^ca-void-contract-enforcement-remedies].
 
 The former employee in *Whitewater* left and then invented and patented new wave-pool technology without using any of his former employer's trade secrets. The court refused to enforce the trailing-assignment clause against him, holding the provision void under California law [^whitewater-void].
 
@@ -89,6 +89,10 @@ The legal engine is section 16600, the same restraint-of-trade statute that void
 Critically, the clause's vice was not that it protected secrets — it was that it reached too far. The provision applied even though no trade-secret or confidential information had to be used to conceive or build the post-employment invention, so the clause restrained the former employee's later work rather than protecting the employer's confidential information. That reach is what makes California's limit a statutory one: an own-time carve-out plus a section 16600 ceiling on post-employment holdovers [^whitewater-notrade].
 
 "No trade-secret or other confidential information need have been used to conceive the invention or reduce it to practice for the assignment provision to apply."[^whitewater-notrade]
+
+Trying to enforce a void clause now carries its own liability. Under section 16600.5, an employer or former employer may not attempt to enforce a contract that is void under section 16600, wherever and whenever it was signed, and may not put a void provision in an employment contract. The employee, former employee or applicant may sue for an injunction, actual damages or both, and recovers reasonable attorney's fees and costs if they win [^ca-void-contract-enforcement-remedies]. A holdover clause of the kind *Whitewater* struck down is void under section 16600, so a demand letter or lawsuit relying on one risks this liability.
+
+"An employer or former employer shall not attempt to enforce a contract that is void under this chapter regardless of whether the contract was signed and the employment was maintained outside of California."[^ca-void-contract-enforcement-remedies]
 
 > [!CAUTION]
 > **Drafting note.**
@@ -144,6 +148,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^whitewater-16600]: **Whitewater West Industries, Ltd. v. Alleshouse** — "First, California Business and Professions Code § 16600 states: ‘Except as provided in this chapter, every contract by which anyone is restrained from engaging in a lawful profession, trade, or business of any kind is to that extent void.’" *Whitewater W. Indus., Ltd. v. Alleshouse, 981 F.3d 1045 (Fed. Cir. 2020) (quoting Cal. Bus. & Prof. Code § 16600).* <https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/#:~:text=First%2C%20California%20Business%20and%20Professions,is%20to%20that%20extent%20void.%E2%80%9D>
 
 [^whitewater-notrade]: **Whitewater West Industries, Ltd. v. Alleshouse** — "No trade-secret or other confidential information need have been used to conceive the invention or reduce it to practice for the assignment provision to apply." *Whitewater W. Indus., Ltd. v. Alleshouse, 981 F.3d 1045 (Fed. Cir. 2020).* <https://www.courtlistener.com/opinion/4807394/whitewater-west-industries-v-alleshouse/#:~:text=No%20trade%2Dsecret%20or%20other%20confidential,the%20assignment%20provision%20to%20apply.>
+
+[^ca-void-contract-enforcement-remedies]: **Cal. Bus. & Prof. Code § 16600.5** — "An employer or former employer shall not attempt to enforce a contract that is void under this chapter regardless of whether the contract was signed and the employment was maintained outside of California." *Cal. Bus. & Prof. Code § 16600.5(a)-(e) (eff. Jan. 1, 2024).* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=16600.5>
 
 [^stat-2872-practice]: **Cal. Lab. Code § 2872** — "If an employment agreement entered into after January 1, 1980, contains a provision requiring the employee to assign or offer to assign any of his or her rights in any invention to his or her employer, the employer must also, at the time the agreement is made, provide a written notification to the employee that the agreement does not apply to an invention which qualifies fully under the provisions of Section 2870." *Cal. Lab. Code § 2872.* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2872>
 

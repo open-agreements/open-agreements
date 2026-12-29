@@ -74,6 +74,14 @@
       {
         "requirementId": "approve-identified-act",
         "specRequirementId": "REQ-corporate-governance.stockholder-ratifying-consent.approve-identified-act",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-stockholder-ratifying-consent#clause-approve-ratification",
+            "type": "text/html",
+            "title": "Approval of the Ratification"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Approves the same specifically identified act the board ratified",
@@ -99,6 +107,14 @@
       {
         "requirementId": "apply-contemporaneous-quorum-voting",
         "specRequirementId": "REQ-corporate-governance.stockholder-ratifying-consent.apply-contemporaneous-quorum-voting",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-stockholder-ratifying-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Current-law quorum and voting denominator, not the original cap table",
@@ -135,6 +151,14 @@
       {
         "requirementId": "exclude-putative-stock-from-vote",
         "specRequirementId": "REQ-corporate-governance.stockholder-ratifying-consent.exclude-putative-stock-from-vote",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-stockholder-ratifying-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "Putative shares being cured excluded from the vote and quorum",
@@ -160,6 +184,14 @@
       {
         "requirementId": "satisfy-notice-requirement",
         "specRequirementId": "REQ-corporate-governance.stockholder-ratifying-consent.satisfy-notice-requirement",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-stockholder-ratifying-consent#clause-direct-notice",
+            "type": "text/html",
+            "title": "Notice"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "§ 204(d)/§ 228 notice given, including past-time and nonvoting holders",
@@ -196,6 +228,14 @@
       {
         "requirementId": "approve-related-filing-when-required",
         "specRequirementId": "REQ-corporate-governance.stockholder-ratifying-consent.approve-related-filing-when-required",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-stockholder-ratifying-consent#clause-approve-related-filing",
+            "type": "text/html",
+            "title": "Related Charter Amendment and Certificate of Validation"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Any charter amendment that needs stockholder approval also approved",

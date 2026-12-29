@@ -76,6 +76,14 @@
       {
         "requirementId": "obtain-founder-resignation",
         "specRequirementId": "REQ-founder-separation.obtain-founder-resignation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-resignation-letter#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Written resignation from all positions, dated",
@@ -152,6 +160,14 @@
       {
         "requirementId": "adopt-board-consent",
         "specRequirementId": "REQ-founder-separation.adopt-board-consent",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Board written consent adopted (unanimous)",
@@ -177,6 +193,14 @@
       {
         "requirementId": "remove-officer",
         "specRequirementId": "REQ-founder-separation.remove-officer",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Officer titles expressly removed",
@@ -202,6 +226,14 @@
       {
         "requirementId": "manage-board-vacancy",
         "specRequirementId": "REQ-founder-separation.manage-board-vacancy",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-board-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Board seat reduced or filled",
@@ -238,6 +270,14 @@
       {
         "requirementId": "elect-repurchase-within-window",
         "specRequirementId": "REQ-founder-separation.elect-repurchase-within-window",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-share-repurchase-notice#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Repurchase election sent within the RSPA window",
@@ -263,6 +303,14 @@
       {
         "requirementId": "execute-repurchase-within-surplus",
         "specRequirementId": "REQ-founder-separation.execute-repurchase-within-surplus",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Repurchase executed consistent with DGCL § 160",
@@ -299,6 +347,14 @@
       {
         "requirementId": "cancel-certificates-update-ledger",
         "specRequirementId": "REQ-founder-separation.cancel-certificates-update-ledger",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-cap-table-update-instructions#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Certificates cancelled, stock ledger and cap table updated",
@@ -335,6 +391,14 @@
       {
         "requirementId": "file-records-in-minute-book",
         "specRequirementId": "REQ-founder-separation.file-records-in-minute-book",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-records-checklist#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Executed records assembled in the minute book",
@@ -371,6 +435,14 @@
       {
         "requirementId": "confirm-ip-confidentiality-survival",
         "specRequirementId": "REQ-founder-separation.confirm-ip-confidentiality-survival",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-ip-confidentiality-confirmation#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "CIIAA/confidentiality survival confirmed",
@@ -396,6 +468,14 @@
       {
         "requirementId": "obtain-stockholder-consent-when-required",
         "specRequirementId": "REQ-founder-separation.obtain-stockholder-consent-when-required",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-separation-stockholder-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Stockholder written consent obtained where a stockholder act is required",
@@ -443,6 +523,14 @@
       {
         "requirementId": "document-release-when-negotiated",
         "specRequirementId": "REQ-founder-separation.document-release-when-negotiated",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Mutual release included only for a negotiated buyback",

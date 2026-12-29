@@ -2,10 +2,10 @@
 jurisdiction: "California"
 slug: california
 countryCode: US
-content_packaged_at: "2026-12-27"
-law_checked_through: "2026-10-01"
+content_packaged_at: "2026-12-28"
+law_checked_through: "2026-12-28"
 human_reviewed_at: null
-next_review_due: "2027-03-30"
+next_review_due: "2027-06-26"
 canonicalUrl: https://openagreements.org/practice-guides/privacy/us/california
 license: CC BY 4.0
 stale: false
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/california · **Snapshot as of:** 2026-12-27 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/california · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
 
 # California Consumer Privacy Law (CCPA/CPRA): Data Privacy for Businesses[^about]
 
@@ -32,7 +32,7 @@ California data privacy law explained for businesses: who the CCPA and CPRA cove
 | **Summary** | A CCPA-covered business must post a compliant privacy policy, honor consumer rights and opt-out signals, put statutory terms in vendor contracts, and maintain reasonable security. A smaller commercial site may still owe a privacy policy under CalOPPA. |
 | **Main law** | Cal. Civ. Code § 1798.140(d)(1). |
 | **Privacy policy required?** | Yes — an online privacy policy with statutorily fixed contents, updated at least every 12 months |
-| **Who does it cover?** | For-profit businesses meeting a CCPA threshold (including the $26,625,000 revenue threshold effective January 1, 2025), plus qualifying affiliates, joint ventures, and voluntary certifiers |
+| **Who does it cover?** | For-profit businesses meeting a CCPA threshold (including the revenue threshold of $26,625,000 through December 31, 2026 and $28,488,750 from January 1, 2027), plus qualifying affiliates, joint ventures, and voluntary certifiers |
 | **Can consumers sue?** | Limited path |
 | **Privacy policy rule** | Policy contents fixed by law |
 | **Consent for sensitive data?** | Opt-out right or limits instead |
@@ -42,7 +42,7 @@ California data privacy law explained for businesses: who the CCPA and CPRA cove
 
 ## Which businesses does the CCPA cover? {#comprehensive-privacy-law-coverage}
 
-**Short answer.** The CCPA, as amended by the CPRA, generally covers a for-profit entity that does business in California, determines the purposes and means of processing consumers' personal information, and meets at least one statutory threshold. [^stat-140-business] The definition also covers certain commonly branded entities that control or are controlled by a covered business and with which that business shares consumers' personal information, qualifying joint ventures or partnerships, and entities that voluntarily certify compliance. [^stat-140-affiliates][^stat-140-joint-ventures][^stat-140-voluntary] For the revenue threshold, the [CPPA adjustment effective January 1, 2025](https://www.cppa.ca.gov/regulations/cpi_adjustment.html) sets $26,625,000.
+**Short answer.** The CCPA, as amended by the CPRA, generally covers a for-profit entity that does business in California, determines the purposes and means of processing consumers' personal information, and meets at least one statutory threshold. [^stat-140-business] The definition also covers certain commonly branded entities that control or are controlled by a covered business and with which that business shares consumers' personal information, qualifying joint ventures or partnerships, and entities that voluntarily certify compliance. [^stat-140-affiliates][^stat-140-joint-ventures][^stat-140-voluntary] For the revenue threshold, the [CPPA's inflation adjustment](https://www.cppa.ca.gov/regulations/cpi_adjustment.html) sets $26,625,000 for 2025 and 2026 and $28,488,750 from January 1, 2027.
 
 The revenue test is not the only threshold in paragraph (d)(1): that paragraph also covers entities that annually buy, sell, or share the personal information of 100,000 or more consumers or households, or derive 50 percent or more of annual revenue from selling or sharing personal information [^stat-140-business].
 
@@ -88,7 +88,7 @@ There are three thresholds to map against your operations. First, a risk assessm
 >
 > For a template privacy program, inventory now where automated tools drive significant decisions and where high-risk processing occurs. The documentation obligations are dated: ADMT compliance by January 1, 2027 and the first cybersecurity-audit reports and risk-assessment submissions from April 1, 2028 — so the records need to exist before those dates, not after [^reg-7121-timing].
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-10-01. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not California. This article synthesizes California primary law and is not legal advice from a California-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *California Consumer Privacy Law (CCPA/CPRA): Data Privacy for Businesses*, OpenAgreements (last updated October 1, 2026), https://openagreements.org/practice-guides/privacy/us/california.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not California. This article synthesizes California primary law and is not legal advice from a California-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *California Consumer Privacy Law (CCPA/CPRA): Data Privacy for Businesses*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/privacy/us/california.
 
 [^stat-140-business]: **Cal. Civ. Code § 1798.140** — "A sole proprietorship, partnership, limited liability company, corporation, association, or other legal entity that is organized or operated for the profit or financial benefit of its shareholders or other owners, that collects consumers’ personal information, or on the behalf of which such information is collected and that alone, or jointly with others, determines the purposes and means of the processing of consumers’ personal information, that does business in the State of California, and that satisfies one or more of the following thresholds: (A) As of January 1 of the calendar year, had annual gross revenues in excess of twenty-five million dollars ($25,000,000) in the preceding calendar year, as adjusted pursuant to subdivision (d) of Section 1798.199.95. (B) Alone or in combination, annually buys, sells, or shares the personal information of 100,000 or more consumers or households. (C) Derives 50 percent or more of its annual revenues from selling or sharing consumers’ personal information." *Cal. Civ. Code § 1798.140(d)(1).* <https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.140>
 

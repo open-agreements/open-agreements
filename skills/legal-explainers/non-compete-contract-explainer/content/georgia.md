@@ -2,7 +2,7 @@
 jurisdiction: "Georgia"
 slug: georgia
 countryCode: US
-content_packaged_at: "2026-12-27"
+content_packaged_at: "2026-12-28"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/georgia · **Snapshot as of:** 2026-12-27 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/georgia · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Georgia[^about]
 
@@ -49,7 +49,7 @@ The core enforcement rule appears in O.C.G.A. § 13-8-53(a). It permits a covena
 
 "Notwithstanding any other provision of this chapter, enforcement of contracts that restrict competition during the term of a restrictive covenant, so long as such restrictions are reasonable in time, geographic area, and scope of prohibited activities, shall be permitted."[^q1-grca-13-8-53a-reasonable]
 
-The party seeking to enforce a covenant carries the initial burden. O.C.G.A. § 13-8-55 requires the enforcing party to plead and prove a legitimate business interest, and only then does the burden shift to the worker.
+The party seeking to enforce a covenant carries the initial burden. O.C.G.A. § 13-8-55 requires the enforcing party to plead and prove a legitimate business interest. Once that party also makes a prima facie showing that the restraint complies with § 13-8-53, the burden shifts to the party opposing enforcement [^q1-grca-13-8-55-burden].
 
 "The person seeking enforcement of a restrictive covenant shall plead and prove the existence of one or more legitimate business interests justifying the restrictive covenant. If a person seeking enforcement of the restrictive covenant establishes by prima-facie evidence that the restraint is in compliance with the provisions of Code Section 13-8-53, then any person opposing enforcement has the burden of establishing that the contractually specified restraint does not comply with such requirements or that such covenant is unreasonable."[^q1-grca-13-8-55-burden]
 
@@ -111,20 +111,20 @@ The statute supports an implied-geography approach. O.C.G.A. § 13-8-56 supplies
 
 ## Are customer non-solicitation covenants treated differently in Georgia? {#customer-non-solicitation}
 
-**Short answer.** Yes. O.C.G.A. § 13-8-53(b) lets an employer restrict solicitation of customers with whom the employee had material contact, and it expressly says no geographic term is required. The Act defines material contact narrowly, focusing on customers the employee actually dealt with or learned about [^q5-grca-13-8-53b-customer][^q5-grca-13-8-51-material-contact].
+**Short answer.** Yes. O.C.G.A. § 13-8-53(b) lets an employer restrict solicitation of customers with whom the employee had material contact, including prospective customers the employer actively sought, and it expressly says no geographic term is required. Material contact covers those the employee dealt with, whose dealings the employee coordinated or supervised, about whom the employee obtained confidential information through the job, or sales or services to whom produced compensation for the employee. A two-year limit before termination applies only to that last route [^q5-grca-13-8-53b-customer][^q5-grca-13-8-51-material-contact].
 
 Customer non-solicitation provisions sit outside the employee-category gate and outside the express-geography question entirely. The statute allows them without a territory, so long as they are tied to material-contact customers and competitive products or services.
 
 "an employee may agree in writing for the benefit of an employer to refrain, for a stated period of time following termination, from soliciting, or attempting to solicit, directly or by assisting others, any business from any of such employer's customers, including actively seeking prospective customers, with whom the employee had material contact during his or her employment for purposes of providing products or services that are competitive with those provided by the employer's business. No express reference to geographic area or the types of products or services considered to be competitive shall be required in order for the restraint to be enforceable."[^q5-grca-13-8-53b-customer]
 
-The leverage in a customer non-solicit is the definition of *material contact*. O.C.G.A. § 13-8-51 limits it to customers the employee dealt with, supervised, learned confidential information about, or earned compensation from in the two years before termination.
+The leverage in a customer non-solicit is the definition of *material contact*. O.C.G.A. § 13-8-51 limits it to four connections. The two-year period applies only to the fourth, compensation [^q5-grca-13-8-51-material-contact].
 
 "'Material contact' means the contact between an employee and each customer or potential customer: (A) With whom or which the employee dealt on behalf of the employer; (B) Whose dealings with the employer were coordinated or supervised by the employee; (C) About whom the employee obtained confidential information in the ordinary course of business as a result of such employee's association with the employer; or (D) Who receives products or services authorized by the employer, the sale or provision of which results or resulted in compensation, commissions, or earnings for the employee within two years prior to the date of the employee's termination."[^q5-grca-13-8-51-material-contact]
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> A Georgia customer non-solicitation covenant reaches only material-contact customers, not the employer's entire customer base. O.C.G.A. § 13-8-53(b) confines these covenants to customers the employee actually dealt with and to competitive products or services, so a clause sweeping in the whole customer list is measured against the Act's reasonableness standard and exposed as overbroad [^q5-grca-13-8-53b-customer][^q5-grca-13-8-51-material-contact].
+> A Georgia customer non-solicitation covenant reaches only material-contact customers, not the employer's entire customer base. O.C.G.A. § 13-8-53(b) confines these covenants to customers with whom the employee had material contact, in any of the four ways § 13-8-51 lists, and to competitive products or services. A clause that expressly sweeps in the whole customer list goes further than that and is exposed as overbroad [^q5-grca-13-8-53b-customer][^q5-grca-13-8-51-material-contact].
 
 ## Are employee non-recruitment and no-hire covenants governed by the GRCA? {#employee-non-solicitation}
 

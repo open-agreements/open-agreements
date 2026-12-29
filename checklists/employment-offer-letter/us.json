@@ -94,6 +94,14 @@
       {
         "requirementId": "state-base-compensation",
         "specRequirementId": "REQ-labor-and-employment-law.employment-offer-letter.state-base-compensation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-employment-offer-letter#clause-base-compensation-and-payroll",
+            "type": "text/html",
+            "title": "Base Compensation and Payroll"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Base salary or hourly rate",
@@ -239,6 +247,14 @@
       {
         "requirementId": "state-exempt-classification",
         "specRequirementId": "REQ-labor-and-employment-law.employment-offer-letter.state-exempt-classification",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-employment-offer-letter#clause-base-compensation-and-payroll",
+            "type": "text/html",
+            "title": "Base Compensation and Payroll"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Exempt classification stated in the letter",
@@ -290,6 +306,14 @@
       {
         "requirementId": "describe-pay-on-salary-basis",
         "specRequirementId": "REQ-labor-and-employment-law.employment-offer-letter.describe-pay-on-salary-basis",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-employment-offer-letter#clause-base-compensation-and-payroll",
+            "type": "text/html",
+            "title": "Base Compensation and Payroll"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Salary described on a salary basis",
@@ -375,6 +399,14 @@
       {
         "requirementId": "reserve-right-to-reclassify",
         "specRequirementId": "REQ-labor-and-employment-law.employment-offer-letter.reserve-right-to-reclassify",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-employment-offer-letter#clause-wage-and-hour-classification",
+            "type": "text/html",
+            "title": "Wage-and-Hour Classification"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Reserved right to reclassify",
@@ -605,6 +637,14 @@
       {
         "requirementId": "describe-equity-award",
         "specRequirementId": "REQ-labor-and-employment-law.employment-offer-letter.describe-equity-award",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-employment-offer-letter#clause-equity-opportunity",
+            "type": "text/html",
+            "title": "Equity Opportunity"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Equity award subject to board approval and plan",
@@ -1140,6 +1180,14 @@
       {
         "requirementId": "cross-reference-dtsa-notice",
         "specRequirementId": "REQ-labor-and-employment-law.employment-offer-letter.cross-reference-dtsa-notice",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-employment-offer-letter#clause-policies-confidentiality-and-company-property",
+            "type": "text/html",
+            "title": "Policies, Confidentiality, and Company Property"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Cross-reference to the companion agreement's notice",
@@ -1180,6 +1228,14 @@
       {
         "requirementId": "carve-out-nlra-activity-from-letter-confidentiality",
         "specRequirementId": "REQ-labor-and-employment-law.employment-offer-letter.carve-out-nlra-activity-from-letter-confidentiality",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-employment-offer-letter#clause-policies-confidentiality-and-company-property",
+            "type": "text/html",
+            "title": "Policies, Confidentiality, and Company Property"
+          }
+        ],
         "requirementLevel": "MUST NOT",
         "sourceFootnotes": [],
         "requirementLabel": "Pay-discussion carve-out",

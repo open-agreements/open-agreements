@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: WIP: second January batch (4f0ad6d)
+
 ## 2026-12-23
 * **Update**: content: correct live errors in New York wages, Connecticut and Colorado privacy, Florida and Pennsylvania non-competes (34359ca)
 * **Update**: content: review round 1 corrections for Maryland, Pennsylvania, Greenland and Australia (4615002)

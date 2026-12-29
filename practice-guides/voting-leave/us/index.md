@@ -9,7 +9,15 @@
 * [Time off to vote in California](california.md) - Paid time to vote in statewide elections, shift timing and notice requirements.
 * [Time off to vote in Colorado](colorado.md) - Which schedules qualify for paid voting leave, when leave can be taken and when notice is due.
 * [Time off to vote in Connecticut](connecticut.md) - What Connecticut’s expired voting-leave rule means for scheduling work around an election today.
+* [Time off to vote in Delaware](delaware.md) - Delaware protects voters from coercion and has separate rules for election officers and covered state workers.
+* [Time off to vote in Florida](florida.md) - Florida polling hours, early voting and protection from employer threats over voting.
+* [Time off to vote in Georgia](georgia.md) - Registered Georgia employees can request up to two hours of necessary time off for advance in-person or election-day voting.
+* [Time off to vote in Hawaiʻi](hawaii.md) - What the repeal of Hawaiʻi’s voting-leave rule means for your work schedule and ballot.
+* [Time off to vote in Idaho](idaho.md) - In Idaho, a shift that overlaps polling hours does not automatically bring paid voting leave. State executive-branch employees and University of Idaho employees have specific scheduling options.
 * [Time off to vote in Illinois](illinois.md) - How an Illinois employee’s schedule and advance request affect time off and pay for voting on election day. Illinois and applicable federal law.
+* [Time off to vote in Indiana](indiana.md) - Can you leave work if your shift covers polling hours? Learn what Indiana private employees can expect about time off, pay and notice, and when public-employment rules apply.
+* [Time off to vote in Iowa](iowa.md) - Iowa voting leave depends on the hours your shift leaves free while the polls are open and when you request time off.
+* [Time off to vote in Kansas](kansas.md) - Use your shift and polling hours to work out how much paid time Kansas law allows, who schedules it, and when to ask for it.
 * [Time off to vote in New Jersey](new-jersey.md) - New Jersey voting leave, polling hours, proposed paid leave and protections against interference.
 * [Time off to vote in New York](new-york.md) - A registered voter’s shift and the hours the polls are open determine eligibility for voting leave, the amount of paid time and the notice deadline.
 * [Time off to vote in Texas](texas.md) - When a Texas work schedule qualifies for time to vote and when the employer must pay for that time.

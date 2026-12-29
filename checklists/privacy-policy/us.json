@@ -55,7 +55,7 @@
       "description": "Review a U.S. privacy policy against identity and contact disclosures, data uses, consumer rights, opt-outs, consent, and maintenance; pair it with the applicable state law, including California CCPA/CPRA requirements.",
       "eyebrow": "Reviewer Checklist",
       "coverage": "Jurisdiction-neutral (US)",
-      "lastReviewed": "2026-12-22",
+      "lastReviewed": "2026-12-28",
       "license": "CC BY 4.0",
       "authors": [
         "steven-obiajulu"
@@ -420,6 +420,17 @@
             "proposition": "For requests to know, delete or correct, a business that operates exclusively online and has a direct relationship with the consumer from whom it collects personal information need only provide an email address. Other covered businesses must offer at least two designated methods, including a toll-free number, and must take requests through their website if they have one.",
             "verbatimQuote": "(1) (A) Make available to consumers two or more designated methods for submitting requests for information required to be disclosed pursuant to Sections 1798.110 and 1798.115, or requests for deletion or correction pursuant to Sections 1798.105 and 1798.106, respectively, including, at a minimum, a toll-free telephone number. A business that operates exclusively online and has a direct relationship with a consumer from whom it collects personal information shall only be required to provide an email address for submitting requests for information required to be disclosed pursuant to Sections 1798.110 and 1798.115, or for requests for deletion or correction pursuant to Sections 1798.105 and 1798.106, respectively. (B) If the business maintains an internet website, make the internet website available to consumers to submit requests for information required to be disclosed pursuant to Sections 1798.110 and 1798.115, or requests for deletion or correction pursuant to Sections 1798.105 and 1798.106, respectively.",
             "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-request-methods-minimum"
+          },
+          {
+            "sourceId": "ca-ccpa-regs-website-request-method",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "Cal. Code Regs. tit. 11, § 7020",
+            "citation": "Cal. Code Regs. tit. 11, § 7020(b).",
+            "url": "https://cppa.ca.gov/regulations/pdf/cppa_regs.pdf",
+            "proposition": "A business outside the email-only rule for exclusively online businesses must offer at least two request methods, including a toll-free number, and must take requests through its website if it has one.",
+            "verbatimQuote": "(b) A business that does not fit the description in subsection (a) shall provide two or more designated methods for submitting requests to delete, requests to correct, and requests to know. One of those methods must be a toll-free telephone number. If the business maintains an internet website, one of the methods for submitting these requests shall be through its website, such as through a webform.",
+            "anchor": "https://openagreements.org/checklists/privacy-policy/us#src-ca-ccpa-regs-website-request-method"
           }
         ]
       },

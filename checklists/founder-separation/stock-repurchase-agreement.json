@@ -74,6 +74,14 @@
       {
         "requirementId": "identify-parties-and-rspa",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.identify-parties-and-rspa",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Company, founder, shares, and governing RSPA identified",
@@ -99,6 +107,14 @@
       {
         "requirementId": "recite-timely-election",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.recite-timely-election",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#clause-repurchase-and-cancellation",
+            "type": "text/html",
+            "title": "Repurchase and Cancellation of Shares"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Termination date and timely window exercise recited",
@@ -112,6 +128,14 @@
       {
         "requirementId": "state-price-and-consideration",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.state-price-and-consideration",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#clause-repurchase-and-cancellation",
+            "type": "text/html",
+            "title": "Repurchase and Cancellation of Shares"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Per-share and aggregate price and consideration stated",
@@ -125,6 +149,14 @@
       {
         "requirementId": "comply-with-surplus-limit",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.comply-with-surplus-limit",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#clause-repurchase-and-cancellation",
+            "type": "text/html",
+            "title": "Repurchase and Cancellation of Shares"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Consistent with the § 160 capital-impairment limit",
@@ -161,6 +193,14 @@
       {
         "requirementId": "transfer-and-cancellation-mechanics",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.transfer-and-cancellation-mechanics",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#clause-repurchase-and-cancellation",
+            "type": "text/html",
+            "title": "Repurchase and Cancellation of Shares"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Transfer, cancellation, and records mechanics provided",
@@ -197,6 +237,14 @@
       {
         "requirementId": "include-release-only-when-negotiated",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.include-release-only-when-negotiated",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#clause-mutual-release",
+            "type": "text/html",
+            "title": "Mutual Release of Claims"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Release included only for a negotiated buyback, with carve-outs",
@@ -222,6 +270,14 @@
       {
         "requirementId": "scope-release-to-parties",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.scope-release-to-parties",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#clause-mutual-release",
+            "type": "text/html",
+            "title": "Mutual Release of Claims"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Release scoped to claims the parties actually hold",
@@ -235,6 +291,14 @@
       {
         "requirementId": "preserve-continuing-obligations",
         "specRequirementId": "REQ-founder-separation.stock-repurchase-agreement.preserve-continuing-obligations",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-founder-stock-repurchase-agreement#clause-mutual-release",
+            "type": "text/html",
+            "title": "Mutual Release of Claims"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Surviving CIIAA/confidentiality obligations not released",

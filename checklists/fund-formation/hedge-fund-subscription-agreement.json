@@ -137,6 +137,14 @@
       {
         "requirementId": "join-the-partnership-agreement-on-admission",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.join-the-partnership-agreement-on-admission",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-admission-and-partnership-agreement",
+            "type": "text/html",
+            "title": "Admission and the Partnership Agreement"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Admission and joinder to the partnership agreement, which governs conflicts",
@@ -209,6 +217,14 @@
       {
         "requirementId": "state-the-subscription-deadlines-and-funding",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.state-the-subscription-deadlines-and-funding",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-delivery-and-payment",
+            "type": "text/html",
+            "title": "Delivery and Payment"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Document and funding deadlines stated, with funds from the investor's own account",
@@ -270,6 +286,14 @@
       {
         "requirementId": "use-the-partnership-agreement-terms",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.use-the-partnership-agreement-terms",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-definitions",
+            "type": "text/html",
+            "title": "Definitions"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Shared deal terms taken from the partnership agreement",
@@ -471,6 +495,14 @@
       {
         "requirementId": "match-the-partnership-agreement-eligibility-screens",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.match-the-partnership-agreement-eligibility-screens",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-eligibility-and-questionnaire",
+            "type": "text/html",
+            "title": "Eligibility and the Questionnaire"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Every admission condition in the partnership agreement has a matching representation",
@@ -509,6 +541,14 @@
       {
         "requirementId": "collect-beneficial-owner-count-information",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.collect-beneficial-owner-count-information",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-accuracy-and-updates",
+            "type": "text/html",
+            "title": "Accuracy and Updates"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Facts needed to count beneficial owners under Section 3(c)(1)",
@@ -665,6 +705,14 @@
       {
         "requirementId": "collect-anti-money-laundering-information",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.collect-anti-money-laundering-information",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-anti-money-laundering-and-sanctions",
+            "type": "text/html",
+            "title": "Anti-Money Laundering and Sanctions"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Identity, beneficial ownership, sanctions, and source-of-funds information",
@@ -737,6 +785,14 @@
       {
         "requirementId": "collect-new-issue-status",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.collect-new-issue-status",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-new-issue-eligibility",
+            "type": "text/html",
+            "title": "New Issue Eligibility"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "IPO eligibility: FINRA Rule 5130 and 5131 status collected before the fund buys IPO shares",
@@ -959,6 +1015,14 @@
       {
         "requirementId": "cap-the-investor-indemnity",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.cap-the-investor-indemnity",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-limited-indemnity",
+            "type": "text/html",
+            "title": "Limited Indemnity"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Investor indemnity limited to untrue representations and capped",
@@ -1020,6 +1084,14 @@
       {
         "requirementId": "leave-investor-concessions-to-side-letters",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.leave-investor-concessions-to-side-letters",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-general-provisions",
+            "type": "text/html",
+            "title": "General Provisions"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Fund-side representations and investor-specific terms left to side letters",
@@ -1046,6 +1118,14 @@
       {
         "requirementId": "adjust-for-a-non-us-investment-manager",
         "specRequirementId": "REQ-fund-formation.hedge-fund-subscription-agreement.adjust-for-a-non-us-investment-manager",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-hedge-fund-subscription-agreement#clause-offering-documents-and-information",
+            "type": "text/html",
+            "title": "Offering Documents and Information"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Manager outside the United States: documents reflect its adviser status",
