@@ -120,11 +120,11 @@ fields:
     requirement_id: REQ-labor-and-employment-law.restrictive-covenant-agreement.georgia.keep-duration-within-relationship-presumption-windows
   - name: covered_customer_period
     type: string
-    description: Lookback period for determining which customers count as material-contact customers under the Georgia Restrictive Covenants Act.
+    description: Contractual lookback period that limits which material-contact customers the covenant covers. It is narrower than the Georgia Restrictive Covenants Act requires.
     display_label: Covered Customer Period
     default: 2 years
     section: Customer Non-Solicitation
-    default_value_rationale: Georgia law defines material contact to include customers from whom the employee earned compensation within two years before termination, so the lookback tracks the statutory period.
+    default_value_rationale: Georgia law sets a two-year limit only for customers whose business produced compensation for the employee. The template applies the same two years to every kind of material contact, which is a narrower covenant than the Act allows.
     rationale_source: legislation
     requirement_id: REQ-labor-and-employment-law.restrictive-covenant-agreement.georgia.anchor-customer-nonsolicit-to-material-contact
   - name: noncompete_included

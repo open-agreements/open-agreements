@@ -7,16 +7,19 @@ description: >-
   8-2-113: confidentiality and trade-secret protection with the statutory
   general-skills and protected-disclosure carve-outs, an employee
   non-solicitation covenant, a customer non-solicitation covenant gated on sixty
-  percent of the highly compensated worker threshold ($78,008.40 for 2026), and
+  percent of the highly compensated worker threshold ($80,816.40 for 2027), and
   an optional non-compete gated on the highly compensated worker threshold
-  ($130,014 for 2026) and tied to trade-secret protection. Both earnings gates
+  ($134,694 for 2027) and tied to trade-secret protection. Both earnings gates
   run at signing and at enforcement. The agreement flags the separate, signed
-  14-day advance-notice document the statute requires, excludes restrictive
-  covenants for health-care providers under S.B. 25-083 with the
-  patient-communication protections, keeps Colorado law and a Colorado forum for
-  Colorado-based workers, and drafts each covenant within its enforceable scope
-  rather than relying on discretionary judicial reformation. Drafted as a
-  starting point for licensed counsel review.
+  notice the statute requires (for a prospective worker, before the worker
+  accepts the offer; for a current worker, at least 14 days before the earlier
+  of the covenant's effective date or the effective date of the added
+  compensation or changed terms given for it), excludes restrictive covenants
+  for health-care providers under S.B. 25-083 with the patient-communication
+  protections, keeps Colorado law and a Colorado forum for Colorado-based
+  workers, and drafts each covenant within its enforceable scope rather than
+  relying on discretionary judicial reformation. Drafted as a starting point for
+  licensed counsel review.
 source_url: >-
   https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-colorado
 version: 0.1.0
@@ -127,13 +130,13 @@ fields:
       Division of Labor Standards and Statistics resets the highly compensated
       worker threshold annually through the PAY CALC Order; the controlling
       figure is the greater of the August 10, 2022 amount or the amount in
-      effect when the covenant is executed. The default is the 2026 figure;
-      replace it with the figure for the execution year.
+      effect when the covenant is executed. The default is the 2027 figure;
+      replace it with the figure for the execution year if later.
     display_label: Highly Compensated Worker Threshold
-    default: '$130,014'
+    default: '$134,694'
     section: Colorado Statutory Gates
     default_value_rationale: >-
-      $130,014 is the 2026 highly compensated worker threshold set by the 2026
+      $134,694 is the 2027 highly compensated worker threshold set by the 2027
       PAY CALC Order. The Division resets it annually, so counsel should confirm
       the figure for the covenant's execution year.
     rationale_source: regulation
@@ -145,15 +148,16 @@ fields:
     description: >-
       Annualized cash compensation figure that gates the customer non-solicit,
       equal to sixty percent of the highly compensated worker threshold. The
-      default is the 2026 derived figure; replace it with sixty percent of the
-      threshold for the execution year.
+      default is the 2027 derived figure; replace it with sixty percent of the
+      threshold for the execution year if later.
     display_label: Customer Non-Solicit Threshold
-    default: '$78,008.40'
+    default: '$80,816.40'
     section: Colorado Statutory Gates
     default_value_rationale: >-
-      $78,008.40 is sixty percent of the 2026 highly compensated worker
-      threshold of $130,014. The PAY CALC Order does not state this figure, so
-      confirm the current-year derived amount before using the covenant.
+      $80,816.40 is sixty percent of the 2027 highly compensated worker
+      threshold of $134,694. The PAY CALC Order does not state this figure, so
+      confirm the derived amount for the execution year before using the
+      covenant.
     rationale_source: legislation
     requirement_id: >-
       REQ-labor-and-employment-law.restrictive-covenant-agreement.colorado.gate-customer-nonsolicit-by-sixty-percent-earnings-threshold
