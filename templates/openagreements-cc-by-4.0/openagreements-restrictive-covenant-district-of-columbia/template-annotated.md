@@ -75,7 +75,7 @@ Duration
 
 [[Covered Employees]] means employees with whom Employee worked or whom Employee managed during the 12 months before termination of employment.
 
-[[Highly Compensated Employee]] means an employee, other than a broadcast employee, who is reasonably expected to earn from Employer in a consecutive 12-month period, or who earned from Employer in the preceding consecutive 12-month period, compensation at or above the Minimum Qualifying Annual Compensation listed in Cover Terms, as required by D.C. Code § 32-581.01(10). A broadcast employee — an on- or off-air creator for a broadcaster — is excluded from this category.
+[[Highly Compensated Employee]] means an employee, other than a broadcast employee, who is reasonably expected to earn from Employer in a consecutive 12-month period, or who earned from Employer in the consecutive 12-month period preceding the date on which the proposed term of non-competition is to begin, compensation at or above the Minimum Qualifying Annual Compensation listed in Cover Terms, as required by D.C. Code § 32-581.01(10). A broadcast employee — an on- or off-air creator for a broadcaster — is excluded from this category.
 
 [[Medical Specialist]] means a Highly Compensated Employee engaged primarily in the delivery of medical services who holds a license to practice medicine, is a physician, has completed a medical residency, and receives total compensation at or above the Medical Specialist Minimum Compensation listed in Cover Terms, as defined in D.C. Code § 32-581.01(12).
 
@@ -95,7 +95,7 @@ Employer and Employee acknowledge that each restrictive covenant in this agreeme
 
 ### Regime and Worker Classification
 
-Any Non-Competition covenant in this agreement does not apply unless Employee's compensation equals or exceeds $162,164 and Employee satisfies the objective work-location conditions stated in this agreement. The confidentiality, non-solicitation, and non-disparagement obligations below do not depend on those conditions.
+Any Non-Competition covenant in this agreement does not apply unless Employee is a Highly Compensated Employee and satisfies the objective work-location conditions stated in this agreement. The Minimum Qualifying Annual Compensation is the minimum qualifying annual compensation that applies to Employee under D.C. Code § 32-581.01(13), as published by the D.C. Department of Employment Services for the calendar year in which this Agreement is signed. The confidentiality, non-solicitation, and non-disparagement obligations below do not depend on those conditions.
 
 ### Timing, Consideration, and Advance Delivery
 
@@ -125,7 +125,7 @@ During the Restricted Period, Employee must not Solicit the business of any Cove
 
 ### Non-Competition
 
-During the Restricted Period, Employee must not perform work for another for pay in a Competitive Business, or operate Employee's own Competitive Business, within the Restricted Territory. This covenant does not apply unless Employee's compensation equals or exceeds $162,164. The restriction is limited to the services, roles, industry, or competing entities set out in Cover Terms under Competitive Business and any Specified Competitors, and to the Restricted Territory. The restriction may not exceed 365 calendar days from separation, or 730 calendar days if Employee is a Medical Specialist.
+During the Restricted Period, Employee must not perform work for another for pay in a Competitive Business, or operate Employee's own Competitive Business, within the Restricted Territory. This covenant does not apply unless Employee is a Highly Compensated Employee. The restriction is limited to the services, roles, industry, or competing entities set out in Cover Terms under Competitive Business and any Specified Competitors, and to the Restricted Territory. The restriction may not exceed 365 calendar days from separation, or 730 calendar days if Employee is a Medical Specialist.
 
 ### Named-Competitor Narrowing
 

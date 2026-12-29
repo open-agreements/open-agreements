@@ -142,7 +142,7 @@ During the Restricted Period, Employee must not Solicit the business of any Cove
 
 ### No Business with Covered Customers
 
-During the Restricted Period, Employee must not accept, service, or do business with any Covered Customer, regardless of who initiates contact.
+During the Restricted Period, Employee must not accept, service, or do business with any Covered Customer, except a Covered Customer who initiates contact with Employee and whom Employee did not Solicit.
 
 ### Non-Competition
 

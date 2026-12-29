@@ -22600,7 +22600,7 @@
       "tier": "internal",
       "display_name": "Employee Restrictive Covenant (Colorado)",
       "category": "non-compete",
-      "description": "Colorado-specific employee restrictive covenant agreement built for C.R.S. § 8-2-113: confidentiality and trade-secret protection with the statutory general-skills and protected-disclosure carve-outs, an employee non-solicitation covenant, a customer non-solicitation covenant gated on sixty percent of the highly compensated worker threshold ($78,008.40 for 2026), and an optional non-compete gated on the highly compensated worker threshold ($130,014 for 2026) and tied to trade-secret protection. Both earnings gates run at signing and at enforcement. The agreement flags the separate, signed 14-day advance-notice document the statute requires, excludes restrictive covenants for health-care providers under S.B. 25-083 with the patient-communication protections, keeps Colorado law and a Colorado forum for Colorado-based workers, and drafts each covenant within its enforceable scope rather than relying on discretionary judicial reformation. Drafted as a starting point for licensed counsel review.",
+      "description": "Colorado-specific employee restrictive covenant agreement built for C.R.S. § 8-2-113: confidentiality and trade-secret protection with the statutory general-skills and protected-disclosure carve-outs, an employee non-solicitation covenant, a customer non-solicitation covenant gated on sixty percent of the highly compensated worker threshold ($80,816.40 for 2027), and an optional non-compete gated on the highly compensated worker threshold ($134,694 for 2027) and tied to trade-secret protection. Both earnings gates run at signing and at enforcement. The agreement flags the separate, signed notice the statute requires (for a prospective worker, before the worker accepts the offer; for a current worker, at least 14 days before the earlier of the covenant's effective date or the effective date of the added compensation or changed terms given for it), excludes restrictive covenants for health-care providers under S.B. 25-083 with the patient-communication protections, keeps Colorado law and a Colorado forum for Colorado-based workers, and drafts each covenant within its enforceable scope rather than relying on discretionary judicial reformation. Drafted as a starting point for licensed counsel review.",
       "license": "CC-BY-4.0",
       "source_url": "https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-colorado",
       "source": "OpenAgreements",
@@ -23464,7 +23464,7 @@
       "tier": "internal",
       "display_name": "Employee Restrictive Covenant (District of Columbia)",
       "category": "non-compete",
-      "description": "District of Columbia employee restrictive covenant agreement built for the Ban on Non-Compete Agreements Amendment Act of 2020 (D.C. Code §§ 32-581.01–.04b): confidentiality and trade-secret protection with the statutory information carve-out, an employee non-solicitation covenant, a customer non-solicitation covenant, and an optional non-compete confined to a highly compensated employee. A highly compensated employee is one at or above the annually indexed minimum qualifying annual compensation ($162,164 for most employees in 2026; $270,274 for a medical specialist). The non-compete recites every § 32-581.03(a) validity gate: a stated functional scope and geographic limits, a term of no more than 365 calendar days from separation (730 for a medical specialist), and delivery of the covenant in writing at least 14 days in advance, with the prescribed statutory notice and the workplace-policy disclosure flagged as companion writings. For a covered employee below the threshold the covenant is banned and void as a matter of law, so the template omits it by default and never relies on judicial reformation to cure overbreadth. Drafted as a starting point for licensed counsel review.",
+      "description": "District of Columbia employee restrictive covenant agreement built for the Ban on Non-Compete Agreements Amendment Act of 2020 (D.C. Code §§ 32-581.01–.04b): confidentiality and trade-secret protection with the statutory information carve-out, an employee non-solicitation covenant, a customer non-solicitation covenant, and an optional non-compete confined to a highly compensated employee. A highly compensated employee is one at or above the annually indexed minimum qualifying annual compensation (published by the D.C. Department of Employment Services for each calendar year, with a higher amount for a medical specialist). The non-compete recites every § 32-581.03(a) validity gate: a stated functional scope and geographic limits, a term of no more than 365 calendar days from separation (730 for a medical specialist), and delivery of the covenant in writing at least 14 days in advance, with the prescribed statutory notice and the workplace-policy disclosure flagged as companion writings. For a covered employee below the threshold the covenant is banned and void as a matter of law, so the template omits it by default and never relies on judicial reformation to cure overbreadth. Drafted as a starting point for licensed counsel review.",
       "license": "CC-BY-4.0",
       "source_url": "https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-district-of-columbia",
       "source": "OpenAgreements",
@@ -23560,10 +23560,10 @@
           "type": "string",
           "required": false,
           "section": "District of Columbia Statutory Gates",
-          "description": "Minimum qualifying annual compensation the worker must earn to be a highly compensated employee who may be bound by a non-compete. The statutory base is $150,000, adjusted upward each year for inflation; the Department of Employment Services publishes the current figure. The default is the 2026 figure; replace it with the figure for the year the covenant is proposed.",
+          "description": "Minimum qualifying annual compensation the worker must earn to be a highly compensated employee who may be bound by a non-compete. The statutory base is $150,000, adjusted upward each year for inflation; the Department of Employment Services publishes the current figure. The amount resets each January 1. The default refers to the amount published for the year of signing; replace it with that figure once the Department publishes it.",
           "display_label": "Minimum Qualifying Annual Compensation",
-          "default": "$162,164",
-          "default_value_rationale": "$162,164 is the 2026 minimum qualifying annual compensation published in the D.C. Department of Employment Services Public Notice on the Prohibition on Non-Compete Clauses (Jan. 1, 2026). The statute indexes this figure to inflation each year, so counsel should confirm the published figure for the year the covenant is proposed rather than relying on the $150,000 statutory base."
+          "default": "the minimum qualifying annual compensation that applies to Employee under D.C. Code § 32-581.01(13), as published by the D.C. Department of Employment Services for the calendar year in which this Agreement is signed",
+          "default_value_rationale": "For reference, $162,164 was the 2026 minimum qualifying annual compensation published in the D.C. Department of Employment Services Public Notice on the Prohibition on Non-Compete Clauses (Jan. 1, 2026). The statute indexes this figure to inflation each year, so counsel should confirm the published figure for the year the covenant is proposed rather than relying on the $150,000 statutory base."
         },
         {
           "name": "confidentiality_trade_secret_duration",
@@ -24206,10 +24206,10 @@
           "type": "string",
           "required": false,
           "section": "Customer Non-Solicitation",
-          "description": "Lookback period for determining which customers count as material-contact customers under the Georgia Restrictive Covenants Act.",
+          "description": "Contractual lookback period that limits which material-contact customers the covenant covers. It is narrower than the Georgia Restrictive Covenants Act requires.",
           "display_label": "Covered Customer Period",
           "default": "2 years",
-          "default_value_rationale": "Georgia law defines material contact to include customers from whom the employee earned compensation within two years before termination, so the lookback tracks the statutory period."
+          "default_value_rationale": "Georgia law sets a two-year limit only for customers whose business produced compensation for the employee. The template applies the same two years to every kind of material contact, which is a narrower covenant than the Act allows."
         },
         {
           "name": "noncompete_included",
@@ -24934,7 +24934,7 @@
       "tier": "internal",
       "display_name": "Employee Restrictive Covenant (Illinois)",
       "category": "non-compete",
-      "description": "Illinois-specific employee restrictive covenant agreement built for the Illinois Freedom to Work Act (820 ILCS 90): confidentiality and trade-secret protection, customer and employee non-solicitation gated on the $45,000 earnings floor, an optional non-compete gated on the $75,000 earnings floor, the written counsel advisal and 14-day review notice, an adequate-consideration recital, protected-worker exclusions, and discretionary judicial reformation. Drafted as a starting point for licensed counsel review.",
+      "description": "Illinois-specific employee restrictive covenant agreement built for the Illinois Freedom to Work Act (820 ILCS 90): confidentiality and trade-secret protection, customer and employee non-solicitation gated on the $47,500 earnings floor, an optional non-compete gated on the $80,000 earnings floor, the written counsel advisal and 14-day review notice, an adequate-consideration recital, protected-worker exclusions, and discretionary judicial reformation. Drafted as a starting point for licensed counsel review.",
       "license": "CC-BY-4.0",
       "source_url": "https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-illinois",
       "source": "OpenAgreements",
@@ -25100,10 +25100,10 @@
           "type": "boolean",
           "required": false,
           "section": "Non-Competition",
-          "description": "Whether the non-competition covenant is included. Under the Illinois Freedom to Work Act a non-compete is enforceable only if Employee's actual or expected annualized earnings exceed $75,000 and the covenant is ancillary to a valid employment relationship, supported by adequate consideration, and no greater than required to protect a legitimate business interest judged on the totality of the circumstances; this template recites that basis and keeps the duration within a commonly enforced range.",
+          "description": "Whether the non-competition covenant is included. Under the Illinois Freedom to Work Act a non-compete is enforceable only if Employee's actual or expected annualized earnings exceed $80,000 (the floor for covenants signed from January 1, 2027) and the covenant is ancillary to a valid employment relationship, supported by adequate consideration, and no greater than required to protect a legitimate business interest judged on the totality of the circumstances; this template recites that basis and keeps the duration within a commonly enforced range.",
           "display_label": "Non-Competition Included",
           "default": "false",
-          "default_value_rationale": "Conservative default. Non-competes are the most heavily scrutinized covenant; include only after confirming Employee meets the $75,000 earnings threshold, the covenant is supported by adequate consideration, a legitimate business interest exists under Illinois' totality-of-the-circumstances test, and the 14-day advance-notice and attorney-review requirements are satisfied."
+          "default_value_rationale": "Conservative default. Non-competes are the most heavily scrutinized covenant; include only after confirming Employee's earnings exceed the $80,000 threshold, the covenant is supported by adequate consideration, a legitimate business interest exists under Illinois' totality-of-the-circumstances test, and the 14-day advance-notice and attorney-review requirements are satisfied."
         },
         {
           "name": "noncompete_duration",
@@ -34876,7 +34876,7 @@
       "tier": "internal",
       "display_name": "Employee Restrictive Covenant (Washington)",
       "category": "non-compete",
-      "description": "Employee restrictive covenant agreement for Washington State, built for chapter 49.62 RCW as amended by SSB 5935 (effective 2024): confidentiality and trade-secret protection, customer and employee non-solicitation held to the statutory solicitation-only definition, and an optional non-compete gated on the inflation-adjusted earnings threshold ($126,858.83 for employees / $317,147.09 for independent contractors in 2026 per the Department of Labor & Industries), the at-hire written disclosure or post-hire independent consideration requirement, the eighteen-month duration presumption, and the layoff garden-leave-pay condition. Governing law, venue, and choice of law are locked to Washington for Washington-based workers under RCW 49.62.050, and the agreement flags the June 30, 2027 near-total ban under ESHB 1155 and the October 1, 2027 deadline for employers to make reasonable efforts to give written notice to affected employees and independent contractors that their non-competes are void and unenforceable. Because RCW 49.62.080(3) penalizes judicial reformation until ESHB 1155 deletes that penalty effective June 30, 2027, each covenant is drawn to the minimum the legitimate interest requires. Drafted as a starting point for licensed counsel review.",
+      "description": "Employee restrictive covenant agreement for Washington State, built for chapter 49.62 RCW as amended by SSB 5935 (effective 2024): confidentiality and trade-secret protection, customer and employee non-solicitation held to the statutory solicitation-only definition, and an optional non-compete gated on the inflation-adjusted earnings threshold ($131,326.59 for employees / $328,316.49 for independent contractors through June 29, 2027, per the Department of Labor & Industries), the at-hire written disclosure or post-hire independent consideration requirement, the eighteen-month duration presumption, and the layoff garden-leave-pay condition. Governing law, venue, and choice of law are locked to Washington for Washington-based workers under RCW 49.62.050, and the agreement flags the June 30, 2027 near-total ban under ESHB 1155 and the October 1, 2027 deadline for employers to make reasonable efforts to give written notice to affected employees and independent contractors that their non-competes are void and unenforceable. Because RCW 49.62.080(3) penalizes judicial reformation until ESHB 1155 deletes that penalty effective June 30, 2027, each covenant is drawn to the minimum the legitimate interest requires. Drafted as a starting point for licensed counsel review.",
       "license": "CC-BY-4.0",
       "source_url": "https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-washington",
       "source": "OpenAgreements",
@@ -35086,6 +35086,16 @@
           "display_label": "Specified Competitors",
           "default": "",
           "default_value_rationale": null
+        },
+        {
+          "name": "washington_earnings_threshold",
+          "type": "string",
+          "required": false,
+          "section": "Non-Competition",
+          "description": "Washington only. The inflation-adjusted annualized earnings floor the worker's earnings from the party seeking enforcement must exceed for the non-compete to be enforceable, as adjusted annually and published by the Department of Labor & Industries. Recited in the Washington threshold clause so the condition is testable on the face of the document. Employee earnings are annualized as of the date enforcement is sought or, if earlier, the date of separation. Independent contractor earnings are payments reported on Form 1099-MISC, tested per year. Non-competes end as an option on June 30, 2027.",
+          "display_label": "Earnings Threshold (Washington)",
+          "default": "$131,326.59 for an employee (or $328,316.49 for an independent contractor), as adjusted under RCW 49.62.040 and applicable through June 29, 2027",
+          "default_value_rationale": "The default recites the thresholds published by the Department of Labor & Industries for January through June 2027. For an employee, earnings are annualized and calculated as of the earlier of the date enforcement is sought or the date of separation, not the date of signing; the statute states no such measuring date for an independent contractor. The option ends on June 30, 2027, when ESHB 1155 makes non-competes void regardless of earnings; proceedings commenced before that date remain governed by the prior law."
         },
         {
           "name": "washington_consideration",

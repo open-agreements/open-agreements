@@ -209,7 +209,7 @@ A Georgia covenant does not fail merely for lack of an express territory, and on
 
 ### Material-contact customers
 
-A Georgia customer non-solicitation covenant reaches only material-contact customers, not the employer's entire customer base. O.C.G.A. § 13-8-53(b) confines these covenants to customers the employee actually dealt with and to competitive products or services, so a clause sweeping in the whole customer list is measured against the Act's reasonableness standard and exposed as overbroad.
+A Georgia customer non-solicitation covenant reaches only material-contact customers, not the employer's entire customer base. O.C.G.A. § 13-8-53(b) confines these covenants to customers with whom the employee had material contact, in any of the four ways § 13-8-51 lists, and to competitive products or services. A clause that expressly sweeps in the whole customer list goes further than that and is exposed as overbroad.
 
 ### Employee non-recruitment covenants under the Act
 

@@ -3,7 +3,23 @@ template_id: openagreements-restrictive-covenant-district-of-columbia
 name: Employee Restrictive Covenant (District of Columbia)
 category: non-compete
 description: >-
-  District of Columbia employee restrictive covenant agreement built for the Ban on Non-Compete Agreements Amendment Act of 2020 (D.C. Code §§ 32-581.01–.04b): confidentiality and trade-secret protection with the statutory information carve-out, an employee non-solicitation covenant, a customer non-solicitation covenant, and an optional non-compete confined to a highly compensated employee. A highly compensated employee is one at or above the annually indexed minimum qualifying annual compensation ($162,164 for most employees in 2026; $270,274 for a medical specialist). The non-compete recites every § 32-581.03(a) validity gate: a stated functional scope and geographic limits, a term of no more than 365 calendar days from separation (730 for a medical specialist), and delivery of the covenant in writing at least 14 days in advance, with the prescribed statutory notice and the workplace-policy disclosure flagged as companion writings. For a covered employee below the threshold the covenant is banned and void as a matter of law, so the template omits it by default and never relies on judicial reformation to cure overbreadth. Drafted as a starting point for licensed counsel review.
+  District of Columbia employee restrictive covenant agreement built for the Ban
+  on Non-Compete Agreements Amendment Act of 2020 (D.C. Code §§ 32-581.01–.04b):
+  confidentiality and trade-secret protection with the statutory information
+  carve-out, an employee non-solicitation covenant, a customer non-solicitation
+  covenant, and an optional non-compete confined to a highly compensated
+  employee. A highly compensated employee is one at or above the annually
+  indexed minimum qualifying annual compensation (published by the D.C.
+  Department of Employment Services for each calendar year, with a higher amount
+  for a medical specialist). The non-compete recites every § 32-581.03(a)
+  validity gate: a stated functional scope and geographic limits, a term of no
+  more than 365 calendar days from separation (730 for a medical specialist),
+  and delivery of the covenant in writing at least 14 days in advance, with the
+  prescribed statutory notice and the workplace-policy disclosure flagged as
+  companion writings. For a covered employee below the threshold the covenant is
+  banned and void as a matter of law, so the template omits it by default and
+  never relies on judicial reformation to cure overbreadth. Drafted as a
+  starting point for licensed counsel review.
 source_url: >-
   https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-district-of-columbia
 version: 0.1.0
@@ -111,18 +127,23 @@ fields:
       Minimum qualifying annual compensation the worker must earn to be a highly
       compensated employee who may be bound by a non-compete. The statutory base
       is $150,000, adjusted upward each year for inflation; the Department of
-      Employment Services publishes the current figure. The default is the 2026
-      figure; replace it with the figure for the year the covenant is proposed.
+      Employment Services publishes the current figure. The amount resets each
+      January 1. The default refers to the amount published for the year of
+      signing; replace it with that figure once the Department publishes it.
     display_label: Minimum Qualifying Annual Compensation
-    default: '$162,164'
+    default: >-
+      the minimum qualifying annual compensation that applies to Employee under
+      D.C. Code § 32-581.01(13), as published by the D.C. Department of
+      Employment Services for the calendar year in which this Agreement is
+      signed
     section: District of Columbia Statutory Gates
     default_value_rationale: >-
-      $162,164 is the 2026 minimum qualifying annual compensation published in
-      the D.C. Department of Employment Services Public Notice on the
-      Prohibition on Non-Compete Clauses (Jan. 1, 2026). The statute indexes
-      this figure to inflation each year, so counsel should confirm the
-      published figure for the year the covenant is proposed rather than relying
-      on the $150,000 statutory base.
+      For reference, $162,164 was the 2026 minimum qualifying annual
+      compensation published in the D.C. Department of Employment Services
+      Public Notice on the Prohibition on Non-Compete Clauses (Jan. 1, 2026).
+      The statute indexes this figure to inflation each year, so counsel should
+      confirm the published figure for the year the covenant is proposed rather
+      than relying on the $150,000 statutory base.
     rationale_source: regulation
     requirement_id: >-
       REQ-labor-and-employment-law.restrictive-covenant-agreement.district-of-columbia.gate-non-compete-by-minimum-qualifying-compensation
@@ -132,17 +153,21 @@ fields:
     description: >-
       Minimum qualifying annual compensation for a medical specialist. The
       statutory base is $250,000, adjusted upward each year for inflation; the
-      Department of Employment Services publishes the current figure. The
-      default is the 2026 figure; replace it with the figure for the year the
-      covenant is proposed.
+      Department of Employment Services publishes the current figure. The amount
+      resets each January 1. The default refers to the amount published for the
+      year of signing; replace it with that figure once the Department publishes
+      it.
     display_label: Medical Specialist Minimum Compensation
-    default: '$270,274'
+    default: >-
+      the medical specialist amount under D.C. Code § 32-581.01(13), as
+      published by the D.C. Department of Employment Services for the calendar
+      year in which this Agreement is signed
     section: District of Columbia Statutory Gates
     default_value_rationale: >-
-      $270,274 is the 2026 medical specialist threshold published in the D.C.
-      Department of Employment Services Public Notice on the Prohibition on
-      Non-Compete Clauses (Jan. 1, 2026), tracking the $250,000 statutory base
-      as adjusted for inflation.
+      For reference, $270,274 was the 2026 medical specialist threshold
+      published in the D.C. Department of Employment Services Public Notice on
+      the Prohibition on Non-Compete Clauses (Jan. 1, 2026), tracking the
+      $250,000 statutory base as adjusted for inflation.
     rationale_source: regulation
     requirement_id: >-
       REQ-labor-and-employment-law.restrictive-covenant-agreement.district-of-columbia.gate-non-compete-by-minimum-qualifying-compensation
@@ -372,7 +397,7 @@ The terms below are incorporated into and form part of this agreement.
 
 [[Covered Employees]] means employees with whom Employee worked or whom Employee managed during the {% field name="covered_employee_period" /%} before termination of employment.
 
-[[Highly Compensated Employee]] means an employee, other than a broadcast employee, who is reasonably expected to earn from Employer in a consecutive 12-month period, or who earned from Employer in the preceding consecutive 12-month period, compensation at or above the Minimum Qualifying Annual Compensation listed in Cover Terms, as required by D.C. Code § 32-581.01(10). A broadcast employee — an on- or off-air creator for a broadcaster — is excluded from this category.
+[[Highly Compensated Employee]] means an employee, other than a broadcast employee, who is reasonably expected to earn from Employer in a consecutive 12-month period, or who earned from Employer in the consecutive 12-month period preceding the date on which the proposed term of non-competition is to begin, compensation at or above the Minimum Qualifying Annual Compensation listed in Cover Terms, as required by D.C. Code § 32-581.01(10). A broadcast employee — an on- or off-air creator for a broadcaster — is excluded from this category.
 
 [[Medical Specialist]] means a Highly Compensated Employee engaged primarily in the delivery of medical services who holds a license to practice medicine, is a physician, has completed a medical residency, and receives total compensation at or above the Medical Specialist Minimum Compensation listed in Cover Terms, as defined in D.C. Code § 32-581.01(12).
 
@@ -396,7 +421,7 @@ Employer and Employee acknowledge that each restrictive covenant in this agreeme
 {% clause id="regime-and-worker-classification" %}
 ### Regime and Worker Classification
 
-Any Non-Competition covenant in this agreement does not apply unless Employee's compensation equals or exceeds {% field name="minimum_qualifying_compensation" /%} and Employee satisfies the objective work-location conditions stated in this agreement. The confidentiality, non-solicitation, and non-disparagement obligations below do not depend on those conditions.
+Any Non-Competition covenant in this agreement does not apply unless Employee is a Highly Compensated Employee and satisfies the objective work-location conditions stated in this agreement. The Minimum Qualifying Annual Compensation is {% field name="minimum_qualifying_compensation" /%}. The confidentiality, non-solicitation, and non-disparagement obligations below do not depend on those conditions.
 {% /clause %}
 
 {% clause id="timing-consideration-and-advance-notice" %}
@@ -440,7 +465,7 @@ During the Restricted Period, Employee must not Solicit the business of any Cove
 {% clause id="non-competition" include-when="noncompete_included" %}
 ### Non-Competition
 
-During the Restricted Period, Employee must not perform work for another for pay in a Competitive Business, or operate Employee's own Competitive Business, within the Restricted Territory. This covenant does not apply unless Employee's compensation equals or exceeds {% field name="minimum_qualifying_compensation" /%}. The restriction is limited to the services, roles, industry, or competing entities set out in Cover Terms under Competitive Business and any Specified Competitors, and to the Restricted Territory. The restriction may not exceed 365 calendar days from separation, or 730 calendar days if Employee is a Medical Specialist.
+During the Restricted Period, Employee must not perform work for another for pay in a Competitive Business, or operate Employee's own Competitive Business, within the Restricted Territory. This covenant does not apply unless Employee is a Highly Compensated Employee. The restriction is limited to the services, roles, industry, or competing entities set out in Cover Terms under Competitive Business and any Specified Competitors, and to the Restricted Territory. The restriction may not exceed 365 calendar days from separation, or 730 calendar days if Employee is a Medical Specialist.
 {% /clause %}
 
 {% clause id="named-competitor-narrowing" include-when="noncompete_included" %}

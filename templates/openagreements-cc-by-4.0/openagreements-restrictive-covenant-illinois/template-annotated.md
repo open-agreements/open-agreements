@@ -116,23 +116,23 @@ Upon termination of employment, Employee must promptly return to Employer all do
 
 ### Non-Solicitation of Employees
 
-During the Restricted Period, Employee must not Solicit, recruit, hire, or attempt to hire any Covered Employee. This restriction does not prohibit Employee from providing a professional reference upon request or from hiring a person who responds to a general advertisement not directed specifically at Employer's employees. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $45,000 or less (820 ILCS 90/10(b)).
+During the Restricted Period, Employee must not Solicit, recruit, hire, or attempt to hire any Covered Employee. This restriction does not prohibit Employee from providing a professional reference upon request or from hiring a person who responds to a general advertisement not directed specifically at Employer's employees. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $47,500 or less (820 ILCS 90/10(b)).
 
 ### Non-Solicitation of Customers, Vendors, Referral Sources, and Business Partners
 
-During the Restricted Period, Employee must not Solicit the business of any Covered Customer. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $45,000 or less (820 ILCS 90/10(b)).
+During the Restricted Period, Employee must not Solicit the business of any Covered Customer. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $47,500 or less (820 ILCS 90/10(b)).
 
 ### No Business with Covered Customers
 
-During the Restricted Period, Employee must not accept, service, or do business with any Covered Customer, regardless of whether Employee or the Covered Customer first initiated contact. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $45,000 or less (820 ILCS 90/10(b)).
+During the Restricted Period, Employee must not accept, service, or do business with any Covered Customer, regardless of whether Employee or the Covered Customer first initiated contact. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $80,000 or less (820 ILCS 90/10(a)). The worker exclusions and layoff-compensation condition stated below also apply to this covenant.
 
 ### Non-Competition
 
-During the Restricted Period, Employee must not engage in, be employed by, consult for, or have an active ownership interest in any Competitive Business within the Restricted Territory. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $75,000 or less. Passive Public Holdings are permitted.
+During the Restricted Period, Employee must not engage in, be employed by, consult for, or have an active ownership interest in any Competitive Business within the Restricted Territory. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $80,000 or less (820 ILCS 90/10(a)). Passive Public Holdings are permitted.
 
 ### Non-Investment
 
-During the Restricted Period, Employee must not acquire or hold any active ownership interest in, serve as a director, officer, manager, or advisor to, or have material economic participation in any Competitive Business. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $75,000 or less. Passive Public Holdings are permitted. The worker exclusions and layoff-compensation condition stated below also apply to this covenant.
+During the Restricted Period, Employee must not acquire or hold any active ownership interest in, serve as a director, officer, manager, or advisor to, or have material economic participation in any Competitive Business. This covenant does not apply if Employee's actual or expected annualized rate of earnings is $80,000 or less (820 ILCS 90/10(a)). Passive Public Holdings are permitted. The worker exclusions and layoff-compensation condition stated below also apply to this covenant.
 
 ### Non-Disparagement
 

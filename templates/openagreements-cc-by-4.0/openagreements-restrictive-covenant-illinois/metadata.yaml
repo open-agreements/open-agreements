@@ -1,6 +1,6 @@
 name: Employee Restrictive Covenant (Illinois)
 category: non-compete
-description: 'Illinois-specific employee restrictive covenant agreement built for the Illinois Freedom to Work Act (820 ILCS 90): confidentiality and trade-secret protection, customer and employee non-solicitation gated on the $45,000 earnings floor, an optional non-compete gated on the $75,000 earnings floor, the written counsel advisal and 14-day review notice, an adequate-consideration recital, protected-worker exclusions, and discretionary judicial reformation. Drafted as a starting point for licensed counsel review.'
+description: 'Illinois-specific employee restrictive covenant agreement built for the Illinois Freedom to Work Act (820 ILCS 90): confidentiality and trade-secret protection, customer and employee non-solicitation gated on the $47,500 earnings floor, an optional non-compete gated on the $80,000 earnings floor, the written counsel advisal and 14-day review notice, an adequate-consideration recital, protected-worker exclusions, and discretionary judicial reformation. Drafted as a starting point for licensed counsel review.'
 source_url: https://github.com/open-agreements/open-agreements/tree/main/templates/openagreements-restrictive-covenant-illinois
 version: 0.1.0
 stability: experimental
@@ -107,12 +107,12 @@ fields:
     default_value_rationale: 12 months is a starting point for the lookback period. The appropriate period depends on which business relationships the clause should cover.
   - name: noncompete_included
     type: boolean
-    description: Whether the non-competition covenant is included. Under the Illinois Freedom to Work Act a non-compete is enforceable only if Employee's actual or expected annualized earnings exceed $75,000 and the covenant is ancillary to a valid employment relationship, supported by adequate consideration, and no greater than required to protect a legitimate business interest judged on the totality of the circumstances; this template recites that basis and keeps the duration within a commonly enforced range.
+    description: Whether the non-competition covenant is included. Under the Illinois Freedom to Work Act a non-compete is enforceable only if Employee's actual or expected annualized earnings exceed $80,000 (the floor for covenants signed from January 1, 2027) and the covenant is ancillary to a valid employment relationship, supported by adequate consideration, and no greater than required to protect a legitimate business interest judged on the totality of the circumstances; this template recites that basis and keeps the duration within a commonly enforced range.
     display_label: Non-Competition Included
     default: false
     rationale_source: editorial
     section: Non-Competition
-    default_value_rationale: Conservative default. Non-competes are the most heavily scrutinized covenant; include only after confirming Employee meets the $75,000 earnings threshold, the covenant is supported by adequate consideration, a legitimate business interest exists under Illinois' totality-of-the-circumstances test, and the 14-day advance-notice and attorney-review requirements are satisfied.
+    default_value_rationale: Conservative default. Non-competes are the most heavily scrutinized covenant; include only after confirming Employee's earnings exceed the $80,000 threshold, the covenant is supported by adequate consideration, a legitimate business interest exists under Illinois' totality-of-the-circumstances test, and the 14-day advance-notice and attorney-review requirements are satisfied.
   - name: noncompete_duration
     type: string
     description: Duration of non-competition restriction
