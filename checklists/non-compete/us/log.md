@@ -1,5 +1,15 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: Georgia non-compete: material contact and burden of proof; Colorado and Virginia citations (26805c1)
+* **Update**: Restore unrelated state templates to main; Georgia checklist wording (73f46c1)
+* **Update**: Illinois floors: say the schedule covers covenants entered into after January 1, 2022 (86aae1a)
+* **Update**: Date the Illinois and Colorado covenant pay floors by signing date (a0d64f6)
+* **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
+* **Update**: Corrections batch: answer the first review (c9d591a)
+* **Update**: Georgia: tie the two-year limit to the compensation route; Virginia overtime card and transition citation (dd02bbe)
+* **Update**: Illinois floors: cover later step-ups; leave Colorado for its own change (ed90960)
+
 ## 2026-12-24
 * **Update**: Freshness profiles: track the newly cited non-solicit cases (005cf6b)
 * **Update**: Say confidentiality duration, not length (4b3fc9b)

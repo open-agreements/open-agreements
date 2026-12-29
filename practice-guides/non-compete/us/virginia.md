@@ -7,7 +7,7 @@ description: >-
   health-care-professional bans, a without-cause severance rule, and
   trade-secret alternatives.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/virginia'
-timestamp: '2026-07-03'
+timestamp: '2026-12-28'
 tags:
   - non-compete
   - Virginia
@@ -53,7 +53,7 @@ Each case remains fact-specific. *Modern Environments* states that restrictive c
 
 **Short answer.** Virginia employers cannot use employment non-competes with statutory *low-wage employees*, a group that now includes workers below the 2026 weekly wage threshold and FLSA non-exempt employees regardless of pay, or with health care professionals covered by the 2026 amendment [^statute-low-wage-threshold][^statute-low-wage-flsa][^doli-threshold][^doli-flsa][^sb128-healthcare-ban].
 
-For 2026, the wage threshold is less than $1,507.01 per week, or about $78,364.52 per year. The statute also covers interns, students, apprentices, trainees, and certain lower-paid independent contractors, while excluding employees whose earnings are derived in whole or predominant part from sales commissions, incentives, or bonuses [^doli-threshold][^statute-interns-trainees][^statute-independent-contractors][^statute-commission-exclusion].
+For 2026, the wage threshold is less than $1,507.01 per week, or about $78,364.52 per year. The Virginia Department of Workforce Development and Advancement calculates the figure for each year, so confirm the current notice before relying on the 2026 amount. The statute also covers interns, students, apprentices, trainees, and certain lower-paid independent contractors, while excluding employees whose earnings are derived in whole or predominant part from sales commissions, incentives, or bonuses [^doli-threshold][^statute-interns-trainees][^statute-independent-contractors][^statute-commission-exclusion].
 
 > [!CAUTION]
 > **Drafting note.**
@@ -154,7 +154,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Virginia. This article synthesizes Virginia primary law and is not legal advice from a Virginia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Virginia*, OpenAgreements (last updated July 3, 2026), https://openagreements.org/practice-guides/non-compete/us/virginia.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Virginia. This article synthesizes Virginia primary law and is not legal advice from a Virginia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Virginia*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/non-compete/us/virginia.
 
 [^statutory-ban-baseline]: **Va. Code § 40.1-28.7:8** — "No employer shall enter into, enforce, or threaten to enforce a covenant not to compete with any low-wage employee or health care professional." *Va. Code Ann. § 40.1-28.7:8(B).* <https://law.lis.virginia.gov/vacode/40.1-28.7:8/>
 

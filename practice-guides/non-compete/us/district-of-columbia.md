@@ -7,7 +7,7 @@ description: >-
   annually adjusted threshold and sign a covenant that meets strict scope,
   duration, and notice requirements.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/district-of-columbia'
-timestamp: '2026-06-03'
+timestamp: '2026-12-28'
 tags:
   - non-compete
   - District of Columbia
@@ -32,7 +32,7 @@ The District law does leave a path for one group: a *highly compensated employee
 **Short answer.** The ban protects employees who meet the applicable District work test and are outside the highly compensated employee category [^covered-definition]. For an employee who has started work, the test is satisfied if more than half of the employee’s work time for that employer is in the District. It is also satisfied if the employee is based in the District, regularly spends a substantial amount of work time there and spends at most half of that work time in any one other jurisdiction. [^covered-definition]
 For a person who has received an offer and has yet to start, the employer must reasonably expect the person to perform paid work for it in the District. The employer must also reasonably expect either that more than half of the person’s work time for it will be in the District or that the job will be based there, with substantial regular District work and at most half of the person’s work time in any one other jurisdiction. [^dc-coverage-before-start]
 
-Coverage turns on two things: the District-work test above and compensation. For a non-broadcast employee who meets that work test, compensation is the dividing line — the ban protects everyone below the *minimum qualifying annual compensation*, which the statute set at a base of $150,000 (or $250,000 for a medical specialist) and which is adjusted upward each year for inflation [^min-qualifying-comp][^threshold-2026]. As of January 1, 2026, the District's Department of Employment Services puts the figures at $162,164 for most employees and $270,274 for medical specialists [^threshold-2026].
+Coverage turns on two things: the District-work test above and compensation. For a non-broadcast employee who meets that work test, compensation is the dividing line — the ban protects everyone below the *minimum qualifying annual compensation*, which the statute set at a base of $150,000 (or $250,000 for a medical specialist) and which is adjusted upward each year for inflation [^min-qualifying-comp][^threshold-2026]. As of January 1, 2026, the District's Department of Employment Services puts the figures at $162,164 for most employees and $270,274 for medical specialists [^threshold-2026]. The figures reset each January 1, so confirm the Department's current notice before relying on the 2026 amounts [^min-qualifying-comp][^threshold-2026].
 
 Coverage also turns on where the work happens, not where the employer is headquartered, so a District-based role can be covered even if the employer is elsewhere [^covered-definition]. The chapter does not, however, override a valid collective bargaining agreement [^cba-carveout].
 
@@ -179,7 +179,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-03. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not District of Columbia. This article synthesizes District of Columbia primary law and is not legal advice from a District of Columbia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in the District of Columbia*, OpenAgreements (last updated June 3, 2026), https://openagreements.org/practice-guides/non-compete/us/district-of-columbia.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not District of Columbia. This article synthesizes District of Columbia primary law and is not legal advice from a District of Columbia-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in the District of Columbia*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/non-compete/us/district-of-columbia.
 
 [^ban-covered]: **D.C. Code § 32-581.02** — "Beginning October 1, 2022, no employer may require or request that a covered employee sign an agreement or comply with a workplace policy that includes a non-compete provision." *D.C. Code § 32-581.02(a)(1).* <https://code.dccouncil.gov/us/dc/council/code/sections/32-581.02>
 

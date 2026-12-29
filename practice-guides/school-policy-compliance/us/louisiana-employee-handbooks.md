@@ -9,7 +9,7 @@ description: >-
   firearms, retaliation, handbook commitments, and labor rules.
 resource: >-
   https://openagreements.org/practice-guides/school-policy-compliance/us/louisiana-employee-handbooks
-timestamp: '2026-12-06'
+timestamp: '2026-12-28'
 tags:
   - school-policy-compliance
   - Louisiana
@@ -98,7 +98,7 @@ The Act's definition of employee excludes, among others, independent contractors
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-06. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Louisiana. This article synthesizes Louisiana primary law and is not legal advice from a Louisiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *School Policy Compliance for Independent School Employee Handbooks in Louisiana*, OpenAgreements (last updated December 6, 2026), https://openagreements.org/practice-guides/school-policy-compliance/us/louisiana-employee-handbooks.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Louisiana. This article synthesizes Louisiana primary law and is not legal advice from a Louisiana-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *School Policy Compliance for Independent School Employee Handbooks in Louisiana*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/school-policy-compliance/us/louisiana-employee-handbooks.
 
 [^la-rs-14-95-2-f1-entry-notices]: **La. R.S. 14:95.2(F)(1): student, parent, and entry notices** — "School officials shall notify all students and parents of the impact of this legislation and shall post notices of the impact of this Section at each major point of entry to the school." *La. R.S. 14:95.2(F)(1)* <https://legis.la.gov/legis/Law.aspx?d=78741>
 
@@ -228,7 +228,7 @@ The Act's definition of employee excludes, among others, independent contractors
 
 [^la-manual-external-report]: **La. Ch.C. art. 610(A)(6)** — "If a mandatory reporter is prohibited from immediately making the report required by this Chapter to the department or local or state law enforcement because of an employer's policies or employee manual, the mandatory reporter shall file a complaint with local or state law enforcement. Local or state law enforcement shall investigate the complaint, and an employer violating this Chapter shall be subject to the penalties provided for in R.S. 14:131.1 and 403. An employer shall not discriminate or retaliate against an employee who is a mandatory reporter for complying with this Article. If an employer is found discriminating or retaliating against an employee for complying with this Article, the employer shall be subject to double the fines provided for in R.S. 14:131.1 and 403." *La. Ch.C. art. 610(A)(6)* <https://www.legis.la.gov/legis/Law.aspx?d=125347>
 
-[^la-chc-610-school-notification]: **La. Ch.C. art. 610(H)(1)–(2)** — "H.(1) All instances of alleged child abuse that occur in a school setting shall be immediately reported to the child's parent or legal guardian and to local or state law enforcement, regardless of the alleged perpetrator. (2) If more than one child is involved in the allegations, the school shall immediately report to the parent or legal guardian of all involved children." *La. Ch.C. art. 610(H)(1)–(2)* <https://www.legis.la.gov/legis/Law.aspx?d=125347>
+[^la-chc-610-school-notification]: **La. Ch.C. art. 610(G)(1)–(2) (art. 610(H) until January 1, 2027)** — "G.(1) All instances of alleged child abuse that occur in a school setting shall be immediately reported by the school to the child's parent or legal guardian and to local or state law enforcement, regardless of the alleged perpetrator. (2) If more than one child is involved in the allegations, the school shall immediately report to the parent or legal guardian of all involved children." *La. Ch.C. art. 610(G)(1)–(2), effective January 1, 2027 (formerly art. 610(H)(1)–(2))* <https://www.legis.la.gov/legis/Law.aspx?d=125347>
 
 [^la-stanton-handbook-commitment]: **Stanton v. Tulane University of Louisiana, 777 So. 2d 1242 (La. App. 4 Cir. 2001)** — "This court has recognized that a grievance procedure handbook is a unilateral expression of company policy, and that the publishing of that policy does not evidence a meeting of the minds. The terms of such a handbook were not bargained for by the parties and any benefits conferred by it are mere gratuities." *Stanton v. Tulane University of Louisiana, 777 So. 2d 1242 (La. App. 4 Cir. 2001)* <https://cases.justia.com/louisiana/fourth-circuit-court-of-appeal/2001-2000-ca-0403.pdf?ts=1442091611>
 

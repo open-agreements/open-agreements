@@ -9,7 +9,15 @@
 * [Vacation accrual and payout in California](california.md) - When vacation vests, what happens to unused time and how to recover unpaid vacation wages.
 * [Vacation accrual and payout in Colorado](colorado.md) - When promised vacation becomes earned wages, when a balance must be paid and how to claim unpaid vacation.
 * [Vacation accrual and payout in Connecticut](connecticut.md) - How to read a Connecticut vacation policy and check what happens to earned time when a job ends.
+* [Vacation accrual and payout in Delaware](delaware.md) - A Delaware vacation claim turns on the applicable policy or agreement, when the benefit comes due and whether public employment rules apply.
+* [Vacation accrual and payout in Florida](florida.md) - How vacation promises, carryover and separation terms affect Florida employees.
+* [Vacation accrual and payout in Georgia](georgia.md) - Vacation pay in Georgia usually comes from an employer’s promise. The terms matter when hours expire or employment ends.
+* [Vacation accrual and payout in Hawaiʻi](hawaii.md) - How to read a vacation policy, check whether unused days expire, and ask for pay you were promised.
+* [Vacation accrual and payout in Idaho](idaho.md) - In Idaho, the promise that creates vacation time usually determines whether you can carry it forward or collect it on your final paycheck. State employees have a separate statutory benefit.
 * [Vacation accrual and payout in Illinois](illinois.md) - How Illinois employees earn vacation, when unused time can expire, and what employers owe at separation. Illinois and applicable Chicago and Cook County paid-leave rules.
+* [Vacation accrual and payout in Indiana](indiana.md) - When an Indiana worker earns vacation, which policy terms can limit carryover or payout, when final pay is due, and where to take an unpaid vacation claim.
+* [Vacation accrual and payout in Iowa](iowa.md) - Your employer’s policy or agreement determines what you earn, what carries over, and what is due when you leave.
+* [Vacation accrual and payout in Kansas](kansas.md) - Find out when you earn paid vacation in Kansas, whether unused hours carry over, when a final paycheck must include vacation pay, and how to claim missing pay.
 * [Vacation accrual and payout in New Jersey](new-jersey.md) - Vacation usually depends on the employer's policy or agreement, with separate rules for some public workers and for statutory sick leave.
 * [Vacation accrual and payout in New York](new-york.md) - An employer’s vacation policy can determine when time is earned, whether it expires and what an employee can collect after quitting or losing a job.
 * [Vacation accrual and payout in Texas](texas.md) - How Texas vacation policies determine accrual, carryover and pay when a job ends.

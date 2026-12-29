@@ -1,5 +1,12 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: Corrections batch: answer the second review (22241e9)
+* **Update**: Georgia non-compete: material contact and burden of proof; Colorado and Virginia citations (26805c1)
+* **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
+* **Update**: Corrections batch: answer the first review (c9d591a)
+* **Update**: Georgia: tie the two-year limit to the compensation route; Virginia overtime card and transition citation (dd02bbe)
+
 ## 2026-12-23
 * **Update**: content: RSPA decides when the founder repurchase window starts; Virginia right to sue; Maryland § 3-716 worker groups (15441f8)
 * **Update**: Review fixes: privacy notice contents by state, Roark disposition, Maryland cross-reference, request list reasons (87863fe)

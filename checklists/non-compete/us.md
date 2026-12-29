@@ -24,7 +24,8 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 
 - [ ] **Employee title** (Recommended) — The employee's title or position should be recorded when known. States increasingly limit who can be bound by a non-compete based on the worker's classification or earnings, so a recorded title and role is the starting evidence for whether this worker can be bound at all. [^mnaa-nonexempt-worker][^il-noncompete-floor] [#identify-employee-title]
 
-- [ ] **Governing law state named** (Recommended) — Confirm the governing state is named. Restrictive-covenant rules differ sharply by state, and the parties' choice does not control where another state has a materially greater interest and a fundamental policy the chosen law would contravene — New York has refused to apply a Florida choice-of-law clause on exactly that ground — so the selection deserves real attention, not boilerplate treatment. [^restatement-187-fundamental-policy-limit][^q12-brown-publicpolicy] [#identify-governing-law]
+- [ ] **Governing law state named** (Recommended) — Confirm the governing state is named. Restrictive-covenant rules differ sharply by state, and the parties' choice does not control where another state has a materially greater interest and a fundamental policy the chosen law would contravene — New York has refused to apply a Florida choice-of-law clause on exactly that ground — so the selection deserves real attention, not boilerplate treatment. [^restatement-187-fundamental-policy-limit][^q12-brown-publicpolicy]
+  Examples from filed agreements: [Governing law](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=governing-law-clause). [#identify-governing-law]
 
 ## Definitions {#definitions}
 
@@ -32,7 +33,8 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 
 - [ ] **Trade secrets** (Recommended) — Trade secrets should not be folded into the general confidentiality definition. Trade-secret protection lasts as long as secrecy does, while ordinary confidential information may need its own stated duration, so keep the two apart. [^dtsa-trade-secret-definition] [#define-trade-secrets]
 
-- [ ] **Restricted period** (Recommended) — Every covenant’s duration should point back to a single defined Restricted Period, so you check the timing once instead of re-deriving it clause by clause. [#define-restricted-period]
+- [ ] **Restricted period** (Recommended) — Every covenant’s duration should point back to a single defined Restricted Period, so you check the timing once instead of re-deriving it clause by clause.
+  Examples from filed agreements: [Non-compete duration](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=non-compete-duration); [Employee non-solicit duration](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=employee-non-solicit-duration); [Customer non-solicit duration](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=customer-non-solicit-duration). [#define-restricted-period]
 
 - [ ] **Restricted territory** (Recommended) — Look for a defined geographic scope tied to where the employee actually worked or where the employer actually competes. Courts measure a covenant's restricted activity, geography, and time against the employer's legitimate business interest — the Restatement (Second) of Contracts § 188 framework most states follow — and an undefined territory is the classic mark of overbreadth. [^restatement-188-rule-of-reason][^scope-tested-against-protected-interest] [#define-restricted-territory]
 
@@ -44,7 +46,8 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 
 - [ ] **Competitive business** (Recommended) — A non-compete is only as workable as its definition of what counts as competing. Look for a description of the actual business activities restrained, rather than a definition that expands to anything the employer might someday do. [#define-competitive-business]
 
-- [ ] **Small public-stock carve-out** (Recommended) — Where a covenant restricts owning or investing in competitors, look for a passive-ownership carve-out below a stated threshold — commonly one to five percent of a public company's shares, plus diversified funds. Without it, the covenant technically bans holding index funds and ordinary public stock across the industry, which is the kind of overbreadth that gets covenants struck. [#permit-de-minimis-passive-public-investment-carveout]
+- [ ] **Small public-stock carve-out** (Recommended) — Where a covenant restricts owning or investing in competitors, look for a passive-ownership carve-out below a stated threshold — commonly one to five percent of a public company's shares, plus diversified funds. Without it, the covenant technically bans holding index funds and ordinary public stock across the industry, which is the kind of overbreadth that gets covenants struck.
+  Examples from filed agreements: [Passive-investment carve-out (max stake)](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=passive-ownership-carveout). [#permit-de-minimis-passive-public-investment-carveout]
 
 - [ ] **Passive public holdings** (Optional) — A separate defined term for passive holdings is a drafting convenience, not a legal requirement — many agreements simply inline the carve-out language. If the capitalized term appears, confirm its threshold matches the carve-out it supports. [#define-passive-public-holdings]
 
@@ -68,7 +71,8 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 
 ## Permitted disclosures and protected conduct {#permitted-disclosures-and-protected-conduct}
 
-- [ ] **DTSA whistleblower notice** (Required) — Federal trade-secret law requires this notice. An employer that omits it forfeits exemplary damages and attorney fees in a later misappropriation suit against the employee — a silent, purely self-inflicted loss. [^dtsa-immunity-notice] [#disclose-dtsa-notice]
+- [ ] **DTSA whistleblower notice** (Required) — Federal trade-secret law requires this notice. An employer that omits it forfeits exemplary damages and attorney fees in a later misappropriation suit against the employee — a silent, purely self-inflicted loss. [^dtsa-immunity-notice]
+  Examples from filed agreements: [DTSA whistleblower-immunity notice](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=dtsa-immunity-notice). [#disclose-dtsa-notice]
 
 - [ ] **Wage-discussion carve-out** (Required) — Confidentiality and non-disparagement language must leave room for employees to discuss wages, hours, and working conditions. Federal labor law protects that speech in every state, and the Board has recently been striking overbroad clauses. [^nlra-section-7-rights][^mclaren-macomb-protected-activity] [#carve-out-nlra-protected-discussion]
 
@@ -80,13 +84,16 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 
 ## Restrictive covenants (each independently includable) {#restrictive-covenants-each-independently-includable}
 
-- [ ] **Employee non-solicit** (Optional) — An optional covenant, and the least-litigated one in the family. When included it should track the defined Covered Employees class and the Restricted Period — workforce stability is a recognized legitimate interest, and courts have upheld reasonably scoped employee non-solicits even while striking broader covenants in the same agreement. [^workforce-stability-legitimate-interest] [#permit-employee-nonsolicit]
+- [ ] **Employee non-solicit** (Optional) — An optional covenant, and the least-litigated one in the family. When included it should track the defined Covered Employees class and the Restricted Period — workforce stability is a recognized legitimate interest, and courts have upheld reasonably scoped employee non-solicits even while striking broader covenants in the same agreement. [^workforce-stability-legitimate-interest]
+  Examples from filed agreements: [Employee non-solicitation / no-hire](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=employee-non-solicit-present). [#permit-employee-nonsolicit]
 
-- [ ] **Customer non-solicit** (Optional) — When included, confirm the covenant reaches only Covered Customers for the stated Restricted Period. Solicitation generally requires an overt act by the departing employee, so a clause that leaves the term undefined makes customer-initiated business a jurisdiction-dependent fact fight — this covenant and the Solicit definition have to be read together. [^solicitation-requires-overt-act] [#permit-customer-nonsolicit]
+- [ ] **Customer non-solicit** (Optional) — When included, confirm the covenant reaches only Covered Customers for the stated Restricted Period. Solicitation generally requires an overt act by the departing employee, so a clause that leaves the term undefined makes customer-initiated business a jurisdiction-dependent fact fight — this covenant and the Solicit definition have to be read together. [^solicitation-requires-overt-act]
+  Examples from filed agreements: [Customer non-solicitation](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=customer-non-solicit-present). [#permit-customer-nonsolicit]
 
 - [ ] **Non-dealing covenant** (Optional) — Non-dealing goes further than non-solicitation: it bars doing business with covered customers even when they initiate the contact. Jurisdictions disagree on whether merely accepting customer-initiated business breaches a bare non-solicit; a non-dealing clause reaches that conduct expressly and is materially broader — treat its inclusion as a deliberate, jurisdiction-checked choice rather than boilerplate. [^acceptance-vs-solicitation-split] [#permit-non-dealing]
 
-- [ ] **Non-compete covenant** (Optional) — A non-compete should be the exception rather than the default, and when present it must be bounded — defined territory, defined competitive business, defined period. State treatment runs from enforceable-when-reasonable — the prevailing Restatement-derived rule — to void outright under California's section 16600 line, so the governing state decides how much of this clause survives. [^restatement-188-rule-of-reason-covenants][^enforceable-when-reasonable-baseline][^california-void-pole-ixchel] [#permit-non-compete]
+- [ ] **Non-compete covenant** (Optional) — A non-compete should be the exception rather than the default, and when present it must be bounded — defined territory, defined competitive business, defined period. State treatment runs from enforceable-when-reasonable — the prevailing Restatement-derived rule — to void outright under California's section 16600 line, so the governing state decides how much of this clause survives. [^restatement-188-rule-of-reason-covenants][^enforceable-when-reasonable-baseline][^california-void-pole-ixchel]
+  Examples from filed agreements: [Post-employment non-compete](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=non-compete-present). [#permit-non-compete]
 
 - [ ] **Named-competitor narrowing** (Recommended) — When the employer can name its real competitors, the covenant should restrict those rather than lean on the broader Competitive Business definition. Under the general rule of reason, a restraint greater than needed to protect the employer's legitimate interest is unreasonable — and courts then split three ways on an overbroad covenant, refusing to enforce it, striking the offending words, or reforming it to a reasonable scope — so a restraint drafted to actual need is the safest course across all three. [^restatement-188-rule-of-reason-covenants][^three-state-approaches-overbroad-covenants] [#narrow-non-compete-by-specified-competitors-when-provided]
 
@@ -112,7 +119,8 @@ A clause-by-clause reviewer checklist for employee restrictive covenant agreemen
 
 ## Tolling during breach {#tolling-during-breach}
 
-- [ ] **Restriction extended during a breach** (Recommended) — The agreement should say whether the Restricted Period pauses while the employee is in breach. Courts in a number of jurisdictions refuse to extend an expired restriction absent an express tolling clause, so if the agreement stays silent, a determined breacher can simply run out the clock. [^no-equitable-extension-absent-tolling-clause] [#address-tolling-during-breach]
+- [ ] **Restriction extended during a breach** (Recommended) — The agreement should say whether the Restricted Period pauses while the employee is in breach. Courts in a number of jurisdictions refuse to extend an expired restriction absent an express tolling clause, so if the agreement stays silent, a determined breacher can simply run out the clock. [^no-equitable-extension-absent-tolling-clause]
+  Examples from filed agreements: [Tolling during breach](https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=tolling-during-breach). [#address-tolling-during-breach]
 
 ## Remedies {#remedies}
 

@@ -1,5 +1,9 @@
 # Identify Business Update Log
 
+## 2026-12-28
+* **Update**: Repair requirement links that led nowhere (3c50b3b)
+* **Update**: Tighten the covenant filter's test and correct notes (bff8a17)
+
 ## 2026-09-04
 * **Update**: Revise privacy policy defined-term guidance (78a4b48)
 

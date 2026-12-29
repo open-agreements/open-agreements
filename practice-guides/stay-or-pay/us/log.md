@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: Illinois floors: say the schedule covers covenants entered into after January 1, 2022 (86aae1a)
+* **Update**: Date the Illinois and Colorado covenant pay floors by signing date (a0d64f6)
+* **Update**: Illinois floors: cover later step-ups; leave Colorado for its own change (ed90960)
+
 ## 2026-12-23
 * **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
 * **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)

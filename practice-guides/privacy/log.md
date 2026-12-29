@@ -1,5 +1,10 @@
 # Privacy Update Log
 
+## 2026-12-28
+* **Update**: Corrections batch: answer the second review (22241e9)
+* **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
+* **Update**: Corrections batch: answer the first review (c9d591a)
+
 ## 2026-12-23
 * **Update**: Review fixes: privacy notice contents by state, Roark disposition, Maryland cross-reference, request list reasons (87863fe)
 * **Update**: Privacy: Oregon and California disclosure duties, Rhode Island triggers, Nebraska exceptions, and spec citations (a892c0f)

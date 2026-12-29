@@ -8,7 +8,7 @@ description: >-
   covenants, the 2025 medical-licensee ban, choice of law, and trade-secret
   alternatives.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/oregon'
-timestamp: '2026-11-28'
+timestamp: '2026-12-28'
 tags:
   - non-compete
   - Oregon
@@ -45,7 +45,7 @@ The 30-day post-termination copy requirement in subsection (1)(d) is easy to ove
 
 ## Which Oregon employees earn enough to be bound by a non-compete? {#earnings-thresholds}
 
-**Short answer.** Oregon’s ordinary employee non-compete route requires an exempt salaried employee whose annual gross salary and commissions at termination exceed the inflation-indexed threshold [^q3-ors-653-295-threshold][^q3-boli-exempt-status]. The baseline set when the 2021 amendments took effect was $100,533, adjusted each year for inflation; for 2026 the pay must exceed $119,541 [^q3-ors-653-295-threshold][^q3-boli-threshold]. Subsection (7) separately lets an employer replace the exempt-status and pay gates with a written restriction-period payment commitment [^q3-ors-653-295-threshold][^q3-boli-threshold][^q3-ors-653-295-paid-route].
+**Short answer.** Oregon’s ordinary employee non-compete route requires an exempt salaried employee whose annual gross salary and commissions at termination exceed the inflation-indexed threshold [^q3-ors-653-295-threshold][^q3-boli-exempt-status]. The baseline set when the 2021 amendments took effect was $100,533, adjusted each year for inflation; for 2026 the pay must exceed $119,541 [^q3-ors-653-295-threshold][^q3-boli-threshold]. For a termination in a later year, use the figure the Bureau of Labor and Industries publishes for that year [^q3-boli-threshold]. Subsection (7) separately lets an employer replace the exempt-status and pay gates with a written restriction-period payment commitment [^q3-ors-653-295-threshold][^q3-boli-threshold][^q3-ors-653-295-paid-route].
 
 ORS 653.295(1)(e) ties the threshold to the Consumer Price Index for the West Region and measures compensation at termination [^q3-ors-653-295-threshold]; BOLI publishes the indexed annual figures [^q3-boli-threshold].
 
@@ -293,7 +293,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Oregon. This article synthesizes Oregon primary law and is not legal advice from an Oregon-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Oregon*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/oregon.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Oregon. This article synthesizes Oregon primary law and is not legal advice from an Oregon-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Oregon*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/non-compete/us/oregon.
 
 [^q1-ors-653-295-void-unless]: **ORS 653.295** — "A noncompetition agreement entered into between an employer and employee is void and unenforceable unless: (a)(A) The employer informs the employee in a written employment offer received by the employee at least two weeks before the first day of the employee’s employment that a noncompetition agreement is required as a condition of employment; or (B) The noncompetition agreement is entered into upon a subsequent bona fide advancement of the employee by the employer; (b) The employee is a person described in ORS 653.020 (3); (c) The employer has a protectable interest as described in subsection (2) of this section; (d) Within 30 days after the date of the termination of the employee’s employment, the employer provides a signed, written copy of the terms of the noncompetition agreement to the employee; and (e) The total amount of the employee’s annual gross salary and commissions, calculated on an annual basis, at the time of the employee’s termination exceeds $100,533, adjusted annually for inflation pursuant to the Consumer Price Index for All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the United States Department of Labor immediately preceding the calendar year of the employee’s termination. This paragraph does not apply to an employee described in subsection (2)(c) of this section." *ORS 653.295(1).* <https://www.oregonlegislature.gov/bills_laws/ors/ors653.html>
 

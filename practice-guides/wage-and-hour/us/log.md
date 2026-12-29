@@ -5,6 +5,9 @@
 * **Update**: content(wage-and-hour): add the federal overtime claim deadline and fix three state answers (3c6c688)
 * **Update**: content(wage-and-hour): state the federal 40-hour overtime rule in nine state answers (4bc6747)
 * **Update**: content(wage-and-hour): settle North Dakota's federal deadline and production-for-commerce coverage (579363b)
+* **Update**: content(employment): tighten Alaska lump-sum sick leave timing, proration and combined PTO (8e91614)
+* **Update**: content(employment): Alaska sick leave may be given as a yearly lump sum (a0e5a43)
+* **Update**: content(employment): Alaska sick leave notice covers all protected rights and written PTO notice (e613021)
 * **Update**: content(wage-and-hour): say federal overtime can apply outside nine more state rules (f75edfc)
 
 ## 2026-12-23

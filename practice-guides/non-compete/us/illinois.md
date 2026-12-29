@@ -3,8 +3,8 @@ type: State Law Practice Guide
 title: Non-Competes in Illinois
 description: >-
   A question-by-question summary of Illinois non-compete law under the Illinois
-  Freedom to Work Act (820 ILCS 90), including the $75,000/$45,000 earnings
-  thresholds, the codified two-year consideration rule and its
+  Freedom to Work Act (820 ILCS 90), including the earnings thresholds that
+  depend on the signing date, the codified two-year consideration rule and its
   express-delineation requirement for benefit-based consideration, the 14-day
   notice requirement, the totality-of-the-circumstances reasonableness test, the
   construction, broadcaster, nurse-agency, and mental-health carve-outs,
@@ -13,7 +13,7 @@ description: >-
   2026 Workplace Transparency Act limits on out-of-state choice-of-law and venue
   clauses.
 resource: 'https://openagreements.org/practice-guides/non-compete/us/illinois'
-timestamp: '2026-11-28'
+timestamp: '2026-12-28'
 tags:
   - non-compete
   - Illinois
@@ -21,7 +21,7 @@ tags:
 
 # Non-Competes in Illinois[^about]
 
-A question-by-question summary of Illinois non-compete law under the Illinois Freedom to Work Act (820 ILCS 90), including the $75,000/$45,000 earnings thresholds, the codified two-year consideration rule and its express-delineation requirement for benefit-based consideration, the 14-day notice requirement, the totality-of-the-circumstances reasonableness test, the construction, broadcaster, nurse-agency, and mental-health carve-outs, judicial reformation limits, tolling-during-breach clauses, trade-secret alternatives, employee fee-shifting and Attorney General enforcement, and the 2026 Workplace Transparency Act limits on out-of-state choice-of-law and venue clauses.
+A question-by-question summary of Illinois non-compete law under the Illinois Freedom to Work Act (820 ILCS 90), including the earnings thresholds that depend on the signing date, the codified two-year consideration rule and its express-delineation requirement for benefit-based consideration, the 14-day notice requirement, the totality-of-the-circumstances reasonableness test, the construction, broadcaster, nurse-agency, and mental-health carve-outs, judicial reformation limits, tolling-during-breach clauses, trade-secret alternatives, employee fee-shifting and Attorney General enforcement, and the 2026 Workplace Transparency Act limits on out-of-state choice-of-law and venue clauses.
 
 ## Are employee non-compete agreements enforceable in Illinois? {#employee-non-compete-enforceability}
 
@@ -37,18 +37,18 @@ This note reflects current enacted law. Two House bills in the 104th General Ass
 
 ## Who can be bound by a non-compete in Illinois? {#earnings-thresholds}
 
-**Short answer.** Only workers above the statutory earnings floors. A non-compete is void unless the employee's actual or expected annualized earnings exceed $75,000, and a non-solicit is void unless they exceed $45,000; both floors step up over time [^ifwa-10-noncompete-threshold][^ifwa-10-nonsolicit-threshold].
+**Short answer.** For covenants entered into after January 1, 2022, only workers above the statutory earnings floor for the date the covenant is signed [^freedom-to-work-act-covered-covenants]. A non-compete entered into after January 1, 2022 and through December 31, 2026 is void unless the employee's actual or expected annualized earnings exceed $75,000, and one entered into from January 1, 2027 through December 31, 2031 is void unless they exceed $80,000. For non-solicits, the floors are $45,000 and $47,500 [^ifwa-10-noncompete-threshold][^ifwa-10-nonsolicit-threshold].
 
-The earnings thresholds are the first and most mechanical filter. They are hard floors: a covenant used below the threshold is void regardless of how reasonable its scope is.
+The earnings thresholds are the first and most mechanical filter. They are hard floors: a covenant entered into at or below the threshold is void regardless of how reasonable its scope is.
 
-"No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year."[^ifwa-10-noncompete-threshold]
+"No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year. This amount shall increase to $80,000 per year beginning on January 1, 2027, $85,000 per year beginning on January 1, 2032, and $90,000 per year beginning on January 1, 2037."[^ifwa-10-noncompete-threshold]
 
-The non-solicit threshold is lower but works the same way [^ifwa-10-nonsolicit-threshold]. Both thresholds escalate on a fixed schedule — the non-compete floor rises to $80,000 on January 1, 2027, then $85,000 in 2032 and $90,000 in 2037, with the non-solicit floor climbing to $47,500, $50,000, and $52,500 on the same dates. The Act also defines *earnings* broadly to include salary, bonuses, commissions, and elective W-2 deferrals such as 401(k) and HSA contributions, so the calculation is not limited to base salary.
+The non-solicit threshold is lower but works the same way [^ifwa-10-nonsolicit-threshold]. Both thresholds follow a fixed schedule. The non-compete floor is $80,000 from January 1, 2027, $85,000 from January 1, 2032 and $90,000 from January 1, 2037, and the non-solicit floor is $47,500, $50,000 and $52,500 from the same dates. The Act also defines *earnings* broadly to include salary, bonuses, commissions, and elective W-2 deferrals such as 401(k) and HSA contributions, so the calculation is not limited to base salary.
 
 > [!NOTE]
 > **Practice note.**
 >
-> Do not assume a covenant is enforceable just because the worker is salaried. Under 820 ILCS 90/10 a non-compete is void below $75,000 and a non-solicit below $45,000 in annualized earnings, and those floors rise in 2027, so confirm the worker clears the current threshold — counting bonuses, commissions, and elective deferrals — before relying on the covenant [^ifwa-10-noncompete-threshold][^ifwa-10-nonsolicit-threshold].
+> Do not assume a covenant is enforceable just because the worker is salaried. Under 820 ILCS 90/10, a non-compete signed after January 1, 2022 and through December 31, 2026 is void at annualized earnings of $75,000 or less and a non-solicit at $45,000 or less; for covenants signed from January 1, 2027 through December 31, 2031, the figures are $80,000 and $47,500. Confirm that the worker clears the threshold for the signing date, counting bonuses, commissions and elective deferrals, before relying on the covenant [^ifwa-10-noncompete-threshold][^ifwa-10-nonsolicit-threshold].
 
 ## What counts as adequate consideration for an Illinois non-compete? {#consideration}
 
@@ -212,7 +212,7 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Illinois*, OpenAgreements (last updated November 28, 2026), https://openagreements.org/practice-guides/non-compete/us/illinois.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Non-Competes in Illinois*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/non-compete/us/illinois.
 
 [^ifwa-15-enforceability]: **820 ILCS 90/15** — "A covenant not to compete or a covenant not to solicit is illegal and void unless (1) the employee receives adequate consideration, (2) the covenant is ancillary to a valid employment relationship, (3) the covenant is no greater than is required for the protection of a legitimate business interest of the employer, (4) the covenant does not impose undue hardship on the employee, and (5) the covenant is not injurious to the public." *820 ILCS 90/15.* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K15.htm>
 
@@ -222,9 +222,11 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^il-hb1642-300000-floor]: **Illinois HB 1642 (104th General Assembly), bill status** — "Last Action 3/27/2026 - House: Rule 19(a) / Re-referred to Rules Committee Statutes Amended In Order of Appearance Synopsis As Introduced Amends the Illinois Freedom to Work Act. Provides that, beginning on January 1, 2026, no employer shall enter into a covenant not to compete or a covenant not to solicit with any employee unless the employee's actual or expected annualized rate of earnings exceeds $300,000 per year. Effective January 1, 2026." *H.B. 1642, 104th Gen. Assemb. (Ill. 2025) (bill status as of Mar. 27, 2026).* <https://www.ilga.gov/Legislation/BillStatus?DocNum=1642&GAID=18&DocTypeID=HB&SessionID=114&GA=104>
 
-[^ifwa-10-noncompete-threshold]: **820 ILCS 90/10** — "No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year." *820 ILCS 90/10(a).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm>
+[^freedom-to-work-act-covered-covenants]: **820 ILCS 90/5** — "‘Covenant not to compete’ also means an agreement between an employer and an employee, entered into after the effective date of this amendatory Act of the 102nd General Assembly, that by its terms imposes adverse financial consequences on the former employee if the employee engages in competitive activities after the termination of the employee's employment with the employer." *820 ILCS 90/5 (P.A. 102-358, eff. Jan. 1, 2022).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K5.htm>
 
-[^ifwa-10-nonsolicit-threshold]: **820 ILCS 90/10** — "No employer shall enter into a covenant not to solicit with any employee unless the employee's actual or expected annualized rate of earnings exceeds $45,000 per year." *820 ILCS 90/10(b).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm>
+[^ifwa-10-noncompete-threshold]: **820 ILCS 90/10** — "No employer shall enter into a covenant not to compete with any employee unless the employee's actual or expected annualized rate of earnings exceeds $75,000 per year. This amount shall increase to $80,000 per year beginning on January 1, 2027, $85,000 per year beginning on January 1, 2032, and $90,000 per year beginning on January 1, 2037." *820 ILCS 90/10(a).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm>
+
+[^ifwa-10-nonsolicit-threshold]: **820 ILCS 90/10** — "No employer shall enter into a covenant not to solicit with any employee unless the employee's actual or expected annualized rate of earnings exceeds $45,000 per year. This amount shall increase to $47,500 per year beginning on January 1, 2027, $50,000 per year beginning on January 1, 2032, and $52,500 per year beginning on January 1, 2037." *820 ILCS 90/10(b).* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K10.htm>
 
 [^ifwa-5-consideration]: **820 ILCS 90/5** — "‘Adequate consideration’ means (1) the employee worked for the employer for at least 2 years after the employee signed an agreement containing a covenant not to compete or a covenant not to solicit or (2) the employer otherwise provided consideration adequate to support an agreement to not compete or to not solicit, which consideration can consist of a period of employment plus additional professional or financial benefits or merely professional or financial benefits adequate by themselves." *820 ILCS 90/5.* <https://www.ilga.gov/documents/legislation/ilcs/documents/082000900K5.htm>
 

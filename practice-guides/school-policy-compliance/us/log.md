@@ -1,6 +1,13 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: WIP: second January batch (4f0ad6d)
+
 ## 2026-12-24
+* **Update**: content(employment): Alaska sick leave notice contents, posting option and lump-sum carryover (51a37cf)
+* **Update**: content(employment): tighten Alaska lump-sum sick leave timing, proration and combined PTO (8e91614)
+* **Update**: content(employment): Alaska sick leave may be given as a yearly lump sum (a0e5a43)
+* **Update**: content(employment): Alaska sick leave notice covers all protected rights and written PTO notice (e613021)
 * **Update**: content(school-policy): state Texas's October 2026 opioid antagonist minimums (f482955)
 * **Update**: content(school-policy): keep the statutory staffing term and widen the Texas reporting duty (f4bc7ac)
 

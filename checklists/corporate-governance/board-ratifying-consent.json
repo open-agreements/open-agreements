@@ -74,6 +74,14 @@
       {
         "requirementId": "identify-defective-acts",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.identify-defective-acts",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#clause-identify-defective-acts",
+            "type": "text/html",
+            "title": "The Defective Corporate Act"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Each defective act and its date named specifically",
@@ -99,6 +107,14 @@
       {
         "requirementId": "describe-putative-stock",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.describe-putative-stock",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#clause-describe-putative-stock",
+            "type": "text/html",
+            "title": "Putative Stock"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Putative shares described by number, type, and issue date",
@@ -124,6 +140,14 @@
       {
         "requirementId": "state-failure-of-authorization",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.state-failure-of-authorization",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#clause-failure-of-authorization",
+            "type": "text/html",
+            "title": "Nature of the Failure of Authorization"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Nature of the failure of authorization stated for each act",
@@ -149,6 +173,14 @@
       {
         "requirementId": "approve-ratification",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.approve-ratification",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#clause-approve-ratification",
+            "type": "text/html",
+            "title": "Ratification"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Board expressly approves the ratification (not just the act)",
@@ -174,6 +206,14 @@
       {
         "requirementId": "adopt-by-valid-board-action",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.adopt-by-valid-board-action",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#cover-terms",
+            "type": "text/html",
+            "title": "Cover Terms"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Ratifying consent itself adopted by valid board action",
@@ -199,6 +239,14 @@
       {
         "requirementId": "direct-stockholder-approval-when-required",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.direct-stockholder-approval-when-required",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#clause-direct-stockholder-submission",
+            "type": "text/html",
+            "title": "Submission to Stockholders"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Stockholder submission provided for where the act needed a vote",
@@ -224,13 +272,21 @@
       {
         "requirementId": "authorize-certificate-of-validation",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.authorize-certificate-of-validation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#clause-authorize-certificate-of-validation",
+            "type": "text/html",
+            "title": "Certificate of Validation"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Certificate of validation authorized where § 204(e) requires one",
         "sectionId": "setting-the-cure-in-motion",
         "itemNumber": "3.2",
         "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#authorize-certificate-of-validation",
-        "requirementGuidance": "Where the defective act would have required a certificate to be filed with the Delaware Secretary of State (a charter amendment, a certificate of designation, an authorized-share increase, a merger), the corporation must file a certificate of validation under DGCL § 204(e) if that certificate was never filed, or if it needs a change to give effect to the act, including a change to its effective date or time. A consent that does not authorize the filing leaves that step unaddressed. If the original certificate was filed and needs no change, § 204(e) does not require a new one. Where one is required, the ratification of that act takes effect no earlier than the certificate of validation does, so a financing that turns on a cured charter has to wait for the filing. and either (i) such certificate requires any change to give effect to the defective corporate act in accordance with this section (including a change to the date and time of the effectiveness of such certificate) or (ii) a certificate was not previously filed under § 103 of this title in respect of the defective corporate act, then, in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
+        "requirementGuidance": "Where the defective act would have required a certificate to be filed with the Delaware Secretary of State (a charter amendment, a certificate of designation, an authorized-share increase, a merger), the corporation must file a certificate of validation under DGCL § 204(e) if that certificate was never filed, or if it needs a change to give effect to the act, including a change to its effective date or time. A consent that does not authorize the filing leaves that step unaddressed. If the original certificate was filed and needs no change, § 204(e) does not require a new one. Where one is required, the ratification of that act takes effect no earlier than the certificate of validation does, so a financing that turns on a cured charter has to wait for the validation effective time, which can be later than the filing. and either (i) such certificate requires any change to give effect to the defective corporate act in accordance with this section (including a change to the date and time of the effectiveness of such certificate) or (ii) a certificate was not previously filed under § 103 of this title in respect of the defective corporate act, then, in lieu of filing the certificate otherwise required by this title, the corporation shall file a certificate of validation with respect to such defective corporate act",
         "variants": [],
         "sources": [
           {
@@ -260,6 +316,14 @@
       {
         "requirementId": "direct-notice-of-ratification",
         "specRequirementId": "REQ-corporate-governance.board-ratifying-consent.direct-notice-of-ratification",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-board-ratifying-consent#clause-direct-notice-of-ratification",
+            "type": "text/html",
+            "title": "Notice of Ratification"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "Notice of ratification directed, with the 120-day statement",

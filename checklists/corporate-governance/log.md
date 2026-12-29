@@ -1,5 +1,8 @@
 # Corporate Governance Update Log
 
+## 2026-12-28
+* **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
+
 ## 2026-12-23
 * **Update**: Citations: Connecticut effective date, New York Anthone cross-reference, Delaware ratification timing, 3(c)(1) card summaries (6948dbe)
 * **Update**: Guides: precise limits from the independent review (b585cef)

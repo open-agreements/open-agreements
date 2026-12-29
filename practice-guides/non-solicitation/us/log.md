@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: Illinois floors: say the schedule covers covenants entered into after January 1, 2022 (86aae1a)
+* **Update**: Date the Illinois and Colorado covenant pay floors by signing date (a0d64f6)
+
 ## 2026-12-11
 * **Update**: Requote three source cards from the current statutory and court texts (6d90c52)
 * **Update**: Retain the syllabus attribution and verify the Ohio bill pinpoint (f773f0a)

@@ -1,7 +1,43 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: Deed execution: refresh search index and redirects, and point five source links at the quoted passage (00b45a3)
+* **Update**: Deed execution: add Mississippi and state Wisconsin's out-of-state exception (054fddc)
+* **Update**: Georgia deeds: transfer-on-death deed must be recorded before the owner dies (179e4fc)
+* **Update**: Deed execution: add 24 more state guides (1f46223)
+* **Update**: Deed guides: required question wording and Missouri source-card names (3c850b6)
+* **Update**: Deed execution: add five more states with tax deadlines, beneficiary-deed and homestead rules (487df07)
+* **Update**: Fix source links that landed on the wrong passage (4b577a7)
+* **Update**: Deed guides: set review dates (541b625)
+* **Update**: Deed execution: combine the 14 unblocked drafts for testing (68d6071)
+* **Update**: Deed guides: first-round review corrections (7e8332c)
+* **Update**: Review corrections: December 28 round (95b688e)
+* **Update**: Deed guides: second-round review corrections (f8df4bd)
+
 ## 2026-12-17
 * **Update**: content(deed-execution): New York, add Anderson v. Anderson on curing a defective acknowledgment (#5222) (51a48ea)
+
+## 2026-12-12
+* **Update**: Add Virginia deed execution guide (#4466) (040c156)
+* **Update**: Add Tennessee deed execution guide (#4466) (28941f1)
+* **Update**: Add Ohio deed execution practice guide (#4466) (298bbb1)
+* **Update**: Add Michigan deed execution guide (#4466) (4e715f5)
+* **Update**: Add North Carolina deed execution guide (#4466) (5b98a50)
+* **Update**: Correct Ohio deed execution and county filing guidance (#4466) (5e87187)
+* **Update**: Add Illinois deed execution practice guide (#4466) (6d00981)
+* **Update**: Add Texas deed execution practice guide (#4466) (70d6895)
+* **Update**: Add New Jersey deed execution guide (#4466) (798aade)
+* **Update**: Revise Texas deed guidance against reviewed authorities (#4466) (838086f)
+* **Update**: Add Florida deed execution practice guide (#4466) (951201c)
+* **Update**: Correct Pennsylvania deed execution guidance after independent review (#4466) (9877de1)
+* **Update**: Address independent review of Florida deed execution guide (#4466) (b74404f)
+* **Update**: Add Georgia deed execution practice guide (#4466) (c59e8c6)
+* **Update**: Add Maryland deed execution guide (#4466) (ccbad92)
+* **Update**: Add Arizona deed execution guide (#4466) (d4551ec)
+* **Update**: Add Pennsylvania deed execution practice guide (#4466) (d5983a9)
+* **Update**: Correct Florida deed execution guidance after independent review (#4466) (d67f592)
+* **Update**: Add Washington deed execution guide (#4466) (f2499d3)
+* **Update**: Add Missouri deed execution guide (#4466) (fac7dd4)
 
 ## 2026-12-11
 * **Update**: Use the same practice guide title in directory and library results (145213c)

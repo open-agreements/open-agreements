@@ -197,6 +197,14 @@
       {
         "requirementId": "identify-governing-law",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.identify-governing-law",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=governing-law-clause",
+            "type": "text/html",
+            "title": "Governing law"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Governing law state named",
@@ -290,6 +298,26 @@
       {
         "requirementId": "define-restricted-period",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.define-restricted-period",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=non-compete-duration",
+            "type": "text/html",
+            "title": "Non-compete duration"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=employee-non-solicit-duration",
+            "type": "text/html",
+            "title": "Employee non-solicit duration"
+          },
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=customer-non-solicit-duration",
+            "type": "text/html",
+            "title": "Customer non-solicit duration"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Restricted period",
@@ -459,6 +487,14 @@
       {
         "requirementId": "permit-de-minimis-passive-public-investment-carveout",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-de-minimis-passive-public-investment-carveout",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=passive-ownership-carveout",
+            "type": "text/html",
+            "title": "Passive-investment carve-out (max stake)"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Small public-stock carve-out",
@@ -668,6 +704,14 @@
       {
         "requirementId": "disclose-dtsa-notice",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.disclose-dtsa-notice",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=dtsa-immunity-notice",
+            "type": "text/html",
+            "title": "DTSA whistleblower-immunity notice"
+          }
+        ],
         "requirementLevel": "MUST",
         "sourceFootnotes": [],
         "requirementLabel": "DTSA whistleblower notice",
@@ -758,6 +802,14 @@
       {
         "requirementId": "permit-employee-nonsolicit",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-employee-nonsolicit",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=employee-non-solicit-present",
+            "type": "text/html",
+            "title": "Employee non-solicitation / no-hire"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Employee non-solicit",
@@ -785,6 +837,14 @@
       {
         "requirementId": "permit-customer-nonsolicit",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-customer-nonsolicit",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=customer-non-solicit-present",
+            "type": "text/html",
+            "title": "Customer non-solicitation"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Customer non-solicit",
@@ -839,6 +899,14 @@
       {
         "requirementId": "permit-non-compete",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.permit-non-compete",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=non-compete-present",
+            "type": "text/html",
+            "title": "Post-employment non-compete"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Non-compete covenant",
@@ -1044,6 +1112,14 @@
       {
         "requirementId": "address-tolling-during-breach",
         "specRequirementId": "REQ-labor-and-employment-law.restrictive-covenant-agreement.address-tolling-during-breach",
+        "links": [
+          {
+            "rel": "filed-examples",
+            "href": "https://openagreements.org/law-surveys/restrictive-covenant/forms/data?dataset=tagged&requirement=tolling-during-breach",
+            "type": "text/html",
+            "title": "Tolling during breach"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Restriction extended during a breach",

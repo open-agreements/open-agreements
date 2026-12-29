@@ -6,7 +6,7 @@ description: >-
   restrictions, earned bonuses, payroll consent, cash advances, training costs,
   and wage claims.
 resource: 'https://openagreements.org/practice-guides/stay-or-pay/us/illinois'
-timestamp: '2026-11-18'
+timestamp: '2026-12-28'
 tags:
   - stay-or-pay
   - Illinois
@@ -22,7 +22,7 @@ Illinois repayment terms raise separate questions about competition restrictions
 For Illinois Freedom to Work Act agreements entered after its January 1, 2022 amendment took effect, repayment triggered by post-employment competition falls within noncompete restrictions for covered employers, excluding governmental and quasi-governmental bodies. [^il-competition-definition] [^il-amendment-date] [^effective-date-clause] [^il-competition-employer] [^il-competition-validity-source] Payroll collection separately requires a wage-deduction exception. [^il-repayment-deduction]
 The definition addresses adverse financial consequences triggered by competitive activities after termination. It does not classify every departure-triggered debt as a noncompete. [^il-competition-definition]
 The Act’s employer definition excludes governmental and quasi-governmental bodies. [^il-competition-employer]
-In 2026, covered noncompetes require actual or expected annualized earnings above $75,000; nonsolicits require earnings above $45,000. These thresholds rise to $80,000 and $47,500 on January 1, 2027. [^il-competition-thresholds-source]
+A covered noncompete entered into after January 1, 2022 and through December 31, 2026 requires actual or expected annualized earnings above $75,000, and one entered into from January 1, 2027 through December 31, 2031 requires earnings above $80,000. For nonsolicits, the corresponding thresholds are $45,000 and $47,500. [^il-competition-thresholds-source]
 Additional restrictions concern pandemic-like layoffs, public-sector collective bargaining, construction workers (with specified management, engineering or architectural, design, sales, and ownership exceptions), and certain post-January 1, 2025 covenants affecting veterans’ and first responders’ mental-health services. Their statutory conditions still matter even above the earnings thresholds. [^il-competition-exceptions-source]
 A covered covenant needs adequate consideration, a valid employment relationship, protection no greater than a legitimate business interest requires, no undue employee hardship, and no public injury. [^il-competition-validity-source]
 Adequate consideration can be two years of post-signing employment or adequate professional or financial benefits. [^il-competition-consideration-source]
@@ -87,7 +87,7 @@ Corporate officers or agents who knowingly permit the employer to violate the IW
 
 
 
-[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-11-18. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Stay-or-Pay and Employee Repayment in Illinois*, OpenAgreements (last updated November 18, 2026), https://openagreements.org/practice-guides/stay-or-pay/us/illinois.
+[^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-12-28. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Illinois. This article synthesizes Illinois primary law and is not legal advice from an Illinois-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Stay-or-Pay and Employee Repayment in Illinois*, OpenAgreements (last updated December 28, 2026), https://openagreements.org/practice-guides/stay-or-pay/us/illinois.
 
 [^il-jameson-penalty-rule]: **Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004)** — "It is a general rule of contract law that, for reasons of public policy, a liquidated damages clause that operates as a penalty for nonperformance or as a threat to secure performance will not be enforced." *Jameson Realty Group v. Kostiner, 351 Ill. App. 3d 416 (2004)* <https://www.courtlistener.com/opinion/2234391/jameson-realty-group-v-kostiner/#:~:text=It%20is%20a%20general%20rule,performance%20will%20not%20be%20enforced.>
 

@@ -84,6 +84,14 @@
       {
         "requirementId": "identify-parties",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.identify-parties",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-sale-perimeter",
+            "type": "text/html",
+            "title": "Purchased and Excluded Assets"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Identify parties",
@@ -124,6 +132,14 @@
       {
         "requirementId": "confirm-asset-sale-scope",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.confirm-asset-sale-scope",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-sale-perimeter",
+            "type": "text/html",
+            "title": "Purchased and Excluded Assets"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Confirm asset sale scope",
@@ -163,6 +179,14 @@
       {
         "requirementId": "identify-purchased-assets",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.identify-purchased-assets",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-sale-perimeter",
+            "type": "text/html",
+            "title": "Purchased and Excluded Assets"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Identify purchased assets",
@@ -202,6 +226,14 @@
       {
         "requirementId": "identify-excluded-assets",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.identify-excluded-assets",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-sale-perimeter",
+            "type": "text/html",
+            "title": "Purchased and Excluded Assets"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Identify excluded assets",
@@ -241,6 +273,14 @@
       {
         "requirementId": "identify-assumed-liabilities",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.identify-assumed-liabilities",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-liability-allocation",
+            "type": "text/html",
+            "title": "Assumed and Retained Liabilities"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Identify assumed liabilities",
@@ -292,6 +332,14 @@
       {
         "requirementId": "identify-retained-liabilities",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.identify-retained-liabilities",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-liability-allocation",
+            "type": "text/html",
+            "title": "Assumed and Retained Liabilities"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Identify retained liabilities",
@@ -343,6 +391,14 @@
       {
         "requirementId": "set-performance-cutoff",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.set-performance-cutoff",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-liability-allocation",
+            "type": "text/html",
+            "title": "Assumed and Retained Liabilities"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Set performance cutoff",
@@ -383,6 +439,14 @@
       {
         "requirementId": "establish-ip-chain-of-title",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.establish-ip-chain-of-title",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-ip-rights",
+            "type": "text/html",
+            "title": "Intellectual Property and Dependencies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Establish ip chain of title",
@@ -436,6 +500,14 @@
       {
         "requirementId": "effect-ip-transfer",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.effect-ip-transfer",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-ip-rights",
+            "type": "text/html",
+            "title": "Intellectual Property and Dependencies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Effect ip transfer",
@@ -476,6 +548,14 @@
       {
         "requirementId": "inventory-third-party-licenses",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.inventory-third-party-licenses",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-ip-rights",
+            "type": "text/html",
+            "title": "Intellectual Property and Dependencies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Inventory third party licenses",
@@ -529,6 +609,14 @@
       {
         "requirementId": "address-shared-retained-ip",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.address-shared-retained-ip",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-sale-perimeter",
+            "type": "text/html",
+            "title": "Purchased and Excluded Assets"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Address shared retained ip",
@@ -570,6 +658,14 @@
       {
         "requirementId": "identify-assigned-contracts",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.identify-assigned-contracts",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-provider-transfers",
+            "type": "text/html",
+            "title": "Accounts, Contracts and Consents"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Identify assigned contracts",
@@ -622,6 +718,14 @@
       {
         "requirementId": "track-required-consents",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.track-required-consents",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-provider-transfers",
+            "type": "text/html",
+            "title": "Accounts, Contracts and Consents"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Track required consents",
@@ -675,6 +779,14 @@
       {
         "requirementId": "resolve-unavailable-transfers",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.resolve-unavailable-transfers",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-provider-transfers",
+            "type": "text/html",
+            "title": "Accounts, Contracts and Consents"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Resolve unavailable transfers",
@@ -714,6 +826,14 @@
       {
         "requirementId": "state-consideration",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.state-consideration",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-price-payment",
+            "type": "text/html",
+            "title": "Payment"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "State consideration",
@@ -766,6 +886,14 @@
       {
         "requirementId": "elect-price-adjustment",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.elect-price-adjustment",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-price-adjustment",
+            "type": "text/html",
+            "title": "Purchase Price Adjustment"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Elect price adjustment",
@@ -792,6 +920,14 @@
       {
         "requirementId": "define-adjustment-calculation",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-adjustment-calculation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-price-adjustment",
+            "type": "text/html",
+            "title": "Purchase Price Adjustment"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define adjustment calculation",
@@ -831,6 +967,14 @@
       {
         "requirementId": "resolve-adjustment-disputes",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.resolve-adjustment-disputes",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-price-adjustment",
+            "type": "text/html",
+            "title": "Purchase Price Adjustment"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Resolve adjustment disputes",
@@ -869,6 +1013,14 @@
       {
         "requirementId": "elect-earnout",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.elect-earnout",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-earnout",
+            "type": "text/html",
+            "title": "Earnout"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Earnout",
@@ -895,6 +1047,14 @@
       {
         "requirementId": "define-earnout-measure",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-earnout-measure",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-earnout",
+            "type": "text/html",
+            "title": "Earnout"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define earnout measure",
@@ -920,6 +1080,14 @@
       {
         "requirementId": "define-earnout-operating-covenant",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-earnout-operating-covenant",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-earnout",
+            "type": "text/html",
+            "title": "Earnout"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define earnout operating covenant",
@@ -945,6 +1113,14 @@
       {
         "requirementId": "provide-earnout-review",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.provide-earnout-review",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-earnout",
+            "type": "text/html",
+            "title": "Earnout"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Provide earnout review",
@@ -983,6 +1159,14 @@
       {
         "requirementId": "elect-escrow-or-holdback",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.elect-escrow-or-holdback",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-escrow",
+            "type": "text/html",
+            "title": "Purchase Price Escrow and Holdback"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Elect escrow or holdback",
@@ -1022,6 +1206,14 @@
       {
         "requirementId": "define-reserve-release",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-reserve-release",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-escrow",
+            "type": "text/html",
+            "title": "Purchase Price Escrow and Holdback"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define reserve release",
@@ -1072,6 +1264,14 @@
       {
         "requirementId": "allocate-transfer-taxes",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.allocate-transfer-taxes",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-taxes-reporting",
+            "type": "text/html",
+            "title": "Taxes and Reporting"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Allocate transfer taxes",
@@ -1112,6 +1312,14 @@
       {
         "requirementId": "coordinate-price-allocation-reporting",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.coordinate-price-allocation-reporting",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-taxes-reporting",
+            "type": "text/html",
+            "title": "Taxes and Reporting"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Coordinate price allocation reporting",
@@ -1152,6 +1360,14 @@
       {
         "requirementId": "represent-authority",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.represent-authority",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-title-authority",
+            "type": "text/html",
+            "title": "Company and Seller Representations"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Represent authority",
@@ -1192,6 +1408,14 @@
       {
         "requirementId": "represent-title-and-liens",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.represent-title-and-liens",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-title-authority",
+            "type": "text/html",
+            "title": "Company and Seller Representations"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Represent title and liens",
@@ -1231,6 +1455,14 @@
       {
         "requirementId": "disclose-material-business-disputes",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.disclose-material-business-disputes",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-disclosures",
+            "type": "text/html",
+            "title": "Disclosures and Changes"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Disclose material business disputes",
@@ -1272,6 +1504,14 @@
       {
         "requirementId": "coordinate-disclosure-schedules",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.coordinate-disclosure-schedules",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-disclosures",
+            "type": "text/html",
+            "title": "Disclosures and Changes"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Coordinate disclosure schedules",
@@ -1324,6 +1564,14 @@
       {
         "requirementId": "preserve-business-before-closing",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.preserve-business-before-closing",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-interim-operations",
+            "type": "text/html",
+            "title": "Interim Operations"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Preserve business before closing",
@@ -1364,6 +1612,14 @@
       {
         "requirementId": "define-closing-mechanics",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-closing-mechanics",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-closing",
+            "type": "text/html",
+            "title": "Closing; Conditions and Consummation"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define closing mechanics",
@@ -1405,6 +1661,14 @@
       {
         "requirementId": "specify-closing-conditions",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.specify-closing-conditions",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-closing",
+            "type": "text/html",
+            "title": "Closing; Conditions and Consummation"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Specify closing conditions",
@@ -1445,6 +1709,14 @@
       {
         "requirementId": "complete-closing-deliverables",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.complete-closing-deliverables",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-closing",
+            "type": "text/html",
+            "title": "Closing; Conditions and Consummation"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Complete closing deliverables",
@@ -1498,6 +1770,14 @@
       {
         "requirementId": "elect-transition-support",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.elect-transition-support",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-transition",
+            "type": "text/html",
+            "title": "Transition Services"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Elect transition support",
@@ -1524,6 +1804,14 @@
       {
         "requirementId": "define-transition-service-scope",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-transition-service-scope",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-transition",
+            "type": "text/html",
+            "title": "Transition Services"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define transition service scope",
@@ -1562,6 +1850,14 @@
       {
         "requirementId": "provide-further-assurances",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.provide-further-assurances",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-further-cooperation",
+            "type": "text/html",
+            "title": "Cooperation"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Provide further assurances",
@@ -1602,6 +1898,14 @@
       {
         "requirementId": "define-preclosing-termination",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-preclosing-termination",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-termination",
+            "type": "text/html",
+            "title": "Termination Before Closing"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define preclosing termination",
@@ -1655,6 +1959,14 @@
       {
         "requirementId": "elect-indemnification",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.elect-indemnification",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-indemnity",
+            "type": "text/html",
+            "title": "Indemnification"
+          }
+        ],
         "requirementLevel": "MAY",
         "sourceFootnotes": [],
         "requirementLabel": "Elect indemnification",
@@ -1694,6 +2006,14 @@
       {
         "requirementId": "define-indemnity-allocation",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-indemnity-allocation",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-indemnity",
+            "type": "text/html",
+            "title": "Indemnification"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define indemnity allocation",
@@ -1734,6 +2054,14 @@
       {
         "requirementId": "define-indemnity-claims-process",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-indemnity-claims-process",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-indemnity",
+            "type": "text/html",
+            "title": "Indemnification"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define indemnity claims process",
@@ -1775,6 +2103,14 @@
       {
         "requirementId": "address-claim-survival",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.address-claim-survival",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-remedy-elections",
+            "type": "text/html",
+            "title": "Survival and Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Address claim survival",
@@ -1815,6 +2151,14 @@
       {
         "requirementId": "address-liability-caps",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.address-liability-caps",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-remedy-elections",
+            "type": "text/html",
+            "title": "Survival and Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Address liability caps",
@@ -1868,6 +2212,14 @@
       {
         "requirementId": "address-indemnity-thresholds",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.address-indemnity-thresholds",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-remedy-elections",
+            "type": "text/html",
+            "title": "Survival and Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Address indemnity thresholds",
@@ -1917,6 +2269,14 @@
       {
         "requirementId": "address-remedy-exclusivity",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.address-remedy-exclusivity",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-remedy-elections",
+            "type": "text/html",
+            "title": "Survival and Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Address remedy exclusivity",
@@ -1957,6 +2317,14 @@
       {
         "requirementId": "address-fraud-treatment",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.address-fraud-treatment",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-remedy-elections",
+            "type": "text/html",
+            "title": "Survival and Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Address fraud treatment",
@@ -1997,6 +2365,14 @@
       {
         "requirementId": "address-setoff",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.address-setoff",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-remedy-elections",
+            "type": "text/html",
+            "title": "Survival and Remedies"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Address setoff",
@@ -2076,6 +2452,14 @@
       {
         "requirementId": "protect-transaction-confidentiality",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.protect-transaction-confidentiality",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-confidentiality",
+            "type": "text/html",
+            "title": "Confidentiality"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Protect transaction confidentiality",
@@ -2130,6 +2514,14 @@
       {
         "requirementId": "select-governing-law",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.select-governing-law",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-law-disputes",
+            "type": "text/html",
+            "title": "Governing Law and Disputes"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Select governing law",
@@ -2170,6 +2562,14 @@
       {
         "requirementId": "select-dispute-process",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.select-dispute-process",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-law-disputes",
+            "type": "text/html",
+            "title": "Governing Law and Disputes"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Select dispute process",
@@ -2210,6 +2610,14 @@
       {
         "requirementId": "define-notices",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.define-notices",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-notices",
+            "type": "text/html",
+            "title": "Notices"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Define notices",
@@ -2250,6 +2658,14 @@
       {
         "requirementId": "resolve-document-priority",
         "specRequirementId": "REQ-business-acquisition.online-business-asset-purchase.resolve-document-priority",
+        "links": [
+          {
+            "rel": "related-clause",
+            "href": "https://openagreements.org/templates/openagreements-online-business-asset-purchase-agreement#clause-priority",
+            "type": "text/html",
+            "title": "Entire Agreement and Amendments"
+          }
+        ],
         "requirementLevel": "SHOULD",
         "sourceFootnotes": [],
         "requirementLabel": "Resolve document priority",
