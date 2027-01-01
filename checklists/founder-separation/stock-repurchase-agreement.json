@@ -207,7 +207,7 @@
         "sectionId": "repurchase-mechanics",
         "itemNumber": "2.3",
         "anchor": "https://openagreements.org/checklists/founder-separation/stock-repurchase-agreement#transfer-and-cancellation-mechanics",
-        "requirementGuidance": "Confirm the agreement provides the transfer and records mechanics of the closing: the founder's transfer of title free and clear, cancellation or possession of the certificates (or the book-entry adjustment for uncertificated shares), and the update of the stock ledger and capitalization records. Shares are personal property transferable on the corporation's books, and because repurchased shares are not automatically retired, the records direction must track the board's § 243 disposition election — retirement or treasury — rather than make that election itself. The shares of stock in every corporation shall be deemed personal property and transferable as provided in Article 8 of subtitle I of Title 6.",
+        "requirementGuidance": "Confirm the agreement provides the transfer and records mechanics of the closing: the founder's transfer of title free and clear, cancellation or possession of the certificates (or the book-entry adjustment for uncertificated shares), and the update of the stock ledger and capitalization records. Shares are personal property transferable under Article 8 of Delaware's Uniform Commercial Code. Shares repurchased out of surplus are not automatically retired, so the records direction must follow the certificate of incorporation if it requires retirement. Otherwise it must follow the board's decision, either to retire the shares by resolution under § 243 or to hold them as treasury shares, rather than make that decision itself. If the company relies on the § 160(a)(1) exception to buy the shares out of capital, it must retire them and reduce its capital. The shares of stock in every corporation shall be deemed personal property and transferable as provided in Article 8 of subtitle I of Title 6.",
         "variants": [],
         "sources": [
           {
@@ -231,6 +231,28 @@
             "proposition": "Shares repurchased out of surplus are not automatically retired — the records direction must track the board's election rather than make it.",
             "verbatimQuote": "any of its shares theretofore purchased or redeemed out of surplus and which have not been, or are not required by the certificate of incorporation to be, retired",
             "anchor": "https://openagreements.org/checklists/founder-separation/stock-repurchase-agreement#src-ra2-dgcl-160b"
+          },
+          {
+            "sourceId": "ra2-dgcl-243-board-retirement",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 243(a)",
+            "citation": "8 Del. C. § 243(a).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc08/index.html",
+            "proposition": "The board may, by resolution, retire shares that are issued but not outstanding.",
+            "verbatimQuote": "A corporation, by resolution of its board of directors, may retire any shares of its capital stock that are issued but are not outstanding.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/stock-repurchase-agreement#src-ra2-dgcl-243-board-retirement"
+          },
+          {
+            "sourceId": "ra2-dgcl-160a1-capital-exception",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 160(a)(1)",
+            "citation": "8 Del. C. § 160(a)(1).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc05/index.html",
+            "proposition": "The exception that lets a corporation repurchase certain shares out of capital applies only if the shares will be retired on acquisition and the capital reduced under §§ 243 and 244.",
+            "verbatimQuote": "Purchase or redeem its own shares of capital stock for cash or other property when the capital of the corporation is impaired or when such purchase or redemption would cause any impairment of the capital of the corporation, except that a corporation other than a nonstock corporation may purchase or redeem out of capital any of its own shares which are entitled upon any distribution of its assets, whether by dividend or in liquidation, to a preference over another class or series of its stock, or, if no shares entitled to such a preference are outstanding, any of its own shares, if such shares will be retired upon their acquisition and the capital of the corporation reduced in accordance with §§ 243 and 244 of this title.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/stock-repurchase-agreement#src-ra2-dgcl-160a1-capital-exception"
           }
         ]
       },

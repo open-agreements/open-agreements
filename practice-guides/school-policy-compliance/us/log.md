@@ -1,7 +1,23 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(schools): match the current printing of G.L. c. 149, s. 105D in one quotation (138707d)
+* **Update**: content(school-policy): add the 13 through 17 youth definition to the D.C. background check sentence (1729cc5)
+* **Update**: content(school-policy): qualify the California data system and sick leave exclusions and the New York AED registration (3a87ab1)
+* **Update**: content(school-policy): state the conditions in the California, New York, North Carolina and Virginia school rules (645fca2)
+* **Update**: content(school-policy): add unsupervised-volunteer applicants to the D.C. background check sentence (82e7f9a)
+* **Update**: content(school-policy): add youth-program host employers to the D.C. background check law's coverage (#5893) (cd28cf3)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: fix CI failures on corrections (card ids, quote shape, deep links, explanation, case name) (65c18c2)
+* **Update**: content(ai-employment): add enacted California, Colorado, Connecticut, Illinois and New York rules (c1223cf)
+
 ## 2026-12-28
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
 * **Update**: WIP: second January batch (4f0ad6d)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 
 ## 2026-12-24
 * **Update**: content(employment): Alaska sick leave notice contents, posting option and lump-sum carryover (51a37cf)

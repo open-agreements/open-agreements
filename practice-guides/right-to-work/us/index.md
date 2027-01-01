@@ -18,6 +18,11 @@
 * [Union membership and right-to-work in Indiana](indiana.md) - When an Indiana employee can decline union membership and fees, how the contract date affects that choice, and which rules apply to public employees and rail and airline workers.
 * [Union membership and right-to-work in Iowa](iowa.md) - When Iowa workers can decline membership or fees, and the rules for public employees and railroad and airline workers.
 * [Union membership and right-to-work in Kansas](kansas.md) - Can a Kansas employer require union membership or fees? Learn what you can decline, what to check on your pay stub, and which rules apply to public, railroad and airline jobs.
+* [Union membership and right-to-work in Massachusetts](massachusetts.md) - Massachusetts has no right-to-work law. Private-sector workers may owe union fees under a contract, but public employees choose whether to pay.
+* [Union membership and right-to-work in Michigan](michigan.md) - Michigan is no longer a right-to-work state. Private-sector workers may owe union fees under a contract, but government employees choose whether to pay.
 * [Union membership and right-to-work in New Jersey](new-jersey.md) - Union membership and fee obligations depend on the sector, governing labor law and workplace agreement.
 * [Union membership and right-to-work in New York](new-york.md) - In a unionized New York workplace, the right to decline membership and the duty to pay representation costs depend on the agreement and the employee’s sector.
+* [Union membership and right-to-work in North Carolina](north-carolina.md) - North Carolina is a right-to-work state. In most private jobs, your employer cannot make you join a union or pay union fees.
+* [Union membership and right-to-work in Pennsylvania](pennsylvania.md) - Pennsylvania has no right-to-work law. Private-sector workers may owe union fees under a contract, but public employees choose whether to pay.
 * [Union membership and right-to-work in Texas](texas.md) - Union membership, payroll deductions and rules for Texas public employees and transportation workers.
+* [Union membership and right-to-work in Washington](washington.md) - Washington has no right-to-work law. Private-sector workers may owe union fees under a contract, but public employees choose whether to pay.

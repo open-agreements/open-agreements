@@ -1,10 +1,18 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(deed-execution): say what a Virginia quitclaim must state for the recordation tax exemption (8377ca5)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: content(deed-execution): Oregon acceptance not required; Wisconsin register may refuse deeds lacking county and current legal description (442d094)
+
 ## 2026-12-28
 * **Update**: Deed execution: refresh search index and redirects, and point five source links at the quoted passage (00b45a3)
 * **Update**: Deed execution: add Mississippi and state Wisconsin's out-of-state exception (054fddc)
 * **Update**: Georgia deeds: transfer-on-death deed must be recorded before the owner dies (179e4fc)
 * **Update**: Deed execution: add 24 more state guides (1f46223)
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
 * **Update**: Deed guides: required question wording and Missouri source-card names (3c850b6)
 * **Update**: Deed execution: add five more states with tax deadlines, beneficiary-deed and homestead rules (487df07)
 * **Update**: Fix source links that landed on the wrong passage (4b577a7)

@@ -3,8 +3,8 @@ type: State Law Practice Guide
 title: Employee Expense Reimbursement in Montana
 description: >-
   Mont. Code Ann. § 39-2-701 covers necessary job expenses, ordinary business
-  risks, employer-caused losses, remote-work costs, and the limits of the
-  statutory text on waiver.
+  risks, employer-caused losses, remote-work costs, and the Montana Supreme
+  Court holding that an employee may not waive the right.
 resource: 'https://openagreements.org/practice-guides/expense-reimbursement/us/montana'
 timestamp: '2026-09-30'
 tags:
@@ -14,7 +14,7 @@ tags:
 
 # Employee Expense Reimbursement in Montana[^about]
 
-Mont. Code Ann. § 39-2-701 covers necessary job expenses, ordinary business risks, employer-caused losses, remote-work costs, and the limits of the statutory text on waiver.
+Mont. Code Ann. § 39-2-701 covers necessary job expenses, ordinary business risks, employer-caused losses, remote-work costs, and the Montana Supreme Court holding that an employee may not waive the right.
 
 ## Must an employer in Montana reimburse employee business expenses? {#reimbursement-duty}
 
@@ -34,7 +34,7 @@ In *Christiansen v. Taylor Brothers, Inc.*, the Montana Supreme Court distinguis
 
 ## Can an offer letter or expense policy in Montana make the employee bear business expenses? {#waiver}
 
-**Short answer.** Montana's indemnity statute states the employer's duty to cover necessary expenses directly caused by job duties or employer directions without addressing whether an offer letter, policy, or agreement can waive it. [^mt-39-2-701-1-waiver] A policy that makes employees bear those expenses conflicts with the duty stated in the section, although the text does not separately say whether a waiver is enforceable. [^mt-39-2-701-1-waiver]
+**Short answer.** An offer letter, policy or agreement cannot waive a Montana employee's right to indemnity under § 39-2-701(1). The Montana Supreme Court held in *Rothwell v. Allstate Insurance Co.* that the provisions of that subsection may not be waived by an employee. [^mt-rothwell-indemnity-not-waivable-waiver] A policy that makes employees bear necessary expenses directly caused by job duties or employer directions therefore does not remove the employer's duty to cover them. [^mt-39-2-701-1-waiver] The duty itself still reaches only what the employee necessarily expends or loses, and it does not reach losses from the ordinary risks of the business. [^mt-39-2-701-1-waiver][^mt-39-2-701-2-waiver]
 
 ## How does federal minimum-wage law limit unreimbursed expenses in Montana? {#federal-floor}
 
@@ -64,7 +64,11 @@ The federal rule is a floor, not a general duty to reimburse. It is breached onl
 
 [^mt-39-2-701-1-remote]: **Mont. Code Ann. § 39-2-701** — "(1) An employer shall indemnify an employee, except as prescribed in subsection (2), for all that the employee necessarily expends or loses in direct consequence of the discharge of duties as an employee or of the employee's obedience to the directions of the employer, even though unlawful, unless the employee at the time of obeying the directions believed them to be unlawful." *Mont. Code Ann. § 39-2-701(1)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0070/section_0010/0390-0020-0070-0010.html>
 
+[^mt-rothwell-indemnity-not-waivable-waiver]: **Rothwell v. Allstate Insurance Co., 1999 MT 50** — "Because we conclude that § 39-2-701(1), MCA, is a form of employee compensation that exists for the benefit of the public as a whole, the answer to the certified question is ‘No,’ the provisions of § 39-2-701(1), MCA, may not be waived by an employee." *Rothwell v. Allstate Insurance Co., 1999 MT 50, ¶ 16* <https://www.courtlistener.com/opinion/885122/rothwell-v-allstate-insurance/#:~:text=Because%20we%20conclude%20that%20%C2%A7,be%20waived%20by%20an%20employee.>
+
 [^mt-39-2-701-1-waiver]: **Mont. Code Ann. § 39-2-701** — "(1) An employer shall indemnify an employee, except as prescribed in subsection (2), for all that the employee necessarily expends or loses in direct consequence of the discharge of duties as an employee or of the employee's obedience to the directions of the employer, even though unlawful, unless the employee at the time of obeying the directions believed them to be unlawful." *Mont. Code Ann. § 39-2-701(1)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0070/section_0010/0390-0020-0070-0010.html>
+
+[^mt-39-2-701-2-waiver]: **Mont. Code Ann. § 39-2-701** — "(2) An employer is not bound to indemnify an employee for losses suffered by the employee in consequence of the ordinary risks of the business in which the employee is employed." *Mont. Code Ann. § 39-2-701(2)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0070/section_0010/0390-0020-0070-0010.html>
 
 [^fed-531-35-tools]: **29 C.F.R. § 531.35** — "For example, if it is a requirement of the employer that the employee must provide tools of the trade which will be used in or are specifically required for the performance of the employer's particular work, there would be a violation of the Act in any workweek when the cost of such tools purchased by the employee cuts into the minimum or overtime wages required to be paid him under the Act." *29 C.F.R. § 531.35* <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-531/subpart-C/subject-group-ECFRd42c2e4b995d7cd/section-531.35>
 

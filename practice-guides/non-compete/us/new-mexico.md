@@ -89,6 +89,8 @@ In *In re S-Tek 1, LLC*, the court considered continuous and persistent breach, 
 
 New Mexico employment decisions in this review enforced or reformed fixed periods without announcing a tolling rule. The reasonableness of a contractual extension remains a separate issue [^q6-lovelace-fixed-period][^q6-kidskare-fixed-period].
 
+In *Rapid Temps, Inc. v. Lamon*, a published decision, the New Mexico Court of Appeals reversed a judgment that enjoined a former employee for three years starting on the date of the judgment [^rapid-temps-judgment-date-restraint-reversed]. The court held that the restriction ran from the termination date the covenant specified and had already expired [^rapid-temps-covenant-expired-on-contract-date]. The decision does not address an express tolling clause, and our review found no New Mexico decision enforcing one.
+
 ## Which New Mexico workers have special non-compete limits? {#health-care-practitioners}
 
 **Short answer.** Covered health-care practitioners have the major New Mexico statutory limit. A non-compete that restricts a covered practitioner's right to provide clinical health-care services in New Mexico is unenforceable when the agreement, renewal, extension, or employment ends [^healthcare-ban][^healthcare-covered-practitioners].
@@ -220,6 +222,10 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q6-lovelace-fixed-period]: **Lovelace Clinic v. Murphy** — "At the conclusion of the trial, judgínént was entered for the clinic restraining;.^nd enjoining Dr. Murphy from practicing viped-i-, icine, directly or indirectly, in Bernalillo, County from November 29, 1965, the .date, of the judgment, to and including January 31, 1967." *Lovelace Clinic v. Murphy, 76 N.M. 645, 417 P.2d 450 (1966).* <https://www.courtlistener.com/opinion/1196089/lovelace-clinic-v-murphy/#:~:text=At%20the%20conclusion%20of%20the,and%20including%20January%2031%2C%201967.>
 
 [^q6-kidskare-fixed-period]: **KidsKare, P.C. v. Mann** — "As reformed by the district 7 court, the covenant not to compete was reasonable and enforceable." *KidsKare, P.C. v. Mann, 2015-NMCA-064, 350 P.3d 1228.* <https://www.courtlistener.com/opinion/2789328/kidskare-v-mann/#:~:text=As%20reformed%20by%20the%20district,compete%20was%20reasonable%20and%20enforceable.>
+
+[^rapid-temps-judgment-date-restraint-reversed]: **Rapid Temps, Inc. v. Lamon** — "We reverse the district court’s judgment insofar as it enjoins Lamon from working in the medical staffing industry for a three-year period starting on the date of the judgment." *Rapid Temps, Inc. v. Lamon, 2008-NMCA-122, ¶ 17, 144 N.M. 804, 192 P.3d 799.* <https://www.courtlistener.com/opinion/2622049/rapid-temps-inc-v-lamon/#:~:text=We%20reverse%20the%20district%20court%E2%80%99s,the%20date%20of%20the%20judgment.>
+
+[^rapid-temps-covenant-expired-on-contract-date]: **Rapid Temps, Inc. v. Lamon** — "We therefore conclude that, as a matter of law, the three-year restriction on competition in this case went into effect on the date of Lamon’s termination from RTI, which was June 18, 2004. Accordingly, the covenant expired on June 18, 2007, and is no longer in force." *Rapid Temps, Inc. v. Lamon, 2008-NMCA-122, ¶ 17, 144 N.M. 804, 192 P.3d 799.* <https://www.courtlistener.com/opinion/2622049/rapid-temps-inc-v-lamon/#:~:text=We%20therefore%20conclude%20that%2C%20as,is%20no%20longer%20in%20force.>
 
 [^healthcare-ban]: **NMSA 1978, § 24A-4-2** — "A non-compete provision in an agreement, which provision restricts the right of a health care practitioner to provide clinical health care services in this state, shall be unenforceable upon the termination of: (1) the agreement; (2) a renewal or extension of the agreement; or (3) a health care practitioner's employment with a party seeking to enforce the agreement." *NMSA 1978, § 24A-4-2(A).* <https://nmonesource.com/nmos/nmsa/en/18973/1/document.do>
 

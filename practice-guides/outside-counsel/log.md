@@ -1,5 +1,8 @@
 # Outside Counsel Update Log
 
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+
 ## 2026-12-23
 * **Update**: content: New York fee-dispute limit and catering permits, Colorado automated-decision rules (17a4540)
 * **Update**: content: Part 137 excludes malpractice and damages claims, from review round 6 (2fda887)

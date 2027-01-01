@@ -22,6 +22,10 @@
 * **Update**: Privacy checklist: Nevada's and New Jersey's effective-date and change terms belong to the required notice (c09bc75)
 * **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
 
+## 2026-12-09
+* **Update**: content: switch the January 1, 2027 scheduled law changes to in force (70df8c4)
+* **Update**: content: January 1 batch review round 1 (dce4e4e)
+
 ## 2026-11-28
 * **Update**: content(privacy): peer-review round 1 fixes (97f21a1)
 * **Update**: content(checklist/privacy-policy): Vermont Act 138 registration, opt-out page and direct relationship (ca67a48)

@@ -2,7 +2,7 @@
 jurisdiction: "Illinois"
 slug: illinois
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/illinois · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/illinois · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 # Illinois Consumer Privacy Law (BIPA)[^about]
 
@@ -39,7 +39,6 @@ Illinois has no comprehensive consumer-privacy act, but the Biometric Informatio
 | **Browser opt-out signals?** | Not required |
 | **Lawsuit detail** | Yes — BIPA § 20 allows suit without actual injury beyond the statutory violation under Rosenbach; GIPA § 40 separately provides a private right of action and liquidated damages of $2,500/$15,000 per violation |
 | **Who enforces it?** | BIPA is enforced through private plaintiffs; GIPA has a private right of action, with insurer-related § 30 violations handled through the Illinois Insurance Code; PIPA is enforced through the Consumer Fraud and Deceptive Business Practices Act |
-| **Upcoming changes** | GIPA extended to biomarker testing (Public Act 104-0642) [410 ILCS 513/25(c)(1), as amended by Pub. Act 104-0642, § 5 (eff. Jan. 1, 2027).], effective 2027-01-01 — From January 1, 2027, GIPA's employment prohibitions extend to biomarker testing and biomarkers. |
 
 ## Which privacy laws apply to your business in Illinois? {#which-privacy-laws-apply}
 
@@ -68,7 +67,7 @@ For the non-biometric remainder of a privacy policy, build to the federal and se
 
 The order of operations is what trips businesses up: the statute says *first*. Consent collected after the first scan does not cure the collection that already happened, and the disclosures must cover both the specific purpose and the length of term of the collection — a generic onboarding acknowledgment that never mentions storage duration misses an element on the face of § 15(b). In the workplace, the statute's definition of a *written release* expressly contemplates a release executed by an employee as a condition of employment, and — since the 2024 amendment — an electronic signature qualifies [^stat-10-written-release]. So a compliant biometric time-clock or facility-access program is achievable with ordinary HR paperwork: written notice of what is collected, why, and for how long, plus a signed (or e-signed) release, all completed before enrollment.
 
-Scope limits matter in both directions. The definition excludes photographs, writing samples, physical descriptions, and information captured from a patient in a health care setting [^stat-10-biometric-identifier]. Plaintiffs have litigated faceprints computed *from* photographs under the *scan of face geometry* language, so photo-based systems still deserve BIPA review. And BIPA does not apply to everyone: it carves out financial institutions subject to GLBA Title V [^stat-bipa-25-glba], state and local government agencies [^q3-stat-bipa-10-private-entity], and contractors working for them [^stat-bipa-25-contractors].
+Scope limits matter in both directions. The definition excludes photographs, writing samples, physical descriptions, and information captured from a patient in a health care setting [^stat-10-biometric-identifier]. Plaintiffs have litigated faceprints computed *from* photographs under the *scan of face geometry* language, so photo-based systems still deserve BIPA review. And BIPA does not apply to everyone: it carves out financial institutions subject to GLBA Title V and their affiliates [^stat-bipa-25-glba], and state and local government agencies [^q3-stat-bipa-10-private-entity]. It also does not apply to a contractor, subcontractor, or agent of a state agency or local government unit, but only when working for that agency or unit [^stat-bipa-25-contractors].
 
 > [!NOTE]
 > **Practice note.**
@@ -105,7 +104,7 @@ The 2023–2026 arc is worth a timeline, because each date changed the settlemen
 
 ## Can you ask Illinois employees or job applicants for genetic tests or genetic information? {#genetic-information-employment}
 
-**Short answer.** Illinois's Genetic Information Privacy Act (GIPA) bars employers, employment agencies, labor organizations, and licensing agencies from conditioning employment, applications, membership, or licensure on genetic testing or genetic information [^stat-gipa-25-employment]. The prohibition covers directly or indirectly soliciting, requesting, requiring, or purchasing genetic testing or genetic information of a person or a person's family member — or administering a genetic test — as a condition of employment, a preemployment application, membership, or licensure [^stat-gipa-25-employment]. From January 1, 2027, Public Act 104-0642 extends these prohibitions to biomarker testing and biomarkers, so the same rules will apply to a request for biomarker test results [^gipa-2027-biomarker-employment]. GIPA provides private-suit exposure: any person aggrieved by a violation may sue and recover liquidated damages of $2,500 per negligent violation or $15,000 per intentional or reckless violation (or actual damages if greater), plus attorneys' fees, subject to the Illinois Insurance Code remedy for insurer violations of section 30 [^stat-gipa-40-damages].
+**Short answer.** Illinois's Genetic Information Privacy Act (GIPA) bars employers, employment agencies, labor organizations, and licensing agencies from conditioning employment, applications, membership, or licensure on genetic testing or genetic information [^stat-gipa-25-employment]. The prohibition covers directly or indirectly soliciting, requesting, requiring, or purchasing genetic testing or genetic information of a person or a person's family member — or administering a genetic test — as a condition of employment, a preemployment application, membership, or licensure [^stat-gipa-25-employment]. From January 1, 2027, Public Act 104-0642 extends these prohibitions to biomarker testing and biomarkers, so the same rules apply to a request for biomarker test results [^gipa-2027-biomarker-employment]. GIPA provides private-suit exposure: any person aggrieved by a violation may sue and recover liquidated damages of $2,500 per negligent violation or $15,000 per intentional or reckless violation (or actual damages if greater), plus attorneys' fees, subject to the Illinois Insurance Code remedy for insurer violations of section 30 [^stat-gipa-40-damages].
 
 Two statutory features give the employment prohibition a long reach. First, the ban covers both the person and the person's family member when the request is tied to employment, preemployment application, labor-organization membership, or licensure [^stat-gipa-25-employment]. Second, *genetic testing* expressly includes direct-to-consumer commercial genetic testing [^stat-gipa-10-definitions], so consumer DNA-kit results are covered the same as clinical tests. The statute also bars employers from using genetic testing or genetic information to affect terms or conditions, limit or classify employees, or retaliate against anyone alleging a violation [^stat-gipa-25-employment]. It separately prohibits offering employment, membership, licensure, pay, or benefits in return for taking a genetic test [^stat-gipa-25-pay-benefit], with narrow statutory provisions for workplace wellness programs [^stat-gipa-25-wellness], employee-requested workers' compensation testing [^stat-gipa-25-workers-comp], and toxic-substance genetic monitoring [^stat-gipa-25-toxic-monitoring].
 

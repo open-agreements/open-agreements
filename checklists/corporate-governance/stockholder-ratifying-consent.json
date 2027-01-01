@@ -198,7 +198,7 @@
         "sectionId": "notice-and-related-filings",
         "itemNumber": "3.1",
         "anchor": "https://openagreements.org/checklists/corporate-governance/stockholder-ratifying-consent#satisfy-notice-requirement",
-        "requirementGuidance": "Confirm the § 204(d) notice requirement is met — at least 20 days' notice of the meeting to each holder of valid and putative stock (voting and nonvoting, and including holders as of the time of the defective act), or, for a written consent, the corresponding notice with the ratifying resolutions and the 120-day-challenge statement. The reach is the trap: notice extends beyond the current voting cap table, so a current stockholders only distribution is itself a defect. A less-than-unanimous written consent also triggers § 228(e) notice to non-consenting holders. due notice of the time, place, if any, and purpose of the meeting shall be given at least 20 days before the date of the meeting to each holder of valid stock and putative stock, whether voting or nonvoting",
+        "requirementGuidance": "Confirm the § 204(d) notice requirement is met: at least 20 days' notice of the meeting to each holder of valid and putative stock (voting and nonvoting, and including holders as of the time of the defective act), or, for a written consent, the corresponding notice with the ratifying resolutions and the 120-day-challenge statement. The reach is the trap: notice extends beyond the current voting cap table, so a current stockholders only distribution is itself a defect. A less-than-unanimous written consent also triggers prompt § 228(e) notice to non-consenting holders who would have been entitled to notice of a meeting that used the consent record date as its notice record date. due notice of the time, place, if any, and purpose of the meeting shall be given at least 20 days before the date of the meeting to each holder of valid stock and putative stock, whether voting or nonvoting",
         "variants": [],
         "sources": [
           {
@@ -219,8 +219,8 @@
             "title": "8 Del. C. § 228(e)",
             "citation": "8 Del. C. § 228(e).",
             "url": "https://delcode.delaware.gov/title8/c001/sc07/index.html",
-            "proposition": "When stockholders act by less-than-unanimous written consent, prompt notice must be given to those who did not consent — an independent notice obligation on a signed ratifying consent.",
-            "verbatimQuote": "prompt notice of the taking of the action by consent shall be given to those stockholders or members as of the record date for the action by consent who have not consented",
+            "proposition": "When stockholders act by less-than-unanimous written consent, prompt notice must be given to those who did not consent and would have been entitled to notice of a meeting using the consent record date. This is an independent notice obligation on a signed ratifying consent.",
+            "verbatimQuote": "(e) If an action by consent under subsections (a) or (b) of this section has been taken by stockholders or members by less than unanimous consent, prompt notice of the taking of the action by consent shall be given to those stockholders or members as of the record date for the action by consent who have not consented and who would have been entitled to notice of the meeting if the action had been taken at a meeting and the record date for the notice of the meeting were the record date for the action by consent.",
             "anchor": "https://openagreements.org/checklists/corporate-governance/stockholder-ratifying-consent#src-q3-228e"
           }
         ]

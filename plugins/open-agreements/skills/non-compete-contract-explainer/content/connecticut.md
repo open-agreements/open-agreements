@@ -2,7 +2,7 @@
 jurisdiction: "Connecticut"
 slug: connecticut
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/connecticut · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/connecticut · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Connecticut (CT): Agreement Enforceability[^about]
 
@@ -34,7 +34,7 @@ Connecticut generally enforces non-competes only when the restraint is reasonabl
 | **Main exceptions** | Physician/PA/APRN 1-year and 15-mile caps. Physicians have a separate compensation-change protection, with an exception for qualifying majority-physician-owned group practices of 35 or fewer physicians; security guards; broadcast employees; homemaker-companion/home-health bans |
 | **Can a court narrow it?** | Unsettled |
 | **Applies to contractors?** | Unclear |
-| **Restriction extended during a breach?** | Silent — open question |
+| **Restriction extended during a breach?** | No appellate ruling found in our review; federal trial courts have enforced express extension clauses |
 | **Maximum length set by law** | No general statutory cap; physicians/PAs/APRNs capped at 1 year |
 
 ## Are employee non-compete agreements enforceable in Connecticut? {#employee-non-compete-enforceability}
@@ -130,16 +130,18 @@ Under that test a restraint on a former employee is enforceable only if it is pa
 
 ## Does a Connecticut non-compete toll or extend during breach or litigation? {#extended-for-breach}
 
-**Short answer.** This is an open Connecticut question. No identified Connecticut statute or appellate decision squarely endorses automatic judicial tolling or enforcement of an extension-on-breach clause after the stated restricted period expires [^van-dyck-injunction-moot-after-period][^scott-reasonableness-backdrop-for-tolling].
+**Short answer.** In our review, we found no Connecticut statute or appellate decision that squarely decides whether a Connecticut non-compete can be enforced after its stated term, either under a clause extending the term for breach or through automatic judicial tolling. A Connecticut trial court treated an injunction request as moot once the claimed period had run, and any extension would be tested for reasonableness [^van-dyck-injunction-moot-after-period][^scott-reasonableness-backdrop-for-tolling]. Federal trial courts applying Connecticut law have enforced express extension language in preliminary-injunction rulings [^gartner-tolled-noncompetition-period-as-agreed][^cleer-extension-for-breach-enforceable].
 
 The best identified Connecticut authority points toward caution. In *Van Dyck*, the plaintiff sought injunctive relief on a covenant whose claimed period had already run, and the Superior Court treated the request for injunctive relief as moot rather than automatically extending the restraint [^van-dyck-injunction-moot-after-period]. That does not decide every contractual tolling clause, but it is not an endorsement of automatic extension.
+
+Federal district courts applying Connecticut law have treated a bargained-for extension differently. In *Aladdin Capital Holdings, LLC v. Donoyan*, the court declined to extend an expired covenant and observed that the employer could have bargained for a provision extending the non-compete period on breach but did not [^aladdin-no-bargained-extension-provision]. In *Gartner, Inc. v. The Hackett Group, Inc.*, the agreements tolled the restricted periods during a breach, the defendants did not contest that time frame, and the court tolled the non-competition period as the agreements contemplated [^gartner-tolled-noncompetition-period-as-agreed]. In *Cleer LLC v. Stranger*, a dispute over a nonsolicitation period, the court found that agreements to extend a restrictive covenant because of a breach are enforceable under Connecticut law and under Michigan law, which governed the agreement in that case [^cleer-extension-for-breach-enforceable]. Each is a trial-level ruling on a preliminary injunction, not an appellate holding.
 
 Contractual extension-on-breach language still has to fit the *Scott* reasonableness lens. If the extension turns a fixed covenant into an open-ended restraint, or if litigation delay creates a much longer practical restraint than the employer could justify at signing, enforceability is unsettled and fact-dependent [^scott-reasonableness-backdrop-for-tolling].
 
 > [!NOTE]
 > **Practice note.**
 >
-> Open question: Connecticut law is unsettled on whether an extension-on-breach clause is enforceable after the original restricted period expires. Draft any tolling clause as a separate, reasonable restraint tied to breach duration and a legitimate interest, and do not assume a court will extend an expired covenant automatically [^van-dyck-injunction-moot-after-period][^scott-reasonableness-backdrop-for-tolling].
+> A Connecticut non-compete with no extension clause can leave the employer unable to obtain an injunction once the stated term has run [^van-dyck-injunction-moot-after-period][^aladdin-no-bargained-extension-provision]. An extension clause that is not limited to the length of the breach can make the total restraint unreasonable [^scott-reasonableness-backdrop-for-tolling].
 
 ## Did the FTC's federal non-compete rule change Connecticut non-compete law? {#federal-ftc-overlay}
 
@@ -258,6 +260,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^van-dyck-injunction-moot-after-period]: **Van Dyck Printing Co. v. DiNicola** — "Because the plaintiffs claim concerning the covenant at issue applied to a two year period commencing in April, 1987, the plaintiff’s request for injunctive relief has become moot." *Van Dyck Printing Co. v. DiNicola, 43 Conn. Supp. 191 (1993).* <https://www.courtlistener.com/opinion/3334840/van-dyck-printing-co-v-dinicola/#:~:text=Because%20the%20plaintiffs%20claim%20concerning,injunctive%20relief%20has%20become%20moot.>
 
 [^scott-reasonableness-backdrop-for-tolling]: **Scott v. General Iron & Welding Co.** — "In determining whether a restrictive covenant of employment is in restraint of trade, ‘[t]he test of its validity is the reasonableness of the restraint it imposes.’" *Scott v. Gen. Iron & Welding Co., 171 Conn. 132 (1976).* <https://www.courtlistener.com/opinion/2268855/scott-v-general-iron-welding-co/#:~:text=In%20determining%20whether%20a%20restrictive,of%20the%20restraint%20it%20imposes.%E2%80%9D>
+
+[^gartner-tolled-noncompetition-period-as-agreed]: **Gartner, Inc. v. The Hackett Group, Inc.** — "The defendants do not contest that this is the proper time frame for any injunction, and I find that it is therefore appropriate to toll the non-competition period as contemplated in the Agreements." *Gartner, Inc. v. The Hackett Group, Inc., No. 3:23-cv-688 (SRU), ECF No. 111, slip op. at 6 (D. Conn. Nov. 7, 2023).* <https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_23-cv-00688/pdf/USCOURTS-ctd-3_23-cv-00688-1.pdf>
+
+[^cleer-extension-for-breach-enforceable]: **Cleer LLC v. Stranger** — "I overruled her objection and adopted this aspect of Judge Garcia’s recommended ruling, finding that ‘[a]greements to extend the duration of a restrictive covenant because of a breach are enforceable under Connecticut law, as Judge Garcia found, and under Michigan law, which governs the MVA.’" *Cleer LLC v. Stranger, No. 3:24-cv-1496 (MPS), ECF No. 218, slip op. at 6 (D. Conn. July 3, 2025).* <https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_24-cv-01496/pdf/USCOURTS-ctd-3_24-cv-01496-4.pdf>
+
+[^aladdin-no-bargained-extension-provision]: **Aladdin Capital Holdings, LLC v. Donoyan** — "Aladdin Capital could have put a provision in Ms. Donoyan's restrictive covenant specifying that a breach of the covenant would result in extension of the non-compete period, see, e.g., KX Industries, 1997 WL 583629, at *4, but it did not." *Aladdin Capital Holdings, LLC v. Donoyan, No. 3:11cv655 (MRK), ECF No. 40, slip op. at 9 (D. Conn. June 8, 2011).* <https://ecf.ctd.uscourts.gov/cgi-bin/show_public_doc?2011cv0655-40>
 
 [^ryan-ftc-rule-set-aside]: **Ryan LLC v. Federal Trade Commission** — "The Non-Compete Rule, 16 C.F.R. § 910.1–.6, is hereby SET ASIDE and shall not be enforced or otherwise take effect on September 4, 2024, or thereafter." *Ryan LLC v. Fed. Trade Comm'n, 746 F. Supp. 3d 369 (N.D. Tex. 2024).* <https://www.courtlistener.com/opinion/10205745/ryan-llc-v-federal-trade-commission/#:~:text=The%20Non%2DCompete%20Rule%2C%2016%20C.F.R.,September%204%2C%202024%2C%20or%20thereafter.>
 

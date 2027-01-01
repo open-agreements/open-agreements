@@ -1,5 +1,17 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(non-compete): state Tennessee's two-party signature, facility alternative and choice-of-law tests (02d634b)
+* **Update**: content(non-compete): state that Tennessee's $70,000 bar is in effect (#5892) (0678661)
+* **Update**: content(non-compete): state Tennessee's health-care covenant limits as a safe harbor, not an only-if rule (48da37c)
+* **Update**: content(non-compete): add the five-year limit to Rhode Island's sale-of-practice exception in the patient-solicitation items (4e44830)
+* **Update**: content(non-compete): limit South Dakota's owner-transfer exception to the business run during ownership; add it to the checklist (#5891) (918de23)
+* **Update**: content(non-compete): remove em dashes from the South Dakota sale-of-business text (9ac86ba)
+* **Update**: content(non-compete): cite Rhode Island's physician patient-solicitation rule and name the employer's current patients (acaae7e)
+* **Update**: content(non-compete): add the reasonable-basis test to Tennessee's choice-of-law item and quote the act's effective date (b8b29c9)
+* **Update**: content(non-compete): add APRNs to the Rhode Island patient-solicitation items (#5888) (c2ca2fa)
+* **Update**: content(non-compete): describe Rhode Island's profession bans as separate statutes (f75ccd8)
+
 ## 2026-12-28
 * **Update**: Georgia non-compete: material contact and burden of proof; Colorado and Virginia citations (26805c1)
 * **Update**: Restore unrelated state templates to main; Georgia checklist wording (73f46c1)

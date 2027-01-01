@@ -41,7 +41,7 @@ Chicago’s Fair Workweek ordinance separately gives covered employees a right t
 
 ## What can I do when a break disappears from my paycheck? {#unpaid-break-complaint}
 
-**Short answer.** An Illinois employee owed wages for compensable short breaks can file a wage claim with the Illinois Department of Labor [^il-idol-break-wage-claim].
+**Short answer.** An Illinois employee owed wages for compensable short breaks can file a wage claim with the Illinois Department of Labor [^il-idol-break-wage-claim]. File the claim within one year after the wages were due [^il-rest-wage-claim-deadline].
 
 Under federal rules, short breaks of five to about 20 minutes count as hours worked. [^il-federal-pay-for-short-breaks] Covered hotel attendants can also file a One Day Rest in Seven Act complaint for missed statutory breaks. [^il-rest-enforcement-statute] [^il-state-rest-break-complaint] A record of actual break lengths, time-clock entries and the affected pay periods can identify the unpaid work. A covered hotel attendant also has a separate statutory payment of three times the regular hourly rate for each workday the required breaks were missed. [^il-federal-pay-for-short-breaks] [^il-hotel-missed-break-payment]
 
@@ -90,6 +90,8 @@ Under federal rules, short breaks of five to about 20 minutes count as hours wor
 [^il-chicago-fww-consent-rule]: **Chicago Office of Labor Standards, Rule FWW 1.07(a)–(b), effective June 1, 2026** — "A Covered Employee may voluntarily consent to work a Shift that commences sooner than 10 hours after the end of the previous day’s Shift, but an Employer may not accept that consent unless it is in Writing. This Written voluntary consent may be situational or on an ongoing basis. A Covered Employee may revoke consent at any time. (b) For the purposes of a Covered Employee’s right to rest, a Shift begins on the calendar day on which it starts." *Chicago Office of Labor Standards, Rule FWW 1.07(a)–(b), effective June 1, 2026* <https://www.jacksonlewis.com/sites/default/files/2026-06/2026-ChicagoOLS-FWW-RULES_Final_20260514.pdf>
 
 [^il-idol-break-wage-claim]: **Illinois Department of Labor, Unpaid Wages** — "If you are owed unpaid wages, vacation pay, bonuses, commissions, overtime pay, or did not receive minimum wage from a current or former employer , you can file a wage claim online using the links below." *Illinois Department of Labor, Unpaid Wages* <https://labor.illinois.gov/unpaidwages.html>
+
+[^il-rest-wage-claim-deadline]: **820 ILCS 115/11** — "Complaints shall be filed within one year after the wages, final compensation, or wage supplements were due." *820 ILCS 115/11* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001150K11.htm>
 
 [^il-federal-pay-for-short-breaks]: **29 CFR § 785.18** — "Rest periods of short duration, running from 5 minutes to about 20 minutes, are common in industry. They promote the efficiency of the employee and are customarily paid for as working time. They must be counted as hours worked." *29 CFR § 785.18* <https://www.ecfr.gov/current/title-29/section-785.18>
 

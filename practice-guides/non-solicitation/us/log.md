@@ -1,7 +1,14 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content(non-solicitation): Montana weighs the business interest within the third Dobbins factor (#4339) (2a2c06b)
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: fix CI failures on corrections (card ids, quote shape, deep links, explanation, case name) (65c18c2)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+
 ## 2026-12-28
 * **Update**: Illinois floors: say the schedule covers covenants entered into after January 1, 2022 (86aae1a)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 * **Update**: Date the Illinois and Colorado covenant pay floors by signing date (a0d64f6)
 
 ## 2026-12-11

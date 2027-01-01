@@ -18,6 +18,11 @@
 * [Vacation accrual and payout in Indiana](indiana.md) - When an Indiana worker earns vacation, which policy terms can limit carryover or payout, when final pay is due, and where to take an unpaid vacation claim.
 * [Vacation accrual and payout in Iowa](iowa.md) - Your employer’s policy or agreement determines what you earn, what carries over, and what is due when you leave.
 * [Vacation accrual and payout in Kansas](kansas.md) - Find out when you earn paid vacation in Kansas, whether unused hours carry over, when a final paycheck must include vacation pay, and how to claim missing pay.
+* [Vacation accrual and payout in Massachusetts](massachusetts.md) - Massachusetts does not require paid vacation. If your employer promises it, the time you earn is wages, and it must be paid out if you are fired.
+* [Vacation accrual and payout in Michigan](michigan.md) - Michigan does not require paid vacation. If a written contract or policy promises it, your employer must pay it as written.
 * [Vacation accrual and payout in New Jersey](new-jersey.md) - Vacation usually depends on the employer's policy or agreement, with separate rules for some public workers and for statutory sick leave.
 * [Vacation accrual and payout in New York](new-york.md) - An employer’s vacation policy can determine when time is earned, whether it expires and what an employee can collect after quitting or losing a job.
+* [Vacation accrual and payout in North Carolina](north-carolina.md) - North Carolina does not require private employers to give paid vacation. If yours promises it, you can lose earned vacation only under a policy it told you about.
+* [Vacation accrual and payout in Pennsylvania](pennsylvania.md) - Pennsylvania does not require paid vacation or a payout when you leave. Your employer must keep the promises in its policy or contract.
 * [Vacation accrual and payout in Texas](texas.md) - How Texas vacation policies determine accrual, carryover and pay when a job ends.
+* [Vacation accrual and payout in Washington](washington.md) - Washington does not make private employers offer vacation or pay out unused days. A policy or contract decides both. State employees have more rights.

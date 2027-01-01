@@ -16,8 +16,6 @@ tags:
 
 How Article 9 financing statements are filed, lapse, and terminate, and how prepayment costs enter closing debt definitions.
 
-This practice note addresses secured debt records and closing payment terms in a private acquisition. A financing statement is a notice record; a security interest is a property right. The quoted Uniform Commercial Code Article 9 text is Delaware law. Article 9 has a uniform structure, but enacted text differs by state. This note supplements [Legal due diligence in a private acquisition](/practice-guides/legal-due-diligence).
-
 ## Where are financing statements filed, and what must they contain? {#filing-office-and-contents}
 
 **Short answer.** Where Delaware law governs perfection, financing statements are filed with the Secretary of State unless they are the real-property-linked filings described in the next sentence [^del-ucc-9-501]. As-extracted collateral, timber to be cut, and fixture filings generally go to the related real-property mortgage office [^del-ucc-9-501]. A transmitting-utility filing instead goes to the Secretary of State, including when it covers fixtures [^del-ucc-9-501-utility]. A financing statement is sufficient only if it names the debtor and the secured party or its representative and indicates the collateral [^del-ucc-9-502]. Real-property-related filings must also meet subsection (b)'s requirements, subject to its transmitting-utility exception [^del-ucc-9-502-real-property]. An initial financing statement may be filed only with the debtor's authorization, which signing or becoming bound by a security agreement supplies [^del-ucc-9-509][^del-ucc-9-509-security-agreement]. An effective agricultural-lien holder has a separate route for collateral covered by that lien [^del-ucc-9-509]. A filed record is effective only to the extent an entitled person filed it [^del-ucc-9-510-authorization]. A wrongly refused record tendered with the fee is effective as a filed record, except against a purchaser of the collateral that gives value in reasonable reliance on the record's absence from the files [^del-ucc-9-516].
@@ -34,7 +32,7 @@ This practice note addresses secured debt records and closing payment terms in a
 
 ## What does a termination establish about payoff? {#termination-and-payoff}
 
-**Short answer.** Under § 9-513(d), a filed termination has one stated effect: the financing statement ceases to be effective [^del-ucc-9-513-effect]. The provision does not address payment of the debt or release of the security interest. The termination has that effect only if a person entitled to file it under § 9-509 filed it [^del-ucc-9-510-termination-authorization].
+**Short answer.** Under § 9-513(d) of Delaware’s enacted UCC, filing a termination makes the financing statement cease to be effective [^del-ucc-9-513-effect], but only if a person entitled to file it under § 9-509 filed it [^del-ucc-9-510-termination-authorization]. If the financing statement says the debtor is a transmitting utility, that authorized filing also makes it lapse for purposes of §§ 9-519(g), 9-522(a) and 9-523(c) [^del-ucc-9-513-effect]. The provision does not address payment of the debt or release of the security interest.
 
 "upon the filing of a termination statement with the filing office, the financing statement to which the termination statement relates ceases to be effective."[^del-ucc-9-513-effect]
 

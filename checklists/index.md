@@ -22,6 +22,7 @@ Published by [openagreements.org](https://openagreements.org). Licensed CC BY 4.
 * [Fund Formation](fund-formation/)
 * [Hiring](hiring/)
 * [Invention Assignment](invention-assignment/)
+* [Letter Of Intent](letter-of-intent/)
 * [Non Compete](non-compete/)
 * [Privacy Policy](privacy-policy/)
 * [Safes](safes/)

@@ -38,8 +38,8 @@ Covered federal-contract sick time can also be used for reasons related to domes
 
 ## What happens to unused sick time or a combined PTO balance? {#unused-sick-time}
 
-**Short answer.** An Arkansas private employer must carry over unused paid sick leave if its handbook expressly promises to carry that balance forward [^ar-private-unused-promise].
-For a combined PTO bank, the relevant terms are whether unused hours carry into the next year and whether the employer promises cash for them when employment ends. [^ar-private-unused-promise] A worker claiming unpaid sick or vacation pay through the state wage-claim process must provide the company policy promising that type of pay. [^ar-private-unused-wage-claim]
+**Short answer.** A sufficiently definite handbook promise to carry unused paid sick leave forward may bind an Arkansas private employer [^ar-private-unused-promise]. That is an inference from a handbook case about a different kind of promise. No reported Arkansas decision found in the sources reviewed decides whether a private employer's promise to roll over sick hours is enforceable. Rollover into the next year is a separate question from cash payout when employment ends.
+For a combined PTO bank, the relevant terms are whether unused hours carry into the next year and whether the employer promises cash for them when employment ends. [^ar-private-unused-promise] The Department of Labor's wage-claim instructions tell a worker claiming unpaid sick or vacation pay to provide the company policy promising that type of pay. [^ar-private-unused-wage-claim]
 Under the ordinary Arkansas state employee sick-leave policy, a covered employee can carry up to 960 hours of sick leave into the next calendar year [^ar-state-sick-leave-carryover].
 
 Covered federal contractors must carry unused accrued sick time forward, subject to the balance limit. [^contract-sick-carryover]

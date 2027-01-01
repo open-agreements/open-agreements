@@ -1,5 +1,30 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(employment): Washington hospital break agreements in the rest and meal guides (f560d57)
+
+## 2026-12-29
+* **Update**: content(employment): draft eleven Pennsylvania employment guides (017d8dc)
+* **Update**: content(pennsylvania): fix the first review's findings in eleven employment guides (24d2627)
+* **Update**: content(employment): add missing New York, Texas and Colorado claim limits and remedies (2e679da)
+* **Update**: content(massachusetts): state both halves of the on-site meal rule; label Cornell copies (308d227)
+* **Update**: content(employment): add missing Connecticut and Georgia claim deadlines (3d752ab)
+* **Update**: content(employment): North Carolina guides for eleven topics (43bd768)
+* **Update**: content(employment): Michigan guides for eleven topics (5732419)
+* **Update**: content(north-carolina): draft eleven employment guides (6c4ddba)
+* **Update**: content(employment): draft eleven Massachusetts employment guides (6c9b043)
+* **Update**: content(employment): Massachusetts corrections after practitioner consistency check (7f01610)
+* **Update**: content(washington): fix the first review's findings in eleven employment guides (8a5c78f)
+* **Update**: content(employment): add missing claim deadlines and limits in nine states; drop judgments for reworded claims (98a1716)
+* **Update**: content(employment): apply independent review fixes to the added deadlines (99a6271)
+* **Update**: content(employment): add missing Arizona and Arkansas claim deadlines and remedies (9c64255)
+* **Update**: content(washington): apply the second review and add redirects and search entries (a8bcfbb)
+* **Update**: content(employment): draft eight Washington guides (ad4f298)
+* **Update**: content(pennsylvania): fix the second review's findings; keep every existing redirect (b774230)
+* **Update**: content(massachusetts): apply second review round to the employment guides (bb140df)
+* **Update**: content(employment): address first Codex review of the Massachusetts guides (c014ce2)
+* **Update**: content(employment): North Carolina corrections after practitioner consistency check (f42821e)
+
 ## 2026-12-22
 * **Update**: content(employment): kansas final review corrections (079d855)
 * **Update**: content(employment): delaware final review corrections (08903bf)

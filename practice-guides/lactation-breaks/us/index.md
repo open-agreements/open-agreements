@@ -18,6 +18,11 @@
 * [Pumping breaks at work in Indiana](indiana.md) - Most Indiana employees can pump when needed during the first year after birth. Who pays for the time and who must provide milk storage depend on where you work.
 * [Pumping breaks at work in Iowa](iowa.md) - The federal pumping-break and privacy rights that apply in Iowa, when they affect pay, and how to raise a problem.
 * [Pumping breaks at work in Kansas](kansas.md) - Find out how often you can pump at work in Kansas, which minutes count as paid time, what space you can request and where to get help.
+* [Pumping breaks at work in Massachusetts](massachusetts.md) - Massachusetts employers with at least six employees, and anyone who employs a domestic worker, must generally give you time and a private place to pump.
+* [Pumping breaks at work in Michigan](michigan.md) - Federal law gives most Michigan employees break time and a private place to pump for one year after birth. We found no separate state law on pumping breaks at work.
 * [Pumping breaks at work in New Jersey](new-jersey.md) - State and federal law protect time and space to express breast milk at work and set different conditions on coverage and pay.
 * [Pumping breaks at work in New York](new-york.md) - New York pays for pumping time each time it is needed. State and city rules also cover privacy, equipment, milk storage and requests for space.
+* [Pumping breaks at work in North Carolina](north-carolina.md) - Federal law gives most North Carolina employees break time and a private place to pump for one year after birth. We found no separate state pumping law for private jobs.
+* [Pumping breaks at work in Pennsylvania](pennsylvania.md) - Federal law gives most Pennsylvania workers time and a private place to pump for one year after birth. Philadelphia has its own rule.
 * [Pumping breaks at work in Texas](texas.md) - Pumping time, private space, pay and protections at Texas workplaces.
+* [Pumping breaks at work in Washington](washington.md) - Beginning January 1, 2027, Washington employers of any size must give paid pumping breaks and help arranging a private space for two years after birth.

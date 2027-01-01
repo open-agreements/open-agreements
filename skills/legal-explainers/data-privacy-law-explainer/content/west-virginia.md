@@ -2,7 +2,7 @@
 jurisdiction: "West Virginia"
 slug: west-virginia
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-06-12"
 human_reviewed_at: null
 next_review_due: "2026-12-09"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/west-virginia · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/west-virginia · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/west-virginia.
@@ -53,7 +53,7 @@ West Virginia has not enacted an omnibus privacy statute, so its residents do no
 
 **Short answer.** No West Virginia statute requires a general consumer privacy policy or fixes what it must say. For most businesses, the governing rule is that whatever you publish has to be true: under Section 5 of the FTC Act, unfair or deceptive acts or practices in or affecting commerce are unlawful [^fed-ftc5-deceptive], and the WVCCPA reaches any deception, false promise, misrepresentation, or material omission made in connection with the sale or advertisement of goods or services — whether or not anyone was actually misled [^stat-6102-deception]. Where a sectoral regime applies, that regime supplies the contents instead — a HIPAA covered entity, for example, must give individuals a notice of the uses and disclosures of their protected health information and of their rights and the entity's duties [^fed-hipaa-notice].
 
-In practice the drafting question in West Virginia is less *what must be included* and more *does the policy match actual practice*. The WVCCPA makes that federal alignment explicit: West Virginia courts construing the deceptive-practices article are directed to be guided by the policies of the Federal Trade Commission and federal interpretations of FTC Act § 5 [^stat-6101-ftc-guided], so FTC deception doctrine — a privacy policy that misstates collection, use, sharing, retention, or security practices is deceptive — is effectively the West Virginia standard too. Build the policy from the federal and sectoral overlay: the GLBA privacy-notice rules if you are a financial institution [^fed-glba-notice], the HIPAA Notice of Privacy Practices if you are a covered entity or business associate, and a COPPA notice if your service is directed to children under 13 [^fed-coppa-notice]. For everyone else, follow best practice — describe the categories of data collected, the purposes, the third parties you share with, and how users exercise any choices you offer — and then honor it, because the enforceable obligation is consistency between the statement and the conduct.
+In practice the drafting question in West Virginia is less *what must be included* and more *does the policy match actual practice*. The WVCCPA makes that federal alignment explicit: West Virginia courts construing the deceptive-practices article are directed to be guided by the policies of the Federal Trade Commission and federal interpretations of FTC Act § 5 [^stat-6101-ftc-guided], so FTC deception doctrine (a privacy policy that misstates collection, use, sharing, retention, or security practices is deceptive) is effectively the West Virginia standard too. Build the policy from the federal and sectoral overlay: the GLBA privacy-notice rules if you are a financial institution [^fed-glba-notice], the HIPAA Notice of Privacy Practices if you are a covered entity that 45 C.F.R. § 164.520 requires to give one [^fed-hipaa-notice], and a COPPA notice if your service is directed to children under 13 [^fed-coppa-notice]. For everyone else, follow best practice: describe the categories of data collected, the purposes, the third parties you share with, and how users exercise any choices you offer. Then honor it, because the enforceable obligation is consistency between the statement and the conduct.
 
 ## What must your contracts with vendors say? {#vendor-contracts}
 
@@ -93,7 +93,7 @@ The enforcement picture for a West Virginia-facing privacy program therefore has
 
 [^stat-6102-deception]: **W. Va. Code § 46A-6-102** — "The act, use or employment by any person of any deception, fraud, false pretense, false promise or misrepresentation, or the concealment, suppression or omission of any material fact with intent that others rely upon such concealment, suppression or omission, in connection with the sale or advertisement of any goods or services, whether or not any person has in fact been misled, deceived or damaged thereby;" *W. Va. Code § 46A-6-102(7)(M).* <https://code.wvlegislature.gov/46A-6-102/>
 
-[^fed-hipaa-notice]: **HIPAA Notice of Privacy Practices** — "an individual has a right to adequate notice of the uses and disclosures of protected health information that may be made by the covered entity, and of the individual's rights and the covered entity's legal duties with respect to protected health information" *45 C.F.R. § 164.520.* <https://www.law.cornell.edu/cfr/text/45/164.520#:~:text=an%20individual%20has%20a%20right,respect%20to%20protected%20health%20information>
+[^fed-hipaa-notice]: **HIPAA Notice of Privacy Practices** — "Except as provided by paragraph (a)(3) or (4) of this section, an individual has a right to adequate notice of the uses and disclosures of protected health information that may be made by the covered entity, and of the individual's rights and the covered entity's legal duties with respect to protected health information." *45 C.F.R. § 164.520.* <https://www.law.cornell.edu/cfr/text/45/164.520#:~:text=Except%20as%20provided%20by%20paragraph,respect%20to%20protected%20health%20information.>
 
 [^stat-6101-ftc-guided]: **W. Va. Code § 46A-6-101** — "It is the intent of the Legislature that, in construing this article, the courts be guided by the policies of the Federal Trade Commission and interpretations given by the Federal Trade Commission and the federal courts to Section 5(a)(1) of the Federal Trade Commission Act (15 U. S. C. § 45(a)(1)), as from time to time amended, and to the various other federal statutes dealing with the same or similar matters." *W. Va. Code § 46A-6-101(1).* <https://code.wvlegislature.gov/46A-6-101/>
 

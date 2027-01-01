@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
+
 ## 2026-11-28
 * **Update**: content(endorsements): peer-review fixes after the guide split (26ecf39)
 * **Update**: content(endorsements): peer-review round 8 fixes (affiliate example quote, neutral cross-references) (31b241e)

@@ -23,7 +23,7 @@ Georgia also protects the choice to stay in a union and bars mandatory union fee
 
 Covered railroad and airline employees are subject to a separate federal union-security rule. [^ga-membership-and-payment-rail][^ga-membership-and-payment-air]
 
-If a contract that Georgia’s right-to-work law makes void affects or may affect your job, you can ask a court for an injunction. The law also provides for your actual damages, costs and reasonable attorneys’ fees. [^ga-void-contract-injunction] Georgia’s right-to-work law states no filing deadline of its own, and which general deadline applies can depend on the claim, so act promptly. Georgia generally allows 20 years to sue to enforce a right that a statute gives an individual. Unless another deadline applies, a suit to recover wages, overtime, or damages and penalties under laws on the payment of wages and overtime must be brought within two years after the right to sue accrues. [^ga-right-to-work-deadline]
+If a contract that Georgia’s right-to-work law makes void affects or may affect your job, you can ask a court for an injunction. The law also provides for your actual damages, costs and reasonable attorneys’ fees. [^ga-void-contract-injunction] Georgia’s right-to-work law states no filing deadline of its own. To be safe, sue within two years. Georgia generally sets a two-year deadline for a suit to recover wages, overtime, or damages and penalties under laws on the payment of wages and overtime. [^ga-right-to-work-deadline]
 
 ## If I decline membership, which costs can the union charge me? {#chargeable-union-expenses}
 

@@ -1,8 +1,29 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content(employment): draft eleven Pennsylvania employment guides (017d8dc)
+* **Update**: content(pennsylvania): fix the first review's findings in eleven employment guides (24d2627)
+* **Update**: content(employment): Washington corrections after practitioner consistency check (32a3756)
+* **Update**: content(employment): North Carolina guides for eleven topics (43bd768)
+* **Update**: content(employment): Michigan guides for eleven topics (5732419)
+* **Update**: content(north-carolina): draft eleven employment guides (6c4ddba)
+* **Update**: content(employment): draft eleven Massachusetts employment guides (6c9b043)
+* **Update**: content(employment): Michigan corrections after practitioner consistency check (7e6da19)
+* **Update**: content(washington): fix the first review's findings in eleven employment guides (8a5c78f)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+* **Update**: content(employment): add missing claim deadlines and limits in nine states; drop judgments for reworded claims (98a1716)
+* **Update**: content(employment): add missing Arizona and Arkansas claim deadlines and remedies (9c64255)
+* **Update**: content(washington): apply the second review and add redirects and search entries (a8bcfbb)
+* **Update**: content(employment): draft eight Washington guides (ad4f298)
+* **Update**: content(massachusetts): apply second review round to the employment guides (bb140df)
+* **Update**: content(employment): address first Codex review of the Massachusetts guides (c014ce2)
+* **Update**: content(employment): Pennsylvania corrections after practitioner consistency check (d4a6c3d)
+* **Update**: content(employment): North Carolina corrections after practitioner consistency check (f42821e)
+
 ## 2026-12-28
 * **Update**: content(employment): florida round one review fixes, 300-day condition and mixed-case start (005524b)
 * **Update**: content(employment): florida refused-charge sentence uses the reviewer's replacement (2506fe5)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 * **Update**: content(employment): florida charge deadline and mixed-case wording from the shared Codex review (d7e9196)
 
 ## 2026-12-27

@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
+
 ## 2026-12-24
 * **Update**: Confidentiality: narrow three reasons to what the cases decided (9480956)
 

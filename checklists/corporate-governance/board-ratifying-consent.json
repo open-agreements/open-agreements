@@ -253,7 +253,7 @@
         "sectionId": "setting-the-cure-in-motion",
         "itemNumber": "3.1",
         "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#direct-stockholder-approval-when-required",
-        "requirementGuidance": "Where the defective act would have required a stockholder vote — or resulted from a § 203 failure — confirm the consent provides for submitting the ratification to stockholders under DGCL § 204(c). The board cannot unilaterally cure an act that needed stockholder authorization; the only carve-outs are where no law, charter, bylaw, plan, or agreement would have required a stockholder vote (and there was no § 203 failure), or where no valid stock is outstanding and entitled to vote. Each defective corporate act ratified pursuant to paragraph (b)(1) of this section shall be submitted to stockholders for approval as provided in subsection (d) of this section",
+        "requirementGuidance": "Where the defective act would have required a stockholder vote, or resulted from a § 203 failure, confirm the consent provides for submitting the ratification to stockholders under DGCL § 204(c). The board cannot unilaterally cure an act that needed stockholder authorization; the only carve-outs are where no law, charter, bylaw, plan, or agreement would have required a stockholder vote, either at the time of the defective act or when the board adopts the ratifying resolutions (and there was no § 203 failure), or where no valid shares are outstanding and entitled to vote when the board adopts the ratifying resolutions, even if putative shares exist. Each defective corporate act ratified pursuant to paragraph (b)(1) of this section shall be submitted to stockholders for approval as provided in subsection (d) of this section",
         "variants": [],
         "sources": [
           {
@@ -266,6 +266,28 @@
             "proposition": "A ratified defective act must be submitted to stockholders for approval, except where no stockholder vote was ever required (and no § 203 failure) or no valid stock is entitled to vote.",
             "verbatimQuote": "Each defective corporate act ratified pursuant to paragraph (b)(1) of this section shall be submitted to stockholders for approval as provided in subsection (d) of this section",
             "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#src-q3-204c"
+          },
+          {
+            "sourceId": "dgcl-204c1-both-dates-test",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 204(c)(1)",
+            "citation": "8 Del. C. § 204(c)(1).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc06/index.html",
+            "proposition": "The no-vote-required exception applies only if stockholder approval would not have been required either at the time of the defective corporate act or when the board adopts the ratifying resolutions, and the act did not result from a § 203 failure.",
+            "verbatimQuote": "Each defective corporate act ratified pursuant to paragraph (b)(1) of this section shall be submitted to stockholders for approval as provided in subsection (d) of this section, unless: (1) (A) No other provision of this title, and no provision of the certificate of incorporation or bylaws of the corporation, or of any plan or agreement to which the corporation is a party, would have required stockholder approval of such defective corporate act to be ratified, either at the time of such defective corporate act or at the time the board of directors adopts the resolutions ratifying such defective corporate act pursuant to paragraph (b)(1) of this section; and (B) Such defective corporate act did not result from a failure to comply with § 203 of this title; or (2) As of the adoption of the resolutions of the board of directors adopted pursuant to paragraph (b)(1) of this section, there are no shares of valid stock outstanding and entitled to vote thereon, regardless of whether there then exist any shares of putative stock.",
+            "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#src-dgcl-204c1-both-dates-test"
+          },
+          {
+            "sourceId": "dgcl-204c2-valid-stock-timing",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 204(c)(2)",
+            "citation": "8 Del. C. § 204(c)(2).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc06/index.html",
+            "proposition": "No stockholder approval of the ratification is required if, when the board adopts the ratifying resolutions, no valid shares are outstanding and entitled to vote, even if putative shares exist.",
+            "verbatimQuote": "(2) As of the adoption of the resolutions of the board of directors adopted pursuant to paragraph (b)(1) of this section, there are no shares of valid stock outstanding and entitled to vote thereon, regardless of whether there then exist any shares of putative stock.",
+            "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#src-dgcl-204c2-valid-stock-timing"
           }
         ]
       },
@@ -330,9 +352,20 @@
         "sectionId": "setting-the-cure-in-motion",
         "itemNumber": "3.3",
         "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#direct-notice-of-ratification",
-        "requirementGuidance": "Confirm the consent provides for the § 204(g) notice of ratification to all holders of valid and putative stock — including nonvoting holders and holders as of the time of the defective act. Even when no stockholder vote is required, notice is mandatory, and it must state that any challenge must be brought within 120 days of the later of the validation effective time or the notice. A missing notice never starts that repose clock, leaving the cure open to challenge indefinitely. must be brought within 120 days from the later of the validation effective time or the time at which the notice required by this subsection is given",
+        "requirementGuidance": "Unless notice of the ratification is to be given under § 204(d) because it goes to a stockholder vote, confirm the consent provides for the § 204(g) notice of ratification to all holders of valid and putative stock, including nonvoting holders and holders as of the time of the defective act. The board may identify current holders as of the date it adopts the resolutions or a date it sets within 60 days afterward. Holders as of the time of the defective act need not be notified if the corporation’s records do not show who or where they are. Even when no stockholder vote is required, notice is mandatory, and it must state that any challenge must be brought within 120 days of the later of the validation effective time or the notice. A missing notice never starts that repose clock, leaving the cure open to challenge indefinitely. must be brought within 120 days from the later of the validation effective time or the time at which the notice required by this subsection is given",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "dgcl-204g-notice-exceptions",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 204(g), when separate notice is not required",
+            "citation": "8 Del. C. § 204(g).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc06/index.html",
+            "proposition": "No § 204(g) notice is required if notice of the ratification is to be given under § 204(d), and a corporation with a class of stock listed on a national securities exchange may give notice through specified SEC filings.",
+            "verbatimQuote": "Notwithstanding the foregoing, (i) no such notice shall be required if notice of the ratification of the defective corporate act is to be given in accordance with subsection (d) of this section, and (ii) in the case of a corporation that has a class of stock listed on a national securities exchange, the notice required by this subsection and subsection (d) of this section may be deemed given if disclosed in a document publicly filed by the corporation with the Securities and Exchange Commission pursuant to § 13, § 14 or § 15(d) (15 U.S.C. § 78m, § 77n or § 78o(d)) of the Securities Exchange Act of 1934, as amended, and the rules and regulations promulgated thereunder, or the corresponding provisions of any subsequent United States federal securities laws, rules or regulations.",
+            "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#src-dgcl-204g-notice-exceptions"
+          },
           {
             "sourceId": "q3-204g",
             "authorityType": "primary-law",
@@ -341,7 +374,7 @@
             "citation": "8 Del. C. § 204(g).",
             "url": "https://delcode.delaware.gov/title8/c001/sc06/index.html",
             "proposition": "Prompt notice of the ratification must be given to all holders of valid and putative stock, whether voting or nonvoting — mandatory even when no stockholder vote is required.",
-            "verbatimQuote": "prompt notice of the ratification shall be given to all holders of valid stock and putative stock, whether voting or nonvoting",
+            "verbatimQuote": "(g) In respect of each defective corporate act ratified by the board of directors pursuant to subsection (b) of this section, prompt notice of the ratification shall be given to all holders of valid stock and putative stock, whether voting or nonvoting, as of the date the board of directors adopts the resolutions approving such defective corporate act, or as of a date within 60 days after such date of adoption, as established by the board of directors, at the address of such holder as it appears or most recently appeared, as appropriate, on the records of the corporation. The notice shall also be given to the holders of record of valid stock and putative stock, whether voting or nonvoting, as of the time of the defective corporate act, other than holders whose identities or addresses cannot be determined from the records of the corporation.",
             "anchor": "https://openagreements.org/checklists/corporate-governance/board-ratifying-consent#src-q3-204g"
           },
           {

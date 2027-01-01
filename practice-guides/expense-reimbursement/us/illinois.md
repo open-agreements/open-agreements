@@ -15,8 +15,6 @@ tags:
 
 Illinois law requires reimbursement of authorized necessary work expenses and sets rules for written policies, documentation, and submission time.
 
-This note covers employee expense reimbursement in Illinois, including remote work costs and written expense policies. The [expense reimbursement practice guide](/practice-guides/expense-reimbursement) covers the broader topic.
-
 ## Must an employer in Illinois reimburse employee business expenses? {#reimbursement-duty}
 
 **Short answer.** An Illinois employer must reimburse necessary expenses or losses within an employee's work duties and directly related to its services when the employer authorized or required the expense. [^il-duty-a][^il-duty-b] The statute also allows liability when the employer fails to follow its own written reimbursement policy. [^il-duty-b]
@@ -35,7 +33,7 @@ This note covers employee expense reimbursement in Illinois, including remote wo
 
 ## Can an offer letter or expense policy in Illinois make the employee bear business expenses? {#waiver}
 
-**Short answer.** An Illinois employer may use a written policy to limit reimbursement above its expense specifications, but the policy cannot provide no reimbursement or only de minimis reimbursement. [^il-waiver-cap] An employee who fails to follow an established written reimbursement policy is not entitled to reimbursement under Section 9.5. [^il-waiver-compliance] Section 9.5 does not give an offer letter or agreement a separate power to erase the reimbursement duty. [^il-waiver-duty][^il-waiver-cap]
+**Short answer.** An Illinois employer may use a written policy to limit reimbursement above its expense specifications, but the policy cannot provide no reimbursement or only de minimis reimbursement. [^il-waiver-cap] If the employer allows reimbursement above its written limits, by direct authorization or in practice, it must reimburse those expenses in full. [^il-over-limit-full-reimbursement] An employee who fails to follow an established written reimbursement policy is not entitled to reimbursement under Section 9.5. [^il-waiver-compliance] Section 9.5 does not give an offer letter or agreement a separate power to erase the reimbursement duty. [^il-waiver-duty][^il-waiver-cap]
 
 "If the written expense reimbursement policy of an employer establishes specifications or guidelines for necessary expenditures, the employer is not liable under this Section for the portion of the expenditure amount that exceeds the specifications or guidelines of the policy so long as the employer does not institute a policy that provides for no reimbursement or de minimis reimbursement."[^il-waiver-cap]
 
@@ -72,6 +70,8 @@ The federal rule is a floor, not a general duty to reimburse. It is breached onl
 [^il-remote-text]: **820 ILCS 115/9.5** — "(a) An employer shall reimburse an employee for all necessary expenditures or losses incurred by the employee within the employee's scope of employment and directly related to services performed for the employer. As used in this Section, ‘necessary expenditures’ means all reasonable expenditures or losses required of the employee in the discharge of employment duties and that inure to the primary benefit of the employer." *820 ILCS 115/9.5(a)* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001150K9.5.htm>
 
 [^il-waiver-cap]: **820 ILCS 115/9.5** — "If the written expense reimbursement policy of an employer establishes specifications or guidelines for necessary expenditures, the employer is not liable under this Section for the portion of the expenditure amount that exceeds the specifications or guidelines of the policy so long as the employer does not institute a policy that provides for no reimbursement or de minimis reimbursement." *820 ILCS 115/9.5(b)* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001150K9.5.htm>
+
+[^il-over-limit-full-reimbursement]: **56 Ill. Adm. Code 300.540** — "If an employer’s written expense reimbursement policy establishes specifications or guidelines for necessary reimbursable expenditures, but the employer, whether through direct authorization or practice, allows for reimbursement of amounts that exceed those specified in its written policy, the employer shall be liable for full reimbursement of such expenses." *56 Ill. Adm. Code 300.540(d)* <https://www.ilga.gov/commission/jcar/admincode/056/056003000B05400R.html>
 
 [^il-waiver-compliance]: **820 ILCS 115/9.5** — "(b) An employee is not entitled to reimbursement under this Section if (i) the employer has an established written expense reimbursement policy and (ii) the employee failed to comply with the written expense reimbursement policy." *820 ILCS 115/9.5(b)* <https://www.ilga.gov/documents/legislation/ilcs/documents/082001150K9.5.htm>
 

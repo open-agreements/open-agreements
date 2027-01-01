@@ -38,7 +38,7 @@ Texas law ordinarily requires final wages within six days after discharge or by 
 
 ## How can I claim vacation pay my employer promised? {#unpaid-vacation-claim}
 
-**Short answer.** A Texas Payday Law claim for vacation pay owed as wages must be filed within 180 days after the wages were originally due [^texas-payday-claim-deadline-vacation-pay][^texas-tx-payday-unpaid-vacation-claim].
+**Short answer.** A Texas Payday Law claim for vacation pay owed as wages must be filed within 180 days after the wages were originally due [^texas-payday-claim-deadline-vacation-pay][^texas-tx-payday-unpaid-vacation-claim]. The Payday Law does not cover people who work for the federal government, the state, or a city, county, school district or other local government [^texas-payday-vacation-government-exclusion].
 The Texas Workforce Commission uses the date it receives the claim to decide whether it was filed in time [^texas-tx-payday-unpaid-vacation-claim].
 
 Written terms that specifically promise a payout of accrued time can make that vacation amount payable. [^texas-tx-payout-unpaid-vacation-claim] The written vacation terms, the balance statement, the separation date and the final paycheck help establish the amount due and when the claim period began. [^texas-tx-payout-unpaid-vacation-claim] [^texas-tx-payday-unpaid-vacation-claim]
@@ -72,5 +72,7 @@ Written terms that specifically promise a payout of accrued time can make that v
 [^texas-payday-claim-deadline-vacation-pay]: **Tex. Labor Code § 61.051(c)** — "An employee who is not paid wages as prescribed by this chapter may file a wage claim with the commission in accordance with this subchapter. (b) A wage claim must be filed in a manner and on a form prescribed by the commission and must be verified by the employee. (c) A wage claim must be filed not later than the 180th day after the date the wages claimed became due for payment." *Tex. Labor Code § 61.051(c)* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.61.htm>
 
 [^texas-tx-payday-unpaid-vacation-claim]: **Texas Workforce Commission, Texas Payday Law** — "The deadline for filing a wage claim is no later than 180 days after the date the wages were originally due to be paid. If part of your unpaid wages were due more than 180 days ago and part within 180 days, then file a claim only for the part that is within the deadline. TWC uses the date the wage claim is RECEIVED when determining if the claim is timely." *Texas Workforce Commission, Texas Payday Law* <https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law>
+
+[^texas-payday-vacation-government-exclusion]: **Tex. Labor Code § 61.003** — "This chapter does not apply to the United States, this state, or a political subdivision of this state." *Tex. Labor Code § 61.003* <https://statutes.capitol.texas.gov/Docs/LA/htm/LA.61.htm>
 
 [^texas-tx-payout-unpaid-vacation-claim]: **Texas Workforce Commission, Accrued Leave Payouts** — "Payouts of accrued leave are required under the Texas Payday Law only if such a payment is promised by the employer in a written policy or agreement." *Texas Workforce Commission, Accrued Leave Payouts* <https://efte.twc.texas.gov/accrued_leave_payouts.html>

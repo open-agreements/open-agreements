@@ -1,5 +1,15 @@
 # AI Vendors Update Log
 
+## 2026-12-30
+* **Update**: content(ai-employment): state who the ADA, California and Colorado duties cover; fix the New York section 1052 wording (9b82241)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: vendor lock-in: add the two-month cap on the notice period (review round 1) (1ac26fc)
+* **Update**: vendor lock-in: add the data retrieval window and the testing exemption (review round 2) (4364ab4)
+* **Update**: vendor lock-in: state the Data Act's exceptions to the 30-day switching period (a69be8d)
+* **Update**: content(ai-employment): add enacted California, Colorado, Connecticut, Illinois and New York rules (c1223cf)
+
 ## 2026-12-23
 * **Update**: content: review round 1 corrections for Maryland, Pennsylvania, Greenland and Australia (4615002)
 * **Update**: content: Maryland geolocation, Pennsylvania overtime deadline, Greenland approval, Australia date (8dedac5)

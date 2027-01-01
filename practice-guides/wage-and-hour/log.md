@@ -1,5 +1,11 @@
 # Wage And Hour Update Log
 
+## 2026-12-30
+* **Update**: content(wage-and-hour): state California's meal-period waiver and the exact union-exception workers (6911058)
+* **Update**: Revert "content(wage-and-hour): add the collective-bargaining exceptions to California's meal-period rule (#5889)" (ab52fe1)
+* **Update**: content(wage-and-hour): add the collective-bargaining exceptions to California's meal-period rule (#5889) (afe44ce)
+* **Update**: Revert "content(wage-and-hour): state California's meal-period waiver and the exact union-exception workers" (e3a6ccd)
+
 ## 2026-12-23
 * **Update**: One way of browsing guides, templates and law surveys, grouped by subject (da76bd0)
 

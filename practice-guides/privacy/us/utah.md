@@ -3,11 +3,15 @@ type: State Law Practice Guide
 title: Utah Consumer Privacy Law (UCPA)
 description: >-
   The Utah Consumer Privacy Act gives Utah consumers rights over their personal
-  data and imposes notice, contracting, and sensitive-data duties on larger
-  businesses. It requires both a revenue threshold and a consumer-volume
-  threshold, treats sensitive data as notice-and-opt-out rather than opt-in, is
-  enforced exclusively by the Attorney General after a 30-day cure, and provides
-  no private right of action.
+  data and imposes notice, contracting, and sensitive-data duties on covered
+  businesses. It generally requires controllers and processors to meet both
+  revenue and consumer-volume thresholds. From January 1, 2027, it also covers
+  motor vehicle manufacturers whose vehicles are sold or leased in Utah and that
+  collect, transmit, or store personal data through a vehicle data collection
+  system, regardless of revenue or consumer volume. It generally treats adults'
+  sensitive data as notice-and-opt-out rather than opt-in, is enforced
+  exclusively by the Attorney General after notice and a 30-day opportunity to
+  cure, and provides no private right of action.
 resource: 'https://openagreements.org/practice-guides/privacy/us/utah'
 timestamp: '2026-11-28'
 tags:
@@ -17,13 +21,13 @@ tags:
 
 # Utah Consumer Privacy Law (UCPA)[^about]
 
-The Utah Consumer Privacy Act gives Utah consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on larger businesses. It requires both a revenue threshold and a consumer-volume threshold, treats sensitive data as notice-and-opt-out rather than opt-in, is enforced exclusively by the Attorney General after a 30-day cure, and provides no private right of action.
+The Utah Consumer Privacy Act gives Utah consumers rights over their personal data and imposes notice, contracting, and sensitive-data duties on covered businesses. It generally requires controllers and processors to meet both revenue and consumer-volume thresholds. From January 1, 2027, it also covers motor vehicle manufacturers whose vehicles are sold or leased in Utah and that collect, transmit, or store personal data through a vehicle data collection system, regardless of revenue or consumer volume. It generally treats adults' sensitive data as notice-and-opt-out rather than opt-in, is enforced exclusively by the Attorney General after notice and a 30-day opportunity to cure, and provides no private right of action.
 
 ## Does the Utah Consumer Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
-**Short answer.** The UCPA covers controllers and processors doing business in Utah or targeting Utah residents that have at least $25 million in annual revenue and meet a statutory consumer-volume threshold [^stat-102-apply]. The volume threshold is met by processing the data of 100,000 or more consumers a year, or of 25,000 or more while deriving over 50% of gross revenue from selling personal data [^stat-102-apply]. Starting January 1, 2027, the act also reaches any motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, regardless of revenue or volume [^stat-102-apply-2027-vehicles].
+**Short answer.** The UCPA covers controllers and processors doing business in Utah or targeting Utah residents that have at least $25 million in annual revenue and meet a statutory consumer-volume threshold [^stat-102-apply]. The volume threshold is met by processing the data of 100,000 or more consumers a year, or of 25,000 or more while deriving over 50% of gross revenue from selling personal data [^stat-102-apply]. Starting January 1, 2027, the act also reaches any motor vehicle manufacturer whose vehicles are sold or leased in Utah and that collects, transmits, or stores personal data through a vehicle data collection system, regardless of revenue or volume [^stat-102-apply-2027-vehicles]. The controller duties in § 13-61-302 do not apply to personal data that a vehicle data collection system collects solely for vehicle safety, vehicle operation or legal compliance, or processes temporarily without sending it outside the vehicle or storing it longer than necessary [^ut-vehicle-data-exemptions-2027]. That section’s consent requirements also do not apply to the minimum personal data a manufacturer needs for product improvement and uses only for that internal purpose [^ut-vehicle-product-improvement-data].
 
-The combination is what makes Utah narrow: Utah generally requires both $25 million in annual revenue and a consumer-volume threshold, so a high-volume business under $25 million is not covered [^stat-102-apply]. From January 1, 2027, qualifying motor vehicle manufacturers are covered regardless of revenue or consumer volume [^stat-102-apply-2027-vehicles]. As elsewhere, a consumer is a Utah resident acting in an individual or household context — not an employee or business contact — and the usual GLBA, HIPAA, and FCRA entity- and data-level exemptions apply.
+The combination is what makes Utah narrow: the ordinary coverage test for controllers and processors requires both at least $25 million in annual revenue and a consumer-volume threshold [^stat-102-apply-2027-vehicles]. From January 1, 2027, qualifying motor vehicle manufacturers are covered regardless of revenue or consumer volume [^stat-102-apply-2027-vehicles]. As elsewhere, a consumer is a Utah resident acting in an individual or household context — not an employee or business contact — and the usual GLBA, HIPAA, and FCRA entity- and data-level exemptions apply.
 
 ## What must your Utah privacy policy contain? {#privacy-policy-contents}
 
@@ -56,6 +60,10 @@ Unlike Colorado, Utah's cure period has not been repealed — it remains a built
 [^stat-102-apply]: **Utah Code § 13-61-102** — "This chapter applies to any controller or processor who: (a) (i) conducts business in the state; or (ii) produces a product or service that is targeted to consumers who are residents of the state; (b) has annual revenue of $25,000,000 or more; and (c) satisfies one or more of the following thresholds: (i) during a calendar year, controls or processes personal data of 100,000 or more consumers; or (ii) derives over 50% of the entity's gross revenue from the sale of personal data and controls or processes personal data of 25,000 or more consumers." *Utah Code § 13-61-102(1).* <https://le.utah.gov/xcode/Title13/Chapter61/13-61-S102.html>
 
 [^stat-102-apply-2027-vehicles]: **Utah Code § 13-61-102 (effective January 1, 2027)** — "This chapter applies to: (a) any controller or processor who: (i) (A) conducts business in the state; or (B) produces a product or service that is targeted to consumers who are residents of the state; (ii) has annual revenue of $25,000,000 or more; and (iii) satisfies one or more of the following thresholds: (A) during a calendar year, controls or processes personal data of 100,000 or more consumers; or (B) derives over 50% of the entity's gross revenue from the sale of personal data and controls or processes personal data of 25,000 or more consumers; or (b) a motor vehicle manufacturer who: (i) manufactures motor vehicles that are sold or leased in the state; and (ii) collects, transmits, or stores personal data through a vehicle data collection system." *Utah Code § 13-61-102(1) (as amended by Laws 2026, ch. 193, eff. Jan. 1, 2027).* <https://le.utah.gov/xcode/Title13/Chapter61/C13-61-S102_2026050620270101.pdf>
+
+[^ut-vehicle-data-exemptions-2027]: **Utah Code § 13-61-503 (effective Jan. 1, 2027)** — "(3) Section 13-61-302 does not apply to personal data that a vehicle data collection system: (a) collects solely for the purpose of: (i) vehicle safety, including airbag deployment, operational safety, passenger safety, collision avoidance, or other safety features required by federal law; (ii) vehicle operation, including engine control, battery level, transmission operation, or other mechanical functions necessary to operate the motor vehicle; or (iii) compliance with a federal or state law, rule, or regulation; or (b) processes temporarily and does not transmit outside the motor vehicle or store for longer than necessary." *Utah Code § 13-61-503(3) (eff. Jan. 1, 2027).* <https://le.utah.gov/xcode/Title13/Chapter61/C13-61-S503_2026050620270101.pdf>
+
+[^ut-vehicle-product-improvement-data]: **Utah Code § 13-61-503(1)-(2) (effective Jan. 1, 2027)** — "(1) A motor vehicle manufacturer may collect personal data for the purpose of improving the motor vehicle manufacturer's product if the motor vehicle manufacturer: (a) collects only the minimum personal data necessary to accomplish the purpose; and (b) uses the personal data only for internal product improvement purposes. (2) Personal data collected in accordance with Subsection (1) is not subject to the consent requirements of Section 13-61-302." *Utah Code § 13-61-503(1)-(2) (eff. Jan. 1, 2027).* <https://le.utah.gov/xcode/Title13/Chapter61/C13-61-S503_2026050620270101.pdf>
 
 [^stat-302-notice]: **Utah Code § 13-61-302** — "A controller shall provide consumers with a reasonably accessible and clear privacy notice that includes: (i) the categories of personal data processed by the controller; (ii) the purposes for which the categories of personal data are processed;" *Utah Code § 13-61-302(1)(a).* <https://le.utah.gov/xcode/Title13/Chapter61/13-61-S302.html>
 

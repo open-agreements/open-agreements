@@ -2,7 +2,7 @@
 jurisdiction: "South Dakota"
 slug: south-dakota
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-06-11"
 human_reviewed_at: null
 next_review_due: "2026-12-08"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/south-dakota · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/south-dakota · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/privacy/us/south-dakota.
@@ -100,7 +100,7 @@ That combination makes South Dakota one of the least hospitable states for priva
 
 **Short answer.** Yes — for the very largest platforms, beginning July 1, 2027 [^q7-effective]. A second 2026 enactment, Senate Bill 111, requires a social-media service with more than one hundred million active monthly users (and whose primary focus is not charity or religion) to give a requesting user a copy of the user's personal data in a format that is portable, readily usable, and transmittable to another service without impediment [^q7-data-copy].
 
-The law, codified at S.D. Codified Laws §§ 53-12-51 to 53-12-55, goes beyond a one-time download. Covered platforms must implement a transparent, third-party-accessible interoperability interface that lets users expose a common set of personal data to other services and lets permissioned third parties access the user's content [^q7-interop], and must offer social-graph exports in a machine-readable, license-fee-free format — as a single export or as continuous exports running at least every twenty-four hours [^q7-graph-export]. Personal data obtained through the interface must be secured in accordance with the company's own privacy notice and security practices [^q7-security]. One structural gap stands out: the codified sections impose duties but contain no enforcement provision — no civil penalty, no private right of action, and no express grant of authority to the attorney general appears in §§ 53-12-51 to 53-12-55 — so how the mandate will be enforced remains an open question ahead of the effective date. Given the hundred-million-user gate, the law is a monitoring item for platform counsel and a non-event for nearly every other South Dakota business.
+The law, codified at S.D. Codified Laws §§ 53-12-51 to 53-12-56, goes beyond a one-time download. Covered platforms must implement a transparent, third-party-accessible interoperability interface that lets users expose a common set of personal data to other services and lets permissioned third parties access the user's content [^q7-interop], and must offer social-graph exports in a machine-readable, license-fee-free format, as a single export or as continuous exports running at least every twenty-four hours [^q7-graph-export]. Personal data obtained through the interface must be secured in accordance with the company's own privacy notice and security practices [^q7-security]. Section 53-12-56 adds that the law does not require a service to import data or to treat imported data differently from other user-generated content [^imported-data-no-duty]. One structural gap stands out: the codified sections impose duties but contain no enforcement provision, no civil penalty, no private right of action, and no express grant of authority to the attorney general appears in §§ 53-12-51 to 53-12-56, so how the mandate will be enforced remains an open question ahead of the effective date. Given the hundred-million-user gate, the law is a monitoring item for platform counsel and a non-event for nearly every other South Dakota business.
 
 [^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-06-11. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not South Dakota. This article synthesizes South Dakota primary law and is not legal advice from a South Dakota-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *South Dakota Consumer Privacy Law*, OpenAgreements (last updated June 11, 2026), https://openagreements.org/practice-guides/privacy/us/south-dakota.
 
@@ -170,7 +170,7 @@ The law, codified at S.D. Codified Laws §§ 53-12-51 to 53-12-55, goes beyond a
 
 [^q6-udap-knowing]: **S.D. Codified Laws § 37-24-6** — "It is a deceptive act or practice for any person to: (1) Knowingly act, use, or employ any deceptive act or practice, fraud, false pretense, false promises, or misrepresentation or to conceal, suppress, or omit any material fact in connection with the sale or advertisement of any merchandise or the solicitation of contributions for charitable purposes, regardless of whether any person has in fact been misled, deceived, or damaged thereby;" *S.D. Codified Laws § 37-24-6(1).* <https://sdlegislature.gov/Statutes/37-24-6>
 
-[^q7-effective]: **S.D. Codified Laws § 53-12-51 (effective date)** — "Effective July 1, 2027" *S.D. Codified Laws §§ 53-12-51 to 53-12-55 (SL 2026, ch. 197; effective July 1, 2027).* <https://sdlegislature.gov/Statutes/53-12-51>
+[^q7-effective]: **S.D. Codified Laws § 53-12-51 (effective date)** — "Effective July 1, 2027" *S.D. Codified Laws §§ 53-12-51 to 53-12-56 (SL 2026, ch. 197; effective July 1, 2027).* <https://sdlegislature.gov/Statutes/53-12-51>
 
 [^q7-data-copy]: **S.D. Codified Laws § 53-12-51** — "If a user requests a copy of the user's personal data being held by a social media service with more than one hundred million active monthly users and whose primary focus is not charity or religion, the social media service must provide the personal data in a format that: (1) Is portable to the extent technically feasible; (2) Is readily usable to the extent practicable; and (3) Allows the user to transmit the data to another social media service, without impediment." *S.D. Codified Laws § 53-12-51 (effective July 1, 2027).* <https://sdlegislature.gov/Statutes/53-12-51>
 
@@ -179,3 +179,5 @@ The law, codified at S.D. Codified Laws §§ 53-12-51 to 53-12-55, goes beyond a
 [^q7-graph-export]: **S.D. Codified Laws § 53-12-53** — "(2) A social media service shall make the export available in a machine readable format; (3) A social media service shall make the export using a publicly available technical standard that is free from: (a) Licensing fees; and (b) Patent restrictions that any social media service can freely use; (4) The social media service shall allow a user to choose between a single export or continuous, ongoing exports, which must occur at least every twenty-four hours;" *S.D. Codified Laws § 53-12-53(4) (effective July 1, 2027).* <https://sdlegislature.gov/Statutes/53-12-53>
 
 [^q7-security]: **S.D. Codified Laws § 53-12-54** — "A social media company operating a social media service with more than one hundred million active monthly users and whose primary focus is not charity or religion shall secure all personal data obtained through an interoperability interface and safeguard the privacy and security of a user's personal data obtained from other social media services through the interoperability interface, in accordance with the social media company's privacy notice and administrative, technical, and physical data security practices." *S.D. Codified Laws § 53-12-54 (effective July 1, 2027).* <https://sdlegislature.gov/Statutes/53-12-54>
+
+[^imported-data-no-duty]: **S.D. Codified Laws § 53-12-56 (effective July 1, 2027)** — "Nothing in §§ 53-12-51 to 53-12-55, inclusive, requires a social media service to import any data or treat imported data differently from any other use-generated content on the service." *S.D. Codified Laws § 53-12-56 (effective July 1, 2027).* <https://sdlegislature.gov/api/Statutes/53-12-16.html>

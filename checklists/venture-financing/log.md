@@ -1,5 +1,12 @@
 # Venture Financing Update Log
 
+## 2026-12-30
+* **Update**: content(venture-financing): attribute the SAFE holding-period view and cite the section 1202(d) asset amounts (59936ec)
+* **Update**: content(venture-financing): state the § 1202 per-issuer cap as the greater of the dollar limit or ten times basis (68d13cd)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+
 ## 2026-12-05
 * **Update**: content(checklists): reword 57 checklist descriptions without em dashes (3f983bf)
 

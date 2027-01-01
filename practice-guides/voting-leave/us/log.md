@@ -1,5 +1,23 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content(employment): draft eleven Pennsylvania employment guides (017d8dc)
+* **Update**: content(pennsylvania): fix the first review's findings in eleven employment guides (24d2627)
+* **Update**: content(employment): North Carolina guides for eleven topics (43bd768)
+* **Update**: content(employment): Michigan guides for eleven topics (5732419)
+* **Update**: content(north-carolina): draft eleven employment guides (6c4ddba)
+* **Update**: content(employment): draft eleven Massachusetts employment guides (6c9b043)
+* **Update**: content(washington): fix the first review's findings in eleven employment guides (8a5c78f)
+* **Update**: content(washington): fix a voting leave sentence printed letter by letter (9a68f1d)
+* **Update**: content(washington): apply the second review and add redirects and search entries (a8bcfbb)
+* **Update**: content(employment): draft eight Washington guides (ad4f298)
+* **Update**: content(pennsylvania): fix the second review's findings; keep every existing redirect (b774230)
+* **Update**: content(massachusetts): apply second review round to the employment guides (bb140df)
+* **Update**: content(employment): address first Codex review of the Massachusetts guides (c014ce2)
+
+## 2026-12-28
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
+
 ## 2026-12-24
 * **Update**: content(employment): correct federal charge and suit deadlines and state complaint routes (e433a1b)
 

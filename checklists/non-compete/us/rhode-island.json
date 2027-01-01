@@ -631,7 +631,7 @@
         "sectionId": "definitions",
         "itemNumber": "2.11",
         "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#define-solicit",
-        "requirementGuidance": "Pin the term to initiating contact, and watch the patient-facing version: for a physician, a restraint framed as patient solicitation is still a restriction of the right to practice medicine, and the profession statute voids it. For everyone else, a definition that also captures passively received inquiries widens the restraint the common-law test must then justify.",
+        "requirementGuidance": "Pin the term to initiating contact, and watch the patient-facing version: for a physician or an advanced practice registered nurse (APRN), a restraint framed as solicitation of the employer's current patients is still a restriction of the right to practice, and the profession statutes void it outside a sale of a practice with a covenant of no more than five years. For everyone else, a definition that also captures passively received inquiries widens the restraint the common-law test must then justify.",
         "variants": [],
         "sources": [
           {
@@ -644,6 +644,50 @@
             "proposition": "Section 5-37-33 voids any restriction of a physician's right to practice medicine, which reaches patient-solicitation restraints however they are labeled.",
             "verbatimQuote": "Any contract or agreement that creates or establishes the terms of a partnership, employment, or any other form of professional relationship with a physician licensed to practice medicine pursuant to this chapter that includes any restriction of the right of such physician to practice medicine shall be void and unenforceable with respect to said restriction; provided, however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-physician-ban-defs"
+          },
+          {
+            "sourceId": "physician-patient-solicitation-defs",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-37-33(b)(3)",
+            "citation": "R.I. Gen. Laws § 5-37-33(b)(3).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37/5-37-33.htm",
+            "proposition": "Section 5-37-33(b)(3) lists, among the restrictions void for a physician, limits on soliciting the employer's current patients.",
+            "verbatimQuote": "(3) The right of such physician to solicit or seek to establish a physician/patient relationship with any current patient of the employer.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-physician-patient-solicitation-defs"
+          },
+          {
+            "sourceId": "aprn-patient-solicitation-defs",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-34-50(b)",
+            "citation": "R.I. Gen. Laws § 5-34-50(b).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-34/5-34-50.htm",
+            "proposition": "Section 5-34-50(b) lists, among the restrictions void for an advanced practice registered nurse, limits on treating or soliciting the employer's current patients.",
+            "verbatimQuote": "(b) Restrictions rendered void under subsection (a) of this section shall include, but shall not be limited to, the following: (1) The right to practice in any geographic area for any period of time after the termination of the partnership or professional relationship; (2) The right of an APRN to provide treatment, advise, consult with, or establish a professional relationship with any current patient of the employer; and (3) The right of an APRN to solicit or seek to establish a professional relationship with any current patient of the employer.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-aprn-patient-solicitation-defs"
+          },
+          {
+            "sourceId": "physician-practice-sale-defs",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-37-33(c)",
+            "citation": "R.I. Gen. Laws § 5-37-33(c).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37/5-37-33.htm",
+            "proposition": "Section 5-37-33(c) lifts the physician covenant ban for the purchase and sale of a physician practice only when the covenant lasts no more than five years.",
+            "verbatimQuote": "Notwithstanding the foregoing, the prohibition on physician covenants shall not apply in connection with the purchase and sale of a physician practice, provided the restrictive covenant and/or noncompete covenant is for a period of a time of no more than five (5) years.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-physician-practice-sale-defs"
+          },
+          {
+            "sourceId": "aprn-practice-sale-defs",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-34-50(c)",
+            "citation": "R.I. Gen. Laws § 5-34-50(c).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-34/5-34-50.htm",
+            "proposition": "Section 5-34-50(c) lifts the APRN covenant ban for the purchase and sale of a practice only when the covenant lasts not more than five years.",
+            "verbatimQuote": "Notwithstanding the foregoing, the prohibition on advanced practice registered nurse covenants shall not apply in connection with the purchase and sale of a practice; provided the restrictive covenant and non-compete covenant is for a period of time of not more than five (5) years.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-aprn-practice-sale-defs"
           }
         ]
       },
@@ -1038,7 +1082,7 @@
         "sectionId": "restrictive-covenants-each-independently-includable",
         "itemNumber": "7.2",
         "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#permit-customer-nonsolicit",
-        "requirementGuidance": "Also outside the statutory definition, with one profession-shaped exception: a clause keeping a physician away from current patients is a restriction on the right to practice that the profession statute voids, whatever heading it sits under. For other workers, the customer-scoped restraint is the one Rhode Island courts most recently enforced — keep it tied to served customers and a stated period.",
+        "requirementGuidance": "Also outside the statutory definition. Separate statutes cover two professions: a clause keeping a physician or an advanced practice registered nurse (APRN) away from the employer's current patients is a restriction on the right to practice that those statutes void outside a sale of a practice with a covenant of no more than five years, whatever heading it sits under. For other workers, the customer-scoped restraint is the one Rhode Island courts most recently enforced. Keep it tied to served customers and a stated period.",
         "variants": [],
         "sources": [
           {
@@ -1051,6 +1095,50 @@
             "proposition": "Section 5-37-33 voids any restriction of a physician's right to practice medicine, which captures patient-facing non-solicits however labeled.",
             "verbatimQuote": "Any contract or agreement that creates or establishes the terms of a partnership, employment, or any other form of professional relationship with a physician licensed to practice medicine pursuant to this chapter that includes any restriction of the right of such physician to practice medicine shall be void and unenforceable with respect to said restriction; provided, however, that nothing herein shall render void or unenforceable the remaining provisions of any such contract or agreement.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-physician-ban-cov"
+          },
+          {
+            "sourceId": "physician-patient-solicitation-cov",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-37-33(b)(3)",
+            "citation": "R.I. Gen. Laws § 5-37-33(b)(3).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37/5-37-33.htm",
+            "proposition": "Section 5-37-33(b)(3) lists, among the restrictions void for a physician, limits on soliciting the employer's current patients.",
+            "verbatimQuote": "(3) The right of such physician to solicit or seek to establish a physician/patient relationship with any current patient of the employer.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-physician-patient-solicitation-cov"
+          },
+          {
+            "sourceId": "aprn-patient-solicitation-cov",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-34-50(b)",
+            "citation": "R.I. Gen. Laws § 5-34-50(b).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-34/5-34-50.htm",
+            "proposition": "Section 5-34-50(b) lists, among the restrictions void for an advanced practice registered nurse, limits on treating or soliciting the employer's current patients.",
+            "verbatimQuote": "(b) Restrictions rendered void under subsection (a) of this section shall include, but shall not be limited to, the following: (1) The right to practice in any geographic area for any period of time after the termination of the partnership or professional relationship; (2) The right of an APRN to provide treatment, advise, consult with, or establish a professional relationship with any current patient of the employer; and (3) The right of an APRN to solicit or seek to establish a professional relationship with any current patient of the employer.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-aprn-patient-solicitation-cov"
+          },
+          {
+            "sourceId": "physician-practice-sale-cov",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-37-33(c)",
+            "citation": "R.I. Gen. Laws § 5-37-33(c).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-37/5-37-33.htm",
+            "proposition": "Section 5-37-33(c) lifts the physician covenant ban for the purchase and sale of a physician practice only when the covenant lasts no more than five years.",
+            "verbatimQuote": "Notwithstanding the foregoing, the prohibition on physician covenants shall not apply in connection with the purchase and sale of a physician practice, provided the restrictive covenant and/or noncompete covenant is for a period of a time of no more than five (5) years.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-physician-practice-sale-cov"
+          },
+          {
+            "sourceId": "aprn-practice-sale-cov",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "R.I. Gen. Laws § 5-34-50(c)",
+            "citation": "R.I. Gen. Laws § 5-34-50(c).",
+            "url": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-34/5-34-50.htm",
+            "proposition": "Section 5-34-50(c) lifts the APRN covenant ban for the purchase and sale of a practice only when the covenant lasts not more than five years.",
+            "verbatimQuote": "Notwithstanding the foregoing, the prohibition on advanced practice registered nurse covenants shall not apply in connection with the purchase and sale of a practice; provided the restrictive covenant and non-compete covenant is for a period of time of not more than five (5) years.",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/rhode-island#src-aprn-practice-sale-cov"
           },
           {
             "sourceId": "walls-scope-cov",

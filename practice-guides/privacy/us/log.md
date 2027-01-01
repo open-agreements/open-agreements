@@ -1,7 +1,30 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(privacy): HIPAA notice duty is the covered entity's, not the business associate's (2cda9be)
+* **Update**: content(privacy): Arkansas Act 952 took effect July 1, 2026 (3a29c31)
+* **Update**: content(privacy): HIPAA notice instruction limited to entities section 164.520 covers (4b2b681)
+* **Update**: content(privacy): Arkansas Acts 900 and 901 orders protect only NetChoice members (611515b)
+* **Update**: content(privacy): remove em dashes from the lines this set changes (6bf426b)
+* **Update**: content(privacy): Arkansas social-media orders and private-suit holding match the orders (a2bd8ed)
+* **Update**: content(privacy): register the children and teens question and name the order cards (a8dd852)
+* **Update**: content(privacy): Arkansas Act 952 scope, advertising and notice wording track the act (b9106ab)
+* **Update**: content(privacy): restore the Arkansas question tag label exactly as on main (bec3088)
+* **Update**: content(privacy): keep the Arkansas question heading as on main so lib/oa-api and the topic file stay untouched (cb023cb)
+
+## 2026-12-29
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: fix CI failures on corrections (card ids, quote shape, deep links, explanation, case name) (65c18c2)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+* **Update**: content: leave guides shared with the Jan 1 effective-date PRs for after Jan 1 (f657b65)
+
 ## 2026-12-28
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
 * **Update**: WIP: second January batch (4f0ad6d)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
+
+## 2026-12-25
+* **Update**: Delaware privacy: securities firms exempt from January 1, 2027 (58890bb)
 
 ## 2026-12-23
 * **Update**: content: correct live errors in New York wages, Connecticut and Colorado privacy, Florida and Pennsylvania non-competes (34359ca)
@@ -19,12 +42,36 @@
 
 ## 2026-12-22
 * **Update**: Rhode Island privacy: disclosure duty reaches sites with Rhode Island customers (0404659)
+* **Update**: Vermont and South Carolina: coverage limits and definitions; Ohio 2026 threshold (078890f)
+* **Update**: Ohio small-employer cutoff is inclusive everywhere; Oklahoma breach-date citation (0844936)
 * **Update**: Rhode Island privacy: coverage answer says who enforces the rights; two source summaries completed (0a3e372)
 * **Update**: Privacy: New Jersey and Nebraska require browser opt-out signals; Rhode Island and Nevada exceptions; per-law conditions in the policy spec (0a3e614)
+* **Update**: January batch: points from the four-part confirming review (0c070cf)
+* **Update**: New York weekly pay: damages conditions, deadline and who is covered; source notes in the past tense (144d701)
 * **Update**: Privacy checklist: minors' notices are owed but not placed in the policy, so the item is a recommendation again; California's policy-placement rule for sales; Rhode Island triggers and rights (3418320)
+* **Update**: January 1 wording: Colorado, Michigan and Maine wages; Vermont account visibility (485d2fe)
+* **Update**: January batch: per-guide review fixes (50915a2)
 * **Update**: Privacy: full triggers for Rhode Island, Nevada and Florida duties (53d3540)
+* **Update**: January batch: effective-date sources and second strict review fixes (74bc540)
 * **Update**: Privacy checklist, spec and Rhode Island guide: key each duty to the law that imposes it; survey browser test matches the exact filter name (9300ffc)
+* **Update**: Vermont privacy: state the private-suit test as the Vermont Supreme Court does (958da11)
+* **Update**: South Carolina Act 237 scope in the comparison; Vermont unpublish option; Ohio date (9ba68a0)
+* **Update**: Report the NetChoice lawsuits against the Vermont and South Carolina laws (9e78843)
+* **Update**: January batch: cite each changed sentence; Ohio federal wage is a floor (b54deab)
+* **Update**: Add the remaining Delaware, South Carolina and Washington conditions (b690ca2)
+* **Update**: South Carolina: give the opening answer its own Act 237 source card (bc6ff07)
+* **Update**: Ohio reimbursement pay interval; both Utah coverage routes (bd430ff)
+* **Update**: Vermont design code: content limits on the duty of care and the default-settings list (c0876c4)
+* **Update**: January batch: four wording points from the last confirming review (c1015d2)
+* **Update**: Match the Vermont, South Carolina and California text to the filings and statutes (c1e6508)
+* **Update**: Vermont and South Carolina privacy: closer to the statutes, remedies split by claim (cd35db1)
+* **Update**: Delaware appeal window; Louisiana request methods and retained-data limit (ce5826c)
+* **Update**: January batch: South Carolina Act 237 and Vermont design code checked against the full acts (dec726e)
 * **Update**: Rhode Island privacy: who is covered, in the statute's terms; Nevada exemption wording (e1102e1)
+* **Update**: Complete the Delaware assessment and South Carolina Act 237 duties (e256362)
+* **Update**: January batch: strict review fixes in seven guides (eb5c13b)
+* **Update**: January batch: precise South Carolina and Vermont wording; Vermont private lawsuits (eda9947)
+* **Update**: South Carolina: Act 237 in the opening answer and the sections NetChoice targets; Nebraska 2026 rate (eeb902c)
 * **Update**: Rhode Island privacy: coverage answer names the targeted-advertising disclosure (f14add5)
 * **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
 
@@ -52,27 +99,39 @@
 ## 2026-12-10
 * **Update**: Apply the reviewed arizona summary corrections and verify the primary sources (0f8671f)
 * **Update**: Clarify Montana privacy rules for minors below the thresholds (14c562b)
+* **Update**: Align the scheduled Louisiana privacy summary with the codified act (169bfcf)
 * **Update**: State the scope of the Arizona enforcement provisions (21d8fb9)
 * **Update**: Date the NIST revision for Tennessee’s privacy defense (24a849f)
 * **Update**: content(privacy): align three privacy-guide statements with the statute text (2aeb551)
 * **Update**: Resolve independent review of reader wording and downstream projections (3073dc3)
 * **Update**: Name the Arizona privacy statutes that authorize private suits (30fd109)
 * **Update**: Resolve independent review of reader wording and downstream projections (35d3ceb)
+* **Update**: Cite Vermont sector duties and Ohio’s indexed threshold (3e0e217)
 * **Update**: Name the Arizona privacy statutes with public enforcement (6248f73)
+* **Update**: Preserve actual review dates for the January rollout (6473fc1)
+* **Update**: Clarify January privacy and repayment requirements (66d3a83)
+* **Update**: Use a descriptive ID for Vermont’s adopted rules (740e020)
 * **Update**: Clarify Tennessee and Nebraska privacy cure requirements (7567bdf)
 * **Update**: Preserve the full source language for the Arizona privacy notice discussion (7bbed58)
 * **Update**: Restore the COPPA age threshold and qualify the Arizona notice and deadline answers (9e5a296)
 * **Update**: Qualify South Carolina’s indexed privacy coverage threshold (b049285)
 * **Update**: Resolve independent review of reader wording and downstream projections (b475bec)
+* **Update**: Correct the Louisiana LDPA range and date California pillar text (bdca3b7)
 * **Update**: Cite Tennessee framework updates, rights and penalties (be19d2b)
 * **Update**: Clarify reader references in privacy guides (c70d82e)
 * **Update**: Code Arizona’s limited consumer remedies and cite the scope of restitution (cdf594a)
 * **Update**: Resolve independent review of reader wording and downstream projections (d40b24d)
 * **Update**: Resolve independent review of reader wording and downstream projections (de9270a)
 * **Update**: State and support the limits on Arizona consumers’ private actions (f127a27)
+* **Update**: Add South Carolina age assurance and legacy account scope (f28ef98)
+* **Update**: Clarify January Oklahoma, Louisiana and Arizona rollout details (f9069a2)
 * **Update**: Resolve independent review of reader wording and downstream projections (ff3cb65)
 
 ## 2026-12-09
+* **Update**: content: January 1 batch review round 2 (1615ffa)
+* **Update**: content: January 1 batch review round 3 (308b7ab)
+* **Update**: content: switch the January 1, 2027 scheduled law changes to in force (70df8c4)
+* **Update**: content: January 1 batch review round 1 (dce4e4e)
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 
 ## 2026-12-05

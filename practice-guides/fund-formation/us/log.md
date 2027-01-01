@@ -1,5 +1,11 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+
+## 2026-12-28
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
+
 ## 2026-12-11
 * **Update**: Keep fund guide audience, subscription scope and cross-document links (1b2870f)
 * **Update**: Validate scheduled parents and publish the reader's breadcrumb trail (6e88283)

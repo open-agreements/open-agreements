@@ -1,10 +1,26 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(non-compete): state Tennessee's two-party signature, facility alternative and choice-of-law tests (02d634b)
+* **Update**: content(non-compete): quote the reasonableness standard for Puerto Rico contractor covenants (0510f6c)
+* **Update**: content(non-compete): limit the Puerto Rico employee test and 12-month cap to employees; state qualifying consideration (#5887) (2687bbf)
+* **Update**: content(non-compete): state that Tennessee health-care covenants must also be reasonable under the circumstances (442a4ec)
+* **Update**: content(non-compete): state Tennessee's health-care covenant limits as a safe harbor, not an only-if rule (48da37c)
+* **Update**: content(non-compete): add the owner-transfer exception to South Dakota's sale-of-business answer (#5891) (5c9be97)
+* **Update**: content(non-compete): limit South Dakota's owner-transfer exception to the business run during ownership; add it to the checklist (#5891) (918de23)
+* **Update**: content(non-compete): remove em dashes from the South Dakota sale-of-business text (9ac86ba)
+
+## 2026-12-29
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+* **Update**: content: leave guides shared with the Jan 1 effective-date PRs for after Jan 1 (f657b65)
+
 ## 2026-12-28
 * **Update**: Cite the Act's own effective-date note on the new Illinois source card (1e830c1)
 * **Update**: Georgia non-compete: material contact and burden of proof; Colorado and Virginia citations (26805c1)
 * **Update**: D.C. and Washington non-competes: put the pay test in the clause (67e3476)
 * **Update**: Illinois floors: say the schedule covers covenants entered into after January 1, 2022 (86aae1a)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 * **Update**: WIP: second-batch review fixes (9cea8c3)
 * **Update**: Date the Illinois and Colorado covenant pay floors by signing date (a0d64f6)
 * **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
@@ -51,6 +67,7 @@
 
 ## 2026-12-22
 * **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: January batch: per-guide review fixes (50915a2)
 * **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
 
 ## 2026-12-17
@@ -103,6 +120,7 @@
 * **Update**: Cite interim injunction hardship and Commonwealth tolling sources (0b07451)
 * **Update**: Use a descriptive Arkansas reformation source ID (0c5f848)
 * **Update**: Ground the New Mexico choice-of-law ownership exception (0c68a98)
+* **Update**: Keep Colorado non-compete summary within its schema (0db4f3e)
 * **Update**: Distinguish Missouri seller covenants, owner notices and physician bill (143f440)
 * **Update**: Clarify Iowa health-care staffing and Business Court rules (1c54f8f)
 * **Update**: Finish Maryland case posture and Oklahoma survey display (2002b62)

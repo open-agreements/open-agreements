@@ -1214,7 +1214,7 @@
         "sectionId": "physician-specific-notices-and-carve-outs",
         "itemNumber": "9.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#address-physician-specific-rights",
-        "requirementGuidance": "The dedicated clause should state Tennessee's health-care rule plainly: a covenant restricting a covered provider's practice is deemed reasonable only if it is in a signed writing, runs two years or less, and stays within the greater of a ten-mile radius or the county of the primary practice site — and the safe harbor does not apply to physicians who specialize in emergency medicine, whose covenants have no statutory authorization at all. The detailed gates at the end of this checklist carry the full analysis.",
+        "requirementGuidance": "The dedicated clause should state Tennessee's health-care rule plainly: a covenant restricting a covered provider's practice is deemed reasonable in time and area if it is in a writing signed by both the provider and the employing or contracting entity, runs two years or less, and takes one of two forms: a territory no larger than the greater of a ten-mile radius from the primary practice site or the county where that site is located, or no geographic restriction but a bar on practicing at any facility where that entity provided services during the relationship. The safe harbor does not apply to physicians who specialize in emergency medicine, so it gives their covenants no authorization. The detailed gates at the end of this checklist carry the full analysis.",
         "variants": [],
         "sources": [
           {
@@ -1224,8 +1224,8 @@
             "title": "Tenn. Code Ann. § 63-1-148",
             "citation": "Tenn. Code Ann. § 63-1-148(a).",
             "url": "https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:563H-T9F0-R03M-50DW-00008-00",
-            "proposition": "Section 63-1-148(a) supports the safe harbor under which a healthcare-provider covenant is deemed reasonable if in writing, two years or less, and within the greater of a 10-mile radius or the county.",
-            "verbatimQuote": "A restriction on the right of an employed or contracted healthcare provider to practice the healthcare provider's profession upon termination or conclusion of the employment or contractual relationship shall be deemed reasonable if: (1) The restriction is set forth in an employment agreement or other written document signed by the healthcare provider and the employing or contracting entity; and (2) The duration of the restriction is two (2) years or less and either: (A) The maximum allowable geographic restriction is the greater of: (i) A ten-mile radius from the primary practice site of the healthcare provider while employed or contracted; or (ii) The county in which the primary practice of the healthcare provider while employed or contracted is located;",
+            "proposition": "Section 63-1-148(a) deems a healthcare-provider covenant reasonable if it is in a writing signed by the provider and the employing or contracting entity, lasts two years or less, and either stays within the greater of a ten-mile radius or the county of the primary practice site or, with no geographic restriction, bars practice only at facilities where the entity provided services during the relationship.",
+            "verbatimQuote": "A restriction on the right of an employed or contracted healthcare provider to practice the healthcare provider's profession upon termination or conclusion of the employment or contractual relationship shall be deemed reasonable if: (1) The restriction is set forth in an employment agreement or other written document signed by the healthcare provider and the employing or contracting entity; and (2) The duration of the restriction is two (2) years or less and either: (A) The maximum allowable geographic restriction is the greater of: (i) A ten-mile radius from the primary practice site of the healthcare provider while employed or contracted; or (ii) The county in which the primary practice of the healthcare provider while employed or contracted is located; or (B) There is no geographic restriction, but the healthcare provider is restricted from practicing the healthcare provider's profession at any facility at which the employing or contracting entity provided services while the healthcare provider was employed or contracted with the employing or contracting entity.",
             "date": "2011-01-01",
             "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#src-tn-provider-safe-harbor"
           },
@@ -1518,7 +1518,7 @@
         "sectionId": "governing-law-venue-dispute-process",
         "itemNumber": "17.1",
         "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#choose-governing-law-in-good-faith",
-        "requirementGuidance": "The clause should state governing law, venue, and process — and if it selects another state's law for a Tennessee worker, test the selection itself. A Tennessee court honors that intent only when certain requirements are met, beginning with good-faith execution, so a clause picking a state with no genuine connection to the parties, or one deployed to escape Tennessee's protections — including the $70,000 bar once effective — should be flagged as unlikely to hold.",
+        "requirementGuidance": "The clause should state governing law, venue, and process. If it selects another state's law for a Tennessee worker, test the selection itself. For a contract executed in Tennessee, a Tennessee court honors that choice only when four requirements are met: the provision must be executed in good faith, the chosen state must have a material connection to the transaction, the basis for the choice must be reasonable and not a sham or subterfuge, and the chosen law must not be contrary to a fundamental policy of a state that has a materially greater interest and whose law would otherwise govern. Flag a clause that picks a state with no material connection to the transaction, or one that appears meant to avoid Tennessee's bar, in effect since July 1, 2026, on non-competes with employees whose annualized compensation is under $70,000.",
         "variants": [],
         "sources": [
           {
@@ -1546,6 +1546,67 @@
             "verbatimQuote": "The choice of law provision must be executed in good faith.",
             "date": "1999-10-19",
             "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#src-vantage-good-faith-execution"
+          },
+          {
+            "sourceId": "curtis-material-connection-to-transaction",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Curtis 1000, Inc. v. Martin",
+            "citation": "Curtis 1000, Inc. v. Martin, 197 F. App’x 412 (6th Cir. 2006).",
+            "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/06a0563n-06.pdf",
+            "proposition": "Curtis 1000 restates the Vantage requirement that the chosen jurisdiction bear a material connection to the transaction.",
+            "verbatimQuote": "Second, the “jurisdiction whose law is chosen must bear a material connection to the transaction.”",
+            "date": "2006-08-04",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#src-curtis-material-connection-to-transaction"
+          },
+          {
+            "sourceId": "vantage-reasonable-basis-for-choice",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Vantage Technology, LLC v. Cross",
+            "citation": "Vantage Technology, LLC v. Cross, 17 S.W.3d 637, 650 (Tenn. Ct. App. 1999).",
+            "url": "https://www.courtlistener.com/opinion/1561156/vantage-technology-llc-v-cross/",
+            "deepLink": "https://www.courtlistener.com/opinion/1561156/vantage-technology-llc-v-cross/#:~:text=The%20basis%20for%20the%20choice,merely%20a%20sham%20or%20subterfuge.",
+            "proposition": "Vantage requires that the basis for choosing another jurisdiction's law be reasonable and not a sham or subterfuge.",
+            "verbatimQuote": "The basis for the choice of another jurisdiction’s law must be -reasonable and not merely a sham or subterfuge.",
+            "date": "1999-10-19",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#src-vantage-reasonable-basis-for-choice"
+          },
+          {
+            "sourceId": "curtis-fundamental-policy-limit",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Curtis 1000, Inc. v. Martin",
+            "citation": "Curtis 1000, Inc. v. Martin, 197 F. App’x 412 (6th Cir. 2006).",
+            "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/06a0563n-06.pdf",
+            "proposition": "Curtis 1000 restates the Vantage requirement that the chosen law not offend a fundamental policy of a state that has a materially greater interest and whose law would otherwise govern.",
+            "verbatimQuote": "“Finally, the parties’ choice of another jurisdiction’s law must not be contrary to a fundamental policy of a state having a materially greater interest and whose law would otherwise govern.”",
+            "date": "2006-08-04",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#src-curtis-fundamental-policy-limit"
+          },
+          {
+            "sourceId": "compensation-bar-governing-law",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "2026 Tenn. Pub. Acts, ch. 934 (HB 1034)",
+            "citation": "Tenn. Code Ann. § 50-1-211(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).",
+            "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf",
+            "proposition": "Section 50-1-211(a) bars an employer from requiring, requesting, or enforcing a non-compete against an employee whose annualized compensation is under $70,000.",
+            "verbatimQuote": "Notwithstanding a law to the contrary, an employer shall not require, request, or enforce a noncompete agreement against an employee whose annualized compensation is less than seventy thousand dollars ($70,000).",
+            "date": "2026-05-07",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#src-compensation-bar-governing-law"
+          },
+          {
+            "sourceId": "compensation-bar-effective-date",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "2026 Tenn. Pub. Acts, ch. 934 (HB 1034)",
+            "citation": "2026 Tenn. Pub. Acts, ch. 934, § 3.",
+            "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf",
+            "proposition": "Section 3 states the July 1, 2026 effective date.",
+            "verbatimQuote": "This act takes effect July 1, 2026, the public welfare requiring it, and applies to proceedings occurring and agreements entering into, renewed, or amended, on or after that date.",
+            "date": "2026-05-07",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/tennessee#src-compensation-bar-effective-date"
           }
         ]
       },

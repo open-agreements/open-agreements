@@ -1,5 +1,16 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(asset-protection-trusts): remove the em dash from the NRS 166.015 card title (5788f2c)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+
+## 2026-12-28
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
+
 ## 2026-12-23
 * **Update**: Exhaustive claim check: correct over-broad statements and quote the facts behind them (6413045)
 * **Update**: Citations: Connecticut effective date, New York Anthone cross-reference, Delaware ratification timing, 3(c)(1) card summaries (6948dbe)

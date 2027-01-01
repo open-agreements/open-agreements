@@ -1,8 +1,19 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(invention-assignment): state the limits in the Kansas, New Mexico, Nebraska, Wyoming and Virgin Islands rules (677ada3)
+* **Update**: content(invention-assignment): limit the Colorado health-care carve-out to Colorado practice; add the Maine ownership and penalty limits (fb393c0)
+
+## 2026-12-29
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+* **Update**: content(freshness): keep source cards in their question; Illinois guide body is Q&A only (9e5b21e)
+* **Update**: content(freshness): correct 22 employment, invention and founder guides (f61ae8f)
+
 ## 2026-12-28
 * **Update**: Corrections batch: answer the second review (22241e9)
 * **Update**: Georgia non-compete: material contact and burden of proof; Colorado and Virginia citations (26805c1)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 * **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
 * **Update**: Corrections batch: answer the first review (c9d591a)
 * **Update**: Georgia: tie the two-year limit to the compensation route; Virginia overtime card and transition citation (dd02bbe)

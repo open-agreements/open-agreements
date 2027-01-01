@@ -29,7 +29,7 @@ Iowa has a statutory right-to-work rule [^ia-union-membership][^ia-right-to-work
 
 In a right-to-work state, a covered nonmember cannot be required to pay a representation fee as a condition of employment [^nlrb-dues-and-representation][^union-fair-share].
 
-For dues an employee voluntarily pays through a covered private-sector payroll deduction, federal law requires a written authorization and limits irrevocability to one year or the end of the applicable collective agreement, whichever comes first [^federal-written-checkoff].
+For dues an employee voluntarily pays through a covered private-sector payroll deduction, federal law requires a written authorization and limits irrevocability to one year or the end of the applicable collective agreement, whichever comes first [^federal-written-checkoff]. Check your signed authorization for any cancellation dates.
 
 If a union violates your rights under the National Labor Relations Act, you can file an unfair labor practice charge with the National Labor Relations Board. For the Board to issue a complaint, the charge generally must be filed with the Board and a copy served on the party charged within six months of the unfair labor practice [^ia-labor-charge-union]. Here the party charged is the union.
 

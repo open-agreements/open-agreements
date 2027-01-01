@@ -43,7 +43,7 @@ Section 507-H:7 then specifies the required terms: instructions for processing, 
 
 This is the opt-in model shared by Virginia, Connecticut, and Colorado — the opposite of Utah's notice-and-opt-out approach to sensitive data. New Hampshire also requires controllers to recognize a universal opt-out preference signal for the sale of personal data and targeted advertising, so a New Hampshire program cannot rely on its own opt-out mechanisms alone. Consent must be a freely given, specific, informed, and unambiguous affirmative act, and dark-pattern agreements do not count.
 
-Two rules about young consumers sit beside the consent duty. Starting January 1, 2027, paragraph I(e-1) of the same section will bar a controller from selling a child's personal data at all, with no consent exception [^stat-507h6-child-sale]. Already in force, paragraph I(g) bars a controller that has actual knowledge, and wilfully disregards, that a consumer is at least 13 but younger than 16 from processing that consumer's personal data for targeted advertising, or selling it, without the consumer's consent [^stat-507h6-teen].
+Two rules about young consumers sit beside the consent duty. From January 1, 2027, paragraph I(e-1) of the same section bars a controller from selling a child's personal data at all, with no consent exception [^stat-507h6-child-sale]. Paragraph I(g) bars a controller that has actual knowledge, and wilfully disregards, that a consumer is at least 13 but younger than 16 from processing that consumer's personal data for targeted advertising, or selling it, without the consumer's consent [^stat-507h6-teen].
 
 ## Can a consumer sue your business under the New Hampshire Privacy Act? {#consumer-lawsuit}
 

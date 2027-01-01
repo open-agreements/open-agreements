@@ -2,7 +2,7 @@
 jurisdiction: "New Hampshire"
 slug: new-hampshire
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-10-15"
 human_reviewed_at: null
 next_review_due: "2027-04-13"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-hampshire · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/privacy/us/new-hampshire · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 # New Hampshire Consumer Privacy Law (NHPA)[^about]
 
@@ -39,7 +39,6 @@ The New Hampshire Privacy Act gives New Hampshire consumers rights over their pe
 | **Browser opt-out signals?** | Must be honored |
 | **Lawsuit detail** | No — enforcement is exclusively the Attorney General's |
 | **Who enforces it?** | New Hampshire Attorney General (exclusive) |
-| **Upcoming changes** | Ban on selling a child's personal data (RSA 507-H:6, I(e-1)) [2026 N.H. Laws ch. 168, §§ 168:1–168:2 (adding RSA 507-H:6, I(e-1)).], effective 2027-01-01 — From January 1, 2027, a controller may not sell a child's personal data; no survey value changes. |
 
 ## Does the New Hampshire Privacy Act apply to your business? {#comprehensive-privacy-law-coverage}
 
@@ -65,7 +64,7 @@ Section 507-H:7 then specifies the required terms: instructions for processing, 
 
 This is the opt-in model shared by Virginia, Connecticut, and Colorado — the opposite of Utah's notice-and-opt-out approach to sensitive data. New Hampshire also requires controllers to recognize a universal opt-out preference signal for the sale of personal data and targeted advertising, so a New Hampshire program cannot rely on its own opt-out mechanisms alone. Consent must be a freely given, specific, informed, and unambiguous affirmative act, and dark-pattern agreements do not count.
 
-Two rules about young consumers sit beside the consent duty. Starting January 1, 2027, paragraph I(e-1) of the same section will bar a controller from selling a child's personal data at all, with no consent exception [^stat-507h6-child-sale]. Already in force, paragraph I(g) bars a controller that has actual knowledge, and wilfully disregards, that a consumer is at least 13 but younger than 16 from processing that consumer's personal data for targeted advertising, or selling it, without the consumer's consent [^stat-507h6-teen].
+Two rules about young consumers sit beside the consent duty. From January 1, 2027, paragraph I(e-1) of the same section bars a controller from selling a child's personal data at all, with no consent exception [^stat-507h6-child-sale]. Paragraph I(g) bars a controller that has actual knowledge, and wilfully disregards, that a consumer is at least 13 but younger than 16 from processing that consumer's personal data for targeted advertising, or selling it, without the consumer's consent [^stat-507h6-teen].
 
 ## Can a consumer sue your business under the New Hampshire Privacy Act? {#consumer-lawsuit}
 

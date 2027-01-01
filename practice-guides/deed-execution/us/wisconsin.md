@@ -47,6 +47,8 @@ The homestead includes the home and surrounding land reasonably necessary to use
 
 For an ordinary parcel deed, each county where the land lies needs the required signatures, authentication, names suitable for indexing and the full legal description in or attached to the deed [^wis-stat-706-05-recording-requisites][^wis-stat-706-05-legal-description].
 
+The register of deeds may refuse to record a deed that does not identify the county of each parcel and give a current legal description, but may not refuse one that substantially complies with the recording rules [^wis-stat-59-43-2s-refuse][^wis-stat-59-43-2s-substantial].
+
 A buyer who leaves the deed unrecorded can lose the property to a later good-faith purchaser for value who records first [^wis-stat-706-08-recording-priority].
 
 <a name="who-takes-acknowledgment"></a>
@@ -180,6 +182,10 @@ A filer facing undue hardship may apply in writing to the secretary of revenue f
 [^wis-stat-706-01-homestead-definition]: **Wis. Stat. § 706.01(7)** — "(7) ‘Homestead’ means the dwelling, and so much of the land surrounding it as is reasonably necessary for use of the dwelling as a home, but not less than one-fourth acre, if available, and not exceeding 40 acres." *Wis. Stat. § 706.01(7)* <https://docs.legis.wisconsin.gov/document/statutes/706.01>
 
 [^wis-stat-706-05-legal-description]: **Wis. Stat. § 706.05(2m)(a)** — "(a) Except as provided in par. (b), any document submitted for recording or filing that is to be indexed in the real estate records, any document submitted for recording or filing that modifies an original mortgage or land contract, and any document submitted for recording or filing that is a subordination agreement shall contain the full legal description of the property, as provided under s. 59.43 (2s) (a), to which the document relates if the document is intended to relate to a particular parcel of land. The legal description may be included on the document or may be attached to the document. The document shall also contain the document number of any original mortgage or land contract that the document affects." *Wis. Stat. § 706.05(2m)(a)* <https://docs.legis.wisconsin.gov/document/statutes/706.05>
+
+[^wis-stat-59-43-2s-refuse]: **Wis. Stat. § 59.43(2s)(a)** — "(a) Subject to par. (f), the register of deeds may refuse to record a document affecting real property that does not satisfy s. 706.05, identify the county of each parcel of real estate affected by the document, and provide a current legal description of each parcel, described in any of the following manners: 59.43(2s)(a)1.1. For assessor’s plats, the manner described in s. 70.27 (3) (a). 59.43(2s)(a)2.2. For recorded plats, the manner described in s. 236.28. 59.43(2s)(a)3.3. For certified survey maps, the manner" *Wis. Stat. § 59.43(2s)(a)* <https://docs.legis.wisconsin.gov/document/statutes/59.43(2s)>
+
+[^wis-stat-59-43-2s-substantial]: **Wis. Stat. § 59.43(2s)(f)** — "The register of deeds may not refuse to record a document that substantially complies with pars. (a) to (d)." *Wis. Stat. § 59.43(2s)(f)* <https://docs.legis.wisconsin.gov/document/statutes/59.43(2s)>
 
 [^wis-stat-706-08-recording-priority]: **Wis. Stat. § 706.08(1)(a)** — "(a) Except for patents issued by the United States or this state, or by the proper officers of either, every conveyance that is not recorded as provided by law shall be void as against any subsequent purchaser, in good faith and for a valuable consideration, of the same real estate or any portion of the same real estate whose conveyance is recorded first." *Wis. Stat. § 706.08(1)(a)* <https://docs.legis.wisconsin.gov/document/statutes/706.08>
 

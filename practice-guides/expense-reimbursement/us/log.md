@@ -1,7 +1,20 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(expense-reimbursement): state both RCW 49.52.060 conditions for every listed route (9edb5e2)
+* **Update**: content(expense-reimbursement): add the written-authorization limit in RCW 49.52.060 to the Washington deduction rule (c7479e4)
+
+## 2026-12-29
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+* **Update**: content(freshness): keep source cards in their question; Illinois guide body is Q&A only (9e5b21e)
+* **Update**: content(freshness): correct 22 employment, invention and founder guides (f61ae8f)
+* **Update**: content: leave guides shared with the Jan 1 effective-date PRs for after Jan 1 (f657b65)
+
 ## 2026-12-28
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
 * **Update**: WIP: second January batch (4f0ad6d)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 * **Update**: WIP: second-batch review fixes (9cea8c3)
 
 ## 2026-12-23
@@ -11,7 +24,13 @@
 
 ## 2026-12-22
 * **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: Vermont and South Carolina: coverage limits and definitions; Ohio 2026 threshold (078890f)
+* **Update**: Ohio small-employer cutoff is inclusive everywhere; Oklahoma breach-date citation (0844936)
+* **Update**: January batch: points from the four-part confirming review (0c070cf)
+* **Update**: January batch: per-guide review fixes (50915a2)
 * **Update**: Correct four live rules: Pennsylvania late-pay damages, Connecticut medical cannabis protection, Delaware certificates of validation (70a8d81)
+* **Update**: January batch: effective-date sources and second strict review fixes (74bc540)
+* **Update**: Ohio reimbursement pay interval; both Utah coverage routes (bd430ff)
 * **Update**: Pennsylvania expenses: source note lists every damages trigger (d09fde8)
 
 ## 2026-12-17
@@ -37,6 +56,9 @@
 * **Update**: Clarify reader references in expense reimbursement guides (239328f)
 * **Update**: Resolve independent review of reader wording and downstream projections (2d10696)
 * **Update**: Retain the regulation’s tools-of-the-trade wording (3a4cf90)
+* **Update**: Cite Vermont sector duties and Ohio’s indexed threshold (3e0e217)
+* **Update**: Preserve actual review dates for the January rollout (6473fc1)
+* **Update**: Clarify January privacy and repayment requirements (66d3a83)
 * **Update**: Clarify reader references in expense reimbursement guides (688eab8)
 * **Update**: Resolve independent review of reader wording and downstream projections (a1d34d9)
 * **Update**: Tie the receipt rule to its authority and clarify the proof examples (e52390a)
@@ -45,10 +67,12 @@
 
 ## 2026-12-09
 * **Update**: Link to the exact payroll withholding passage and clarify source IDs (5b7c811)
+* **Update**: content: switch the January 1, 2027 scheduled law changes to in force (70df8c4)
 * **Update**: Fill New York expense and payroll recovery guide gaps (800b014)
 * **Update**: Clarify New York wage-overpayment timing and statutory sunset (8e81ccf)
 * **Update**: Clarify reimbursement proof and the limits of New York payroll recovery (8f43285)
 * **Update**: Lead the held overpayment answer with the cited eight-week rule (b35e02c)
+* **Update**: content: January 1 batch review round 1 (dce4e4e)
 
 ## 2026-12-07
 * **Update**: content(expense-reimbursement): Utah Utley peer review round 13 (pullQuoteLocator) (09a3674)

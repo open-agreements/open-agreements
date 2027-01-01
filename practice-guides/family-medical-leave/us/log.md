@@ -1,8 +1,38 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content(employment): draft eleven Pennsylvania employment guides (017d8dc)
+* **Update**: content(pennsylvania): fix the first review's findings in eleven employment guides (24d2627)
+* **Update**: content(employment): add missing New York, Texas and Colorado claim limits and remedies (2e679da)
+* **Update**: content(massachusetts): state both halves of the on-site meal rule; label Cornell copies (308d227)
+* **Update**: content(massachusetts): point one source link at the quoted passage (385f8a5)
+* **Update**: content(employment): add missing Connecticut and Georgia claim deadlines (3d752ab)
+* **Update**: content(employment): North Carolina guides for eleven topics (43bd768)
+* **Update**: content(employment): Michigan guides for eleven topics (5732419)
+* **Update**: content(north-carolina): draft eleven employment guides (6c4ddba)
+* **Update**: content(employment): draft eleven Massachusetts employment guides (6c9b043)
+* **Update**: content(employment): Michigan corrections after practitioner consistency check (7e6da19)
+* **Update**: content(washington): fix the first review's findings in eleven employment guides (8a5c78f)
+* **Update**: content(employment): apply independent review fixes to the added deadlines (99a6271)
+* **Update**: content(washington): apply the second review and add redirects and search entries (a8bcfbb)
+* **Update**: content(pennsylvania): fix the second review's findings; keep every existing redirect (b774230)
+* **Update**: content(massachusetts): apply second review round to the employment guides (bb140df)
+* **Update**: content(employment): address first Codex review of the Massachusetts guides (c014ce2)
+* **Update**: content(employment): Pennsylvania corrections after practitioner consistency check (d4a6c3d)
+* **Update**: content(employment): draft Washington drug testing, sick leave and family leave guides (e6a5c13)
+* **Update**: content(employment): remove misplaced Indiana overtime exemption; state Delaware Paid Leave complaint deadline (ed3917f)
+* **Update**: content(employment): North Carolina corrections after practitioner consistency check (f42821e)
+
+## 2026-12-28
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
+
 ## 2026-12-27
 * **Update**: content(delaware): restore the 30-day EEOC deadline after a state case ends; apply Codex's Dec 27 findings (2909f11)
 * **Update**: content(delaware): shorten federal-employee and state-charge passages; link to the EEOC for later steps (b9a496c)
+
+## 2026-12-25
+* **Update**: New Jersey family leave: 2027 maximum is announced, not proposed (#5642) (59559da)
 
 ## 2026-12-24
 * **Update**: content(employment): correct federal charge and suit deadlines and state complaint routes (6a0e9a1)

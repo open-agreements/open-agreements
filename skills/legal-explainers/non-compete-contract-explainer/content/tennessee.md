@@ -2,7 +2,7 @@
 jurisdiction: "Tennessee"
 slug: tennessee
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-12-17"
 human_reviewed_at: null
 next_review_due: "2027-06-15"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/tennessee · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/tennessee · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Tennessee[^about]
 
@@ -114,7 +114,7 @@ Reformation is discretionary, not guaranteed. A court may decline to save an opp
 
 ## Are non-competes enforceable against Tennessee physicians and healthcare providers? {#health-care-providers}
 
-**Short answer.** Yes, within statutory limits. A healthcare-provider covenant is deemed reasonable if it is in writing, runs two years or less, and stays within the greater of a 10-mile radius or the provider's county (or a facility-based limit). Emergency-medicine physicians fall outside that statutory authorization, so their covenants remain void under *Udom* [^s63-1-148-deemed-reasonable][^s63-1-148-emergency][^udom-void].
+**Short answer.** Yes, a covenant can be enforced if it stays within the statutory limits, protects a legitimate business interest, is otherwise reasonable under the circumstances, and is not barred by the [compensation threshold for lower-paid employees](#earnings-thresholds) [^hasty-special-facts-healthcare][^hasty-reasonable-circumstances-healthcare][^threshold-rule-healthcare]. A healthcare-provider covenant is deemed reasonable in time and area if it is in a writing signed by both the provider and the employing or contracting entity, runs two years or less, and takes one of two forms: a territory no larger than the greater of a 10-mile radius from the primary practice site or the county where that site is located, or no geographic restriction but a bar on practicing at any facility where that entity provided services during the relationship. Emergency-medicine physicians fall outside that statutory authorization, so their covenants remain void under *Udom* [^s63-1-148-deemed-reasonable][^s63-1-148-emergency][^udom-void].
 
 Before the statute, Tennessee voided physician non-competes outright as contrary to public policy. In *Murfreesboro Medical Clinic, P.A. v. Udom*, the Tennessee Supreme Court held that, except as specifically allowed by statute, physician covenants not to compete are unenforceable and void [^udom-void]. The legislature responded with Tenn. Code Ann. § 63-1-148, which authorizes covenants for covered providers within the duration and geographic limits above and applies to providers licensed under Title 63, chapters 3, 4, 5, 6, 8, 9, and 11 [^s63-1-148-deemed-reasonable][^s63-1-148-scope]. A covenant tied to the sale of a provider's practice gets a rebuttable presumption that its agreed duration and area are reasonable [^s63-1-148-sale]. Meeting the safe harbor makes a covenant deemed reasonable in time and area; it does not by itself guarantee enforcement, because the covenant must still rest on a legitimate interest and satisfy the other common-law limits [^s63-1-148-deemed-reasonable].
 
@@ -251,7 +251,13 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^columbus-refused]: **Columbus Medical Services, LLC v. Thomas** — "We reverse, concluding that, while the plaintiff agency had a legitimate protectable business interest, the non-compete covenants are not enforceable in light of the hardship to the defendant therapists and the adverse impact on the public interest." *Columbus Medical Services, LLC v. Thomas, 308 S.W.3d 368, 374 (Tenn. Ct. App. 2009).* <https://www.courtlistener.com/opinion/1050674/columbus-medical-services-llc-v-thomas/#:~:text=We%20reverse%2C%20concluding%20that%2C%20while,impact%20on%20the%20public%20interest.>
 
-[^s63-1-148-deemed-reasonable]: **Tenn. Code Ann. § 63-1-148** — "A restriction on the right of an employed or contracted healthcare provider to practice the healthcare provider's profession upon termination or conclusion of the employment or contractual relationship shall be deemed reasonable if: (1) The restriction is set forth in an employment agreement or other written document signed by the healthcare provider and the employing or contracting entity; and (2) The duration of the restriction is two (2) years or less and either: (A) The maximum allowable geographic restriction is the greater of: (i) A ten-mile radius from the primary practice site of the healthcare provider while employed or contracted; or (ii) The county in which the primary practice of the healthcare provider while employed or contracted is located;" *Tenn. Code Ann. § 63-1-148(a).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:563H-T9F0-R03M-50DW-00008-00>
+[^hasty-special-facts-healthcare]: **Hasty v. Rent-A-Driver, Inc.** — "In order for an employer to be entitled to protection, there must be special facts present over and above ordinary competition." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 473 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=In%20order%20for%20an%20employer,over%20and%20above%20ordinary%20competition.>
+
+[^hasty-reasonable-circumstances-healthcare]: **Hasty v. Rent-A-Driver, Inc.** — "They are not, however, invalid per se and may be enforced, provided, they are reasonable under the particular circumstances." *Hasty v. Rent-A-Driver, Inc., 671 S.W.2d 471, 472 (Tenn. 1984).* <https://www.courtlistener.com/opinion/2366827/hasty-v-rent-a-driver-inc/#:~:text=They%20are%20not%2C%20however%2C%20invalid,reasonable%20under%20the%20particular%20circumstances.>
+
+[^threshold-rule-healthcare]: **2026 Tenn. Pub. Acts, ch. 934 (HB 1034)** — "Notwithstanding a law to the contrary, an employer shall not require, request, or enforce a noncompete agreement against an employee whose annualized compensation is less than seventy thousand dollars ($70,000)." *Tenn. Code Ann. § 50-1-211(a) (2026 Tenn. Pub. Acts, ch. 934) (eff. July 1, 2026).* <https://publications.tnsosfiles.com/acts/114/pub/pc0934.pdf>
+
+[^s63-1-148-deemed-reasonable]: **Tenn. Code Ann. § 63-1-148** — "A restriction on the right of an employed or contracted healthcare provider to practice the healthcare provider's profession upon termination or conclusion of the employment or contractual relationship shall be deemed reasonable if: (1) The restriction is set forth in an employment agreement or other written document signed by the healthcare provider and the employing or contracting entity; and (2) The duration of the restriction is two (2) years or less and either: (A) The maximum allowable geographic restriction is the greater of: (i) A ten-mile radius from the primary practice site of the healthcare provider while employed or contracted; or (ii) The county in which the primary practice of the healthcare provider while employed or contracted is located; or (B) There is no geographic restriction, but the healthcare provider is restricted from practicing the healthcare provider's profession at any facility at which the employing or contracting entity provided services while the healthcare provider was employed or contracted with the employing or contracting entity." *Tenn. Code Ann. § 63-1-148(a).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:563H-T9F0-R03M-50DW-00008-00>
 
 [^s63-1-148-emergency]: **Tenn. Code Ann. § 63-1-148** — "This section shall not apply to physicians who specialize in the practice of emergency medicine." *Tenn. Code Ann. § 63-1-148(d).* <https://advance.lexis.com/document/?pdmfid=1000516&pddocfullpath=/shared/document/statutes-legislation/urn:contentItem:563H-T9F0-R03M-50DW-00008-00>
 
