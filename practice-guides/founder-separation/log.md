@@ -1,5 +1,12 @@
 # Founder Separation Update Log
 
+## 2026-12-30
+* **Update**: content(founder-separation): drop the unsupported year-only date on the Nevins card (#5507) (02035fb)
+* **Update**: Revert "content(founder-separation): rest board-removal rule on case law, add conditional resignations and section 144 buybacks (#5507)" (10b5bc6)
+* **Update**: content(founder-separation): state the section 141(k) exceptions and the full section 228(e) notice rule (56d22e0)
+* **Update**: content(founder-separation): rest board-removal rule on case law, add conditional resignations and section 144 buybacks (#5507) (735c62c)
+* **Update**: content(founder-separation): match section 141(k) wording to the statute and cite Nevins for the board's lack of removal power (9881c4e)
+
 ## 2026-12-05
 * **Update**: content(founder-separation): peer review round 6 (0e574ee)
 * **Update**: content(founder-separation): migrate the Delaware founder-separation pillar to Q&A-only (101881f)

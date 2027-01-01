@@ -39,7 +39,7 @@ The FLSA does not require pay for time not worked, including vacation time [^fl-
 
 Florida Statutes § 448.08 addresses fees and costs in a lawsuit for unpaid wages. It does not decide whether your vacation pay qualifies as wages. If the section applies, the court may award costs and a reasonable attorney’s fee to either side that prevails. If your employer wins, the court could order you to pay the employer’s costs and reasonable attorney’s fee [^fl-unpaid-vacation-claim-wage-fees].
 
-The deadline to sue depends on the basis of your claim. Florida sets a two-year deadline for an action to recover wages [^fl-vacation-wage-suit-deadline].
+To be safe, sue within two years. The deadline depends on the basis of your claim. Florida sets a two-year deadline for an action to recover wages [^fl-vacation-wage-suit-deadline].
 
 A legal or equitable action on a contract founded on a written instrument generally must be filed within five years [^fl-vacation-written-contract-deadline].
 

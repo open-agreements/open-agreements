@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+
 ## 2026-10-08
 * **Update**: content(ticketed-event-sales-tax): state open points inline with the conservative course (0189aae)
 * **Update**: content(ticketed-event-sales-tax): make every NY guide question stand alone (07997e8)

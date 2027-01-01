@@ -1,5 +1,9 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: content: address round-2 peer-review findings; add barredByCourtRuling expense waiver value (93d8419)
+
 ## 2026-12-28
 * **Update**: Signature guides: fifth-round corrections (NC, MN, NH, ID) (0a61411)
 * **Update**: Signature guides: third-round corrections for five states (0d0fffe)
@@ -14,6 +18,7 @@
 * **Update**: Review corrections: December 28 round (5007b30)
 * **Update**: Signature guides: citation fields on new source cards (62bac2d)
 * **Update**: Signature guides: confirmed review corrections for nine states (853db18)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 * **Update**: Maryland signature guide: certified paper original for every electronic will (a4d4c89)
 * **Update**: Maryland signature guide: agent's affidavit for late-recorded power (a8f7feb)
 * **Update**: Review corrections: December 28 round (b44ba86)

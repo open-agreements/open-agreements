@@ -1,5 +1,10 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(nonprofit-subsidiaries): state the section 144 safe harbor votes, conditions and preserved claims (179e317)
+* **Update**: content(nonprofit-subsidiaries): add DGCL section 144 conflict rules for shared-director contracts (#5029) (8d1029d)
+* **Update**: content(nonprofit-subsidiaries): match the § 144(b) committee authority; cite piercing authority for overlapping boards (a2ebd82)
+
 ## 2026-12-17
 * **Update**: content(nonprofit-subsidiaries): New York, show First Department veil-piercing choice-of-law decisions in both directions (#5240) (a3a9345)
 * **Update**: Practice guides: round 3 review, add coverage limits, starting points and conditions (e0ae092)

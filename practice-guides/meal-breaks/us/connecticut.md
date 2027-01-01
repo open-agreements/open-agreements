@@ -51,7 +51,7 @@ For a federal wage claim in Connecticut, the meal period counts as work when you
 
 Violating the required Connecticut meal period can result in civil penalties [^ct-missed-or-working-lunch-mealpenalty].
 
-The Connecticut Department of Labor’s Wage and Workplace Standards Division takes wage and workplace standards complaints [^ct-missed-or-working-lunch-wageclaim]. If you received all your pay but missed a required meal, describe the missed break on the workplace standards form. If you are owed pay for work during lunch, choose the wage complaint form. [Connecticut Department of Labor filing instructions](https://portal.ct.gov/dol/divisions/wage-and-workplace-standards/wage-complaint).
+The Connecticut Department of Labor’s Wage and Workplace Standards Division takes wage and workplace standards complaints [^ct-missed-or-working-lunch-wageclaim]. If you received all your pay but missed a required meal, describe the missed break on the workplace standards form. If you are owed pay for work during lunch, choose the wage complaint form. [Connecticut Department of Labor filing instructions](https://portal.ct.gov/dol/divisions/wage-and-workplace-standards/wage-complaint). A lawsuit over regularly paid wages is due within two years after the right to sue arises, and filing a wage complaint with the Labor Commissioner pauses that deadline [^ct-meal-wage-suit-deadline].
 
 
 
@@ -86,3 +86,5 @@ The Connecticut Department of Labor’s Wage and Workplace Standards Division ta
 [^ct-missed-or-working-lunch-mealpenalty]: **Conn. Gen. Stat. § 31-51ii(g)** — "Any employer who violates the provisions of this section may be subject to civil penalties in accordance with section 31-69a." *Conn. Gen. Stat. § 31-51ii(g)* <https://www.cga.ct.gov/current/pub/chap_557.htm>
 
 [^ct-missed-or-working-lunch-wageclaim]: **Connecticut Department of Labor, Wage & Workplace Standards complaints** — "If you need to file a wage or workplace standards complaint with the Wage and Workplace Standards Division, you may access the complaint forms by clicking the link provided below." *Connecticut Department of Labor, Wage & Workplace Standards complaints* <https://portal.ct.gov/dol/divisions/wage-and-workplace-standards/wage-complaint>
+
+[^ct-meal-wage-suit-deadline]: **Conn. Gen. Stat. § 52-596** — "No action for the payment of remuneration for employment payable periodically shall be brought but within two years after the right of action accrues, except that this limitation shall be tolled upon the filing with the Labor Commissioner of a complaint of failure to pay wages pursuant to the provisions of chapter 558." *Conn. Gen. Stat. § 52-596* <https://www.cga.ct.gov/current/pub/chap_926.htm>

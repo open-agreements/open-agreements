@@ -28,7 +28,7 @@ What proof a health or weight-loss claim in a social media video needs, when cre
 
 The FTC's Health Products Compliance Guidance says substantiation of health-related benefits generally has to take the form of randomized, controlled human clinical testing, [^hpcg-rct-standard] and that it is not enough that a testimonial reflects the honest experience of the person giving it: the advertiser must have scientific evidence that the product will work for buyers as it did for the endorser. [^hpcg-testimonial-not-enough] The same guidance applies to social media and influencer marketing, not only to traditional ads. [^hpcg-covers-influencer-marketing]
 
-In *FTC v. Teami*, the FTC charged a tea marketer with deceptive health claims and with influencer endorsements that did not adequately disclose payment, including after a staff warning letter, and the court order imposed a $15.2 million judgment, suspended on payment of $1 million. [^teami-health-and-disclosure] [^teami-warning-letter-ignored] [^teami-judgment-amount]
+In *FTC v. Teami*, the FTC charged a tea marketer with deceptive health claims and with influencer endorsements that did not adequately disclose payment, including after a staff warning letter, and the stipulated court order imposed a $15.2 million judgment, suspended on payment of $1 million. [^teami-health-and-disclosure] [^teami-warning-letter-ignored] [^teami-judgment-amount]
 
 ## Can a testimonial video say how much weight the speaker lost? {#weight-loss-result-testimonial}
 

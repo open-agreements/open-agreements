@@ -1,5 +1,19 @@
 # Founder Separation Update Log
 
+## 2026-12-30
+* **Update**: content(founder-separation): match the § 144(b) committee authority and cover control groups (52dc916)
+* **Update**: content(founder-separation): state the section 141(k) exceptions and the full section 228(e) notice rule (56d22e0)
+* **Update**: content(founder-separation): match section 141(k) wording to the statute and cite Nevins for the board's lack of removal power (9881c4e)
+* **Update**: content(founder-separation): add section 144 safe harbor checks for conflicted buybacks (#5643, #5480) (a70ed7b)
+* **Update**: content(founder-separation): state who gets section 228(e) notice, matching the statute (bcf5c48)
+* **Update**: content(founder-separation): say who counts as a controlling stockholder under section 144(e) (c35d5b1)
+* **Update**: content(board-consent): match section 141(k) card to the statute and cite Nevins for the board's lack of removal power (c590b19)
+* **Update**: content(founder-separation): match the section 141(k) card to the statute and cite Nevins for the board's lack of removal power (dd4599e)
+* **Update**: content(founder-separation): state the section 141(k) exceptions, section 144 vote conditions and section 243 retirement (eb6e5ee)
+
+## 2026-12-29
+* **Update**: content(freshness): correct 22 employment, invention and founder guides (f61ae8f)
+
 ## 2026-12-23
 * **Update**: Virginia health care claim route and founder source note: last review wording (00ec897)
 * **Update**: content: RSPA decides when the founder repurchase window starts; Virginia right to sue; Maryland § 3-716 worker groups (15441f8)

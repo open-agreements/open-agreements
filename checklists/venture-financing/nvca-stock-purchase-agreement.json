@@ -770,9 +770,42 @@
         "sectionId": "company-representations-and-warranties",
         "itemNumber": "2.20",
         "anchor": "https://openagreements.org/checklists/venture-financing/nvca-stock-purchase-agreement#represent-qualified-small-business-stock",
-        "requirementGuidance": "Where the Purchasers want Qualified Small Business Stock treatment, check whether the agreement includes a Section 1202 representation on the company's eligibility — the gross-asset ceiling and active-business conditions. The Section 1202 gain exclusion can be significant for Purchasers, so confirm the representation tracks the statute and check the company's gross assets against the $75 million ceiling: for stock acquired after July 4, 2025, the 2025 amendments raised the gross-asset cap to $75 million and introduced a tiered exclusion with shorter holding periods — 50% at 3 years, 75% at 4 years, and 100% at 5 years. The same amendments also raised the per-issuer gain-exclusion cap to $15 million for stock acquired after July 4, 2025, and the $15 million per-issuer cap will be indexed for inflation for tax years beginning after 2026. The gross-asset test applies to the company when the shares are issued, while the per-issuer cap limits the Purchasers' exclusion in the year they sell, so check each figure against the limit in effect at the relevant time.",
+        "requirementGuidance": "Where the Purchasers want Qualified Small Business Stock treatment, check whether the agreement includes a Section 1202 representation on the company's eligibility, meaning the gross-asset ceiling and active-business conditions. The Section 1202 gain exclusion can be significant for Purchasers, so confirm the representation tracks the statute and check the company's gross assets against the $75 million ceiling: for stock acquired after July 4, 2025, the 2025 amendments raised the gross-asset cap to $75 million and introduced a tiered exclusion with shorter holding periods: 50% at 3 years, 75% at 4 years, and 100% at 5 years. The same amendments also raised the per-issuer dollar limit to $15 million for stock acquired after July 4, 2025, and both figures are indexed for inflation for tax years beginning after 2026. The per-issuer cap on gain eligible for the exclusion is the greater of the applicable dollar limit or ten times the Purchaser's adjusted basis in the issuer's qualified stock sold that year. For taxable years beginning in 2027, the IRS set the $15 million dollar limit at $15,480,000 and the gross-asset figure at $77,390,000. The gross-asset test applies to the company when the shares are issued, while the per-issuer cap limits the Purchasers' exclusion in the year they sell, so check each figure against the limit in effect at the relevant time.",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "irc-1202-greater-of-limit",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "26 U.S.C. § 1202(b)(1)",
+            "citation": "26 U.S.C. § 1202(b)(1).",
+            "url": "https://uscode.house.gov/us/usc/t26/s1202/",
+            "proposition": "The gain from one issuer's stock that may be taken into account for the exclusion in a taxable year is limited to the greater of the applicable dollar limit or 10 times the aggregate adjusted bases of the issuer's qualified small business stock disposed of that year.",
+            "verbatimQuote": "If the taxpayer has eligible gain for the taxable year from 1 or more dispositions of stock issued by any corporation, the aggregate amount of such gain from dispositions of stock issued by such corporation which may be taken into account under subsection (a) for the taxable year shall not exceed the greater of⁠— (A) the applicable dollar limit for the taxable year, or (B) 10 times the aggregate adjusted bases of qualified small business stock issued by such corporation and disposed of by the taxpayer during the taxable year.",
+            "anchor": "https://openagreements.org/checklists/venture-financing/nvca-stock-purchase-agreement#src-irc-1202-greater-of-limit"
+          },
+          {
+            "sourceId": "irs-2027-qsbs-issuer-cap",
+            "authorityType": "agency-guidance",
+            "tier": "official-source-backed",
+            "title": "Rev. Proc. 2026-35 § 3.42(1)",
+            "citation": "Rev. Proc. 2026-35, § 3.42(1), 2026-48 I.R.B.",
+            "url": "https://www.irs.gov/irb/2026-48_irb",
+            "proposition": "For taxable years beginning in 2027, the $15 million amount in § 1202(b)(4)(B) is adjusted to $15,480,000.",
+            "verbatimQuote": "(1) For taxable years beginning in 2027, the $15,000,000 amount referred to in § 1202(b)(4)(B) is adjusted to $15,480,000.",
+            "anchor": "https://openagreements.org/checklists/venture-financing/nvca-stock-purchase-agreement#src-irs-2027-qsbs-issuer-cap"
+          },
+          {
+            "sourceId": "irs-2027-qsbs-gross-assets",
+            "authorityType": "agency-guidance",
+            "tier": "official-source-backed",
+            "title": "Rev. Proc. 2026-35 § 3.42(2)",
+            "citation": "Rev. Proc. 2026-35, § 3.42(2), 2026-48 I.R.B.",
+            "url": "https://www.irs.gov/irb/2026-48_irb",
+            "proposition": "For taxable years beginning in 2027, the $75 million gross-asset amount is adjusted to $77,390,000. The IRS text cites § 1202(b)(4); the $75 million amounts appear in § 1202(d)(1)(A)–(B).",
+            "verbatimQuote": "(2) For taxable years beginning in 2027, the $75,000,000 amount referred to in the introductory clause in § 1202(b)(4) is adjusted to $77,390,000.",
+            "anchor": "https://openagreements.org/checklists/venture-financing/nvca-stock-purchase-agreement#src-irs-2027-qsbs-gross-assets"
+          },
           {
             "sourceId": "irc-1202-qsbs",
             "authorityType": "primary-law",

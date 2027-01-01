@@ -18,6 +18,11 @@
 * [Employee social media privacy in Indiana](indiana.md) - What an Indiana employer can ask during hiring, when a coworker can share a private post, and how using a work device or discussing pay with coworkers changes the answer.
 * [Employee social media privacy in Iowa](iowa.md) - When an Iowa employer can ask about a personal account, look at posts, or access messages on a work device.
 * [Employee social media privacy in Kansas](kansas.md) - What Kansas employees and job applicants can do when a manager asks for a personal login, investigates a post or finds a saved password on a work device.
+* [Employee social media privacy in Massachusetts](massachusetts.md) - Massachusetts has no law that specifically bans employers from asking for your social media login, but its general privacy law and computer crime law may help you.
+* [Employee social media privacy in Michigan](michigan.md) - Michigan employers cannot ask for your personal social media login or punish you for refusing. They can still see public posts and look into some misconduct.
 * [Employee social media privacy in New Jersey](new-jersey.md) - New Jersey limits employer access to personal social media while allowing public searches, business-account rules and specified investigations.
 * [Employee social media privacy in New York](new-york.md) - New York protects private accounts during hiring and employment. A public post, a work account and a personal account on a company phone receive different treatment.
+* [Employee social media privacy in North Carolina](north-carolina.md) - We found no North Carolina law that stops an employer from asking for your social media login. Federal law and general privacy rules still set some limits.
+* [Employee social media privacy in Pennsylvania](pennsylvania.md) - Pennsylvania has no law that specifically bans employers from asking for your personal social media login. Deliberately entering your account without permission can be a crime.
 * [Employee social media privacy in Texas](texas.md) - How account access, workplace devices and protected coworker discussions intersect in Texas.
+* [Employee social media privacy in Washington](washington.md) - Washington employers cannot demand your personal social media login or punish you for refusing. A narrow exception covers workplace investigations.

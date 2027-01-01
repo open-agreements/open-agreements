@@ -47,7 +47,7 @@ Schedules, time records and pay stubs can help document unpaid time.
 
 The U.S. Department of Labor’s Wage and Hour Division accepts confidential complaints and uses them to identify possible investigations of federal wage violations [^az-whd-rest-complaints].
 
-An employee can bring an Arizona civil action when an employer fails to pay wages due in violation of the wage chapter [^az-rest-civil-wages].
+An employee can bring an Arizona civil action when an employer fails to pay wages due in violation of the wage chapter [^az-rest-civil-wages]. To be safe, sue within one year. Arizona sets that limit for lawsuits on a liability created by statute, other than a penalty or forfeiture [^az-rest-wage-suit-deadline].
 
 
 
@@ -80,3 +80,5 @@ An employee can bring an Arizona civil action when an employer fails to pay wage
 [^az-whd-rest-complaints]: **U.S. DOL, Wage and Hour Division Complaints** — "Many investigations are initiated by complaints, which are confidential. The name of the complainant, the nature of the complaint, and whether a complaint exists may not be disclosed." *U.S. DOL, Wage and Hour Division Complaints* <https://www.dol.gov/agencies/whd/contact/complaints>
 
 [^az-rest-civil-wages]: **A.R.S. § 23-355(A)** — "Except as provided in subsection B of this section, if an employer, in violation of this chapter, fails to pay wages due any employee, the employee may recover in a civil action against an employer or former employer an amount that is treble the amount of the unpaid wages." *A.R.S. § 23-355(A)* <https://www.azleg.gov/ars/23/00355.htm>
+
+[^az-rest-wage-suit-deadline]: **A.R.S. § 12-541** — "There shall be commenced and prosecuted within one year after the cause of action accrues, and not afterward, the following actions: 1. For malicious prosecution, or for false imprisonment, or for injuries done to the character or reputation of another by libel or slander. 2. For damages for seduction or breach of promise of marriage. 3. For breach of an oral or written employment contract including contract actions based on employee handbooks or policy manuals that do not specify a time period in which to bring an action. 4. For damages for wrongful termination. 5. Upon a liability created by statute, other than a penalty or forfeiture." *A.R.S. § 12-541* <https://www.azleg.gov/ars/12/00541.htm>

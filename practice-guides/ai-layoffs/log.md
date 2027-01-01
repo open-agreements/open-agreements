@@ -1,5 +1,14 @@
 # AI Layoffs Update Log
 
+## 2026-12-30
+* **Update**: content(ai-employment): state who the ADA, California and Colorado duties cover; fix the New York section 1052 wording (9b82241)
+* **Update**: content(ai-employment): add the SB 947 exemptions, the New York agreement date and the California ADMT limit (d97e995)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: content(ai-hiring): state ADA limits from the statute; add Colorado rule dates and Illinois AI notice (25fb68b)
+* **Update**: content(ai-employment): add enacted California, Colorado, Connecticut, Illinois and New York rules (c1223cf)
+
 ## 2026-12-23
 * **Update**: content(new-york): Wage Payment Integrity Act (L. 2026 ch. 558) on seven pages (99b9c95)
 

@@ -1,5 +1,8 @@
 # Us Update Log
 
+## 2026-12-28
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
+
 ## 2026-12-17
 * **Update**: content(asset-purchase): a stock buyer bears the company's liabilities indirectly, as owner (#4817) (06135f8)
 

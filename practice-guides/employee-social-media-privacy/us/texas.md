@@ -34,6 +34,8 @@ The Stored Communications Act has exceptions for access authorized by a service 
 
 **Short answer.** If a Texas employer uses a work device to enter a personal messaging service and obtain communications stored in that service, federal law can prohibit intentional access without authorization. [^texas-us-2701-official-work-devices-and-refusal] Our review of Texas employment law found no general private-sector statute protecting an employee from discipline for refusing a personal social media login request. Federal labor law can protect a covered worker if the employer is targeting protected group discussions about wages or working conditions. [^texas-us-157-official-work-devices-and-refusal]
 
+No Fifth Circuit or Texas appellate decision found in our review holds that owning the device authorizes entry into an employee's personal account.
+
 Texas Workforce Commission guidance describes monitoring under a policy for company equipment. Entry into an outside account still raises the question of effective consent or authorization. [^texas-personal-account-consent] [^texas-tx-device-work-devices-and-refusal] [^texas-us-2701-official-work-devices-and-refusal] [^texas-us-157-official-work-devices-and-refusal]
 
 

@@ -1,5 +1,12 @@
 # Corporate Governance Update Log
 
+## 2026-12-30
+* **Update**: content(corporate-governance): test both dates in § 204(c)(1) and note when § 204(g) notice is not required (6135e04)
+* **Update**: content(corporate-governance): quote the historical-holder notice rule in section 204(g) (c11fc3b)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+
 ## 2026-12-28
 * **Update**: Corrections: Indiana, Wisconsin, South Dakota, Colorado, Utah, Virginia, California, Maine, Maryland, privacy and Delaware consent (a214a40)
 

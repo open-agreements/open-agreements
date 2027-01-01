@@ -46,7 +46,7 @@ A different calculation applies to covered state officers and employees, whose c
 
 Fairbanks employees covered by the IBEW agreement keep their regular earnings while serving and turn their jury duty pay over to the city [^fairbanks-ibew-jury-pay].
 
-The Fairbanks City Council ratified the replacement IBEW agreement. Its stated term is January 1, 2027 through December 31, 2029, once both parties ratify it [^fairbanks-6358-term-partial-wages-and-complaints].
+The Fairbanks City Council ratified the replacement IBEW agreement. Its stated term is January 1, 2027 through December 31, 2029 [^fairbanks-6358-term-partial-wages-and-complaints].
 
 Once the 2027–2029 Fairbanks City–IBEW agreement takes effect, § 21.3 will let covered employees required to serve on a jury retain their regular earnings during service if they turn over any jury pay they receive to the city. Under that agreement, an employee released from jury duty for the day will have to return for the rest of the work shift [^fairbanks-6358-rule-partial-wages-and-complaints].
 

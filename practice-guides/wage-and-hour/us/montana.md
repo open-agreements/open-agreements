@@ -2,9 +2,9 @@
 type: State Law Practice Guide
 title: Wage and Hour Law in Montana
 description: >-
-  How Montana sets a $10.85 indexed minimum wage that rises to $11.20 in 2027,
-  requires weekly overtime after 40 hours, sets no general adult break rule,
-  requires prompt final pay, bars a tip credit, and sets pay-timing, deduction,
+  How Montana sets an $11.20 indexed minimum wage for 2027, requires weekly
+  overtime after 40 hours, sets no general adult break rule, requires prompt
+  final pay, bars a tip credit, and sets pay-timing, deduction,
   worker-classification and wage-claim rules.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/montana'
 timestamp: '2026-11-23'
@@ -15,11 +15,11 @@ tags:
 
 # Wage and Hour Law in Montana[^about]
 
-How Montana sets a $10.85 indexed minimum wage that rises to $11.20 in 2027, requires weekly overtime after 40 hours, sets no general adult break rule, requires prompt final pay, bars a tip credit, and sets pay-timing, deduction, worker-classification and wage-claim rules.
+How Montana sets an $11.20 indexed minimum wage for 2027, requires weekly overtime after 40 hours, sets no general adult break rule, requires prompt final pay, bars a tip credit, and sets pay-timing, deduction, worker-classification and wage-claim rules.
 
 ## What is the minimum wage? {#minimum-wage}
 
-**Short answer.** Montana's minimum wage is $10.85 an hour in 2026, and it rises to $11.20 an hour on January 1, 2027. [^mt-dli-minimum-wage-page] Section 39-3-409 of the Montana Code Annotated adjusts the rate each year by the increase, if any, in the consumer price index from August to August, rounded to the nearest 5 cents, with the new rate taking effect the following January 1. [^mt-minimum-wage-indexing] The Department of Labor and Industry lists the current $10.85 rate and the $11.20 rate for 2027. [^mt-dli-minimum-wage-page] The state rate is above the federal minimum wage of $7.25 an hour. [^mt-federal-minimum-wage-rate]
+**Short answer.** Montana's standard minimum wage is $11.20 an hour from January 1, 2027, replacing the $10.85 rate that applied from January 1 through December 31, 2026. [^mt-dli-minimum-wage-page] A lower $4.00 rate is limited to businesses that have gross annual sales of $110,000 or less and are not covered by the Fair Labor Standards Act, and it does not apply to an individual employee covered by that Act. [^mt-dli-small-business-guidance] Section 39-3-409 of the Montana Code Annotated adjusts the rate each year by the increase, if any, in the consumer price index from August to August, rounded to the nearest 5 cents, with the new rate taking effect the following January 1. [^mt-minimum-wage-indexing] The Department of Labor and Industry lists the $10.85 rate for 2026 and the $11.20 rate effective January 1, 2027. [^mt-dli-minimum-wage-page] The state rate is above the federal minimum wage of $7.25 an hour. [^mt-federal-minimum-wage-rate]
 Federal minimum wage law is discussed in the [federal wage and hour guide](/practice-guides/wage-and-hour/us).
 
 A business whose annual gross sales are $110,000 or less may pay $4 an hour. [^mt-small-business-four-dollar-rate] That lower rate does not apply to an employee covered by the federal Fair Labor Standards Act, because Montana's minimum wage applies to a federally covered employee whenever the state rate is higher than the federal rate. [^mt-flsa-covered-employee-state-rate] The Department of Labor and Industry reads the two provisions together the same way: a business not covered by the federal Act may pay $4.00, but an individual employee who is covered must be paid the higher of the federal or Montana rate. [^mt-dli-small-business-guidance]
@@ -111,6 +111,8 @@ On the employee's written request, the commissioner must take an assignment of a
 
 [^mt-dli-minimum-wage-page]: **Montana Department of Labor and Industry, Montana's Minimum Wage** — "Current Minimum Wage: $10.85 (Effective 1/1/2027: $11.20) The minimum wage is subject to a cost-of-living adjustment based on the Consumer Price Index no later than September 30th of each year. Montana's minimum wage is to be the greater of the federal or current Montana minimum wage." *Mont. Dep't of Labor & Indus., Montana's Minimum Wage* <https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage>
 
+[^mt-dli-small-business-guidance]: **Montana Department of Labor and Industry, Montana's Minimum Wage** — "Exception: A business not covered by the Fair Labor Standards Act whose gross annual sales are $110,000 or less may pay $4.00 per hour. However, if an individual employee is producing or moving goods between states or otherwise covered by the Fair Labor Standards Act, that employee must be paid the greater of either the federal minimum wage or Montana’s minimum wage." *Mont. Dep't of Labor & Indus., Montana's Minimum Wage* <https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage>
+
 [^mt-minimum-wage-indexing]: **Mont. Code Ann. § 39-3-409** — "(b) No later than September 30 of each year, an adjustment of the wage amount specified in subsection (1) must be made based upon the increase, if any, from August of the preceding year to August of the year in which the calculation is made in the consumer price index, U.S. city average, all urban consumers, for all items, as published by the bureau of labor statistics of the United States department of labor. (c) The wage amount established under this subsection (2): (i) must be rounded to the nearest 5 cents; and (ii) becomes effective as the new minimum wage, replacing the dollar figure specified in subsection (1), on January 1 of the following year." *Mont. Code Ann. § 39-3-409(2)(b)–(c)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0030/part_0040/section_0090/0390-0030-0040-0090.html>
 
 [^mt-federal-minimum-wage-rate]: **29 U.S.C. § 206** — "Every employer shall pay to each of his employees who in any workweek is engaged in commerce or in the production of goods for commerce, or is employed in an enterprise engaged in commerce or in the production of goods for commerce, wages at the following rates: (1) except as otherwise provided in this section, not less than- (A) $5.85 an hour, beginning on the 60th day after May 25, 2007; (B) $6.55 an hour, beginning 12 months after that 60th day; and (C) $7.25 an hour, beginning 24 months after that 60th day;" *29 U.S.C. § 206(a)(1)* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section206&edition=prelim>
@@ -118,8 +120,6 @@ On the employee's written request, the commissioner must take an assignment of a
 [^mt-small-business-four-dollar-rate]: **Mont. Code Ann. § 39-3-409** — "(3) The minimum wage rate for a business whose annual gross sales are $110,000 or less is $4 an hour." *Mont. Code Ann. § 39-3-409(3)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0030/part_0040/section_0090/0390-0030-0040-0090.html>
 
 [^mt-flsa-covered-employee-state-rate]: **Mont. Code Ann. § 39-3-408** — "(2) Sections 39-3-402 and 39-3-404 apply to an employee covered by the Fair Labor Standards Act of 1938 if state law provides a minimum wage that is higher than the minimum wage established under federal law." *Mont. Code Ann. § 39-3-408(2)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0030/part_0040/section_0080/0390-0030-0040-0080.html>
-
-[^mt-dli-small-business-guidance]: **Montana Department of Labor and Industry, Montana's Minimum Wage** — "Exception: A business not covered by the Fair Labor Standards Act whose gross annual sales are $110,000 or less may pay $4.00 per hour. However, if an individual employee is producing or moving goods between states or otherwise covered by the Fair Labor Standards Act, that employee must be paid the greater of either the federal minimum wage or Montana’s minimum wage." *Mont. Dep't of Labor & Indus., Montana's Minimum Wage* <https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage>
 
 [^mt-white-collar-exclusion]: **Mont. Code Ann. § 39-3-406** — "(j) an individual employed in a bona fide executive, administrative, or professional capacity, as these terms are defined by regulations of the commissioner, a computer systems analyst, computer programmer, software engineer, network administrator, or other similarly skilled computer employee who earns not less than $27.63 an hour pursuant to 29 CFR 541.400 or 541.402, or an individual employed in an outside sales capacity pursuant to 29 CFR 541.500;" *Mont. Code Ann. § 39-3-406(1)(j)* <https://mca.legmt.gov/bills/mca/title_0390/chapter_0030/part_0040/section_0060/0390-0030-0040-0060.html>
 

@@ -3,16 +3,16 @@ type: State Law Practice Guide
 title: Wage and Hour Law in Michigan
 description: >-
   A question-by-question summary of Michigan wage and hour law, covering the
-  Improved Workforce Opportunity Wage Act minimum wage of $13.73 that rises to
-  $15.00 on January 1, 2027 and is CPI-indexed after that, the weekly-only
-  overtime rule, the absence of any adult meal-or-rest-break mandate, the
-  Payment of Wages and Fringe Benefits Act rules on final wages due once the
-  amount can be determined with due diligence backed by an administrative 10%
-  annual penalty rather than an automatic waiting-time penalty, semi-monthly
-  paydays and itemized pay statements, the economic-reality test for worker
-  classification, and a tipped cash wage that rises from 40% of the minimum wage
-  in 2026 to 50% by 2031, which 2025 PA 1 preserved but narrowed rather than
-  eliminating the partial tip credit.
+  Improved Workforce Opportunity Wage Act minimum wage of $15.00 in 2027, with
+  lower tipped, youth and training rates and CPI indexing from 2028, the
+  weekly-only overtime rule, the absence of any adult meal-or-rest-break
+  mandate, the Payment of Wages and Fringe Benefits Act rules on final wages due
+  once the amount can be determined with due diligence backed by an
+  administrative 10% annual penalty rather than an automatic waiting-time
+  penalty, semi-monthly paydays and itemized pay statements, the
+  economic-reality test for worker classification, and a tipped cash wage that
+  rises from 40% of the minimum wage in 2026 to 50% by 2031, which 2025 PA 1
+  preserved but narrowed rather than eliminating the partial tip credit.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/michigan'
 timestamp: '2026-07-15'
 tags:
@@ -22,11 +22,11 @@ tags:
 
 # Wage and Hour Law in Michigan[^about]
 
-A question-by-question summary of Michigan wage and hour law, covering the Improved Workforce Opportunity Wage Act minimum wage of $13.73 that rises to $15.00 on January 1, 2027 and is CPI-indexed after that, the weekly-only overtime rule, the absence of any adult meal-or-rest-break mandate, the Payment of Wages and Fringe Benefits Act rules on final wages due once the amount can be determined with due diligence backed by an administrative 10% annual penalty rather than an automatic waiting-time penalty, semi-monthly paydays and itemized pay statements, the economic-reality test for worker classification, and a tipped cash wage that rises from 40% of the minimum wage in 2026 to 50% by 2031, which 2025 PA 1 preserved but narrowed rather than eliminating the partial tip credit.
+A question-by-question summary of Michigan wage and hour law, covering the Improved Workforce Opportunity Wage Act minimum wage of $15.00 in 2027, with lower tipped, youth and training rates and CPI indexing from 2028, the weekly-only overtime rule, the absence of any adult meal-or-rest-break mandate, the Payment of Wages and Fringe Benefits Act rules on final wages due once the amount can be determined with due diligence backed by an administrative 10% annual penalty rather than an automatic waiting-time penalty, semi-monthly paydays and itemized pay statements, the economic-reality test for worker classification, and a tipped cash wage that rises from 40% of the minimum wage in 2026 to 50% by 2031, which 2025 PA 1 preserved but narrowed rather than eliminating the partial tip credit.
 
 ## What is the minimum wage? {#minimum-wage}
 
-**Short answer.** Michigan has a single statewide minimum wage that sits well above the federal floor of $7.25 per hour. Under the Improved Workforce Opportunity Wage Act the rate is $13.73 per hour beginning January 1, 2026, and it climbs to $15.00 on January 1, 2027 [^q1-mcl-408-934-schedule]. After that the wage does not freeze: beginning in October 2027 the state treasurer recalculates the rate each year and raises it by the rate of inflation, so the floor moves with the Midwest CPI rather than by a fresh vote [^q1-mcl-408-934-index]. One built-in brake applies — a scheduled indexed increase does not take effect if the state's unemployment rate was 8.5% or higher for the preceding year [^q1-mcl-408-934-suspension]. And there is no higher local minimum wage to check: a Michigan local government may not require an employer to pay more than the state (or applicable federal) rate [^q1-mcl-123-1385-preemption].
+**Short answer.** Michigan’s general minimum wage is $15.00 per hour beginning January 1, 2027, after $13.73 in 2026, subject to exceptions in the Improved Workforce Opportunity Wage Act [^q1-mcl-408-934-schedule]. The federal minimum for covered employees is $7.25/hr [^mi-federal-minimum-wage-floor]. After 2027 the wage does not freeze: beginning in October 2027 the state treasurer recalculates the rate each year and raises it by the rate of inflation, so the floor moves with the Midwest CPI rather than by a fresh vote [^q1-mcl-408-934-index]. One built-in brake applies — a scheduled indexed increase does not take effect if the state's unemployment rate was 8.5% or higher for the preceding year [^q1-mcl-408-934-suspension]. And there is no higher local minimum wage to check: a Michigan local government may not require an employer to pay more than the state (or applicable federal) rate [^q1-mcl-123-1385-preemption].
 
 The minimum for covered workers ages 16–17 is generally 85% of the general rate, or $11.67 in 2026 and $12.75 in 2027 [^q1-mcl-408-934-schedule] [^michigan-youth-training-wages]. An employer may pay eligible new hires under 20 a separate $4.25 hourly training wage during their first 90 days of employment [^michigan-youth-training-wages].
 
@@ -134,7 +134,7 @@ Because the list is nonexclusive and no factor controls, classification turns on
 
 ## Is a tip credit allowed? {#tip-credit}
 
-**Short answer.** Michigan permits a partial tip credit for eligible employees. The cash wage is a percentage of the standard minimum and rises on a fixed schedule: 40% of the minimum beginning January 1, 2026, climbing to 50% by January 1, 2031 [^q8-mcl-408-934d-percentages]. The cash minimum is $5.49 an hour in 2026. On January 1, 2027, it rises to $6.30, or 42% of the $15.00 general minimum, leaving a maximum $8.70 hourly tip credit [^q8-mcl-408-934d-percentages] [^michigan-general-minimum-tip-calculation]. The reduced rate is not automatic: it applies only if the employee's own gratuities equal or exceed the gap to the full minimum, the tips are proven through the employee's federal FICA declaration and retained by the employee (subject to voluntary sharing within the chain of service), and the employer informed the employee of the tip-credit provisions in writing and obtained written consent at or before hire [^q8-mcl-408-934d-conditions]. *Mothering Justice v. Attorney General* reinstated the two 2018 voter initiatives [^mothering-justice-adopt-and-amend]; the partial tip credit described above is the current text of section 4d [^q8-mcl-408-934d-percentages]. Tips themselves stay with the worker: gratuities remain the property of the employee who receives them, whichever wage the employer pays [^q8-mcl-408-934d-ownership].
+**Short answer.** Michigan permits a partial tip credit for eligible employees. The cash wage is a percentage of the standard minimum and rises on a fixed schedule: 40% of the minimum beginning January 1, 2026, climbing to 50% by January 1, 2031 [^q8-mcl-408-934d-percentages]. Beginning January 1, 2027, the tipped cash minimum is $6.30 an hour, after $5.49 in 2026 [^q8-mcl-408-934d-percentages][^michigan-general-minimum-tip-calculation]. That is 42% of the $15.00 general minimum, leaving a maximum $8.70 hourly tip credit [^q8-mcl-408-934d-percentages] [^michigan-general-minimum-tip-calculation]. The reduced rate is not automatic: it applies only if the employee's own gratuities equal or exceed the gap to the full minimum, the tips are proven through the employee's federal FICA declaration and retained by the employee (subject to voluntary sharing within the chain of service), and the employer informed the employee of the tip-credit provisions in writing and obtained written consent at or before hire [^q8-mcl-408-934d-conditions]. *Mothering Justice v. Attorney General* reinstated the two 2018 voter initiatives [^mothering-justice-adopt-and-amend]; the partial tip credit described above is the current text of section 4d [^q8-mcl-408-934d-percentages]. Tips themselves stay with the worker: gratuities remain the property of the employee who receives them, whichever wage the employer pays [^q8-mcl-408-934d-ownership].
 
 The tipped cash wage is expressed as a percentage of the standard minimum, stepping up year by year toward a 50% floor.
 
@@ -163,6 +163,8 @@ Wage-payment claims take the administrative route, opening with a written compla
 [^about]: By Steven Obiajulu, J.D. Published by [openagreements.org](https://openagreements.org). Last updated 2026-07-15. License: CC BY 4.0. Steven Obiajulu, J.D. is admitted in New York, not Michigan. This article synthesizes Michigan primary law and is not legal advice from a Michigan-admitted attorney. This article is for informational purposes only and does not create an attorney-client relationship. Source excerpts and linked materials belong to their owners. CC BY 4.0. Cite as Steven Obiajulu, *Wage and Hour Law in Michigan*, OpenAgreements (last updated July 15, 2026), https://openagreements.org/practice-guides/wage-and-hour/us/michigan.
 
 [^q1-mcl-408-934-schedule]: **MCL § 408.934** — "Subject to the exceptions specified in this act, the minimum hourly wage rate is: (a) Beginning February 21, 2025, $12.48. (b) Beginning January 1, 2026, $13.73. (c) Beginning January 1, 2027, $15.00." *MCL § 408.934(1).* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-408-934>
+
+[^mi-federal-minimum-wage-floor]: **29 U.S.C. § 206** — "Every employer shall pay to each of his employees who in any workweek is engaged in commerce or in the production of goods for commerce, or is employed in an enterprise engaged in commerce or in the production of goods for commerce, wages at the following rates: (1) except as otherwise provided in this section, not less than- (A) $5.85 an hour, beginning on the 60th day after May 25, 2007; (B) $6.55 an hour, beginning 12 months after that 60th day; and (C) $7.25 an hour, beginning 24 months after that 60th day;" *29 U.S.C. § 206(a)(1)* <https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section206&edition=prelim>
 
 [^q1-mcl-408-934-index]: **MCL § 408.934** — "Every October beginning in October, 2027, the state treasurer shall calculate an adjusted minimum wage rate. The adjustment must increase the minimum wage by the rate of inflation." *MCL § 408.934(2).* <https://legislature.mi.gov/Laws/MCL?objectName=mcl-408-934>
 

@@ -2,7 +2,7 @@
 jurisdiction: "Guam"
 slug: guam
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-12-08"
 human_reviewed_at: null
 next_review_due: "2027-06-06"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/guam · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/guam · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Guam[^about]
 
@@ -68,7 +68,7 @@ Whether a court can narrow an overbroad employment covenant remains open in Guam
 
 **Short answer.** In Guam, a customer non-solicitation clause likely carries the same void risk as a non-compete under the restraint-of-trade framework *Island Eye* applied [^q2-ie-postemp]. For employee non-solicitation, the court held the perpetual clause before it overbroad under section 88105 and reserved facial validity [^island-eye-perpetual-clause][^island-eye-facial-validity].
 
-Guam took its restraint-of-trade rule from California, where post-employment covenants that foreclose a worker's ability to compete are impermissible restraints regardless of how they are labeled — including the former-client service restriction the court invalidated in *Edwards* [^q2-edwards-client-restriction], the decision *Island Eye* relied on [^q2-ie-edwards]. *Island Eye* itself distinguished employee anti-raiding clauses from client non-solicits and did not separately rule on a customer non-solicitation clause, so the customer-restriction conclusion is a prediction from the adopted framework rather than a Guam holding [^q2-ie-postemp].
+Guam took its restraint-of-trade rule from California, where post-employment covenants that foreclose a worker's ability to compete are impermissible restraints regardless of how they are labeled, including the former-client service restriction the court invalidated in *Edwards* [^q2-edwards-client-restriction], the decision *Island Eye* relied on [^q2-ie-edwards]. *Island Eye* itself distinguished employee anti-raiding clauses from client non-solicits and did not separately rule on a customer non-solicitation clause, so the customer-restriction conclusion is a prediction from the adopted framework rather than a holding of the Supreme Court of Guam [^q2-ie-postemp]. In *Monster Auto Corp. v. Leslie*, a 2018 decision applying section 88105, the Superior Court of Guam considered a one-year covenant that recited the employer's customer relationships [^monster-auto-one-year-customer-covenant]. The trial court declined to enforce that covenant, which reached accepting business from and serving customers as well as soliciting them. Our review found no Supreme Court of Guam decision on whether a pure customer non-solicit is valid.
 
 "California courts interpret post-employment covenants not to compete as impermissible restraints of trade which violate section 16600."[^q2-ie-postemp]
 
@@ -186,6 +186,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^q2-edwards-client-restriction]: **Edwards v. Arthur Andersen LLP** — "The noncompetition agreement that Edwards was required to sign before commencing employment with Andersen was therefore invalid because it restrained his ability to practice his profession." *Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008).* <https://www.courtlistener.com/opinion/5608069/edwards-v-arthur-andersen-llp/#:~:text=The%20noncompetition%20agreement%20that%20Edwards,ability%20to%20practice%20his%20profession.>
 
 [^q2-ie-edwards]: **Island Eye Center, Inc. v. Lombard** — "The Edwards court found that an eighteen-month bar on performing professional services to former clients restricted the employee's ability to practice his profession and was therefore invalid." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
+
+[^monster-auto-one-year-customer-covenant]: **Monster Auto Corp. v. Leslie** — "B. In consideration of my employment rights under this Agreement and in recognition of the fact that I will have access to the confidential information of the Company and that the Company's relationships with their customers and potential customers constitute a substantial part of their good will, I agree that for One ( 1) year from and after termination of my employment, for any reason, unless acting with the Company's" *Monster Auto Corp. v. Leslie, Civil Case No. CV1051-17 (Guam Super. Ct. Mar. 15, 2018).* <https://www.guamcourts.gov/DecisionsOrders/CV1051-17_3-15-2018.pdf>
 
 [^island-eye-summary-judgment]: **Island Eye Center, Inc. v. Lombard** — "However, we affirm the trial court’s grant of summary judgment against Island Eye because the non-solicitation clause in the parties’ contract is overbroad by any standard, and there is no evidence on the record of solicitation." *Island Eye Ctr., Inc. v. Lombard, 2020 Guam 32, ¶ 24.* <https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2020Guam32.pdf>
 

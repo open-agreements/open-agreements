@@ -18,6 +18,11 @@
 * [Rest breaks in Indiana](indiana.md) - Indiana generally leaves ordinary rest breaks to the employer. Federal law counts permitted short breaks toward hours worked, and separate rules protect pumping time and limit commercial driving.
 * [Rest breaks in Iowa](iowa.md) - Short-break pay, protections in specific jobs, and how to dispute a break deduction in Iowa.
 * [Rest breaks in Kansas](kansas.md) - When Kansas workers can take a break, which breaks count as paid time, and how to recover wages when payroll leaves out a break.
+* [Rest breaks in Massachusetts](massachusetts.md) - Massachusetts does not require short rest breaks for most workers, but a short break your employer allows must be paid. Some jobs have a weekly day of rest.
+* [Rest breaks in Michigan](michigan.md) - Michigan does not require rest breaks for workers 18 or older, but a short break your employer gives you usually must be paid.
 * [Rest breaks in New Jersey](new-jersey.md) - Short breaks and days off depend on the occupation. Short breaks an employer offers usually count as work time.
 * [Rest breaks in New York](new-york.md) - New York treats a coffee break, a lunch period and a full day off differently. For hourly workers, a short break generally counts toward pay.
+* [Rest breaks in North Carolina](north-carolina.md) - North Carolina does not require rest breaks for workers 16 or older, but a short break your employer gives you usually must be paid.
+* [Rest breaks in Pennsylvania](pennsylvania.md) - Pennsylvania does not require rest breaks for most adults, but a break shorter than 20 minutes must be paid. Some jobs have special rest rules.
 * [Rest breaks in Texas](texas.md) - Short breaks, weekly time off in retail and pay for break time in Texas.
+* [Rest breaks in Washington](washington.md) - Washington requires a paid ten-minute rest break for each four hours of work, and employees cannot waive it.

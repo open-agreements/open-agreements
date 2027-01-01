@@ -174,7 +174,7 @@
         "sectionId": "resignation-and-board-action",
         "itemNumber": "1.2",
         "anchor": "https://openagreements.org/checklists/founder-separation/us#adopt-board-consent",
-        "requirementGuidance": "Confirm the board memorialized the separation in a written consent, signed by all directors then in office and filed with the minutes. The consent should accept the resignation, authorize the company to exercise its repurchase right, and direct the stock-ledger and certificate updates. Because the board may act without a meeting only if all directors consent, the consent must be signed by every remaining director.",
+        "requirementGuidance": "Confirm the board memorialized the separation in a written consent, signed by all directors then in office and filed with the minutes. The consent should accept the resignation, authorize the company to exercise its repurchase right, and direct the stock-ledger and certificate updates. Because the board may act without a meeting only if all directors consent, the consent must be signed by every remaining director. If the departing founder is a controlling stockholder and the repurchase is not a going-private transaction, unanimous board consent does not by itself meet the committee route to the § 144(b) safe harbor. That route requires a committee of at least two disinterested directors with express authority to negotiate the repurchase, or oversee its negotiation, and to reject it. The committee members must know the material facts, and a majority of the committee’s disinterested directors must approve or recommend the repurchase in good faith and without gross negligence. The board consent checklist covers who counts as a controlling stockholder and the other routes.",
         "variants": [],
         "sources": [
           {
@@ -187,6 +187,17 @@
             "proposition": "The board may act without a meeting only if every director consents in writing (or by electronic transmission) — so the separation consent must be unanimous among sitting directors.",
             "verbatimQuote": "any action required or permitted to be taken at any meeting of the board of directors or of any committee thereof may be taken without a meeting if all members of the board or committee, as the case may be, consent thereto in writing, or by electronic transmission",
             "anchor": "https://openagreements.org/checklists/founder-separation/us#src-q1-dgcl-141f"
+          },
+          {
+            "sourceId": "separation-dgcl-144-controller-committee",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(b)(1)",
+            "citation": "8 Del. C. § 144(b)(1).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "A committee approval protects a covered controlling-stockholder transaction only if the board expressly delegated power to negotiate the transaction (or oversee its negotiation) and to reject it to a committee of 2 or more directors it determined to be disinterested, and a majority of the disinterested directors on the committee approved or recommended it on known material facts, in good faith and without gross negligence.",
+            "verbatimQuote": "The material facts as to such controlling stockholder transaction (including the controlling stockholder’s or control group’s interest therein) are disclosed or are known to all members of a committee of the board of directors to which the board of directors has expressly delegated the authority to negotiate (or oversee the negotiation of) and to reject such controlling stockholder transaction, and such controlling stockholder transaction is approved (or recommended for approval) in good faith and without gross negligence by a majority of the disinterested directors then serving on the committee; provided that the committee consists of 2 or more directors, each of whom the board of directors has determined to be a disinterested director with respect to the controlling stockholder transaction",
+            "anchor": "https://openagreements.org/checklists/founder-separation/us#src-separation-dgcl-144-controller-committee"
           }
         ]
       },
@@ -482,7 +493,7 @@
         "sectionId": "conditional-modules-stockholder-consent-and-release",
         "itemNumber": "5.1",
         "anchor": "https://openagreements.org/checklists/founder-separation/us#obtain-stockholder-consent-when-required",
-        "requirementGuidance": "Where a stockholder act is actually required, confirm the company obtained a stockholder written consent rather than relying on the board consent alone. Stockholders may act without a meeting by written consent signed by the holders of the minimum votes needed at a meeting. The board cannot remove a non-resigning director — removal is a stockholder power — and stockholder action is likewise needed to amend a charter that fixes board size or to satisfy a voting agreement or protective provision. This module is conditional, not part of the default uncontested pack. If the consent is signed by less than all stockholders, prompt notice must go to those who did not consent.",
+        "requirementGuidance": "Where a stockholder act is actually required, confirm the company obtained a stockholder written consent rather than relying on the board consent alone. Stockholders may act without a meeting by written consent signed by the holders of the minimum votes needed at a meeting. The board cannot remove a non-resigning director, but by default the holders of a majority of the shares then entitled to vote at an election of directors may remove a director with or without cause, subject to exceptions for classified boards, cumulative voting and directors elected by a class or series. Stockholder action is likewise needed to amend a charter that fixes board size or to satisfy a voting agreement or protective provision. This module is conditional, not part of the default uncontested pack. If the consent is signed by less than all stockholders, prompt notice must go to the stockholders who did not consent, held stock as of the record date for the consent and would have been entitled to notice of a meeting that used the same record date for its notice.",
         "variants": [],
         "sources": [
           {
@@ -497,14 +508,26 @@
             "anchor": "https://openagreements.org/checklists/founder-separation/us#src-q5-dgcl-228a"
           },
           {
+            "sourceId": "nevins-directors-cannot-remove-directors",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Nevins v. Bryan (Del. Ch. 2005), removal by fellow directors",
+            "citation": "Nevins v. Bryan, 885 A.2d 233, 252 n.70 (Del. Ch.), aff'd, 884 A.2d 512 (Del. 2005) (table).",
+            "url": "https://www.courtlistener.com/opinion/1479080/nevins-v-bryan/",
+            "deepLink": "https://www.courtlistener.com/opinion/1479080/nevins-v-bryan/#:~:text=Delaware%20law%20does%20not%20permit,directors%20to%20remove%20other%20directors.",
+            "proposition": "Nevins v. Bryan states that Delaware law does not permit directors to remove other directors.",
+            "verbatimQuote": "Delaware law does not permit directors to remove other directors.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/us#src-nevins-directors-cannot-remove-directors"
+          },
+          {
             "sourceId": "q5-dgcl-141k",
             "authorityType": "primary-law",
             "tier": "primary-source-backed",
             "title": "8 Del. C. § 141(k)",
             "citation": "8 Del. C. § 141(k).",
             "url": "https://delcode.delaware.gov/title8/c001/sc04",
-            "proposition": "A director may be removed only by the stockholders — the board cannot remove a non-resigning director (the single most common founder misconception).",
-            "verbatimQuote": "Any director or the entire board of directors may be removed, with or without cause, by the holders of a majority of the shares then entitled to vote at an election of directors",
+            "proposition": "By default the holders of a majority of the shares then entitled to vote at an election of directors may remove a director with or without cause, subject to exceptions for classified boards, cumulative voting and directors elected by a class or series.",
+            "verbatimQuote": "Any director or the entire board of directors may be removed, with or without cause, by the holders of a majority of the shares then entitled to vote at an election of directors, except as follows: (1) Unless the certificate of incorporation otherwise provides, in the case of a corporation whose board is classified as provided in subsection (d) of this section, stockholders may effect such removal only for cause; or (2) In the case of a corporation having cumulative voting, if less than the entire board is to be removed, no director may be removed without cause if the votes cast against such director’s removal would be sufficient to elect such director if then cumulatively voted at an election of the entire board of directors, or, if there be classes of directors, at an election of the class of directors of which such director is a part. Whenever the holders of any class or series are entitled to elect 1 or more directors by the certificate of incorporation, this subsection shall apply, in respect to the removal without cause of a director or directors so elected, to the vote of the holders of the outstanding shares of that class or series and not to the vote of the outstanding shares as a whole.",
             "anchor": "https://openagreements.org/checklists/founder-separation/us#src-q5-dgcl-141k"
           },
           {
@@ -514,8 +537,8 @@
             "title": "8 Del. C. § 228(e)",
             "citation": "8 Del. C. § 228(e).",
             "url": "https://delcode.delaware.gov/title8/c001/sc07/index.html",
-            "proposition": "When less than all stockholders sign, prompt notice of the action must be given to those who did not consent.",
-            "verbatimQuote": "prompt notice of the taking of the action by consent shall be given to those stockholders or members as of the record date for the action by consent who have not consented and who would have been entitled to notice of the meeting if the action had been taken at a meeting",
+            "proposition": "When less than all stockholders sign, prompt notice of the action must be given to stockholders as of the record date for the consent who did not consent and would have been entitled to notice of a meeting that used the same record date for its notice.",
+            "verbatimQuote": "If an action by consent under subsections (a) or (b) of this section has been taken by stockholders or members by less than unanimous consent, prompt notice of the taking of the action by consent shall be given to those stockholders or members as of the record date for the action by consent who have not consented and who would have been entitled to notice of the meeting if the action had been taken at a meeting and the record date for the notice of the meeting were the record date for the action by consent.",
             "anchor": "https://openagreements.org/checklists/founder-separation/us#src-q5-dgcl-228e"
           }
         ]

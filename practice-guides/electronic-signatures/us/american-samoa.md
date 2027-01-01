@@ -41,7 +41,7 @@ When an American Samoa business can sign online, how to prove who signed, and wh
 
 For covered transactions in or affecting interstate or foreign commerce, the federal E-SIGN Act protects a contract from losing legal effect, validity, or enforceability solely because the parties used an electronic signature or record to form it. [^federal-commerce-validity]
 
-For a deal with no effect on interstate or foreign commerce, the federal rule supplies no guarantee. [^federal-commerce-validity] The parties must still form a contract. In *MSM Village Store v. GMP Associates*, the High Court of American Samoa required an offer, acceptance, consideration and mutual agreement. [^msm-contract-formation]
+For a deal with no effect on interstate or foreign commerce, the federal rule supplies no guarantee. [^federal-commerce-validity] No American Samoa decision resolving whether a purely local private contract may be signed electronically was located in our review. The parties must still form a contract. In *MSM Village Store v. GMP Associates*, the High Court of American Samoa required an offer, acceptance, consideration and mutual agreement. [^msm-contract-formation]
 
 <a name="consent-to-electronic"></a>
 

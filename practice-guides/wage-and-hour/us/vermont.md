@@ -2,13 +2,13 @@
 type: State Law Practice Guide
 title: Wage and Hour Law in Vermont
 description: >-
-  How Vermont sets an indexed $14.42 minimum wage for 2026 that rises to $14.91
-  on January 1, 2027, lets hotels, motels, tourist places and restaurants pay
-  tipped service employees half the minimum wage, requires weekly overtime with
-  broad industry exemptions, gives employees reasonable opportunities to eat,
-  pays discharged employees within 72 hours, requires weekly pay unless the
-  employer gives notice of a biweekly or semimonthly schedule, and lets
-  employees recover twice their unpaid wages.
+  How Vermont sets an indexed $14.91 minimum wage from January 1, 2027, lets
+  hotels, motels, tourist places and restaurants pay tipped service employees
+  half the minimum wage, requires weekly overtime with broad industry
+  exemptions, gives employees reasonable opportunities to eat, pays discharged
+  employees within 72 hours, requires weekly pay unless the employer gives
+  notice of a biweekly or semimonthly schedule, and lets employees sue for
+  unpaid wages and additional damages.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/vermont'
 timestamp: '2026-11-24'
 tags:
@@ -18,11 +18,11 @@ tags:
 
 # Wage and Hour Law in Vermont[^about]
 
-How Vermont sets an indexed $14.42 minimum wage for 2026 that rises to $14.91 on January 1, 2027, lets hotels, motels, tourist places and restaurants pay tipped service employees half the minimum wage, requires weekly overtime with broad industry exemptions, gives employees reasonable opportunities to eat, pays discharged employees within 72 hours, requires weekly pay unless the employer gives notice of a biweekly or semimonthly schedule, and lets employees recover twice their unpaid wages.
+How Vermont sets an indexed $14.91 minimum wage from January 1, 2027, lets hotels, motels, tourist places and restaurants pay tipped service employees half the minimum wage, requires weekly overtime with broad industry exemptions, gives employees reasonable opportunities to eat, pays discharged employees within 72 hours, requires weekly pay unless the employer gives notice of a biweekly or semimonthly schedule, and lets employees sue for unpaid wages and additional damages.
 
 ## What is the minimum wage in Vermont? {#minimum-wage}
 
-**Short answer.** Vermont's minimum wage is $14.42 an hour in 2026, and the Vermont Department of Labor has announced that it rises to $14.91 an hour on January 1, 2027. [^vt-minimum-wage-2026-2027] The statute adjusts the rate every January 1 by the smaller of five percent or the increase in the Consumer Price Index for the 12 months before the previous September 1, and the rate may never decrease. [^vt-minimum-wage-indexing] Both rates are above the $7.25 federal minimum wage. [^vt-federal-minimum-wage-rate] If the federal minimum wage were ever higher than the Vermont rate for a year, the federal rate would become the Vermont minimum wage for that year. [^vt-minimum-wage-federal-higher]
+**Short answer.** Vermont's minimum wage is $14.91 an hour from January 1, 2027, as announced by the Vermont Department of Labor, up from the $14.42 rate that applied from January 1 through December 31, 2026. [^vt-minimum-wage-2026-2027] The statute adjusts the rate every January 1 by the smaller of five percent or the increase in the Consumer Price Index for the 12 months before the previous September 1, and the rate may never decrease. [^vt-minimum-wage-indexing] Both rates are above the $7.25 federal minimum wage. [^vt-federal-minimum-wage-rate] If the federal minimum wage were ever higher than the Vermont rate for a year, the federal rate would become the Vermont minimum wage for that year. [^vt-minimum-wage-federal-higher]
 Federal minimum wage law is discussed in the [federal wage and hour guide](/practice-guides/wage-and-hour/us).
 
 The minimum wage subchapter applies only to an employer of two or more employees, and its definition of employee leaves out several groups. [^vt-minimum-wage-employee-exclusions] The exclusions include agricultural workers, domestic workers in a private home, federal employees, bona fide executive, administrative and professional employees, newspaper and advertising home deliverers, taxicab drivers, outside salespersons, students working during the school year or vacation periods, and elected and appointed municipal officers. [^vt-minimum-wage-employee-exclusions] Employees of a publicly supported nonprofit organization are also excluded, except laundry employees, nurses' aides and practical nurses. [^vt-minimum-wage-employee-exclusions] An excluded worker may still be covered by the federal minimum wage. [^vt-federal-minimum-wage-rate]
@@ -72,7 +72,7 @@ The minimum wage subchapter, which includes the overtime rule, defines an employ
 
 ## Can Vermont employers count tips toward the minimum wage? {#tip-credit}
 
-**Short answer.** A Vermont employer in the hotel, motel, tourist place or restaurant industry may pay a service or tipped employee a basic wage rate of not less than one-half the minimum wage. [^vt-tipped-basic-wage] A service or tipped employee is an employee of a hotel, motel, tourist place or restaurant who customarily and regularly receives more than $120 a month in tips for direct and personal customer service. [^vt-tipped-basic-wage] The Department of Labor states that the basic tipped wage rate is $7.21 an hour in 2026 and rises to $7.46 an hour on January 1, 2027. [^vt-tipped-wage-2026-2027]
+**Short answer.** A Vermont employer in the hotel, motel, tourist place or restaurant industry may pay a service or tipped employee a basic wage rate of not less than one-half the minimum wage. [^vt-tipped-basic-wage] A service or tipped employee is an employee of a hotel, motel, tourist place or restaurant who customarily and regularly receives more than $120 a month in tips for direct and personal customer service. [^vt-tipped-basic-wage] The Department of Labor states that the basic tipped wage rate is $7.46 an hour from January 1, 2027, up from $7.21 an hour in 2026. [^vt-tipped-wage-2026-2027]
 
 The Department of Labor states that if an employee's tips during a workweek do not bring pay up to the full minimum wage for each hour, the employer must pay the difference. [^vt-tipped-wage-make-up] Employers outside the hotel, motel, tourist place and restaurant industry may not use the lower basic wage rate, and an employee who does not regularly receive more than $120 a month in tips must be paid the full minimum wage. [^vt-tipped-basic-wage]
 

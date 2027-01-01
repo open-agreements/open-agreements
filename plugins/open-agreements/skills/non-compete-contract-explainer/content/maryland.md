@@ -2,7 +2,7 @@
 jurisdiction: "Maryland"
 slug: maryland
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,7 +17,7 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maryland · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/maryland · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Maryland[^about]
 
@@ -34,7 +34,7 @@ Maryland enforces non-competes only when the restraint is reasonable under commo
 | **Main exceptions** | Low-wage ban (≤150% min wage); veterinary ban; health-care ≤$350k ban; conditional licensed-architect ban (employer had more than 30 mostly Maryland-based employees when the architect started but, on the enforcement date, does not have that Maryland majority or does not have its principal place of business in Maryland; agreements from Oct. 1, 2026); high-earner clinician cap (1 yr/10 mi); client/patient-list carve-out |
 | **Can a court narrow it?** | Only strikes wording |
 | **Applies to contractors?** | Unclear |
-| **Restriction extended during a breach?** | Unsettled |
+| **Restriction extended during a breach?** | Unsettled; a potentially unlimited extension was struck (Hart), and federal courts have granted discretionary extensions |
 | **Maximum length set by law** | No fixed cap for ordinary employees; 1 year for covered health-care |
 
 ## Are employee non-compete agreements enforceable in Maryland? {#employee-non-compete-enforceability}
@@ -157,10 +157,12 @@ The statutory void in Section 3-716 does not reach an anti-raiding covenant, bec
 
 Maryland law on pausing the clock during a violation, or extending a covenant for the length of litigation, is unsettled. The safest reading is that any such extension still has to satisfy the same reasonableness test that governs the covenant itself [^ruhl-reasonableness-backdrop]. If an extension-on-breach clause turns a fixed one-year restraint into an open-ended one, a court could find it unreasonable on the facts [^becker-reasonableness-backdrop].
 
+In *Nationwide Mutual Insurance Co. v. Hart*, the Court of Special Appeals held that a provision allowing the restriction to be extended beyond one year from the end of employment was unreasonable because it was potentially unlimited in duration, and excised it [^hart-unlimited-extension-unreasonable]. Federal district courts in Maryland have extended restricted periods as a matter of discretion. In *PADCO Advisors, Inc. v. Omdahl*, the court reasoned that the employer could expect the full twenty-four months of non-competition it had bargained for [^padco-full-period-of-noncompetition]. In *Frye v. Wild Bird Centers of America, Inc.*, a franchise dispute, the court upheld an arbitrator's decision to enforce a non-competition provision for 24 months after first compliance [^frye-arbitrator-extension-upheld]. Those extensions were discretionary, not automatic. Our review found no Maryland appellate decision upholding a clause that tolls the restricted period only for the days of breach.
+
 > [!NOTE]
 > **Practice note.**
 >
-> Open question: Maryland authority does not settle whether an extension-on-breach or tolling clause is enforceable after the original period expires. Draft any tolling clause as a separate, reasonable restraint tied to the duration of the breach, and do not assume a Maryland court will automatically extend an expired covenant [^ruhl-reasonableness-backdrop][^becker-reasonableness-backdrop].
+> A tolling clause with no outer limit tied to the length of the breach can be struck as unreasonable, which can leave a Maryland employer with no injunction once the original term has expired [^hart-unlimited-extension-unreasonable].
 
 ## Did the FTC's federal non-compete rule change Maryland non-compete law? {#federal-ftc-overlay}
 
@@ -294,6 +296,12 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^ruhl-reasonableness-backdrop]: **Ruhl v. F. A. Bartlett Tree Expert Co.** — "Covenants of this nature are in restraint of trade; the test is whether the particular restraint is reasonable on the specific facts." *Ruhl v. F. A. Bartlett Tree Expert Co., 245 Md. 118 (1967).* <https://www.courtlistener.com/opinion/2292892/ruhl-v-f-a-bartlett-tree-expert-co/#:~:text=Covenants%20of%20this%20nature%20are,reasonable%20on%20the%20specific%20facts.>
 
 [^becker-reasonableness-backdrop]: **Becker v. Bailey** — "The general rule in Maryland is that if a restrictive covenant in an employment contract is supported by adequate consideration and is ancillary to the employment contract, an employee’s agreement not to compete with his employer upon leaving the employment will be upheld ‘if the restraint is confined within limits which are no wider as to area and duration than are reasonably necessary for the protection of the business of the employer and do not impose undue hardship on the employee or disregard the interests of the public.’" *Becker v. Bailey, 268 Md. 93 (1973).* <https://www.courtlistener.com/opinion/2322561/becker-v-bailey/#:~:text=The%20general%20rule%20in%20Maryland,the%20interests%20of%20the%20public.%E2%80%9D>
+
+[^hart-unlimited-extension-unreasonable]: **Nationwide Mutual Insurance Co. v. Hart** — "In summary we hold: 1) that the provision in Paragraph 11 of the agreement by which the duration of the restriction may be extended beyond one year from the date of the termination of employment is unreasonable because it is potentially unlimited in duration; 2) that this unreasonable part of the agreement should be excised thereby limiting the duration of the restriction to one year from March 31, 1986; 3) that the one year period has expired and therefore the issue of whether an injunction should be issued is moot." *Nationwide Mut. Ins. Co. v. Hart, 73 Md. App. 406, 414, 534 A.2d 999 (1988).* <https://www.courtlistener.com/opinion/1533529/nationwide-mutual-insurance-v-hart/#:~:text=In%20summary%20we%20hold%3A%201),should%20be%20issued%20is%20moot.>
+
+[^padco-full-period-of-noncompetition]: **PADCO Advisors, Inc. v. Omdahl** — "It is reasonable for PADCO to expect the full twenty-four months of non-competition to which it is entitled, while taking into account that no undue hardship should be borne by Omdahl." *PADCO Advisors, Inc. v. Omdahl, 185 F. Supp. 2d 575, 578 (D. Md. 2002).* <https://www.courtlistener.com/opinion/2520564/padco-advisors-inc-v-omdahl/#:~:text=It%20is%20reasonable%20for%20PADCO,should%20be%20borne%20by%20Omdahl.>
+
+[^frye-arbitrator-extension-upheld]: **Frye v. Wild Bird Centers of America, Inc.** — "The Court upholds the arbitrator’s determination to enforce the Non-Competition Provision for 24 months after first compliance." *Frye v. Wild Bird Ctrs. of Am., Inc., 237 F. Supp. 3d 302, 310 (D. Md. 2017).* <https://www.courtlistener.com/opinion/7324367/frye-v-wild-bird-centers-of-america-inc/#:~:text=The%20Court%20upholds%20the%20arbitrator%E2%80%99s,24%20months%20after%20first%20compliance.>
 
 [^ryan-rule-set-aside]: **Ryan LLC v. Federal Trade Commission** — "The Rule shall not be enforced or otherwise take effect on its effective date of September 4, 2024, or thereafter." *Ryan LLC v. Fed. Trade Comm'n, 746 F. Supp. 3d 369 (N.D. Tex. 2024).* <https://www.courtlistener.com/opinion/10205745/ryan-llc-v-federal-trade-commission/#:~:text=The%20Rule%20shall%20not%20be%20enforced%20or%20otherwise%20take%20effect%20on%20its%20effective%20date%20of%20September%204%2C%202024%2C%20or%20thereafter.>
 

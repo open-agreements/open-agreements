@@ -1,7 +1,21 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(stay-or-pay): rest the Minnesota bill status sentences on the Revisor status pages (15f8856)
+* **Update**: content(stay-or-pay): say plainly that Minnesota S.F. 2533 and H.F. 2567 were not enacted, then give the status evidence (a1ed4f6)
+* **Update**: content(stay-or-pay): match the Virginia tolling trigger and severance disclosure to the statute (f210cd8)
+
+## 2026-12-29
+* **Update**: content: address peer-review findings, drop ellipsis quotes, refresh receipts and indexes (383e058)
+* **Update**: content: fix CI failures on corrections (card ids, quote shape, deep links, explanation, case name) (65c18c2)
+* **Update**: content(freshness): keep source cards in their question; Illinois guide body is Q&A only (9e5b21e)
+* **Update**: content(freshness): correct 22 employment, invention and founder guides (f61ae8f)
+* **Update**: content: leave guides shared with the Jan 1 effective-date PRs for after Jan 1 (f657b65)
+
 ## 2026-12-28
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
 * **Update**: Illinois floors: say the schedule covers covenants entered into after January 1, 2022 (86aae1a)
+* **Update**: content(practice-guides): apply 99 checked job-board corrections since Dec 18 (93aadf6)
 * **Update**: Date the Illinois and Colorado covenant pay floors by signing date (a0d64f6)
 * **Update**: Illinois floors: cover later step-ups; leave Colorado for its own change (ed90960)
 
@@ -15,6 +29,11 @@
 
 ## 2026-12-22
 * **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: January batch: points from the four-part confirming review (0c070cf)
+* **Update**: January batch: per-guide review fixes (50915a2)
+* **Update**: January batch: cite each changed sentence; Ohio federal wage is a floor (b54deab)
+* **Update**: Match the Vermont, South Carolina and California text to the filings and statutes (c1e6508)
+* **Update**: January batch: South Carolina Act 237 and Vermont design code checked against the full acts (dec726e)
 * **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
 
 ## 2026-12-17
@@ -51,9 +70,13 @@
 * **Update**: Add Texas authorization, loan and wage advance rules (264792c)
 * **Update**: Preserve the original Texas training-repayment answer pending owner direction (2e82586)
 * **Update**: Update the Rollins consent order and Wisconsin training repayment (31482b3)
+* **Update**: Cite Vermont sector duties and Ohio’s indexed threshold (3e0e217)
 * **Update**: Resolve independent review of reader wording and downstream projections (44e1bfc)
 * **Update**: Identify both Sanders defenses and scope the Texas program exception (59d291f)
 * **Update**: Resolve independent review of reader wording and downstream projections (5c8e58f)
+* **Update**: Preserve actual review dates for the January rollout (6473fc1)
+* **Update**: Clarify January privacy and repayment requirements (66d3a83)
+* **Update**: Clarify cumulative California hospital training protections (750b205)
 * **Update**: Separate Ohio contract remedies from late-wage damages (828452f)
 * **Update**: Match the Texas drafting recommendation to its source (84c3fe7)
 * **Update**: Verify sources and apply editorial decisions for texas (88f003e)
@@ -76,6 +99,7 @@
 * **Update**: content(stay-or-pay): New York Article 37 is in force from December 19, 2026 (3914699)
 * **Update**: content(stay-or-pay): New York review round 2 (5335299)
 * **Update**: content(stay-or-pay): New York review round 1; update the classification fixture (5908764)
+* **Update**: content: switch the January 1, 2027 scheduled law changes to in force (70df8c4)
 
 ## 2026-12-06
 * **Update**: Add Virginia's 2027 minimum wage to the stay-or-pay guide (#4253) (5ce2e9b)

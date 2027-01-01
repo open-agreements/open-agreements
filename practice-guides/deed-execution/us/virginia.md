@@ -167,7 +167,7 @@ The clerk may also require a land-records cover sheet. [^local-cover-sheet-power
 
 Unless an exemption applies, the state deed recordation tax is 25 cents per $100 or fraction of $100, based on the greater of the consideration and the property’s actual value. For this tax, the statute uses the most recent property tax assessment at the time of transfer. [^recordation-tax-base]
 
-A deed of gift or a quitclaim deed for no consideration is exempt from the recordation tax if the deed says which kind it is. [^no-consideration-exemption]
+A deed of gift, a quitclaim deed or a deed to correct a fraudulently recorded deed is exempt from the recordation tax if no consideration passes between the parties and the deed says which kind it is. A quitclaim deed must say that it is a quitclaim deed without consideration. [^no-consideration-exemption]
 
 Fairfax Circuit Court requires a cover sheet for deeds filed at the counter or by mail. The statutory sheet identifies the parties, price and value, the legal basis for any tax exemption, the parcel identifier if required, and the return name and address. [^cover-sheet-fields][^fairfax-paper-filings]
 

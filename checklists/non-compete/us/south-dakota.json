@@ -1949,7 +1949,7 @@
         "sectionId": "south-dakota-statutory-gates",
         "itemNumber": "19.6",
         "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#confine-sale-of-goodwill-covenant-to-similar-business-in-specified-area",
-        "requirementGuidance": "The goodwill-sale covenant runs on its own track: the seller refrains from carrying on a similar business within a specified county, city, or other specified area, and only while the buyer or a successor to the goodwill carries on a like business there. Even inside the exception, language reaching isolated, insubstantial, or non-detrimental activity is void as against public policy — tie the restraint to the purchased goodwill, not to every role the seller might ever take. The partnership-dissolution sibling is tighter still, reaching only the same municipality where the partnership did business.",
+        "requirementGuidance": "The goodwill-sale covenant runs on its own track: the seller refrains from carrying on a similar business within a specified county, city, or other specified area, and only while the buyer or a successor to the goodwill carries on a like business there. Even inside the exception, language reaching isolated, insubstantial, or non-detrimental activity is void as against public policy. Tie the restraint to the purchased goodwill, not to every role the seller might ever take. The partnership-dissolution sibling is tighter still, reaching only the same municipality where the partnership did business. Since July 1, 2026, a separate exception lets an owner who transfers an interest in a business entity agree not to engage, directly or indirectly, in the same or a similar type of business as the one the entity conducted while they were an owner, within the specified area where the entity does business, for up to three years from the transfer.",
         "variants": [],
         "sources": [
           {
@@ -1986,6 +1986,18 @@
             "proposition": "S.D. Codified Laws § 53-9-10 supports the partnership-dissolution exception, limited to the same municipality where the partnership transacted business.",
             "verbatimQuote": "Partners may, upon or in anticipation of a dissolution of the partnership, agree that none of them will carry on a similar business within the same municipality where the partnership business has been transacted or within a specified part thereof.",
             "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-5310-gate"
+          },
+          {
+            "sourceId": "sd-owner-entity-transfer-gate",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "S.D. Codified Laws § 53-9-10.1",
+            "citation": "S.D. Codified Laws § 53-9-10.1 (enacted by SL 2026, ch 195) (eff. July 1, 2026).",
+            "url": "https://sdlegislature.gov/Statutes/53-9-10.1",
+            "proposition": "House Bill 1180, enacted in 2026 and effective July 1, 2026, supports a new statutory exception validating an owner covenant tied to the transfer of an ownership interest in a business entity, within the entity's specified geographic area and for up to three years from the date of transfer.",
+            "verbatimQuote": "In any governing document of a business entity, or as part of a contract for the purchase, sale, or transfer of an ownership interest in the entity, the parties may agree that an owner, after the transfer of the interest in the entity, may not engage, directly or indirectly, in the same or similar type of business conducted by the entity during the owner's period of ownership, within the specified geographic area in which the entity conducts business, for a period not exceeding three years from the date of transfer.",
+            "date": "2026-03-12",
+            "anchor": "https://openagreements.org/checklists/non-compete/us/south-dakota#src-sd-owner-entity-transfer-gate"
           }
         ]
       }

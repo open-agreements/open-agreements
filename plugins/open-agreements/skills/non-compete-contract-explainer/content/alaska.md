@@ -2,7 +2,7 @@
 jurisdiction: "Alaska"
 slug: alaska
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-06-01"
 human_reviewed_at: null
 next_review_due: "2026-11-28"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alaska · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/alaska · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/alaska.
@@ -88,7 +88,7 @@ A sale-of-business covenant in an agreement is read as a covenant against compet
 
 ## How does Alaska treat employee non-solicitation covenants? {#employee-non-solicitation}
 
-**Short answer.** Alaska has no decision in our review squarely on employee anti-raiding, so such a covenant would be judged under the same multi-factor *Data Management* reasonableness analysis applied to non-competes [^ak-ens-factors].
+**Short answer.** No Alaska decision located in our review squarely applies the multi-factor *Data Management* reasonableness analysis to a departing employee's promise not to recruit former coworkers. A court would likely reason by analogy from those non-compete factors, which is a prediction and not settled law [^ak-ens-factors]. An agreement between two employers not to recruit each other's workers raises a separate antitrust question, which the [Alaska non-solicitation guide](/practice-guides/non-solicitation/us/alaska) covers.
 
 An overbroad covenant drafted in good faith may be altered rather than voided, but a court will refuse to alter one where the employer overreached willfully [^ak-ens-goodfaith].
 

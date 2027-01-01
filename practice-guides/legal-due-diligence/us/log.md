@@ -1,5 +1,12 @@
 # Us Update Log
 
+## 2026-12-30
+* **Update**: content(legal-due-diligence): name Delaware law and the filer-authority condition for UCC terminations (a8241d4)
+
+## 2026-12-29
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: content(legal-due-diligence): Q&A-only guide body; regenerate indexes (6622f71)
+
 ## 2026-10-19
 * **Update**: content(legal-due-diligence): end the Semenetz general-rule quote before the reporter citation (unblocks #3538) (4a90e7a)
 * **Update**: content(legal-due-diligence): move the successor-liability scope note after the rule and exceptions (LLM gate) (93f76f5)

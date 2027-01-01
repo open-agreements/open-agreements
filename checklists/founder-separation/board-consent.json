@@ -252,9 +252,21 @@
         "sectionId": "resignation-offices-and-the-vacated-seat",
         "itemNumber": "2.3",
         "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#no-director-removal",
-        "requirementGuidance": "Confirm the consent does not purport to remove a non-resigning director. Director removal is a stockholder power — the single most common founder misconception in this area — so a contested departure needs a stockholder written consent under § 228, not a board resolution. A board consent that recites the removal of a director who has not resigned documents an act the board had no power to take. Any director or the entire board of directors may be removed, with or without cause, by the holders of a majority of the shares then entitled to vote at an election of directors",
+        "requirementGuidance": "Confirm the consent does not purport to remove a non-resigning director. The board has no such power: Delaware law does not permit directors to remove other directors. By default, the holders of a majority of the shares then entitled to vote at an election of directors may remove a director with or without cause. Check three exceptions. On a classified board, removal is only for cause unless the certificate of incorporation provides otherwise. With cumulative voting, a large enough minority can block the removal of one director without cause. A director elected by a class or series can be removed without cause only by the vote of that class or series. A contested departure therefore needs action by the stockholders, not a board resolution. They can act at a meeting or, unless the certificate of incorporation provides otherwise, by written consent under § 228. A board consent that recites the removal of a director who has not resigned documents an act the board had no power to take. Any director or the entire board of directors may be removed, with or without cause, by the holders of a majority of the shares then entitled to vote at an election of directors",
         "variants": [],
         "sources": [
+          {
+            "sourceId": "nevins-directors-cannot-remove-directors",
+            "authorityType": "case-law",
+            "tier": "primary-source-backed",
+            "title": "Nevins v. Bryan (Del. Ch. 2005), removal by fellow directors",
+            "citation": "Nevins v. Bryan, 885 A.2d 233, 252 n.70 (Del. Ch.), aff'd, 884 A.2d 512 (Del. 2005) (table).",
+            "url": "https://www.courtlistener.com/opinion/1479080/nevins-v-bryan/",
+            "deepLink": "https://www.courtlistener.com/opinion/1479080/nevins-v-bryan/#:~:text=Delaware%20law%20does%20not%20permit,directors%20to%20remove%20other%20directors.",
+            "proposition": "Nevins v. Bryan states that Delaware law does not permit directors to remove other directors.",
+            "verbatimQuote": "Delaware law does not permit directors to remove other directors.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-nevins-directors-cannot-remove-directors"
+          },
           {
             "sourceId": "bc2-dgcl-141k",
             "authorityType": "primary-law",
@@ -262,9 +274,20 @@
             "title": "8 Del. C. § 141(k)",
             "citation": "8 Del. C. § 141(k).",
             "url": "https://delcode.delaware.gov/title8/c001/sc04",
-            "proposition": "A director may be removed only by the stockholders — the board cannot remove a non-resigning director.",
-            "verbatimQuote": "Any director or the entire board of directors may be removed, with or without cause, by the holders of a majority of the shares then entitled to vote at an election of directors",
+            "proposition": "By default the holders of a majority of the shares then entitled to vote at an election of directors may remove a director with or without cause, subject to exceptions for classified boards, cumulative voting and directors elected by a class or series.",
+            "verbatimQuote": "Any director or the entire board of directors may be removed, with or without cause, by the holders of a majority of the shares then entitled to vote at an election of directors, except as follows: (1) Unless the certificate of incorporation otherwise provides, in the case of a corporation whose board is classified as provided in subsection (d) of this section, stockholders may effect such removal only for cause; or (2) In the case of a corporation having cumulative voting, if less than the entire board is to be removed, no director may be removed without cause if the votes cast against such director’s removal would be sufficient to elect such director if then cumulatively voted at an election of the entire board of directors, or, if there be classes of directors, at an election of the class of directors of which such director is a part. Whenever the holders of any class or series are entitled to elect 1 or more directors by the certificate of incorporation, this subsection shall apply, in respect to the removal without cause of a director or directors so elected, to the vote of the holders of the outstanding shares of that class or series and not to the vote of the outstanding shares as a whole.",
             "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-bc2-dgcl-141k"
+          },
+          {
+            "sourceId": "consent-dgcl-228a-stockholder-action",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 228(a)",
+            "citation": "8 Del. C. § 228(a).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc07/index.html",
+            "proposition": "Unless the certificate of incorporation provides otherwise, stockholders may act without a meeting by written consent signed by the holders of the minimum votes that would be needed at a meeting.",
+            "verbatimQuote": "Unless otherwise provided in the certificate of incorporation, any action required by this chapter to be taken at any annual or special meeting of stockholders of a corporation, or any action which may be taken at any annual or special meeting of such stockholders, may be taken without a meeting, without prior notice and without a vote, if a consent or consents, setting forth the action so taken, shall be signed by the holders of outstanding stock having not less than the minimum number of votes that would be necessary to authorize or take such action at a meeting at which all shares entitled to vote thereon were present and voted and shall be delivered to the corporation in the manner required by this section.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-228a-stockholder-action"
           }
         ]
       },
@@ -329,7 +352,7 @@
         "sectionId": "repurchase-authorization-and-share-disposition",
         "itemNumber": "3.1",
         "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#authorize-repurchase",
-        "requirementGuidance": "Confirm the consent authorizes the company's exercise of its repurchase right, identifies the governing RSPA and the shares covered, and directs the officers to deliver the election notice and close within the RSPA's exercise window. The DGCL supplies the corporation's power to acquire its own shares; the window and price are private ordering in the RSPA. Check that the authorization's scope matches the transaction actually closed: the default resolution covers only unvested shares at the RSPA price, so a negotiated buyback of vested shares or at a premium needs its own tailored authorization.",
+        "requirementGuidance": "Confirm the consent authorizes the company's exercise of its repurchase right, identifies the governing RSPA and the shares covered, and directs the officers to deliver the election notice and close within the RSPA's exercise window. The DGCL supplies the corporation's power to acquire its own shares; the window and price are private ordering in the RSPA. Check that the authorization's scope matches the transaction actually closed: the default resolution covers only unvested shares at the RSPA price, so a negotiated buyback of vested shares or at a premium needs its own tailored authorization. If the company is buying from a current director or officer, or one has a financial interest in the seller, check whether the consent supports a safe harbor under § 144. The board route requires that all directors know the material facts of the interest and the buyback, and that a majority of the disinterested directors approve in good faith and without gross negligence. If most directors are not disinterested, a committee of at least two disinterested directors must approve or recommend the buyback. The alternatives are approval by a majority of the votes cast by the disinterested stockholders, in an informed and uncoerced vote, or a transaction that is fair to the corporation and its stockholders. A buyback from a controlling stockholder or a control group, or one that gives either of them a benefit the other stockholders do not share, falls under separate rules. A founder can be a controlling stockholder without majority voting power: the definition also covers a person who, together with affiliates and associates, has the right to cause the election of a board majority, or has power functionally equivalent to a majority stockholder’s through at least one-third of the voting power plus power to exercise managerial authority over the corporation’s business and affairs. The following routes apply to a buyback that is not a going-private transaction. The committee route requires a committee of at least two disinterested directors with express authority to negotiate the buyback, or oversee its negotiation, and to reject it. The committee members must know the material facts, and a majority of the committee’s disinterested directors must approve or recommend the buyback in good faith and without gross negligence, so a consent signed by the full board is not enough by itself. The alternatives are a buyback conditioned by its terms on disinterested stockholder approval, and approved by a majority of the votes those stockholders cast in an informed, uncoerced vote, or one that is fair to the corporation and its stockholders.",
         "variants": [],
         "sources": [
           {
@@ -342,6 +365,83 @@
             "proposition": "The DGCL supplies the corporation's power to repurchase its own shares; the window and price come from the RSPA, not the statute.",
             "verbatimQuote": "Every corporation may purchase, redeem, receive, take or otherwise acquire, own and hold, sell, lend, exchange, transfer or otherwise dispose of, pledge, use and otherwise deal in and with its own shares",
             "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-bc3-dgcl-160a"
+          },
+          {
+            "sourceId": "consent-dgcl-144-director-approval",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(a)(1)",
+            "citation": "8 Del. C. § 144(a)(1).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "Informed, good-faith approval by a majority of the disinterested directors can protect a transaction involving an interested director or officer; if most directors are not disinterested, a committee of 2 or more disinterested directors must approve or recommend it.",
+            "verbatimQuote": "The material facts as to the director’s or officer’s relationship or interest and as to the act or transaction, including any involvement in the initiation, negotiation, or approval of the act or transaction, are disclosed or are known to all members of the board of directors or a committee of the board of directors, and the board or committee in good faith and without gross negligence authorizes the act or transaction by the affirmative votes of a majority of the disinterested directors then serving on the board of directors or such committee (as applicable), even though the disinterested directors be less than a quorum; provided that if a majority of the directors are not disinterested directors with respect to the act or transaction, such act or transaction shall be approved (or recommended for approval) by a committee of the board of directors that consists of 2 or more directors, each of whom the board of directors has determined to be a disinterested director with respect to the act or transaction",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-144-director-approval"
+          },
+          {
+            "sourceId": "consent-dgcl-144-director-alternatives",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(a)(2)–(3)",
+            "citation": "8 Del. C. § 144(a)(2)–(3).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "A transaction involving an interested director or officer can also be protected by an informed, uncoerced vote of the disinterested stockholders or because it is fair to the corporation and its stockholders.",
+            "verbatimQuote": "The act or transaction is approved or ratified by an informed, uncoerced, affirmative vote of a majority of the votes cast by the disinterested stockholders; or (3) The act or transaction is fair as to the corporation and the corporation’s stockholders.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-144-director-alternatives"
+          },
+          {
+            "sourceId": "consent-dgcl-144-controller-definition",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(e)(3)",
+            "citation": "8 Del. C. § 144(e)(3).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "A controlling stockholder transaction includes a transaction between the corporation and a controlling stockholder or control group, and one that gives either of them a benefit not shared with the stockholders generally.",
+            "verbatimQuote": "“Controlling stockholder transaction” means an act or transaction between the corporation or 1 or more of its subsidiaries, on the 1 hand, and a controlling stockholder or a control group, on the other hand, or an act or transaction from which a controlling stockholder or a control group receives a financial or other benefit not shared with the corporation’s stockholders generally.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-144-controller-definition"
+          },
+          {
+            "sourceId": "consent-dgcl-144-board-election-right",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(e)(2)(b)",
+            "citation": "8 Del. C. § 144(e)(2)(b).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "A person, together with affiliates and associates, is a controlling stockholder if it has the right, by contract or otherwise, to cause the election of nominees it selects who make up a majority of the board or hold a majority of the directors’ votes.",
+            "verbatimQuote": "“Controlling stockholder” means any person that, together with such person’s affiliates and associates: a. Owns or controls a majority in voting power of the outstanding stock of the corporation entitled to vote generally in the election of directors or in the election of directors who have a majority in voting power of the votes of all directors on the board of directors; b. Has the right, by contract or otherwise, to cause the election of nominees who are selected at the discretion of such person and who constitute either a majority of the members of the board of directors or directors entitled to cast a majority in voting power of the votes of all directors on the board of directors;",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-144-board-election-right"
+          },
+          {
+            "sourceId": "consent-dgcl-144-controlling-stockholder-definition",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(e)(2)",
+            "citation": "8 Del. C. § 144(e)(2).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "A person, together with affiliates and associates, can be a controlling stockholder without majority voting power if at least one-third of the voting power and power to exercise managerial authority give it power functionally equivalent to a majority stockholder’s.",
+            "verbatimQuote": "Has the power functionally equivalent to that of a stockholder that owns or controls a majority in voting power of the outstanding stock of the corporation entitled to vote generally in the election of directors by virtue of ownership or control of at least ⅓ in voting power of the outstanding stock of the corporation entitled to vote generally in the election of directors or in the election of directors who have a majority in voting power of the votes of all directors on the board of directors and power to exercise managerial authority over the business and affairs of the corporation.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-144-controlling-stockholder-definition"
+          },
+          {
+            "sourceId": "consent-dgcl-144-controller-committee",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(b)(1)",
+            "citation": "8 Del. C. § 144(b)(1).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "A committee approval protects a covered controlling-stockholder transaction only if the board expressly delegated power to negotiate the transaction (or oversee its negotiation) and to reject it to a committee of 2 or more directors it determined to be disinterested, and a majority of the disinterested directors on the committee approved or recommended it on known material facts, in good faith and without gross negligence.",
+            "verbatimQuote": "The material facts as to such controlling stockholder transaction (including the controlling stockholder’s or control group’s interest therein) are disclosed or are known to all members of a committee of the board of directors to which the board of directors has expressly delegated the authority to negotiate (or oversee the negotiation of) and to reject such controlling stockholder transaction, and such controlling stockholder transaction is approved (or recommended for approval) in good faith and without gross negligence by a majority of the disinterested directors then serving on the committee; provided that the committee consists of 2 or more directors, each of whom the board of directors has determined to be a disinterested director with respect to the controlling stockholder transaction",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-144-controller-committee"
+          },
+          {
+            "sourceId": "consent-dgcl-144-controller-alternatives",
+            "authorityType": "primary-law",
+            "tier": "primary-source-backed",
+            "title": "8 Del. C. § 144(b)(2)–(3)",
+            "citation": "8 Del. C. § 144(b)(2)–(3).",
+            "url": "https://delcode.delaware.gov/title8/c001/sc04",
+            "proposition": "A controlling stockholder transaction that is not a going-private transaction can also be protected by a disinterested stockholder vote on which it is conditioned, or because it is fair to the corporation and its stockholders.",
+            "verbatimQuote": "Such controlling stockholder transaction is conditioned, by its terms, as in effect at the time it is submitted to stockholders for their approval or ratification, on the approval of or ratification by disinterested stockholders, and such controlling stockholder transaction is approved or ratified by an informed, uncoerced, affirmative vote of a majority of the votes cast by the disinterested stockholders; or (3) Such controlling stockholder transaction is fair as to the corporation and the corporation’s stockholders.",
+            "anchor": "https://openagreements.org/checklists/founder-separation/board-consent#src-consent-dgcl-144-controller-alternatives"
           }
         ]
       },

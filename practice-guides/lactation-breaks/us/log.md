@@ -1,5 +1,29 @@
 # Us Update Log
 
+## 2026-12-29
+* **Update**: content(employment): draft eleven Pennsylvania employment guides (017d8dc)
+* **Update**: content(pennsylvania): add the 30-day limit for federal employee cases that can go to the Merit Systems Protection Board (033f63d)
+* **Update**: content(pennsylvania): point to the city for three rules we could not read officially (17c5c98)
+* **Update**: content(pennsylvania): fix the first review's findings in eleven employment guides (24d2627)
+* **Update**: content(employment): add missing New York, Texas and Colorado claim limits and remedies (2e679da)
+* **Update**: content(massachusetts): state both halves of the on-site meal rule; label Cornell copies (308d227)
+* **Update**: content(employment): Washington corrections after practitioner consistency check (32a3756)
+* **Update**: content(employment): North Carolina guides for eleven topics (43bd768)
+* **Update**: content(employment): Michigan guides for eleven topics (5732419)
+* **Update**: content(north-carolina): draft eleven employment guides (6c4ddba)
+* **Update**: content(employment): draft eleven Massachusetts employment guides (6c9b043)
+* **Update**: content(employment): Michigan corrections after practitioner consistency check (7e6da19)
+* **Update**: content(washington): fix the first review's findings in eleven employment guides (8a5c78f)
+* **Update**: content(massachusetts): add the 30-day limit for federal employee cases that can go to the Merit Systems Protection Board (95a5174)
+* **Update**: content(employment): add missing claim deadlines and limits in nine states; drop judgments for reworded claims (98a1716)
+* **Update**: content(washington): apply the second review and add redirects and search entries (a8bcfbb)
+* **Update**: content(employment): draft eight Washington guides (ad4f298)
+* **Update**: content(pennsylvania): fix the second review's findings; keep every existing redirect (b774230)
+* **Update**: content(massachusetts): apply second review round to the employment guides (bb140df)
+* **Update**: content(washington): add the appeal and lawsuit deadlines for federal employees in the pumping guide (bc60a77)
+* **Update**: content(employment): address first Codex review of the Massachusetts guides (c014ce2)
+* **Update**: content(employment): Pennsylvania corrections after practitioner consistency check (d4a6c3d)
+
 ## 2026-12-28
 * **Update**: content(employment): florida round one review fixes, 300-day condition and mixed-case start (005524b)
 * **Update**: content(employment): florida refused-charge sentence uses the reviewer's replacement (2506fe5)

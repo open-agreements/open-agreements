@@ -1,5 +1,17 @@
 # Startup Financing Update Log
 
+## 2026-12-30
+* **Update**: content(venture-financing): attribute the SAFE holding-period view and cite the section 1202(d) asset amounts (59936ec)
+
+## 2026-12-29
+* **Update**: content(safe): address peer review round 2 on the two new questions (02f5f25)
+* **Update**: content(safe): open the dilution answer in plain words (0a36d93)
+* **Update**: content(freshness): correct law in school, deed, tax, employment and corporate guides (0b08047)
+* **Update**: content(safe): make the conversion-threshold quote contiguous (2d831f5)
+* **Update**: content(safe): information and observer rights go in a side letter, not a priced round (2eb7c51)
+* **Update**: content(safe): address peer review round 1 on the two new questions (2f56a1c)
+* **Update**: content(safe): answer dilution before conversion and compare a SAFE with a priced round (9d833a8)
+
 ## 2026-12-22
 * **Update**: Visitor findings: Rhode Island privacy law, survey filter counts and names, required privacy disclosures, form comparison labels, Illinois claim form (f2691ab)
 

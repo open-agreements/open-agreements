@@ -1,5 +1,8 @@
 # Hiring Update Log
 
+## 2026-12-28
+* **Update**: content: California farm-worker heat rest, source cards for named cases, and quotations matched to complete sources (35716b6)
+
 ## 2026-12-05
 * **Update**: Remove em dashes from titles, SEO titles and code-owned titles; add check:title-dashes (a34b7d7)
 

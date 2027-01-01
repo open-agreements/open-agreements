@@ -6,15 +6,19 @@
 
 ## 2026-12-22
 * **Update**: Corrections: address review (Pennsylvania damages triggers, Connecticut route to sue, Delaware stockholder approval); New York Article 37 in force; Colorado survey matches the guide (005a388)
+* **Update**: January batch: per-guide review fixes (50915a2)
 * **Update**: Stay-or-pay overview names the New York complaint route; Pennsylvania summary notes the good-faith limit (59270ec)
 
 ## 2026-12-10
 * **Update**: Distinguish Texas breach damages from training reimbursement (2a13146)
 * **Update**: Keep Article 37 classifications tied to the New York effective date (9a2c31a)
+* **Update**: Correct the Louisiana LDPA range and date California pillar text (bdca3b7)
 * **Update**: Clarify New York Article 37 transition and repayment exceptions (f42f466)
 
 ## 2026-12-09
 * **Update**: content(stay-or-pay): New York Article 37 is in force from December 19, 2026 (3914699)
+* **Update**: content: switch the January 1, 2027 scheduled law changes to in force (70df8c4)
+* **Update**: content: January 1 batch review round 1 (dce4e4e)
 * **Update**: Move survey pages to /law-surveys (edcfad5)
 
 ## 2026-12-05

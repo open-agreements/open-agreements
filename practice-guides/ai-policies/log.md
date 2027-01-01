@@ -1,5 +1,13 @@
 # AI Policies Update Log
 
+## 2026-12-30
+* **Update**: content(ai-employment): remove the dismissed Colorado enforcement order from six AI pages (71c608d)
+* **Update**: content(ai-employment): state who the ADA, California and Colorado duties cover; fix the New York section 1052 wording (9b82241)
+* **Update**: content(ai-employment): add the SB 947 exemptions, the New York agreement date and the California ADMT limit (d97e995)
+
+## 2026-12-29
+* **Update**: content(ai-employment): add enacted California, Colorado, Connecticut, Illinois and New York rules (c1223cf)
+
 ## 2026-12-23
 * **Update**: content: New York fee-dispute limit and catering permits, Colorado automated-decision rules (17a4540)
 * **Update**: content: Part 137 New York connection, from review round 7 (4467972)

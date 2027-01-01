@@ -2,7 +2,7 @@
 jurisdiction: "Northern Mariana Islands"
 slug: cnmi
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-06-03"
 human_reviewed_at: null
 next_review_due: "2026-11-30"
@@ -17,7 +17,7 @@ stale: true
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/cnmi · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/cnmi · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 > [!WARNING]
 > This area may have changed since the snapshot date — verify against the live version at https://openagreements.org/practice-guides/non-compete/us/cnmi.
@@ -64,18 +64,18 @@ Because the limits are judge-made through the Restatement rather than set by a c
 
 ## What consideration supports a CNMI non-compete? {#consideration}
 
-**Short answer.** This is unsettled. The only CNMI covenant decision expressly declined to decide whether continued employment alone is sufficient consideration for a non-compete, so no CNMI authority answers the question [^aug-saves].
+**Short answer.** In our review, we found no CNMI authority deciding whether continued employment alone is sufficient consideration for an employee non-compete. The only CNMI employee non-compete decision we located that addresses the dispute, *August Healthcare*, left the consideration issue undecided [^aug-saves].
 
 In *August Healthcare*, an employee argued, relying on Washington case law, that a non-compete signed months after employment begins is invalid without fresh, independent consideration. The federal court acknowledged the dispute but resolved the motion on reasonableness grounds alone and left consideration for a future case.
 
 "At this stage of the proceedings, this Court finds that the application of Section 188 of the Restatement is sufficient to address St. Michael's request for a preliminary injunction and saves the issue of consideration for another day."[^aug-saves]
 
-Mainland courts are split: many treat continued at-will employment as sufficient consideration, while a substantial minority require something more, such as a bonus, a promotion, or specialized training. Because the CNMI has not chosen a side, the conservative course is to provide independent, bargained-for consideration when a covenant is imposed on a current employee.
+Mainland courts are split: many treat continued at-will employment as sufficient consideration, while a substantial minority require something more, such as a bonus, a promotion, or specialized training. Because our review found no CNMI authority choosing a side, the conservative course is to provide independent, bargained-for consideration when a covenant is imposed on a current employee.
 
 > [!NOTE]
 > **Practice note.**
 >
-> Do not assume continued employment will support a mid-employment covenant. The CNMI has not decided the consideration question, so give independent, bargained-for consideration, such as a promotion or a bonus, when an existing employee signs a non-compete [^aug-saves].
+> A non-compete that an existing employee signs in exchange for continued employment alone may fail for lack of consideration, a question *August Healthcare* left open. Independent, bargained-for consideration, such as a promotion or a bonus, reduces that risk [^aug-saves].
 
 ## Will CNMI courts narrow an overbroad non-compete? {#court-narrowing}
 
@@ -109,7 +109,7 @@ A non-solicitation clause is generally easier to justify than a flat non-compete
 
 ## Are healthcare and specialist non-competes harder to enforce? {#healthcare-public-interest}
 
-**Short answer.** Likely, though the law is thin. The only CNMI covenant decision shows both limbs of § 188 — the hardship to the employee and the injury to the public — weighing heavily against enforcement in a small island economy. In *August Healthcare* the court declined to preliminarily enjoin two former emergency medical-transport employees from joining a competitor, finding there were no other private medical providers on Saipan and that an injunction would deprive them of their livelihood [^aug-no-providers].
+**Short answer.** A CNMI non-compete for a healthcare worker or other specialist is likely harder to enforce where it would leave the employee no comparable local employer, because a restraint is unreasonable if hardship to the employee and likely injury to the public outweigh the employer's need [^aug-hardship-public-injury-balance][^aug-deprive]. That conclusion rests on the only CNMI employee non-compete decision located in our review. In *August Healthcare* the court declined to preliminarily enjoin two former emergency medical-transport employees from joining a competitor, finding there were no other private medical providers on Saipan and that an injunction would deprive them of their livelihood [^aug-no-providers][^aug-deprive].
 
 A preliminary injunction is the usual enforcement tool, and in federal court it is an extraordinary remedy measured against a four-factor test of likelihood of success, irreparable harm, the balance of equities, and the public interest [^aug-extraordinary][^aug-four-prong]. On the facts of *August Healthcare* those factors cut against the employer: enjoining the workers would deprive skilled employees of their livelihood and remove the employer's only competitor from the market, while the lost-customer harm was small and calculable [^aug-deprive].
 
@@ -172,13 +172,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^aug-customer-list]: **August Healthcare Group, LLC v. Manglona** — "While a customer list and data can be considered trade secrets, Defendants make a convincing argument that Saipan is such a small community that the names of those needing healthcare transportation services would be public knowledge." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
 
+[^aug-hardship-public-injury-balance]: **August Healthcare Group, LLC v. Manglona** — "A promise to refrain from competition that imposes a restraint that is ancillary to an otherwise valid transaction or relationship is unreasonably in restraint of trade if (a) the restraint is greater than is needed to protect the promisee's legitimate interest, or (b) the promisee's need is outweighed by the hardship to the promisor and the likely injury to the public." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
+
+[^aug-deprive]: **August Healthcare Group, LLC v. Manglona** — "An injunction that bars Pelisamen and Takai from working for Priority Care would deprive the men of the ability to earn their livelihood in a highly specialized sector of health care on Saipan." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
+
 [^aug-no-providers]: **August Healthcare Group, LLC v. Manglona** — "There are no other private medical service providers on Saipan to hire employees with their specialized skills." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
 
 [^aug-extraordinary]: **August Healthcare Group, LLC v. Manglona** — "A preliminary injunction is an extraordinary remedy never awarded as of right." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
 
 [^aug-four-prong]: **August Healthcare Group, LLC v. Manglona** — "The plaintiff must establish that (1) plaintiff is likely to succeed on the merits, (2) plaintiff is likely to suffer irreparable harm in the absence of a preliminary injunction, (3) the balance of equities tips in plaintiff's favor, and (4) a preliminary injunction is in the public interest." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
-
-[^aug-deprive]: **August Healthcare Group, LLC v. Manglona** — "An injunction that bars Pelisamen and Takai from working for Priority Care would deprive the men of the ability to earn their livelihood in a highly specialized sector of health care on Saipan." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
 
 [^tolling-188]: **August Healthcare Group, LLC v. Manglona** — "A promise to refrain from competition that imposes a restraint that is ancillary to an otherwise valid transaction or relationship is unreasonably in restraint of trade if (a) the restraint is greater than is needed to protect the promisee's legitimate interest, or (b) the promisee's need is outweighed by the hardship to the promisor and the likely injury to the public." *August Healthcare Grp., LLC v. Manglona, No. 1:12-cv-00008, 2012 WL 12926085 (D. N. Mar. I. Oct. 12, 2012).* <https://www.govinfo.gov/app/details/USCOURTS-nmid-1_12-cv-00008>
 

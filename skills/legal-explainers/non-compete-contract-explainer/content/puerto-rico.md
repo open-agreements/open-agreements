@@ -2,7 +2,7 @@
 jurisdiction: "Puerto Rico"
 slug: puerto-rico
 countryCode: US
-content_packaged_at: "2026-12-28"
+content_packaged_at: "2027-01-01"
 law_checked_through: "2026-11-28"
 human_reviewed_at: null
 next_review_due: "2027-05-27"
@@ -17,11 +17,11 @@ stale: false
 > relationship, and is not a substitute for a licensed attorney in the relevant jurisdiction.
 > Laws change; verify against the canonical version before relying on it.
 >
-> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/puerto-rico · **Snapshot as of:** 2026-12-28 · License: CC BY 4.0 · © openagreements.org
+> **Canonical:** https://openagreements.org/practice-guides/non-compete/us/puerto-rico · **Snapshot as of:** 2027-01-01 · License: CC BY 4.0 · © openagreements.org
 
 # Non-Competes in Puerto Rico[^about]
 
-Puerto Rico has no non-compete statute; post-employment covenants are enforceable only if they satisfy the strict three-part reasonableness test of Arthur Young & Co. v. Vega III, and courts void rather than rewrite any covenant that falls short.
+Puerto Rico has no non-compete statute; employee covenants are enforceable only if they satisfy the strict three-part reasonableness test of Arthur Young & Co. v. Vega III, courts void rather than rewrite an employee covenant that falls short, and an independent contractor's covenant in a professional-services contract is judged for reasonableness on the particular relationship.
 
 
 ## At a glance
@@ -29,19 +29,19 @@ Puerto Rico has no non-compete statute; post-employment covenants are enforceabl
 | Question | Puerto Rico |
 | --- | --- |
 | **Are non-competes enforceable?** | Employee non-competes enforceable if reasonable |
-| **Bottom line** | Puerto Rico has no non-compete statute; a covenant is enforceable only if it satisfies the strict three-part Arthur Young reasonableness test — capped at twelve months, supported by real consideration, and in writing — and courts void rather than rewrite any covenant that falls short. |
+| **Bottom line** | Puerto Rico has no non-compete statute; an employee covenant is enforceable only if it satisfies the strict three-part Arthur Young reasonableness test, is capped at twelve months, is supported by real consideration and is in writing, and courts void rather than rewrite an employee covenant that falls short. An independent contractor's covenant in a professional-services contract is judged for reasonableness on the particular relationship (MCG Therapy, 2026). |
 | **Main law or case** | Case law governs employee non-competes; Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994). |
 | **Main exceptions** | Covenants between businesspeople, such as a sale of a business through a franchise, are judged more flexibly than the strict Arthur Young employer-employee test (Martin's BBQ, 2010, as described in MCG Therapy, 2026); extending that flexibility to owner exits such as stock redemptions comes from the Reyes Ramis concurrence, not an opinion of the Court |
 | **Can a court narrow it?** | No |
 | **Applies to contractors?** | Yes |
-| **Restriction extended during a breach?** | Silent — risky if it pushes enforcement past the 12-month ceiling |
-| **Maximum length set by law** | 12 months (additional time excessive and unnecessary) |
+| **Restriction extended during a breach?** | No merits ruling found in our review; risky if it pushes enforcement past the 12-month ceiling |
+| **Maximum length set by law** | 12 months for employees (additional time excessive and unnecessary) |
 
 ## Are employee non-compete agreements enforceable in Puerto Rico? {#employee-non-compete-enforceability}
 
-**Short answer.** Sometimes. Puerto Rico has no statute that governs non-competes. As a civil-law jurisdiction, it enforces post-employment covenants only when they satisfy the strict three-part reasonableness test the Puerto Rico Supreme Court announced in *Arthur Young & Co. v. Vega III* [^ay-test].
+**Short answer.** Sometimes. Puerto Rico has no statute that governs non-competes. As a civil-law jurisdiction, it enforces employee post-employment covenants only when they satisfy the strict three-part reasonableness test the Puerto Rico Supreme Court announced in *Arthur Young & Co. v. Vega III* [^ay-test].
 
-Puerto Rico is not a per se ban jurisdiction like California or North Dakota, and it is not a statutory-reasonableness jurisdiction either. Enforceability rests on freedom of contract under the Puerto Rico Civil Code, as constrained by case law. *Arthur Young* is the controlling decision, and it frames every non-compete question that follows.
+Puerto Rico is not a per se ban jurisdiction like California or North Dakota, and it is not a statutory-reasonableness jurisdiction either. Enforceability rests on freedom of contract under the Puerto Rico Civil Code, as constrained by case law. *Arthur Young* is the controlling decision, and it frames the employee non-compete questions that follow. A non-compete in an independent contractor's professional-services contract is judged on that particular relationship instead [^mcg-contractor-separate-analysis].
 
 The threshold framing matters for in-house counsel. Because the limits are judge-made rather than statutory, a covenant that would survive in a blue-pencil state can be void here, and the analysis turns on a single line of Supreme Court and federal authority rather than on a code section.
 
@@ -51,9 +51,9 @@ In plain English, the covenant must protect a legitimate employer interest, must
 
 ## What requirements must a Puerto Rico non-compete satisfy? {#reasonableness-requirements}
 
-**Short answer.** A federal court applying Puerto Rico law restated *Arthur Young* as a five-element checklist: a legitimate employer interest, a scope that fits that interest and does not exceed twelve months, consideration beyond mere job tenure, a valid underlying contract, and a writing [^sc-elements].
+**Short answer.** A federal court applying Puerto Rico law restated *Arthur Young* as a five-element checklist for employee non-competes: a legitimate employer interest, a scope that fits that interest and does not exceed twelve months, consideration beyond mere job tenure, a valid underlying contract, and a writing [^sc-elements].
 
-The duration ceiling is unusually concrete. *Arthur Young* holds that a non-competition term must not exceed twelve months, and that any additional time is excessive and unnecessary to protect the employer [^ay-duration]. That is a bright-line public-policy ceiling, not a starting point for negotiation, so a two-year covenant is exposed even if the rest of the terms are modest.
+The duration ceiling is unusually concrete. *Arthur Young* holds that an employee's non-competition term must not exceed twelve months, and that any additional time is excessive and unnecessary to protect the employer [^ay-duration]. That is a bright-line public-policy ceiling, not a starting point for negotiation, so a two-year employee covenant is exposed even if the rest of the terms are modest.
 
 Two formal requirements round out the test. The covenant must protect a real employer interest and be limited to activities similar to the employee's work, and it must be in writing [^ay-writing]. An oral understanding or a covenant aimed at ordinary competition rather than a protectable interest does not qualify.
 
@@ -76,7 +76,7 @@ Federal courts apply the same rule. In *TLS Management & Marketing Services, LLC
 
 **Short answer.** Real consideration is required, and continued employment alone does not count. *Arthur Young* holds that mere continued employment will not be accepted as the consideration for a non-compete [^ay-consideration].
 
-Timing is the practical trap. In *Cherena v. Coors Brewing Co.*, the federal court held that consideration must be given when the agreement is signed, not at the moment of discharge [^cherena-timing]. A covenant imposed on an existing employee therefore likely needs new and distinct consideration, for example a promotion or a bonus, beyond simply keeping the job, although Puerto Rico courts have not spelled out what qualifies.
+Timing is the practical trap. In *Cherena v. Coors Brewing Co.*, the federal court held that consideration must be given when the agreement is signed, not at the moment of discharge [^cherena-timing]. A covenant imposed on an existing employee therefore needs consideration beyond simply keeping the job. *Arthur Young* gives examples: a promotion, additional job benefits, or similar substantial changes in employment conditions. For a candidate, obtaining the job sought is enough [^ay-qualifying-consideration-examples].
 
 "Such a consideration in this jurisdiction must be forthcoming at the moment the agreement was entered into and not at the moment of discharge from employment."[^cherena-timing]
 
@@ -107,16 +107,18 @@ An opinion of the Court does support more flexible treatment outside employment.
 
 ## Does the restricted period toll or extend if the employee breaches? {#extended-for-breach}
 
-**Short answer.** Puerto Rico primary law is silent. No Puerto Rico Supreme Court, Court of Appeals, federal district, or First Circuit decision squarely approves or rejects either a contractual extension-on-breach clause or a court-ordered equitable extension of a Puerto Rico non-compete. The safest assumption is that a court will hold the employer to the twelve-month ceiling [^ay-duration-2].
+**Short answer.** In our review, we found no Puerto Rico Supreme Court, Court of Appeals, federal district court or First Circuit decision ruling on the merits on whether a Puerto Rico non-compete can be extended, either by a contractual tolling clause or by a court-ordered equitable extension. In *Medika International, Inc. v. Novarad Corp.*, a federal district court sending a case back to the Puerto Rico courts said that Puerto Rico law does not clearly prohibit a contractual tolling provision, without deciding whether one is enforceable [^medika-tolling-not-clearly-prohibited]. The safest assumption is that a court will hold the employer to the twelve-month ceiling [^ay-duration-2].
 
-Because there is no Puerto Rico authority on point, the question is genuinely open, and an employer should not assume a court will pause the clock while litigation runs. The nearest guidance comes from outside Puerto Rico. In *EMC Corp. v. Arturi*, the First Circuit, applying Massachusetts law, refused to equitably extend a covenant after its term had expired and observed that the employer could have contracted for tolling instead [^emc-contract].
+Because our review found no Puerto Rico decision resolving the point on the merits, an employer should not assume a court will pause the clock while litigation runs. The nearest guidance comes from outside Puerto Rico. In *EMC Corp. v. Arturi*, the First Circuit, applying Massachusetts law, refused to equitably extend a covenant after its term had expired and observed that the employer could have contracted for tolling instead [^emc-contract].
 
 "Being forewarned, EMC could have contracted, as the district judge noted, for tolling the term of the restriction during litigation, or for a period of restriction to commence upon preliminary finding of breach."[^emc-contract]
+
+Two Puerto Rico decisions bear on the twelve-month limit without deciding a tolling clause. In *Nazareno Enterprises and Services, Inc. v. Puerto Rico Prosthetics Manufacturing, Corp.*, the Puerto Rico Court of Appeals held it contrary to law to extend the damages awarded to an employer beyond one year [^nazareno-damages-limited-to-one-year]. In *MCG Therapy Group, LLC v. Maestre Rivera*, the Puerto Rico Supreme Court restated that an employment non-compete should not exceed twelve months [^mcg-twelve-month-ceiling-tolling].
 
 > [!CAUTION]
 > **Drafting note.**
 >
-> A tolling clause carries a Puerto Rico-specific risk. *EMC v. Arturi* is Massachusetts law, not Puerto Rico law, and a contractual extension that pushes actual enforcement past *Arthur Young*'s twelve-month ceiling could itself render the covenant void under Puerto Rico's bright-line rule [^emc-contract][^ay-duration-2]. Treat tolling as an unsettled question and weigh a shorter base term against an extension mechanism.
+> A tolling clause carries a Puerto Rico-specific risk. *EMC v. Arturi* is Massachusetts law, not Puerto Rico law, and a contractual extension that pushes actual enforcement past *Arthur Young*'s twelve-month ceiling could itself render the covenant void under Puerto Rico's bright-line rule [^emc-contract][^ay-duration-2]. A shorter base term leaves room for an extension within the twelve-month ceiling.
 
 ## What recent developments should employers monitor? {#recent-developments}
 
@@ -146,6 +148,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^ay-test]: **Arthur Young & Co. v. Vega III** — "Para ser razonable, un acuerdo de no competir debe reunir los siguientes requisitos: (1) debe ser necesario para proteger un interés legítimo del patrono, (2) no debe imponer al empleado una carga demasiado onerosa, (3) y no debe afectar demasiado al público." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
+[^mcg-contractor-separate-analysis]: **MCG Therapy Group, LLC v. Maestre Rivera** — "En el ámbito de los contratos de servicios profesionales, cuando una de las partes actúa como contratista independiente, la aplicación del estándar de razonabilidad conserva su vigencia. Sin embargo, la validez de la cláusula debe analizarse conforme a la relación jurídica particular, distinta del contexto patrono-empleado, ajustado a los hechos particulares de la relación contractual." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
+
 [^sc-elements]: **Smarte Carte, Inc. v. Colón** — "The elements of a valid non-competition agreement in Puerto Rico as set forth in Arthur Young are: (1.) The employer must have a legitimate interest in the agreement; (2.)the scope of the prohibition must fit the employer's interest but not exceed twelve months; (3.) The employer shall offer a consideration in exchange for the employee signing the non-competition covenant other than mere job tenure; (4.) Non-competition agreements must be valid contracts; (5.) Non-competition covenants must be in writing." *Smarte Carte, Inc. v. Colón, 47 F. Supp. 2d 183 (D.P.R. 1999).* <https://www.courtlistener.com/opinion/2527549/smarte-carte-inc-v-colon/#:~:text=The%20elements%20of%20a%20valid,covenants%20must%20be%20in%20writing.>
 
 [^ay-duration]: **Arthur Young & Co. v. Vega III** — "El término de no competencia no debe exceder de doce meses, entendiéndose que cualquier tiempo adicional es excesivo e innecesario para proteger adecuadamente al patrono." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
@@ -163,6 +167,8 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 [^ay-consideration]: **Arthur Young & Co. v. Vega III** — "Sin embargo, no se admitirá como causa del acuerdo de no competencia la mera permanencia en el empleo." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
 [^cherena-timing]: **Cherena v. Coors Brewing Co.** — "Such a consideration in this jurisdiction must be forthcoming at the moment the agreement was entered into and not at the moment of discharge from employment." *Cherena v. Coors Brewing Co., 20 F. Supp. 2d 282 (D.P.R. 1998).* <https://www.courtlistener.com/opinion/2423610/cherena-v-coors-brewing-co/#:~:text=Such%20a%20consideration%20in%20this,moment%20of%20discharge%20from%20employment.>
+
+[^ay-qualifying-consideration-examples]: **Arthur Young & Co. v. Vega III** — "Esta contraprestación puede consistir, por ejemplo, en la obtención de un ascenso, de beneficios adicionales en el trabajo o del disfrute de cambios sustanciales de similar naturaleza en las condiciones de empleo. Incluso sería contraprestación suficiente que un candidato obtenga el empleo deseado en la empresa." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
 [^soto-scope]: **Soto v. State Industrial Products, Inc.** — "For these reasons, we reject Soto's invitation to expand the scope of Arthur Young to hold that continued employment cannot constitute valid consideration for an arbitration agreement." *Soto v. State Indus. Prods., Inc., 642 F.3d 67 (1st Cir. 2011).* <https://www.courtlistener.com/opinion/214787/soto-v-state-industrial-products-inc/#:~:text=For%20these%20reasons%2C%20we%20reject,consideration%20for%20an%20arbitration%20agreement.>
 
@@ -190,9 +196,15 @@ Section 7 gives employees the National Labor Relations Act covers a statutory ri
 
 [^mcg-martins-bbq-employment-stricter]: **MCG Therapy Group, LLC v. Maestre Rivera** — "En Martin's BBQ v. García De Gracia, 178 DPR 978, 995 (2010) señalamos que las cláusulas de no competencia en los contratos de empleo ‘aplica la regla de razonabilidad de forma más estricta al entender que el patrono tiene un mayor poder de negociación y en protección al derecho a trabajar del individuo’." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
 
+[^medika-tolling-not-clearly-prohibited]: **Medika International, Inc. v. Novarad Corp.** — "Finally, the clause included to lengthen the restrictive period if there are violations to the noncompete enforcement, (Docket No. 1-5 at 3 ¶ 5), does not render the noncompete unenforceable because Puerto Rico law does not clearly prohibit such tolling provision." *Medika International, Inc. v. Novarad Corp., No. 3:26-cv-01050-GMM, ECF No. 49, slip op. at 20 (D.P.R. Aug. 20, 2026).* <https://www.govinfo.gov/content/pkg/USCOURTS-prd-3_26-cv-01050/pdf/USCOURTS-prd-3_26-cv-01050-0.pdf>
+
 [^ay-duration-2]: **Arthur Young & Co. v. Vega III** — "El término de no competencia no debe exceder de doce meses, entendiéndose que cualquier tiempo adicional es excesivo e innecesario para proteger adecuadamente al patrono." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 
 [^emc-contract]: **EMC Corp. v. Arturi** — "Being forewarned, EMC could have contracted, as the district judge noted, for tolling the term of the restriction during litigation, or for a period of restriction to commence upon preliminary finding of breach." *EMC Corp. v. Arturi, 655 F.3d 75 (1st Cir. 2011).* <https://www.courtlistener.com/opinion/612666/emc-corp-v-arturi/#:~:text=Being%20forewarned%2C%20EMC%20could%20have,upon%20preliminary%20finding%20of%20breach.>
+
+[^nazareno-damages-limited-to-one-year]: **Nazareno Enterprises and Services, Inc. v. Puerto Rico Prosthetics Manufacturing, Corp.** — "Por tanto, resulta contrario a derecho, extender a perpetuidad o a más de un año, los daños concedidos al patrono." *Nazareno Enterprises and Services, Inc. v. Puerto Rico Prosthetics Manufacturing, Corp., KLAN202300664, slip op. at 22 (P.R. Ct. App. Mar. 7, 2024).* <https://dts.poderjudicial.pr/ta/2024/KLAN202300664-07032024.PDF>
+
+[^mcg-twelve-month-ceiling-tolling]: **MCG Therapy Group, LLC v. Maestre Rivera** — "Asimismo, determinamos que, en el ámbito laboral, este tipo de restricción no debe exceder un término mayor de doce (12) meses." *MCG Therapy Group, LLC v. Maestre Rivera, 2026 TSPR 56, 218 D.P.R. ___ (2026).* <https://dts.poderjudicial.pr/ts/2026/2026tspr56.pdf>
 
 [^ay-test-current]: **Arthur Young & Co. v. Vega III** — "Para ser razonable, un acuerdo de no competir debe reunir los siguientes requisitos: (1) debe ser necesario para proteger un interés legítimo del patrono, (2) no debe imponer al empleado una carga demasiado onerosa, (3) y no debe afectar demasiado al público." *Arthur Young & Co. v. Vega III, 136 D.P.R. 157 (1994).* <https://aldia.microjuris.com/wp-content/uploads/2022/09/136DPR157.pdf>
 

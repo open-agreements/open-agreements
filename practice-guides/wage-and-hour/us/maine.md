@@ -2,10 +2,11 @@
 type: State Law Practice Guide
 title: Wage and Hour Law in Maine
 description: >-
-  How Maine sets a $15.10 minimum wage indexed to inflation, requires weekly
-  overtime after 40 hours, requires a 30-minute break after six consecutive
-  hours, allows a 50 percent tip credit, and sets final-pay, pay-frequency,
-  pay-statement, deduction, worker-classification and wage-claim rules.
+  How Maine sets a $15.70 minimum wage for 2027 indexed to inflation, requires
+  weekly overtime after 40 hours, generally requires the chance to take a
+  30-minute break after six consecutive hours, allows a 50 percent tip credit,
+  and sets final-pay, pay-frequency, pay-statement, deduction,
+  worker-classification and wage-claim rules.
 resource: 'https://openagreements.org/practice-guides/wage-and-hour/us/maine'
 timestamp: '2026-11-23'
 tags:
@@ -15,18 +16,18 @@ tags:
 
 # Wage and Hour Law in Maine[^about]
 
-How Maine sets a $15.10 minimum wage indexed to inflation, requires weekly overtime after 40 hours, requires a 30-minute break after six consecutive hours, allows a 50 percent tip credit, and sets final-pay, pay-frequency, pay-statement, deduction, worker-classification and wage-claim rules.
+How Maine sets a $15.70 minimum wage for 2027 indexed to inflation, requires weekly overtime after 40 hours, generally requires the chance to take a 30-minute break after six consecutive hours, allows a 50 percent tip credit, and sets final-pay, pay-frequency, pay-statement, deduction, worker-classification and wage-claim rules.
 
 ## What is the minimum wage? {#minimum-wage}
 
-**Short answer.** Maine's minimum wage is $15.10 an hour in 2026. [^me-minimum-wage-2027-announcement] Since January 1, 2021, the rate has risen each January 1 by the increase in the cost of living, measured by the Northeast consumer price index for urban wage earners and rounded to the nearest 5 cents. [^me-minimum-wage-annual-cost-of-living] If the federal minimum wage rises above the Maine rate, the Maine rate rises to match it on the same date. [^me-minimum-wage-annual-cost-of-living] The federal minimum wage, which binds employers covered by the federal Fair Labor Standards Act, is $7.25 an hour. [^me-federal-minimum-wage-rate] The Maine Department of Labor has announced that the state rate rises to $15.70 an hour on January 1, 2027. [^me-minimum-wage-2027-announcement]
+**Short answer.** Maine's minimum wage is $15.70 an hour from January 1, 2027, up from $15.10 an hour in 2026. [^me-minimum-wage-2027-announcement] Since January 1, 2021, the rate has risen each January 1 by the increase in the cost of living, measured by the Northeast consumer price index for urban wage earners and rounded to the nearest 5 cents. [^me-minimum-wage-annual-cost-of-living] If the federal minimum wage rises above the Maine rate, the Maine rate rises to match it on the same date. [^me-minimum-wage-annual-cost-of-living] The federal minimum wage, which binds employers covered by the federal Fair Labor Standards Act, is $7.25 an hour. [^me-federal-minimum-wage-rate]
 Federal minimum wage law is discussed in the [federal wage and hour guide](/practice-guides/wage-and-hour/us).
 
 The minimum wage subchapter reaches any individual an employer suffers or permits to work, but it exempts several groups. [^me-employee-definition-exemptions] The exemptions include agricultural workers, other than workers at a farm with more than 300,000 laying birds. [^me-employee-definition-exemptions] They also include home workers who make and sell their own articles without supervision, and family members who live with and depend on the employer. [^me-fishing-homeworker-family-exemptions]
 
 Agricultural workers now have a separate minimum wage. Beginning January 1, 2026, an agricultural employer must pay at least $14.65 an hour, increased by the change in the same price index from August 2024 to August 2025. [^me-agricultural-minimum-wage] The Maine Department of Labor lists the resulting agricultural rate as $15.10 an hour in 2026 and $15.70 an hour effective January 1, 2027. [^me-agricultural-wage-poster] On January 1, 2027, and each January 1 after that, the agricultural rate then in effect increases by the percentage increase, if any, in the Northeast CPI-W or its successor index from the August before last to the preceding August. The dollar increase is rounded to the nearest five cents. [^me-agricultural-minimum-wage-annual-indexing] The Department of Labor describes agricultural workers as entitled to the state minimum wage under that 2025 law. [^me-agricultural-workers-state-minimum]
 
-Portland’s regular minimum wage rises to $17.75 an hour on January 1, 2027, including for service employees. [^me-portland-minimum-wage] Portland’s rate rises to $19.00 on January 1, 2028. [^me-portland-minimum-wage] Rockland’s minimum wage rises to $16.60 an hour on January 1, 2027 for hours worked within city limits for employers with more than 25 employees. [^me-rockland-wage-notice] [^me-rockland-wage-coverage] Qualifying tipped service employees must receive at least $8.30 an hour in direct cash wages, and the employer must make up any shortfall if wages plus tips fall below $16.60 an hour. [^me-rockland-wage-notice]
+Portland’s regular minimum wage is $17.75 an hour from January 1, 2027, including for service employees. [^me-portland-minimum-wage] Portland’s rate rises to $19.00 on January 1, 2028. [^me-portland-minimum-wage] Rockland’s minimum wage is $16.60 an hour from January 1, 2027 for hours worked within city limits for employers with a place of business in Rockland and more than 25 employees. [^me-rockland-wage-notice] [^me-rockland-wage-coverage] Qualifying tipped service employees must receive at least $8.30 an hour in direct cash wages, and the employer must make up any shortfall if wages plus tips fall below $16.60 an hour. [^me-rockland-wage-notice]
 
 Maine does not allow subminimum wages for workers with disabilities. An employer may not pay less than the minimum wage because a person has a mental or physical disability, and a state or federal certificate authorizing a lower wage has no effect. [^me-no-subminimum-wage-disability] An employer cannot avoid the minimum wage subchapter by a special contract with an employee. [^me-no-contract-waiver-minimum-wage]
 
@@ -34,7 +35,7 @@ Maine does not allow subminimum wages for workers with disabilities. An employer
 
 **Short answer.** Maine requires overtime at one and one-half times the regular hourly rate for all hours actually worked over 40 in a week. [^me-overtime-forty-hours-regular-rate] No Maine statute requires daily overtime. The regular rate includes earnings, bonuses, commissions and other pay based on work performed, and excludes the sums left out of the federal regular rate. [^me-overtime-forty-hours-regular-rate]
 
-Executive, administrative and professional employees are exempt only if they are salaried and their regular pay, converted to an annual rate, exceeds 3,000 times the state minimum wage or the federal salary level, whichever is higher. [^me-salaried-exemption-3000-times] At the 2026 minimum wage of $15.10, that is more than $45,300 a year. [^me-minimum-wage-2026-rate-overtime] [^me-salaried-exemption-3000-times] The Department of Labor has announced that the threshold rises to $905.79 a week on January 1, 2027. [^me-salary-threshold-2027] The federal salary level for those exemptions is generally $684 a week. [^me-federal-white-collar-salary-684]
+Executive, administrative and professional employees are exempt only if they are salaried and their regular pay, converted to an annual rate, exceeds 3,000 times the state minimum wage or the federal salary level, whichever is higher. [^me-salaried-exemption-3000-times] At the 2026 minimum wage of $15.10, that was more than $45,300 a year. [^me-minimum-wage-2026-rate-overtime] [^me-salaried-exemption-3000-times] The Department of Labor has announced that the threshold is $905.79 a week from January 1, 2027. [^me-salary-threshold-2027] The federal salary level for those exemptions is generally $684 a week. [^me-federal-white-collar-salary-684]
 
 The overtime rule does not apply to mariners, to most public employees outside the executive and judicial branches of state government, or to the canning, processing, preserving, freezing, drying, marketing, storing, packing for shipment or distributing of agricultural produce, meat and fish products and perishable foods, although workers at an egg processing facility with more than 300,000 laying birds must be paid overtime. [^me-overtime-exemptions-list] It also excludes certain drivers and driver's helpers who are not paid hourly and are subject to federal motor carrier rules. [^me-overtime-driver-exemption] An employer covered by the federal Fair Labor Standards Act must still pay overtime after 40 hours in a workweek unless a federal exemption applies. [^me-federal-overtime-forty-hours]
 
@@ -89,9 +90,9 @@ An employer that intentionally or knowingly misclassifies an employee as an inde
 
 ## Is a tip credit allowed? {#tip-credit}
 
-**Short answer.** Maine permits a tip credit of up to half of the minimum wage. [^me-tip-credit-fifty-percent] An employer may count tips toward the wages of a service employee, but the tip credit may not exceed 50 percent of the minimum wage. [^me-tip-credit-fifty-percent] In 2026 the minimum direct wage for a service employee is $7.55 an hour, rising to $7.85 an hour on January 1, 2027. [^me-tip-wage-2027-announcement] The employer must be able to show that direct wages and tips together reach at least the minimum wage within the seven-day workweek, and must make up any shortfall. [^me-tip-credit-fifty-percent]
+**Short answer.** Maine permits a tip credit of up to half of the minimum wage. [^me-tip-credit-fifty-percent] An employer may count tips toward the wages of a service employee, but the tip credit may not exceed 50 percent of the minimum wage. [^me-tip-credit-fifty-percent] The minimum direct wage for a service employee is $7.85 an hour from January 1, 2027, up from $7.55 an hour in 2026. [^me-tip-wage-2027-announcement] The employer must be able to show that direct wages and tips together reach at least the minimum wage within the seven-day workweek, and must make up any shortfall. [^me-tip-credit-fifty-percent]
 
-A service employee is an employee in an occupation who customarily and regularly receives more than a monthly amount in tips that was $175 in 2023 and rises each January 1 with the cost of living. [^me-service-employee-tip-threshold] [^me-service-employee-tip-indexing] The Department of Labor reports that the threshold is $191 a month in 2026 and rises to $199 a month in 2027. [^me-tip-wage-2027-announcement]
+A service employee is an employee in an occupation who customarily and regularly receives more than a monthly amount in tips that was $175 in 2023 and rises each January 1 with the cost of living. [^me-service-employee-tip-threshold] [^me-service-employee-tip-indexing] The Department of Labor reports that the threshold was $191 a month in 2026 and is $199 a month in 2027. [^me-tip-wage-2027-announcement]
 
 Before taking the credit, the employer must tell the employee, orally or in writing, the direct wage, the amount of tips credited, that the credit cannot exceed tips actually received, that the employee keeps all tips except under a valid tip pool, that the credit does not apply to an employee who has not been informed, and any required tip-pool contribution. [^me-tip-credit-advance-notice] Tips belong to the employee and may not be shared with the employer. Tips charged to a credit card must be paid by the next regular payday, without deducting card processing fees. [^me-tips-property-of-employee]
 

@@ -40,7 +40,7 @@ Arkansas limits a covered worker age 16 or younger to six days of employment in 
 
 **Short answer.** A short rest break of about five to 20 minutes belongs in a covered Arkansas employee’s hours worked even if payroll deducted it [^ar-compensable-break-paycheck].
 
-Clock entries and the pay statement can show whether the employer deducted time worked. The Arkansas Department of Labor and Licensing takes [wage claims](https://labor.arkansas.gov/labor/labor-standards/wage-claims/). [^ar-compensable-break-paycheck]
+Clock entries and the pay statement can show whether the employer deducted time worked. The Arkansas Department of Labor and Licensing takes [wage claims](https://labor.arkansas.gov/labor/labor-standards/wage-claims/). [^ar-compensable-break-paycheck] A claim under Arkansas’s own minimum wage and overtime law has a two-year deadline. [^ar-rest-state-wage-suit-deadline]
 
 
 
@@ -67,3 +67,5 @@ Clock entries and the pay statement can show whether the employer deducted time 
 [^ar-sixteen-year-old-child-rule-exceptions]: **11 CAR § 12-102** — "(a) No child sixteen (16) years of age shall be subject to this part if the child: (1) Is a graduate of any: (A) High school; (B) Vocational school; or (C) Technical school; or (2) Is married; or (3) Is a parent." *11 CAR § 12-102(a), p. 2* <https://labor.arkansas.gov/wp-content/uploads/11CARpt.12.Child-Labor.pdf>
 
 [^ar-compensable-break-paycheck]: **11 CAR § 11-803** — "(a)(1) Rest periods of short duration, running from five (5) minutes to about twenty (20) minutes, are common in industry. (2) They promote the efficiency of the employee and are customarily paid for as working time. (3) They must be counted as hours worked. (4) Compensable time of rest periods may not be offset against other working time such as compensable waiting time or on-call time." *11 CAR § 11-803(a), p. 31* <https://labor.arkansas.gov/wp-content/uploads/Min-Wage-11CARpt.11.pdf>
+
+[^ar-rest-state-wage-suit-deadline]: **Ark. Code § 11-4-218(g)** — "The statute of limitations for causes of action under this subchapter is two (2) years." *Ark. Code § 11-4-218(g); Act 853 of 2019, § 5* <https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2019R/Public/ACT853.pdf>

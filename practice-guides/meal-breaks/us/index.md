@@ -18,6 +18,11 @@
 * [Meal breaks in Indiana](indiana.md) - When an Indiana shift carries a lunch break, how to tell whether a working lunch counts toward your hours, and where to report unpaid time.
 * [Meal breaks in Iowa](iowa.md) - Iowa’s rules for meal breaks on adult shifts, the under-16 intermission, and pay for working while you eat.
 * [Meal breaks in Kansas](kansas.md) - Find out whether your Kansas shift qualifies for lunch, when a working lunch counts toward your pay, and how to report an unpaid deduction.
+* [Meal breaks in Massachusetts](massachusetts.md) - If you work more than six hours in a day, your Massachusetts employer generally must give you a meal break of at least 30 minutes.
+* [Meal breaks in Michigan](michigan.md) - Michigan does not require meal breaks for workers 18 or older. If you work through an unpaid lunch, you can claim the pay.
 * [Meal breaks in New Jersey](new-jersey.md) - New Jersey meal breaks depend on age, the kind of work and whether the employee remains on duty during lunch.
 * [Meal breaks in New York](new-york.md) - A New York lunch break depends on when the shift starts and ends, where the employee works, and whether the employee stays on duty while eating.
+* [Meal breaks in North Carolina](north-carolina.md) - North Carolina does not require meal breaks for workers 16 or older. If you work through an unpaid lunch, you can claim the pay.
+* [Meal breaks in Pennsylvania](pennsylvania.md) - Pennsylvania does not require meal breaks for most adults. Workers under 18, many seasonal farm workers and Philadelphia domestic workers must get 30 minutes.
 * [Meal breaks in Texas](texas.md) - Shift schedules, working lunches and pay for time spent on duty in Texas.
+* [Meal breaks in Washington](washington.md) - Washington requires a 30-minute meal period on shifts longer than five hours. A missed one can be worth 30 minutes of extra pay.

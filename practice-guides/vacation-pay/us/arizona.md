@@ -42,7 +42,7 @@ On separation from Arizona state employment, the State Personnel System rules re
 
 ## How can I claim vacation pay my employer promised? {#unpaid-vacation-claim}
 
-**Short answer.** If the employer owes vacation pay as wages, an employee can submit a written Arizona wage claim of up to $12,000 within one year of accrual [^az-unpaid-vacation-claim-ars-23-356-instead-of-proceeding-under-section-authority].
+**Short answer.** If the employer owes vacation pay as wages, an employee can submit a written Arizona wage claim of up to $12,000 within one year of accrual [^az-unpaid-vacation-claim-ars-23-356-instead-of-proceeding-under-section-authority]. If you sue over promised vacation pay instead, do so within one year to be safe. Arizona sets that limit for lawsuits over a broken employment contract, including one based on a handbook or policy manual that names no deadline of its own [^az-vacation-suit-deadline].
 
 The [Industrial Commission of Arizona unpaid wage claim form](https://www.azica.gov/forms/unpaid-wage-claim-form) is available online. The policy or agreement, leave balance and pay rate can help document the claim.
 
@@ -75,3 +75,5 @@ The [Industrial Commission of Arizona unpaid wage claim form](https://www.azica.
 [^az-state-personnel-separation-pay]: **A.A.C. R2-5A-B602(I), 31 Ariz. Admin. Reg. 1949** — "An agency head shall pay an employee who separates from state employment for all unused and unforfeited annual leave at the employee’s current rate of pay." *A.A.C. R2-5A-B602(I), 31 Ariz. Admin. Reg. 1949* <https://apps.azsos.gov/public_services/register/2025/25/contents.pdf>
 
 [^az-unpaid-vacation-claim-ars-23-356-instead-of-proceeding-under-section-authority]: **A.R.S. § 23-356(A)** — "Instead of proceeding under section 23-355, an employee may file a written claim with the department for unpaid wages against an employer if the amount of such wages does not exceed $12,000 and if such claim is filed within one year of the accrual of such claim." *A.R.S. § 23-356(A)* <https://www.azleg.gov/ars/23/00356.htm>
+
+[^az-vacation-suit-deadline]: **A.R.S. § 12-541** — "There shall be commenced and prosecuted within one year after the cause of action accrues, and not afterward, the following actions: 1. For malicious prosecution, or for false imprisonment, or for injuries done to the character or reputation of another by libel or slander. 2. For damages for seduction or breach of promise of marriage. 3. For breach of an oral or written employment contract including contract actions based on employee handbooks or policy manuals that do not specify a time period in which to bring an action. 4. For damages for wrongful termination. 5. Upon a liability created by statute, other than a penalty or forfeiture." *A.R.S. § 12-541* <https://www.azleg.gov/ars/12/00541.htm>
